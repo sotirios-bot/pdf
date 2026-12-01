@@ -1,0 +1,1072 @@
+{
+  "lang": "zh-hans",
+  "dir": "ltr",
+  "localeName": "简体中文",
+  "site": {
+    "name": "PDFConvertMe",
+    "tagline": "免费在线 PDF 转换器"
+  },
+  "nav": {
+    "home": "首页",
+    "allTools": "所有工具",
+    "convertPdf": "转换 PDF",
+    "pdfToExcel": "PDF 转 Excel",
+    "pdfToWord": "PDF 转 Word",
+    "pdfToPpt": "PDF 转 PowerPoint",
+    "jpgToPdf": "JPG 转 PDF",
+    "pngToPdf": "PNG 转 PDF",
+    "mdToPdf": "Markdown 转 PDF",
+    "textToPdf": "TXT 转 PDF",
+    "pdfToText": "PDF 转 TXT",
+    "pdfToAutocad": "PDF 转 AutoCAD",
+    "editPdf": "编辑 PDF",
+    "mergePdf": "合并 PDF",
+    "splitPdf": "拆分 PDF",
+    "deletePdfPages": "删除 PDF 页面",
+    "compressPdf": "压缩 PDF",
+    "rotatePdf": "旋转 PDF",
+    "flattenPdf": "展平 PDF"
+  },
+  "footer": {
+    "rights": "版权所有。",
+    "tagline": "免费的在线文件转换器，支持 PDF、Excel、Word、PowerPoint 和图片文件。快速、安全地转换文档，无需下载、无需注册，且可无限次使用。",
+    "legalHeading": "法律信息",
+    "privacy": "隐私政策",
+    "terms": "条款和条件",
+    "sitemap": "网站地图",
+    "toolsHeading": "工具"
+  },
+  "common": {
+    "languageLabel": "语言",
+    "relatedTools": "相关工具",
+    "trustNote": "🔒 {type} 文件通过 SSL 处理，并在数小时内删除 — 无需注册"
+  },
+  "meta": {
+    "manifestDescription": "免费将 PDF 转换为 Excel — 快速、在线、安全。",
+    "notFoundTitle": "404 — 找不到页面 | PDFConvertMe",
+    "notFoundDescription": "找不到您要访问的页面。",
+    "notFoundText": "抱歉，您要访问的页面不存在或已被移动。",
+    "notFoundHome": "返回首页"
+  },
+  "pages": {
+    "home": {
+      "slug": "",
+      "title": "PDFConvertMe — 免费在线 PDF 转换工具",
+      "metaDescription": "来自 PDFConvertMe 的免费在线 PDF 工具。将 PDF 转换为 Excel、PDF 转 Word 等 — 快速、准确、安全且免费，无需注册。",
+      "h1": "免费在线 PDF 工具",
+      "subtitle": "在几秒钟内转换您的 PDF — 免费、在线、安全。选择一个工具即可开始。",
+      "toolsHeading": "选择一个工具",
+      "tools": [
+        {
+          "id": "pdfToExcel",
+          "name": "PDF 转 Excel",
+          "description": "将 PDF 表格转换为完全可编辑的 XLSX 电子表格。",
+          "badge": ""
+        },
+        {
+          "id": "pdfToWord",
+          "name": "PDF 转 Word",
+          "description": "将 PDF 文档转换为可编辑的 Word (DOCX) 文件。",
+          "badge": ""
+        },
+        {
+          "id": "pdfToPpt",
+          "name": "PDF 转 PowerPoint",
+          "description": "将 PDF 页面转换为可编辑的 PowerPoint (PPTX) 幻灯片。",
+          "badge": ""
+        },
+        {
+          "id": "jpgToPdf",
+          "name": "JPG 转 PDF",
+          "description": "将 JPG 图片转换为 PDF 文档。",
+          "badge": ""
+        },
+        {
+          "id": "pngToPdf",
+          "name": "PNG 转 PDF",
+          "description": "将 PNG 图片转换为 PDF 文档。",
+          "badge": ""
+        },
+        {
+          "id": "mdToPdf",
+          "name": "Markdown 转 PDF",
+          "description": "将 Markdown (.md) 文件转换为格式化的 PDF。",
+          "badge": "新"
+        },
+        {
+          "id": "textToPdf",
+          "name": "TXT 转 PDF",
+          "description": "将纯文本 (.txt) 文件转换为 PDF 文档。",
+          "badge": "新"
+        },
+        {
+          "id": "pdfToText",
+          "name": "PDF 转 TXT",
+          "description": "将 PDF 中的文本提取为纯 .txt 文件。",
+          "badge": "新"
+        },
+        {
+          "id": "pdfToAutocad",
+          "name": "PDF 转 AutoCAD",
+          "description": "将矢量 PDF 转换为可编辑的 AutoCAD DXF 图纸。",
+          "badge": "新"
+        },
+        {
+          "id": "mergePdf",
+          "name": "合并 PDF",
+          "description": "将多个 PDF 文件合并为一个文档。",
+          "badge": "新"
+        },
+        {
+          "id": "splitPdf",
+          "name": "拆分 PDF",
+          "description": "将 PDF 拆分为单独的单页文件 (ZIP)。",
+          "badge": "新"
+        },
+        {
+          "id": "deletePdfPages",
+          "name": "删除 PDF 页面",
+          "description": "从 PDF 文档中删除特定页面。",
+          "badge": "新"
+        },
+        {
+          "id": "compressPdf",
+          "name": "压缩 PDF",
+          "description": "减小 PDF 文档的文件大小。",
+          "badge": "新"
+        },
+        {
+          "id": "rotatePdf",
+          "name": "旋转 PDF",
+          "description": "将 PDF 的所有页面旋转 90、180 或 270 度。",
+          "badge": "新"
+        },
+        {
+          "id": "flattenPdf",
+          "name": "展平 PDF",
+          "description": "将表单字段合并到页面中，使 PDF 无法再被编辑。",
+          "badge": "新"
+        }
+      ]
+    },
+    "pdfToExcel": {
+      "slug": "pdf-to-excel",
+      "title": "将 PDF 转换为 Excel — 免费在线 PDF 转 Excel 转换器 (XLSX)",
+      "metaDescription": "免费在线将 PDF 转换为 Excel。几秒钟内将 PDF 文件转换为可编辑的 XLSX 电子表格 — 无需安装、无需注册。在任何设备上都能快速、准确、安全地转换文件。",
+      "h1": "免费将 PDF 转换为 Excel",
+      "subtitle": "几秒钟内将 PDF 文件转换为完全可编辑的 Excel 电子表格 (XLSX) — 免费、在线、安全。",
+      "uploader": {
+        "dropText": "将 PDF 拖放到此处，或点击上传",
+        "hint": "最大文件大小：20 MB · 您的文件将被安全处理",
+        "button": "转换为 Excel",
+        "converting": "正在转换您的 PDF…",
+        "downloadReady": "完成！您的 Excel 电子表格已就绪。",
+        "download": "下载 XLSX",
+        "errorGeneric": "转换过程中出现错误。请重试。",
+        "errorFileType": "请选择一个 PDF 文件。",
+        "errorTooLarge": "该文件太大。最大大小为 20 MB。"
+      },
+      "howTo": {
+        "heading": "如何免费将文件与 PDF 相互转换",
+        "steps": [
+          {
+            "title": "上传",
+            "text": "选择您要转换的 PDF 文件。将其拖放到上方的框中，或从您的设备浏览。"
+          },
+          {
+            "title": "开始处理",
+            "text": "我们的免费在线 PDF 转换器会在几秒钟内将您的 PDF 文档转换为 Excel，并准确保留您的表格、行和列。"
+          },
+          {
+            "title": "下载",
+            "text": "您的新 Excel 文档将立即可供下载。下载完成后，您上传的任何剩余文件都将从我们的服务器上清除。"
+          }
+        ]
+      },
+      "faq": {
+        "heading": "常见问题",
+        "items": [
+          {
+            "q": "如何将 PDF 转换为 Excel？",
+            "a": "在上方的框中上传您的 PDF，点击“转换为 Excel”，然后下载生成的 XLSX 电子表格。整个过程只需几秒钟。"
+          },
+          {
+            "q": "PDF 转 Excel 转换器免费吗？",
+            "a": "是的。PDFConvertMe 完全免费使用，无需注册、无需订阅、没有任何隐藏费用。"
+          },
+          {
+            "q": "我的表格、行和列会被保留吗？",
+            "a": "是的。我们会检测每一段文本的位置，并将行和列重建为真正的电子表格，数字仍保持为数字，因此您可以立即用它们进行计算。"
+          },
+          {
+            "q": "我的文件安全且私密吗？",
+            "a": "您的文件通过加密 (SSL) 连接发送，并自动处理，无人查看。上传的文件会在几小时内自动从我们的服务器上删除。"
+          },
+          {
+            "q": "我可以转换扫描的 PDF 吗？",
+            "a": "此转换器最适合处理数字的、基于文本的 PDF。扫描的或仅含图片的 PDF 没有文本层，因此可能暂时无法转换 — 我们计划支持 OCR。"
+          },
+          {
+            "q": "它能在 Windows、Mac 和移动设备上使用吗？",
+            "a": "是的。PDFConvertMe 完全在您的浏览器中运行，因此可在任何操作系统或设备上使用 — Windows、Mac、Linux、Android 和 iOS。"
+          }
+        ]
+      }
+    },
+    "pdfToWord": {
+      "slug": "pdf-to-word",
+      "title": "将 PDF 转换为 Word — 免费在线 PDF 转 Word 转换器 (DOCX)",
+      "metaDescription": "免费在线将 PDF 转换为 Word。几秒钟内将 PDF 文件转换为可编辑的 Word 文档 (DOCX) — 无需安装、无需注册。快速、准确、安全。",
+      "h1": "免费将 PDF 转换为 Word",
+      "subtitle": "几秒钟内将 PDF 文件转换为完全可编辑的 Word 文档 (DOCX) — 免费、在线、安全。",
+      "uploader": {
+        "dropText": "将 PDF 拖放到此处，或点击上传",
+        "hint": "最大文件大小：20 MB · 您的文件将被安全处理",
+        "button": "转换为 Word",
+        "converting": "正在转换您的 PDF…",
+        "downloadReady": "完成！您的 Word 文档已就绪。",
+        "download": "下载 DOCX",
+        "errorGeneric": "转换过程中出现错误。请重试。",
+        "errorFileType": "请选择一个 PDF 文件。",
+        "errorTooLarge": "该文件太大。最大大小为 20 MB。"
+      },
+      "howTo": {
+        "heading": "如何免费将 PDF 转换为 Word",
+        "steps": [
+          {
+            "title": "上传",
+            "text": "选择您要转换的 PDF 文件。将其拖放到上方的框中，或从您的设备浏览。"
+          },
+          {
+            "title": "开始处理",
+            "text": "我们的免费在线转换器会提取您 PDF 中的文本，并在几秒钟内将其重建为可编辑的 Word 文档。"
+          },
+          {
+            "title": "下载",
+            "text": "您的新 Word 文档将立即可供下载。下载完成后，您上传的任何剩余文件都将从我们的服务器上清除。"
+          }
+        ]
+      },
+      "faq": {
+        "heading": "常见问题",
+        "items": [
+          {
+            "q": "如何将 PDF 转换为 Word？",
+            "a": "在上方的框中上传您的 PDF，点击“转换为 Word”，然后下载生成的 DOCX 文档。整个过程只需几秒钟。"
+          },
+          {
+            "q": "PDF 转 Word 转换器免费吗？",
+            "a": "是的。PDFConvertMe 完全免费使用，无需注册、无需订阅、没有任何隐藏费用。"
+          },
+          {
+            "q": "我的文本在 Word 中可编辑吗？",
+            "a": "是的。我们会提取您 PDF 中的文本并将其放入可编辑的 Word 文档中，让您可以自由修改、复制和重新排版。"
+          },
+          {
+            "q": "我的文件安全且私密吗？",
+            "a": "您的文件通过加密 (SSL) 连接发送，并自动处理，无人查看。上传的文件会在几小时内自动从我们的服务器上删除。"
+          },
+          {
+            "q": "我可以转换扫描的 PDF 吗？",
+            "a": "此转换器最适合处理数字的、基于文本的 PDF。扫描的或仅含图片的 PDF 没有文本层，因此可能暂时无法转换 — 我们计划支持 OCR。"
+          },
+          {
+            "q": "它能在 Windows、Mac 和移动设备上使用吗？",
+            "a": "是的。PDFConvertMe 完全在您的浏览器中运行，因此可在任何操作系统或设备上使用 — Windows、Mac、Linux、Android 和 iOS。"
+          }
+        ]
+      }
+    },
+    "pdfToPpt": {
+      "slug": "pdf-to-ppt",
+      "title": "将 PDF 转换为 PowerPoint — 免费在线 PDF 转 PPT 转换器 (PPTX)",
+      "metaDescription": "免费在线将 PDF 转换为 PowerPoint。几秒钟内将 PDF 页面转换为可编辑的 PPTX 幻灯片 — 无需安装、无需注册。快速、准确、安全。",
+      "h1": "免费将 PDF 转换为 PowerPoint",
+      "subtitle": "几秒钟内将 PDF 文件转换为可编辑的 PowerPoint 演示文稿 (PPTX) — 免费、在线、安全。",
+      "uploader": {
+        "dropText": "将 PDF 拖放到此处，或点击上传",
+        "hint": "最大文件大小：20 MB · 您的文件将被安全处理",
+        "button": "转换为 PowerPoint",
+        "converting": "正在转换您的 PDF…",
+        "downloadReady": "完成！您的 PowerPoint 演示文稿已就绪。",
+        "download": "下载 PPTX",
+        "errorGeneric": "转换过程中出现错误。请重试。",
+        "errorFileType": "请选择一个 PDF 文件。",
+        "errorTooLarge": "该文件太大。最大大小为 20 MB。"
+      },
+      "howTo": {
+        "heading": "如何免费将 PDF 转换为 PowerPoint",
+        "steps": [
+          {
+            "title": "上传",
+            "text": "选择您要转换的 PDF 文件。将其拖放到上方的框中，或从您的设备浏览。"
+          },
+          {
+            "title": "开始处理",
+            "text": "我们的免费在线转换器会提取您 PDF 中的内容，并在几秒钟内将每一页转换为可编辑的 PowerPoint 幻灯片。"
+          },
+          {
+            "title": "下载",
+            "text": "您的新 PowerPoint 演示文稿将立即可供下载。下载完成后，您上传的任何剩余文件都将从我们的服务器上清除。"
+          }
+        ]
+      },
+      "faq": {
+        "heading": "常见问题",
+        "items": [
+          {
+            "q": "如何将 PDF 转换为 PowerPoint？",
+            "a": "在上方的框中上传您的 PDF，点击“转换为 PowerPoint”，然后下载生成的 PPTX 演示文稿。整个过程只需几秒钟。"
+          },
+          {
+            "q": "PDF 转 PowerPoint 转换器免费吗？",
+            "a": "是的。PDFConvertMe 完全免费使用，无需注册、无需订阅、没有任何隐藏费用。"
+          },
+          {
+            "q": "幻灯片可编辑吗？",
+            "a": "是的。我们会将每个 PDF 页面的文本放到各自的可编辑 PowerPoint 幻灯片上，让您可以自由修改。"
+          },
+          {
+            "q": "我的文件安全且私密吗？",
+            "a": "您的文件通过加密 (SSL) 连接发送，并自动处理，无人查看。上传的文件会在几小时内自动从我们的服务器上删除。"
+          },
+          {
+            "q": "我可以转换扫描的 PDF 吗？",
+            "a": "此转换器最适合处理数字的、基于文本的 PDF。扫描的或仅含图片的 PDF 没有文本层，因此可能暂时无法转换 — 我们计划支持 OCR。"
+          },
+          {
+            "q": "它能在 Windows、Mac 和移动设备上使用吗？",
+            "a": "是的。PDFConvertMe 完全在您的浏览器中运行，因此可在任何操作系统或设备上使用 — Windows、Mac、Linux、Android 和 iOS。"
+          }
+        ]
+      }
+    },
+    "jpgToPdf": {
+      "slug": "jpg-to-pdf",
+      "title": "将 JPG 转换为 PDF — 免费在线 JPG 转 PDF 转换器",
+      "metaDescription": "免费在线将 JPG 转换为 PDF。几秒钟内将您的 JPG 图片转换为 PDF 文档 — 无需安装、无需注册。快速、安全，适用于任何设备。",
+      "h1": "免费将 JPG 转换为 PDF",
+      "subtitle": "几秒钟内将您的 JPG 图片转换为 PDF 文档 — 免费、在线、安全。",
+      "uploader": {
+        "dropText": "将 JPG 拖放到此处，或点击上传",
+        "hint": "最大文件大小：20 MB · 您的文件将被安全处理",
+        "button": "转换为 PDF",
+        "converting": "正在转换您的图片…",
+        "downloadReady": "完成！您的 PDF 已就绪。",
+        "download": "下载 PDF",
+        "errorGeneric": "转换过程中出现错误。请重试。",
+        "errorFileType": "请选择一张 JPG 图片。",
+        "errorTooLarge": "该文件太大。最大大小为 20 MB。"
+      },
+      "howTo": {
+        "heading": "如何免费将 JPG 转换为 PDF",
+        "steps": [
+          {
+            "title": "上传",
+            "text": "选择您要转换的 JPG 图片。将其拖放到上方的框中，或从您的设备浏览。"
+          },
+          {
+            "title": "开始处理",
+            "text": "我们的免费在线转换器会在几秒钟内将您的图片放置到一个干净、尺寸正确的 PDF 页面上。"
+          },
+          {
+            "title": "下载",
+            "text": "您的新 PDF 将立即可供下载。下载完成后，您上传的任何剩余文件都将从我们的服务器上清除。"
+          }
+        ]
+      },
+      "faq": {
+        "heading": "常见问题",
+        "items": [
+          {
+            "q": "如何将 JPG 转换为 PDF？",
+            "a": "在上方的框中上传您的 JPG，点击“转换为 PDF”，然后下载生成的 PDF。整个过程只需几秒钟。"
+          },
+          {
+            "q": "JPG 转 PDF 转换器免费吗？",
+            "a": "是的。PDFConvertMe 完全免费使用，无需注册、无需订阅、没有任何隐藏费用。"
+          },
+          {
+            "q": "我的图片质量会保持吗？",
+            "a": "是的。您的图片会以最高质量嵌入 PDF，并缩放以适应页面且不失真。"
+          },
+          {
+            "q": "我的文件安全且私密吗？",
+            "a": "您的文件通过加密 (SSL) 连接发送，并自动处理，无人查看。上传的文件会在几小时内自动从我们的服务器上删除。"
+          },
+          {
+            "q": "它能在 Windows、Mac 和移动设备上使用吗？",
+            "a": "是的。PDFConvertMe 完全在您的浏览器中运行，因此可在任何操作系统或设备上使用 — Windows、Mac、Linux、Android 和 iOS。"
+          }
+        ]
+      }
+    },
+    "pngToPdf": {
+      "slug": "png-to-pdf",
+      "title": "将 PNG 转换为 PDF — 免费在线 PNG 转 PDF 转换器",
+      "metaDescription": "免费在线将 PNG 转换为 PDF。几秒钟内将您的 PNG 图片转换为 PDF 文档 — 无需安装、无需注册。快速、安全，适用于任何设备。",
+      "h1": "免费将 PNG 转换为 PDF",
+      "subtitle": "几秒钟内将您的 PNG 图片转换为 PDF 文档 — 免费、在线、安全。",
+      "uploader": {
+        "dropText": "将 PNG 拖放到此处，或点击上传",
+        "hint": "最大文件大小：20 MB · 您的文件将被安全处理",
+        "button": "转换为 PDF",
+        "converting": "正在转换您的图片…",
+        "downloadReady": "完成！您的 PDF 已就绪。",
+        "download": "下载 PDF",
+        "errorGeneric": "转换过程中出现错误。请重试。",
+        "errorFileType": "请选择一张 PNG 图片。",
+        "errorTooLarge": "该文件太大。最大大小为 20 MB。"
+      },
+      "howTo": {
+        "heading": "如何免费将 PNG 转换为 PDF",
+        "steps": [
+          {
+            "title": "上传",
+            "text": "选择您要转换的 PNG 图片。将其拖放到上方的框中，或从您的设备浏览。"
+          },
+          {
+            "title": "开始处理",
+            "text": "我们的免费在线转换器会在几秒钟内将您的图片放置到一个干净、尺寸正确的 PDF 页面上。"
+          },
+          {
+            "title": "下载",
+            "text": "您的新 PDF 将立即可供下载。下载完成后，您上传的任何剩余文件都将从我们的服务器上清除。"
+          }
+        ]
+      },
+      "faq": {
+        "heading": "常见问题",
+        "items": [
+          {
+            "q": "如何将 PNG 转换为 PDF？",
+            "a": "在上方的框中上传您的 PNG，点击“转换为 PDF”，然后下载生成的 PDF。整个过程只需几秒钟。"
+          },
+          {
+            "q": "PNG 转 PDF 转换器免费吗？",
+            "a": "是的。PDFConvertMe 完全免费使用，无需注册、无需订阅、没有任何隐藏费用。"
+          },
+          {
+            "q": "透明度会被处理吗？",
+            "a": "您的 PNG 会嵌入 PDF 并缩放以适应页面；透明区域会显示在白色的页面背景上。"
+          },
+          {
+            "q": "我的文件安全且私密吗？",
+            "a": "您的文件通过加密 (SSL) 连接发送，并自动处理，无人查看。上传的文件会在几小时内自动从我们的服务器上删除。"
+          },
+          {
+            "q": "它能在 Windows、Mac 和移动设备上使用吗？",
+            "a": "是的。PDFConvertMe 完全在您的浏览器中运行，因此可在任何操作系统或设备上使用 — Windows、Mac、Linux、Android 和 iOS。"
+          }
+        ]
+      }
+    },
+    "mergePdf": {
+      "slug": "merge-pdf",
+      "title": "合并 PDF — 免费在线 PDF 合并工具",
+      "metaDescription": "免费在线合并 PDF 文件。几秒钟内将多个 PDF 合并为一个文档 — 无需安装、无需注册。快速、安全。",
+      "h1": "免费合并 PDF",
+      "subtitle": "几秒钟内将多个 PDF 文件合并为一个文档 — 免费、在线、安全。",
+      "uploader": {
+        "dropText": "将多个 PDF 拖放到此处，或点击上传",
+        "hint": "选择 2 个或更多 PDF · 总共最多 40 MB · 安全处理",
+        "button": "合并 PDF",
+        "converting": "正在合并您的 PDF…",
+        "downloadReady": "完成！您合并后的 PDF 已就绪。",
+        "download": "下载 PDF",
+        "errorGeneric": "合并过程中出现错误。请重试。",
+        "errorFileType": "请选择 PDF 文件。",
+        "errorTooLarge": "这些文件太大。总共最多 40 MB。",
+        "errorMin": "请至少选择两个 PDF 文件。"
+      },
+      "howTo": {
+        "heading": "如何免费合并 PDF 文件",
+        "steps": [
+          {
+            "title": "上传",
+            "text": "选择您要合并的两个或更多 PDF 文件。将它们拖放到上方的框中，或从您的设备浏览。"
+          },
+          {
+            "title": "开始处理",
+            "text": "我们的免费在线工具会按您选择的顺序，在几秒钟内将您的 PDF 合并为一个文档。"
+          },
+          {
+            "title": "下载",
+            "text": "您合并后的 PDF 将立即可供下载。下载完成后，您上传的任何剩余文件都将从我们的服务器上清除。"
+          }
+        ]
+      },
+      "faq": {
+        "heading": "常见问题",
+        "items": [
+          {
+            "q": "如何合并 PDF 文件？",
+            "a": "在上方的框中上传两个或更多 PDF，点击“合并 PDF”，然后下载合并后的文档。整个过程只需几秒钟。"
+          },
+          {
+            "q": "PDF 合并工具免费吗？",
+            "a": "是的。PDFConvertMe 完全免费使用，无需注册、无需订阅、没有任何隐藏费用。"
+          },
+          {
+            "q": "PDF 按什么顺序合并？",
+            "a": "它们会按您选择的顺序合并，因此请按您希望它们出现的顺序来选择文件。"
+          },
+          {
+            "q": "我的文件安全且私密吗？",
+            "a": "您的文件通过加密 (SSL) 连接发送，并自动处理，无人查看。上传的文件会在几小时内自动从我们的服务器上删除。"
+          },
+          {
+            "q": "它能在 Windows、Mac 和移动设备上使用吗？",
+            "a": "是的。PDFConvertMe 完全在您的浏览器中运行，因此可在任何操作系统或设备上使用 — Windows、Mac、Linux、Android 和 iOS。"
+          }
+        ]
+      }
+    },
+    "splitPdf": {
+      "slug": "split-pdf",
+      "title": "拆分 PDF — 免费在线 PDF 拆分工具",
+      "metaDescription": "免费在线拆分 PDF 文件。几秒钟内将 PDF 拆分为单独的单页文件 — 无需安装、无需注册。快速、安全。",
+      "h1": "免费拆分 PDF",
+      "subtitle": "几秒钟内将 PDF 拆分为单独的单页文件 — 免费、在线、安全。",
+      "uploader": {
+        "dropText": "将 PDF 拖放到此处，或点击上传",
+        "hint": "最大文件大小：20 MB · 您的文件将被安全处理",
+        "button": "拆分 PDF",
+        "converting": "正在拆分您的 PDF…",
+        "downloadReady": "完成！您拆分后的页面 (ZIP) 已就绪。",
+        "download": "下载 ZIP",
+        "errorGeneric": "拆分过程中出现错误。请重试。",
+        "errorFileType": "请选择一个 PDF 文件。",
+        "errorTooLarge": "该文件太大。最大大小为 20 MB。"
+      },
+      "howTo": {
+        "heading": "如何免费拆分 PDF",
+        "steps": [
+          {
+            "title": "上传",
+            "text": "选择您要拆分的 PDF 文件。将其拖放到上方的框中，或从您的设备浏览。"
+          },
+          {
+            "title": "开始处理",
+            "text": "我们的免费在线工具会将您 PDF 的每一页分离为单独的文件，并在几秒钟内将它们打包成一个 ZIP。"
+          },
+          {
+            "title": "下载",
+            "text": "您包含单页 PDF 的 ZIP 将立即可供下载。下载完成后，您上传的任何剩余文件都将从我们的服务器上清除。"
+          }
+        ]
+      },
+      "faq": {
+        "heading": "常见问题",
+        "items": [
+          {
+            "q": "如何拆分 PDF？",
+            "a": "在上方的框中上传您的 PDF，点击“拆分 PDF”，然后下载生成的 ZIP — 它包含每页一个 PDF。整个过程只需几秒钟。"
+          },
+          {
+            "q": "PDF 拆分工具免费吗？",
+            "a": "是的。PDFConvertMe 完全免费使用，无需注册、无需订阅、没有任何隐藏费用。"
+          },
+          {
+            "q": "我会得到什么？",
+            "a": "一个 ZIP 文件，其中包含您 PDF 的每一页作为单独的单页 PDF（page-1.pdf、page-2.pdf 等）。"
+          },
+          {
+            "q": "我的文件安全且私密吗？",
+            "a": "您的文件通过加密 (SSL) 连接发送，并自动处理，无人查看。上传的文件会在几小时内自动从我们的服务器上删除。"
+          },
+          {
+            "q": "它能在 Windows、Mac 和移动设备上使用吗？",
+            "a": "是的。PDFConvertMe 完全在您的浏览器中运行，因此可在任何操作系统或设备上使用 — Windows、Mac、Linux、Android 和 iOS。"
+          }
+        ]
+      }
+    },
+    "deletePdfPages": {
+      "slug": "delete-pdf-pages",
+      "title": "删除 PDF 页面 — 免费在线 PDF 页面删除工具",
+      "metaDescription": "免费在线从 PDF 中删除页面。几秒钟内从您的 PDF 中删除特定页面 — 无需安装、无需注册。快速、安全。",
+      "h1": "免费删除 PDF 页面",
+      "subtitle": "几秒钟内从 PDF 文档中删除特定页面 — 免费、在线、安全。",
+      "paramPlaceholder": "要删除的页面，例如 2, 5-7",
+      "uploader": {
+        "dropText": "将 PDF 拖放到此处，或点击上传",
+        "hint": "最大文件大小：20 MB · 您的文件将被安全处理",
+        "button": "删除页面",
+        "converting": "正在删除页面…",
+        "downloadReady": "完成！您编辑后的 PDF 已就绪。",
+        "download": "下载 PDF",
+        "errorGeneric": "出现错误。请重试。",
+        "errorFileType": "请选择一个 PDF 文件。",
+        "errorTooLarge": "该文件太大。最大大小为 20 MB。"
+      },
+      "howTo": {
+        "heading": "如何免费从 PDF 中删除页面",
+        "steps": [
+          {
+            "title": "上传",
+            "text": "选择您要编辑的 PDF 文件。将其拖放到上方的框中，或从您的设备浏览。"
+          },
+          {
+            "title": "选择页面",
+            "text": "输入您要删除的页面 — 单页和范围都可以，例如 2, 5-7。"
+          },
+          {
+            "title": "下载",
+            "text": "删除这些页面后的新 PDF 将立即可供下载。下载完成后，您上传的任何剩余文件都将从我们的服务器上清除。"
+          }
+        ]
+      },
+      "faq": {
+        "heading": "常见问题",
+        "items": [
+          {
+            "q": "如何从 PDF 中删除页面？",
+            "a": "上传您的 PDF，输入要删除的页面（例如 2, 5-7），点击“删除页面”，然后下载编辑后的 PDF。整个过程只需几秒钟。"
+          },
+          {
+            "q": "如何指定页面？",
+            "a": "使用从 1 开始的页码，用逗号分隔。您可以混合单页和范围，例如：1, 4, 8-10。"
+          },
+          {
+            "q": "PDF 页面删除工具免费吗？",
+            "a": "是的。PDFConvertMe 完全免费使用，无需注册、无需订阅、没有任何隐藏费用。"
+          },
+          {
+            "q": "我的文件安全且私密吗？",
+            "a": "您的文件通过加密 (SSL) 连接发送，并自动处理，无人查看。上传的文件会在几小时内自动从我们的服务器上删除。"
+          },
+          {
+            "q": "它能在 Windows、Mac 和移动设备上使用吗？",
+            "a": "是的。PDFConvertMe 完全在您的浏览器中运行，因此可在任何操作系统或设备上使用 — Windows、Mac、Linux、Android 和 iOS。"
+          }
+        ]
+      }
+    },
+    "compressPdf": {
+      "slug": "compress-pdf",
+      "title": "压缩 PDF — 免费在线 PDF 压缩工具",
+      "metaDescription": "免费在线压缩 PDF 文件。几秒钟内减小您的 PDF 文件大小 — 无需安装、无需注册。快速、安全。",
+      "h1": "免费压缩 PDF",
+      "subtitle": "几秒钟内减小您的 PDF 文件大小 — 免费、在线、安全。",
+      "uploader": {
+        "dropText": "将 PDF 拖放到此处，或点击上传",
+        "hint": "最大文件大小：20 MB · 您的文件将被安全处理",
+        "button": "压缩 PDF",
+        "converting": "正在压缩您的 PDF…",
+        "downloadReady": "完成！您压缩后的 PDF 已就绪。",
+        "download": "下载 PDF",
+        "errorGeneric": "压缩过程中出现错误。请重试。",
+        "errorFileType": "请选择一个 PDF 文件。",
+        "errorTooLarge": "该文件太大。最大大小为 20 MB。"
+      },
+      "howTo": {
+        "heading": "如何免费压缩 PDF",
+        "steps": [
+          {
+            "title": "上传",
+            "text": "选择您要压缩的 PDF 文件。将其拖放到上方的框中，或从您的设备浏览。"
+          },
+          {
+            "title": "开始处理",
+            "text": "我们的免费在线工具会优化您 PDF 的内部结构，在几秒钟内减小其文件大小。"
+          },
+          {
+            "title": "下载",
+            "text": "您压缩后的较小 PDF 将立即可供下载。下载完成后，您上传的任何剩余文件都将从我们的服务器上清除。"
+          }
+        ]
+      },
+      "faq": {
+        "heading": "常见问题",
+        "items": [
+          {
+            "q": "如何压缩 PDF？",
+            "a": "在上方的框中上传您的 PDF，点击“压缩 PDF”，然后下载较小的文件。整个过程只需几秒钟。"
+          },
+          {
+            "q": "我的 PDF 会缩小多少？",
+            "a": "这取决于文件。我们会优化 PDF 的内部结构以减小其大小，因此尚未优化的 PDF 可能会明显缩小，而已高度优化或图片较多的 PDF 缩小幅度可能较小。我们绝不会返回比原始文件更大的文件。"
+          },
+          {
+            "q": "PDF 压缩工具免费吗？",
+            "a": "是的。PDFConvertMe 完全免费使用，无需注册、无需订阅、没有任何隐藏费用。"
+          },
+          {
+            "q": "我的文件安全且私密吗？",
+            "a": "您的文件通过加密 (SSL) 连接发送，并自动处理，无人查看。上传的文件会在几小时内自动从我们的服务器上删除。"
+          },
+          {
+            "q": "它能在 Windows、Mac 和移动设备上使用吗？",
+            "a": "是的。PDFConvertMe 完全在您的浏览器中运行，因此可在任何操作系统或设备上使用 — Windows、Mac、Linux、Android 和 iOS。"
+          }
+        ]
+      }
+    },
+    "mdToPdf": {
+      "slug": "md-to-pdf",
+      "title": "Markdown 转 PDF — 免费在线 MD 转 PDF 转换器",
+      "metaDescription": "免费在线将 Markdown 转换为 PDF。几秒钟内将 .md 文件转换为干净、格式化的 PDF — 无需安装、无需注册。快速、安全。",
+      "h1": "免费将 Markdown 转换为 PDF",
+      "subtitle": "几秒钟内将您的 Markdown (.md) 文件转换为干净、格式化的 PDF — 免费、在线、安全。",
+      "uploader": {
+        "dropText": "将 Markdown 文件拖放到此处，或点击上传",
+        "hint": "最大文件大小：20 MB · 您的文件将被安全处理",
+        "button": "转换为 PDF",
+        "converting": "正在转换您的 Markdown…",
+        "downloadReady": "完成！您的 PDF 已就绪。",
+        "download": "下载 PDF",
+        "errorGeneric": "转换过程中出现错误。请重试。",
+        "errorFileType": "请选择一个 Markdown (.md) 文件。",
+        "errorTooLarge": "该文件太大。最大大小为 20 MB。"
+      },
+      "howTo": {
+        "heading": "如何免费将 Markdown 转换为 PDF",
+        "steps": [
+          {
+            "title": "上传",
+            "text": "选择您要转换的 Markdown (.md) 文件。将其拖放到上方的框中，或从您的设备浏览。"
+          },
+          {
+            "title": "开始处理",
+            "text": "我们的免费在线转换器会在几秒钟内将您的 Markdown — 标题、列表、粗体、代码块等 — 渲染为格式化的 PDF。"
+          },
+          {
+            "title": "下载",
+            "text": "您的新 PDF 将立即可供下载。下载完成后，您上传的任何剩余文件都将从我们的服务器上清除。"
+          }
+        ]
+      },
+      "faq": {
+        "heading": "常见问题",
+        "items": [
+          {
+            "q": "如何将 Markdown 转换为 PDF？",
+            "a": "在上方的框中上传您的 .md 文件，点击“转换为 PDF”，然后下载生成的 PDF。整个过程只需几秒钟。"
+          },
+          {
+            "q": "支持哪些 Markdown 功能？",
+            "a": "标题、粗体和斜体文本、行内代码和代码块、有序和无序列表、引用块、水平线以及链接均可渲染。嵌入的图片和表格会被简化，以保持版面整洁。"
+          },
+          {
+            "q": "Markdown 转 PDF 转换器免费吗？",
+            "a": "是的。PDFConvertMe 完全免费使用，无需注册、无需订阅、没有任何隐藏费用。"
+          },
+          {
+            "q": "我的文件安全且私密吗？",
+            "a": "您的文件通过加密 (SSL) 连接发送，并自动处理，无人查看。上传的文件会在几小时内自动从我们的服务器上删除。"
+          },
+          {
+            "q": "它能在 Windows、Mac 和移动设备上使用吗？",
+            "a": "是的。PDFConvertMe 完全在您的浏览器中运行，因此可在任何操作系统或设备上使用 — Windows、Mac、Linux、Android 和 iOS。"
+          }
+        ]
+      }
+    },
+    "textToPdf": {
+      "slug": "text-to-pdf",
+      "title": "TXT 转 PDF — 免费在线文本转 PDF 转换器",
+      "metaDescription": "免费在线将 TXT 转换为 PDF。几秒钟内将纯文本 (.txt) 文件转换为干净、分页的 PDF — 无需安装、无需注册。快速、安全。",
+      "h1": "免费将 TXT 转换为 PDF",
+      "subtitle": "几秒钟内将纯文本 (.txt) 文件转换为干净、分页的 PDF — 免费、在线、安全。",
+      "uploader": {
+        "dropText": "将文本文件拖放到此处，或点击上传",
+        "hint": "最大文件大小：20 MB · 您的文件将被安全处理",
+        "button": "转换为 PDF",
+        "converting": "正在转换您的文本…",
+        "downloadReady": "完成！您的 PDF 已就绪。",
+        "download": "下载 PDF",
+        "errorGeneric": "转换过程中出现错误。请重试。",
+        "errorFileType": "请选择一个文本 (.txt) 文件。",
+        "errorTooLarge": "该文件太大。最大大小为 20 MB。"
+      },
+      "howTo": {
+        "heading": "如何免费将 TXT 转换为 PDF",
+        "steps": [
+          {
+            "title": "上传",
+            "text": "选择您要转换的文本 (.txt) 文件。将其拖放到上方的框中，或从您的设备浏览。"
+          },
+          {
+            "title": "开始处理",
+            "text": "我们的免费在线转换器会将您的文本自动换行并分页到干净的 A4 页面上，并在几秒钟内转换为 PDF。"
+          },
+          {
+            "title": "下载",
+            "text": "您的新 PDF 将立即可供下载。下载完成后，您上传的任何剩余文件都将从我们的服务器上清除。"
+          }
+        ]
+      },
+      "faq": {
+        "heading": "常见问题",
+        "items": [
+          {
+            "q": "如何将 TXT 文件转换为 PDF？",
+            "a": "在上方的框中上传您的 .txt 文件，点击“转换为 PDF”，然后下载生成的 PDF。整个过程只需几秒钟。"
+          },
+          {
+            "q": "我的文本格式会被保留吗？",
+            "a": "换行和段落会被保留，过长的行会自动换行以适应页面。纯文本没有字体或样式，因此 PDF 会使用单一、干净、易读的字体。"
+          },
+          {
+            "q": "TXT 转 PDF 转换器免费吗？",
+            "a": "是的。PDFConvertMe 完全免费使用，无需注册、无需订阅、没有任何隐藏费用。"
+          },
+          {
+            "q": "我的文件安全且私密吗？",
+            "a": "您的文件通过加密 (SSL) 连接发送，并自动处理，无人查看。上传的文件会在几小时内自动从我们的服务器上删除。"
+          },
+          {
+            "q": "它能在 Windows、Mac 和移动设备上使用吗？",
+            "a": "是的。PDFConvertMe 完全在您的浏览器中运行，因此可在任何操作系统或设备上使用 — Windows、Mac、Linux、Android 和 iOS。"
+          }
+        ]
+      }
+    },
+    "pdfToText": {
+      "slug": "pdf-to-text",
+      "title": "PDF 转 TXT — 免费在线 PDF 转文本转换器",
+      "metaDescription": "免费在线将 PDF 转换为文本。几秒钟内将 PDF 中的文本提取为纯 .txt 文件 — 无需安装、无需注册。快速、安全。",
+      "h1": "免费将 PDF 转换为文本",
+      "subtitle": "几秒钟内将 PDF 中的文本提取为纯 .txt 文件 — 免费、在线、安全。",
+      "uploader": {
+        "dropText": "将 PDF 拖放到此处，或点击上传",
+        "hint": "最大文件大小：20 MB · 您的文件将被安全处理",
+        "button": "转换为文本",
+        "converting": "正在提取您的文本…",
+        "downloadReady": "完成！您的文本文件已就绪。",
+        "download": "下载 TXT",
+        "errorGeneric": "转换过程中出现错误。请重试。",
+        "errorFileType": "请选择一个 PDF 文件。",
+        "errorTooLarge": "该文件太大。最大大小为 20 MB。"
+      },
+      "howTo": {
+        "heading": "如何免费将 PDF 转换为文本",
+        "steps": [
+          {
+            "title": "上传",
+            "text": "选择您要转换的 PDF 文件。将其拖放到上方的框中，或从您的设备浏览。"
+          },
+          {
+            "title": "开始处理",
+            "text": "我们的免费在线转换器会读取您 PDF 的文本层，并在几秒钟内将其提取为干净的纯 .txt 文件。"
+          },
+          {
+            "title": "下载",
+            "text": "您的新文本文件将立即可供下载。下载完成后，您上传的任何剩余文件都将从我们的服务器上清除。"
+          }
+        ]
+      },
+      "faq": {
+        "heading": "常见问题",
+        "items": [
+          {
+            "q": "如何将 PDF 转换为文本？",
+            "a": "在上方的框中上传您的 PDF，点击“转换为文本”，然后下载生成的 .txt 文件。整个过程只需几秒钟。"
+          },
+          {
+            "q": "版面会被保留吗？",
+            "a": "我们会按阅读顺序提取可读文本。纯文本无法容纳分栏、表格或样式，因此复杂的版面会被展平为一行行文本。"
+          },
+          {
+            "q": "我可以转换扫描的 PDF 吗？",
+            "a": "此转换器最适合处理数字的、基于文本的 PDF。扫描的或仅含图片的 PDF 没有文本层，因此可能暂时无法转换 — 我们计划支持 OCR。"
+          },
+          {
+            "q": "我的文件安全且私密吗？",
+            "a": "您的文件通过加密 (SSL) 连接发送，并自动处理，无人查看。上传的文件会在几小时内自动从我们的服务器上删除。"
+          },
+          {
+            "q": "它能在 Windows、Mac 和移动设备上使用吗？",
+            "a": "是的。PDFConvertMe 完全在您的浏览器中运行，因此可在任何操作系统或设备上使用 — Windows、Mac、Linux、Android 和 iOS。"
+          }
+        ]
+      }
+    },
+    "pdfToAutocad": {
+      "slug": "pdf-to-autocad",
+      "title": "PDF 转 AutoCAD — 免费在线 PDF 转 DXF 转换器",
+      "metaDescription": "免费在线将 PDF 转换为 AutoCAD。几秒钟内将矢量 PDF 转换为可在 AutoCAD 中打开的可编辑 DXF 图纸 — 无需安装、无需注册。快速、安全。",
+      "h1": "免费将 PDF 转换为 AutoCAD",
+      "subtitle": "几秒钟内将矢量 PDF 转换为可编辑的 AutoCAD DXF 图纸 — 免费、在线、安全。",
+      "uploader": {
+        "dropText": "将 PDF 拖放到此处，或点击上传",
+        "hint": "最大文件大小：20 MB · 您的文件将被安全处理",
+        "button": "转换为 DXF",
+        "converting": "正在转换您的 PDF…",
+        "downloadReady": "完成！您的 DXF 图纸已就绪。",
+        "download": "下载 DXF",
+        "errorGeneric": "转换过程中出现错误。请重试。",
+        "errorFileType": "请选择一个 PDF 文件。",
+        "errorTooLarge": "该文件太大。最大大小为 20 MB。"
+      },
+      "howTo": {
+        "heading": "如何免费将 PDF 转换为 AutoCAD",
+        "steps": [
+          {
+            "title": "上传",
+            "text": "选择您要转换的 PDF 文件。将其拖放到上方的框中，或从您的设备浏览。"
+          },
+          {
+            "title": "开始处理",
+            "text": "我们的免费在线转换器会提取您 PDF 中的矢量线条、形状和文本，并在几秒钟内将它们重建为 CAD 实体。"
+          },
+          {
+            "title": "下载",
+            "text": "您的新 DXF 图纸将立即可供下载 — 在 AutoCAD 或任何 CAD 应用中打开它。下载完成后，您上传的任何剩余文件都将从我们的服务器上清除。"
+          }
+        ]
+      },
+      "faq": {
+        "heading": "常见问题",
+        "items": [
+          {
+            "q": "如何将 PDF 转换为 AutoCAD？",
+            "a": "在上方的框中上传您的 PDF，点击“转换为 DXF”，然后下载生成的 DXF 文件。直接在 AutoCAD 或任何 CAD 应用中打开它。整个过程只需几秒钟。"
+          },
+          {
+            "q": "我得到的是 DWG 还是 DXF 文件？",
+            "a": "您得到的是 DXF 文件。DWG 是 Autodesk 的专有二进制格式，而 DXF 是开放的 CAD 交换格式，AutoCAD 以及几乎所有其他 CAD 程序都能原生打开。如有需要，您可以在 AutoCAD 中将其另存为 DWG。"
+          },
+          {
+            "q": "哪些内容会被转换？",
+            "a": "矢量几何图形 — 线条、多段线、矩形和曲线 — 连同文本会被转换为可编辑的 CAD 实体，并放置在其原始坐标处。颜色、图层、线宽和填充图案会被简化。"
+          },
+          {
+            "q": "我可以转换扫描的 PDF 吗？",
+            "a": "不能。扫描的或仅含图片的 PDF 是没有矢量层的光栅图像，因此没有可提取的线条。此工具适用于从 CAD 或设计软件导出的矢量 PDF。"
+          },
+          {
+            "q": "我的文件安全且私密吗？",
+            "a": "您的文件通过加密 (SSL) 连接发送，并自动处理，无人查看。上传的文件会在几小时内自动从我们的服务器上删除。"
+          },
+          {
+            "q": "它能在 Windows、Mac 和移动设备上使用吗？",
+            "a": "是的。PDFConvertMe 完全在您的浏览器中运行，因此可在任何操作系统或设备上使用 — Windows、Mac、Linux、Android 和 iOS。"
+          }
+        ]
+      }
+    },
+    "rotatePdf": {
+      "slug": "rotate-pdf",
+      "title": "旋转 PDF — 免费在线 PDF 旋转工具",
+      "metaDescription": "免费在线旋转 PDF 页面。几秒钟内将 PDF 的页面旋转 90、180 或 270 度 — 无需安装、无需注册。快速、安全。",
+      "h1": "免费旋转 PDF",
+      "subtitle": "几秒钟内将 PDF 的页面旋转 90、180 或 270 度 — 免费、在线、安全。",
+      "paramPlaceholder": "旋转角度：90、180 或 270",
+      "uploader": {
+        "dropText": "将 PDF 拖放到此处，或点击上传",
+        "hint": "最大文件大小：20 MB · 您的文件将被安全处理",
+        "button": "旋转 PDF",
+        "converting": "正在旋转您的 PDF…",
+        "downloadReady": "完成！您旋转后的 PDF 已就绪。",
+        "download": "下载 PDF",
+        "errorGeneric": "出现错误。请重试。",
+        "errorFileType": "请选择一个 PDF 文件。",
+        "errorTooLarge": "该文件太大。最大大小为 20 MB。"
+      },
+      "howTo": {
+        "heading": "如何免费旋转 PDF",
+        "steps": [
+          {
+            "title": "上传",
+            "text": "选择您要编辑的 PDF 文件。将其拖放到上方的框中，或从您的设备浏览。"
+          },
+          {
+            "title": "开始处理",
+            "text": "输入旋转角度 — 顺时针 90、180 或 270 度 — 我们的免费在线工具会在几秒钟内为您旋转每一页。"
+          },
+          {
+            "title": "下载",
+            "text": "您的新 PDF 将立即可供下载。下载完成后，您上传的任何剩余文件都将从我们的服务器上清除。"
+          }
+        ]
+      },
+      "faq": {
+        "heading": "常见问题",
+        "items": [
+          {
+            "q": "如何旋转 PDF？",
+            "a": "上传您的 PDF，输入角度（90、180 或 270），点击“旋转 PDF”，然后下载旋转后的文件。整个过程只需几秒钟。"
+          },
+          {
+            "q": "我可以使用哪些角度？",
+            "a": "您可以顺时针旋转 90、180 或 270 度。该角度会应用于文档的每一页。"
+          },
+          {
+            "q": "PDF 旋转工具免费吗？",
+            "a": "是的。PDFConvertMe 完全免费使用，无需注册、无需订阅、没有任何隐藏费用。"
+          },
+          {
+            "q": "我的文件安全且私密吗？",
+            "a": "您的文件通过加密 (SSL) 连接发送，并自动处理，无人查看。上传的文件会在几小时内自动从我们的服务器上删除。"
+          },
+          {
+            "q": "它能在 Windows、Mac 和移动设备上使用吗？",
+            "a": "是的。PDFConvertMe 完全在您的浏览器中运行，因此可在任何操作系统或设备上使用 — Windows、Mac、Linux、Android 和 iOS。"
+          }
+        ]
+      }
+    },
+    "flattenPdf": {
+      "slug": "flatten-pdf",
+      "title": "展平 PDF — 免费在线 PDF 展平工具",
+      "metaDescription": "免费在线展平 PDF 文件。几秒钟内将表单字段和注释合并到页面中 — 无需安装、无需注册。快速、安全。",
+      "h1": "免费展平 PDF",
+      "subtitle": "将表单字段和注释合并到页面中，使您的 PDF 无法被编辑 — 几秒钟内完成，免费、在线、安全。",
+      "uploader": {
+        "dropText": "将 PDF 拖放到此处，或点击上传",
+        "hint": "最大文件大小：20 MB · 您的文件将被安全处理",
+        "button": "展平 PDF",
+        "converting": "正在展平您的 PDF…",
+        "downloadReady": "完成！您展平后的 PDF 已就绪。",
+        "download": "下载 PDF",
+        "errorGeneric": "出现错误。请重试。",
+        "errorFileType": "请选择一个 PDF 文件。",
+        "errorTooLarge": "该文件太大。最大大小为 20 MB。"
+      },
+      "howTo": {
+        "heading": "如何免费展平 PDF",
+        "steps": [
+          {
+            "title": "上传",
+            "text": "选择您要编辑的 PDF 文件。将其拖放到上方的框中，或从您的设备浏览。"
+          },
+          {
+            "title": "开始处理",
+            "text": "我们的免费在线工具会将表单字段合并到页面内容中，使 PDF 在任何地方看起来都一样，并且无法再被编辑或填写。"
+          },
+          {
+            "title": "下载",
+            "text": "您的新 PDF 将立即可供下载。下载完成后，您上传的任何剩余文件都将从我们的服务器上清除。"
+          }
+        ]
+      },
+      "faq": {
+        "heading": "常见问题",
+        "items": [
+          {
+            "q": "展平 PDF 有什么作用？",
+            "a": "展平会将交互式表单字段合并到页面本身，因此内容在任何地方看起来都完全相同，并且无法再被编辑或填写。"
+          },
+          {
+            "q": "我已填写的表单数据会被保留吗？",
+            "a": "是的。表单字段中当前显示的值会被固定到页面中，因此它们仍然可见 — 只是无法再更改。"
+          },
+          {
+            "q": "PDF 展平工具免费吗？",
+            "a": "是的。PDFConvertMe 完全免费使用，无需注册、无需订阅、没有任何隐藏费用。"
+          },
+          {
+            "q": "我的文件安全且私密吗？",
+            "a": "您的文件通过加密 (SSL) 连接发送，并自动处理，无人查看。上传的文件会在几小时内自动从我们的服务器上删除。"
+          },
+          {
+            "q": "它能在 Windows、Mac 和移动设备上使用吗？",
+            "a": "是的。PDFConvertMe 完全在您的浏览器中运行，因此可在任何操作系统或设备上使用 — Windows、Mac、Linux、Android 和 iOS。"
+          }
+        ]
+      }
+    }
+  }
+}
