@@ -421,6 +421,8 @@ for (const locale of config.locales) {
       footerLegalHeading: t.footer.legalHeading,
       footerPrivacy: t.footer.privacy,
       footerTerms: t.footer.terms,
+    footerSitemap: t.footer.sitemap,
+      footerSitemap: t.footer.sitemap,
       title: pdata.title,
       metaDescription: pdata.metaDescription,
       h1: pdata.h1
