@@ -655,6 +655,23 @@ fs.writeFileSync(
   `google.com, ${config.adsensePublisherId}, DIRECT, f08c47fec0942fa0\n`
 );
 
+// Language display names + prose lists, shared by llms.txt and llms-full.txt
+// so the advertised language set always matches config.locales.
+const langEnglishNames = {
+  en: "English", ru: "Russian", tr: "Turkish", kk: "Kazakh", uz: "Uzbek",
+  es: "Spanish", pt: "Portuguese", fr: "French", de: "German", pl: "Polish",
+  id: "Indonesian", vi: "Vietnamese", it: "Italian", nl: "Dutch", ro: "Romanian", sv: "Swedish",
+  "zh-hans": "Chinese (Simplified)", "zh-hant": "Chinese (Traditional)",
+};
+const oxford = (arr) => (arr.length <= 1 ? arr[0] || "" : `${arr.slice(0, -1).join(", ")}, and ${arr[arr.length - 1]}`);
+const langNamesProse = oxford(config.locales.map((c) => langEnglishNames[c] || c));
+const langNamesWithPrefix = oxford(config.locales.map((c) =>
+  `${langEnglishNames[c] || c} (\`${c === config.defaultLocale ? "/" : "/" + c + "/"}\`)`));
+// Non-default locales only, for "also available in …" (plain /xx/ prefixes).
+const altLangsWithPrefix = oxford(config.locales
+  .filter((c) => c !== config.defaultLocale)
+  .map((c) => `${langEnglishNames[c] || c} (/${c}/)`));
+
 // llms.txt — structured site summary for LLMs (https://llmstxt.org/).
 // Generated from the English locale so it stays in sync with the tool list.
 {
@@ -673,17 +690,6 @@ fs.writeFileSync(
   const editLinks = toolPages
     .filter((p) => p.category === "edit")
     .map((p) => linkFor(p.id));
-
-  const langEnglishNames = {
-    en: "English", ru: "Russian", tr: "Turkish", kk: "Kazakh", uz: "Uzbek",
-    es: "Spanish", pt: "Portuguese", fr: "French", de: "German", pl: "Polish",
-    id: "Indonesian", vi: "Vietnamese", it: "Italian", nl: "Dutch", ro: "Romanian", sv: "Swedish",
-    "zh-hans": "Chinese (Simplified)", "zh-hant": "Chinese (Traditional)",
-  };
-  const oxford = (arr) => arr.length <= 1 ? (arr[0] || "") : `${arr.slice(0, -1).join(", ")}, and ${arr[arr.length - 1]}`;
-  const langNamesProse = oxford(config.locales.map((c) => langEnglishNames[c] || c));
-  const langNamesWithPrefix = oxford(config.locales.map((c) =>
-    `${langEnglishNames[c] || c} (\`${c === config.defaultLocale ? "/" : "/" + c + "/"}\`)`));
 
   const llms = `# ${config.org.name}
 
@@ -717,9 +723,9 @@ Every tool page is available in ${langNamesWithPrefix}. Add the tool slug after 
   const parts = [
     `# ${config.org.name}`,
     "",
-    `> Free online PDF tools to convert, edit, merge, split, compress, and extract PDFs. Fast and secure, with no sign-up. Available in English, Russian, Turkish, Kazakh, and Uzbek.`,
+    `> Free online PDF tools to convert, edit, merge, split, compress, and extract PDFs. Fast and secure, with no sign-up. Available in ${config.locales.length} languages: ${langNamesProse}.`,
     "",
-    `${config.org.name} is operated by ${config.org.legalName} (${config.org.locality}, ${config.org.country}). Every tool runs in the browser over an encrypted (SSL) connection; uploaded files are processed automatically without review and deleted from the servers within a few hours. No registration, subscription, or hidden fees, and a 20 MB per-file limit. This file contains the full English content of every tool; each tool is also available in Russian (/ru/), Turkish (/tr/), Kazakh (/kk/), and Uzbek (/uz/) by adding the language prefix before the slug.`
+    `${config.org.name} is operated by ${config.org.legalName} (${config.org.locality}, ${config.org.country}). Every tool runs in the browser over an encrypted (SSL) connection; uploaded files are processed automatically without review and deleted from the servers within a few hours. No registration, subscription, or hidden fees, and a 20 MB per-file limit. This file contains the full English content of every tool; each tool is also available in ${altLangsWithPrefix} by adding the language prefix before the slug.`
   ];
   for (const p of toolPages) {
     const pd = t.pages[p.id];
