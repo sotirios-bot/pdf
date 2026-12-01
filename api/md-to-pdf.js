@@ -6,8 +6,15 @@
 // code plus links/images — and lay it out onto A4 pages with pdf-lib.
 
 import { PDFDocument, StandardFonts, rgb } from "pdf-lib";
+import { hasCJK, loadCJKFontBytes, fontkit, CJK_CLASS } from "./_cjkfont.js";
 
 export const config = { api: { bodyParser: false } };
+
+// In CJK mode, split text into layout cells: each CJK glyph is its own
+// breakable cell (CJK has no spaces), runs of non-CJK stay whole words, and
+// whitespace is a separator. Used so Chinese paragraphs wrap instead of
+// overflowing the page.
+const TOKEN_RE = new RegExp("\\s+|[" + CJK_CLASS + "]|[^\\s" + CJK_CLASS + "]+", "gu");
 
 const MAX_BYTES = 20 * 1024 * 1024; // 20 MB
 const PAGE = { w: 595.28, h: 841.89 }; // A4 points
@@ -38,9 +45,18 @@ const CHAR_MAP = {
   "‘": "'", "’": "'", "‚": ",", "“": '"', "”": '"',
   "–": "-", "—": "-", "…": "...", "•": "-", " ": " ", "\t": "    "
 };
-function sanitize(s) {
+// When `keep` is true (a CJK font is embedded), pass Unicode through unchanged
+// — the font can draw it — only expanding tabs and dropping control chars.
+function sanitize(s, keep) {
   let out = "";
   for (const ch of String(s)) {
+    if (keep) {
+      if (ch === "\t") { out += "    "; continue; }
+      const cp = ch.codePointAt(0);
+      if (cp < 0x20) continue;
+      out += ch;
+      continue;
+    }
     if (CHAR_MAP[ch] != null) {
       out += CHAR_MAP[ch];
       continue;
@@ -117,12 +133,24 @@ function drawFlow(L, runs, opts) {
   const startX = MARGIN + indent;
   const maxX = PAGE.w - MARGIN;
 
-  // Flatten runs into words, each carrying its font.
+  // Flatten runs into cells, each carrying its font and whether a space
+  // precedes it. In CJK mode each ideograph is its own cell with no leading
+  // space (so Chinese wraps per character); otherwise cells are space-joined
+  // words, exactly as before.
   const words = [];
+  let pendingSpace = false;
   for (const r of runs) {
     const f = pickFont(L, r);
-    for (const w of sanitize(r.text).split(/\s+/)) {
-      if (w !== "") words.push({ w, f });
+    if (!L.cjk) {
+      for (const w of sanitize(r.text).split(/\s+/)) {
+        if (w !== "") words.push({ w, f, space: true });
+      }
+    } else {
+      for (const p of r.text.match(TOKEN_RE) || []) {
+        if (/^\s+$/.test(p)) { pendingSpace = true; continue; }
+        words.push({ w: sanitize(p, true), f, space: pendingSpace });
+        pendingSpace = false;
+      }
     }
   }
   if (words.length === 0) {
@@ -133,9 +161,9 @@ function drawFlow(L, runs, opts) {
   L.ensure(lh);
   let x = startX;
   let yy = L.y - size;
-  for (const { w, f } of words) {
+  for (const { w, f, space } of words) {
     const ww = f.widthOfTextAtSize(w, size);
-    const sp = x > startX ? f.widthOfTextAtSize(" ", size) : 0;
+    const sp = x > startX && space ? f.widthOfTextAtSize(" ", size) : 0;
     if (x + sp + ww > maxX && x > startX) {
       L.y -= lh;
       L.ensure(lh);
@@ -207,7 +235,7 @@ function drawCodeBlock(L, lines) {
       L.y -= lh;
       chunk = "";
     };
-    for (const c of sanitize(line)) {
+    for (const c of sanitize(line, L.cjk)) {
       if (f.widthOfTextAtSize(chunk + c, size) > maxX - MARGIN && chunk) flush();
       chunk += c;
     }
@@ -223,14 +251,32 @@ export async function markdownToPdf(buffer) {
   if (!raw.trim()) throw new Error("EMPTY");
 
   const pdf = await PDFDocument.create();
-  const fonts = {
-    regular: await pdf.embedFont(StandardFonts.Helvetica),
-    bold: await pdf.embedFont(StandardFonts.HelveticaBold),
-    italic: await pdf.embedFont(StandardFonts.HelveticaOblique),
-    boldItalic: await pdf.embedFont(StandardFonts.HelveticaBoldOblique),
-    mono: await pdf.embedFont(StandardFonts.Courier)
-  };
+
+  // When the document contains CJK, embed WenQuanYi (one face, reused for
+  // every role — it has no bold/italic cuts) so Chinese renders instead of
+  // "?". Latin-only documents keep the full Helvetica family.
+  let fonts = null;
+  let cjk = false;
+  if (hasCJK(raw)) {
+    const bytes = loadCJKFontBytes();
+    if (bytes) {
+      pdf.registerFontkit(fontkit);
+      const cf = await pdf.embedFont(bytes, { subset: true });
+      fonts = { regular: cf, bold: cf, italic: cf, boldItalic: cf, mono: cf };
+      cjk = true;
+    }
+  }
+  if (!fonts) {
+    fonts = {
+      regular: await pdf.embedFont(StandardFonts.Helvetica),
+      bold: await pdf.embedFont(StandardFonts.HelveticaBold),
+      italic: await pdf.embedFont(StandardFonts.HelveticaOblique),
+      boldItalic: await pdf.embedFont(StandardFonts.HelveticaBoldOblique),
+      mono: await pdf.embedFont(StandardFonts.Courier)
+    };
+  }
   const L = makeLayout(pdf, fonts);
+  L.cjk = cjk;
 
   const lines = raw.replace(/\r\n?/g, "\n").split("\n");
   let inCode = false;

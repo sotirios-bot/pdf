@@ -5,6 +5,7 @@
 // to the page width and paginating as needed.
 
 import { PDFDocument, StandardFonts, rgb } from "pdf-lib";
+import { hasCJK, loadCJKFontBytes, fontkit } from "./_cjkfont.js";
 
 export const config = { api: { bodyParser: false } };
 
@@ -40,9 +41,18 @@ const CHAR_MAP = {
   "–": "-", "—": "-", "…": "...", "•": "-",
   " ": " ", "\t": "    "
 };
-export function sanitize(s) {
+// When `keep` is true (a CJK font is embedded), pass Unicode through unchanged
+// — the font can draw it — only expanding tabs and dropping control chars.
+export function sanitize(s, keep) {
   let out = "";
   for (const ch of String(s)) {
+    if (keep) {
+      if (ch === "\t") { out += "    "; continue; }
+      const cp = ch.codePointAt(0);
+      if (cp < 0x20) continue; // drop control chars (newlines handled upstream)
+      out += ch;
+      continue;
+    }
     if (CHAR_MAP[ch] != null) {
       out += CHAR_MAP[ch];
       continue;
@@ -94,7 +104,21 @@ export async function textToPdf(buffer) {
   if (!raw.trim()) throw new Error("EMPTY");
 
   const pdf = await PDFDocument.create();
-  const font = await pdf.embedFont(StandardFonts.Helvetica);
+
+  // Uploaded text with CJK characters needs a Unicode font; Helvetica can't
+  // draw it. Embed WenQuanYi when CJK is present, else keep the fast path.
+  let font = null;
+  let cjk = false;
+  if (hasCJK(raw)) {
+    const bytes = loadCJKFontBytes();
+    if (bytes) {
+      pdf.registerFontkit(fontkit);
+      font = await pdf.embedFont(bytes, { subset: true });
+      cjk = true;
+    }
+  }
+  if (!font) font = await pdf.embedFont(StandardFonts.Helvetica);
+
   const maxWidth = PAGE.w - MARGIN * 2;
 
   let page = pdf.addPage([PAGE.w, PAGE.h]);
@@ -102,7 +126,7 @@ export async function textToPdf(buffer) {
 
   const inputLines = raw.replace(/\r\n?/g, "\n").split("\n");
   for (const inputLine of inputLines) {
-    const wrapped = wrapLine(sanitize(inputLine), font, FONT_SIZE, maxWidth);
+    const wrapped = wrapLine(sanitize(inputLine, cjk), font, FONT_SIZE, maxWidth);
     for (const wl of wrapped) {
       if (y - LINE_HEIGHT < MARGIN) {
         page = pdf.addPage([PAGE.w, PAGE.h]);
