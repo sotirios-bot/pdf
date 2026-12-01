@@ -1,0 +1,1072 @@
+{
+  "lang": "ro",
+  "dir": "ltr",
+  "localeName": "Română",
+  "site": {
+    "name": "PDFConvertMe",
+    "tagline": "Convertor PDF online gratuit"
+  },
+  "nav": {
+    "home": "Acasă",
+    "allTools": "Toate instrumentele",
+    "convertPdf": "Convertește PDF",
+    "pdfToExcel": "PDF în Excel",
+    "pdfToWord": "PDF în Word",
+    "pdfToPpt": "PDF în PowerPoint",
+    "jpgToPdf": "JPG în PDF",
+    "pngToPdf": "PNG în PDF",
+    "mdToPdf": "Markdown în PDF",
+    "textToPdf": "TXT în PDF",
+    "pdfToText": "PDF în TXT",
+    "pdfToAutocad": "PDF în AutoCAD",
+    "editPdf": "Editează PDF",
+    "mergePdf": "Îmbină PDF",
+    "splitPdf": "Împarte PDF",
+    "deletePdfPages": "Șterge pagini PDF",
+    "compressPdf": "Comprimă PDF",
+    "rotatePdf": "Rotește PDF",
+    "flattenPdf": "Aplatizează PDF"
+  },
+  "footer": {
+    "rights": "Toate drepturile rezervate.",
+    "tagline": "Convertor de fișiere online gratuit pentru fișiere PDF, Excel, Word, PowerPoint și imagini. Conversie de documente rapidă și sigură, fără descărcări, fără înregistrare și cu utilizare nelimitată.",
+    "legalHeading": "Informații legale",
+    "privacy": "Politica de confidențialitate",
+    "terms": "Termeni și condiții",
+    "sitemap": "Harta site-ului",
+    "toolsHeading": "Instrumente"
+  },
+  "common": {
+    "languageLabel": "Limbă",
+    "relatedTools": "Instrumente conexe",
+    "trustNote": "🔒 Fișierele {type} sunt procesate prin SSL și șterse în câteva ore — fără înregistrare"
+  },
+  "meta": {
+    "manifestDescription": "Convertește PDF în Excel gratuit – rapid, online și sigur.",
+    "notFoundTitle": "404 — Pagină negăsită | PDFConvertMe",
+    "notFoundDescription": "Pagina pe care o cauți nu a putut fi găsită.",
+    "notFoundText": "Ne pare rău, pagina pe care o cauți nu există sau a fost mutată.",
+    "notFoundHome": "Înapoi la pagina principală"
+  },
+  "pages": {
+    "home": {
+      "slug": "",
+      "title": "PDFConvertMe — Instrumente gratuite de conversie PDF online",
+      "metaDescription": "Instrumente PDF gratuite online de la PDFConvertMe. Convertește PDF în Excel, PDF în Word și altele – rapid, precis, sigur și gratuit, fără înregistrare.",
+      "h1": "Instrumente PDF gratuite online",
+      "subtitle": "Convertește-ți PDF-urile în câteva secunde – gratuit, online și sigur. Alege un instrument pentru a începe.",
+      "toolsHeading": "Alege un instrument",
+      "tools": [
+        {
+          "id": "pdfToExcel",
+          "name": "PDF în Excel",
+          "description": "Convertește tabelele PDF în foi de calcul XLSX complet editabile.",
+          "badge": ""
+        },
+        {
+          "id": "pdfToWord",
+          "name": "PDF în Word",
+          "description": "Transformă documentele PDF în fișiere Word (DOCX) editabile.",
+          "badge": ""
+        },
+        {
+          "id": "pdfToPpt",
+          "name": "PDF în PowerPoint",
+          "description": "Convertește paginile PDF în diapozitive PowerPoint (PPTX) editabile.",
+          "badge": ""
+        },
+        {
+          "id": "jpgToPdf",
+          "name": "JPG în PDF",
+          "description": "Transformă o imagine JPG într-un document PDF.",
+          "badge": ""
+        },
+        {
+          "id": "pngToPdf",
+          "name": "PNG în PDF",
+          "description": "Transformă o imagine PNG într-un document PDF.",
+          "badge": ""
+        },
+        {
+          "id": "mdToPdf",
+          "name": "Markdown în PDF",
+          "description": "Convertește un fișier Markdown (.md) într-un PDF formatat.",
+          "badge": "Nou"
+        },
+        {
+          "id": "textToPdf",
+          "name": "TXT în PDF",
+          "description": "Transformă un fișier text (.txt) într-un document PDF.",
+          "badge": "Nou"
+        },
+        {
+          "id": "pdfToText",
+          "name": "PDF în TXT",
+          "description": "Extrage textul dintr-un PDF într-un fișier .txt.",
+          "badge": "Nou"
+        },
+        {
+          "id": "pdfToAutocad",
+          "name": "PDF în AutoCAD",
+          "description": "Convertește un PDF vectorial într-un desen DXF AutoCAD editabil.",
+          "badge": "Nou"
+        },
+        {
+          "id": "mergePdf",
+          "name": "Îmbină PDF",
+          "description": "Combină mai multe fișiere PDF într-un singur document.",
+          "badge": "Nou"
+        },
+        {
+          "id": "splitPdf",
+          "name": "Împarte PDF",
+          "description": "Împarte un PDF în fișiere separate de o pagină (ZIP).",
+          "badge": "Nou"
+        },
+        {
+          "id": "deletePdfPages",
+          "name": "Șterge pagini PDF",
+          "description": "Elimină anumite pagini dintr-un document PDF.",
+          "badge": "Nou"
+        },
+        {
+          "id": "compressPdf",
+          "name": "Comprimă PDF",
+          "description": "Reduce dimensiunea unui document PDF.",
+          "badge": "Nou"
+        },
+        {
+          "id": "rotatePdf",
+          "name": "Rotește PDF",
+          "description": "Rotește toate paginile unui PDF cu 90, 180 sau 270 de grade.",
+          "badge": "Nou"
+        },
+        {
+          "id": "flattenPdf",
+          "name": "Aplatizează PDF",
+          "description": "Îmbină câmpurile de formular în pagină astfel încât un PDF să nu mai poată fi editat.",
+          "badge": "Nou"
+        }
+      ]
+    },
+    "pdfToExcel": {
+      "slug": "pdf-to-excel",
+      "title": "Convertește PDF în Excel — Convertor PDF în Excel online gratuit (XLSX)",
+      "metaDescription": "Convertește PDF în Excel online gratuit. Transformă fișierele PDF în foi de calcul XLSX editabile în câteva secunde, fără instalare și fără înregistrare. Conversie de fișiere rapidă, precisă și sigură pe orice dispozitiv.",
+      "h1": "Convertește PDF în Excel GRATIS",
+      "subtitle": "Transformă fișierele PDF în foi de calcul Excel (XLSX) complet editabile în câteva secunde – gratuit, online și sigur.",
+      "uploader": {
+        "dropText": "Trage PDF-ul aici sau fă clic pentru a încărca",
+        "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
+        "button": "Convertește în Excel",
+        "converting": "Se convertește PDF-ul tău…",
+        "downloadReady": "Gata! Foaia ta de calcul Excel este pregătită.",
+        "download": "Descarcă XLSX",
+        "errorGeneric": "A apărut o eroare în timpul conversiei. Încearcă din nou.",
+        "errorFileType": "Alege un fișier PDF.",
+        "errorTooLarge": "Acest fișier este prea mare. Dimensiunea maximă este 20 MB."
+      },
+      "howTo": {
+        "heading": "Cum convertești fișiere în și din PDF gratuit",
+        "steps": [
+          {
+            "title": "Încarcă",
+            "text": "Selectează fișierul PDF pe care vrei să îl convertești. Trage-l în caseta de mai sus sau caută-l pe dispozitivul tău."
+          },
+          {
+            "title": "Începe procesarea",
+            "text": "Convertorul nostru PDF online gratuit convertește documentul tău PDF în Excel în câteva secunde, păstrând cu precizie tabelele, rândurile și coloanele."
+          },
+          {
+            "title": "Descarcă",
+            "text": "Noul tău document Excel va fi gata de descărcare imediat. După ce descărcarea este finalizată, orice fișiere rămase pe care le-ai încărcat vor fi șterse de pe serverul nostru."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Întrebări frecvente",
+        "items": [
+          {
+            "q": "Cum convertesc un PDF în Excel?",
+            "a": "Încarcă PDF-ul în caseta de mai sus, fă clic pe „Convertește în Excel” și descarcă foaia de calcul XLSX rezultată. Întregul proces durează doar câteva secunde."
+          },
+          {
+            "q": "Convertorul PDF în Excel este gratuit?",
+            "a": "Da. PDFConvertMe este complet gratuit de utilizat, fără înregistrare, fără abonament și fără taxe ascunse."
+          },
+          {
+            "q": "Tabelele, rândurile și coloanele mele vor fi păstrate?",
+            "a": "Da. Detectăm poziția fiecărei bucăți de text și reconstruim rândurile și coloanele într-o foaie de calcul reală, iar numerele rămân numere, așa că poți calcula imediat cu ele."
+          },
+          {
+            "q": "Fișierele mele sunt sigure și private?",
+            "a": "Fișierul tău este trimis printr-o conexiune criptată (SSL) și procesat automat fără ca cineva să îl examineze. Fișierele încărcate sunt șterse automat de pe serverele noastre în câteva ore."
+          },
+          {
+            "q": "Pot converti un PDF scanat?",
+            "a": "Convertorul funcționează cel mai bine cu PDF-uri digitale bazate pe text. PDF-urile scanate sau care conțin doar imagini nu au un strat de text, așa că este posibil să nu se convertească încă — suportul OCR este planificat."
+          },
+          {
+            "q": "Funcționează pe Windows, Mac și mobil?",
+            "a": "Da. PDFConvertMe rulează în întregime în browserul tău, așa că funcționează pe orice sistem de operare sau dispozitiv — Windows, Mac, Linux, Android și iOS."
+          }
+        ]
+      }
+    },
+    "pdfToWord": {
+      "slug": "pdf-to-word",
+      "title": "Convertește PDF în Word — Convertor PDF în Word online gratuit (DOCX)",
+      "metaDescription": "Convertește PDF în Word online gratuit. Transformă fișierele PDF în documente Word (DOCX) editabile în câteva secunde, fără instalare și fără înregistrare. Rapid, precis și sigur.",
+      "h1": "Convertește PDF în Word GRATIS",
+      "subtitle": "Transformă fișierele PDF în documente Word (DOCX) complet editabile în câteva secunde – gratuit, online și sigur.",
+      "uploader": {
+        "dropText": "Trage PDF-ul aici sau fă clic pentru a încărca",
+        "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
+        "button": "Convertește în Word",
+        "converting": "Se convertește PDF-ul tău…",
+        "downloadReady": "Gata! Documentul tău Word este pregătit.",
+        "download": "Descarcă DOCX",
+        "errorGeneric": "A apărut o eroare în timpul conversiei. Încearcă din nou.",
+        "errorFileType": "Alege un fișier PDF.",
+        "errorTooLarge": "Acest fișier este prea mare. Dimensiunea maximă este 20 MB."
+      },
+      "howTo": {
+        "heading": "Cum convertești PDF în Word gratuit",
+        "steps": [
+          {
+            "title": "Încarcă",
+            "text": "Selectează fișierul PDF pe care vrei să îl convertești. Trage-l în caseta de mai sus sau caută-l pe dispozitivul tău."
+          },
+          {
+            "title": "Începe procesarea",
+            "text": "Convertorul nostru online gratuit extrage textul din PDF-ul tău și îl reconstruiește într-un document Word editabil în câteva secunde."
+          },
+          {
+            "title": "Descarcă",
+            "text": "Noul tău document Word va fi gata de descărcare imediat. După ce descărcarea este finalizată, orice fișiere rămase pe care le-ai încărcat vor fi șterse de pe serverul nostru."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Întrebări frecvente",
+        "items": [
+          {
+            "q": "Cum convertesc un PDF în Word?",
+            "a": "Încarcă PDF-ul în caseta de mai sus, fă clic pe „Convertește în Word” și descarcă documentul DOCX rezultat. Întregul proces durează doar câteva secunde."
+          },
+          {
+            "q": "Convertorul PDF în Word este gratuit?",
+            "a": "Da. PDFConvertMe este complet gratuit de utilizat, fără înregistrare, fără abonament și fără taxe ascunse."
+          },
+          {
+            "q": "Textul meu va fi editabil în Word?",
+            "a": "Da. Extragem textul din PDF-ul tău și îl plasăm într-un document Word editabil, astfel încât să îl poți modifica, copia și reformata liber."
+          },
+          {
+            "q": "Fișierele mele sunt sigure și private?",
+            "a": "Fișierul tău este trimis printr-o conexiune criptată (SSL) și procesat automat fără ca cineva să îl examineze. Fișierele încărcate sunt șterse automat de pe serverele noastre în câteva ore."
+          },
+          {
+            "q": "Pot converti un PDF scanat?",
+            "a": "Convertorul funcționează cel mai bine cu PDF-uri digitale bazate pe text. PDF-urile scanate sau care conțin doar imagini nu au un strat de text, așa că este posibil să nu se convertească încă — suportul OCR este planificat."
+          },
+          {
+            "q": "Funcționează pe Windows, Mac și mobil?",
+            "a": "Da. PDFConvertMe rulează în întregime în browserul tău, așa că funcționează pe orice sistem de operare sau dispozitiv — Windows, Mac, Linux, Android și iOS."
+          }
+        ]
+      }
+    },
+    "pdfToPpt": {
+      "slug": "pdf-to-ppt",
+      "title": "Convertește PDF în PowerPoint — Convertor PDF în PPT online gratuit (PPTX)",
+      "metaDescription": "Convertește PDF în PowerPoint online gratuit. Transformă paginile PDF în diapozitive PPTX editabile în câteva secunde, fără instalare și fără înregistrare. Rapid, precis și sigur.",
+      "h1": "Convertește PDF în PowerPoint GRATIS",
+      "subtitle": "Transformă fișierele PDF în prezentări PowerPoint (PPTX) editabile în câteva secunde – gratuit, online și sigur.",
+      "uploader": {
+        "dropText": "Trage PDF-ul aici sau fă clic pentru a încărca",
+        "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
+        "button": "Convertește în PowerPoint",
+        "converting": "Se convertește PDF-ul tău…",
+        "downloadReady": "Gata! Prezentarea ta PowerPoint este pregătită.",
+        "download": "Descarcă PPTX",
+        "errorGeneric": "A apărut o eroare în timpul conversiei. Încearcă din nou.",
+        "errorFileType": "Alege un fișier PDF.",
+        "errorTooLarge": "Acest fișier este prea mare. Dimensiunea maximă este 20 MB."
+      },
+      "howTo": {
+        "heading": "Cum convertești PDF în PowerPoint gratuit",
+        "steps": [
+          {
+            "title": "Încarcă",
+            "text": "Selectează fișierul PDF pe care vrei să îl convertești. Trage-l în caseta de mai sus sau caută-l pe dispozitivul tău."
+          },
+          {
+            "title": "Începe procesarea",
+            "text": "Convertorul nostru online gratuit extrage conținutul din PDF-ul tău și transformă fiecare pagină într-un diapozitiv PowerPoint editabil în câteva secunde."
+          },
+          {
+            "title": "Descarcă",
+            "text": "Noua ta prezentare PowerPoint va fi gata de descărcare imediat. După ce descărcarea este finalizată, orice fișiere rămase pe care le-ai încărcat vor fi șterse de pe serverul nostru."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Întrebări frecvente",
+        "items": [
+          {
+            "q": "Cum convertesc un PDF în PowerPoint?",
+            "a": "Încarcă PDF-ul în caseta de mai sus, fă clic pe „Convertește în PowerPoint” și descarcă prezentarea PPTX rezultată. Întregul proces durează doar câteva secunde."
+          },
+          {
+            "q": "Convertorul PDF în PowerPoint este gratuit?",
+            "a": "Da. PDFConvertMe este complet gratuit de utilizat, fără înregistrare, fără abonament și fără taxe ascunse."
+          },
+          {
+            "q": "Diapozitivele vor fi editabile?",
+            "a": "Da. Plasăm textul din fiecare pagină PDF pe propriul diapozitiv PowerPoint editabil, astfel încât să îl poți reface liber."
+          },
+          {
+            "q": "Fișierele mele sunt sigure și private?",
+            "a": "Fișierul tău este trimis printr-o conexiune criptată (SSL) și procesat automat fără ca cineva să îl examineze. Fișierele încărcate sunt șterse automat de pe serverele noastre în câteva ore."
+          },
+          {
+            "q": "Pot converti un PDF scanat?",
+            "a": "Convertorul funcționează cel mai bine cu PDF-uri digitale bazate pe text. PDF-urile scanate sau care conțin doar imagini nu au un strat de text, așa că este posibil să nu se convertească încă — suportul OCR este planificat."
+          },
+          {
+            "q": "Funcționează pe Windows, Mac și mobil?",
+            "a": "Da. PDFConvertMe rulează în întregime în browserul tău, așa că funcționează pe orice sistem de operare sau dispozitiv — Windows, Mac, Linux, Android și iOS."
+          }
+        ]
+      }
+    },
+    "jpgToPdf": {
+      "slug": "jpg-to-pdf",
+      "title": "Convertește JPG în PDF — Convertor JPG în PDF online gratuit",
+      "metaDescription": "Convertește JPG în PDF online gratuit. Transformă imaginile JPG într-un document PDF în câteva secunde, fără instalare și fără înregistrare. Rapid, sigur și funcționează pe orice dispozitiv.",
+      "h1": "Convertește JPG în PDF GRATIS",
+      "subtitle": "Transformă imaginile JPG într-un document PDF în câteva secunde – gratuit, online și sigur.",
+      "uploader": {
+        "dropText": "Trage JPG-ul aici sau fă clic pentru a încărca",
+        "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
+        "button": "Convertește în PDF",
+        "converting": "Se convertește imaginea ta…",
+        "downloadReady": "Gata! PDF-ul tău este pregătit.",
+        "download": "Descarcă PDF",
+        "errorGeneric": "A apărut o eroare în timpul conversiei. Încearcă din nou.",
+        "errorFileType": "Alege o imagine JPG.",
+        "errorTooLarge": "Acest fișier este prea mare. Dimensiunea maximă este 20 MB."
+      },
+      "howTo": {
+        "heading": "Cum convertești JPG în PDF gratuit",
+        "steps": [
+          {
+            "title": "Încarcă",
+            "text": "Selectează imaginea JPG pe care vrei să o convertești. Trage-o în caseta de mai sus sau caut-o pe dispozitivul tău."
+          },
+          {
+            "title": "Începe procesarea",
+            "text": "Convertorul nostru online gratuit plasează imaginea ta pe o pagină PDF curată și de dimensiunea corectă în câteva secunde."
+          },
+          {
+            "title": "Descarcă",
+            "text": "Noul tău PDF va fi gata de descărcare imediat. După ce descărcarea este finalizată, orice fișiere rămase pe care le-ai încărcat vor fi șterse de pe serverul nostru."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Întrebări frecvente",
+        "items": [
+          {
+            "q": "Cum convertesc un JPG în PDF?",
+            "a": "Încarcă JPG-ul în caseta de mai sus, fă clic pe „Convertește în PDF” și descarcă PDF-ul rezultat. Întregul proces durează doar câteva secunde."
+          },
+          {
+            "q": "Convertorul JPG în PDF este gratuit?",
+            "a": "Da. PDFConvertMe este complet gratuit de utilizat, fără înregistrare, fără abonament și fără taxe ascunse."
+          },
+          {
+            "q": "Calitatea imaginii mele va fi păstrată?",
+            "a": "Da. Imaginea ta este încorporată în PDF la calitate maximă și scalată pentru a se potrivi paginii fără distorsiuni."
+          },
+          {
+            "q": "Fișierele mele sunt sigure și private?",
+            "a": "Fișierul tău este trimis printr-o conexiune criptată (SSL) și procesat automat fără ca cineva să îl examineze. Fișierele încărcate sunt șterse automat de pe serverele noastre în câteva ore."
+          },
+          {
+            "q": "Funcționează pe Windows, Mac și mobil?",
+            "a": "Da. PDFConvertMe rulează în întregime în browserul tău, așa că funcționează pe orice sistem de operare sau dispozitiv — Windows, Mac, Linux, Android și iOS."
+          }
+        ]
+      }
+    },
+    "pngToPdf": {
+      "slug": "png-to-pdf",
+      "title": "Convertește PNG în PDF — Convertor PNG în PDF online gratuit",
+      "metaDescription": "Convertește PNG în PDF online gratuit. Transformă imaginile PNG într-un document PDF în câteva secunde, fără instalare și fără înregistrare. Rapid, sigur și funcționează pe orice dispozitiv.",
+      "h1": "Convertește PNG în PDF GRATIS",
+      "subtitle": "Transformă imaginile PNG într-un document PDF în câteva secunde – gratuit, online și sigur.",
+      "uploader": {
+        "dropText": "Trage PNG-ul aici sau fă clic pentru a încărca",
+        "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
+        "button": "Convertește în PDF",
+        "converting": "Se convertește imaginea ta…",
+        "downloadReady": "Gata! PDF-ul tău este pregătit.",
+        "download": "Descarcă PDF",
+        "errorGeneric": "A apărut o eroare în timpul conversiei. Încearcă din nou.",
+        "errorFileType": "Alege o imagine PNG.",
+        "errorTooLarge": "Acest fișier este prea mare. Dimensiunea maximă este 20 MB."
+      },
+      "howTo": {
+        "heading": "Cum convertești PNG în PDF gratuit",
+        "steps": [
+          {
+            "title": "Încarcă",
+            "text": "Selectează imaginea PNG pe care vrei să o convertești. Trage-o în caseta de mai sus sau caut-o pe dispozitivul tău."
+          },
+          {
+            "title": "Începe procesarea",
+            "text": "Convertorul nostru online gratuit plasează imaginea ta pe o pagină PDF curată și de dimensiunea corectă în câteva secunde."
+          },
+          {
+            "title": "Descarcă",
+            "text": "Noul tău PDF va fi gata de descărcare imediat. După ce descărcarea este finalizată, orice fișiere rămase pe care le-ai încărcat vor fi șterse de pe serverul nostru."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Întrebări frecvente",
+        "items": [
+          {
+            "q": "Cum convertesc un PNG în PDF?",
+            "a": "Încarcă PNG-ul în caseta de mai sus, fă clic pe „Convertește în PDF” și descarcă PDF-ul rezultat. Întregul proces durează doar câteva secunde."
+          },
+          {
+            "q": "Convertorul PNG în PDF este gratuit?",
+            "a": "Da. PDFConvertMe este complet gratuit de utilizat, fără înregistrare, fără abonament și fără taxe ascunse."
+          },
+          {
+            "q": "Transparența va fi gestionată?",
+            "a": "PNG-ul tău este încorporat în PDF și scalat pentru a se potrivi paginii; zonele transparente apar pe un fundal de pagină alb."
+          },
+          {
+            "q": "Fișierele mele sunt sigure și private?",
+            "a": "Fișierul tău este trimis printr-o conexiune criptată (SSL) și procesat automat fără ca cineva să îl examineze. Fișierele încărcate sunt șterse automat de pe serverele noastre în câteva ore."
+          },
+          {
+            "q": "Funcționează pe Windows, Mac și mobil?",
+            "a": "Da. PDFConvertMe rulează în întregime în browserul tău, așa că funcționează pe orice sistem de operare sau dispozitiv — Windows, Mac, Linux, Android și iOS."
+          }
+        ]
+      }
+    },
+    "mergePdf": {
+      "slug": "merge-pdf",
+      "title": "Îmbină PDF — Instrument online gratuit pentru îmbinarea PDF",
+      "metaDescription": "Îmbină fișiere PDF online gratuit. Combină mai multe PDF-uri într-un singur document în câteva secunde, fără instalare și fără înregistrare. Rapid și sigur.",
+      "h1": "Îmbină PDF GRATIS",
+      "subtitle": "Combină mai multe fișiere PDF într-un singur document în câteva secunde – gratuit, online și sigur.",
+      "uploader": {
+        "dropText": "Trage PDF-urile aici sau fă clic pentru a încărca",
+        "hint": "Selectează 2 sau mai multe PDF-uri · Maximum 40 MB în total · Procesat în siguranță",
+        "button": "Îmbină PDF-urile",
+        "converting": "Se îmbină PDF-urile tale…",
+        "downloadReady": "Gata! PDF-ul tău îmbinat este pregătit.",
+        "download": "Descarcă PDF",
+        "errorGeneric": "A apărut o eroare în timpul îmbinării. Încearcă din nou.",
+        "errorFileType": "Alege fișiere PDF.",
+        "errorTooLarge": "Aceste fișiere sunt prea mari. Totalul maxim este 40 MB.",
+        "errorMin": "Selectează cel puțin două fișiere PDF."
+      },
+      "howTo": {
+        "heading": "Cum îmbini fișiere PDF gratuit",
+        "steps": [
+          {
+            "title": "Încarcă",
+            "text": "Selectează două sau mai multe fișiere PDF pe care vrei să le combini. Trage-le în caseta de mai sus sau caută-le pe dispozitivul tău."
+          },
+          {
+            "title": "Începe procesarea",
+            "text": "Instrumentul nostru online gratuit unește PDF-urile tale, în ordinea selectată, într-un singur document în câteva secunde."
+          },
+          {
+            "title": "Descarcă",
+            "text": "PDF-ul tău îmbinat va fi gata de descărcare imediat. După ce descărcarea este finalizată, orice fișiere rămase pe care le-ai încărcat vor fi șterse de pe serverul nostru."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Întrebări frecvente",
+        "items": [
+          {
+            "q": "Cum îmbin fișiere PDF?",
+            "a": "Încarcă două sau mai multe PDF-uri în caseta de mai sus, fă clic pe „Îmbină PDF-urile” și descarcă documentul combinat. Întregul proces durează doar câteva secunde."
+          },
+          {
+            "q": "Instrumentul de îmbinare PDF este gratuit?",
+            "a": "Da. PDFConvertMe este complet gratuit de utilizat, fără înregistrare, fără abonament și fără taxe ascunse."
+          },
+          {
+            "q": "În ce ordine sunt combinate PDF-urile?",
+            "a": "Sunt îmbinate în ordinea în care le selectezi, așa că alege-ți fișierele în secvența în care vrei să apară."
+          },
+          {
+            "q": "Fișierele mele sunt sigure și private?",
+            "a": "Fișierele tale sunt trimise printr-o conexiune criptată (SSL) și procesate automat fără ca cineva să le examineze. Fișierele încărcate sunt șterse automat de pe serverele noastre în câteva ore."
+          },
+          {
+            "q": "Funcționează pe Windows, Mac și mobil?",
+            "a": "Da. PDFConvertMe rulează în întregime în browserul tău, așa că funcționează pe orice sistem de operare sau dispozitiv — Windows, Mac, Linux, Android și iOS."
+          }
+        ]
+      }
+    },
+    "splitPdf": {
+      "slug": "split-pdf",
+      "title": "Împarte PDF — Instrument online gratuit pentru împărțirea PDF",
+      "metaDescription": "Împarte fișiere PDF online gratuit. Separă un PDF în fișiere individuale de o pagină în câteva secunde, fără instalare și fără înregistrare. Rapid și sigur.",
+      "h1": "Împarte PDF GRATIS",
+      "subtitle": "Împarte un PDF în fișiere separate de o pagină în câteva secunde – gratuit, online și sigur.",
+      "uploader": {
+        "dropText": "Trage PDF-ul aici sau fă clic pentru a încărca",
+        "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
+        "button": "Împarte PDF",
+        "converting": "Se împarte PDF-ul tău…",
+        "downloadReady": "Gata! Paginile tale împărțite (ZIP) sunt pregătite.",
+        "download": "Descarcă ZIP",
+        "errorGeneric": "A apărut o eroare în timpul împărțirii. Încearcă din nou.",
+        "errorFileType": "Alege un fișier PDF.",
+        "errorTooLarge": "Acest fișier este prea mare. Dimensiunea maximă este 20 MB."
+      },
+      "howTo": {
+        "heading": "Cum împarți un PDF gratuit",
+        "steps": [
+          {
+            "title": "Încarcă",
+            "text": "Selectează fișierul PDF pe care vrei să îl împarți. Trage-l în caseta de mai sus sau caută-l pe dispozitivul tău."
+          },
+          {
+            "title": "Începe procesarea",
+            "text": "Instrumentul nostru online gratuit separă fiecare pagină a PDF-ului tău într-un fișier propriu și le grupează într-un ZIP în câteva secunde."
+          },
+          {
+            "title": "Descarcă",
+            "text": "ZIP-ul tău cu PDF-uri de o pagină va fi gata de descărcare imediat. După ce descărcarea este finalizată, orice fișiere rămase pe care le-ai încărcat vor fi șterse de pe serverul nostru."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Întrebări frecvente",
+        "items": [
+          {
+            "q": "Cum împart un PDF?",
+            "a": "Încarcă PDF-ul în caseta de mai sus, fă clic pe „Împarte PDF” și descarcă ZIP-ul rezultat — conține un PDF per pagină. Întregul proces durează doar câteva secunde."
+          },
+          {
+            "q": "Instrumentul de împărțire PDF este gratuit?",
+            "a": "Da. PDFConvertMe este complet gratuit de utilizat, fără înregistrare, fără abonament și fără taxe ascunse."
+          },
+          {
+            "q": "Ce primesc înapoi?",
+            "a": "Un fișier ZIP care conține fiecare pagină a PDF-ului tău ca un PDF separat de o singură pagină (page-1.pdf, page-2.pdf și așa mai departe)."
+          },
+          {
+            "q": "Fișierele mele sunt sigure și private?",
+            "a": "Fișierul tău este trimis printr-o conexiune criptată (SSL) și procesat automat fără ca cineva să îl examineze. Fișierele încărcate sunt șterse automat de pe serverele noastre în câteva ore."
+          },
+          {
+            "q": "Funcționează pe Windows, Mac și mobil?",
+            "a": "Da. PDFConvertMe rulează în întregime în browserul tău, așa că funcționează pe orice sistem de operare sau dispozitiv — Windows, Mac, Linux, Android și iOS."
+          }
+        ]
+      }
+    },
+    "deletePdfPages": {
+      "slug": "delete-pdf-pages",
+      "title": "Șterge pagini PDF — Instrument online gratuit pentru eliminarea paginilor PDF",
+      "metaDescription": "Șterge pagini dintr-un PDF online gratuit. Elimină anumite pagini din PDF-ul tău în câteva secunde, fără instalare și fără înregistrare. Rapid și sigur.",
+      "h1": "Șterge pagini PDF GRATIS",
+      "subtitle": "Elimină anumite pagini dintr-un document PDF în câteva secunde – gratuit, online și sigur.",
+      "paramPlaceholder": "Pagini de șters, de ex. 2, 5-7",
+      "uploader": {
+        "dropText": "Trage PDF-ul aici sau fă clic pentru a încărca",
+        "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
+        "button": "Șterge paginile",
+        "converting": "Se șterg paginile…",
+        "downloadReady": "Gata! PDF-ul tău editat este pregătit.",
+        "download": "Descarcă PDF",
+        "errorGeneric": "A apărut o eroare. Încearcă din nou.",
+        "errorFileType": "Alege un fișier PDF.",
+        "errorTooLarge": "Acest fișier este prea mare. Dimensiunea maximă este 20 MB."
+      },
+      "howTo": {
+        "heading": "Cum ștergi pagini dintr-un PDF gratuit",
+        "steps": [
+          {
+            "title": "Încarcă",
+            "text": "Selectează fișierul PDF pe care vrei să îl editezi. Trage-l în caseta de mai sus sau caută-l pe dispozitivul tău."
+          },
+          {
+            "title": "Alege paginile",
+            "text": "Scrie paginile pe care vrei să le elimini — funcționează atât paginile individuale, cât și intervalele, de exemplu 2, 5-7."
+          },
+          {
+            "title": "Descarcă",
+            "text": "Noul tău PDF fără acele pagini va fi gata de descărcare imediat. După ce descărcarea este finalizată, orice fișiere rămase pe care le-ai încărcat vor fi șterse de pe serverul nostru."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Întrebări frecvente",
+        "items": [
+          {
+            "q": "Cum șterg pagini dintr-un PDF?",
+            "a": "Încarcă PDF-ul, introdu paginile de eliminat (de ex. 2, 5-7), fă clic pe „Șterge paginile” și descarcă PDF-ul editat. Întregul proces durează doar câteva secunde."
+          },
+          {
+            "q": "Cum specific paginile?",
+            "a": "Folosește numere de pagină începând de la 1, separate prin virgule. Poți combina pagini individuale și intervale, de exemplu: 1, 4, 8-10."
+          },
+          {
+            "q": "Instrumentul de eliminare a paginilor PDF este gratuit?",
+            "a": "Da. PDFConvertMe este complet gratuit de utilizat, fără înregistrare, fără abonament și fără taxe ascunse."
+          },
+          {
+            "q": "Fișierele mele sunt sigure și private?",
+            "a": "Fișierul tău este trimis printr-o conexiune criptată (SSL) și procesat automat fără ca cineva să îl examineze. Fișierele încărcate sunt șterse automat de pe serverele noastre în câteva ore."
+          },
+          {
+            "q": "Funcționează pe Windows, Mac și mobil?",
+            "a": "Da. PDFConvertMe rulează în întregime în browserul tău, așa că funcționează pe orice sistem de operare sau dispozitiv — Windows, Mac, Linux, Android și iOS."
+          }
+        ]
+      }
+    },
+    "compressPdf": {
+      "slug": "compress-pdf",
+      "title": "Comprimă PDF — Compresor PDF online gratuit",
+      "metaDescription": "Comprimă fișiere PDF online gratuit. Reduce dimensiunea PDF-ului tău în câteva secunde, fără instalare și fără înregistrare. Rapid și sigur.",
+      "h1": "Comprimă PDF GRATIS",
+      "subtitle": "Reduce dimensiunea PDF-ului tău în câteva secunde – gratuit, online și sigur.",
+      "uploader": {
+        "dropText": "Trage PDF-ul aici sau fă clic pentru a încărca",
+        "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
+        "button": "Comprimă PDF",
+        "converting": "Se comprimă PDF-ul tău…",
+        "downloadReady": "Gata! PDF-ul tău comprimat este pregătit.",
+        "download": "Descarcă PDF",
+        "errorGeneric": "A apărut o eroare în timpul comprimării. Încearcă din nou.",
+        "errorFileType": "Alege un fișier PDF.",
+        "errorTooLarge": "Acest fișier este prea mare. Dimensiunea maximă este 20 MB."
+      },
+      "howTo": {
+        "heading": "Cum comprimi un PDF gratuit",
+        "steps": [
+          {
+            "title": "Încarcă",
+            "text": "Selectează fișierul PDF pe care vrei să îl comprimi. Trage-l în caseta de mai sus sau caută-l pe dispozitivul tău."
+          },
+          {
+            "title": "Începe procesarea",
+            "text": "Instrumentul nostru online gratuit optimizează structura internă a PDF-ului tău pentru a-i reduce dimensiunea în câteva secunde."
+          },
+          {
+            "title": "Descarcă",
+            "text": "PDF-ul tău mai mic va fi gata de descărcare imediat. După ce descărcarea este finalizată, orice fișiere rămase pe care le-ai încărcat vor fi șterse de pe serverul nostru."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Întrebări frecvente",
+        "items": [
+          {
+            "q": "Cum comprim un PDF?",
+            "a": "Încarcă PDF-ul în caseta de mai sus, fă clic pe „Comprimă PDF” și descarcă fișierul mai mic. Întregul proces durează doar câteva secunde."
+          },
+          {
+            "q": "Cu cât se va micșora PDF-ul meu?",
+            "a": "Depinde de fișier. Optimizăm structura internă a PDF-ului pentru a-i reduce dimensiunea, așa că PDF-urile care nu sunt deja optimizate se pot micșora considerabil, în timp ce PDF-urile foarte optimizate sau bogate în imagini se pot micșora mai puțin. Nu returnăm niciodată un fișier mai mare decât originalul."
+          },
+          {
+            "q": "Compresorul PDF este gratuit?",
+            "a": "Da. PDFConvertMe este complet gratuit de utilizat, fără înregistrare, fără abonament și fără taxe ascunse."
+          },
+          {
+            "q": "Fișierele mele sunt sigure și private?",
+            "a": "Fișierul tău este trimis printr-o conexiune criptată (SSL) și procesat automat fără ca cineva să îl examineze. Fișierele încărcate sunt șterse automat de pe serverele noastre în câteva ore."
+          },
+          {
+            "q": "Funcționează pe Windows, Mac și mobil?",
+            "a": "Da. PDFConvertMe rulează în întregime în browserul tău, așa că funcționează pe orice sistem de operare sau dispozitiv — Windows, Mac, Linux, Android și iOS."
+          }
+        ]
+      }
+    },
+    "mdToPdf": {
+      "slug": "md-to-pdf",
+      "title": "Markdown în PDF — Convertor MD în PDF online gratuit",
+      "metaDescription": "Convertește Markdown în PDF online gratuit. Transformă fișierele .md într-un PDF curat și formatat în câteva secunde, fără instalare și fără înregistrare. Rapid și sigur.",
+      "h1": "Convertește Markdown în PDF GRATIS",
+      "subtitle": "Transformă fișierele Markdown (.md) într-un PDF curat și formatat în câteva secunde – gratuit, online și sigur.",
+      "uploader": {
+        "dropText": "Trage fișierul Markdown aici sau fă clic pentru a încărca",
+        "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
+        "button": "Convertește în PDF",
+        "converting": "Se convertește Markdown-ul tău…",
+        "downloadReady": "Gata! PDF-ul tău este pregătit.",
+        "download": "Descarcă PDF",
+        "errorGeneric": "A apărut o eroare în timpul conversiei. Încearcă din nou.",
+        "errorFileType": "Alege un fișier Markdown (.md).",
+        "errorTooLarge": "Acest fișier este prea mare. Dimensiunea maximă este 20 MB."
+      },
+      "howTo": {
+        "heading": "Cum convertești Markdown în PDF gratuit",
+        "steps": [
+          {
+            "title": "Încarcă",
+            "text": "Selectează fișierul Markdown (.md) pe care vrei să îl convertești. Trage-l în caseta de mai sus sau caută-l pe dispozitivul tău."
+          },
+          {
+            "title": "Începe procesarea",
+            "text": "Convertorul nostru online gratuit redă Markdown-ul tău — titluri, liste, aldine, blocuri de cod și altele — într-un PDF formatat în câteva secunde."
+          },
+          {
+            "title": "Descarcă",
+            "text": "Noul tău PDF va fi gata de descărcare imediat. După ce descărcarea este finalizată, orice fișiere rămase pe care le-ai încărcat vor fi șterse de pe serverul nostru."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Întrebări frecvente",
+        "items": [
+          {
+            "q": "Cum convertesc Markdown în PDF?",
+            "a": "Încarcă fișierul .md în caseta de mai sus, fă clic pe „Convertește în PDF” și descarcă PDF-ul rezultat. Întregul proces durează doar câteva secunde."
+          },
+          {
+            "q": "Ce funcții Markdown sunt acceptate?",
+            "a": "Titlurile, textul aldin și cursiv, codul în linie și blocurile de cod, listele ordonate și neordonate, citatele, liniile orizontale și linkurile sunt toate redate. Imaginile încorporate și tabelele sunt simplificate pentru a păstra aspectul curat."
+          },
+          {
+            "q": "Convertorul Markdown în PDF este gratuit?",
+            "a": "Da. PDFConvertMe este complet gratuit de utilizat, fără înregistrare, fără abonament și fără taxe ascunse."
+          },
+          {
+            "q": "Fișierele mele sunt sigure și private?",
+            "a": "Fișierul tău este trimis printr-o conexiune criptată (SSL) și procesat automat fără ca cineva să îl examineze. Fișierele încărcate sunt șterse automat de pe serverele noastre în câteva ore."
+          },
+          {
+            "q": "Funcționează pe Windows, Mac și mobil?",
+            "a": "Da. PDFConvertMe rulează în întregime în browserul tău, așa că funcționează pe orice sistem de operare sau dispozitiv — Windows, Mac, Linux, Android și iOS."
+          }
+        ]
+      }
+    },
+    "textToPdf": {
+      "slug": "text-to-pdf",
+      "title": "TXT în PDF — Convertor text în PDF online gratuit",
+      "metaDescription": "Convertește TXT în PDF online gratuit. Transformă fișierele text (.txt) într-un PDF curat și paginat în câteva secunde, fără instalare și fără înregistrare. Rapid și sigur.",
+      "h1": "Convertește TXT în PDF GRATIS",
+      "subtitle": "Transformă fișierele text (.txt) într-un PDF curat și paginat în câteva secunde – gratuit, online și sigur.",
+      "uploader": {
+        "dropText": "Trage fișierul text aici sau fă clic pentru a încărca",
+        "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
+        "button": "Convertește în PDF",
+        "converting": "Se convertește textul tău…",
+        "downloadReady": "Gata! PDF-ul tău este pregătit.",
+        "download": "Descarcă PDF",
+        "errorGeneric": "A apărut o eroare în timpul conversiei. Încearcă din nou.",
+        "errorFileType": "Alege un fișier text (.txt).",
+        "errorTooLarge": "Acest fișier este prea mare. Dimensiunea maximă este 20 MB."
+      },
+      "howTo": {
+        "heading": "Cum convertești TXT în PDF gratuit",
+        "steps": [
+          {
+            "title": "Încarcă",
+            "text": "Selectează fișierul text (.txt) pe care vrei să îl convertești. Trage-l în caseta de mai sus sau caută-l pe dispozitivul tău."
+          },
+          {
+            "title": "Începe procesarea",
+            "text": "Convertorul nostru online gratuit aranjează și paginează textul tău pe pagini A4 curate și îl transformă într-un PDF în câteva secunde."
+          },
+          {
+            "title": "Descarcă",
+            "text": "Noul tău PDF va fi gata de descărcare imediat. După ce descărcarea este finalizată, orice fișiere rămase pe care le-ai încărcat vor fi șterse de pe serverul nostru."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Întrebări frecvente",
+        "items": [
+          {
+            "q": "Cum convertesc un fișier TXT în PDF?",
+            "a": "Încarcă fișierul .txt în caseta de mai sus, fă clic pe „Convertește în PDF” și descarcă PDF-ul rezultat. Întregul proces durează doar câteva secunde."
+          },
+          {
+            "q": "Formatarea textului meu este păstrată?",
+            "a": "Întreruperile de rând și paragrafele sunt păstrate, iar rândurile lungi sunt încadrate pentru a se potrivi paginii. Textul simplu nu are fonturi sau stiluri, așa că PDF-ul folosește un singur font curat și lizibil."
+          },
+          {
+            "q": "Convertorul TXT în PDF este gratuit?",
+            "a": "Da. PDFConvertMe este complet gratuit de utilizat, fără înregistrare, fără abonament și fără taxe ascunse."
+          },
+          {
+            "q": "Fișierele mele sunt sigure și private?",
+            "a": "Fișierul tău este trimis printr-o conexiune criptată (SSL) și procesat automat fără ca cineva să îl examineze. Fișierele încărcate sunt șterse automat de pe serverele noastre în câteva ore."
+          },
+          {
+            "q": "Funcționează pe Windows, Mac și mobil?",
+            "a": "Da. PDFConvertMe rulează în întregime în browserul tău, așa că funcționează pe orice sistem de operare sau dispozitiv — Windows, Mac, Linux, Android și iOS."
+          }
+        ]
+      }
+    },
+    "pdfToText": {
+      "slug": "pdf-to-text",
+      "title": "PDF în TXT — Convertor PDF în text online gratuit",
+      "metaDescription": "Convertește PDF în text online gratuit. Extrage textul dintr-un PDF într-un fișier .txt în câteva secunde, fără instalare și fără înregistrare. Rapid și sigur.",
+      "h1": "Convertește PDF în text GRATIS",
+      "subtitle": "Extrage textul dintr-un PDF într-un fișier .txt în câteva secunde – gratuit, online și sigur.",
+      "uploader": {
+        "dropText": "Trage PDF-ul aici sau fă clic pentru a încărca",
+        "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
+        "button": "Convertește în text",
+        "converting": "Se extrage textul tău…",
+        "downloadReady": "Gata! Fișierul tău text este pregătit.",
+        "download": "Descarcă TXT",
+        "errorGeneric": "A apărut o eroare în timpul conversiei. Încearcă din nou.",
+        "errorFileType": "Alege un fișier PDF.",
+        "errorTooLarge": "Acest fișier este prea mare. Dimensiunea maximă este 20 MB."
+      },
+      "howTo": {
+        "heading": "Cum convertești PDF în text gratuit",
+        "steps": [
+          {
+            "title": "Încarcă",
+            "text": "Selectează fișierul PDF pe care vrei să îl convertești. Trage-l în caseta de mai sus sau caută-l pe dispozitivul tău."
+          },
+          {
+            "title": "Începe procesarea",
+            "text": "Convertorul nostru online gratuit citește stratul de text al PDF-ului tău și îl extrage într-un fișier .txt curat în câteva secunde."
+          },
+          {
+            "title": "Descarcă",
+            "text": "Noul tău fișier text va fi gata de descărcare imediat. După ce descărcarea este finalizată, orice fișiere rămase pe care le-ai încărcat vor fi șterse de pe serverul nostru."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Întrebări frecvente",
+        "items": [
+          {
+            "q": "Cum convertesc un PDF în text?",
+            "a": "Încarcă PDF-ul în caseta de mai sus, fă clic pe „Convertește în text” și descarcă fișierul .txt rezultat. Întregul proces durează doar câteva secunde."
+          },
+          {
+            "q": "Aspectul va fi păstrat?",
+            "a": "Extragem textul lizibil în ordinea citirii. Textul simplu nu poate conține coloane, tabele sau stiluri, așa că aspectele complexe sunt aplatizate în rânduri de text."
+          },
+          {
+            "q": "Pot converti un PDF scanat?",
+            "a": "Convertorul funcționează cel mai bine cu PDF-uri digitale bazate pe text. PDF-urile scanate sau care conțin doar imagini nu au un strat de text, așa că este posibil să nu se convertească încă — suportul OCR este planificat."
+          },
+          {
+            "q": "Fișierele mele sunt sigure și private?",
+            "a": "Fișierul tău este trimis printr-o conexiune criptată (SSL) și procesat automat fără ca cineva să îl examineze. Fișierele încărcate sunt șterse automat de pe serverele noastre în câteva ore."
+          },
+          {
+            "q": "Funcționează pe Windows, Mac și mobil?",
+            "a": "Da. PDFConvertMe rulează în întregime în browserul tău, așa că funcționează pe orice sistem de operare sau dispozitiv — Windows, Mac, Linux, Android și iOS."
+          }
+        ]
+      }
+    },
+    "pdfToAutocad": {
+      "slug": "pdf-to-autocad",
+      "title": "PDF în AutoCAD — Convertor PDF în DXF online gratuit",
+      "metaDescription": "Convertește PDF în AutoCAD online gratuit. Transformă PDF-urile vectoriale în desene DXF editabile pe care le poți deschide în AutoCAD în câteva secunde, fără instalare și fără înregistrare. Rapid și sigur.",
+      "h1": "Convertește PDF în AutoCAD GRATIS",
+      "subtitle": "Transformă PDF-urile vectoriale în desene DXF AutoCAD editabile în câteva secunde – gratuit, online și sigur.",
+      "uploader": {
+        "dropText": "Trage PDF-ul aici sau fă clic pentru a încărca",
+        "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
+        "button": "Convertește în DXF",
+        "converting": "Se convertește PDF-ul tău…",
+        "downloadReady": "Gata! Desenul tău DXF este pregătit.",
+        "download": "Descarcă DXF",
+        "errorGeneric": "A apărut o eroare în timpul conversiei. Încearcă din nou.",
+        "errorFileType": "Alege un fișier PDF.",
+        "errorTooLarge": "Acest fișier este prea mare. Dimensiunea maximă este 20 MB."
+      },
+      "howTo": {
+        "heading": "Cum convertești PDF în AutoCAD gratuit",
+        "steps": [
+          {
+            "title": "Încarcă",
+            "text": "Selectează fișierul PDF pe care vrei să îl convertești. Trage-l în caseta de mai sus sau caută-l pe dispozitivul tău."
+          },
+          {
+            "title": "Începe procesarea",
+            "text": "Convertorul nostru online gratuit extrage liniile vectoriale, formele și textul din PDF-ul tău și le reconstruiește ca entități CAD în câteva secunde."
+          },
+          {
+            "title": "Descarcă",
+            "text": "Noul tău desen DXF va fi gata de descărcare imediat — deschide-l în AutoCAD sau în orice aplicație CAD. După ce descărcarea este finalizată, orice fișiere rămase pe care le-ai încărcat vor fi șterse de pe serverul nostru."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Întrebări frecvente",
+        "items": [
+          {
+            "q": "Cum convertesc un PDF în AutoCAD?",
+            "a": "Încarcă PDF-ul în caseta de mai sus, fă clic pe „Convertește în DXF” și descarcă fișierul DXF rezultat. Deschide-l direct în AutoCAD sau în orice aplicație CAD. Întregul proces durează doar câteva secunde."
+          },
+          {
+            "q": "Primesc un fișier DWG sau DXF?",
+            "a": "Primești un fișier DXF. DWG este formatul binar proprietar al Autodesk, în timp ce DXF este formatul deschis de schimb CAD pe care AutoCAD și practic orice alt program CAD îl deschid nativ. Dacă ai nevoie, îl poți re-salva ca DWG din AutoCAD."
+          },
+          {
+            "q": "Ce se convertește?",
+            "a": "Geometria vectorială — linii, polilinii, dreptunghiuri și curbe — împreună cu textul este convertită în entități CAD editabile plasate la coordonatele lor originale. Culorile, straturile, grosimile liniilor și hașurile sunt simplificate."
+          },
+          {
+            "q": "Pot converti un PDF scanat?",
+            "a": "Nu. PDF-urile scanate sau care conțin doar imagini sunt imagini raster fără strat vectorial, așa că nu există linii de extras. Acest instrument funcționează cu PDF-uri vectoriale exportate din software CAD sau de proiectare."
+          },
+          {
+            "q": "Fișierele mele sunt sigure și private?",
+            "a": "Fișierul tău este trimis printr-o conexiune criptată (SSL) și procesat automat fără ca cineva să îl examineze. Fișierele încărcate sunt șterse automat de pe serverele noastre în câteva ore."
+          },
+          {
+            "q": "Funcționează pe Windows, Mac și mobil?",
+            "a": "Da. PDFConvertMe rulează în întregime în browserul tău, așa că funcționează pe orice sistem de operare sau dispozitiv — Windows, Mac, Linux, Android și iOS."
+          }
+        ]
+      }
+    },
+    "rotatePdf": {
+      "slug": "rotate-pdf",
+      "title": "Rotește PDF — Instrument online gratuit pentru rotirea PDF",
+      "metaDescription": "Rotește pagini PDF online gratuit. Rotește paginile unui PDF cu 90, 180 sau 270 de grade în câteva secunde, fără instalare și fără înregistrare. Rapid și sigur.",
+      "h1": "Rotește PDF GRATIS",
+      "subtitle": "Rotește paginile unui PDF cu 90, 180 sau 270 de grade în câteva secunde – gratuit, online și sigur.",
+      "paramPlaceholder": "Unghi de rotație: 90, 180 sau 270",
+      "uploader": {
+        "dropText": "Trage PDF-ul aici sau fă clic pentru a încărca",
+        "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
+        "button": "Rotește PDF",
+        "converting": "Se rotește PDF-ul tău…",
+        "downloadReady": "Gata! PDF-ul tău rotit este pregătit.",
+        "download": "Descarcă PDF",
+        "errorGeneric": "A apărut o eroare. Încearcă din nou.",
+        "errorFileType": "Alege un fișier PDF.",
+        "errorTooLarge": "Acest fișier este prea mare. Dimensiunea maximă este 20 MB."
+      },
+      "howTo": {
+        "heading": "Cum rotești un PDF gratuit",
+        "steps": [
+          {
+            "title": "Încarcă",
+            "text": "Selectează fișierul PDF pe care vrei să îl editezi. Trage-l în caseta de mai sus sau caută-l pe dispozitivul tău."
+          },
+          {
+            "title": "Începe procesarea",
+            "text": "Introdu unghiul de rotație — 90, 180 sau 270 de grade în sensul acelor de ceasornic — și instrumentul nostru online gratuit rotește fiecare pagină pentru tine în câteva secunde."
+          },
+          {
+            "title": "Descarcă",
+            "text": "Noul tău PDF va fi gata de descărcare imediat. După ce descărcarea este finalizată, orice fișiere rămase pe care le-ai încărcat vor fi șterse de pe serverul nostru."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Întrebări frecvente",
+        "items": [
+          {
+            "q": "Cum rotesc un PDF?",
+            "a": "Încarcă PDF-ul, introdu unghiul (90, 180 sau 270), fă clic pe „Rotește PDF” și descarcă fișierul rotit. Întregul proces durează doar câteva secunde."
+          },
+          {
+            "q": "Ce unghiuri pot folosi?",
+            "a": "Poți roti cu 90, 180 sau 270 de grade în sensul acelor de ceasornic. Unghiul este aplicat fiecărei pagini a documentului."
+          },
+          {
+            "q": "Instrumentul de rotire PDF este gratuit?",
+            "a": "Da. PDFConvertMe este complet gratuit de utilizat, fără înregistrare, fără abonament și fără taxe ascunse."
+          },
+          {
+            "q": "Fișierele mele sunt sigure și private?",
+            "a": "Fișierul tău este trimis printr-o conexiune criptată (SSL) și procesat automat fără ca cineva să îl examineze. Fișierele încărcate sunt șterse automat de pe serverele noastre în câteva ore."
+          },
+          {
+            "q": "Funcționează pe Windows, Mac și mobil?",
+            "a": "Da. PDFConvertMe rulează în întregime în browserul tău, așa că funcționează pe orice sistem de operare sau dispozitiv — Windows, Mac, Linux, Android și iOS."
+          }
+        ]
+      }
+    },
+    "flattenPdf": {
+      "slug": "flatten-pdf",
+      "title": "Aplatizează PDF — Instrument online gratuit pentru aplatizarea PDF",
+      "metaDescription": "Aplatizează fișiere PDF online gratuit. Îmbină câmpurile de formular și adnotările în pagină în câteva secunde, fără instalare și fără înregistrare. Rapid și sigur.",
+      "h1": "Aplatizează PDF GRATIS",
+      "subtitle": "Îmbină câmpurile de formular și adnotările în pagină astfel încât PDF-ul tău să nu poată fi editat – în câteva secunde, gratuit, online și sigur.",
+      "uploader": {
+        "dropText": "Trage PDF-ul aici sau fă clic pentru a încărca",
+        "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
+        "button": "Aplatizează PDF",
+        "converting": "Se aplatizează PDF-ul tău…",
+        "downloadReady": "Gata! PDF-ul tău aplatizat este pregătit.",
+        "download": "Descarcă PDF",
+        "errorGeneric": "A apărut o eroare. Încearcă din nou.",
+        "errorFileType": "Alege un fișier PDF.",
+        "errorTooLarge": "Acest fișier este prea mare. Dimensiunea maximă este 20 MB."
+      },
+      "howTo": {
+        "heading": "Cum aplatizezi un PDF gratuit",
+        "steps": [
+          {
+            "title": "Încarcă",
+            "text": "Selectează fișierul PDF pe care vrei să îl editezi. Trage-l în caseta de mai sus sau caută-l pe dispozitivul tău."
+          },
+          {
+            "title": "Începe procesarea",
+            "text": "Instrumentul nostru online gratuit îmbină câmpurile de formular în conținutul paginii astfel încât PDF-ul să arate la fel peste tot și să nu mai poată fi editat sau completat."
+          },
+          {
+            "title": "Descarcă",
+            "text": "Noul tău PDF va fi gata de descărcare imediat. După ce descărcarea este finalizată, orice fișiere rămase pe care le-ai încărcat vor fi șterse de pe serverul nostru."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Întrebări frecvente",
+        "items": [
+          {
+            "q": "Ce face aplatizarea unui PDF?",
+            "a": "Aplatizarea îmbină câmpurile de formular interactive în pagina însăși, astfel încât conținutul arată identic peste tot și nu mai poate fi editat sau completat."
+          },
+          {
+            "q": "Datele de formular completate de mine vor fi păstrate?",
+            "a": "Da. Valorile afișate în prezent în câmpurile de formular sunt fixate în pagină, așa că rămân vizibile — doar că nu mai pot fi modificate."
+          },
+          {
+            "q": "Instrumentul de aplatizare PDF este gratuit?",
+            "a": "Da. PDFConvertMe este complet gratuit de utilizat, fără înregistrare, fără abonament și fără taxe ascunse."
+          },
+          {
+            "q": "Fișierele mele sunt sigure și private?",
+            "a": "Fișierul tău este trimis printr-o conexiune criptată (SSL) și procesat automat fără ca cineva să îl examineze. Fișierele încărcate sunt șterse automat de pe serverele noastre în câteva ore."
+          },
+          {
+            "q": "Funcționează pe Windows, Mac și mobil?",
+            "a": "Da. PDFConvertMe rulează în întregime în browserul tău, așa că funcționează pe orice sistem de operare sau dispozitiv — Windows, Mac, Linux, Android și iOS."
+          }
+        ]
+      }
+    }
+  }
+}

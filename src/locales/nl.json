@@ -1,0 +1,1072 @@
+{
+  "lang": "nl",
+  "dir": "ltr",
+  "localeName": "Nederlands",
+  "site": {
+    "name": "PDFConvertMe",
+    "tagline": "Gratis online PDF-converter"
+  },
+  "nav": {
+    "home": "Home",
+    "allTools": "Alle tools",
+    "convertPdf": "PDF converteren",
+    "pdfToExcel": "PDF naar Excel",
+    "pdfToWord": "PDF naar Word",
+    "pdfToPpt": "PDF naar PowerPoint",
+    "jpgToPdf": "JPG naar PDF",
+    "pngToPdf": "PNG naar PDF",
+    "mdToPdf": "Markdown naar PDF",
+    "textToPdf": "TXT naar PDF",
+    "pdfToText": "PDF naar TXT",
+    "pdfToAutocad": "PDF naar AutoCAD",
+    "editPdf": "PDF bewerken",
+    "mergePdf": "PDF samenvoegen",
+    "splitPdf": "PDF splitsen",
+    "deletePdfPages": "PDF-pagina's verwijderen",
+    "compressPdf": "PDF comprimeren",
+    "rotatePdf": "PDF roteren",
+    "flattenPdf": "PDF afvlakken"
+  },
+  "footer": {
+    "rights": "Alle rechten voorbehouden.",
+    "tagline": "Gratis online bestandsconverter voor PDF-, Excel-, Word-, PowerPoint- en afbeeldingsbestanden. Snelle, veilige documentconversie zonder downloads, zonder registratie en met onbeperkt gebruik.",
+    "legalHeading": "Juridisch",
+    "privacy": "Privacybeleid",
+    "terms": "Algemene voorwaarden",
+    "sitemap": "Sitemap",
+    "toolsHeading": "Tools"
+  },
+  "common": {
+    "languageLabel": "Taal",
+    "relatedTools": "Gerelateerde tools",
+    "trustNote": "🔒 {type}-bestanden worden via SSL verwerkt en binnen enkele uren verwijderd — geen registratie"
+  },
+  "meta": {
+    "manifestDescription": "Converteer PDF gratis naar Excel – snel, online en veilig.",
+    "notFoundTitle": "404 — Pagina niet gevonden | PDFConvertMe",
+    "notFoundDescription": "De pagina die je zoekt, kon niet worden gevonden.",
+    "notFoundText": "Sorry, de pagina die je zoekt bestaat niet of is verplaatst.",
+    "notFoundHome": "Terug naar de startpagina"
+  },
+  "pages": {
+    "home": {
+      "slug": "",
+      "title": "PDFConvertMe — Gratis online PDF-converter tools",
+      "metaDescription": "Gratis online PDF-tools van PDFConvertMe. Converteer PDF naar Excel, PDF naar Word en meer – snel, nauwkeurig, veilig en gratis zonder registratie.",
+      "h1": "Gratis online PDF-tools",
+      "subtitle": "Converteer je PDF's in enkele seconden – gratis, online en veilig. Kies een tool om te beginnen.",
+      "toolsHeading": "Kies een tool",
+      "tools": [
+        {
+          "id": "pdfToExcel",
+          "name": "PDF naar Excel",
+          "description": "Converteer PDF-tabellen naar volledig bewerkbare XLSX-spreadsheets.",
+          "badge": ""
+        },
+        {
+          "id": "pdfToWord",
+          "name": "PDF naar Word",
+          "description": "Zet PDF-documenten om in bewerkbare Word-bestanden (DOCX).",
+          "badge": ""
+        },
+        {
+          "id": "pdfToPpt",
+          "name": "PDF naar PowerPoint",
+          "description": "Converteer PDF-pagina's naar bewerkbare PowerPoint-dia's (PPTX).",
+          "badge": ""
+        },
+        {
+          "id": "jpgToPdf",
+          "name": "JPG naar PDF",
+          "description": "Zet een JPG-afbeelding om in een PDF-document.",
+          "badge": ""
+        },
+        {
+          "id": "pngToPdf",
+          "name": "PNG naar PDF",
+          "description": "Zet een PNG-afbeelding om in een PDF-document.",
+          "badge": ""
+        },
+        {
+          "id": "mdToPdf",
+          "name": "Markdown naar PDF",
+          "description": "Converteer een Markdown-bestand (.md) naar een opgemaakte PDF.",
+          "badge": "Nieuw"
+        },
+        {
+          "id": "textToPdf",
+          "name": "TXT naar PDF",
+          "description": "Zet een tekstbestand (.txt) om in een PDF-document.",
+          "badge": "Nieuw"
+        },
+        {
+          "id": "pdfToText",
+          "name": "PDF naar TXT",
+          "description": "Haal de tekst uit een PDF naar een .txt-bestand.",
+          "badge": "Nieuw"
+        },
+        {
+          "id": "pdfToAutocad",
+          "name": "PDF naar AutoCAD",
+          "description": "Converteer een vector-PDF naar een bewerkbare AutoCAD DXF-tekening.",
+          "badge": "Nieuw"
+        },
+        {
+          "id": "mergePdf",
+          "name": "PDF samenvoegen",
+          "description": "Combineer meerdere PDF-bestanden tot één document.",
+          "badge": "Nieuw"
+        },
+        {
+          "id": "splitPdf",
+          "name": "PDF splitsen",
+          "description": "Splits een PDF in afzonderlijke bestanden van één pagina (ZIP).",
+          "badge": "Nieuw"
+        },
+        {
+          "id": "deletePdfPages",
+          "name": "PDF-pagina's verwijderen",
+          "description": "Verwijder specifieke pagina's uit een PDF-document.",
+          "badge": "Nieuw"
+        },
+        {
+          "id": "compressPdf",
+          "name": "PDF comprimeren",
+          "description": "Verklein de bestandsgrootte van een PDF-document.",
+          "badge": "Nieuw"
+        },
+        {
+          "id": "rotatePdf",
+          "name": "PDF roteren",
+          "description": "Roteer alle pagina's van een PDF met 90, 180 of 270 graden.",
+          "badge": "Nieuw"
+        },
+        {
+          "id": "flattenPdf",
+          "name": "PDF afvlakken",
+          "description": "Voeg formuliervelden samen met de pagina zodat een PDF niet meer kan worden bewerkt.",
+          "badge": "Nieuw"
+        }
+      ]
+    },
+    "pdfToExcel": {
+      "slug": "pdf-to-excel",
+      "title": "PDF naar Excel converteren — Gratis online PDF naar Excel-converter (XLSX)",
+      "metaDescription": "Converteer PDF online gratis naar Excel. Zet PDF-bestanden in enkele seconden om in bewerkbare XLSX-spreadsheets, zonder installatie of registratie. Snelle, nauwkeurige en veilige bestandsconversie op elk apparaat.",
+      "h1": "Converteer PDF GRATIS naar Excel",
+      "subtitle": "Zet PDF-bestanden in enkele seconden om in volledig bewerkbare Excel-spreadsheets (XLSX) – gratis, online en veilig.",
+      "uploader": {
+        "dropText": "Sleep je PDF hierheen of klik om te uploaden",
+        "hint": "Maximale bestandsgrootte: 20 MB · Je bestand wordt veilig verwerkt",
+        "button": "Converteren naar Excel",
+        "converting": "Je PDF converteren…",
+        "downloadReady": "Klaar! Je Excel-spreadsheet is gereed.",
+        "download": "XLSX downloaden",
+        "errorGeneric": "Er is iets misgegaan tijdens de conversie. Probeer het opnieuw.",
+        "errorFileType": "Kies een PDF-bestand.",
+        "errorTooLarge": "Dat bestand is te groot. De maximale grootte is 20 MB."
+      },
+      "howTo": {
+        "heading": "Hoe je bestanden gratis naar en van PDF converteert",
+        "steps": [
+          {
+            "title": "Uploaden",
+            "text": "Selecteer het PDF-bestand dat je wilt converteren. Sleep het naar het vak hierboven of blader op je apparaat."
+          },
+          {
+            "title": "Start de verwerking",
+            "text": "Onze gratis online PDF-converter converteert je PDF-document in enkele seconden naar Excel en behoudt daarbij nauwkeurig je tabellen, rijen en kolommen."
+          },
+          {
+            "title": "Downloaden",
+            "text": "Je nieuwe Excel-document is meteen klaar om te downloaden. Zodra het downloaden is voltooid, worden eventuele resterende bestanden die je hebt geüpload van onze server verwijderd."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Veelgestelde vragen",
+        "items": [
+          {
+            "q": "Hoe converteer ik een PDF naar Excel?",
+            "a": "Upload je PDF in het vak hierboven, klik op “Converteren naar Excel” en download de resulterende XLSX-spreadsheet. Het hele proces duurt slechts enkele seconden."
+          },
+          {
+            "q": "Is de PDF-naar-Excel-converter gratis?",
+            "a": "Ja. PDFConvertMe is volledig gratis te gebruiken, zonder registratie, zonder abonnement en zonder verborgen kosten."
+          },
+          {
+            "q": "Blijven mijn tabellen, rijen en kolommen behouden?",
+            "a": "Ja. We detecteren de positie van elk stukje tekst en bouwen de rijen en kolommen opnieuw op tot een echte spreadsheet, en getallen blijven getallen zodat je er meteen mee kunt rekenen."
+          },
+          {
+            "q": "Zijn mijn bestanden veilig en privé?",
+            "a": "Je bestand wordt verzonden via een versleutelde (SSL) verbinding en automatisch verwerkt zonder dat iemand het bekijkt. Geüploade bestanden worden automatisch binnen enkele uren van onze servers verwijderd."
+          },
+          {
+            "q": "Kan ik een gescande PDF converteren?",
+            "a": "De converter werkt het best met digitale, op tekst gebaseerde PDF's. Gescande PDF's of PDF's met alleen afbeeldingen hebben geen tekstlaag, dus mogelijk worden ze nog niet geconverteerd — OCR-ondersteuning is gepland."
+          },
+          {
+            "q": "Werkt het op Windows, Mac en mobiel?",
+            "a": "Ja. PDFConvertMe draait volledig in je browser en werkt dus op elk besturingssysteem of apparaat — Windows, Mac, Linux, Android en iOS."
+          }
+        ]
+      }
+    },
+    "pdfToWord": {
+      "slug": "pdf-to-word",
+      "title": "PDF naar Word converteren — Gratis online PDF naar Word-converter (DOCX)",
+      "metaDescription": "Converteer PDF online gratis naar Word. Zet PDF-bestanden in enkele seconden om in bewerkbare Word-documenten (DOCX), zonder installatie of registratie. Snel, nauwkeurig en veilig.",
+      "h1": "Converteer PDF GRATIS naar Word",
+      "subtitle": "Zet PDF-bestanden in enkele seconden om in volledig bewerkbare Word-documenten (DOCX) – gratis, online en veilig.",
+      "uploader": {
+        "dropText": "Sleep je PDF hierheen of klik om te uploaden",
+        "hint": "Maximale bestandsgrootte: 20 MB · Je bestand wordt veilig verwerkt",
+        "button": "Converteren naar Word",
+        "converting": "Je PDF converteren…",
+        "downloadReady": "Klaar! Je Word-document is gereed.",
+        "download": "DOCX downloaden",
+        "errorGeneric": "Er is iets misgegaan tijdens de conversie. Probeer het opnieuw.",
+        "errorFileType": "Kies een PDF-bestand.",
+        "errorTooLarge": "Dat bestand is te groot. De maximale grootte is 20 MB."
+      },
+      "howTo": {
+        "heading": "Hoe je PDF gratis naar Word converteert",
+        "steps": [
+          {
+            "title": "Uploaden",
+            "text": "Selecteer het PDF-bestand dat je wilt converteren. Sleep het naar het vak hierboven of blader op je apparaat."
+          },
+          {
+            "title": "Start de verwerking",
+            "text": "Onze gratis online converter haalt de tekst uit je PDF en bouwt deze in enkele seconden opnieuw op in een bewerkbaar Word-document."
+          },
+          {
+            "title": "Downloaden",
+            "text": "Je nieuwe Word-document is meteen klaar om te downloaden. Zodra het downloaden is voltooid, worden eventuele resterende bestanden die je hebt geüpload van onze server verwijderd."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Veelgestelde vragen",
+        "items": [
+          {
+            "q": "Hoe converteer ik een PDF naar Word?",
+            "a": "Upload je PDF in het vak hierboven, klik op “Converteren naar Word” en download het resulterende DOCX-document. Het hele proces duurt slechts enkele seconden."
+          },
+          {
+            "q": "Is de PDF-naar-Word-converter gratis?",
+            "a": "Ja. PDFConvertMe is volledig gratis te gebruiken, zonder registratie, zonder abonnement en zonder verborgen kosten."
+          },
+          {
+            "q": "Is mijn tekst bewerkbaar in Word?",
+            "a": "Ja. We halen de tekst uit je PDF en plaatsen deze in een bewerkbaar Word-document zodat je het vrij kunt wijzigen, kopiëren en opnieuw opmaken."
+          },
+          {
+            "q": "Zijn mijn bestanden veilig en privé?",
+            "a": "Je bestand wordt verzonden via een versleutelde (SSL) verbinding en automatisch verwerkt zonder dat iemand het bekijkt. Geüploade bestanden worden automatisch binnen enkele uren van onze servers verwijderd."
+          },
+          {
+            "q": "Kan ik een gescande PDF converteren?",
+            "a": "De converter werkt het best met digitale, op tekst gebaseerde PDF's. Gescande PDF's of PDF's met alleen afbeeldingen hebben geen tekstlaag, dus mogelijk worden ze nog niet geconverteerd — OCR-ondersteuning is gepland."
+          },
+          {
+            "q": "Werkt het op Windows, Mac en mobiel?",
+            "a": "Ja. PDFConvertMe draait volledig in je browser en werkt dus op elk besturingssysteem of apparaat — Windows, Mac, Linux, Android en iOS."
+          }
+        ]
+      }
+    },
+    "pdfToPpt": {
+      "slug": "pdf-to-ppt",
+      "title": "PDF naar PowerPoint converteren — Gratis online PDF naar PPT-converter (PPTX)",
+      "metaDescription": "Converteer PDF online gratis naar PowerPoint. Zet PDF-pagina's in enkele seconden om in bewerkbare PPTX-dia's, zonder installatie of registratie. Snel, nauwkeurig en veilig.",
+      "h1": "Converteer PDF GRATIS naar PowerPoint",
+      "subtitle": "Zet PDF-bestanden in enkele seconden om in bewerkbare PowerPoint-presentaties (PPTX) – gratis, online en veilig.",
+      "uploader": {
+        "dropText": "Sleep je PDF hierheen of klik om te uploaden",
+        "hint": "Maximale bestandsgrootte: 20 MB · Je bestand wordt veilig verwerkt",
+        "button": "Converteren naar PowerPoint",
+        "converting": "Je PDF converteren…",
+        "downloadReady": "Klaar! Je PowerPoint-presentatie is gereed.",
+        "download": "PPTX downloaden",
+        "errorGeneric": "Er is iets misgegaan tijdens de conversie. Probeer het opnieuw.",
+        "errorFileType": "Kies een PDF-bestand.",
+        "errorTooLarge": "Dat bestand is te groot. De maximale grootte is 20 MB."
+      },
+      "howTo": {
+        "heading": "Hoe je PDF gratis naar PowerPoint converteert",
+        "steps": [
+          {
+            "title": "Uploaden",
+            "text": "Selecteer het PDF-bestand dat je wilt converteren. Sleep het naar het vak hierboven of blader op je apparaat."
+          },
+          {
+            "title": "Start de verwerking",
+            "text": "Onze gratis online converter haalt de inhoud uit je PDF en zet elke pagina in enkele seconden om in een bewerkbare PowerPoint-dia."
+          },
+          {
+            "title": "Downloaden",
+            "text": "Je nieuwe PowerPoint-presentatie is meteen klaar om te downloaden. Zodra het downloaden is voltooid, worden eventuele resterende bestanden die je hebt geüpload van onze server verwijderd."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Veelgestelde vragen",
+        "items": [
+          {
+            "q": "Hoe converteer ik een PDF naar PowerPoint?",
+            "a": "Upload je PDF in het vak hierboven, klik op “Converteren naar PowerPoint” en download de resulterende PPTX-presentatie. Het hele proces duurt slechts enkele seconden."
+          },
+          {
+            "q": "Is de PDF-naar-PowerPoint-converter gratis?",
+            "a": "Ja. PDFConvertMe is volledig gratis te gebruiken, zonder registratie, zonder abonnement en zonder verborgen kosten."
+          },
+          {
+            "q": "Zijn de dia's bewerkbaar?",
+            "a": "Ja. We plaatsen de tekst van elke PDF-pagina op een eigen bewerkbare PowerPoint-dia zodat je deze vrij kunt bewerken."
+          },
+          {
+            "q": "Zijn mijn bestanden veilig en privé?",
+            "a": "Je bestand wordt verzonden via een versleutelde (SSL) verbinding en automatisch verwerkt zonder dat iemand het bekijkt. Geüploade bestanden worden automatisch binnen enkele uren van onze servers verwijderd."
+          },
+          {
+            "q": "Kan ik een gescande PDF converteren?",
+            "a": "De converter werkt het best met digitale, op tekst gebaseerde PDF's. Gescande PDF's of PDF's met alleen afbeeldingen hebben geen tekstlaag, dus mogelijk worden ze nog niet geconverteerd — OCR-ondersteuning is gepland."
+          },
+          {
+            "q": "Werkt het op Windows, Mac en mobiel?",
+            "a": "Ja. PDFConvertMe draait volledig in je browser en werkt dus op elk besturingssysteem of apparaat — Windows, Mac, Linux, Android en iOS."
+          }
+        ]
+      }
+    },
+    "jpgToPdf": {
+      "slug": "jpg-to-pdf",
+      "title": "JPG naar PDF converteren — Gratis online JPG naar PDF-converter",
+      "metaDescription": "Converteer JPG online gratis naar PDF. Zet je JPG-afbeeldingen in enkele seconden om in een PDF-document, zonder installatie of registratie. Snel, veilig en werkt op elk apparaat.",
+      "h1": "Converteer JPG GRATIS naar PDF",
+      "subtitle": "Zet je JPG-afbeeldingen in enkele seconden om in een PDF-document – gratis, online en veilig.",
+      "uploader": {
+        "dropText": "Sleep je JPG hierheen of klik om te uploaden",
+        "hint": "Maximale bestandsgrootte: 20 MB · Je bestand wordt veilig verwerkt",
+        "button": "Converteren naar PDF",
+        "converting": "Je afbeelding converteren…",
+        "downloadReady": "Klaar! Je PDF is gereed.",
+        "download": "PDF downloaden",
+        "errorGeneric": "Er is iets misgegaan tijdens de conversie. Probeer het opnieuw.",
+        "errorFileType": "Kies een JPG-afbeelding.",
+        "errorTooLarge": "Dat bestand is te groot. De maximale grootte is 20 MB."
+      },
+      "howTo": {
+        "heading": "Hoe je JPG gratis naar PDF converteert",
+        "steps": [
+          {
+            "title": "Uploaden",
+            "text": "Selecteer de JPG-afbeelding die je wilt converteren. Sleep deze naar het vak hierboven of blader op je apparaat."
+          },
+          {
+            "title": "Start de verwerking",
+            "text": "Onze gratis online converter plaatst je afbeelding in enkele seconden op een nette PDF-pagina met de juiste afmetingen."
+          },
+          {
+            "title": "Downloaden",
+            "text": "Je nieuwe PDF is meteen klaar om te downloaden. Zodra het downloaden is voltooid, worden eventuele resterende bestanden die je hebt geüpload van onze server verwijderd."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Veelgestelde vragen",
+        "items": [
+          {
+            "q": "Hoe converteer ik een JPG naar PDF?",
+            "a": "Upload je JPG in het vak hierboven, klik op “Converteren naar PDF” en download de resulterende PDF. Het hele proces duurt slechts enkele seconden."
+          },
+          {
+            "q": "Is de JPG-naar-PDF-converter gratis?",
+            "a": "Ja. PDFConvertMe is volledig gratis te gebruiken, zonder registratie, zonder abonnement en zonder verborgen kosten."
+          },
+          {
+            "q": "Blijft mijn beeldkwaliteit behouden?",
+            "a": "Ja. Je afbeelding wordt in volledige kwaliteit in de PDF ingesloten en geschaald om zonder vervorming op de pagina te passen."
+          },
+          {
+            "q": "Zijn mijn bestanden veilig en privé?",
+            "a": "Je bestand wordt verzonden via een versleutelde (SSL) verbinding en automatisch verwerkt zonder dat iemand het bekijkt. Geüploade bestanden worden automatisch binnen enkele uren van onze servers verwijderd."
+          },
+          {
+            "q": "Werkt het op Windows, Mac en mobiel?",
+            "a": "Ja. PDFConvertMe draait volledig in je browser en werkt dus op elk besturingssysteem of apparaat — Windows, Mac, Linux, Android en iOS."
+          }
+        ]
+      }
+    },
+    "pngToPdf": {
+      "slug": "png-to-pdf",
+      "title": "PNG naar PDF converteren — Gratis online PNG naar PDF-converter",
+      "metaDescription": "Converteer PNG online gratis naar PDF. Zet je PNG-afbeeldingen in enkele seconden om in een PDF-document, zonder installatie of registratie. Snel, veilig en werkt op elk apparaat.",
+      "h1": "Converteer PNG GRATIS naar PDF",
+      "subtitle": "Zet je PNG-afbeeldingen in enkele seconden om in een PDF-document – gratis, online en veilig.",
+      "uploader": {
+        "dropText": "Sleep je PNG hierheen of klik om te uploaden",
+        "hint": "Maximale bestandsgrootte: 20 MB · Je bestand wordt veilig verwerkt",
+        "button": "Converteren naar PDF",
+        "converting": "Je afbeelding converteren…",
+        "downloadReady": "Klaar! Je PDF is gereed.",
+        "download": "PDF downloaden",
+        "errorGeneric": "Er is iets misgegaan tijdens de conversie. Probeer het opnieuw.",
+        "errorFileType": "Kies een PNG-afbeelding.",
+        "errorTooLarge": "Dat bestand is te groot. De maximale grootte is 20 MB."
+      },
+      "howTo": {
+        "heading": "Hoe je PNG gratis naar PDF converteert",
+        "steps": [
+          {
+            "title": "Uploaden",
+            "text": "Selecteer de PNG-afbeelding die je wilt converteren. Sleep deze naar het vak hierboven of blader op je apparaat."
+          },
+          {
+            "title": "Start de verwerking",
+            "text": "Onze gratis online converter plaatst je afbeelding in enkele seconden op een nette PDF-pagina met de juiste afmetingen."
+          },
+          {
+            "title": "Downloaden",
+            "text": "Je nieuwe PDF is meteen klaar om te downloaden. Zodra het downloaden is voltooid, worden eventuele resterende bestanden die je hebt geüpload van onze server verwijderd."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Veelgestelde vragen",
+        "items": [
+          {
+            "q": "Hoe converteer ik een PNG naar PDF?",
+            "a": "Upload je PNG in het vak hierboven, klik op “Converteren naar PDF” en download de resulterende PDF. Het hele proces duurt slechts enkele seconden."
+          },
+          {
+            "q": "Is de PNG-naar-PDF-converter gratis?",
+            "a": "Ja. PDFConvertMe is volledig gratis te gebruiken, zonder registratie, zonder abonnement en zonder verborgen kosten."
+          },
+          {
+            "q": "Wordt transparantie verwerkt?",
+            "a": "Je PNG wordt in de PDF ingesloten en geschaald om op de pagina te passen; transparante delen verschijnen op een witte pagina-achtergrond."
+          },
+          {
+            "q": "Zijn mijn bestanden veilig en privé?",
+            "a": "Je bestand wordt verzonden via een versleutelde (SSL) verbinding en automatisch verwerkt zonder dat iemand het bekijkt. Geüploade bestanden worden automatisch binnen enkele uren van onze servers verwijderd."
+          },
+          {
+            "q": "Werkt het op Windows, Mac en mobiel?",
+            "a": "Ja. PDFConvertMe draait volledig in je browser en werkt dus op elk besturingssysteem of apparaat — Windows, Mac, Linux, Android en iOS."
+          }
+        ]
+      }
+    },
+    "mergePdf": {
+      "slug": "merge-pdf",
+      "title": "PDF samenvoegen — Gratis online tool om PDF samen te voegen",
+      "metaDescription": "Voeg PDF-bestanden online gratis samen. Combineer meerdere PDF's in enkele seconden tot één document, zonder installatie of registratie. Snel en veilig.",
+      "h1": "Voeg PDF GRATIS samen",
+      "subtitle": "Combineer meerdere PDF-bestanden in enkele seconden tot één document – gratis, online en veilig.",
+      "uploader": {
+        "dropText": "Sleep je PDF's hierheen of klik om te uploaden",
+        "hint": "Selecteer 2 of meer PDF's · Maximaal 40 MB totaal · Veilig verwerkt",
+        "button": "PDF's samenvoegen",
+        "converting": "Je PDF's samenvoegen…",
+        "downloadReady": "Klaar! Je samengevoegde PDF is gereed.",
+        "download": "PDF downloaden",
+        "errorGeneric": "Er is iets misgegaan tijdens het samenvoegen. Probeer het opnieuw.",
+        "errorFileType": "Kies PDF-bestanden.",
+        "errorTooLarge": "Die bestanden zijn te groot. Het maximale totaal is 40 MB.",
+        "errorMin": "Selecteer minstens twee PDF-bestanden."
+      },
+      "howTo": {
+        "heading": "Hoe je PDF-bestanden gratis samenvoegt",
+        "steps": [
+          {
+            "title": "Uploaden",
+            "text": "Selecteer twee of meer PDF-bestanden die je wilt combineren. Sleep ze naar het vak hierboven of blader op je apparaat."
+          },
+          {
+            "title": "Start de verwerking",
+            "text": "Onze gratis online tool voegt je PDF's, in de door jou gekozen volgorde, in enkele seconden samen tot één document."
+          },
+          {
+            "title": "Downloaden",
+            "text": "Je samengevoegde PDF is meteen klaar om te downloaden. Zodra het downloaden is voltooid, worden eventuele resterende bestanden die je hebt geüpload van onze server verwijderd."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Veelgestelde vragen",
+        "items": [
+          {
+            "q": "Hoe voeg ik PDF-bestanden samen?",
+            "a": "Upload twee of meer PDF's in het vak hierboven, klik op “PDF's samenvoegen” en download het gecombineerde document. Het hele proces duurt slechts enkele seconden."
+          },
+          {
+            "q": "Is de tool om PDF samen te voegen gratis?",
+            "a": "Ja. PDFConvertMe is volledig gratis te gebruiken, zonder registratie, zonder abonnement en zonder verborgen kosten."
+          },
+          {
+            "q": "In welke volgorde worden de PDF's gecombineerd?",
+            "a": "Ze worden samengevoegd in de volgorde waarin je ze selecteert, dus kies je bestanden in de volgorde waarin je ze wilt laten verschijnen."
+          },
+          {
+            "q": "Zijn mijn bestanden veilig en privé?",
+            "a": "Je bestanden worden verzonden via een versleutelde (SSL) verbinding en automatisch verwerkt zonder dat iemand ze bekijkt. Geüploade bestanden worden automatisch binnen enkele uren van onze servers verwijderd."
+          },
+          {
+            "q": "Werkt het op Windows, Mac en mobiel?",
+            "a": "Ja. PDFConvertMe draait volledig in je browser en werkt dus op elk besturingssysteem of apparaat — Windows, Mac, Linux, Android en iOS."
+          }
+        ]
+      }
+    },
+    "splitPdf": {
+      "slug": "split-pdf",
+      "title": "PDF splitsen — Gratis online tool om PDF te splitsen",
+      "metaDescription": "Splits PDF-bestanden online gratis. Scheid een PDF in enkele seconden in afzonderlijke bestanden van één pagina, zonder installatie of registratie. Snel en veilig.",
+      "h1": "Splits PDF GRATIS",
+      "subtitle": "Splits een PDF in enkele seconden in afzonderlijke bestanden van één pagina – gratis, online en veilig.",
+      "uploader": {
+        "dropText": "Sleep je PDF hierheen of klik om te uploaden",
+        "hint": "Maximale bestandsgrootte: 20 MB · Je bestand wordt veilig verwerkt",
+        "button": "PDF splitsen",
+        "converting": "Je PDF splitsen…",
+        "downloadReady": "Klaar! Je gesplitste pagina's (ZIP) zijn gereed.",
+        "download": "ZIP downloaden",
+        "errorGeneric": "Er is iets misgegaan tijdens het splitsen. Probeer het opnieuw.",
+        "errorFileType": "Kies een PDF-bestand.",
+        "errorTooLarge": "Dat bestand is te groot. De maximale grootte is 20 MB."
+      },
+      "howTo": {
+        "heading": "Hoe je een PDF gratis splitst",
+        "steps": [
+          {
+            "title": "Uploaden",
+            "text": "Selecteer het PDF-bestand dat je wilt splitsen. Sleep het naar het vak hierboven of blader op je apparaat."
+          },
+          {
+            "title": "Start de verwerking",
+            "text": "Onze gratis online tool scheidt elke pagina van je PDF in een eigen bestand en bundelt ze in enkele seconden in een ZIP."
+          },
+          {
+            "title": "Downloaden",
+            "text": "Je ZIP met PDF's van één pagina is meteen klaar om te downloaden. Zodra het downloaden is voltooid, worden eventuele resterende bestanden die je hebt geüpload van onze server verwijderd."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Veelgestelde vragen",
+        "items": [
+          {
+            "q": "Hoe splits ik een PDF?",
+            "a": "Upload je PDF in het vak hierboven, klik op “PDF splitsen” en download de resulterende ZIP — die bevat één PDF per pagina. Het hele proces duurt slechts enkele seconden."
+          },
+          {
+            "q": "Is de tool om PDF te splitsen gratis?",
+            "a": "Ja. PDFConvertMe is volledig gratis te gebruiken, zonder registratie, zonder abonnement en zonder verborgen kosten."
+          },
+          {
+            "q": "Wat krijg ik terug?",
+            "a": "Een ZIP-bestand met elke pagina van je PDF als een afzonderlijke PDF van één pagina (page-1.pdf, page-2.pdf, enzovoort)."
+          },
+          {
+            "q": "Zijn mijn bestanden veilig en privé?",
+            "a": "Je bestand wordt verzonden via een versleutelde (SSL) verbinding en automatisch verwerkt zonder dat iemand het bekijkt. Geüploade bestanden worden automatisch binnen enkele uren van onze servers verwijderd."
+          },
+          {
+            "q": "Werkt het op Windows, Mac en mobiel?",
+            "a": "Ja. PDFConvertMe draait volledig in je browser en werkt dus op elk besturingssysteem of apparaat — Windows, Mac, Linux, Android en iOS."
+          }
+        ]
+      }
+    },
+    "deletePdfPages": {
+      "slug": "delete-pdf-pages",
+      "title": "PDF-pagina's verwijderen — Gratis online tool om PDF-pagina's te verwijderen",
+      "metaDescription": "Verwijder pagina's uit een PDF online gratis. Verwijder specifieke pagina's in enkele seconden uit je PDF, zonder installatie of registratie. Snel en veilig.",
+      "h1": "Verwijder PDF-pagina's GRATIS",
+      "subtitle": "Verwijder specifieke pagina's in enkele seconden uit een PDF-document – gratis, online en veilig.",
+      "paramPlaceholder": "Te verwijderen pagina's, bijv. 2, 5-7",
+      "uploader": {
+        "dropText": "Sleep je PDF hierheen of klik om te uploaden",
+        "hint": "Maximale bestandsgrootte: 20 MB · Je bestand wordt veilig verwerkt",
+        "button": "Pagina's verwijderen",
+        "converting": "Pagina's verwijderen…",
+        "downloadReady": "Klaar! Je bewerkte PDF is gereed.",
+        "download": "PDF downloaden",
+        "errorGeneric": "Er is iets misgegaan. Probeer het opnieuw.",
+        "errorFileType": "Kies een PDF-bestand.",
+        "errorTooLarge": "Dat bestand is te groot. De maximale grootte is 20 MB."
+      },
+      "howTo": {
+        "heading": "Hoe je pagina's gratis uit een PDF verwijdert",
+        "steps": [
+          {
+            "title": "Uploaden",
+            "text": "Selecteer het PDF-bestand dat je wilt bewerken. Sleep het naar het vak hierboven of blader op je apparaat."
+          },
+          {
+            "title": "Kies pagina's",
+            "text": "Typ de pagina's die je wilt verwijderen — zowel afzonderlijke pagina's als reeksen werken, bijvoorbeeld 2, 5-7."
+          },
+          {
+            "title": "Downloaden",
+            "text": "Je nieuwe PDF zonder die pagina's is meteen klaar om te downloaden. Zodra het downloaden is voltooid, worden eventuele resterende bestanden die je hebt geüpload van onze server verwijderd."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Veelgestelde vragen",
+        "items": [
+          {
+            "q": "Hoe verwijder ik pagina's uit een PDF?",
+            "a": "Upload je PDF, voer de te verwijderen pagina's in (bijv. 2, 5-7), klik op “Pagina's verwijderen” en download de bewerkte PDF. Het hele proces duurt slechts enkele seconden."
+          },
+          {
+            "q": "Hoe geef ik de pagina's op?",
+            "a": "Gebruik paginanummers vanaf 1, gescheiden door komma's. Je kunt afzonderlijke pagina's en reeksen combineren, bijvoorbeeld: 1, 4, 8-10."
+          },
+          {
+            "q": "Is de tool om PDF-pagina's te verwijderen gratis?",
+            "a": "Ja. PDFConvertMe is volledig gratis te gebruiken, zonder registratie, zonder abonnement en zonder verborgen kosten."
+          },
+          {
+            "q": "Zijn mijn bestanden veilig en privé?",
+            "a": "Je bestand wordt verzonden via een versleutelde (SSL) verbinding en automatisch verwerkt zonder dat iemand het bekijkt. Geüploade bestanden worden automatisch binnen enkele uren van onze servers verwijderd."
+          },
+          {
+            "q": "Werkt het op Windows, Mac en mobiel?",
+            "a": "Ja. PDFConvertMe draait volledig in je browser en werkt dus op elk besturingssysteem of apparaat — Windows, Mac, Linux, Android en iOS."
+          }
+        ]
+      }
+    },
+    "compressPdf": {
+      "slug": "compress-pdf",
+      "title": "PDF comprimeren — Gratis online PDF-compressor",
+      "metaDescription": "Comprimeer PDF-bestanden online gratis. Verklein de grootte van je PDF in enkele seconden, zonder installatie of registratie. Snel en veilig.",
+      "h1": "Comprimeer PDF GRATIS",
+      "subtitle": "Verklein de grootte van je PDF in enkele seconden – gratis, online en veilig.",
+      "uploader": {
+        "dropText": "Sleep je PDF hierheen of klik om te uploaden",
+        "hint": "Maximale bestandsgrootte: 20 MB · Je bestand wordt veilig verwerkt",
+        "button": "PDF comprimeren",
+        "converting": "Je PDF comprimeren…",
+        "downloadReady": "Klaar! Je gecomprimeerde PDF is gereed.",
+        "download": "PDF downloaden",
+        "errorGeneric": "Er is iets misgegaan tijdens het comprimeren. Probeer het opnieuw.",
+        "errorFileType": "Kies een PDF-bestand.",
+        "errorTooLarge": "Dat bestand is te groot. De maximale grootte is 20 MB."
+      },
+      "howTo": {
+        "heading": "Hoe je een PDF gratis comprimeert",
+        "steps": [
+          {
+            "title": "Uploaden",
+            "text": "Selecteer het PDF-bestand dat je wilt comprimeren. Sleep het naar het vak hierboven of blader op je apparaat."
+          },
+          {
+            "title": "Start de verwerking",
+            "text": "Onze gratis online tool optimaliseert de interne structuur van je PDF om de bestandsgrootte in enkele seconden te verkleinen."
+          },
+          {
+            "title": "Downloaden",
+            "text": "Je kleinere PDF is meteen klaar om te downloaden. Zodra het downloaden is voltooid, worden eventuele resterende bestanden die je hebt geüpload van onze server verwijderd."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Veelgestelde vragen",
+        "items": [
+          {
+            "q": "Hoe comprimeer ik een PDF?",
+            "a": "Upload je PDF in het vak hierboven, klik op “PDF comprimeren” en download het kleinere bestand. Het hele proces duurt slechts enkele seconden."
+          },
+          {
+            "q": "Hoeveel kleiner wordt mijn PDF?",
+            "a": "Dat hangt van het bestand af. We optimaliseren de interne structuur van de PDF om de grootte te verkleinen, dus PDF's die nog niet geoptimaliseerd zijn kunnen merkbaar kleiner worden, terwijl sterk geoptimaliseerde of beeldrijke PDF's minder kleiner worden. We leveren nooit een bestand terug dat groter is dan het origineel."
+          },
+          {
+            "q": "Is de PDF-compressor gratis?",
+            "a": "Ja. PDFConvertMe is volledig gratis te gebruiken, zonder registratie, zonder abonnement en zonder verborgen kosten."
+          },
+          {
+            "q": "Zijn mijn bestanden veilig en privé?",
+            "a": "Je bestand wordt verzonden via een versleutelde (SSL) verbinding en automatisch verwerkt zonder dat iemand het bekijkt. Geüploade bestanden worden automatisch binnen enkele uren van onze servers verwijderd."
+          },
+          {
+            "q": "Werkt het op Windows, Mac en mobiel?",
+            "a": "Ja. PDFConvertMe draait volledig in je browser en werkt dus op elk besturingssysteem of apparaat — Windows, Mac, Linux, Android en iOS."
+          }
+        ]
+      }
+    },
+    "mdToPdf": {
+      "slug": "md-to-pdf",
+      "title": "Markdown naar PDF — Gratis online MD naar PDF-converter",
+      "metaDescription": "Converteer Markdown online gratis naar PDF. Zet .md-bestanden in enkele seconden om in een nette, opgemaakte PDF, zonder installatie of registratie. Snel en veilig.",
+      "h1": "Converteer Markdown GRATIS naar PDF",
+      "subtitle": "Zet je Markdown-bestanden (.md) in enkele seconden om in een nette, opgemaakte PDF – gratis, online en veilig.",
+      "uploader": {
+        "dropText": "Sleep je Markdown-bestand hierheen of klik om te uploaden",
+        "hint": "Maximale bestandsgrootte: 20 MB · Je bestand wordt veilig verwerkt",
+        "button": "Converteren naar PDF",
+        "converting": "Je Markdown converteren…",
+        "downloadReady": "Klaar! Je PDF is gereed.",
+        "download": "PDF downloaden",
+        "errorGeneric": "Er is iets misgegaan tijdens de conversie. Probeer het opnieuw.",
+        "errorFileType": "Kies een Markdown-bestand (.md).",
+        "errorTooLarge": "Dat bestand is te groot. De maximale grootte is 20 MB."
+      },
+      "howTo": {
+        "heading": "Hoe je Markdown gratis naar PDF converteert",
+        "steps": [
+          {
+            "title": "Uploaden",
+            "text": "Selecteer het Markdown-bestand (.md) dat je wilt converteren. Sleep het naar het vak hierboven of blader op je apparaat."
+          },
+          {
+            "title": "Start de verwerking",
+            "text": "Onze gratis online converter zet je Markdown — koppen, lijsten, vetgedrukt, codeblokken en meer — in enkele seconden om in een opgemaakte PDF."
+          },
+          {
+            "title": "Downloaden",
+            "text": "Je nieuwe PDF is meteen klaar om te downloaden. Zodra het downloaden is voltooid, worden eventuele resterende bestanden die je hebt geüpload van onze server verwijderd."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Veelgestelde vragen",
+        "items": [
+          {
+            "q": "Hoe converteer ik Markdown naar PDF?",
+            "a": "Upload je .md-bestand in het vak hierboven, klik op “Converteren naar PDF” en download de resulterende PDF. Het hele proces duurt slechts enkele seconden."
+          },
+          {
+            "q": "Welke Markdown-functies worden ondersteund?",
+            "a": "Koppen, vet- en cursief gedrukte tekst, inline code en codeblokken, geordende en ongeordende lijsten, citaten, horizontale lijnen en links worden allemaal weergegeven. Ingesloten afbeeldingen en tabellen worden vereenvoudigd om de lay-out overzichtelijk te houden."
+          },
+          {
+            "q": "Is de Markdown-naar-PDF-converter gratis?",
+            "a": "Ja. PDFConvertMe is volledig gratis te gebruiken, zonder registratie, zonder abonnement en zonder verborgen kosten."
+          },
+          {
+            "q": "Zijn mijn bestanden veilig en privé?",
+            "a": "Je bestand wordt verzonden via een versleutelde (SSL) verbinding en automatisch verwerkt zonder dat iemand het bekijkt. Geüploade bestanden worden automatisch binnen enkele uren van onze servers verwijderd."
+          },
+          {
+            "q": "Werkt het op Windows, Mac en mobiel?",
+            "a": "Ja. PDFConvertMe draait volledig in je browser en werkt dus op elk besturingssysteem of apparaat — Windows, Mac, Linux, Android en iOS."
+          }
+        ]
+      }
+    },
+    "textToPdf": {
+      "slug": "text-to-pdf",
+      "title": "TXT naar PDF — Gratis online tekst naar PDF-converter",
+      "metaDescription": "Converteer TXT online gratis naar PDF. Zet tekstbestanden (.txt) in enkele seconden om in een nette, gepagineerde PDF, zonder installatie of registratie. Snel en veilig.",
+      "h1": "Converteer TXT GRATIS naar PDF",
+      "subtitle": "Zet tekstbestanden (.txt) in enkele seconden om in een nette, gepagineerde PDF – gratis, online en veilig.",
+      "uploader": {
+        "dropText": "Sleep je tekstbestand hierheen of klik om te uploaden",
+        "hint": "Maximale bestandsgrootte: 20 MB · Je bestand wordt veilig verwerkt",
+        "button": "Converteren naar PDF",
+        "converting": "Je tekst converteren…",
+        "downloadReady": "Klaar! Je PDF is gereed.",
+        "download": "PDF downloaden",
+        "errorGeneric": "Er is iets misgegaan tijdens de conversie. Probeer het opnieuw.",
+        "errorFileType": "Kies een tekstbestand (.txt).",
+        "errorTooLarge": "Dat bestand is te groot. De maximale grootte is 20 MB."
+      },
+      "howTo": {
+        "heading": "Hoe je TXT gratis naar PDF converteert",
+        "steps": [
+          {
+            "title": "Uploaden",
+            "text": "Selecteer het tekstbestand (.txt) dat je wilt converteren. Sleep het naar het vak hierboven of blader op je apparaat."
+          },
+          {
+            "title": "Start de verwerking",
+            "text": "Onze gratis online converter breekt je tekst af en pagineert deze op nette A4-pagina's en zet het in enkele seconden om in een PDF."
+          },
+          {
+            "title": "Downloaden",
+            "text": "Je nieuwe PDF is meteen klaar om te downloaden. Zodra het downloaden is voltooid, worden eventuele resterende bestanden die je hebt geüpload van onze server verwijderd."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Veelgestelde vragen",
+        "items": [
+          {
+            "q": "Hoe converteer ik een TXT-bestand naar PDF?",
+            "a": "Upload je .txt-bestand in het vak hierboven, klik op “Converteren naar PDF” en download de resulterende PDF. Het hele proces duurt slechts enkele seconden."
+          },
+          {
+            "q": "Blijft mijn tekstopmaak behouden?",
+            "a": "Regeleinden en alinea's blijven behouden en lange regels worden afgebroken om op de pagina te passen. Platte tekst heeft geen lettertypen of stijlen, dus de PDF gebruikt één overzichtelijk, leesbaar lettertype."
+          },
+          {
+            "q": "Is de TXT-naar-PDF-converter gratis?",
+            "a": "Ja. PDFConvertMe is volledig gratis te gebruiken, zonder registratie, zonder abonnement en zonder verborgen kosten."
+          },
+          {
+            "q": "Zijn mijn bestanden veilig en privé?",
+            "a": "Je bestand wordt verzonden via een versleutelde (SSL) verbinding en automatisch verwerkt zonder dat iemand het bekijkt. Geüploade bestanden worden automatisch binnen enkele uren van onze servers verwijderd."
+          },
+          {
+            "q": "Werkt het op Windows, Mac en mobiel?",
+            "a": "Ja. PDFConvertMe draait volledig in je browser en werkt dus op elk besturingssysteem of apparaat — Windows, Mac, Linux, Android en iOS."
+          }
+        ]
+      }
+    },
+    "pdfToText": {
+      "slug": "pdf-to-text",
+      "title": "PDF naar TXT — Gratis online PDF naar tekst-converter",
+      "metaDescription": "Converteer PDF online gratis naar tekst. Haal de tekst uit een PDF in enkele seconden naar een .txt-bestand, zonder installatie of registratie. Snel en veilig.",
+      "h1": "Converteer PDF GRATIS naar tekst",
+      "subtitle": "Haal de tekst uit een PDF in enkele seconden naar een .txt-bestand – gratis, online en veilig.",
+      "uploader": {
+        "dropText": "Sleep je PDF hierheen of klik om te uploaden",
+        "hint": "Maximale bestandsgrootte: 20 MB · Je bestand wordt veilig verwerkt",
+        "button": "Converteren naar tekst",
+        "converting": "Je tekst extraheren…",
+        "downloadReady": "Klaar! Je tekstbestand is gereed.",
+        "download": "TXT downloaden",
+        "errorGeneric": "Er is iets misgegaan tijdens de conversie. Probeer het opnieuw.",
+        "errorFileType": "Kies een PDF-bestand.",
+        "errorTooLarge": "Dat bestand is te groot. De maximale grootte is 20 MB."
+      },
+      "howTo": {
+        "heading": "Hoe je PDF gratis naar tekst converteert",
+        "steps": [
+          {
+            "title": "Uploaden",
+            "text": "Selecteer het PDF-bestand dat je wilt converteren. Sleep het naar het vak hierboven of blader op je apparaat."
+          },
+          {
+            "title": "Start de verwerking",
+            "text": "Onze gratis online converter leest de tekstlaag van je PDF en haalt deze in enkele seconden eruit in een net .txt-bestand."
+          },
+          {
+            "title": "Downloaden",
+            "text": "Je nieuwe tekstbestand is meteen klaar om te downloaden. Zodra het downloaden is voltooid, worden eventuele resterende bestanden die je hebt geüpload van onze server verwijderd."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Veelgestelde vragen",
+        "items": [
+          {
+            "q": "Hoe converteer ik een PDF naar tekst?",
+            "a": "Upload je PDF in het vak hierboven, klik op “Converteren naar tekst” en download het resulterende .txt-bestand. Het hele proces duurt slechts enkele seconden."
+          },
+          {
+            "q": "Blijft de lay-out behouden?",
+            "a": "We halen de leesbare tekst in leesvolgorde eruit. Platte tekst kan geen kolommen, tabellen of opmaak bevatten, dus complexe lay-outs worden platgeslagen tot regels tekst."
+          },
+          {
+            "q": "Kan ik een gescande PDF converteren?",
+            "a": "De converter werkt het best met digitale, op tekst gebaseerde PDF's. Gescande PDF's of PDF's met alleen afbeeldingen hebben geen tekstlaag, dus mogelijk worden ze nog niet geconverteerd — OCR-ondersteuning is gepland."
+          },
+          {
+            "q": "Zijn mijn bestanden veilig en privé?",
+            "a": "Je bestand wordt verzonden via een versleutelde (SSL) verbinding en automatisch verwerkt zonder dat iemand het bekijkt. Geüploade bestanden worden automatisch binnen enkele uren van onze servers verwijderd."
+          },
+          {
+            "q": "Werkt het op Windows, Mac en mobiel?",
+            "a": "Ja. PDFConvertMe draait volledig in je browser en werkt dus op elk besturingssysteem of apparaat — Windows, Mac, Linux, Android en iOS."
+          }
+        ]
+      }
+    },
+    "pdfToAutocad": {
+      "slug": "pdf-to-autocad",
+      "title": "PDF naar AutoCAD — Gratis online PDF naar DXF-converter",
+      "metaDescription": "Converteer PDF online gratis naar AutoCAD. Zet vector-PDF's in enkele seconden om in bewerkbare DXF-tekeningen die je in AutoCAD kunt openen, zonder installatie of registratie. Snel en veilig.",
+      "h1": "Converteer PDF GRATIS naar AutoCAD",
+      "subtitle": "Zet vector-PDF's in enkele seconden om in bewerkbare AutoCAD DXF-tekeningen – gratis, online en veilig.",
+      "uploader": {
+        "dropText": "Sleep je PDF hierheen of klik om te uploaden",
+        "hint": "Maximale bestandsgrootte: 20 MB · Je bestand wordt veilig verwerkt",
+        "button": "Converteren naar DXF",
+        "converting": "Je PDF converteren…",
+        "downloadReady": "Klaar! Je DXF-tekening is gereed.",
+        "download": "DXF downloaden",
+        "errorGeneric": "Er is iets misgegaan tijdens de conversie. Probeer het opnieuw.",
+        "errorFileType": "Kies een PDF-bestand.",
+        "errorTooLarge": "Dat bestand is te groot. De maximale grootte is 20 MB."
+      },
+      "howTo": {
+        "heading": "Hoe je PDF gratis naar AutoCAD converteert",
+        "steps": [
+          {
+            "title": "Uploaden",
+            "text": "Selecteer het PDF-bestand dat je wilt converteren. Sleep het naar het vak hierboven of blader op je apparaat."
+          },
+          {
+            "title": "Start de verwerking",
+            "text": "Onze gratis online converter haalt de vectorlijnen, vormen en tekst uit je PDF en bouwt ze in enkele seconden opnieuw op als CAD-entiteiten."
+          },
+          {
+            "title": "Downloaden",
+            "text": "Je nieuwe DXF-tekening is meteen klaar om te downloaden — open deze in AutoCAD of een andere CAD-app. Zodra het downloaden is voltooid, worden eventuele resterende bestanden die je hebt geüpload van onze server verwijderd."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Veelgestelde vragen",
+        "items": [
+          {
+            "q": "Hoe converteer ik een PDF naar AutoCAD?",
+            "a": "Upload je PDF in het vak hierboven, klik op “Converteren naar DXF” en download het resulterende DXF-bestand. Open het rechtstreeks in AutoCAD of een andere CAD-toepassing. Het hele proces duurt slechts enkele seconden."
+          },
+          {
+            "q": "Krijg ik een DWG- of een DXF-bestand?",
+            "a": "Je krijgt een DXF-bestand. DWG is het eigen binaire formaat van Autodesk, terwijl DXF het open CAD-uitwisselingsformaat is dat AutoCAD en vrijwel elk ander CAD-programma native openen. Je kunt het indien nodig vanuit AutoCAD opnieuw opslaan als DWG."
+          },
+          {
+            "q": "Wat wordt geconverteerd?",
+            "a": "Vectorgeometrie — lijnen, polylijnen, rechthoeken en curven — wordt samen met tekst geconverteerd naar bewerkbare CAD-entiteiten die op hun oorspronkelijke coördinaten worden geplaatst. Kleuren, lagen, lijndiktes en arceringen worden vereenvoudigd."
+          },
+          {
+            "q": "Kan ik een gescande PDF converteren?",
+            "a": "Nee. Gescande PDF's of PDF's met alleen afbeeldingen zijn rasterafbeeldingen zonder vectorlaag, dus er zijn geen lijnen om te extraheren. Deze tool werkt met vector-PDF's die zijn geëxporteerd uit CAD- of ontwerpsoftware."
+          },
+          {
+            "q": "Zijn mijn bestanden veilig en privé?",
+            "a": "Je bestand wordt verzonden via een versleutelde (SSL) verbinding en automatisch verwerkt zonder dat iemand het bekijkt. Geüploade bestanden worden automatisch binnen enkele uren van onze servers verwijderd."
+          },
+          {
+            "q": "Werkt het op Windows, Mac en mobiel?",
+            "a": "Ja. PDFConvertMe draait volledig in je browser en werkt dus op elk besturingssysteem of apparaat — Windows, Mac, Linux, Android en iOS."
+          }
+        ]
+      }
+    },
+    "rotatePdf": {
+      "slug": "rotate-pdf",
+      "title": "PDF roteren — Gratis online tool om PDF te roteren",
+      "metaDescription": "Roteer PDF-pagina's online gratis. Draai de pagina's van een PDF in enkele seconden 90, 180 of 270 graden, zonder installatie of registratie. Snel en veilig.",
+      "h1": "Roteer PDF GRATIS",
+      "subtitle": "Draai de pagina's van een PDF in enkele seconden 90, 180 of 270 graden – gratis, online en veilig.",
+      "paramPlaceholder": "Rotatiehoek: 90, 180 of 270",
+      "uploader": {
+        "dropText": "Sleep je PDF hierheen of klik om te uploaden",
+        "hint": "Maximale bestandsgrootte: 20 MB · Je bestand wordt veilig verwerkt",
+        "button": "PDF roteren",
+        "converting": "Je PDF roteren…",
+        "downloadReady": "Klaar! Je geroteerde PDF is gereed.",
+        "download": "PDF downloaden",
+        "errorGeneric": "Er is iets misgegaan. Probeer het opnieuw.",
+        "errorFileType": "Kies een PDF-bestand.",
+        "errorTooLarge": "Dat bestand is te groot. De maximale grootte is 20 MB."
+      },
+      "howTo": {
+        "heading": "Hoe je een PDF gratis roteert",
+        "steps": [
+          {
+            "title": "Uploaden",
+            "text": "Selecteer het PDF-bestand dat je wilt bewerken. Sleep het naar het vak hierboven of blader op je apparaat."
+          },
+          {
+            "title": "Start de verwerking",
+            "text": "Voer de rotatiehoek in — 90, 180 of 270 graden met de klok mee — en onze gratis online tool draait elke pagina voor je in enkele seconden."
+          },
+          {
+            "title": "Downloaden",
+            "text": "Je nieuwe PDF is meteen klaar om te downloaden. Zodra het downloaden is voltooid, worden eventuele resterende bestanden die je hebt geüpload van onze server verwijderd."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Veelgestelde vragen",
+        "items": [
+          {
+            "q": "Hoe roteer ik een PDF?",
+            "a": "Upload je PDF, voer de hoek in (90, 180 of 270), klik op “PDF roteren” en download het geroteerde bestand. Het hele proces duurt slechts enkele seconden."
+          },
+          {
+            "q": "Welke hoeken kan ik gebruiken?",
+            "a": "Je kunt 90, 180 of 270 graden met de klok mee draaien. De hoek wordt toegepast op elke pagina van het document."
+          },
+          {
+            "q": "Is de tool om PDF te roteren gratis?",
+            "a": "Ja. PDFConvertMe is volledig gratis te gebruiken, zonder registratie, zonder abonnement en zonder verborgen kosten."
+          },
+          {
+            "q": "Zijn mijn bestanden veilig en privé?",
+            "a": "Je bestand wordt verzonden via een versleutelde (SSL) verbinding en automatisch verwerkt zonder dat iemand het bekijkt. Geüploade bestanden worden automatisch binnen enkele uren van onze servers verwijderd."
+          },
+          {
+            "q": "Werkt het op Windows, Mac en mobiel?",
+            "a": "Ja. PDFConvertMe draait volledig in je browser en werkt dus op elk besturingssysteem of apparaat — Windows, Mac, Linux, Android en iOS."
+          }
+        ]
+      }
+    },
+    "flattenPdf": {
+      "slug": "flatten-pdf",
+      "title": "PDF afvlakken — Gratis online tool om PDF af te vlakken",
+      "metaDescription": "Vlak PDF-bestanden online gratis af. Voeg formuliervelden en annotaties in enkele seconden samen met de pagina, zonder installatie of registratie. Snel en veilig.",
+      "h1": "Vlak PDF GRATIS af",
+      "subtitle": "Voeg formuliervelden en annotaties samen met de pagina zodat je PDF niet kan worden bewerkt – in enkele seconden, gratis, online en veilig.",
+      "uploader": {
+        "dropText": "Sleep je PDF hierheen of klik om te uploaden",
+        "hint": "Maximale bestandsgrootte: 20 MB · Je bestand wordt veilig verwerkt",
+        "button": "PDF afvlakken",
+        "converting": "Je PDF afvlakken…",
+        "downloadReady": "Klaar! Je afgevlakte PDF is gereed.",
+        "download": "PDF downloaden",
+        "errorGeneric": "Er is iets misgegaan. Probeer het opnieuw.",
+        "errorFileType": "Kies een PDF-bestand.",
+        "errorTooLarge": "Dat bestand is te groot. De maximale grootte is 20 MB."
+      },
+      "howTo": {
+        "heading": "Hoe je een PDF gratis afvlakt",
+        "steps": [
+          {
+            "title": "Uploaden",
+            "text": "Selecteer het PDF-bestand dat je wilt bewerken. Sleep het naar het vak hierboven of blader op je apparaat."
+          },
+          {
+            "title": "Start de verwerking",
+            "text": "Onze gratis online tool voegt de formuliervelden samen met de pagina-inhoud zodat de PDF er overal hetzelfde uitziet en niet meer kan worden bewerkt of ingevuld."
+          },
+          {
+            "title": "Downloaden",
+            "text": "Je nieuwe PDF is meteen klaar om te downloaden. Zodra het downloaden is voltooid, worden eventuele resterende bestanden die je hebt geüpload van onze server verwijderd."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Veelgestelde vragen",
+        "items": [
+          {
+            "q": "Wat doet het afvlakken van een PDF?",
+            "a": "Afvlakken voegt interactieve formuliervelden samen met de pagina zelf, zodat de inhoud er overal hetzelfde uitziet en niet meer kan worden bewerkt of ingevuld."
+          },
+          {
+            "q": "Blijven mijn ingevulde formuliergegevens behouden?",
+            "a": "Ja. De waarden die momenteel in de formuliervelden worden getoond, worden in de pagina vastgelegd, dus ze blijven zichtbaar — ze kunnen alleen niet meer worden gewijzigd."
+          },
+          {
+            "q": "Is de tool om PDF af te vlakken gratis?",
+            "a": "Ja. PDFConvertMe is volledig gratis te gebruiken, zonder registratie, zonder abonnement en zonder verborgen kosten."
+          },
+          {
+            "q": "Zijn mijn bestanden veilig en privé?",
+            "a": "Je bestand wordt verzonden via een versleutelde (SSL) verbinding en automatisch verwerkt zonder dat iemand het bekijkt. Geüploade bestanden worden automatisch binnen enkele uren van onze servers verwijderd."
+          },
+          {
+            "q": "Werkt het op Windows, Mac en mobiel?",
+            "a": "Ja. PDFConvertMe draait volledig in je browser en werkt dus op elk besturingssysteem of apparaat — Windows, Mac, Linux, Android en iOS."
+          }
+        ]
+      }
+    }
+  }
+}

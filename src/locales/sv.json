@@ -1,0 +1,1072 @@
+{
+  "lang": "sv",
+  "dir": "ltr",
+  "localeName": "Svenska",
+  "site": {
+    "name": "PDFConvertMe",
+    "tagline": "Gratis PDF-konverterare online"
+  },
+  "nav": {
+    "home": "Hem",
+    "allTools": "Alla verktyg",
+    "convertPdf": "Konvertera PDF",
+    "pdfToExcel": "PDF till Excel",
+    "pdfToWord": "PDF till Word",
+    "pdfToPpt": "PDF till PowerPoint",
+    "jpgToPdf": "JPG till PDF",
+    "pngToPdf": "PNG till PDF",
+    "mdToPdf": "Markdown till PDF",
+    "textToPdf": "TXT till PDF",
+    "pdfToText": "PDF till TXT",
+    "pdfToAutocad": "PDF till AutoCAD",
+    "editPdf": "Redigera PDF",
+    "mergePdf": "Slå ihop PDF",
+    "splitPdf": "Dela PDF",
+    "deletePdfPages": "Ta bort PDF-sidor",
+    "compressPdf": "Komprimera PDF",
+    "rotatePdf": "Rotera PDF",
+    "flattenPdf": "Platta till PDF"
+  },
+  "footer": {
+    "rights": "Med ensamrätt.",
+    "tagline": "Gratis onlinefilkonverterare för PDF-, Excel-, Word-, PowerPoint- och bildfiler. Snabb och säker dokumentkonvertering utan nedladdningar, utan registrering och med obegränsad användning.",
+    "legalHeading": "Juridik",
+    "privacy": "Integritetspolicy",
+    "terms": "Villkor",
+    "sitemap": "Webbplatskarta",
+    "toolsHeading": "Verktyg"
+  },
+  "common": {
+    "languageLabel": "Språk",
+    "relatedTools": "Relaterade verktyg",
+    "trustNote": "🔒 {type}-filer behandlas via SSL och raderas inom några timmar — ingen registrering"
+  },
+  "meta": {
+    "manifestDescription": "Konvertera PDF till Excel gratis – snabbt, online och säkert.",
+    "notFoundTitle": "404 — Sidan hittades inte | PDFConvertMe",
+    "notFoundDescription": "Sidan du letar efter kunde inte hittas.",
+    "notFoundText": "Tyvärr, sidan du letar efter finns inte eller har flyttats.",
+    "notFoundHome": "Tillbaka till startsidan"
+  },
+  "pages": {
+    "home": {
+      "slug": "",
+      "title": "PDFConvertMe — Gratis PDF-konverteringsverktyg online",
+      "metaDescription": "Gratis PDF-verktyg online från PDFConvertMe. Konvertera PDF till Excel, PDF till Word och mer – snabbt, exakt, säkert och gratis utan registrering.",
+      "h1": "Gratis PDF-verktyg online",
+      "subtitle": "Konvertera dina PDF-filer på några sekunder – gratis, online och säkert. Välj ett verktyg för att komma igång.",
+      "toolsHeading": "Välj ett verktyg",
+      "tools": [
+        {
+          "id": "pdfToExcel",
+          "name": "PDF till Excel",
+          "description": "Konvertera PDF-tabeller till fullt redigerbara XLSX-kalkylblad.",
+          "badge": ""
+        },
+        {
+          "id": "pdfToWord",
+          "name": "PDF till Word",
+          "description": "Förvandla PDF-dokument till redigerbara Word-filer (DOCX).",
+          "badge": ""
+        },
+        {
+          "id": "pdfToPpt",
+          "name": "PDF till PowerPoint",
+          "description": "Konvertera PDF-sidor till redigerbara PowerPoint-bilder (PPTX).",
+          "badge": ""
+        },
+        {
+          "id": "jpgToPdf",
+          "name": "JPG till PDF",
+          "description": "Förvandla en JPG-bild till ett PDF-dokument.",
+          "badge": ""
+        },
+        {
+          "id": "pngToPdf",
+          "name": "PNG till PDF",
+          "description": "Förvandla en PNG-bild till ett PDF-dokument.",
+          "badge": ""
+        },
+        {
+          "id": "mdToPdf",
+          "name": "Markdown till PDF",
+          "description": "Konvertera en Markdown-fil (.md) till en formaterad PDF.",
+          "badge": "Ny"
+        },
+        {
+          "id": "textToPdf",
+          "name": "TXT till PDF",
+          "description": "Förvandla en vanlig textfil (.txt) till ett PDF-dokument.",
+          "badge": "Ny"
+        },
+        {
+          "id": "pdfToText",
+          "name": "PDF till TXT",
+          "description": "Extrahera texten från en PDF till en vanlig .txt-fil.",
+          "badge": "Ny"
+        },
+        {
+          "id": "pdfToAutocad",
+          "name": "PDF till AutoCAD",
+          "description": "Konvertera en vektor-PDF till en redigerbar AutoCAD DXF-ritning.",
+          "badge": "Ny"
+        },
+        {
+          "id": "mergePdf",
+          "name": "Slå ihop PDF",
+          "description": "Kombinera flera PDF-filer till ett dokument.",
+          "badge": "Ny"
+        },
+        {
+          "id": "splitPdf",
+          "name": "Dela PDF",
+          "description": "Dela en PDF i separata ensidiga filer (ZIP).",
+          "badge": "Ny"
+        },
+        {
+          "id": "deletePdfPages",
+          "name": "Ta bort PDF-sidor",
+          "description": "Ta bort specifika sidor från ett PDF-dokument.",
+          "badge": "Ny"
+        },
+        {
+          "id": "compressPdf",
+          "name": "Komprimera PDF",
+          "description": "Minska filstorleken på ett PDF-dokument.",
+          "badge": "Ny"
+        },
+        {
+          "id": "rotatePdf",
+          "name": "Rotera PDF",
+          "description": "Rotera alla sidor i en PDF med 90, 180 eller 270 grader.",
+          "badge": "Ny"
+        },
+        {
+          "id": "flattenPdf",
+          "name": "Platta till PDF",
+          "description": "Slå samman formulärfält i sidan så att en PDF inte längre kan redigeras.",
+          "badge": "Ny"
+        }
+      ]
+    },
+    "pdfToExcel": {
+      "slug": "pdf-to-excel",
+      "title": "Konvertera PDF till Excel — Gratis PDF till Excel-konverterare online (XLSX)",
+      "metaDescription": "Konvertera PDF till Excel online gratis. Förvandla PDF-filer till redigerbara XLSX-kalkylblad på några sekunder – ingen installation, ingen registrering. Snabb, exakt och säker filkonvertering på vilken enhet som helst.",
+      "h1": "Konvertera PDF till Excel GRATIS",
+      "subtitle": "Förvandla PDF-filer till fullt redigerbara Excel-kalkylblad (XLSX) på några sekunder – gratis, online och säkert.",
+      "uploader": {
+        "dropText": "Släpp din PDF här eller klicka för att ladda upp",
+        "hint": "Maximal filstorlek: 20 MB · Din fil behandlas säkert",
+        "button": "Konvertera till Excel",
+        "converting": "Konverterar din PDF…",
+        "downloadReady": "Klart! Ditt Excel-kalkylblad är redo.",
+        "download": "Ladda ner XLSX",
+        "errorGeneric": "Något gick fel under konverteringen. Försök igen.",
+        "errorFileType": "Välj en PDF-fil.",
+        "errorTooLarge": "Den filen är för stor. Maxstorleken är 20 MB."
+      },
+      "howTo": {
+        "heading": "Så konverterar du filer till och från PDF gratis",
+        "steps": [
+          {
+            "title": "Ladda upp",
+            "text": "Välj PDF-filen du vill konvertera. Dra och släpp den i rutan ovan eller bläddra från din enhet."
+          },
+          {
+            "title": "Starta bearbetningen",
+            "text": "Vår gratis PDF-konverterare online konverterar ditt PDF-dokument till Excel på några sekunder och bevarar exakt dina tabeller, rader och kolumner."
+          },
+          {
+            "title": "Ladda ner",
+            "text": "Ditt nya Excel-dokument är redo att laddas ner direkt. När nedladdningen är klar raderas eventuella kvarvarande filer du laddat upp från vår server."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Vanliga frågor",
+        "items": [
+          {
+            "q": "Hur konverterar jag en PDF till Excel?",
+            "a": "Ladda upp din PDF i rutan ovan, klicka på ”Konvertera till Excel” och ladda ner det resulterande XLSX-kalkylbladet. Hela processen tar bara några sekunder."
+          },
+          {
+            "q": "Är PDF till Excel-konverteraren gratis?",
+            "a": "Ja. PDFConvertMe är helt gratis att använda, utan registrering, utan abonnemang och utan dolda avgifter."
+          },
+          {
+            "q": "Kommer mina tabeller, rader och kolumner att bevaras?",
+            "a": "Ja. Vi upptäcker positionen för varje textdel och bygger om raderna och kolumnerna till ett riktigt kalkylblad, och siffror behålls som siffror så att du kan räkna med dem direkt."
+          },
+          {
+            "q": "Är mina filer säkra och privata?",
+            "a": "Din fil skickas via en krypterad (SSL) anslutning och behandlas automatiskt utan att någon granskar den. Uppladdade filer raderas automatiskt från våra servrar inom några timmar."
+          },
+          {
+            "q": "Kan jag konvertera en skannad PDF?",
+            "a": "Konverteraren fungerar bäst med digitala, textbaserade PDF-filer. Skannade eller bildbaserade PDF-filer har inget textlager, så de kanske inte kan konverteras än — OCR-stöd är planerat."
+          },
+          {
+            "q": "Fungerar det på Windows, Mac och mobil?",
+            "a": "Ja. PDFConvertMe körs helt i din webbläsare, så det fungerar på vilket operativsystem eller enhet som helst — Windows, Mac, Linux, Android och iOS."
+          }
+        ]
+      }
+    },
+    "pdfToWord": {
+      "slug": "pdf-to-word",
+      "title": "Konvertera PDF till Word — Gratis PDF till Word-konverterare online (DOCX)",
+      "metaDescription": "Konvertera PDF till Word online gratis. Förvandla PDF-filer till redigerbara Word-dokument (DOCX) på några sekunder – ingen installation, ingen registrering. Snabbt, exakt och säkert.",
+      "h1": "Konvertera PDF till Word GRATIS",
+      "subtitle": "Förvandla PDF-filer till fullt redigerbara Word-dokument (DOCX) på några sekunder – gratis, online och säkert.",
+      "uploader": {
+        "dropText": "Släpp din PDF här eller klicka för att ladda upp",
+        "hint": "Maximal filstorlek: 20 MB · Din fil behandlas säkert",
+        "button": "Konvertera till Word",
+        "converting": "Konverterar din PDF…",
+        "downloadReady": "Klart! Ditt Word-dokument är redo.",
+        "download": "Ladda ner DOCX",
+        "errorGeneric": "Något gick fel under konverteringen. Försök igen.",
+        "errorFileType": "Välj en PDF-fil.",
+        "errorTooLarge": "Den filen är för stor. Maxstorleken är 20 MB."
+      },
+      "howTo": {
+        "heading": "Så konverterar du PDF till Word gratis",
+        "steps": [
+          {
+            "title": "Ladda upp",
+            "text": "Välj PDF-filen du vill konvertera. Dra och släpp den i rutan ovan eller bläddra från din enhet."
+          },
+          {
+            "title": "Starta bearbetningen",
+            "text": "Vår gratis onlinekonverterare extraherar texten från din PDF och bygger om den till ett redigerbart Word-dokument på några sekunder."
+          },
+          {
+            "title": "Ladda ner",
+            "text": "Ditt nya Word-dokument är redo att laddas ner direkt. När nedladdningen är klar raderas eventuella kvarvarande filer du laddat upp från vår server."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Vanliga frågor",
+        "items": [
+          {
+            "q": "Hur konverterar jag en PDF till Word?",
+            "a": "Ladda upp din PDF i rutan ovan, klicka på ”Konvertera till Word” och ladda ner det resulterande DOCX-dokumentet. Hela processen tar bara några sekunder."
+          },
+          {
+            "q": "Är PDF till Word-konverteraren gratis?",
+            "a": "Ja. PDFConvertMe är helt gratis att använda, utan registrering, utan abonnemang och utan dolda avgifter."
+          },
+          {
+            "q": "Kommer min text att vara redigerbar i Word?",
+            "a": "Ja. Vi extraherar texten från din PDF och placerar den i ett redigerbart Word-dokument så att du fritt kan ändra, kopiera och omformatera den."
+          },
+          {
+            "q": "Är mina filer säkra och privata?",
+            "a": "Din fil skickas via en krypterad (SSL) anslutning och behandlas automatiskt utan att någon granskar den. Uppladdade filer raderas automatiskt från våra servrar inom några timmar."
+          },
+          {
+            "q": "Kan jag konvertera en skannad PDF?",
+            "a": "Konverteraren fungerar bäst med digitala, textbaserade PDF-filer. Skannade eller bildbaserade PDF-filer har inget textlager, så de kanske inte kan konverteras än — OCR-stöd är planerat."
+          },
+          {
+            "q": "Fungerar det på Windows, Mac och mobil?",
+            "a": "Ja. PDFConvertMe körs helt i din webbläsare, så det fungerar på vilket operativsystem eller enhet som helst — Windows, Mac, Linux, Android och iOS."
+          }
+        ]
+      }
+    },
+    "pdfToPpt": {
+      "slug": "pdf-to-ppt",
+      "title": "Konvertera PDF till PowerPoint — Gratis PDF till PPT-konverterare online (PPTX)",
+      "metaDescription": "Konvertera PDF till PowerPoint online gratis. Förvandla PDF-sidor till redigerbara PPTX-bilder på några sekunder – ingen installation, ingen registrering. Snabbt, exakt och säkert.",
+      "h1": "Konvertera PDF till PowerPoint GRATIS",
+      "subtitle": "Förvandla PDF-filer till redigerbara PowerPoint-presentationer (PPTX) på några sekunder – gratis, online och säkert.",
+      "uploader": {
+        "dropText": "Släpp din PDF här eller klicka för att ladda upp",
+        "hint": "Maximal filstorlek: 20 MB · Din fil behandlas säkert",
+        "button": "Konvertera till PowerPoint",
+        "converting": "Konverterar din PDF…",
+        "downloadReady": "Klart! Din PowerPoint-presentation är redo.",
+        "download": "Ladda ner PPTX",
+        "errorGeneric": "Något gick fel under konverteringen. Försök igen.",
+        "errorFileType": "Välj en PDF-fil.",
+        "errorTooLarge": "Den filen är för stor. Maxstorleken är 20 MB."
+      },
+      "howTo": {
+        "heading": "Så konverterar du PDF till PowerPoint gratis",
+        "steps": [
+          {
+            "title": "Ladda upp",
+            "text": "Välj PDF-filen du vill konvertera. Dra och släpp den i rutan ovan eller bläddra från din enhet."
+          },
+          {
+            "title": "Starta bearbetningen",
+            "text": "Vår gratis onlinekonverterare extraherar innehållet från din PDF och förvandlar varje sida till en redigerbar PowerPoint-bild på några sekunder."
+          },
+          {
+            "title": "Ladda ner",
+            "text": "Din nya PowerPoint-presentation är redo att laddas ner direkt. När nedladdningen är klar raderas eventuella kvarvarande filer du laddat upp från vår server."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Vanliga frågor",
+        "items": [
+          {
+            "q": "Hur konverterar jag en PDF till PowerPoint?",
+            "a": "Ladda upp din PDF i rutan ovan, klicka på ”Konvertera till PowerPoint” och ladda ner den resulterande PPTX-presentationen. Hela processen tar bara några sekunder."
+          },
+          {
+            "q": "Är PDF till PowerPoint-konverteraren gratis?",
+            "a": "Ja. PDFConvertMe är helt gratis att använda, utan registrering, utan abonnemang och utan dolda avgifter."
+          },
+          {
+            "q": "Kommer bilderna att vara redigerbara?",
+            "a": "Ja. Vi placerar texten från varje PDF-sida på en egen redigerbar PowerPoint-bild så att du fritt kan bearbeta den."
+          },
+          {
+            "q": "Är mina filer säkra och privata?",
+            "a": "Din fil skickas via en krypterad (SSL) anslutning och behandlas automatiskt utan att någon granskar den. Uppladdade filer raderas automatiskt från våra servrar inom några timmar."
+          },
+          {
+            "q": "Kan jag konvertera en skannad PDF?",
+            "a": "Konverteraren fungerar bäst med digitala, textbaserade PDF-filer. Skannade eller bildbaserade PDF-filer har inget textlager, så de kanske inte kan konverteras än — OCR-stöd är planerat."
+          },
+          {
+            "q": "Fungerar det på Windows, Mac och mobil?",
+            "a": "Ja. PDFConvertMe körs helt i din webbläsare, så det fungerar på vilket operativsystem eller enhet som helst — Windows, Mac, Linux, Android och iOS."
+          }
+        ]
+      }
+    },
+    "jpgToPdf": {
+      "slug": "jpg-to-pdf",
+      "title": "Konvertera JPG till PDF — Gratis JPG till PDF-konverterare online",
+      "metaDescription": "Konvertera JPG till PDF online gratis. Förvandla dina JPG-bilder till ett PDF-dokument på några sekunder – ingen installation, ingen registrering. Snabbt, säkert och fungerar på vilken enhet som helst.",
+      "h1": "Konvertera JPG till PDF GRATIS",
+      "subtitle": "Förvandla dina JPG-bilder till ett PDF-dokument på några sekunder – gratis, online och säkert.",
+      "uploader": {
+        "dropText": "Släpp din JPG här eller klicka för att ladda upp",
+        "hint": "Maximal filstorlek: 20 MB · Din fil behandlas säkert",
+        "button": "Konvertera till PDF",
+        "converting": "Konverterar din bild…",
+        "downloadReady": "Klart! Din PDF är redo.",
+        "download": "Ladda ner PDF",
+        "errorGeneric": "Något gick fel under konverteringen. Försök igen.",
+        "errorFileType": "Välj en JPG-bild.",
+        "errorTooLarge": "Den filen är för stor. Maxstorleken är 20 MB."
+      },
+      "howTo": {
+        "heading": "Så konverterar du JPG till PDF gratis",
+        "steps": [
+          {
+            "title": "Ladda upp",
+            "text": "Välj JPG-bilden du vill konvertera. Dra och släpp den i rutan ovan eller bläddra från din enhet."
+          },
+          {
+            "title": "Starta bearbetningen",
+            "text": "Vår gratis onlinekonverterare placerar din bild på en ren PDF-sida med rätt storlek på några sekunder."
+          },
+          {
+            "title": "Ladda ner",
+            "text": "Din nya PDF är redo att laddas ner direkt. När nedladdningen är klar raderas eventuella kvarvarande filer du laddat upp från vår server."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Vanliga frågor",
+        "items": [
+          {
+            "q": "Hur konverterar jag en JPG till PDF?",
+            "a": "Ladda upp din JPG i rutan ovan, klicka på ”Konvertera till PDF” och ladda ner den resulterande PDF:en. Hela processen tar bara några sekunder."
+          },
+          {
+            "q": "Är JPG till PDF-konverteraren gratis?",
+            "a": "Ja. PDFConvertMe är helt gratis att använda, utan registrering, utan abonnemang och utan dolda avgifter."
+          },
+          {
+            "q": "Kommer bildkvaliteten att bevaras?",
+            "a": "Ja. Din bild bäddas in i PDF:en i full kvalitet och skalas för att passa sidan utan förvrängning."
+          },
+          {
+            "q": "Är mina filer säkra och privata?",
+            "a": "Din fil skickas via en krypterad (SSL) anslutning och behandlas automatiskt utan att någon granskar den. Uppladdade filer raderas automatiskt från våra servrar inom några timmar."
+          },
+          {
+            "q": "Fungerar det på Windows, Mac och mobil?",
+            "a": "Ja. PDFConvertMe körs helt i din webbläsare, så det fungerar på vilket operativsystem eller enhet som helst — Windows, Mac, Linux, Android och iOS."
+          }
+        ]
+      }
+    },
+    "pngToPdf": {
+      "slug": "png-to-pdf",
+      "title": "Konvertera PNG till PDF — Gratis PNG till PDF-konverterare online",
+      "metaDescription": "Konvertera PNG till PDF online gratis. Förvandla dina PNG-bilder till ett PDF-dokument på några sekunder – ingen installation, ingen registrering. Snabbt, säkert och fungerar på vilken enhet som helst.",
+      "h1": "Konvertera PNG till PDF GRATIS",
+      "subtitle": "Förvandla dina PNG-bilder till ett PDF-dokument på några sekunder – gratis, online och säkert.",
+      "uploader": {
+        "dropText": "Släpp din PNG här eller klicka för att ladda upp",
+        "hint": "Maximal filstorlek: 20 MB · Din fil behandlas säkert",
+        "button": "Konvertera till PDF",
+        "converting": "Konverterar din bild…",
+        "downloadReady": "Klart! Din PDF är redo.",
+        "download": "Ladda ner PDF",
+        "errorGeneric": "Något gick fel under konverteringen. Försök igen.",
+        "errorFileType": "Välj en PNG-bild.",
+        "errorTooLarge": "Den filen är för stor. Maxstorleken är 20 MB."
+      },
+      "howTo": {
+        "heading": "Så konverterar du PNG till PDF gratis",
+        "steps": [
+          {
+            "title": "Ladda upp",
+            "text": "Välj PNG-bilden du vill konvertera. Dra och släpp den i rutan ovan eller bläddra från din enhet."
+          },
+          {
+            "title": "Starta bearbetningen",
+            "text": "Vår gratis onlinekonverterare placerar din bild på en ren PDF-sida med rätt storlek på några sekunder."
+          },
+          {
+            "title": "Ladda ner",
+            "text": "Din nya PDF är redo att laddas ner direkt. När nedladdningen är klar raderas eventuella kvarvarande filer du laddat upp från vår server."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Vanliga frågor",
+        "items": [
+          {
+            "q": "Hur konverterar jag en PNG till PDF?",
+            "a": "Ladda upp din PNG i rutan ovan, klicka på ”Konvertera till PDF” och ladda ner den resulterande PDF:en. Hela processen tar bara några sekunder."
+          },
+          {
+            "q": "Är PNG till PDF-konverteraren gratis?",
+            "a": "Ja. PDFConvertMe är helt gratis att använda, utan registrering, utan abonnemang och utan dolda avgifter."
+          },
+          {
+            "q": "Hanteras transparens?",
+            "a": "Din PNG bäddas in i PDF:en och skalas för att passa sidan; transparenta områden visas på en vit sidbakgrund."
+          },
+          {
+            "q": "Är mina filer säkra och privata?",
+            "a": "Din fil skickas via en krypterad (SSL) anslutning och behandlas automatiskt utan att någon granskar den. Uppladdade filer raderas automatiskt från våra servrar inom några timmar."
+          },
+          {
+            "q": "Fungerar det på Windows, Mac och mobil?",
+            "a": "Ja. PDFConvertMe körs helt i din webbläsare, så det fungerar på vilket operativsystem eller enhet som helst — Windows, Mac, Linux, Android och iOS."
+          }
+        ]
+      }
+    },
+    "mergePdf": {
+      "slug": "merge-pdf",
+      "title": "Slå ihop PDF — Gratis PDF-sammanfogare online",
+      "metaDescription": "Slå ihop PDF-filer online gratis. Kombinera flera PDF-filer till ett enda dokument på några sekunder – ingen installation, ingen registrering. Snabbt och säkert.",
+      "h1": "Slå ihop PDF GRATIS",
+      "subtitle": "Kombinera flera PDF-filer till ett dokument på några sekunder – gratis, online och säkert.",
+      "uploader": {
+        "dropText": "Släpp dina PDF-filer här eller klicka för att ladda upp",
+        "hint": "Välj 2 eller fler PDF-filer · Max 40 MB totalt · Behandlas säkert",
+        "button": "Slå ihop PDF-filer",
+        "converting": "Slår ihop dina PDF-filer…",
+        "downloadReady": "Klart! Din sammanfogade PDF är redo.",
+        "download": "Ladda ner PDF",
+        "errorGeneric": "Något gick fel under sammanfogningen. Försök igen.",
+        "errorFileType": "Välj PDF-filer.",
+        "errorTooLarge": "De filerna är för stora. Maxtotalen är 40 MB.",
+        "errorMin": "Välj minst två PDF-filer."
+      },
+      "howTo": {
+        "heading": "Så slår du ihop PDF-filer gratis",
+        "steps": [
+          {
+            "title": "Ladda upp",
+            "text": "Välj två eller flera PDF-filer du vill kombinera. Dra och släpp dem i rutan ovan eller bläddra från din enhet."
+          },
+          {
+            "title": "Starta bearbetningen",
+            "text": "Vårt gratis onlineverktyg fogar samman dina PDF-filer, i den ordning du valde, till ett enda dokument på några sekunder."
+          },
+          {
+            "title": "Ladda ner",
+            "text": "Din sammanfogade PDF är redo att laddas ner direkt. När nedladdningen är klar raderas eventuella kvarvarande filer du laddat upp från vår server."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Vanliga frågor",
+        "items": [
+          {
+            "q": "Hur slår jag ihop PDF-filer?",
+            "a": "Ladda upp två eller flera PDF-filer i rutan ovan, klicka på ”Slå ihop PDF-filer” och ladda ner det kombinerade dokumentet. Hela processen tar bara några sekunder."
+          },
+          {
+            "q": "Är PDF-sammanfogaren gratis?",
+            "a": "Ja. PDFConvertMe är helt gratis att använda, utan registrering, utan abonnemang och utan dolda avgifter."
+          },
+          {
+            "q": "I vilken ordning kombineras PDF-filerna?",
+            "a": "De slås ihop i den ordning du väljer dem, så välj dina filer i den sekvens du vill att de ska visas."
+          },
+          {
+            "q": "Är mina filer säkra och privata?",
+            "a": "Dina filer skickas via en krypterad (SSL) anslutning och behandlas automatiskt utan att någon granskar dem. Uppladdade filer raderas automatiskt från våra servrar inom några timmar."
+          },
+          {
+            "q": "Fungerar det på Windows, Mac och mobil?",
+            "a": "Ja. PDFConvertMe körs helt i din webbläsare, så det fungerar på vilket operativsystem eller enhet som helst — Windows, Mac, Linux, Android och iOS."
+          }
+        ]
+      }
+    },
+    "splitPdf": {
+      "slug": "split-pdf",
+      "title": "Dela PDF — Gratis PDF-delare online",
+      "metaDescription": "Dela PDF-filer online gratis. Separera en PDF i enskilda ensidiga filer på några sekunder – ingen installation, ingen registrering. Snabbt och säkert.",
+      "h1": "Dela PDF GRATIS",
+      "subtitle": "Dela en PDF i separata ensidiga filer på några sekunder – gratis, online och säkert.",
+      "uploader": {
+        "dropText": "Släpp din PDF här eller klicka för att ladda upp",
+        "hint": "Maximal filstorlek: 20 MB · Din fil behandlas säkert",
+        "button": "Dela PDF",
+        "converting": "Delar din PDF…",
+        "downloadReady": "Klart! Dina delade sidor (ZIP) är redo.",
+        "download": "Ladda ner ZIP",
+        "errorGeneric": "Något gick fel under delningen. Försök igen.",
+        "errorFileType": "Välj en PDF-fil.",
+        "errorTooLarge": "Den filen är för stor. Maxstorleken är 20 MB."
+      },
+      "howTo": {
+        "heading": "Så delar du en PDF gratis",
+        "steps": [
+          {
+            "title": "Ladda upp",
+            "text": "Välj PDF-filen du vill dela. Dra och släpp den i rutan ovan eller bläddra från din enhet."
+          },
+          {
+            "title": "Starta bearbetningen",
+            "text": "Vårt gratis onlineverktyg separerar varje sida i din PDF till en egen fil och buntar ihop dem i en ZIP på några sekunder."
+          },
+          {
+            "title": "Ladda ner",
+            "text": "Din ZIP med ensidiga PDF-filer är redo att laddas ner direkt. När nedladdningen är klar raderas eventuella kvarvarande filer du laddat upp från vår server."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Vanliga frågor",
+        "items": [
+          {
+            "q": "Hur delar jag en PDF?",
+            "a": "Ladda upp din PDF i rutan ovan, klicka på ”Dela PDF” och ladda ner den resulterande ZIP-filen — den innehåller en PDF per sida. Hela processen tar bara några sekunder."
+          },
+          {
+            "q": "Är PDF-delaren gratis?",
+            "a": "Ja. PDFConvertMe är helt gratis att använda, utan registrering, utan abonnemang och utan dolda avgifter."
+          },
+          {
+            "q": "Vad får jag tillbaka?",
+            "a": "En ZIP-fil som innehåller varje sida i din PDF som en separat, ensidig PDF (page-1.pdf, page-2.pdf och så vidare)."
+          },
+          {
+            "q": "Är mina filer säkra och privata?",
+            "a": "Din fil skickas via en krypterad (SSL) anslutning och behandlas automatiskt utan att någon granskar den. Uppladdade filer raderas automatiskt från våra servrar inom några timmar."
+          },
+          {
+            "q": "Fungerar det på Windows, Mac och mobil?",
+            "a": "Ja. PDFConvertMe körs helt i din webbläsare, så det fungerar på vilket operativsystem eller enhet som helst — Windows, Mac, Linux, Android och iOS."
+          }
+        ]
+      }
+    },
+    "deletePdfPages": {
+      "slug": "delete-pdf-pages",
+      "title": "Ta bort PDF-sidor — Gratis verktyg online för att ta bort PDF-sidor",
+      "metaDescription": "Ta bort sidor från en PDF online gratis. Ta bort specifika sidor från din PDF på några sekunder – ingen installation, ingen registrering. Snabbt och säkert.",
+      "h1": "Ta bort PDF-sidor GRATIS",
+      "subtitle": "Ta bort specifika sidor från ett PDF-dokument på några sekunder – gratis, online och säkert.",
+      "paramPlaceholder": "Sidor att ta bort, t.ex. 2, 5-7",
+      "uploader": {
+        "dropText": "Släpp din PDF här eller klicka för att ladda upp",
+        "hint": "Maximal filstorlek: 20 MB · Din fil behandlas säkert",
+        "button": "Ta bort sidor",
+        "converting": "Tar bort sidor…",
+        "downloadReady": "Klart! Din redigerade PDF är redo.",
+        "download": "Ladda ner PDF",
+        "errorGeneric": "Något gick fel. Försök igen.",
+        "errorFileType": "Välj en PDF-fil.",
+        "errorTooLarge": "Den filen är för stor. Maxstorleken är 20 MB."
+      },
+      "howTo": {
+        "heading": "Så tar du bort sidor från en PDF gratis",
+        "steps": [
+          {
+            "title": "Ladda upp",
+            "text": "Välj PDF-filen du vill redigera. Dra och släpp den i rutan ovan eller bläddra från din enhet."
+          },
+          {
+            "title": "Välj sidor",
+            "text": "Skriv de sidor du vill ta bort — både enskilda sidor och intervall fungerar, till exempel 2, 5-7."
+          },
+          {
+            "title": "Ladda ner",
+            "text": "Din nya PDF utan de sidorna är redo att laddas ner direkt. När nedladdningen är klar raderas eventuella kvarvarande filer du laddat upp från vår server."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Vanliga frågor",
+        "items": [
+          {
+            "q": "Hur tar jag bort sidor från en PDF?",
+            "a": "Ladda upp din PDF, ange sidorna som ska tas bort (t.ex. 2, 5-7), klicka på ”Ta bort sidor” och ladda ner den redigerade PDF:en. Hela processen tar bara några sekunder."
+          },
+          {
+            "q": "Hur anger jag sidorna?",
+            "a": "Använd sidnummer som börjar från 1, åtskilda med kommatecken. Du kan blanda enskilda sidor och intervall, till exempel: 1, 4, 8-10."
+          },
+          {
+            "q": "Är verktyget för att ta bort PDF-sidor gratis?",
+            "a": "Ja. PDFConvertMe är helt gratis att använda, utan registrering, utan abonnemang och utan dolda avgifter."
+          },
+          {
+            "q": "Är mina filer säkra och privata?",
+            "a": "Din fil skickas via en krypterad (SSL) anslutning och behandlas automatiskt utan att någon granskar den. Uppladdade filer raderas automatiskt från våra servrar inom några timmar."
+          },
+          {
+            "q": "Fungerar det på Windows, Mac och mobil?",
+            "a": "Ja. PDFConvertMe körs helt i din webbläsare, så det fungerar på vilket operativsystem eller enhet som helst — Windows, Mac, Linux, Android och iOS."
+          }
+        ]
+      }
+    },
+    "compressPdf": {
+      "slug": "compress-pdf",
+      "title": "Komprimera PDF — Gratis PDF-komprimerare online",
+      "metaDescription": "Komprimera PDF-filer online gratis. Minska storleken på din PDF-fil på några sekunder – ingen installation, ingen registrering. Snabbt och säkert.",
+      "h1": "Komprimera PDF GRATIS",
+      "subtitle": "Minska storleken på din PDF-fil på några sekunder – gratis, online och säkert.",
+      "uploader": {
+        "dropText": "Släpp din PDF här eller klicka för att ladda upp",
+        "hint": "Maximal filstorlek: 20 MB · Din fil behandlas säkert",
+        "button": "Komprimera PDF",
+        "converting": "Komprimerar din PDF…",
+        "downloadReady": "Klart! Din komprimerade PDF är redo.",
+        "download": "Ladda ner PDF",
+        "errorGeneric": "Något gick fel under komprimeringen. Försök igen.",
+        "errorFileType": "Välj en PDF-fil.",
+        "errorTooLarge": "Den filen är för stor. Maxstorleken är 20 MB."
+      },
+      "howTo": {
+        "heading": "Så komprimerar du en PDF gratis",
+        "steps": [
+          {
+            "title": "Ladda upp",
+            "text": "Välj PDF-filen du vill komprimera. Dra och släpp den i rutan ovan eller bläddra från din enhet."
+          },
+          {
+            "title": "Starta bearbetningen",
+            "text": "Vårt gratis onlineverktyg optimerar den interna strukturen i din PDF för att minska filstorleken på några sekunder."
+          },
+          {
+            "title": "Ladda ner",
+            "text": "Din mindre PDF är redo att laddas ner direkt. När nedladdningen är klar raderas eventuella kvarvarande filer du laddat upp från vår server."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Vanliga frågor",
+        "items": [
+          {
+            "q": "Hur komprimerar jag en PDF?",
+            "a": "Ladda upp din PDF i rutan ovan, klicka på ”Komprimera PDF” och ladda ner den mindre filen. Hela processen tar bara några sekunder."
+          },
+          {
+            "q": "Hur mycket mindre blir min PDF?",
+            "a": "Det beror på filen. Vi optimerar PDF:ens interna struktur för att minska dess storlek, så PDF-filer som inte redan är optimerade kan krympa märkbart, medan mycket optimerade eller bildtunga PDF-filer kan krympa mindre. Vi returnerar aldrig en fil som är större än originalet."
+          },
+          {
+            "q": "Är PDF-komprimeraren gratis?",
+            "a": "Ja. PDFConvertMe är helt gratis att använda, utan registrering, utan abonnemang och utan dolda avgifter."
+          },
+          {
+            "q": "Är mina filer säkra och privata?",
+            "a": "Din fil skickas via en krypterad (SSL) anslutning och behandlas automatiskt utan att någon granskar den. Uppladdade filer raderas automatiskt från våra servrar inom några timmar."
+          },
+          {
+            "q": "Fungerar det på Windows, Mac och mobil?",
+            "a": "Ja. PDFConvertMe körs helt i din webbläsare, så det fungerar på vilket operativsystem eller enhet som helst — Windows, Mac, Linux, Android och iOS."
+          }
+        ]
+      }
+    },
+    "mdToPdf": {
+      "slug": "md-to-pdf",
+      "title": "Markdown till PDF — Gratis MD till PDF-konverterare online",
+      "metaDescription": "Konvertera Markdown till PDF online gratis. Förvandla .md-filer till en ren, formaterad PDF på några sekunder – ingen installation, ingen registrering. Snabbt och säkert.",
+      "h1": "Konvertera Markdown till PDF GRATIS",
+      "subtitle": "Förvandla dina Markdown-filer (.md) till en ren, formaterad PDF på några sekunder – gratis, online och säkert.",
+      "uploader": {
+        "dropText": "Släpp din Markdown-fil här eller klicka för att ladda upp",
+        "hint": "Maximal filstorlek: 20 MB · Din fil behandlas säkert",
+        "button": "Konvertera till PDF",
+        "converting": "Konverterar din Markdown…",
+        "downloadReady": "Klart! Din PDF är redo.",
+        "download": "Ladda ner PDF",
+        "errorGeneric": "Något gick fel under konverteringen. Försök igen.",
+        "errorFileType": "Välj en Markdown-fil (.md).",
+        "errorTooLarge": "Den filen är för stor. Maxstorleken är 20 MB."
+      },
+      "howTo": {
+        "heading": "Så konverterar du Markdown till PDF gratis",
+        "steps": [
+          {
+            "title": "Ladda upp",
+            "text": "Välj Markdown-filen (.md) du vill konvertera. Dra och släpp den i rutan ovan eller bläddra från din enhet."
+          },
+          {
+            "title": "Starta bearbetningen",
+            "text": "Vår gratis onlinekonverterare renderar din Markdown — rubriker, listor, fetstil, kodblock med mera — till en formaterad PDF på några sekunder."
+          },
+          {
+            "title": "Ladda ner",
+            "text": "Din nya PDF är redo att laddas ner direkt. När nedladdningen är klar raderas eventuella kvarvarande filer du laddat upp från vår server."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Vanliga frågor",
+        "items": [
+          {
+            "q": "Hur konverterar jag Markdown till PDF?",
+            "a": "Ladda upp din .md-fil i rutan ovan, klicka på ”Konvertera till PDF” och ladda ner den resulterande PDF:en. Hela processen tar bara några sekunder."
+          },
+          {
+            "q": "Vilka Markdown-funktioner stöds?",
+            "a": "Rubriker, fet och kursiv text, inline-kod och kodblock, ordnade och oordnade listor, citat, horisontella linjer och länkar renderas alla. Inbäddade bilder och tabeller förenklas för att hålla layouten ren."
+          },
+          {
+            "q": "Är Markdown till PDF-konverteraren gratis?",
+            "a": "Ja. PDFConvertMe är helt gratis att använda, utan registrering, utan abonnemang och utan dolda avgifter."
+          },
+          {
+            "q": "Är mina filer säkra och privata?",
+            "a": "Din fil skickas via en krypterad (SSL) anslutning och behandlas automatiskt utan att någon granskar den. Uppladdade filer raderas automatiskt från våra servrar inom några timmar."
+          },
+          {
+            "q": "Fungerar det på Windows, Mac och mobil?",
+            "a": "Ja. PDFConvertMe körs helt i din webbläsare, så det fungerar på vilket operativsystem eller enhet som helst — Windows, Mac, Linux, Android och iOS."
+          }
+        ]
+      }
+    },
+    "textToPdf": {
+      "slug": "text-to-pdf",
+      "title": "TXT till PDF — Gratis text till PDF-konverterare online",
+      "metaDescription": "Konvertera TXT till PDF online gratis. Förvandla vanliga textfiler (.txt) till en ren, paginerad PDF på några sekunder – ingen installation, ingen registrering. Snabbt och säkert.",
+      "h1": "Konvertera TXT till PDF GRATIS",
+      "subtitle": "Förvandla vanliga textfiler (.txt) till en ren, paginerad PDF på några sekunder – gratis, online och säkert.",
+      "uploader": {
+        "dropText": "Släpp din textfil här eller klicka för att ladda upp",
+        "hint": "Maximal filstorlek: 20 MB · Din fil behandlas säkert",
+        "button": "Konvertera till PDF",
+        "converting": "Konverterar din text…",
+        "downloadReady": "Klart! Din PDF är redo.",
+        "download": "Ladda ner PDF",
+        "errorGeneric": "Något gick fel under konverteringen. Försök igen.",
+        "errorFileType": "Välj en textfil (.txt).",
+        "errorTooLarge": "Den filen är för stor. Maxstorleken är 20 MB."
+      },
+      "howTo": {
+        "heading": "Så konverterar du TXT till PDF gratis",
+        "steps": [
+          {
+            "title": "Ladda upp",
+            "text": "Välj textfilen (.txt) du vill konvertera. Dra och släpp den i rutan ovan eller bläddra från din enhet."
+          },
+          {
+            "title": "Starta bearbetningen",
+            "text": "Vår gratis onlinekonverterare radbryter och paginerar din text på rena A4-sidor och förvandlar den till en PDF på några sekunder."
+          },
+          {
+            "title": "Ladda ner",
+            "text": "Din nya PDF är redo att laddas ner direkt. När nedladdningen är klar raderas eventuella kvarvarande filer du laddat upp från vår server."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Vanliga frågor",
+        "items": [
+          {
+            "q": "Hur konverterar jag en TXT-fil till PDF?",
+            "a": "Ladda upp din .txt-fil i rutan ovan, klicka på ”Konvertera till PDF” och ladda ner den resulterande PDF:en. Hela processen tar bara några sekunder."
+          },
+          {
+            "q": "Bevaras min textformatering?",
+            "a": "Radbrytningar och stycken behålls, och långa rader radbryts för att passa sidan. Vanlig text har inga teckensnitt eller stilar, så PDF:en använder ett enda rent, läsbart teckensnitt."
+          },
+          {
+            "q": "Är TXT till PDF-konverteraren gratis?",
+            "a": "Ja. PDFConvertMe är helt gratis att använda, utan registrering, utan abonnemang och utan dolda avgifter."
+          },
+          {
+            "q": "Är mina filer säkra och privata?",
+            "a": "Din fil skickas via en krypterad (SSL) anslutning och behandlas automatiskt utan att någon granskar den. Uppladdade filer raderas automatiskt från våra servrar inom några timmar."
+          },
+          {
+            "q": "Fungerar det på Windows, Mac och mobil?",
+            "a": "Ja. PDFConvertMe körs helt i din webbläsare, så det fungerar på vilket operativsystem eller enhet som helst — Windows, Mac, Linux, Android och iOS."
+          }
+        ]
+      }
+    },
+    "pdfToText": {
+      "slug": "pdf-to-text",
+      "title": "PDF till TXT — Gratis PDF till text-konverterare online",
+      "metaDescription": "Konvertera PDF till text online gratis. Extrahera texten från en PDF till en vanlig .txt-fil på några sekunder – ingen installation, ingen registrering. Snabbt och säkert.",
+      "h1": "Konvertera PDF till text GRATIS",
+      "subtitle": "Extrahera texten från en PDF till en vanlig .txt-fil på några sekunder – gratis, online och säkert.",
+      "uploader": {
+        "dropText": "Släpp din PDF här eller klicka för att ladda upp",
+        "hint": "Maximal filstorlek: 20 MB · Din fil behandlas säkert",
+        "button": "Konvertera till text",
+        "converting": "Extraherar din text…",
+        "downloadReady": "Klart! Din textfil är redo.",
+        "download": "Ladda ner TXT",
+        "errorGeneric": "Något gick fel under konverteringen. Försök igen.",
+        "errorFileType": "Välj en PDF-fil.",
+        "errorTooLarge": "Den filen är för stor. Maxstorleken är 20 MB."
+      },
+      "howTo": {
+        "heading": "Så konverterar du PDF till text gratis",
+        "steps": [
+          {
+            "title": "Ladda upp",
+            "text": "Välj PDF-filen du vill konvertera. Dra och släpp den i rutan ovan eller bläddra från din enhet."
+          },
+          {
+            "title": "Starta bearbetningen",
+            "text": "Vår gratis onlinekonverterare läser textlagret i din PDF och extraherar det till en ren .txt-fil på några sekunder."
+          },
+          {
+            "title": "Ladda ner",
+            "text": "Din nya textfil är redo att laddas ner direkt. När nedladdningen är klar raderas eventuella kvarvarande filer du laddat upp från vår server."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Vanliga frågor",
+        "items": [
+          {
+            "q": "Hur konverterar jag en PDF till text?",
+            "a": "Ladda upp din PDF i rutan ovan, klicka på ”Konvertera till text” och ladda ner den resulterande .txt-filen. Hela processen tar bara några sekunder."
+          },
+          {
+            "q": "Bevaras layouten?",
+            "a": "Vi extraherar den läsbara texten i läsordning. Vanlig text kan inte innehålla kolumner, tabeller eller formatering, så komplexa layouter plattas ut till rader av text."
+          },
+          {
+            "q": "Kan jag konvertera en skannad PDF?",
+            "a": "Konverteraren fungerar bäst med digitala, textbaserade PDF-filer. Skannade eller bildbaserade PDF-filer har inget textlager, så de kanske inte kan konverteras än — OCR-stöd är planerat."
+          },
+          {
+            "q": "Är mina filer säkra och privata?",
+            "a": "Din fil skickas via en krypterad (SSL) anslutning och behandlas automatiskt utan att någon granskar den. Uppladdade filer raderas automatiskt från våra servrar inom några timmar."
+          },
+          {
+            "q": "Fungerar det på Windows, Mac och mobil?",
+            "a": "Ja. PDFConvertMe körs helt i din webbläsare, så det fungerar på vilket operativsystem eller enhet som helst — Windows, Mac, Linux, Android och iOS."
+          }
+        ]
+      }
+    },
+    "pdfToAutocad": {
+      "slug": "pdf-to-autocad",
+      "title": "PDF till AutoCAD — Gratis PDF till DXF-konverterare online",
+      "metaDescription": "Konvertera PDF till AutoCAD online gratis. Förvandla vektor-PDF-filer till redigerbara DXF-ritningar som du kan öppna i AutoCAD på några sekunder – ingen installation, ingen registrering. Snabbt och säkert.",
+      "h1": "Konvertera PDF till AutoCAD GRATIS",
+      "subtitle": "Förvandla vektor-PDF-filer till redigerbara AutoCAD DXF-ritningar på några sekunder – gratis, online och säkert.",
+      "uploader": {
+        "dropText": "Släpp din PDF här eller klicka för att ladda upp",
+        "hint": "Maximal filstorlek: 20 MB · Din fil behandlas säkert",
+        "button": "Konvertera till DXF",
+        "converting": "Konverterar din PDF…",
+        "downloadReady": "Klart! Din DXF-ritning är redo.",
+        "download": "Ladda ner DXF",
+        "errorGeneric": "Något gick fel under konverteringen. Försök igen.",
+        "errorFileType": "Välj en PDF-fil.",
+        "errorTooLarge": "Den filen är för stor. Maxstorleken är 20 MB."
+      },
+      "howTo": {
+        "heading": "Så konverterar du PDF till AutoCAD gratis",
+        "steps": [
+          {
+            "title": "Ladda upp",
+            "text": "Välj PDF-filen du vill konvertera. Dra och släpp den i rutan ovan eller bläddra från din enhet."
+          },
+          {
+            "title": "Starta bearbetningen",
+            "text": "Vår gratis onlinekonverterare extraherar vektorlinjer, former och text från din PDF och bygger om dem till CAD-entiteter på några sekunder."
+          },
+          {
+            "title": "Ladda ner",
+            "text": "Din nya DXF-ritning är redo att laddas ner direkt — öppna den i AutoCAD eller valfri CAD-app. När nedladdningen är klar raderas eventuella kvarvarande filer du laddat upp från vår server."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Vanliga frågor",
+        "items": [
+          {
+            "q": "Hur konverterar jag en PDF till AutoCAD?",
+            "a": "Ladda upp din PDF i rutan ovan, klicka på ”Konvertera till DXF” och ladda ner den resulterande DXF-filen. Öppna den direkt i AutoCAD eller valfri CAD-applikation. Hela processen tar bara några sekunder."
+          },
+          {
+            "q": "Får jag en DWG- eller en DXF-fil?",
+            "a": "Du får en DXF-fil. DWG är Autodesks proprietära binära format, medan DXF är det öppna CAD-utbytesformatet som AutoCAD och praktiskt taget alla andra CAD-program öppnar direkt. Du kan spara om den som DWG inifrån AutoCAD om du behöver."
+          },
+          {
+            "q": "Vad konverteras?",
+            "a": "Vektorgeometri — linjer, polylinjer, rektanglar och kurvor — tillsammans med text konverteras till redigerbara CAD-entiteter placerade vid sina ursprungliga koordinater. Färger, lager, linjebredder och skrafferingar förenklas."
+          },
+          {
+            "q": "Kan jag konvertera en skannad PDF?",
+            "a": "Nej. Skannade eller bildbaserade PDF-filer är rasterbilder utan vektorlager, så det finns inga linjer att extrahera. Det här verktyget fungerar med vektor-PDF-filer exporterade från CAD- eller designprogram."
+          },
+          {
+            "q": "Är mina filer säkra och privata?",
+            "a": "Din fil skickas via en krypterad (SSL) anslutning och behandlas automatiskt utan att någon granskar den. Uppladdade filer raderas automatiskt från våra servrar inom några timmar."
+          },
+          {
+            "q": "Fungerar det på Windows, Mac och mobil?",
+            "a": "Ja. PDFConvertMe körs helt i din webbläsare, så det fungerar på vilket operativsystem eller enhet som helst — Windows, Mac, Linux, Android och iOS."
+          }
+        ]
+      }
+    },
+    "rotatePdf": {
+      "slug": "rotate-pdf",
+      "title": "Rotera PDF — Gratis PDF-roterare online",
+      "metaDescription": "Rotera PDF-sidor online gratis. Rotera sidorna i en PDF 90, 180 eller 270 grader på några sekunder – ingen installation, ingen registrering. Snabbt och säkert.",
+      "h1": "Rotera PDF GRATIS",
+      "subtitle": "Rotera sidorna i en PDF med 90, 180 eller 270 grader på några sekunder – gratis, online och säkert.",
+      "paramPlaceholder": "Rotationsvinkel: 90, 180 eller 270",
+      "uploader": {
+        "dropText": "Släpp din PDF här eller klicka för att ladda upp",
+        "hint": "Maximal filstorlek: 20 MB · Din fil behandlas säkert",
+        "button": "Rotera PDF",
+        "converting": "Roterar din PDF…",
+        "downloadReady": "Klart! Din roterade PDF är redo.",
+        "download": "Ladda ner PDF",
+        "errorGeneric": "Något gick fel. Försök igen.",
+        "errorFileType": "Välj en PDF-fil.",
+        "errorTooLarge": "Den filen är för stor. Maxstorleken är 20 MB."
+      },
+      "howTo": {
+        "heading": "Så roterar du en PDF gratis",
+        "steps": [
+          {
+            "title": "Ladda upp",
+            "text": "Välj PDF-filen du vill redigera. Dra och släpp den i rutan ovan eller bläddra från din enhet."
+          },
+          {
+            "title": "Starta bearbetningen",
+            "text": "Ange rotationsvinkeln — 90, 180 eller 270 grader medurs — så vänder vårt gratis onlineverktyg varje sida åt dig på några sekunder."
+          },
+          {
+            "title": "Ladda ner",
+            "text": "Din nya PDF är redo att laddas ner direkt. När nedladdningen är klar raderas eventuella kvarvarande filer du laddat upp från vår server."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Vanliga frågor",
+        "items": [
+          {
+            "q": "Hur roterar jag en PDF?",
+            "a": "Ladda upp din PDF, ange vinkeln (90, 180 eller 270), klicka på ”Rotera PDF” och ladda ner den roterade filen. Hela processen tar bara några sekunder."
+          },
+          {
+            "q": "Vilka vinklar kan jag använda?",
+            "a": "Du kan rotera 90, 180 eller 270 grader medurs. Vinkeln tillämpas på varje sida i dokumentet."
+          },
+          {
+            "q": "Är PDF-roteraren gratis?",
+            "a": "Ja. PDFConvertMe är helt gratis att använda, utan registrering, utan abonnemang och utan dolda avgifter."
+          },
+          {
+            "q": "Är mina filer säkra och privata?",
+            "a": "Din fil skickas via en krypterad (SSL) anslutning och behandlas automatiskt utan att någon granskar den. Uppladdade filer raderas automatiskt från våra servrar inom några timmar."
+          },
+          {
+            "q": "Fungerar det på Windows, Mac och mobil?",
+            "a": "Ja. PDFConvertMe körs helt i din webbläsare, så det fungerar på vilket operativsystem eller enhet som helst — Windows, Mac, Linux, Android och iOS."
+          }
+        ]
+      }
+    },
+    "flattenPdf": {
+      "slug": "flatten-pdf",
+      "title": "Platta till PDF — Gratis PDF-tillplattare online",
+      "metaDescription": "Platta till PDF-filer online gratis. Slå samman formulärfält och anteckningar i sidan på några sekunder – ingen installation, ingen registrering. Snabbt och säkert.",
+      "h1": "Platta till PDF GRATIS",
+      "subtitle": "Slå samman formulärfält och anteckningar i sidan så att din PDF inte kan redigeras – på några sekunder, gratis, online och säkert.",
+      "uploader": {
+        "dropText": "Släpp din PDF här eller klicka för att ladda upp",
+        "hint": "Maximal filstorlek: 20 MB · Din fil behandlas säkert",
+        "button": "Platta till PDF",
+        "converting": "Plattar till din PDF…",
+        "downloadReady": "Klart! Din tillplattade PDF är redo.",
+        "download": "Ladda ner PDF",
+        "errorGeneric": "Något gick fel. Försök igen.",
+        "errorFileType": "Välj en PDF-fil.",
+        "errorTooLarge": "Den filen är för stor. Maxstorleken är 20 MB."
+      },
+      "howTo": {
+        "heading": "Så plattar du till en PDF gratis",
+        "steps": [
+          {
+            "title": "Ladda upp",
+            "text": "Välj PDF-filen du vill redigera. Dra och släpp den i rutan ovan eller bläddra från din enhet."
+          },
+          {
+            "title": "Starta bearbetningen",
+            "text": "Vårt gratis onlineverktyg slår samman formulärfälten med sidinnehållet så att PDF:en ser likadan ut överallt och inte längre kan redigeras eller fyllas i."
+          },
+          {
+            "title": "Ladda ner",
+            "text": "Din nya PDF är redo att laddas ner direkt. När nedladdningen är klar raderas eventuella kvarvarande filer du laddat upp från vår server."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Vanliga frågor",
+        "items": [
+          {
+            "q": "Vad gör tillplattning av en PDF?",
+            "a": "Tillplattning slår samman interaktiva formulärfält med själva sidan, så att innehållet ser identiskt ut överallt och inte längre kan redigeras eller fyllas i."
+          },
+          {
+            "q": "Behålls mina ifyllda formulärdata?",
+            "a": "Ja. Värdena som för närvarande visas i formulärfälten fästs i sidan, så de förblir synliga — de kan bara inte längre ändras."
+          },
+          {
+            "q": "Är PDF-tillplattaren gratis?",
+            "a": "Ja. PDFConvertMe är helt gratis att använda, utan registrering, utan abonnemang och utan dolda avgifter."
+          },
+          {
+            "q": "Är mina filer säkra och privata?",
+            "a": "Din fil skickas via en krypterad (SSL) anslutning och behandlas automatiskt utan att någon granskar den. Uppladdade filer raderas automatiskt från våra servrar inom några timmar."
+          },
+          {
+            "q": "Fungerar det på Windows, Mac och mobil?",
+            "a": "Ja. PDFConvertMe körs helt i din webbläsare, så det fungerar på vilket operativsystem eller enhet som helst — Windows, Mac, Linux, Android och iOS."
+          }
+        ]
+      }
+    }
+  }
+}

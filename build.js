@@ -16,7 +16,7 @@ const config = {
   // Google AdSense publisher id (also in the head meta tag). Used for ads.txt.
   adsensePublisherId: "pub-5220550180754289",
   defaultLocale: "en",
-  locales: ["en", "ru", "tr", "kk", "uz", "es", "pt", "fr", "de", "pl", "id", "vi"],
+  locales: ["en", "ru", "tr", "kk", "uz", "es", "pt", "fr", "de", "pl", "id", "vi", "it", "nl", "ro", "sv"],
   // Languages a page falls back to when it isn't translated for a locale
   // (e.g. Kazakh has no legal pages → its footer links point here).
   legalFallbackLocale: "en",
@@ -33,22 +33,22 @@ const config = {
   // Pages to render. Each maps a locale `pages.<id>` block to a template.
   // `locales` restricts which languages a page is built for (default: all).
   pages: [
-    { id: "home", template: "hub.html", type: "hub", locales: ["en", "ru", "tr", "kk", "uz", "es", "pt", "fr", "de", "pl", "id", "vi"] },
+    { id: "home", template: "hub.html", type: "hub", locales: ["en", "ru", "tr", "kk", "uz", "es", "pt", "fr", "de", "pl", "id", "vi", "it", "nl", "ro", "sv"] },
     { id: "pdfToExcel", template: "converter.html", type: "converter", category: "convert", endpoint: "/api/convert", ext: "xlsx", downloadEvent: "excel_download", inputAccept: "application/pdf,.pdf", acceptExt: "pdf" },
-    { id: "pdfToWord", template: "converter.html", type: "converter", category: "convert", endpoint: "/api/convert-word", ext: "docx", downloadEvent: "download_word", inputAccept: "application/pdf,.pdf", acceptExt: "pdf", locales: ["en", "ru", "tr", "kk", "uz", "es", "pt", "fr", "de", "pl", "id", "vi"] },
-    { id: "pdfToPpt", template: "converter.html", type: "converter", category: "convert", endpoint: "/api/convert-ppt", ext: "pptx", downloadEvent: "download_ppt", inputAccept: "application/pdf,.pdf", acceptExt: "pdf", locales: ["en", "tr", "ru", "kk", "uz", "es", "pt", "fr", "de", "pl", "id", "vi"] },
-    { id: "jpgToPdf", template: "converter.html", type: "converter", category: "convert", endpoint: "/api/image-to-pdf", ext: "pdf", downloadEvent: "jpg_to_pdf_download", inputAccept: "image/jpeg,.jpg,.jpeg", acceptExt: "jpe?g", locales: ["en", "uz", "kk", "ru", "tr", "es", "pt", "fr", "de", "pl", "id", "vi"] },
-    { id: "pngToPdf", template: "converter.html", type: "converter", category: "convert", endpoint: "/api/image-to-pdf", ext: "pdf", downloadEvent: "png_to_pdf_download", inputAccept: "image/png,.png", acceptExt: "png", locales: ["en", "ru", "tr", "kk", "uz", "es", "pt", "fr", "de", "pl", "id", "vi"] },
-    { id: "mdToPdf", template: "converter.html", type: "converter", category: "convert", endpoint: "/api/md-to-pdf", ext: "pdf", downloadEvent: "md_to_pdf_download", inputAccept: ".md,.markdown,text/markdown,text/x-markdown", acceptExt: "md|markdown", locales: ["en", "ru", "tr", "kk", "uz", "es", "pt", "fr", "de", "pl", "id", "vi"] },
-    { id: "textToPdf", template: "converter.html", type: "converter", category: "convert", endpoint: "/api/text-to-pdf", ext: "pdf", downloadEvent: "text_to_pdf_download", inputAccept: "text/plain,.txt", acceptExt: "txt", locales: ["en", "ru", "tr", "kk", "uz", "es", "pt", "fr", "de", "pl", "id", "vi"] },
-    { id: "pdfToText", template: "converter.html", type: "converter", category: "convert", endpoint: "/api/pdf-to-text", ext: "txt", downloadEvent: "pdf_to_text_download", inputAccept: "application/pdf,.pdf", acceptExt: "pdf", locales: ["en", "ru", "tr", "kk", "uz", "es", "pt", "fr", "de", "pl", "id", "vi"] },
-    { id: "pdfToAutocad", template: "converter.html", type: "converter", category: "convert", endpoint: "/api/pdf-to-autocad", ext: "dxf", downloadEvent: "pdf_to_autocad_download", inputAccept: "application/pdf,.pdf", acceptExt: "pdf", locales: ["en", "ru", "tr", "kk", "uz", "es", "pt", "fr", "de", "pl", "id", "vi"] },
-    { id: "mergePdf", template: "converter.html", type: "converter", category: "edit", endpoint: "/api/merge-pdf", ext: "pdf", downloadEvent: "merge_pdf_download", inputAccept: "application/pdf,.pdf", acceptExt: "pdf", multiple: true, locales: ["en", "ru", "tr", "kk", "uz", "es", "pt", "fr", "de", "pl", "id", "vi"] },
-    { id: "splitPdf", template: "converter.html", type: "converter", category: "edit", endpoint: "/api/split-pdf", ext: "zip", downloadEvent: "split_pdf_download", inputAccept: "application/pdf,.pdf", acceptExt: "pdf", locales: ["en", "ru", "tr", "kk", "uz", "es", "pt", "fr", "de", "pl", "id", "vi"] },
-    { id: "deletePdfPages", template: "converter.html", type: "converter", category: "edit", endpoint: "/api/edit?op=delete", ext: "pdf", downloadEvent: "delete_pages_download", inputAccept: "application/pdf,.pdf", acceptExt: "pdf", param: "pages", locales: ["en", "ru", "tr", "kk", "uz", "es", "pt", "fr", "de", "pl", "id", "vi"] },
-    { id: "compressPdf", template: "converter.html", type: "converter", category: "edit", endpoint: "/api/edit?op=compress", ext: "pdf", downloadEvent: "compress_pdf_download", inputAccept: "application/pdf,.pdf", acceptExt: "pdf", locales: ["en", "ru", "tr", "kk", "uz", "es", "pt", "fr", "de", "pl", "id", "vi"] },
-    { id: "rotatePdf", template: "converter.html", type: "converter", category: "edit", endpoint: "/api/edit?op=rotate", ext: "pdf", downloadEvent: "rotate_pdf_download", inputAccept: "application/pdf,.pdf", acceptExt: "pdf", param: "angle", locales: ["en", "ru", "tr", "kk", "uz", "es", "pt", "fr", "de", "pl", "id", "vi"] },
-    { id: "flattenPdf", template: "converter.html", type: "converter", category: "edit", endpoint: "/api/edit?op=flatten", ext: "pdf", downloadEvent: "flatten_pdf_download", inputAccept: "application/pdf,.pdf", acceptExt: "pdf", locales: ["en", "ru", "tr", "kk", "uz", "es", "pt", "fr", "de", "pl", "id", "vi"] },
+    { id: "pdfToWord", template: "converter.html", type: "converter", category: "convert", endpoint: "/api/convert-word", ext: "docx", downloadEvent: "download_word", inputAccept: "application/pdf,.pdf", acceptExt: "pdf", locales: ["en", "ru", "tr", "kk", "uz", "es", "pt", "fr", "de", "pl", "id", "vi", "it", "nl", "ro", "sv"] },
+    { id: "pdfToPpt", template: "converter.html", type: "converter", category: "convert", endpoint: "/api/convert-ppt", ext: "pptx", downloadEvent: "download_ppt", inputAccept: "application/pdf,.pdf", acceptExt: "pdf", locales: ["en", "tr", "ru", "kk", "uz", "es", "pt", "fr", "de", "pl", "id", "vi", "it", "nl", "ro", "sv"] },
+    { id: "jpgToPdf", template: "converter.html", type: "converter", category: "convert", endpoint: "/api/image-to-pdf", ext: "pdf", downloadEvent: "jpg_to_pdf_download", inputAccept: "image/jpeg,.jpg,.jpeg", acceptExt: "jpe?g", locales: ["en", "uz", "kk", "ru", "tr", "es", "pt", "fr", "de", "pl", "id", "vi", "it", "nl", "ro", "sv"] },
+    { id: "pngToPdf", template: "converter.html", type: "converter", category: "convert", endpoint: "/api/image-to-pdf", ext: "pdf", downloadEvent: "png_to_pdf_download", inputAccept: "image/png,.png", acceptExt: "png", locales: ["en", "ru", "tr", "kk", "uz", "es", "pt", "fr", "de", "pl", "id", "vi", "it", "nl", "ro", "sv"] },
+    { id: "mdToPdf", template: "converter.html", type: "converter", category: "convert", endpoint: "/api/md-to-pdf", ext: "pdf", downloadEvent: "md_to_pdf_download", inputAccept: ".md,.markdown,text/markdown,text/x-markdown", acceptExt: "md|markdown", locales: ["en", "ru", "tr", "kk", "uz", "es", "pt", "fr", "de", "pl", "id", "vi", "it", "nl", "ro", "sv"] },
+    { id: "textToPdf", template: "converter.html", type: "converter", category: "convert", endpoint: "/api/text-to-pdf", ext: "pdf", downloadEvent: "text_to_pdf_download", inputAccept: "text/plain,.txt", acceptExt: "txt", locales: ["en", "ru", "tr", "kk", "uz", "es", "pt", "fr", "de", "pl", "id", "vi", "it", "nl", "ro", "sv"] },
+    { id: "pdfToText", template: "converter.html", type: "converter", category: "convert", endpoint: "/api/pdf-to-text", ext: "txt", downloadEvent: "pdf_to_text_download", inputAccept: "application/pdf,.pdf", acceptExt: "pdf", locales: ["en", "ru", "tr", "kk", "uz", "es", "pt", "fr", "de", "pl", "id", "vi", "it", "nl", "ro", "sv"] },
+    { id: "pdfToAutocad", template: "converter.html", type: "converter", category: "convert", endpoint: "/api/pdf-to-autocad", ext: "dxf", downloadEvent: "pdf_to_autocad_download", inputAccept: "application/pdf,.pdf", acceptExt: "pdf", locales: ["en", "ru", "tr", "kk", "uz", "es", "pt", "fr", "de", "pl", "id", "vi", "it", "nl", "ro", "sv"] },
+    { id: "mergePdf", template: "converter.html", type: "converter", category: "edit", endpoint: "/api/merge-pdf", ext: "pdf", downloadEvent: "merge_pdf_download", inputAccept: "application/pdf,.pdf", acceptExt: "pdf", multiple: true, locales: ["en", "ru", "tr", "kk", "uz", "es", "pt", "fr", "de", "pl", "id", "vi", "it", "nl", "ro", "sv"] },
+    { id: "splitPdf", template: "converter.html", type: "converter", category: "edit", endpoint: "/api/split-pdf", ext: "zip", downloadEvent: "split_pdf_download", inputAccept: "application/pdf,.pdf", acceptExt: "pdf", locales: ["en", "ru", "tr", "kk", "uz", "es", "pt", "fr", "de", "pl", "id", "vi", "it", "nl", "ro", "sv"] },
+    { id: "deletePdfPages", template: "converter.html", type: "converter", category: "edit", endpoint: "/api/edit?op=delete", ext: "pdf", downloadEvent: "delete_pages_download", inputAccept: "application/pdf,.pdf", acceptExt: "pdf", param: "pages", locales: ["en", "ru", "tr", "kk", "uz", "es", "pt", "fr", "de", "pl", "id", "vi", "it", "nl", "ro", "sv"] },
+    { id: "compressPdf", template: "converter.html", type: "converter", category: "edit", endpoint: "/api/edit?op=compress", ext: "pdf", downloadEvent: "compress_pdf_download", inputAccept: "application/pdf,.pdf", acceptExt: "pdf", locales: ["en", "ru", "tr", "kk", "uz", "es", "pt", "fr", "de", "pl", "id", "vi", "it", "nl", "ro", "sv"] },
+    { id: "rotatePdf", template: "converter.html", type: "converter", category: "edit", endpoint: "/api/edit?op=rotate", ext: "pdf", downloadEvent: "rotate_pdf_download", inputAccept: "application/pdf,.pdf", acceptExt: "pdf", param: "angle", locales: ["en", "ru", "tr", "kk", "uz", "es", "pt", "fr", "de", "pl", "id", "vi", "it", "nl", "ro", "sv"] },
+    { id: "flattenPdf", template: "converter.html", type: "converter", category: "edit", endpoint: "/api/edit?op=flatten", ext: "pdf", downloadEvent: "flatten_pdf_download", inputAccept: "application/pdf,.pdf", acceptExt: "pdf", locales: ["en", "ru", "tr", "kk", "uz", "es", "pt", "fr", "de", "pl", "id", "vi", "it", "nl", "ro", "sv"] },
     { id: "terms", template: "legal.html", type: "legal", locales: ["en", "ru", "tr"] },
     { id: "privacy", template: "legal.html", type: "legal", locales: ["en", "ru", "tr"] }
   ]
@@ -130,7 +130,7 @@ function navLinksFor(locale, t, category) {
     );
 }
 // Flag emoji per locale, for the language mega menu.
-const flags = { en: "🇬🇧", ru: "🇷🇺", tr: "🇹🇷", kk: "🇰🇿", uz: "🇺🇿", es: "🇪🇸", pt: "🇧🇷", fr: "🇫🇷", de: "🇩🇪", pl: "🇵🇱", id: "🇮🇩", vi: "🇻🇳" };
+const flags = { en: "🇬🇧", ru: "🇷🇺", tr: "🇹🇷", kk: "🇰🇿", uz: "🇺🇿", es: "🇪🇸", pt: "🇧🇷", fr: "🇫🇷", de: "🇩🇪", pl: "🇵🇱", id: "🇮🇩", vi: "🇻🇳", it: "🇮🇹", nl: "🇳🇱", ro: "🇷🇴", sv: "🇸🇪" };
 
 // "All Tools" mega menu: a wide dropdown with one column per tool category,
 // each listing its tools (with icons) that exist in this locale.
@@ -674,9 +674,19 @@ fs.writeFileSync(
     .filter((p) => p.category === "edit")
     .map((p) => linkFor(p.id));
 
+  const langEnglishNames = {
+    en: "English", ru: "Russian", tr: "Turkish", kk: "Kazakh", uz: "Uzbek",
+    es: "Spanish", pt: "Portuguese", fr: "French", de: "German", pl: "Polish",
+    id: "Indonesian", vi: "Vietnamese", it: "Italian", nl: "Dutch", ro: "Romanian", sv: "Swedish",
+  };
+  const oxford = (arr) => arr.length <= 1 ? (arr[0] || "") : `${arr.slice(0, -1).join(", ")}, and ${arr[arr.length - 1]}`;
+  const langNamesProse = oxford(config.locales.map((c) => langEnglishNames[c] || c));
+  const langNamesWithPrefix = oxford(config.locales.map((c) =>
+    `${langEnglishNames[c] || c} (\`${c === config.defaultLocale ? "/" : "/" + c + "/"}\`)`));
+
   const llms = `# ${config.org.name}
 
-> Free online PDF tools to convert, edit, merge, split, compress, and extract PDFs. Fast and secure, with no sign-up — available in English, Russian, Turkish, Kazakh, and Uzbek.
+> Free online PDF tools to convert, edit, merge, split, compress, and extract PDFs. Fast and secure, with no sign-up — available in ${config.locales.length} languages: ${langNamesProse}.
 
 ${config.org.name} is operated by ${config.org.legalName} (${config.org.locality}, ${config.org.country}). Every tool runs in the browser over an encrypted (SSL) connection; uploaded files are processed automatically without review and deleted from the servers within a few hours. No registration, subscription, or hidden fees, and a 20 MB per-file limit.
 
@@ -691,7 +701,7 @@ ${editLinks.join("\n")}
 - [Terms and Conditions](${absUrl(config.defaultLocale, termsSlug)}): The terms governing use of ${config.org.name}.
 
 ## Languages
-Every tool page is available in English (\`/\`), Russian (\`/ru/\`), Turkish (\`/tr/\`), Kazakh (\`/kk/\`), and Uzbek (\`/uz/\`). Add the tool slug after a language prefix — for example, ${config.baseUrl}/ru/merge-pdf/.
+Every tool page is available in ${langNamesWithPrefix}. Add the tool slug after a language prefix — for example, ${config.baseUrl}/ru/merge-pdf/.
 
 ## Optional
 - [Sitemap](${config.baseUrl}/sitemap.xml): Every page across all languages, with hreflang alternates.

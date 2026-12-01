@@ -1,0 +1,1072 @@
+{
+  "lang": "it",
+  "dir": "ltr",
+  "localeName": "Italiano",
+  "site": {
+    "name": "PDFConvertMe",
+    "tagline": "Convertitore PDF online gratuito"
+  },
+  "nav": {
+    "home": "Home",
+    "allTools": "Tutti gli strumenti",
+    "convertPdf": "Converti PDF",
+    "pdfToExcel": "PDF in Excel",
+    "pdfToWord": "PDF in Word",
+    "pdfToPpt": "PDF in PowerPoint",
+    "jpgToPdf": "JPG in PDF",
+    "pngToPdf": "PNG in PDF",
+    "mdToPdf": "Markdown in PDF",
+    "textToPdf": "TXT in PDF",
+    "pdfToText": "PDF in TXT",
+    "pdfToAutocad": "PDF in AutoCAD",
+    "editPdf": "Modifica PDF",
+    "mergePdf": "Unisci PDF",
+    "splitPdf": "Dividi PDF",
+    "deletePdfPages": "Elimina pagine PDF",
+    "compressPdf": "Comprimi PDF",
+    "rotatePdf": "Ruota PDF",
+    "flattenPdf": "Appiattisci PDF"
+  },
+  "footer": {
+    "rights": "Tutti i diritti riservati.",
+    "tagline": "Convertitore di file online gratuito per file PDF, Excel, Word, PowerPoint e immagini. Conversione di documenti rapida e sicura, senza download, senza registrazione e con uso illimitato.",
+    "legalHeading": "Note legali",
+    "privacy": "Informativa sulla privacy",
+    "terms": "Termini e condizioni",
+    "sitemap": "Mappa del sito",
+    "toolsHeading": "Strumenti"
+  },
+  "common": {
+    "languageLabel": "Lingua",
+    "relatedTools": "Strumenti correlati",
+    "trustNote": "🔒 I file {type} vengono elaborati tramite SSL ed eliminati entro poche ore — senza registrazione"
+  },
+  "meta": {
+    "manifestDescription": "Converti PDF in Excel gratis: veloce, online e sicuro.",
+    "notFoundTitle": "404 — Pagina non trovata | PDFConvertMe",
+    "notFoundDescription": "Impossibile trovare la pagina che stai cercando.",
+    "notFoundText": "Spiacenti, la pagina che stai cercando non esiste o è stata spostata.",
+    "notFoundHome": "Torna alla home page"
+  },
+  "pages": {
+    "home": {
+      "slug": "",
+      "title": "PDFConvertMe — Strumenti gratuiti di conversione PDF online",
+      "metaDescription": "Strumenti PDF gratuiti online di PDFConvertMe. Converti PDF in Excel, PDF in Word e altro ancora: veloce, preciso, sicuro e gratis, senza registrazione.",
+      "h1": "Strumenti PDF gratuiti online",
+      "subtitle": "Converti i tuoi PDF in pochi secondi: gratis, online e sicuro. Scegli uno strumento per iniziare.",
+      "toolsHeading": "Scegli uno strumento",
+      "tools": [
+        {
+          "id": "pdfToExcel",
+          "name": "PDF in Excel",
+          "description": "Converti le tabelle PDF in fogli di calcolo XLSX completamente modificabili.",
+          "badge": ""
+        },
+        {
+          "id": "pdfToWord",
+          "name": "PDF in Word",
+          "description": "Trasforma i documenti PDF in file Word (DOCX) modificabili.",
+          "badge": ""
+        },
+        {
+          "id": "pdfToPpt",
+          "name": "PDF in PowerPoint",
+          "description": "Converti le pagine PDF in diapositive PowerPoint (PPTX) modificabili.",
+          "badge": ""
+        },
+        {
+          "id": "jpgToPdf",
+          "name": "JPG in PDF",
+          "description": "Trasforma un'immagine JPG in un documento PDF.",
+          "badge": ""
+        },
+        {
+          "id": "pngToPdf",
+          "name": "PNG in PDF",
+          "description": "Trasforma un'immagine PNG in un documento PDF.",
+          "badge": ""
+        },
+        {
+          "id": "mdToPdf",
+          "name": "Markdown in PDF",
+          "description": "Converti un file Markdown (.md) in un PDF formattato.",
+          "badge": "Nuovo"
+        },
+        {
+          "id": "textToPdf",
+          "name": "TXT in PDF",
+          "description": "Trasforma un file di testo (.txt) in un documento PDF.",
+          "badge": "Nuovo"
+        },
+        {
+          "id": "pdfToText",
+          "name": "PDF in TXT",
+          "description": "Estrai il testo da un PDF in un file .txt.",
+          "badge": "Nuovo"
+        },
+        {
+          "id": "pdfToAutocad",
+          "name": "PDF in AutoCAD",
+          "description": "Converti un PDF vettoriale in un disegno DXF di AutoCAD modificabile.",
+          "badge": "Nuovo"
+        },
+        {
+          "id": "mergePdf",
+          "name": "Unisci PDF",
+          "description": "Combina più file PDF in un unico documento.",
+          "badge": "Nuovo"
+        },
+        {
+          "id": "splitPdf",
+          "name": "Dividi PDF",
+          "description": "Dividi un PDF in file separati di una pagina (ZIP).",
+          "badge": "Nuovo"
+        },
+        {
+          "id": "deletePdfPages",
+          "name": "Elimina pagine PDF",
+          "description": "Rimuovi pagine specifiche da un documento PDF.",
+          "badge": "Nuovo"
+        },
+        {
+          "id": "compressPdf",
+          "name": "Comprimi PDF",
+          "description": "Riduci le dimensioni di un documento PDF.",
+          "badge": "Nuovo"
+        },
+        {
+          "id": "rotatePdf",
+          "name": "Ruota PDF",
+          "description": "Ruota tutte le pagine di un PDF di 90, 180 o 270 gradi.",
+          "badge": "Nuovo"
+        },
+        {
+          "id": "flattenPdf",
+          "name": "Appiattisci PDF",
+          "description": "Unisci i campi modulo alla pagina in modo che un PDF non possa più essere modificato.",
+          "badge": "Nuovo"
+        }
+      ]
+    },
+    "pdfToExcel": {
+      "slug": "pdf-to-excel",
+      "title": "Converti PDF in Excel — Convertitore PDF in Excel online gratuito (XLSX)",
+      "metaDescription": "Converti PDF in Excel online gratis. Trasforma i file PDF in fogli di calcolo XLSX modificabili in pochi secondi, senza installazione né registrazione. Conversione di file veloce, precisa e sicura su qualsiasi dispositivo.",
+      "h1": "Converti PDF in Excel GRATIS",
+      "subtitle": "Trasforma i file PDF in fogli di calcolo Excel (XLSX) completamente modificabili in pochi secondi: gratis, online e sicuro.",
+      "uploader": {
+        "dropText": "Trascina qui il tuo PDF o fai clic per caricarlo",
+        "hint": "Dimensione massima del file: 20 MB · Il tuo file viene elaborato in modo sicuro",
+        "button": "Converti in Excel",
+        "converting": "Conversione del tuo PDF…",
+        "downloadReady": "Fatto! Il tuo foglio di calcolo Excel è pronto.",
+        "download": "Scarica XLSX",
+        "errorGeneric": "Si è verificato un errore durante la conversione. Riprova.",
+        "errorFileType": "Scegli un file PDF.",
+        "errorTooLarge": "Questo file è troppo grande. La dimensione massima è 20 MB."
+      },
+      "howTo": {
+        "heading": "Come convertire file da e in PDF gratis",
+        "steps": [
+          {
+            "title": "Carica",
+            "text": "Seleziona il file PDF che desideri convertire. Trascinalo nel riquadro sopra o cercalo sul tuo dispositivo."
+          },
+          {
+            "title": "Avvia l'elaborazione",
+            "text": "Il nostro convertitore PDF online gratuito converte il tuo documento PDF in Excel in pochi secondi, preservando con precisione tabelle, righe e colonne."
+          },
+          {
+            "title": "Scarica",
+            "text": "Il tuo nuovo documento Excel sarà pronto per il download immediatamente. Una volta completato il download, gli eventuali file residui che hai caricato verranno eliminati dal nostro server."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Domande frequenti",
+        "items": [
+          {
+            "q": "Come converto un PDF in Excel?",
+            "a": "Carica il tuo PDF nel riquadro sopra, fai clic su «Converti in Excel» e scarica il foglio di calcolo XLSX ottenuto. L'intero processo richiede solo pochi secondi."
+          },
+          {
+            "q": "Il convertitore da PDF a Excel è gratuito?",
+            "a": "Sì. PDFConvertMe è completamente gratuito, senza registrazione, senza abbonamento e senza costi nascosti."
+          },
+          {
+            "q": "Le mie tabelle, righe e colonne verranno preservate?",
+            "a": "Sì. Rileviamo la posizione di ogni frammento di testo e ricostruiamo righe e colonne in un vero foglio di calcolo, e i numeri restano numeri così puoi usarli subito per i calcoli."
+          },
+          {
+            "q": "I miei file sono sicuri e privati?",
+            "a": "Il tuo file viene inviato tramite una connessione crittografata (SSL) ed elaborato automaticamente senza che nessuno lo esamini. I file caricati vengono eliminati dai nostri server automaticamente entro poche ore."
+          },
+          {
+            "q": "Posso convertire un PDF scansionato?",
+            "a": "Il convertitore funziona meglio con PDF digitali basati su testo. I PDF scansionati o composti solo da immagini non hanno un livello di testo, quindi potrebbero non convertirsi ancora: il supporto OCR è previsto."
+          },
+          {
+            "q": "Funziona su Windows, Mac e dispositivi mobili?",
+            "a": "Sì. PDFConvertMe funziona interamente nel tuo browser, quindi funziona su qualsiasi sistema operativo o dispositivo: Windows, Mac, Linux, Android e iOS."
+          }
+        ]
+      }
+    },
+    "pdfToWord": {
+      "slug": "pdf-to-word",
+      "title": "Converti PDF in Word — Convertitore PDF in Word online gratuito (DOCX)",
+      "metaDescription": "Converti PDF in Word online gratis. Trasforma i file PDF in documenti Word (DOCX) modificabili in pochi secondi, senza installazione né registrazione. Veloce, preciso e sicuro.",
+      "h1": "Converti PDF in Word GRATIS",
+      "subtitle": "Trasforma i file PDF in documenti Word (DOCX) completamente modificabili in pochi secondi: gratis, online e sicuro.",
+      "uploader": {
+        "dropText": "Trascina qui il tuo PDF o fai clic per caricarlo",
+        "hint": "Dimensione massima del file: 20 MB · Il tuo file viene elaborato in modo sicuro",
+        "button": "Converti in Word",
+        "converting": "Conversione del tuo PDF…",
+        "downloadReady": "Fatto! Il tuo documento Word è pronto.",
+        "download": "Scarica DOCX",
+        "errorGeneric": "Si è verificato un errore durante la conversione. Riprova.",
+        "errorFileType": "Scegli un file PDF.",
+        "errorTooLarge": "Questo file è troppo grande. La dimensione massima è 20 MB."
+      },
+      "howTo": {
+        "heading": "Come convertire PDF in Word gratis",
+        "steps": [
+          {
+            "title": "Carica",
+            "text": "Seleziona il file PDF che desideri convertire. Trascinalo nel riquadro sopra o cercalo sul tuo dispositivo."
+          },
+          {
+            "title": "Avvia l'elaborazione",
+            "text": "Il nostro convertitore online gratuito estrae il testo dal tuo PDF e lo ricostruisce in un documento Word modificabile in pochi secondi."
+          },
+          {
+            "title": "Scarica",
+            "text": "Il tuo nuovo documento Word sarà pronto per il download immediatamente. Una volta completato il download, gli eventuali file residui che hai caricato verranno eliminati dal nostro server."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Domande frequenti",
+        "items": [
+          {
+            "q": "Come converto un PDF in Word?",
+            "a": "Carica il tuo PDF nel riquadro sopra, fai clic su «Converti in Word» e scarica il documento DOCX ottenuto. L'intero processo richiede solo pochi secondi."
+          },
+          {
+            "q": "Il convertitore da PDF a Word è gratuito?",
+            "a": "Sì. PDFConvertMe è completamente gratuito, senza registrazione, senza abbonamento e senza costi nascosti."
+          },
+          {
+            "q": "Il mio testo sarà modificabile in Word?",
+            "a": "Sì. Estraiamo il testo dal tuo PDF e lo inseriamo in un documento Word modificabile così puoi cambiarlo, copiarlo e riformattarlo liberamente."
+          },
+          {
+            "q": "I miei file sono sicuri e privati?",
+            "a": "Il tuo file viene inviato tramite una connessione crittografata (SSL) ed elaborato automaticamente senza che nessuno lo esamini. I file caricati vengono eliminati dai nostri server automaticamente entro poche ore."
+          },
+          {
+            "q": "Posso convertire un PDF scansionato?",
+            "a": "Il convertitore funziona meglio con PDF digitali basati su testo. I PDF scansionati o composti solo da immagini non hanno un livello di testo, quindi potrebbero non convertirsi ancora: il supporto OCR è previsto."
+          },
+          {
+            "q": "Funziona su Windows, Mac e dispositivi mobili?",
+            "a": "Sì. PDFConvertMe funziona interamente nel tuo browser, quindi funziona su qualsiasi sistema operativo o dispositivo: Windows, Mac, Linux, Android e iOS."
+          }
+        ]
+      }
+    },
+    "pdfToPpt": {
+      "slug": "pdf-to-ppt",
+      "title": "Converti PDF in PowerPoint — Convertitore PDF in PPT online gratuito (PPTX)",
+      "metaDescription": "Converti PDF in PowerPoint online gratis. Trasforma le pagine PDF in diapositive PPTX modificabili in pochi secondi, senza installazione né registrazione. Veloce, preciso e sicuro.",
+      "h1": "Converti PDF in PowerPoint GRATIS",
+      "subtitle": "Trasforma i file PDF in presentazioni PowerPoint (PPTX) modificabili in pochi secondi: gratis, online e sicuro.",
+      "uploader": {
+        "dropText": "Trascina qui il tuo PDF o fai clic per caricarlo",
+        "hint": "Dimensione massima del file: 20 MB · Il tuo file viene elaborato in modo sicuro",
+        "button": "Converti in PowerPoint",
+        "converting": "Conversione del tuo PDF…",
+        "downloadReady": "Fatto! La tua presentazione PowerPoint è pronta.",
+        "download": "Scarica PPTX",
+        "errorGeneric": "Si è verificato un errore durante la conversione. Riprova.",
+        "errorFileType": "Scegli un file PDF.",
+        "errorTooLarge": "Questo file è troppo grande. La dimensione massima è 20 MB."
+      },
+      "howTo": {
+        "heading": "Come convertire PDF in PowerPoint gratis",
+        "steps": [
+          {
+            "title": "Carica",
+            "text": "Seleziona il file PDF che desideri convertire. Trascinalo nel riquadro sopra o cercalo sul tuo dispositivo."
+          },
+          {
+            "title": "Avvia l'elaborazione",
+            "text": "Il nostro convertitore online gratuito estrae il contenuto dal tuo PDF e trasforma ogni pagina in una diapositiva PowerPoint modificabile in pochi secondi."
+          },
+          {
+            "title": "Scarica",
+            "text": "La tua nuova presentazione PowerPoint sarà pronta per il download immediatamente. Una volta completato il download, gli eventuali file residui che hai caricato verranno eliminati dal nostro server."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Domande frequenti",
+        "items": [
+          {
+            "q": "Come converto un PDF in PowerPoint?",
+            "a": "Carica il tuo PDF nel riquadro sopra, fai clic su «Converti in PowerPoint» e scarica la presentazione PPTX ottenuta. L'intero processo richiede solo pochi secondi."
+          },
+          {
+            "q": "Il convertitore da PDF a PowerPoint è gratuito?",
+            "a": "Sì. PDFConvertMe è completamente gratuito, senza registrazione, senza abbonamento e senza costi nascosti."
+          },
+          {
+            "q": "Le diapositive saranno modificabili?",
+            "a": "Sì. Inseriamo il testo di ogni pagina PDF in una diapositiva PowerPoint modificabile a sé così puoi rielaborarla liberamente."
+          },
+          {
+            "q": "I miei file sono sicuri e privati?",
+            "a": "Il tuo file viene inviato tramite una connessione crittografata (SSL) ed elaborato automaticamente senza che nessuno lo esamini. I file caricati vengono eliminati dai nostri server automaticamente entro poche ore."
+          },
+          {
+            "q": "Posso convertire un PDF scansionato?",
+            "a": "Il convertitore funziona meglio con PDF digitali basati su testo. I PDF scansionati o composti solo da immagini non hanno un livello di testo, quindi potrebbero non convertirsi ancora: il supporto OCR è previsto."
+          },
+          {
+            "q": "Funziona su Windows, Mac e dispositivi mobili?",
+            "a": "Sì. PDFConvertMe funziona interamente nel tuo browser, quindi funziona su qualsiasi sistema operativo o dispositivo: Windows, Mac, Linux, Android e iOS."
+          }
+        ]
+      }
+    },
+    "jpgToPdf": {
+      "slug": "jpg-to-pdf",
+      "title": "Converti JPG in PDF — Convertitore JPG in PDF online gratuito",
+      "metaDescription": "Converti JPG in PDF online gratis. Trasforma le tue immagini JPG in un documento PDF in pochi secondi, senza installazione né registrazione. Veloce, sicuro e funziona su qualsiasi dispositivo.",
+      "h1": "Converti JPG in PDF GRATIS",
+      "subtitle": "Trasforma le tue immagini JPG in un documento PDF in pochi secondi: gratis, online e sicuro.",
+      "uploader": {
+        "dropText": "Trascina qui il tuo JPG o fai clic per caricarlo",
+        "hint": "Dimensione massima del file: 20 MB · Il tuo file viene elaborato in modo sicuro",
+        "button": "Converti in PDF",
+        "converting": "Conversione della tua immagine…",
+        "downloadReady": "Fatto! Il tuo PDF è pronto.",
+        "download": "Scarica PDF",
+        "errorGeneric": "Si è verificato un errore durante la conversione. Riprova.",
+        "errorFileType": "Scegli un'immagine JPG.",
+        "errorTooLarge": "Questo file è troppo grande. La dimensione massima è 20 MB."
+      },
+      "howTo": {
+        "heading": "Come convertire JPG in PDF gratis",
+        "steps": [
+          {
+            "title": "Carica",
+            "text": "Seleziona l'immagine JPG che desideri convertire. Trascinala nel riquadro sopra o cercala sul tuo dispositivo."
+          },
+          {
+            "title": "Avvia l'elaborazione",
+            "text": "Il nostro convertitore online gratuito posiziona la tua immagine su una pagina PDF pulita e delle dimensioni corrette in pochi secondi."
+          },
+          {
+            "title": "Scarica",
+            "text": "Il tuo nuovo PDF sarà pronto per il download immediatamente. Una volta completato il download, gli eventuali file residui che hai caricato verranno eliminati dal nostro server."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Domande frequenti",
+        "items": [
+          {
+            "q": "Come converto un JPG in PDF?",
+            "a": "Carica il tuo JPG nel riquadro sopra, fai clic su «Converti in PDF» e scarica il PDF ottenuto. L'intero processo richiede solo pochi secondi."
+          },
+          {
+            "q": "Il convertitore da JPG a PDF è gratuito?",
+            "a": "Sì. PDFConvertMe è completamente gratuito, senza registrazione, senza abbonamento e senza costi nascosti."
+          },
+          {
+            "q": "La qualità della mia immagine verrà mantenuta?",
+            "a": "Sì. La tua immagine viene incorporata nel PDF alla massima qualità e ridimensionata per adattarsi alla pagina senza distorsioni."
+          },
+          {
+            "q": "I miei file sono sicuri e privati?",
+            "a": "Il tuo file viene inviato tramite una connessione crittografata (SSL) ed elaborato automaticamente senza che nessuno lo esamini. I file caricati vengono eliminati dai nostri server automaticamente entro poche ore."
+          },
+          {
+            "q": "Funziona su Windows, Mac e dispositivi mobili?",
+            "a": "Sì. PDFConvertMe funziona interamente nel tuo browser, quindi funziona su qualsiasi sistema operativo o dispositivo: Windows, Mac, Linux, Android e iOS."
+          }
+        ]
+      }
+    },
+    "pngToPdf": {
+      "slug": "png-to-pdf",
+      "title": "Converti PNG in PDF — Convertitore PNG in PDF online gratuito",
+      "metaDescription": "Converti PNG in PDF online gratis. Trasforma le tue immagini PNG in un documento PDF in pochi secondi, senza installazione né registrazione. Veloce, sicuro e funziona su qualsiasi dispositivo.",
+      "h1": "Converti PNG in PDF GRATIS",
+      "subtitle": "Trasforma le tue immagini PNG in un documento PDF in pochi secondi: gratis, online e sicuro.",
+      "uploader": {
+        "dropText": "Trascina qui il tuo PNG o fai clic per caricarlo",
+        "hint": "Dimensione massima del file: 20 MB · Il tuo file viene elaborato in modo sicuro",
+        "button": "Converti in PDF",
+        "converting": "Conversione della tua immagine…",
+        "downloadReady": "Fatto! Il tuo PDF è pronto.",
+        "download": "Scarica PDF",
+        "errorGeneric": "Si è verificato un errore durante la conversione. Riprova.",
+        "errorFileType": "Scegli un'immagine PNG.",
+        "errorTooLarge": "Questo file è troppo grande. La dimensione massima è 20 MB."
+      },
+      "howTo": {
+        "heading": "Come convertire PNG in PDF gratis",
+        "steps": [
+          {
+            "title": "Carica",
+            "text": "Seleziona l'immagine PNG che desideri convertire. Trascinala nel riquadro sopra o cercala sul tuo dispositivo."
+          },
+          {
+            "title": "Avvia l'elaborazione",
+            "text": "Il nostro convertitore online gratuito posiziona la tua immagine su una pagina PDF pulita e delle dimensioni corrette in pochi secondi."
+          },
+          {
+            "title": "Scarica",
+            "text": "Il tuo nuovo PDF sarà pronto per il download immediatamente. Una volta completato il download, gli eventuali file residui che hai caricato verranno eliminati dal nostro server."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Domande frequenti",
+        "items": [
+          {
+            "q": "Come converto un PNG in PDF?",
+            "a": "Carica il tuo PNG nel riquadro sopra, fai clic su «Converti in PDF» e scarica il PDF ottenuto. L'intero processo richiede solo pochi secondi."
+          },
+          {
+            "q": "Il convertitore da PNG a PDF è gratuito?",
+            "a": "Sì. PDFConvertMe è completamente gratuito, senza registrazione, senza abbonamento e senza costi nascosti."
+          },
+          {
+            "q": "La trasparenza verrà gestita?",
+            "a": "Il tuo PNG viene incorporato nel PDF e ridimensionato per adattarsi alla pagina; le aree trasparenti appaiono su uno sfondo di pagina bianco."
+          },
+          {
+            "q": "I miei file sono sicuri e privati?",
+            "a": "Il tuo file viene inviato tramite una connessione crittografata (SSL) ed elaborato automaticamente senza che nessuno lo esamini. I file caricati vengono eliminati dai nostri server automaticamente entro poche ore."
+          },
+          {
+            "q": "Funziona su Windows, Mac e dispositivi mobili?",
+            "a": "Sì. PDFConvertMe funziona interamente nel tuo browser, quindi funziona su qualsiasi sistema operativo o dispositivo: Windows, Mac, Linux, Android e iOS."
+          }
+        ]
+      }
+    },
+    "mergePdf": {
+      "slug": "merge-pdf",
+      "title": "Unisci PDF — Strumento online gratuito per unire PDF",
+      "metaDescription": "Unisci file PDF online gratis. Combina più PDF in un unico documento in pochi secondi, senza installazione né registrazione. Veloce e sicuro.",
+      "h1": "Unisci PDF GRATIS",
+      "subtitle": "Combina più file PDF in un unico documento in pochi secondi: gratis, online e sicuro.",
+      "uploader": {
+        "dropText": "Trascina qui i tuoi PDF o fai clic per caricarli",
+        "hint": "Seleziona 2 o più PDF · Massimo 40 MB totali · Elaborato in modo sicuro",
+        "button": "Unisci PDF",
+        "converting": "Unione dei tuoi PDF…",
+        "downloadReady": "Fatto! Il tuo PDF unito è pronto.",
+        "download": "Scarica PDF",
+        "errorGeneric": "Si è verificato un errore durante l'unione. Riprova.",
+        "errorFileType": "Scegli file PDF.",
+        "errorTooLarge": "Questi file sono troppo grandi. Il totale massimo è 40 MB.",
+        "errorMin": "Seleziona almeno due file PDF."
+      },
+      "howTo": {
+        "heading": "Come unire file PDF gratis",
+        "steps": [
+          {
+            "title": "Carica",
+            "text": "Seleziona due o più file PDF che desideri combinare. Trascinali nel riquadro sopra o cercali sul tuo dispositivo."
+          },
+          {
+            "title": "Avvia l'elaborazione",
+            "text": "Il nostro strumento online gratuito unisce i tuoi PDF, nell'ordine selezionato, in un unico documento in pochi secondi."
+          },
+          {
+            "title": "Scarica",
+            "text": "Il tuo PDF unito sarà pronto per il download immediatamente. Una volta completato il download, gli eventuali file residui che hai caricato verranno eliminati dal nostro server."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Domande frequenti",
+        "items": [
+          {
+            "q": "Come unisco file PDF?",
+            "a": "Carica due o più PDF nel riquadro sopra, fai clic su «Unisci PDF» e scarica il documento combinato. L'intero processo richiede solo pochi secondi."
+          },
+          {
+            "q": "Lo strumento per unire PDF è gratuito?",
+            "a": "Sì. PDFConvertMe è completamente gratuito, senza registrazione, senza abbonamento e senza costi nascosti."
+          },
+          {
+            "q": "In quale ordine vengono combinati i PDF?",
+            "a": "Vengono uniti nell'ordine in cui li selezioni, quindi scegli i tuoi file nella sequenza in cui vuoi che appaiano."
+          },
+          {
+            "q": "I miei file sono sicuri e privati?",
+            "a": "I tuoi file vengono inviati tramite una connessione crittografata (SSL) ed elaborati automaticamente senza che nessuno li esamini. I file caricati vengono eliminati dai nostri server automaticamente entro poche ore."
+          },
+          {
+            "q": "Funziona su Windows, Mac e dispositivi mobili?",
+            "a": "Sì. PDFConvertMe funziona interamente nel tuo browser, quindi funziona su qualsiasi sistema operativo o dispositivo: Windows, Mac, Linux, Android e iOS."
+          }
+        ]
+      }
+    },
+    "splitPdf": {
+      "slug": "split-pdf",
+      "title": "Dividi PDF — Strumento online gratuito per dividere PDF",
+      "metaDescription": "Dividi file PDF online gratis. Separa un PDF in singoli file di una pagina in pochi secondi, senza installazione né registrazione. Veloce e sicuro.",
+      "h1": "Dividi PDF GRATIS",
+      "subtitle": "Dividi un PDF in file separati di una pagina in pochi secondi: gratis, online e sicuro.",
+      "uploader": {
+        "dropText": "Trascina qui il tuo PDF o fai clic per caricarlo",
+        "hint": "Dimensione massima del file: 20 MB · Il tuo file viene elaborato in modo sicuro",
+        "button": "Dividi PDF",
+        "converting": "Divisione del tuo PDF…",
+        "downloadReady": "Fatto! Le tue pagine divise (ZIP) sono pronte.",
+        "download": "Scarica ZIP",
+        "errorGeneric": "Si è verificato un errore durante la divisione. Riprova.",
+        "errorFileType": "Scegli un file PDF.",
+        "errorTooLarge": "Questo file è troppo grande. La dimensione massima è 20 MB."
+      },
+      "howTo": {
+        "heading": "Come dividere un PDF gratis",
+        "steps": [
+          {
+            "title": "Carica",
+            "text": "Seleziona il file PDF che desideri dividere. Trascinalo nel riquadro sopra o cercalo sul tuo dispositivo."
+          },
+          {
+            "title": "Avvia l'elaborazione",
+            "text": "Il nostro strumento online gratuito separa ogni pagina del tuo PDF in un file a sé e le raggruppa in uno ZIP in pochi secondi."
+          },
+          {
+            "title": "Scarica",
+            "text": "Il tuo ZIP di PDF di una pagina sarà pronto per il download immediatamente. Una volta completato il download, gli eventuali file residui che hai caricato verranno eliminati dal nostro server."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Domande frequenti",
+        "items": [
+          {
+            "q": "Come divido un PDF?",
+            "a": "Carica il tuo PDF nel riquadro sopra, fai clic su «Dividi PDF» e scarica lo ZIP ottenuto — contiene un PDF per pagina. L'intero processo richiede solo pochi secondi."
+          },
+          {
+            "q": "Lo strumento per dividere PDF è gratuito?",
+            "a": "Sì. PDFConvertMe è completamente gratuito, senza registrazione, senza abbonamento e senza costi nascosti."
+          },
+          {
+            "q": "Cosa ricevo?",
+            "a": "Un file ZIP contenente ogni pagina del tuo PDF come PDF separato di una sola pagina (page-1.pdf, page-2.pdf e così via)."
+          },
+          {
+            "q": "I miei file sono sicuri e privati?",
+            "a": "Il tuo file viene inviato tramite una connessione crittografata (SSL) ed elaborato automaticamente senza che nessuno lo esamini. I file caricati vengono eliminati dai nostri server automaticamente entro poche ore."
+          },
+          {
+            "q": "Funziona su Windows, Mac e dispositivi mobili?",
+            "a": "Sì. PDFConvertMe funziona interamente nel tuo browser, quindi funziona su qualsiasi sistema operativo o dispositivo: Windows, Mac, Linux, Android e iOS."
+          }
+        ]
+      }
+    },
+    "deletePdfPages": {
+      "slug": "delete-pdf-pages",
+      "title": "Elimina pagine PDF — Strumento online gratuito per rimuovere pagine PDF",
+      "metaDescription": "Elimina pagine da un PDF online gratis. Rimuovi pagine specifiche dal tuo PDF in pochi secondi, senza installazione né registrazione. Veloce e sicuro.",
+      "h1": "Elimina pagine PDF GRATIS",
+      "subtitle": "Rimuovi pagine specifiche da un documento PDF in pochi secondi: gratis, online e sicuro.",
+      "paramPlaceholder": "Pagine da eliminare, es. 2, 5-7",
+      "uploader": {
+        "dropText": "Trascina qui il tuo PDF o fai clic per caricarlo",
+        "hint": "Dimensione massima del file: 20 MB · Il tuo file viene elaborato in modo sicuro",
+        "button": "Elimina pagine",
+        "converting": "Rimozione delle pagine…",
+        "downloadReady": "Fatto! Il tuo PDF modificato è pronto.",
+        "download": "Scarica PDF",
+        "errorGeneric": "Si è verificato un errore. Riprova.",
+        "errorFileType": "Scegli un file PDF.",
+        "errorTooLarge": "Questo file è troppo grande. La dimensione massima è 20 MB."
+      },
+      "howTo": {
+        "heading": "Come eliminare pagine da un PDF gratis",
+        "steps": [
+          {
+            "title": "Carica",
+            "text": "Seleziona il file PDF che desideri modificare. Trascinalo nel riquadro sopra o cercalo sul tuo dispositivo."
+          },
+          {
+            "title": "Scegli le pagine",
+            "text": "Digita le pagine che vuoi rimuovere — funzionano sia le singole pagine sia gli intervalli, ad esempio 2, 5-7."
+          },
+          {
+            "title": "Scarica",
+            "text": "Il tuo nuovo PDF senza quelle pagine sarà pronto per il download immediatamente. Una volta completato il download, gli eventuali file residui che hai caricato verranno eliminati dal nostro server."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Domande frequenti",
+        "items": [
+          {
+            "q": "Come elimino pagine da un PDF?",
+            "a": "Carica il tuo PDF, inserisci le pagine da rimuovere (es. 2, 5-7), fai clic su «Elimina pagine» e scarica il PDF modificato. L'intero processo richiede solo pochi secondi."
+          },
+          {
+            "q": "Come indico le pagine?",
+            "a": "Usa i numeri di pagina a partire da 1, separati da virgole. Puoi combinare singole pagine e intervalli, ad esempio: 1, 4, 8-10."
+          },
+          {
+            "q": "Lo strumento per rimuovere pagine PDF è gratuito?",
+            "a": "Sì. PDFConvertMe è completamente gratuito, senza registrazione, senza abbonamento e senza costi nascosti."
+          },
+          {
+            "q": "I miei file sono sicuri e privati?",
+            "a": "Il tuo file viene inviato tramite una connessione crittografata (SSL) ed elaborato automaticamente senza che nessuno lo esamini. I file caricati vengono eliminati dai nostri server automaticamente entro poche ore."
+          },
+          {
+            "q": "Funziona su Windows, Mac e dispositivi mobili?",
+            "a": "Sì. PDFConvertMe funziona interamente nel tuo browser, quindi funziona su qualsiasi sistema operativo o dispositivo: Windows, Mac, Linux, Android e iOS."
+          }
+        ]
+      }
+    },
+    "compressPdf": {
+      "slug": "compress-pdf",
+      "title": "Comprimi PDF — Compressore PDF online gratuito",
+      "metaDescription": "Comprimi file PDF online gratis. Riduci le dimensioni del tuo PDF in pochi secondi, senza installazione né registrazione. Veloce e sicuro.",
+      "h1": "Comprimi PDF GRATIS",
+      "subtitle": "Riduci le dimensioni del tuo PDF in pochi secondi: gratis, online e sicuro.",
+      "uploader": {
+        "dropText": "Trascina qui il tuo PDF o fai clic per caricarlo",
+        "hint": "Dimensione massima del file: 20 MB · Il tuo file viene elaborato in modo sicuro",
+        "button": "Comprimi PDF",
+        "converting": "Compressione del tuo PDF…",
+        "downloadReady": "Fatto! Il tuo PDF compresso è pronto.",
+        "download": "Scarica PDF",
+        "errorGeneric": "Si è verificato un errore durante la compressione. Riprova.",
+        "errorFileType": "Scegli un file PDF.",
+        "errorTooLarge": "Questo file è troppo grande. La dimensione massima è 20 MB."
+      },
+      "howTo": {
+        "heading": "Come comprimere un PDF gratis",
+        "steps": [
+          {
+            "title": "Carica",
+            "text": "Seleziona il file PDF che desideri comprimere. Trascinalo nel riquadro sopra o cercalo sul tuo dispositivo."
+          },
+          {
+            "title": "Avvia l'elaborazione",
+            "text": "Il nostro strumento online gratuito ottimizza la struttura interna del tuo PDF per ridurne le dimensioni in pochi secondi."
+          },
+          {
+            "title": "Scarica",
+            "text": "Il tuo PDF più piccolo sarà pronto per il download immediatamente. Una volta completato il download, gli eventuali file residui che hai caricato verranno eliminati dal nostro server."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Domande frequenti",
+        "items": [
+          {
+            "q": "Come comprimo un PDF?",
+            "a": "Carica il tuo PDF nel riquadro sopra, fai clic su «Comprimi PDF» e scarica il file più piccolo. L'intero processo richiede solo pochi secondi."
+          },
+          {
+            "q": "Di quanto si ridurrà il mio PDF?",
+            "a": "Dipende dal file. Ottimizziamo la struttura interna del PDF per ridurne le dimensioni, quindi i PDF non ancora ottimizzati possono ridursi notevolmente, mentre i PDF molto ottimizzati o ricchi di immagini possono ridursi meno. Non restituiamo mai un file più grande dell'originale."
+          },
+          {
+            "q": "Il compressore PDF è gratuito?",
+            "a": "Sì. PDFConvertMe è completamente gratuito, senza registrazione, senza abbonamento e senza costi nascosti."
+          },
+          {
+            "q": "I miei file sono sicuri e privati?",
+            "a": "Il tuo file viene inviato tramite una connessione crittografata (SSL) ed elaborato automaticamente senza che nessuno lo esamini. I file caricati vengono eliminati dai nostri server automaticamente entro poche ore."
+          },
+          {
+            "q": "Funziona su Windows, Mac e dispositivi mobili?",
+            "a": "Sì. PDFConvertMe funziona interamente nel tuo browser, quindi funziona su qualsiasi sistema operativo o dispositivo: Windows, Mac, Linux, Android e iOS."
+          }
+        ]
+      }
+    },
+    "mdToPdf": {
+      "slug": "md-to-pdf",
+      "title": "Markdown in PDF — Convertitore MD in PDF online gratuito",
+      "metaDescription": "Converti Markdown in PDF online gratis. Trasforma i file .md in un PDF pulito e formattato in pochi secondi, senza installazione né registrazione. Veloce e sicuro.",
+      "h1": "Converti Markdown in PDF GRATIS",
+      "subtitle": "Trasforma i tuoi file Markdown (.md) in un PDF pulito e formattato in pochi secondi: gratis, online e sicuro.",
+      "uploader": {
+        "dropText": "Trascina qui il tuo file Markdown o fai clic per caricarlo",
+        "hint": "Dimensione massima del file: 20 MB · Il tuo file viene elaborato in modo sicuro",
+        "button": "Converti in PDF",
+        "converting": "Conversione del tuo Markdown…",
+        "downloadReady": "Fatto! Il tuo PDF è pronto.",
+        "download": "Scarica PDF",
+        "errorGeneric": "Si è verificato un errore durante la conversione. Riprova.",
+        "errorFileType": "Scegli un file Markdown (.md).",
+        "errorTooLarge": "Questo file è troppo grande. La dimensione massima è 20 MB."
+      },
+      "howTo": {
+        "heading": "Come convertire Markdown in PDF gratis",
+        "steps": [
+          {
+            "title": "Carica",
+            "text": "Seleziona il file Markdown (.md) che desideri convertire. Trascinalo nel riquadro sopra o cercalo sul tuo dispositivo."
+          },
+          {
+            "title": "Avvia l'elaborazione",
+            "text": "Il nostro convertitore online gratuito trasforma il tuo Markdown — titoli, elenchi, grassetto, blocchi di codice e altro — in un PDF formattato in pochi secondi."
+          },
+          {
+            "title": "Scarica",
+            "text": "Il tuo nuovo PDF sarà pronto per il download immediatamente. Una volta completato il download, gli eventuali file residui che hai caricato verranno eliminati dal nostro server."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Domande frequenti",
+        "items": [
+          {
+            "q": "Come converto Markdown in PDF?",
+            "a": "Carica il tuo file .md nel riquadro sopra, fai clic su «Converti in PDF» e scarica il PDF ottenuto. L'intero processo richiede solo pochi secondi."
+          },
+          {
+            "q": "Quali funzionalità Markdown sono supportate?",
+            "a": "Titoli, testo in grassetto e corsivo, codice in linea e blocchi di codice, elenchi ordinati e non ordinati, citazioni, linee orizzontali e collegamenti vengono tutti resi. Le immagini incorporate e le tabelle vengono semplificate per mantenere il layout pulito."
+          },
+          {
+            "q": "Il convertitore da Markdown a PDF è gratuito?",
+            "a": "Sì. PDFConvertMe è completamente gratuito, senza registrazione, senza abbonamento e senza costi nascosti."
+          },
+          {
+            "q": "I miei file sono sicuri e privati?",
+            "a": "Il tuo file viene inviato tramite una connessione crittografata (SSL) ed elaborato automaticamente senza che nessuno lo esamini. I file caricati vengono eliminati dai nostri server automaticamente entro poche ore."
+          },
+          {
+            "q": "Funziona su Windows, Mac e dispositivi mobili?",
+            "a": "Sì. PDFConvertMe funziona interamente nel tuo browser, quindi funziona su qualsiasi sistema operativo o dispositivo: Windows, Mac, Linux, Android e iOS."
+          }
+        ]
+      }
+    },
+    "textToPdf": {
+      "slug": "text-to-pdf",
+      "title": "TXT in PDF — Convertitore testo in PDF online gratuito",
+      "metaDescription": "Converti TXT in PDF online gratis. Trasforma i file di testo (.txt) in un PDF pulito e impaginato in pochi secondi, senza installazione né registrazione. Veloce e sicuro.",
+      "h1": "Converti TXT in PDF GRATIS",
+      "subtitle": "Trasforma i file di testo (.txt) in un PDF pulito e impaginato in pochi secondi: gratis, online e sicuro.",
+      "uploader": {
+        "dropText": "Trascina qui il tuo file di testo o fai clic per caricarlo",
+        "hint": "Dimensione massima del file: 20 MB · Il tuo file viene elaborato in modo sicuro",
+        "button": "Converti in PDF",
+        "converting": "Conversione del tuo testo…",
+        "downloadReady": "Fatto! Il tuo PDF è pronto.",
+        "download": "Scarica PDF",
+        "errorGeneric": "Si è verificato un errore durante la conversione. Riprova.",
+        "errorFileType": "Scegli un file di testo (.txt).",
+        "errorTooLarge": "Questo file è troppo grande. La dimensione massima è 20 MB."
+      },
+      "howTo": {
+        "heading": "Come convertire TXT in PDF gratis",
+        "steps": [
+          {
+            "title": "Carica",
+            "text": "Seleziona il file di testo (.txt) che desideri convertire. Trascinalo nel riquadro sopra o cercalo sul tuo dispositivo."
+          },
+          {
+            "title": "Avvia l'elaborazione",
+            "text": "Il nostro convertitore online gratuito manda a capo e impagina il tuo testo su pagine A4 pulite e lo trasforma in un PDF in pochi secondi."
+          },
+          {
+            "title": "Scarica",
+            "text": "Il tuo nuovo PDF sarà pronto per il download immediatamente. Una volta completato il download, gli eventuali file residui che hai caricato verranno eliminati dal nostro server."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Domande frequenti",
+        "items": [
+          {
+            "q": "Come converto un file TXT in PDF?",
+            "a": "Carica il tuo file .txt nel riquadro sopra, fai clic su «Converti in PDF» e scarica il PDF ottenuto. L'intero processo richiede solo pochi secondi."
+          },
+          {
+            "q": "La formattazione del mio testo viene preservata?",
+            "a": "Le interruzioni di riga e i paragrafi vengono mantenuti e le righe lunghe vengono mandate a capo per adattarsi alla pagina. Il testo semplice non ha caratteri o stili, quindi il PDF usa un unico carattere pulito e leggibile."
+          },
+          {
+            "q": "Il convertitore da TXT a PDF è gratuito?",
+            "a": "Sì. PDFConvertMe è completamente gratuito, senza registrazione, senza abbonamento e senza costi nascosti."
+          },
+          {
+            "q": "I miei file sono sicuri e privati?",
+            "a": "Il tuo file viene inviato tramite una connessione crittografata (SSL) ed elaborato automaticamente senza che nessuno lo esamini. I file caricati vengono eliminati dai nostri server automaticamente entro poche ore."
+          },
+          {
+            "q": "Funziona su Windows, Mac e dispositivi mobili?",
+            "a": "Sì. PDFConvertMe funziona interamente nel tuo browser, quindi funziona su qualsiasi sistema operativo o dispositivo: Windows, Mac, Linux, Android e iOS."
+          }
+        ]
+      }
+    },
+    "pdfToText": {
+      "slug": "pdf-to-text",
+      "title": "PDF in TXT — Convertitore PDF in testo online gratuito",
+      "metaDescription": "Converti PDF in testo online gratis. Estrai il testo da un PDF in un file .txt in pochi secondi, senza installazione né registrazione. Veloce e sicuro.",
+      "h1": "Converti PDF in testo GRATIS",
+      "subtitle": "Estrai il testo da un PDF in un file .txt in pochi secondi: gratis, online e sicuro.",
+      "uploader": {
+        "dropText": "Trascina qui il tuo PDF o fai clic per caricarlo",
+        "hint": "Dimensione massima del file: 20 MB · Il tuo file viene elaborato in modo sicuro",
+        "button": "Converti in testo",
+        "converting": "Estrazione del tuo testo…",
+        "downloadReady": "Fatto! Il tuo file di testo è pronto.",
+        "download": "Scarica TXT",
+        "errorGeneric": "Si è verificato un errore durante la conversione. Riprova.",
+        "errorFileType": "Scegli un file PDF.",
+        "errorTooLarge": "Questo file è troppo grande. La dimensione massima è 20 MB."
+      },
+      "howTo": {
+        "heading": "Come convertire PDF in testo gratis",
+        "steps": [
+          {
+            "title": "Carica",
+            "text": "Seleziona il file PDF che desideri convertire. Trascinalo nel riquadro sopra o cercalo sul tuo dispositivo."
+          },
+          {
+            "title": "Avvia l'elaborazione",
+            "text": "Il nostro convertitore online gratuito legge il livello di testo del tuo PDF e lo estrae in un file .txt pulito in pochi secondi."
+          },
+          {
+            "title": "Scarica",
+            "text": "Il tuo nuovo file di testo sarà pronto per il download immediatamente. Una volta completato il download, gli eventuali file residui che hai caricato verranno eliminati dal nostro server."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Domande frequenti",
+        "items": [
+          {
+            "q": "Come converto un PDF in testo?",
+            "a": "Carica il tuo PDF nel riquadro sopra, fai clic su «Converti in testo» e scarica il file .txt ottenuto. L'intero processo richiede solo pochi secondi."
+          },
+          {
+            "q": "Il layout verrà preservato?",
+            "a": "Estraiamo il testo leggibile nell'ordine di lettura. Il testo semplice non può contenere colonne, tabelle o stili, quindi i layout complessi vengono ridotti a righe di testo."
+          },
+          {
+            "q": "Posso convertire un PDF scansionato?",
+            "a": "Il convertitore funziona meglio con PDF digitali basati su testo. I PDF scansionati o composti solo da immagini non hanno un livello di testo, quindi potrebbero non convertirsi ancora: il supporto OCR è previsto."
+          },
+          {
+            "q": "I miei file sono sicuri e privati?",
+            "a": "Il tuo file viene inviato tramite una connessione crittografata (SSL) ed elaborato automaticamente senza che nessuno lo esamini. I file caricati vengono eliminati dai nostri server automaticamente entro poche ore."
+          },
+          {
+            "q": "Funziona su Windows, Mac e dispositivi mobili?",
+            "a": "Sì. PDFConvertMe funziona interamente nel tuo browser, quindi funziona su qualsiasi sistema operativo o dispositivo: Windows, Mac, Linux, Android e iOS."
+          }
+        ]
+      }
+    },
+    "pdfToAutocad": {
+      "slug": "pdf-to-autocad",
+      "title": "PDF in AutoCAD — Convertitore PDF in DXF online gratuito",
+      "metaDescription": "Converti PDF in AutoCAD online gratis. Trasforma i PDF vettoriali in disegni DXF modificabili che puoi aprire in AutoCAD in pochi secondi, senza installazione né registrazione. Veloce e sicuro.",
+      "h1": "Converti PDF in AutoCAD GRATIS",
+      "subtitle": "Trasforma i PDF vettoriali in disegni DXF di AutoCAD modificabili in pochi secondi: gratis, online e sicuro.",
+      "uploader": {
+        "dropText": "Trascina qui il tuo PDF o fai clic per caricarlo",
+        "hint": "Dimensione massima del file: 20 MB · Il tuo file viene elaborato in modo sicuro",
+        "button": "Converti in DXF",
+        "converting": "Conversione del tuo PDF…",
+        "downloadReady": "Fatto! Il tuo disegno DXF è pronto.",
+        "download": "Scarica DXF",
+        "errorGeneric": "Si è verificato un errore durante la conversione. Riprova.",
+        "errorFileType": "Scegli un file PDF.",
+        "errorTooLarge": "Questo file è troppo grande. La dimensione massima è 20 MB."
+      },
+      "howTo": {
+        "heading": "Come convertire PDF in AutoCAD gratis",
+        "steps": [
+          {
+            "title": "Carica",
+            "text": "Seleziona il file PDF che desideri convertire. Trascinalo nel riquadro sopra o cercalo sul tuo dispositivo."
+          },
+          {
+            "title": "Avvia l'elaborazione",
+            "text": "Il nostro convertitore online gratuito estrae le linee vettoriali, le forme e il testo dal tuo PDF e li ricostruisce come entità CAD in pochi secondi."
+          },
+          {
+            "title": "Scarica",
+            "text": "Il tuo nuovo disegno DXF sarà pronto per il download immediatamente — aprilo in AutoCAD o in qualsiasi app CAD. Una volta completato il download, gli eventuali file residui che hai caricato verranno eliminati dal nostro server."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Domande frequenti",
+        "items": [
+          {
+            "q": "Come converto un PDF in AutoCAD?",
+            "a": "Carica il tuo PDF nel riquadro sopra, fai clic su «Converti in DXF» e scarica il file DXF ottenuto. Aprilo direttamente in AutoCAD o in qualsiasi applicazione CAD. L'intero processo richiede solo pochi secondi."
+          },
+          {
+            "q": "Ricevo un file DWG o DXF?",
+            "a": "Ricevi un file DXF. DWG è il formato binario proprietario di Autodesk, mentre DXF è il formato aperto di scambio CAD che AutoCAD e praticamente ogni altro programma CAD aprono in modo nativo. Se necessario, puoi risalvarlo come DWG da AutoCAD."
+          },
+          {
+            "q": "Cosa viene convertito?",
+            "a": "La geometria vettoriale — linee, polilinee, rettangoli e curve — insieme al testo viene convertita in entità CAD modificabili collocate alle loro coordinate originali. Colori, livelli, spessori delle linee e retini vengono semplificati."
+          },
+          {
+            "q": "Posso convertire un PDF scansionato?",
+            "a": "No. I PDF scansionati o composti solo da immagini sono immagini raster senza livello vettoriale, quindi non ci sono linee da estrarre. Questo strumento funziona con PDF vettoriali esportati da software CAD o di progettazione."
+          },
+          {
+            "q": "I miei file sono sicuri e privati?",
+            "a": "Il tuo file viene inviato tramite una connessione crittografata (SSL) ed elaborato automaticamente senza che nessuno lo esamini. I file caricati vengono eliminati dai nostri server automaticamente entro poche ore."
+          },
+          {
+            "q": "Funziona su Windows, Mac e dispositivi mobili?",
+            "a": "Sì. PDFConvertMe funziona interamente nel tuo browser, quindi funziona su qualsiasi sistema operativo o dispositivo: Windows, Mac, Linux, Android e iOS."
+          }
+        ]
+      }
+    },
+    "rotatePdf": {
+      "slug": "rotate-pdf",
+      "title": "Ruota PDF — Strumento online gratuito per ruotare PDF",
+      "metaDescription": "Ruota le pagine PDF online gratis. Gira le pagine di un PDF di 90, 180 o 270 gradi in pochi secondi, senza installazione né registrazione. Veloce e sicuro.",
+      "h1": "Ruota PDF GRATIS",
+      "subtitle": "Ruota le pagine di un PDF di 90, 180 o 270 gradi in pochi secondi: gratis, online e sicuro.",
+      "paramPlaceholder": "Angolo di rotazione: 90, 180 o 270",
+      "uploader": {
+        "dropText": "Trascina qui il tuo PDF o fai clic per caricarlo",
+        "hint": "Dimensione massima del file: 20 MB · Il tuo file viene elaborato in modo sicuro",
+        "button": "Ruota PDF",
+        "converting": "Rotazione del tuo PDF…",
+        "downloadReady": "Fatto! Il tuo PDF ruotato è pronto.",
+        "download": "Scarica PDF",
+        "errorGeneric": "Si è verificato un errore. Riprova.",
+        "errorFileType": "Scegli un file PDF.",
+        "errorTooLarge": "Questo file è troppo grande. La dimensione massima è 20 MB."
+      },
+      "howTo": {
+        "heading": "Come ruotare un PDF gratis",
+        "steps": [
+          {
+            "title": "Carica",
+            "text": "Seleziona il file PDF che desideri modificare. Trascinalo nel riquadro sopra o cercalo sul tuo dispositivo."
+          },
+          {
+            "title": "Avvia l'elaborazione",
+            "text": "Inserisci l'angolo di rotazione — 90, 180 o 270 gradi in senso orario — e il nostro strumento online gratuito ruota ogni pagina per te in pochi secondi."
+          },
+          {
+            "title": "Scarica",
+            "text": "Il tuo nuovo PDF sarà pronto per il download immediatamente. Una volta completato il download, gli eventuali file residui che hai caricato verranno eliminati dal nostro server."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Domande frequenti",
+        "items": [
+          {
+            "q": "Come ruoto un PDF?",
+            "a": "Carica il tuo PDF, inserisci l'angolo (90, 180 o 270), fai clic su «Ruota PDF» e scarica il file ruotato. L'intero processo richiede solo pochi secondi."
+          },
+          {
+            "q": "Quali angoli posso usare?",
+            "a": "Puoi ruotare di 90, 180 o 270 gradi in senso orario. L'angolo viene applicato a ogni pagina del documento."
+          },
+          {
+            "q": "Lo strumento per ruotare PDF è gratuito?",
+            "a": "Sì. PDFConvertMe è completamente gratuito, senza registrazione, senza abbonamento e senza costi nascosti."
+          },
+          {
+            "q": "I miei file sono sicuri e privati?",
+            "a": "Il tuo file viene inviato tramite una connessione crittografata (SSL) ed elaborato automaticamente senza che nessuno lo esamini. I file caricati vengono eliminati dai nostri server automaticamente entro poche ore."
+          },
+          {
+            "q": "Funziona su Windows, Mac e dispositivi mobili?",
+            "a": "Sì. PDFConvertMe funziona interamente nel tuo browser, quindi funziona su qualsiasi sistema operativo o dispositivo: Windows, Mac, Linux, Android e iOS."
+          }
+        ]
+      }
+    },
+    "flattenPdf": {
+      "slug": "flatten-pdf",
+      "title": "Appiattisci PDF — Strumento online gratuito per appiattire PDF",
+      "metaDescription": "Appiattisci file PDF online gratis. Unisci i campi modulo e le annotazioni alla pagina in pochi secondi, senza installazione né registrazione. Veloce e sicuro.",
+      "h1": "Appiattisci PDF GRATIS",
+      "subtitle": "Unisci i campi modulo e le annotazioni alla pagina in modo che il tuo PDF non possa essere modificato: in pochi secondi, gratis, online e sicuro.",
+      "uploader": {
+        "dropText": "Trascina qui il tuo PDF o fai clic per caricarlo",
+        "hint": "Dimensione massima del file: 20 MB · Il tuo file viene elaborato in modo sicuro",
+        "button": "Appiattisci PDF",
+        "converting": "Appiattimento del tuo PDF…",
+        "downloadReady": "Fatto! Il tuo PDF appiattito è pronto.",
+        "download": "Scarica PDF",
+        "errorGeneric": "Si è verificato un errore. Riprova.",
+        "errorFileType": "Scegli un file PDF.",
+        "errorTooLarge": "Questo file è troppo grande. La dimensione massima è 20 MB."
+      },
+      "howTo": {
+        "heading": "Come appiattire un PDF gratis",
+        "steps": [
+          {
+            "title": "Carica",
+            "text": "Seleziona il file PDF che desideri modificare. Trascinalo nel riquadro sopra o cercalo sul tuo dispositivo."
+          },
+          {
+            "title": "Avvia l'elaborazione",
+            "text": "Il nostro strumento online gratuito unisce i campi modulo al contenuto della pagina così il PDF appare identico ovunque e non può più essere modificato o compilato."
+          },
+          {
+            "title": "Scarica",
+            "text": "Il tuo nuovo PDF sarà pronto per il download immediatamente. Una volta completato il download, gli eventuali file residui che hai caricato verranno eliminati dal nostro server."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Domande frequenti",
+        "items": [
+          {
+            "q": "Cosa fa l'appiattimento di un PDF?",
+            "a": "L'appiattimento unisce i campi modulo interattivi alla pagina stessa, così il contenuto appare identico ovunque e non può più essere modificato o compilato."
+          },
+          {
+            "q": "I dati del modulo che ho compilato verranno mantenuti?",
+            "a": "Sì. I valori attualmente mostrati nei campi modulo vengono fissati nella pagina, quindi restano visibili — semplicemente non possono più essere modificati."
+          },
+          {
+            "q": "Lo strumento per appiattire PDF è gratuito?",
+            "a": "Sì. PDFConvertMe è completamente gratuito, senza registrazione, senza abbonamento e senza costi nascosti."
+          },
+          {
+            "q": "I miei file sono sicuri e privati?",
+            "a": "Il tuo file viene inviato tramite una connessione crittografata (SSL) ed elaborato automaticamente senza che nessuno lo esamini. I file caricati vengono eliminati dai nostri server automaticamente entro poche ore."
+          },
+          {
+            "q": "Funziona su Windows, Mac e dispositivi mobili?",
+            "a": "Sì. PDFConvertMe funziona interamente nel tuo browser, quindi funziona su qualsiasi sistema operativo o dispositivo: Windows, Mac, Linux, Android e iOS."
+          }
+        ]
+      }
+    }
+  }
+}
