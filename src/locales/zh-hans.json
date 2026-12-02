@@ -25,7 +25,10 @@
     "deletePdfPages": "删除 PDF 页面",
     "compressPdf": "压缩 PDF",
     "rotatePdf": "旋转 PDF",
-    "flattenPdf": "展平 PDF"
+    "flattenPdf": "展平 PDF",
+    "extractPages": "提取页面",
+    "watermarkPdf": "PDF 水印",
+    "addPageNumbers": "添加页码"
   },
   "footer": {
     "rights": "版权所有。",
@@ -146,6 +149,24 @@
           "name": "展平 PDF",
           "description": "将表单字段合并到页面中，使 PDF 无法再被编辑。",
           "badge": "新"
+        },
+        {
+          "id": "extractPages",
+          "name": "提取页面",
+          "description": "仅保留您从 PDF 中选择的页面。",
+          "badge": "New"
+        },
+        {
+          "id": "watermarkPdf",
+          "name": "PDF 水印",
+          "description": "在每一页上加盖对角文字水印。",
+          "badge": "New"
+        },
+        {
+          "id": "addPageNumbers",
+          "name": "添加页码",
+          "description": "在 PDF 底部为每一页编号。",
+          "badge": "New"
         }
       ]
     },
@@ -1055,6 +1076,188 @@
           },
           {
             "q": "PDF 展平工具免费吗？",
+            "a": "是的。PDFConvertMe 完全免费使用，无需注册、无需订阅、没有任何隐藏费用。"
+          },
+          {
+            "q": "我的文件安全且私密吗？",
+            "a": "您的文件通过加密 (SSL) 连接发送，并自动处理，无人查看。上传的文件会在几小时内自动从我们的服务器上删除。"
+          },
+          {
+            "q": "它能在 Windows、Mac 和移动设备上使用吗？",
+            "a": "是的。PDFConvertMe 完全在您的浏览器中运行，因此可在任何操作系统或设备上使用 — Windows、Mac、Linux、Android 和 iOS。"
+          }
+        ]
+      }
+    },
+    "extractPages": {
+      "slug": "extract-pages",
+      "title": "提取 PDF 页面 — 免费在线 PDF 页面提取器",
+      "metaDescription": "免费在线从 PDF 提取页面。几秒钟内仅保留您需要的页面 — 无需安装、无需注册。快速、安全。",
+      "h1": "免费提取 PDF 页面",
+      "subtitle": "几秒钟内仅保留您从 PDF 文档中选择的页面 — 免费、在线、安全。",
+      "paramPlaceholder": "要保留的页面，例如 1, 4, 8-10",
+      "uploader": {
+        "dropText": "将 PDF 拖放到此处，或点击上传",
+        "hint": "最大文件大小：20 MB · 您的文件将被安全处理",
+        "button": "提取页面",
+        "converting": "正在提取页面…",
+        "downloadReady": "完成！您编辑后的 PDF 已就绪。",
+        "download": "下载 PDF",
+        "errorGeneric": "出现错误。请重试。",
+        "errorFileType": "请选择一个 PDF 文件。",
+        "errorTooLarge": "该文件太大。最大大小为 20 MB。"
+      },
+      "howTo": {
+        "heading": "如何免费提取 PDF 页面",
+        "steps": [
+          {
+            "title": "上传",
+            "text": "选择您要编辑的 PDF 文件。将其拖放到上方的框中，或从您的设备浏览。"
+          },
+          {
+            "title": "选择页面",
+            "text": "输入您要保留的页面 — 单页和范围都可以，例如 1, 4, 8-10。"
+          },
+          {
+            "title": "下载",
+            "text": "仅包含这些页面的新 PDF 将立即可供下载。下载完成后，您上传的任何剩余文件都将从我们的服务器上清除。"
+          }
+        ]
+      },
+      "faq": {
+        "heading": "常见问题",
+        "items": [
+          {
+            "q": "如何从 PDF 中提取页面？",
+            "a": "上传您的 PDF，输入要保留的页面（例如 1, 4, 8-10），点击“提取页面”，然后下载新的 PDF。整个过程只需几秒钟。"
+          },
+          {
+            "q": "如何指定页面？",
+            "a": "使用从 1 开始的页码，用逗号分隔。您可以混合单页和范围，例如：1, 4, 8-10。"
+          },
+          {
+            "q": "PDF 页面提取器免费吗？",
+            "a": "是的。PDFConvertMe 完全免费使用，无需注册、无需订阅、没有任何隐藏费用。"
+          },
+          {
+            "q": "我的文件安全且私密吗？",
+            "a": "您的文件通过加密 (SSL) 连接发送，并自动处理，无人查看。上传的文件会在几小时内自动从我们的服务器上删除。"
+          },
+          {
+            "q": "它能在 Windows、Mac 和移动设备上使用吗？",
+            "a": "是的。PDFConvertMe 完全在您的浏览器中运行，因此可在任何操作系统或设备上使用 — Windows、Mac、Linux、Android 和 iOS。"
+          }
+        ]
+      }
+    },
+    "watermarkPdf": {
+      "slug": "watermark-pdf",
+      "title": "PDF 水印 — 免费在线 PDF 水印工具",
+      "metaDescription": "免费在线为 PDF 添加水印。几秒钟内将像“机密”这样的文字加盖到每一页 — 无需安装、无需注册。快速、安全。",
+      "h1": "免费为 PDF 添加水印",
+      "subtitle": "几秒钟内在 PDF 的每一页上加盖对角文字水印 — 免费、在线、安全。",
+      "paramPlaceholder": "水印文字，例如 机密",
+      "uploader": {
+        "dropText": "将 PDF 拖放到此处，或点击上传",
+        "hint": "最大文件大小：20 MB · 您的文件将被安全处理",
+        "button": "添加水印",
+        "converting": "正在添加水印…",
+        "downloadReady": "完成！您的水印 PDF 已就绪。",
+        "download": "下载 PDF",
+        "errorGeneric": "出现错误。请重试。",
+        "errorFileType": "请选择一个 PDF 文件。",
+        "errorTooLarge": "该文件太大。最大大小为 20 MB。"
+      },
+      "howTo": {
+        "heading": "如何免费为 PDF 添加水印",
+        "steps": [
+          {
+            "title": "上传",
+            "text": "选择您要编辑的 PDF 文件。将其拖放到上方的框中，或从您的设备浏览。"
+          },
+          {
+            "title": "输入文字",
+            "text": "输入您想要的水印文字，例如您的姓名、日期或 机密。"
+          },
+          {
+            "title": "下载",
+            "text": "您的水印 PDF 将立即可供下载。下载完成后，您上传的任何剩余文件都将从我们的服务器上清除。"
+          }
+        ]
+      },
+      "faq": {
+        "heading": "常见问题",
+        "items": [
+          {
+            "q": "如何为 PDF 添加水印？",
+            "a": "上传您的 PDF，输入水印文字，点击“添加水印”，然后下载加盖水印的 PDF。整个过程只需几秒钟。"
+          },
+          {
+            "q": "水印出现在哪里？",
+            "a": "文字以对角方式放置在每一页的中央，为浅灰色且半透明，因此下方的内容仍然清晰可读。"
+          },
+          {
+            "q": "PDF 水印工具免费吗？",
+            "a": "是的。PDFConvertMe 完全免费使用，无需注册、无需订阅、没有任何隐藏费用。"
+          },
+          {
+            "q": "我的文件安全且私密吗？",
+            "a": "您的文件通过加密 (SSL) 连接发送，并自动处理，无人查看。上传的文件会在几小时内自动从我们的服务器上删除。"
+          },
+          {
+            "q": "它能在 Windows、Mac 和移动设备上使用吗？",
+            "a": "是的。PDFConvertMe 完全在您的浏览器中运行，因此可在任何操作系统或设备上使用 — Windows、Mac、Linux、Android 和 iOS。"
+          }
+        ]
+      }
+    },
+    "addPageNumbers": {
+      "slug": "add-page-numbers",
+      "title": "为 PDF 添加页码 — 免费在线工具",
+      "metaDescription": "免费在线为 PDF 添加页码。几秒钟内为每一页编号 — 无需安装、无需注册。快速、安全。",
+      "h1": "免费为 PDF 添加页码",
+      "subtitle": "几秒钟内在 PDF 的每一页底部添加页码 — 免费、在线、安全。",
+      "uploader": {
+        "dropText": "将 PDF 拖放到此处，或点击上传",
+        "hint": "最大文件大小：20 MB · 您的文件将被安全处理",
+        "button": "添加页码",
+        "converting": "正在添加页码…",
+        "downloadReady": "完成！您已编号的 PDF 已就绪。",
+        "download": "下载 PDF",
+        "errorGeneric": "出现错误。请重试。",
+        "errorFileType": "请选择一个 PDF 文件。",
+        "errorTooLarge": "该文件太大。最大大小为 20 MB。"
+      },
+      "howTo": {
+        "heading": "如何免费为 PDF 添加页码",
+        "steps": [
+          {
+            "title": "上传",
+            "text": "选择您要编辑的 PDF 文件。将其拖放到上方的框中，或从您的设备浏览。"
+          },
+          {
+            "title": "开始处理",
+            "text": "我们的免费在线工具会在几秒钟内在每一页底部居中添加页码。"
+          },
+          {
+            "title": "下载",
+            "text": "您已编号的 PDF 将立即可供下载。下载完成后，您上传的任何剩余文件都将从我们的服务器上清除。"
+          }
+        ]
+      },
+      "faq": {
+        "heading": "常见问题",
+        "items": [
+          {
+            "q": "如何为 PDF 添加页码？",
+            "a": "上传您的 PDF，点击“添加页码”，然后下载已编号的 PDF。整个过程只需几秒钟。"
+          },
+          {
+            "q": "页码放置在哪里？",
+            "a": "每一页在底部居中获得一个页码，以该页在总数中的位置显示（例如 3 / 12）。"
+          },
+          {
+            "q": "页码编号工具免费吗？",
             "a": "是的。PDFConvertMe 完全免费使用，无需注册、无需订阅、没有任何隐藏费用。"
           },
           {

@@ -25,7 +25,10 @@
     "deletePdfPages": "PDF-pagina's verwijderen",
     "compressPdf": "PDF comprimeren",
     "rotatePdf": "PDF roteren",
-    "flattenPdf": "PDF afvlakken"
+    "flattenPdf": "PDF afvlakken",
+    "extractPages": "Pagina's extraheren",
+    "watermarkPdf": "PDF-watermerk",
+    "addPageNumbers": "Paginanummers toevoegen"
   },
   "footer": {
     "rights": "Alle rechten voorbehouden.",
@@ -146,6 +149,24 @@
           "name": "PDF afvlakken",
           "description": "Voeg formuliervelden samen met de pagina zodat een PDF niet meer kan worden bewerkt.",
           "badge": "Nieuw"
+        },
+        {
+          "id": "extractPages",
+          "name": "Pagina's extraheren",
+          "description": "Behoud alleen de pagina's die je kiest uit een PDF.",
+          "badge": "New"
+        },
+        {
+          "id": "watermarkPdf",
+          "name": "PDF-watermerk",
+          "description": "Zet een diagonaal tekstwatermerk op elke pagina.",
+          "badge": "New"
+        },
+        {
+          "id": "addPageNumbers",
+          "name": "Paginanummers toevoegen",
+          "description": "Nummert elke pagina onderaan je PDF.",
+          "badge": "New"
         }
       ]
     },
@@ -1055,6 +1076,188 @@
           },
           {
             "q": "Is de tool om PDF af te vlakken gratis?",
+            "a": "Ja. PDFConvertMe is volledig gratis te gebruiken, zonder registratie, zonder abonnement en zonder verborgen kosten."
+          },
+          {
+            "q": "Zijn mijn bestanden veilig en privé?",
+            "a": "Je bestand wordt verzonden via een versleutelde (SSL) verbinding en automatisch verwerkt zonder dat iemand het bekijkt. Geüploade bestanden worden automatisch binnen enkele uren van onze servers verwijderd."
+          },
+          {
+            "q": "Werkt het op Windows, Mac en mobiel?",
+            "a": "Ja. PDFConvertMe draait volledig in je browser en werkt dus op elk besturingssysteem of apparaat — Windows, Mac, Linux, Android en iOS."
+          }
+        ]
+      }
+    },
+    "extractPages": {
+      "slug": "extract-pages",
+      "title": "PDF-pagina's extraheren — Gratis online PDF-pagina-extractor",
+      "metaDescription": "Extraheer pagina's uit een PDF online gratis. Behoud in enkele seconden alleen de pagina's die je nodig hebt, zonder installatie of registratie. Snel en veilig.",
+      "h1": "Extraheer PDF-pagina's GRATIS",
+      "subtitle": "Behoud in enkele seconden alleen de pagina's die je kiest uit een PDF-document – gratis, online en veilig.",
+      "paramPlaceholder": "Te behouden pagina's, bijv. 1, 4, 8-10",
+      "uploader": {
+        "dropText": "Sleep je PDF hierheen of klik om te uploaden",
+        "hint": "Maximale bestandsgrootte: 20 MB · Je bestand wordt veilig verwerkt",
+        "button": "Pagina's extraheren",
+        "converting": "Pagina's extraheren…",
+        "downloadReady": "Klaar! Je bewerkte PDF is gereed.",
+        "download": "PDF downloaden",
+        "errorGeneric": "Er is iets misgegaan. Probeer het opnieuw.",
+        "errorFileType": "Kies een PDF-bestand.",
+        "errorTooLarge": "Dat bestand is te groot. De maximale grootte is 20 MB."
+      },
+      "howTo": {
+        "heading": "Hoe je pagina's uit een PDF gratis extraheert",
+        "steps": [
+          {
+            "title": "Uploaden",
+            "text": "Selecteer het PDF-bestand dat je wilt bewerken. Sleep het naar het vak hierboven of blader op je apparaat."
+          },
+          {
+            "title": "Kies pagina's",
+            "text": "Typ de pagina's die je wilt behouden – zowel losse pagina's als reeksen werken, bijvoorbeeld 1, 4, 8-10."
+          },
+          {
+            "title": "Downloaden",
+            "text": "Je nieuwe PDF met alleen die pagina's is meteen klaar om te downloaden. Zodra het downloaden is voltooid, worden eventuele resterende bestanden die je hebt geüpload van onze server verwijderd."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Veelgestelde vragen",
+        "items": [
+          {
+            "q": "Hoe extraheer ik pagina's uit een PDF?",
+            "a": "Upload je PDF, voer de te behouden pagina's in (bijv. 1, 4, 8-10), klik op “Pagina's extraheren” en download de nieuwe PDF. Het hele proces duurt slechts enkele seconden."
+          },
+          {
+            "q": "Hoe geef ik de pagina's op?",
+            "a": "Gebruik paginanummers vanaf 1, gescheiden door komma's. Je kunt afzonderlijke pagina's en reeksen combineren, bijvoorbeeld: 1, 4, 8-10."
+          },
+          {
+            "q": "Is de PDF-pagina-extractor gratis?",
+            "a": "Ja. PDFConvertMe is volledig gratis te gebruiken, zonder registratie, zonder abonnement en zonder verborgen kosten."
+          },
+          {
+            "q": "Zijn mijn bestanden veilig en privé?",
+            "a": "Je bestand wordt verzonden via een versleutelde (SSL) verbinding en automatisch verwerkt zonder dat iemand het bekijkt. Geüploade bestanden worden automatisch binnen enkele uren van onze servers verwijderd."
+          },
+          {
+            "q": "Werkt het op Windows, Mac en mobiel?",
+            "a": "Ja. PDFConvertMe draait volledig in je browser en werkt dus op elk besturingssysteem of apparaat — Windows, Mac, Linux, Android en iOS."
+          }
+        ]
+      }
+    },
+    "watermarkPdf": {
+      "slug": "watermark-pdf",
+      "title": "PDF-watermerk — Gratis online PDF-watermerktool",
+      "metaDescription": "Voeg online gratis een watermerk toe aan een PDF. Zet in enkele seconden tekst zoals VERTROUWELIJK op elke pagina, zonder installatie of registratie. Snel en veilig.",
+      "h1": "Voeg een watermerk toe aan een PDF GRATIS",
+      "subtitle": "Zet in enkele seconden een diagonaal tekstwatermerk op elke pagina van een PDF – gratis, online en veilig.",
+      "paramPlaceholder": "Watermerktekst, bijv. VERTROUWELIJK",
+      "uploader": {
+        "dropText": "Sleep je PDF hierheen of klik om te uploaden",
+        "hint": "Maximale bestandsgrootte: 20 MB · Je bestand wordt veilig verwerkt",
+        "button": "Watermerk toevoegen",
+        "converting": "Watermerk toevoegen…",
+        "downloadReady": "Klaar! Je PDF met watermerk is klaar.",
+        "download": "PDF downloaden",
+        "errorGeneric": "Er is iets misgegaan. Probeer het opnieuw.",
+        "errorFileType": "Kies een PDF-bestand.",
+        "errorTooLarge": "Dat bestand is te groot. De maximale grootte is 20 MB."
+      },
+      "howTo": {
+        "heading": "Hoe je een PDF gratis van een watermerk voorziet",
+        "steps": [
+          {
+            "title": "Uploaden",
+            "text": "Selecteer het PDF-bestand dat je wilt bewerken. Sleep het naar het vak hierboven of blader op je apparaat."
+          },
+          {
+            "title": "Voer tekst in",
+            "text": "Typ de gewenste watermerktekst, bijvoorbeeld je naam, een datum of VERTROUWELIJK."
+          },
+          {
+            "title": "Downloaden",
+            "text": "Je PDF met watermerk is meteen klaar om te downloaden. Zodra het downloaden is voltooid, worden eventuele resterende bestanden die je hebt geüpload van onze server verwijderd."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Veelgestelde vragen",
+        "items": [
+          {
+            "q": "Hoe voeg ik een watermerk toe aan een PDF?",
+            "a": "Upload je PDF, typ de watermerktekst, klik op “Watermerk toevoegen” en download de voorziene PDF. Het hele proces duurt slechts enkele seconden."
+          },
+          {
+            "q": "Waar verschijnt het watermerk?",
+            "a": "De tekst wordt diagonaal in het midden van elke pagina geplaatst, in lichtgrijs en halftransparant zodat de inhoud eronder leesbaar blijft."
+          },
+          {
+            "q": "Is de PDF-watermerktool gratis?",
+            "a": "Ja. PDFConvertMe is volledig gratis te gebruiken, zonder registratie, zonder abonnement en zonder verborgen kosten."
+          },
+          {
+            "q": "Zijn mijn bestanden veilig en privé?",
+            "a": "Je bestand wordt verzonden via een versleutelde (SSL) verbinding en automatisch verwerkt zonder dat iemand het bekijkt. Geüploade bestanden worden automatisch binnen enkele uren van onze servers verwijderd."
+          },
+          {
+            "q": "Werkt het op Windows, Mac en mobiel?",
+            "a": "Ja. PDFConvertMe draait volledig in je browser en werkt dus op elk besturingssysteem of apparaat — Windows, Mac, Linux, Android en iOS."
+          }
+        ]
+      }
+    },
+    "addPageNumbers": {
+      "slug": "add-page-numbers",
+      "title": "Paginanummers toevoegen aan PDF — Gratis online tool",
+      "metaDescription": "Voeg online gratis paginanummers toe aan een PDF. Nummer in enkele seconden elke pagina, zonder installatie of registratie. Snel en veilig.",
+      "h1": "Voeg paginanummers toe aan een PDF GRATIS",
+      "subtitle": "Voeg in enkele seconden onderaan elke pagina van een PDF een paginanummer toe – gratis, online en veilig.",
+      "uploader": {
+        "dropText": "Sleep je PDF hierheen of klik om te uploaden",
+        "hint": "Maximale bestandsgrootte: 20 MB · Je bestand wordt veilig verwerkt",
+        "button": "Paginanummers toevoegen",
+        "converting": "Paginanummers toevoegen…",
+        "downloadReady": "Klaar! Je genummerde PDF is klaar.",
+        "download": "PDF downloaden",
+        "errorGeneric": "Er is iets misgegaan. Probeer het opnieuw.",
+        "errorFileType": "Kies een PDF-bestand.",
+        "errorTooLarge": "Dat bestand is te groot. De maximale grootte is 20 MB."
+      },
+      "howTo": {
+        "heading": "Hoe je paginanummers gratis aan een PDF toevoegt",
+        "steps": [
+          {
+            "title": "Uploaden",
+            "text": "Selecteer het PDF-bestand dat je wilt bewerken. Sleep het naar het vak hierboven of blader op je apparaat."
+          },
+          {
+            "title": "Start de verwerking",
+            "text": "Onze gratis online tool voegt in enkele seconden onderaan elke pagina een gecentreerd paginanummer toe."
+          },
+          {
+            "title": "Downloaden",
+            "text": "Je genummerde PDF is meteen klaar om te downloaden. Zodra het downloaden is voltooid, worden eventuele resterende bestanden die je hebt geüpload van onze server verwijderd."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Veelgestelde vragen",
+        "items": [
+          {
+            "q": "Hoe voeg ik paginanummers toe aan een PDF?",
+            "a": "Upload je PDF, klik op “Paginanummers toevoegen” en download de genummerde PDF. Het hele proces duurt slechts enkele seconden."
+          },
+          {
+            "q": "Waar worden de paginanummers geplaatst?",
+            "a": "Elke pagina krijgt onderaan een gecentreerd nummer, weergegeven als de positie van de pagina van het totaal (bijvoorbeeld 3 / 12)."
+          },
+          {
+            "q": "Is de tool om pagina's te nummeren gratis?",
             "a": "Ja. PDFConvertMe is volledig gratis te gebruiken, zonder registratie, zonder abonnement en zonder verborgen kosten."
           },
           {

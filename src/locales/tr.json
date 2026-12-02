@@ -25,7 +25,10 @@
     "deletePdfPages": "PDF Sayfalarını Sil",
     "compressPdf": "PDF Sıkıştır",
     "rotatePdf": "PDF Döndür",
-    "flattenPdf": "PDF Düzleştir"
+    "flattenPdf": "PDF Düzleştir",
+    "extractPages": "Sayfaları Çıkar",
+    "watermarkPdf": "PDF Filigran",
+    "addPageNumbers": "Sayfa Numarası Ekle"
   },
   "footer": {
     "rights": "Tüm hakları saklıdır.",
@@ -57,21 +60,114 @@
       "subtitle": "PDF'lerinizi saniyeler içinde dönüştürün — ücretsiz, çevrimiçi ve güvenli. Başlamak için bir araç seçin.",
       "toolsHeading": "Bir araç seçin",
       "tools": [
-        { "id": "pdfToExcel", "name": "PDF'ten Excel'e", "description": "PDF tablolarını tamamen düzenlenebilir XLSX tablolarına dönüştürün.", "badge": "" },
-        { "id": "pdfToWord", "name": "PDF'ten Word'a", "description": "PDF belgelerini düzenlenebilir Word (DOCX) dosyalarına dönüştürün.", "badge": "" },
-        { "id": "pdfToPpt", "name": "PDF'ten PowerPoint'e", "description": "PDF sayfalarını düzenlenebilir PowerPoint (PPTX) slaytlarına dönüştürün.", "badge": "Yeni" },
-        { "id": "jpgToPdf", "name": "JPG'den PDF'e", "description": "JPG resmini PDF belgesine dönüştürün.", "badge": "Yeni" },
-        { "id": "pngToPdf", "name": "PNG'den PDF'e", "description": "PNG resmini PDF belgesine dönüştürün.", "badge": "Yeni" },
-        { "id": "mdToPdf", "name": "Markdown'dan PDF'e", "description": "Bir Markdown (.md) dosyasını formatlı bir PDF'e dönüştürün.", "badge": "Yeni" },
-        { "id": "textToPdf", "name": "TXT'den PDF'e", "description": "Düz bir metin (.txt) dosyasını PDF belgesine dönüştürün.", "badge": "Yeni" },
-        { "id": "pdfToText", "name": "PDF'ten TXT'ye", "description": "PDF'teki metni basit bir .txt dosyasına çıkarın.", "badge": "Yeni" },
-        { "id": "pdfToAutocad", "name": "PDF'ten AutoCAD'a", "description": "Bir vektör PDF'i düzenlenebilir bir AutoCAD DXF çizimine dönüştürün.", "badge": "Yeni" },
-        { "id": "mergePdf", "name": "PDF Birleştir", "description": "Birkaç PDF dosyasını tek bir belgede birleştirin.", "badge": "Yeni" },
-        { "id": "splitPdf", "name": "PDF Böl", "description": "Bir PDF'yi ayrı tek sayfalık dosyalara bölün (ZIP).", "badge": "Yeni" },
-        { "id": "deletePdfPages", "name": "PDF Sayfalarını Sil", "description": "Bir PDF belgesinden belirli sayfaları kaldırın.", "badge": "Yeni" },
-        { "id": "compressPdf", "name": "PDF Sıkıştır", "description": "Bir PDF belgesinin dosya boyutunu küçültün.", "badge": "Yeni" },
-        { "id": "rotatePdf", "name": "PDF Döndür", "description": "Bir PDF'nin tüm sayfalarını 90, 180 veya 270 derece döndürün.", "badge": "Yeni" },
-        { "id": "flattenPdf", "name": "PDF Düzleştir", "description": "Form alanlarını sayfayla birleştirin, böylece PDF artık düzenlenemez.", "badge": "Yeni" }
+        {
+          "id": "pdfToExcel",
+          "name": "PDF'ten Excel'e",
+          "description": "PDF tablolarını tamamen düzenlenebilir XLSX tablolarına dönüştürün.",
+          "badge": ""
+        },
+        {
+          "id": "pdfToWord",
+          "name": "PDF'ten Word'a",
+          "description": "PDF belgelerini düzenlenebilir Word (DOCX) dosyalarına dönüştürün.",
+          "badge": ""
+        },
+        {
+          "id": "pdfToPpt",
+          "name": "PDF'ten PowerPoint'e",
+          "description": "PDF sayfalarını düzenlenebilir PowerPoint (PPTX) slaytlarına dönüştürün.",
+          "badge": "Yeni"
+        },
+        {
+          "id": "jpgToPdf",
+          "name": "JPG'den PDF'e",
+          "description": "JPG resmini PDF belgesine dönüştürün.",
+          "badge": "Yeni"
+        },
+        {
+          "id": "pngToPdf",
+          "name": "PNG'den PDF'e",
+          "description": "PNG resmini PDF belgesine dönüştürün.",
+          "badge": "Yeni"
+        },
+        {
+          "id": "mdToPdf",
+          "name": "Markdown'dan PDF'e",
+          "description": "Bir Markdown (.md) dosyasını formatlı bir PDF'e dönüştürün.",
+          "badge": "Yeni"
+        },
+        {
+          "id": "textToPdf",
+          "name": "TXT'den PDF'e",
+          "description": "Düz bir metin (.txt) dosyasını PDF belgesine dönüştürün.",
+          "badge": "Yeni"
+        },
+        {
+          "id": "pdfToText",
+          "name": "PDF'ten TXT'ye",
+          "description": "PDF'teki metni basit bir .txt dosyasına çıkarın.",
+          "badge": "Yeni"
+        },
+        {
+          "id": "pdfToAutocad",
+          "name": "PDF'ten AutoCAD'a",
+          "description": "Bir vektör PDF'i düzenlenebilir bir AutoCAD DXF çizimine dönüştürün.",
+          "badge": "Yeni"
+        },
+        {
+          "id": "mergePdf",
+          "name": "PDF Birleştir",
+          "description": "Birkaç PDF dosyasını tek bir belgede birleştirin.",
+          "badge": "Yeni"
+        },
+        {
+          "id": "splitPdf",
+          "name": "PDF Böl",
+          "description": "Bir PDF'yi ayrı tek sayfalık dosyalara bölün (ZIP).",
+          "badge": "Yeni"
+        },
+        {
+          "id": "deletePdfPages",
+          "name": "PDF Sayfalarını Sil",
+          "description": "Bir PDF belgesinden belirli sayfaları kaldırın.",
+          "badge": "Yeni"
+        },
+        {
+          "id": "compressPdf",
+          "name": "PDF Sıkıştır",
+          "description": "Bir PDF belgesinin dosya boyutunu küçültün.",
+          "badge": "Yeni"
+        },
+        {
+          "id": "rotatePdf",
+          "name": "PDF Döndür",
+          "description": "Bir PDF'nin tüm sayfalarını 90, 180 veya 270 derece döndürün.",
+          "badge": "Yeni"
+        },
+        {
+          "id": "flattenPdf",
+          "name": "PDF Düzleştir",
+          "description": "Form alanlarını sayfayla birleştirin, böylece PDF artık düzenlenemez.",
+          "badge": "Yeni"
+        },
+        {
+          "id": "extractPages",
+          "name": "Sayfaları Çıkar",
+          "description": "Bir PDF'ten yalnızca seçtiğiniz sayfaları tutun.",
+          "badge": "New"
+        },
+        {
+          "id": "watermarkPdf",
+          "name": "PDF Filigran",
+          "description": "Her sayfaya çapraz bir metin filigranı ekler.",
+          "badge": "New"
+        },
+        {
+          "id": "addPageNumbers",
+          "name": "Sayfa Numarası Ekle",
+          "description": "PDF'inizin alt kısmında her sayfayı numaralandırır.",
+          "badge": "New"
+        }
       ]
     },
     "pdfToExcel": {
@@ -111,12 +207,30 @@
       "faq": {
         "heading": "Sıkça Sorulan Sorular",
         "items": [
-          { "q": "PDF'yi Excel'e nasıl dönüştürürüm?", "a": "PDF'nizi yukarıdaki kutuya yükleyin, \"Excel'e Dönüştür\" düğmesine tıklayın ve ortaya çıkan XLSX elektronik tablosunu indirin. Tüm işlem yalnızca birkaç saniye sürer." },
-          { "q": "PDF'den Excel'e dönüştürücü ücretsiz mi?", "a": "Evet. PDFConvertMe'nin kullanımı tamamen ücretsizdir; kayıt, abonelik ve gizli ücret yoktur." },
-          { "q": "Tablolarım, satırlarım ve sütunlarım korunacak mı?", "a": "Evet. Her metin parçasının konumunu algılayıp satırları ve sütunları gerçek bir elektronik tabloya yeniden oluşturuyoruz; sayılar sayı olarak korunur, böylece hemen hesaplama yapabilirsiniz." },
-          { "q": "Dosyalarım güvenli ve gizli mi?", "a": "Dosyanız şifreli (SSL) bir bağlantı üzerinden gönderilir ve kimse incelemeden otomatik olarak işlenir. Yüklenen dosyalar birkaç saat içinde sunucularımızdan otomatik olarak silinir." },
-          { "q": "Taranmış bir PDF'yi dönüştürebilir miyim?", "a": "Dönüştürücü en iyi dijital, metin tabanlı PDF'lerle çalışır. Taranmış veya yalnızca görüntü içeren PDF'lerde metin katmanı yoktur, bu nedenle henüz dönüştürülemeyebilir — OCR desteği planlanmaktadır." },
-          { "q": "Windows, Mac ve mobil cihazlarda çalışır mı?", "a": "Evet. PDFConvertMe tamamen tarayıcınızda çalışır, bu nedenle her işletim sistemi ve cihazda çalışır — Windows, Mac, Linux, Android ve iOS." }
+          {
+            "q": "PDF'yi Excel'e nasıl dönüştürürüm?",
+            "a": "PDF'nizi yukarıdaki kutuya yükleyin, \"Excel'e Dönüştür\" düğmesine tıklayın ve ortaya çıkan XLSX elektronik tablosunu indirin. Tüm işlem yalnızca birkaç saniye sürer."
+          },
+          {
+            "q": "PDF'den Excel'e dönüştürücü ücretsiz mi?",
+            "a": "Evet. PDFConvertMe'nin kullanımı tamamen ücretsizdir; kayıt, abonelik ve gizli ücret yoktur."
+          },
+          {
+            "q": "Tablolarım, satırlarım ve sütunlarım korunacak mı?",
+            "a": "Evet. Her metin parçasının konumunu algılayıp satırları ve sütunları gerçek bir elektronik tabloya yeniden oluşturuyoruz; sayılar sayı olarak korunur, böylece hemen hesaplama yapabilirsiniz."
+          },
+          {
+            "q": "Dosyalarım güvenli ve gizli mi?",
+            "a": "Dosyanız şifreli (SSL) bir bağlantı üzerinden gönderilir ve kimse incelemeden otomatik olarak işlenir. Yüklenen dosyalar birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+          },
+          {
+            "q": "Taranmış bir PDF'yi dönüştürebilir miyim?",
+            "a": "Dönüştürücü en iyi dijital, metin tabanlı PDF'lerle çalışır. Taranmış veya yalnızca görüntü içeren PDF'lerde metin katmanı yoktur, bu nedenle henüz dönüştürülemeyebilir — OCR desteği planlanmaktadır."
+          },
+          {
+            "q": "Windows, Mac ve mobil cihazlarda çalışır mı?",
+            "a": "Evet. PDFConvertMe tamamen tarayıcınızda çalışır, bu nedenle her işletim sistemi ve cihazda çalışır — Windows, Mac, Linux, Android ve iOS."
+          }
         ]
       }
     },
@@ -140,20 +254,47 @@
       "howTo": {
         "heading": "PDF'yi Word'e Nasıl Ücretsiz Dönüştürülür",
         "steps": [
-          { "title": "Yükleyin", "text": "Dönüştürmek istediğiniz PDF dosyasını seçin. Yukarıdaki kutuya sürükleyip bırakın ya da cihazınızdan seçin." },
-          { "title": "İşlemi başlatın", "text": "Ücretsiz çevrimiçi dönüştürücümüz PDF'nizden metni çıkarır ve saniyeler içinde düzenlenebilir bir Word belgesine dönüştürür." },
-          { "title": "İndirin", "text": "Yeni Word belgeniz hemen indirilmeye hazır olacak. İndirme tamamlandıktan sonra, yüklediğiniz kalan dosyalar sunucumuzdan silinecektir." }
+          {
+            "title": "Yükleyin",
+            "text": "Dönüştürmek istediğiniz PDF dosyasını seçin. Yukarıdaki kutuya sürükleyip bırakın ya da cihazınızdan seçin."
+          },
+          {
+            "title": "İşlemi başlatın",
+            "text": "Ücretsiz çevrimiçi dönüştürücümüz PDF'nizden metni çıkarır ve saniyeler içinde düzenlenebilir bir Word belgesine dönüştürür."
+          },
+          {
+            "title": "İndirin",
+            "text": "Yeni Word belgeniz hemen indirilmeye hazır olacak. İndirme tamamlandıktan sonra, yüklediğiniz kalan dosyalar sunucumuzdan silinecektir."
+          }
         ]
       },
       "faq": {
         "heading": "Sıkça Sorulan Sorular",
         "items": [
-          { "q": "PDF'yi Word'e nasıl dönüştürürüm?", "a": "PDF'nizi yukarıdaki kutuya yükleyin, \"Word'e Dönüştür\" düğmesine tıklayın ve ortaya çıkan DOCX belgesini indirin. Tüm işlem yalnızca birkaç saniye sürer." },
-          { "q": "PDF'den Word'e dönüştürücü ücretsiz mi?", "a": "Evet. PDFConvertMe'nin kullanımı tamamen ücretsizdir; kayıt, abonelik ve gizli ücret yoktur." },
-          { "q": "Metnim Word'de düzenlenebilir olacak mı?", "a": "Evet. PDF'nizdeki metni çıkarıp düzenlenebilir bir Word belgesine yerleştiriyoruz, böylece onu serbestçe değiştirebilir, kopyalayabilir ve yeniden biçimlendirebilirsiniz." },
-          { "q": "Dosyalarım güvenli ve gizli mi?", "a": "Dosyanız şifreli (SSL) bir bağlantı üzerinden gönderilir ve kimse incelemeden otomatik olarak işlenir. Yüklenen dosyalar birkaç saat içinde sunucularımızdan otomatik olarak silinir." },
-          { "q": "Taranmış bir PDF'yi dönüştürebilir miyim?", "a": "Dönüştürücü en iyi dijital, metin tabanlı PDF'lerle çalışır. Taranmış veya yalnızca görüntü içeren PDF'lerde metin katmanı yoktur, bu nedenle henüz dönüştürülemeyebilir — OCR desteği planlanmaktadır." },
-          { "q": "Windows, Mac ve mobil cihazlarda çalışır mı?", "a": "Evet. PDFConvertMe tamamen tarayıcınızda çalışır, bu nedenle her işletim sisteminde ve cihazda çalışır — Windows, Mac, Linux, Android ve iOS." }
+          {
+            "q": "PDF'yi Word'e nasıl dönüştürürüm?",
+            "a": "PDF'nizi yukarıdaki kutuya yükleyin, \"Word'e Dönüştür\" düğmesine tıklayın ve ortaya çıkan DOCX belgesini indirin. Tüm işlem yalnızca birkaç saniye sürer."
+          },
+          {
+            "q": "PDF'den Word'e dönüştürücü ücretsiz mi?",
+            "a": "Evet. PDFConvertMe'nin kullanımı tamamen ücretsizdir; kayıt, abonelik ve gizli ücret yoktur."
+          },
+          {
+            "q": "Metnim Word'de düzenlenebilir olacak mı?",
+            "a": "Evet. PDF'nizdeki metni çıkarıp düzenlenebilir bir Word belgesine yerleştiriyoruz, böylece onu serbestçe değiştirebilir, kopyalayabilir ve yeniden biçimlendirebilirsiniz."
+          },
+          {
+            "q": "Dosyalarım güvenli ve gizli mi?",
+            "a": "Dosyanız şifreli (SSL) bir bağlantı üzerinden gönderilir ve kimse incelemeden otomatik olarak işlenir. Yüklenen dosyalar birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+          },
+          {
+            "q": "Taranmış bir PDF'yi dönüştürebilir miyim?",
+            "a": "Dönüştürücü en iyi dijital, metin tabanlı PDF'lerle çalışır. Taranmış veya yalnızca görüntü içeren PDF'lerde metin katmanı yoktur, bu nedenle henüz dönüştürülemeyebilir — OCR desteği planlanmaktadır."
+          },
+          {
+            "q": "Windows, Mac ve mobil cihazlarda çalışır mı?",
+            "a": "Evet. PDFConvertMe tamamen tarayıcınızda çalışır, bu nedenle her işletim sisteminde ve cihazda çalışır — Windows, Mac, Linux, Android ve iOS."
+          }
         ]
       }
     },
@@ -177,20 +318,47 @@
       "howTo": {
         "heading": "PDF'yi PowerPoint'e Nasıl Ücretsiz Dönüştürülür",
         "steps": [
-          { "title": "Yükleyin", "text": "Çevrilmek istediğiniz PDF dosyasını seçin. Onu yukarıdaki kutuya sürükleyip bırakın veya cihazınızdan göz atın." },
-          { "title": "İşlemi başlatın", "text": "Ücretsiz çevrimiçi dönüştürücümüz içeriği PDF'inizden çıkarır ve her sayfayı saniyeler içinde düzenlenebilir bir PowerPoint slaydı hâline getirir." },
-          { "title": "İndirin", "text": "Yeni PowerPoint sunumunuz hemen indirilmeye hazır olacak. İndirme tamamlandıktan sonra, yüklediğiniz kalan tüm dosyalar sunucumuzdan silinecektir." }
+          {
+            "title": "Yükleyin",
+            "text": "Çevrilmek istediğiniz PDF dosyasını seçin. Onu yukarıdaki kutuya sürükleyip bırakın veya cihazınızdan göz atın."
+          },
+          {
+            "title": "İşlemi başlatın",
+            "text": "Ücretsiz çevrimiçi dönüştürücümüz içeriği PDF'inizden çıkarır ve her sayfayı saniyeler içinde düzenlenebilir bir PowerPoint slaydı hâline getirir."
+          },
+          {
+            "title": "İndirin",
+            "text": "Yeni PowerPoint sunumunuz hemen indirilmeye hazır olacak. İndirme tamamlandıktan sonra, yüklediğiniz kalan tüm dosyalar sunucumuzdan silinecektir."
+          }
         ]
       },
       "faq": {
         "heading": "Sıkça Sorulan Sorular",
         "items": [
-          { "q": "PDF'i PowerPoint'e nasıl dönüştürürüm?", "a": "PDF'inizi yukarıdaki kutuya yükleyin, \"PowerPoint'e Dönüştür\" düğmesine tıklayın ve elde edilen PPTX sunumunu indirin. Tüm süreç sadece birkaç saniye sürer." },
-          { "q": "PDF'i PowerPoint'e dönüştürücü ücretsiz mi?", "a": "Evet. PDFConvertMe, kayıt yaptırmadan, abonelik yapmadan ve gizli ücret almadan tamamen ücretsizdir." },
-          { "q": "Slaytlar düzenlenebilir mi olacak?", "a": "Evet. Her PDF sayfasındaki metni, özgürce yeniden işleyebilmeniz için kendi düzenlenebilir PowerPoint slaydına yerleştiririz." },
-          { "q": "Dosyalarım güvenli ve özel mi?", "a": "Dosyanız şifrelenmiş (SSL) bağlantı üzerinden gönderilir ve kimse tarafından gözden geçirilmeden otomatik olarak işlenir. Yüklenen dosyalar birkaç saat içinde sunucularımızdan otomatik olarak silinir." },
-          { "q": "Taranmış bir PDF dönüştürebilir miyim?", "a": "Dönüştürücü, dijital, metin tabanlı PDF'ler ile en iyi şekilde çalışır. Taranmış veya yalnızca görüntü içeren PDF'lerin metin katmanı yoktur, bu nedenle henüz dönüştürülemeyebilir — OCR desteği planlanmaktadır." },
-          { "q": "Windows, Mac ve mobil cihazlarda çalışır mı?", "a": "Evet. PDFConvertMe tamamen tarayıcınızda çalışır, bu nedenle herhangi bir işletim sistemi veya cihazda — Windows, Mac, Linux, Android ve iOS — çalışır." }
+          {
+            "q": "PDF'i PowerPoint'e nasıl dönüştürürüm?",
+            "a": "PDF'inizi yukarıdaki kutuya yükleyin, \"PowerPoint'e Dönüştür\" düğmesine tıklayın ve elde edilen PPTX sunumunu indirin. Tüm süreç sadece birkaç saniye sürer."
+          },
+          {
+            "q": "PDF'i PowerPoint'e dönüştürücü ücretsiz mi?",
+            "a": "Evet. PDFConvertMe, kayıt yaptırmadan, abonelik yapmadan ve gizli ücret almadan tamamen ücretsizdir."
+          },
+          {
+            "q": "Slaytlar düzenlenebilir mi olacak?",
+            "a": "Evet. Her PDF sayfasındaki metni, özgürce yeniden işleyebilmeniz için kendi düzenlenebilir PowerPoint slaydına yerleştiririz."
+          },
+          {
+            "q": "Dosyalarım güvenli ve özel mi?",
+            "a": "Dosyanız şifrelenmiş (SSL) bağlantı üzerinden gönderilir ve kimse tarafından gözden geçirilmeden otomatik olarak işlenir. Yüklenen dosyalar birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+          },
+          {
+            "q": "Taranmış bir PDF dönüştürebilir miyim?",
+            "a": "Dönüştürücü, dijital, metin tabanlı PDF'ler ile en iyi şekilde çalışır. Taranmış veya yalnızca görüntü içeren PDF'lerin metin katmanı yoktur, bu nedenle henüz dönüştürülemeyebilir — OCR desteği planlanmaktadır."
+          },
+          {
+            "q": "Windows, Mac ve mobil cihazlarda çalışır mı?",
+            "a": "Evet. PDFConvertMe tamamen tarayıcınızda çalışır, bu nedenle herhangi bir işletim sistemi veya cihazda — Windows, Mac, Linux, Android ve iOS — çalışır."
+          }
         ]
       }
     },
@@ -214,19 +382,43 @@
       "howTo": {
         "heading": "JPG'yi PDF'e Nasıl Ücretsiz Dönüştürülür",
         "steps": [
-          { "title": "Yükleyin", "text": "Çevrilmek istediğiniz JPG resmini seçin. Onu yukarıdaki kutuya sürükleyip bırakın veya cihazınızdan göz atın." },
-          { "title": "İşlemi başlatın", "text": "Ücretsiz çevrimiçi dönüştürücümüz, görüntünüzü saniyeler içinde temiz, doğru boyutlu bir PDF sayfasına yerleştirir." },
-          { "title": "İndirin", "text": "Yeni PDF'iniz hemen indirilmeye hazır olacak. İndirme tamamlandıktan sonra, yüklediğiniz kalan tüm dosyalar sunucumuzdan silinecektir." }
+          {
+            "title": "Yükleyin",
+            "text": "Çevrilmek istediğiniz JPG resmini seçin. Onu yukarıdaki kutuya sürükleyip bırakın veya cihazınızdan göz atın."
+          },
+          {
+            "title": "İşlemi başlatın",
+            "text": "Ücretsiz çevrimiçi dönüştürücümüz, görüntünüzü saniyeler içinde temiz, doğru boyutlu bir PDF sayfasına yerleştirir."
+          },
+          {
+            "title": "İndirin",
+            "text": "Yeni PDF'iniz hemen indirilmeye hazır olacak. İndirme tamamlandıktan sonra, yüklediğiniz kalan tüm dosyalar sunucumuzdan silinecektir."
+          }
         ]
       },
       "faq": {
         "heading": "Sıkça Sorulan Sorular",
         "items": [
-          { "q": "JPG'yi PDF'e nasıl dönüştürürüm?", "a": "JPG'yi yukarıdaki kutuya yükleyin, \"PDF'e dönüştür\" düğmesine tıklayın ve elde edilen PDF'i indirin. Tüm süreç sadece birkaç saniye sürer." },
-          { "q": "JPG'den PDF'e dönüştürücü ücretsiz mi?", "a": "Evet. PDFConvertMe, kayıt yaptırmadan, abonelik yapmadan ve gizli ücret almadan tamamen ücretsizdir." },
-          { "q": "Görüntü kalitem korunacak mı?", "a": "Evet. Görüntünüz PDF'e tam kalitede yerleştirilir ve görüntü bozulmadan sayfaya uymak için ölçeklendirilir." },
-          { "q": "Dosyalarım güvenli ve özel mi?", "a": "Dosyanız şifrelenmiş (SSL) bağlantı üzerinden gönderilir ve kimse tarafından gözden geçirilmeden otomatik olarak işlenir. Yüklenen dosyalar birkaç saat içinde sunucularımızdan otomatik olarak silinir." },
-          { "q": "Windows, Mac ve mobil cihazlarda çalışır mı?", "a": "Evet. PDFConvertMe tamamen tarayıcınızda çalışır, bu nedenle herhangi bir işletim sistemi veya cihazda — Windows, Mac, Linux, Android ve iOS — çalışır." }
+          {
+            "q": "JPG'yi PDF'e nasıl dönüştürürüm?",
+            "a": "JPG'yi yukarıdaki kutuya yükleyin, \"PDF'e dönüştür\" düğmesine tıklayın ve elde edilen PDF'i indirin. Tüm süreç sadece birkaç saniye sürer."
+          },
+          {
+            "q": "JPG'den PDF'e dönüştürücü ücretsiz mi?",
+            "a": "Evet. PDFConvertMe, kayıt yaptırmadan, abonelik yapmadan ve gizli ücret almadan tamamen ücretsizdir."
+          },
+          {
+            "q": "Görüntü kalitem korunacak mı?",
+            "a": "Evet. Görüntünüz PDF'e tam kalitede yerleştirilir ve görüntü bozulmadan sayfaya uymak için ölçeklendirilir."
+          },
+          {
+            "q": "Dosyalarım güvenli ve özel mi?",
+            "a": "Dosyanız şifrelenmiş (SSL) bağlantı üzerinden gönderilir ve kimse tarafından gözden geçirilmeden otomatik olarak işlenir. Yüklenen dosyalar birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+          },
+          {
+            "q": "Windows, Mac ve mobil cihazlarda çalışır mı?",
+            "a": "Evet. PDFConvertMe tamamen tarayıcınızda çalışır, bu nedenle herhangi bir işletim sistemi veya cihazda — Windows, Mac, Linux, Android ve iOS — çalışır."
+          }
         ]
       }
     },
@@ -250,19 +442,43 @@
       "howTo": {
         "heading": "PNG'yi PDF'e Nasıl Ücretsiz Dönüştürülür",
         "steps": [
-          { "title": "Yükleyin", "text": "Çevirmek istediğiniz PNG resmini seçin. Onu yukarıdaki kutuya sürükleyip bırakın veya cihazınızdan göz atın." },
-          { "title": "İşlemi başlatın", "text": "Ücretsiz çevrimiçi dönüştürücümüz, görüntünüzü saniyeler içinde temiz, doğru boyutlu bir PDF sayfasına yerleştirir." },
-          { "title": "İndirin", "text": "Yeni PDF'iniz hemen indirilmeye hazır olacak. İndirme tamamlandıktan sonra, yüklediğiniz kalan tüm dosyalar sunucumuzdan silinecektir." }
+          {
+            "title": "Yükleyin",
+            "text": "Çevirmek istediğiniz PNG resmini seçin. Onu yukarıdaki kutuya sürükleyip bırakın veya cihazınızdan göz atın."
+          },
+          {
+            "title": "İşlemi başlatın",
+            "text": "Ücretsiz çevrimiçi dönüştürücümüz, görüntünüzü saniyeler içinde temiz, doğru boyutlu bir PDF sayfasına yerleştirir."
+          },
+          {
+            "title": "İndirin",
+            "text": "Yeni PDF'iniz hemen indirilmeye hazır olacak. İndirme tamamlandıktan sonra, yüklediğiniz kalan tüm dosyalar sunucumuzdan silinecektir."
+          }
         ]
       },
       "faq": {
         "heading": "Sıkça Sorulan Sorular",
         "items": [
-          { "q": "PNG'yi PDF'e nasıl dönüştürürüm?", "a": "PNG'yi yukarıdaki kutuya yükleyin, \"PDF'e dönüştür\" düğmesine tıklayın ve elde edilen PDF'i indirin. Tüm süreç sadece birkaç saniye sürer." },
-          { "q": "PNG'den PDF'e dönüştürücü ücretsiz mi?", "a": "Evet. PDFConvertMe, kayıt yaptırmadan, abonelik yapmadan ve gizli ücret almadan tamamen ücretsizdir." },
-          { "q": "Şeffaflık sağlanacak mı?", "a": "PNG'niz PDF'e yerleştirilir ve sayfaya uyacak şekilde ölçeklendirilir; şeffaf alanlar sayfanın beyaz arka planında görünür." },
-          { "q": "Dosyalarım güvenli ve özel mi?", "a": "Dosyanız şifrelenmiş (SSL) bağlantı üzerinden gönderilir ve kimse tarafından gözden geçirilmeden otomatik olarak işlenir. Yüklenen dosyalar birkaç saat içinde sunucularımızdan otomatik olarak silinir." },
-          { "q": "Windows, Mac ve mobil cihazlarda çalışır mı?", "a": "Evet. PDFConvertMe tamamen tarayıcınızda çalışır, bu nedenle herhangi bir işletim sistemi veya cihazda — Windows, Mac, Linux, Android ve iOS — çalışır." }
+          {
+            "q": "PNG'yi PDF'e nasıl dönüştürürüm?",
+            "a": "PNG'yi yukarıdaki kutuya yükleyin, \"PDF'e dönüştür\" düğmesine tıklayın ve elde edilen PDF'i indirin. Tüm süreç sadece birkaç saniye sürer."
+          },
+          {
+            "q": "PNG'den PDF'e dönüştürücü ücretsiz mi?",
+            "a": "Evet. PDFConvertMe, kayıt yaptırmadan, abonelik yapmadan ve gizli ücret almadan tamamen ücretsizdir."
+          },
+          {
+            "q": "Şeffaflık sağlanacak mı?",
+            "a": "PNG'niz PDF'e yerleştirilir ve sayfaya uyacak şekilde ölçeklendirilir; şeffaf alanlar sayfanın beyaz arka planında görünür."
+          },
+          {
+            "q": "Dosyalarım güvenli ve özel mi?",
+            "a": "Dosyanız şifrelenmiş (SSL) bağlantı üzerinden gönderilir ve kimse tarafından gözden geçirilmeden otomatik olarak işlenir. Yüklenen dosyalar birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+          },
+          {
+            "q": "Windows, Mac ve mobil cihazlarda çalışır mı?",
+            "a": "Evet. PDFConvertMe tamamen tarayıcınızda çalışır, bu nedenle herhangi bir işletim sistemi veya cihazda — Windows, Mac, Linux, Android ve iOS — çalışır."
+          }
         ]
       }
     },
@@ -287,19 +503,43 @@
       "howTo": {
         "heading": "PDF Dosyaları Nasıl Ücretsiz Birleştirilir",
         "steps": [
-          { "title": "Yükleyin", "text": "Birleştirmek istediğiniz iki veya daha fazla PDF dosyasını seçin. Onları yukarıdaki kutuya sürükleyip bırakın veya cihazınızdan göz atın." },
-          { "title": "İşlemi başlatın", "text": "Ücretsiz çevrimiçi aracımız, seçtiğiniz sırayla PDF'lerinizi saniyeler içinde tek bir belgeye birleştirir." },
-          { "title": "İndirin", "text": "Birleştirilmiş PDF'iniz hemen indirilmeye hazır olacak. İndirme tamamlandıktan sonra, yüklediğiniz kalan tüm dosyalar sunucumuzdan silinecektir." }
+          {
+            "title": "Yükleyin",
+            "text": "Birleştirmek istediğiniz iki veya daha fazla PDF dosyasını seçin. Onları yukarıdaki kutuya sürükleyip bırakın veya cihazınızdan göz atın."
+          },
+          {
+            "title": "İşlemi başlatın",
+            "text": "Ücretsiz çevrimiçi aracımız, seçtiğiniz sırayla PDF'lerinizi saniyeler içinde tek bir belgeye birleştirir."
+          },
+          {
+            "title": "İndirin",
+            "text": "Birleştirilmiş PDF'iniz hemen indirilmeye hazır olacak. İndirme tamamlandıktan sonra, yüklediğiniz kalan tüm dosyalar sunucumuzdan silinecektir."
+          }
         ]
       },
       "faq": {
         "heading": "Sıkça Sorulan Sorular",
         "items": [
-          { "q": "PDF dosyalarını nasıl birleştirebilirim?", "a": "Yukarıdaki kutuya iki veya daha fazla PDF yükleyin, \"PDF'leri birleştir\" düğmesine tıklayın ve birleşik belgeyi indirin. Tüm süreç sadece birkaç saniye sürer." },
-          { "q": "PDF birleştirme ücretsiz mi?", "a": "Evet. PDFConvertMe, kayıt yaptırmadan, abonelik yapmadan ve gizli ücret almadan tamamen ücretsizdir." },
-          { "q": "PDF'ler hangi sırayla birleştirilir?", "a": "Onları seçtiğiniz sırayla birleştirilir, bu yüzden dosyalarınızı görünmesini istediğiniz sırayla seçin." },
-          { "q": "Dosyalarım güvenli ve özel mi?", "a": "Dosyalarınız şifrelenmiş (SSL) bağlantı üzerinden gönderilir ve kimse tarafından gözden geçirilmeden otomatik olarak işlenir. Yüklenen dosyalar birkaç saat içinde sunucularımızdan otomatik olarak silinir." },
-          { "q": "Windows, Mac ve mobil cihazlarda çalışır mı?", "a": "Evet. PDFConvertMe tamamen tarayıcınızda çalışır, bu nedenle herhangi bir işletim sistemi veya cihazda — Windows, Mac, Linux, Android ve iOS — çalışır." }
+          {
+            "q": "PDF dosyalarını nasıl birleştirebilirim?",
+            "a": "Yukarıdaki kutuya iki veya daha fazla PDF yükleyin, \"PDF'leri birleştir\" düğmesine tıklayın ve birleşik belgeyi indirin. Tüm süreç sadece birkaç saniye sürer."
+          },
+          {
+            "q": "PDF birleştirme ücretsiz mi?",
+            "a": "Evet. PDFConvertMe, kayıt yaptırmadan, abonelik yapmadan ve gizli ücret almadan tamamen ücretsizdir."
+          },
+          {
+            "q": "PDF'ler hangi sırayla birleştirilir?",
+            "a": "Onları seçtiğiniz sırayla birleştirilir, bu yüzden dosyalarınızı görünmesini istediğiniz sırayla seçin."
+          },
+          {
+            "q": "Dosyalarım güvenli ve özel mi?",
+            "a": "Dosyalarınız şifrelenmiş (SSL) bağlantı üzerinden gönderilir ve kimse tarafından gözden geçirilmeden otomatik olarak işlenir. Yüklenen dosyalar birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+          },
+          {
+            "q": "Windows, Mac ve mobil cihazlarda çalışır mı?",
+            "a": "Evet. PDFConvertMe tamamen tarayıcınızda çalışır, bu nedenle herhangi bir işletim sistemi veya cihazda — Windows, Mac, Linux, Android ve iOS — çalışır."
+          }
         ]
       }
     },
@@ -323,19 +563,43 @@
       "howTo": {
         "heading": "PDF Nasıl Ücretsiz Bölünür",
         "steps": [
-          { "title": "Yükleyin", "text": "Bölmek istediğiniz PDF dosyasını seçin. Onu yukarıdaki kutuya sürükleyip bırakın veya cihazınızdan göz atın." },
-          { "title": "İşlemi başlatın", "text": "Ücretsiz çevrimiçi aracımız PDF'inizin her sayfasını kendi dosyasına ayırır ve onları saniyeler içinde ZIP'e toplar." },
-          { "title": "İndirin", "text": "Tek sayfalı PDF'lerin ZIP'i hemen indirilmeye hazır olacak. İndirme tamamlandıktan sonra, yüklediğiniz kalan tüm dosyalar sunucumuzdan silinecektir." }
+          {
+            "title": "Yükleyin",
+            "text": "Bölmek istediğiniz PDF dosyasını seçin. Onu yukarıdaki kutuya sürükleyip bırakın veya cihazınızdan göz atın."
+          },
+          {
+            "title": "İşlemi başlatın",
+            "text": "Ücretsiz çevrimiçi aracımız PDF'inizin her sayfasını kendi dosyasına ayırır ve onları saniyeler içinde ZIP'e toplar."
+          },
+          {
+            "title": "İndirin",
+            "text": "Tek sayfalı PDF'lerin ZIP'i hemen indirilmeye hazır olacak. İndirme tamamlandıktan sonra, yüklediğiniz kalan tüm dosyalar sunucumuzdan silinecektir."
+          }
         ]
       },
       "faq": {
         "heading": "Sıkça Sorulan Sorular",
         "items": [
-          { "q": "Bir PDF'i nasıl bölerim?", "a": "PDF'inizi yukarıdaki kutuya yükleyin, \"PDF'i böl\" düğmesine tıklayın ve elde edilen ZIP'i indirin — her sayfada bir PDF bulunur. Tüm süreç sadece birkaç saniye sürer." },
-          { "q": "PDF bölme ücretsiz mi?", "a": "Evet. PDFConvertMe, kayıt yaptırmadan, abonelik yapmadan ve gizli ücret almadan tamamen ücretsizdir." },
-          { "q": "Karşılığında ne alacağım?", "a": "PDF'inizin her sayfasını ayrı, tek sayfalı PDF olarak içeren bir ZIP dosyası (sayfa-1.pdf, sayfa-2.pdf ve benzeri)." },
-          { "q": "Dosyalarım güvenli ve özel mi?", "a": "Dosyanız şifrelenmiş (SSL) bağlantı üzerinden gönderilir ve kimse tarafından gözden geçirilmeden otomatik olarak işlenir. Yüklenen dosyalar birkaç saat içinde sunucularımızdan otomatik olarak silinir." },
-          { "q": "Windows, Mac ve mobil cihazlarda çalışır mı?", "a": "Evet. PDFConvertMe tamamen tarayıcınızda çalışır, bu nedenle herhangi bir işletim sistemi veya cihazda — Windows, Mac, Linux, Android ve iOS — çalışır." }
+          {
+            "q": "Bir PDF'i nasıl bölerim?",
+            "a": "PDF'inizi yukarıdaki kutuya yükleyin, \"PDF'i böl\" düğmesine tıklayın ve elde edilen ZIP'i indirin — her sayfada bir PDF bulunur. Tüm süreç sadece birkaç saniye sürer."
+          },
+          {
+            "q": "PDF bölme ücretsiz mi?",
+            "a": "Evet. PDFConvertMe, kayıt yaptırmadan, abonelik yapmadan ve gizli ücret almadan tamamen ücretsizdir."
+          },
+          {
+            "q": "Karşılığında ne alacağım?",
+            "a": "PDF'inizin her sayfasını ayrı, tek sayfalı PDF olarak içeren bir ZIP dosyası (sayfa-1.pdf, sayfa-2.pdf ve benzeri)."
+          },
+          {
+            "q": "Dosyalarım güvenli ve özel mi?",
+            "a": "Dosyanız şifrelenmiş (SSL) bağlantı üzerinden gönderilir ve kimse tarafından gözden geçirilmeden otomatik olarak işlenir. Yüklenen dosyalar birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+          },
+          {
+            "q": "Windows, Mac ve mobil cihazlarda çalışır mı?",
+            "a": "Evet. PDFConvertMe tamamen tarayıcınızda çalışır, bu nedenle herhangi bir işletim sistemi veya cihazda — Windows, Mac, Linux, Android ve iOS — çalışır."
+          }
         ]
       }
     },
@@ -812,6 +1076,188 @@
           },
           {
             "q": "PDF düzleştirici ücretsiz mi?",
+            "a": "Evet. PDFConvertMe, kayıt yaptırmadan, abonelik yapmadan ve gizli ücret almadan tamamen ücretsizdir."
+          },
+          {
+            "q": "Dosyalarım güvenli ve özel mi?",
+            "a": "Dosyanız şifrelenmiş (SSL) bağlantı üzerinden gönderilir ve kimse tarafından gözden geçirilmeden otomatik olarak işlenir. Yüklenen dosyalar birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+          },
+          {
+            "q": "Windows, Mac ve mobil cihazlarda çalışır mı?",
+            "a": "Evet. PDFConvertMe tamamen tarayıcınızda çalışır, bu nedenle herhangi bir işletim sistemi veya cihazda — Windows, Mac, Linux, Android ve iOS — çalışır."
+          }
+        ]
+      }
+    },
+    "extractPages": {
+      "slug": "extract-pages",
+      "title": "PDF Sayfalarını Çıkar — Ücretsiz Çevrimiçi PDF Sayfa Çıkarıcı",
+      "metaDescription": "Bir PDF'ten çevrimiçi olarak ücretsiz sayfa çıkarın. İhtiyacınız olan sayfaları saniyeler içinde tutun — kurulum ve kayıt gerekmez. Hızlı ve güvenli.",
+      "h1": "PDF Sayfalarını ÜCRETSİZ Çıkarın",
+      "subtitle": "Bir PDF belgesinden yalnızca seçtiğiniz sayfaları saniyeler içinde tutun — ücretsiz, çevrimiçi ve güvenli.",
+      "paramPlaceholder": "Tutulacak sayfalar, örn. 1, 4, 8-10",
+      "uploader": {
+        "dropText": "PDF'i buraya bırakın veya yüklemek için tıklayın",
+        "hint": "Maksimum dosya boyutu: 20 MB · Dosyanız güvenli bir şekilde işlenir",
+        "button": "Sayfaları Çıkar",
+        "converting": "Sayfalar çıkarılıyor…",
+        "downloadReady": "Tamamlandı! Düzenlenen PDF'iniz hazır.",
+        "download": "PDF İndir",
+        "errorGeneric": "Sayfalar silinirken bir hata oluştu. Lütfen tekrar deneyin.",
+        "errorFileType": "Lütfen bir PDF dosyası seçin.",
+        "errorTooLarge": "Bu dosya çok büyük. Maksimum boyut 20 MB'dir."
+      },
+      "howTo": {
+        "heading": "PDF Sayfaları Nasıl Ücretsiz Çıkarılır",
+        "steps": [
+          {
+            "title": "Yükleyin",
+            "text": "Düzenlemek istediğiniz PDF dosyasını seçin. Onu yukarıdaki kutuya sürükleyip bırakın veya cihazınızdan göz atın."
+          },
+          {
+            "title": "Sayfaları seçin",
+            "text": "Tutmak istediğiniz sayfaları yazın — tek sayfalar ve aralıkların ikisi de çalışır, örneğin 1, 4, 8-10."
+          },
+          {
+            "title": "İndirin",
+            "text": "Yalnızca o sayfaları içeren yeni PDF'iniz hemen indirilmeye hazır olacak. İndirme tamamlandıktan sonra, yüklediğiniz kalan tüm dosyalar sunucumuzdan silinecektir."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Sıkça Sorulan Sorular",
+        "items": [
+          {
+            "q": "Bir PDF'ten sayfaları nasıl çıkarırım?",
+            "a": "PDF'inizi yükleyin, tutulacak sayfaları girin (örn. 1, 4, 8-10), \"Sayfaları Çıkar\" düğmesine tıklayın ve yeni PDF'i indirin. Tüm süreç sadece birkaç saniye sürer."
+          },
+          {
+            "q": "Sayfaları nasıl belirlerim?",
+            "a": "Virgülle ayrılmış 1 tabanlı sayfa numaralarını kullanın. Tek sayfaları ve aralıkları karıştırabilirsiniz, örneğin: 1, 4, 8-10."
+          },
+          {
+            "q": "PDF sayfa çıkarıcı ücretsiz mi?",
+            "a": "Evet. PDFConvertMe, kayıt yaptırmadan, abonelik yapmadan ve gizli ücret almadan tamamen ücretsizdir."
+          },
+          {
+            "q": "Dosyalarım güvenli ve özel mi?",
+            "a": "Dosyanız şifrelenmiş (SSL) bağlantı üzerinden gönderilir ve kimse tarafından gözden geçirilmeden otomatik olarak işlenir. Yüklenen dosyalar birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+          },
+          {
+            "q": "Windows, Mac ve mobil cihazlarda çalışır mı?",
+            "a": "Evet. PDFConvertMe tamamen tarayıcınızda çalışır, bu nedenle herhangi bir işletim sistemi veya cihazda — Windows, Mac, Linux, Android ve iOS — çalışır."
+          }
+        ]
+      }
+    },
+    "watermarkPdf": {
+      "slug": "watermark-pdf",
+      "title": "PDF Filigran — Ücretsiz Çevrimiçi PDF Filigran Aracı",
+      "metaDescription": "Bir PDF'e çevrimiçi olarak ücretsiz filigran ekleyin. GİZLİ gibi bir metni saniyeler içinde her sayfaya ekleyin — kurulum ve kayıt gerekmez. Hızlı ve güvenli.",
+      "h1": "PDF'e ÜCRETSİZ Filigran Ekleyin",
+      "subtitle": "Bir PDF'in her sayfasına saniyeler içinde çapraz bir metin filigranı ekleyin — ücretsiz, çevrimiçi ve güvenli.",
+      "paramPlaceholder": "Filigran metni, örn. GİZLİ",
+      "uploader": {
+        "dropText": "PDF'i buraya bırakın veya yüklemek için tıklayın",
+        "hint": "Maksimum dosya boyutu: 20 MB · Dosyanız güvenli bir şekilde işlenir",
+        "button": "Filigran Ekle",
+        "converting": "Filigran ekleniyor…",
+        "downloadReady": "Tamamlandı! Filigranlı PDF'iniz hazır.",
+        "download": "PDF İndir",
+        "errorGeneric": "Sayfalar silinirken bir hata oluştu. Lütfen tekrar deneyin.",
+        "errorFileType": "Lütfen bir PDF dosyası seçin.",
+        "errorTooLarge": "Bu dosya çok büyük. Maksimum boyut 20 MB'dir."
+      },
+      "howTo": {
+        "heading": "Bir PDF'e Nasıl Ücretsiz Filigran Eklenir",
+        "steps": [
+          {
+            "title": "Yükleyin",
+            "text": "Düzenlemek istediğiniz PDF dosyasını seçin. Onu yukarıdaki kutuya sürükleyip bırakın veya cihazınızdan göz atın."
+          },
+          {
+            "title": "Metni girin",
+            "text": "İstediğiniz filigran metnini yazın, örneğin adınızı, bir tarihi veya GİZLİ."
+          },
+          {
+            "title": "İndirin",
+            "text": "Filigranlı PDF'iniz hemen indirilmeye hazır olacak. İndirme tamamlandıktan sonra, yüklediğiniz kalan tüm dosyalar sunucumuzdan silinecektir."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Sıkça Sorulan Sorular",
+        "items": [
+          {
+            "q": "Bir PDF'e nasıl filigran eklerim?",
+            "a": "PDF'inizi yükleyin, filigran metnini yazın, \"Filigran Ekle\" düğmesine tıklayın ve filigranlı PDF'i indirin. Tüm süreç sadece birkaç saniye sürer."
+          },
+          {
+            "q": "Filigran nerede görünür?",
+            "a": "Metin her sayfanın ortasına çapraz olarak, açık gri ve yarı saydam şekilde yerleştirilir, böylece altındaki içerik okunabilir kalır."
+          },
+          {
+            "q": "PDF filigran aracı ücretsiz mi?",
+            "a": "Evet. PDFConvertMe, kayıt yaptırmadan, abonelik yapmadan ve gizli ücret almadan tamamen ücretsizdir."
+          },
+          {
+            "q": "Dosyalarım güvenli ve özel mi?",
+            "a": "Dosyanız şifrelenmiş (SSL) bağlantı üzerinden gönderilir ve kimse tarafından gözden geçirilmeden otomatik olarak işlenir. Yüklenen dosyalar birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+          },
+          {
+            "q": "Windows, Mac ve mobil cihazlarda çalışır mı?",
+            "a": "Evet. PDFConvertMe tamamen tarayıcınızda çalışır, bu nedenle herhangi bir işletim sistemi veya cihazda — Windows, Mac, Linux, Android ve iOS — çalışır."
+          }
+        ]
+      }
+    },
+    "addPageNumbers": {
+      "slug": "add-page-numbers",
+      "title": "PDF'e Sayfa Numarası Ekle — Ücretsiz Çevrimiçi Araç",
+      "metaDescription": "Bir PDF'e çevrimiçi olarak ücretsiz sayfa numarası ekleyin. Her sayfayı saniyeler içinde numaralandırın — kurulum ve kayıt gerekmez. Hızlı ve güvenli.",
+      "h1": "PDF'e ÜCRETSİZ Sayfa Numarası Ekleyin",
+      "subtitle": "Bir PDF'in her sayfasının alt kısmına saniyeler içinde bir sayfa numarası ekleyin — ücretsiz, çevrimiçi ve güvenli.",
+      "uploader": {
+        "dropText": "PDF'i buraya bırakın veya yüklemek için tıklayın",
+        "hint": "Maksimum dosya boyutu: 20 MB · Dosyanız güvenli bir şekilde işlenir",
+        "button": "Sayfa Numarası Ekle",
+        "converting": "Sayfa numaraları ekleniyor…",
+        "downloadReady": "Tamamlandı! Numaralandırılmış PDF'iniz hazır.",
+        "download": "PDF İndir",
+        "errorGeneric": "Sayfalar silinirken bir hata oluştu. Lütfen tekrar deneyin.",
+        "errorFileType": "Lütfen bir PDF dosyası seçin.",
+        "errorTooLarge": "Bu dosya çok büyük. Maksimum boyut 20 MB'dir."
+      },
+      "howTo": {
+        "heading": "Bir PDF'e Nasıl Ücretsiz Sayfa Numarası Eklenir",
+        "steps": [
+          {
+            "title": "Yükleyin",
+            "text": "Düzenlemek istediğiniz PDF dosyasını seçin. Onu yukarıdaki kutuya sürükleyip bırakın veya cihazınızdan göz atın."
+          },
+          {
+            "title": "İşlemeye başlayın",
+            "text": "Ücretsiz çevrimiçi aracımız saniyeler içinde her sayfanın alt kısmına ortalanmış bir sayfa numarası ekler."
+          },
+          {
+            "title": "İndirin",
+            "text": "Numaralandırılmış PDF'iniz hemen indirilmeye hazır olacak. İndirme tamamlandıktan sonra, yüklediğiniz kalan tüm dosyalar sunucumuzdan silinecektir."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Sıkça Sorulan Sorular",
+        "items": [
+          {
+            "q": "Bir PDF'e nasıl sayfa numarası eklerim?",
+            "a": "PDF'inizi yükleyin, \"Sayfa Numarası Ekle\" düğmesine tıklayın ve numaralandırılmış PDF'i indirin. Tüm süreç sadece birkaç saniye sürer."
+          },
+          {
+            "q": "Sayfa numaraları nereye yerleştirilir?",
+            "a": "Her sayfa, alt kısımda ortalanmış bir numara alır ve sayfanın toplam içindeki konumu olarak gösterilir (örneğin 3 / 12)."
+          },
+          {
+            "q": "Sayfa numaralandırma aracı ücretsiz mi?",
             "a": "Evet. PDFConvertMe, kayıt yaptırmadan, abonelik yapmadan ve gizli ücret almadan tamamen ücretsizdir."
           },
           {

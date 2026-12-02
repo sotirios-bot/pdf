@@ -49,6 +49,9 @@ const config = {
     { id: "compressPdf", template: "converter.html", type: "converter", category: "edit", endpoint: "/api/edit?op=compress", ext: "pdf", downloadEvent: "compress_pdf_download", inputAccept: "application/pdf,.pdf", acceptExt: "pdf", locales: ["en", "ru", "tr", "kk", "uz", "es", "pt", "fr", "de", "pl", "id", "vi", "it", "nl", "ro", "sv", "zh-hans", "zh-hant"] },
     { id: "rotatePdf", template: "converter.html", type: "converter", category: "edit", endpoint: "/api/edit?op=rotate", ext: "pdf", downloadEvent: "rotate_pdf_download", inputAccept: "application/pdf,.pdf", acceptExt: "pdf", param: "angle", locales: ["en", "ru", "tr", "kk", "uz", "es", "pt", "fr", "de", "pl", "id", "vi", "it", "nl", "ro", "sv", "zh-hans", "zh-hant"] },
     { id: "flattenPdf", template: "converter.html", type: "converter", category: "edit", endpoint: "/api/edit?op=flatten", ext: "pdf", downloadEvent: "flatten_pdf_download", inputAccept: "application/pdf,.pdf", acceptExt: "pdf", locales: ["en", "ru", "tr", "kk", "uz", "es", "pt", "fr", "de", "pl", "id", "vi", "it", "nl", "ro", "sv", "zh-hans", "zh-hant"] },
+    { id: "extractPages", template: "converter.html", type: "converter", category: "edit", endpoint: "/api/edit?op=extract", ext: "pdf", downloadEvent: "extract_pages_download", inputAccept: "application/pdf,.pdf", acceptExt: "pdf", param: "pages", locales: ["en", "ru", "tr", "kk", "uz", "es", "pt", "fr", "de", "pl", "id", "vi", "it", "nl", "ro", "sv", "zh-hans", "zh-hant"] },
+    { id: "watermarkPdf", template: "converter.html", type: "converter", category: "edit", endpoint: "/api/edit?op=watermark", ext: "pdf", downloadEvent: "watermark_pdf_download", inputAccept: "application/pdf,.pdf", acceptExt: "pdf", param: "text", locales: ["en", "ru", "tr", "kk", "uz", "es", "pt", "fr", "de", "pl", "id", "vi", "it", "nl", "ro", "sv", "zh-hans", "zh-hant"] },
+    { id: "addPageNumbers", template: "converter.html", type: "converter", category: "edit", endpoint: "/api/edit?op=pagenum", ext: "pdf", downloadEvent: "add_page_numbers_download", inputAccept: "application/pdf,.pdf", acceptExt: "pdf", locales: ["en", "ru", "tr", "kk", "uz", "es", "pt", "fr", "de", "pl", "id", "vi", "it", "nl", "ro", "sv", "zh-hans", "zh-hant"] },
     { id: "terms", template: "legal.html", type: "legal", locales: ["en", "ru", "tr"] },
     { id: "privacy", template: "legal.html", type: "legal", locales: ["en", "ru", "tr"] }
   ]
@@ -110,7 +113,7 @@ function toolHref(locale, pageId) {
 
 // All converter pages, in config order.
 const toolPages = config.pages.filter((p) => p.type === "converter");
-const toolIcons = { pdfToExcel: "📊", pdfToWord: "📝", pdfToPpt: "📽️", jpgToPdf: "🖼️", pngToPdf: "🖼️", mdToPdf: "📑", textToPdf: "📄", pdfToText: "🔤", pdfToAutocad: "📐", mergePdf: "🔗", splitPdf: "✂️", deletePdfPages: "🗑️", compressPdf: "🗜️", rotatePdf: "🔄", flattenPdf: "📃" };
+const toolIcons = { pdfToExcel: "📊", pdfToWord: "📝", pdfToPpt: "📽️", jpgToPdf: "🖼️", pngToPdf: "🖼️", mdToPdf: "📑", textToPdf: "📄", pdfToText: "🔤", pdfToAutocad: "📐", mergePdf: "🔗", splitPdf: "✂️", deletePdfPages: "🗑️", compressPdf: "🗜️", rotatePdf: "🔄", flattenPdf: "📃", extractPages: "🔖", watermarkPdf: "💧", addPageNumbers: "#️⃣" };
 // <a> links to the tools in `category` available in `locale` (labelled locally).
 function toolLinksFor(locale, t, category) {
   return toolPages

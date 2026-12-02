@@ -25,7 +25,10 @@
     "deletePdfPages": "PDF sahifalarni o‘chirish",
     "compressPdf": "PDF siqish",
     "rotatePdf": "PDF aylantirish",
-    "flattenPdf": "PDF tekislash"
+    "flattenPdf": "PDF tekislash",
+    "extractPages": "Sahifalarni ajratish",
+    "watermarkPdf": "PDF suv belgisi",
+    "addPageNumbers": "Sahifa raqamlari qo‘shish"
   },
   "footer": {
     "rights": "Barcha huquqlar himoyalangan.",
@@ -57,21 +60,114 @@
       "subtitle": "PDF fayllarni bir necha soniyada o‘giring — bepul, onlayn va xavfsiz. Boshlash uchun vositani tanlang.",
       "toolsHeading": "Vosita tanlang",
       "tools": [
-        { "id": "pdfToExcel", "name": "PDFdan Excelga", "description": "PDF jadvallarni to‘liq tahrirlanadigan XLSX elektron jadvallariga aylantiring.", "badge": "" },
-        { "id": "pdfToWord", "name": "PDFdan Wordga", "description": "PDF hujjatlarni tahrirlanadigan Word (DOCX) fayllariga aylantiring.", "badge": "" },
-        { "id": "pdfToPpt", "name": "PDFdan PowerPointga", "description": "PDF sahifalarini tahrirlanadigan PowerPoint (PPTX) slaydlariga aylantiring.", "badge": "Yangi" },
-        { "id": "jpgToPdf", "name": "JPGdan PDFga", "description": "JPG rasmini PDF hujjatiga aylantiring.", "badge": "Yangi" },
-        { "id": "pngToPdf", "name": "PNGdan PDFga", "description": "PNG rasmini PDF hujjatiga aylantiring.", "badge": "Yangi" },
-        { "id": "mdToPdf", "name": "Markdown'dan PDFga", "description": "Markdown (.md) faylini formatlangan PDFga aylantiring.", "badge": "Yangi" },
-        { "id": "textToPdf", "name": "TXTdan PDFga", "description": "Oddiy matn (.txt) faylini PDF hujjatiga aylantiring.", "badge": "Yangi" },
-        { "id": "pdfToText", "name": "PDFdan TXTga", "description": "PDF fayldan matnni oddiy .txt fayliga ajratib oling.", "badge": "Yangi" },
-        { "id": "pdfToAutocad", "name": "PDFdan AutoCADga", "description": "Vektorli PDFni AutoCAD DXF tahrirlanadigan chizmasiga aylantiring.", "badge": "Yangi" },
-        { "id": "mergePdf", "name": "PDF birlashtirish", "description": "Bir nechta PDF faylni bitta hujjatga birlashtiring.", "badge": "Yangi" },
-        { "id": "splitPdf", "name": "PDF ajratish", "description": "PDFni alohida bir sahifali fayllarga ajrating (ZIP).", "badge": "Yangi" },
-        { "id": "deletePdfPages", "name": "PDF sahifalarni o‘chirish", "description": "PDF hujjatdan muayyan sahifalarni olib tashlang.", "badge": "Yangi" },
-        { "id": "compressPdf", "name": "PDF siqish", "description": "PDF hujjatning fayl hajmini kichraytiring.", "badge": "Yangi" },
-        { "id": "rotatePdf", "name": "PDF aylantirish", "description": "PDF ning barcha sahifalarini 90, 180 yoki 270 gradusga aylantiring.", "badge": "Yangi" },
-        { "id": "flattenPdf", "name": "PDF tekislash", "description": "Shakl maydonlarini sahifa bilan birlashtiring, shunda PDF endi tahrir qilib bo‘lmaydi.", "badge": "Yangi" }
+        {
+          "id": "pdfToExcel",
+          "name": "PDFdan Excelga",
+          "description": "PDF jadvallarni to‘liq tahrirlanadigan XLSX elektron jadvallariga aylantiring.",
+          "badge": ""
+        },
+        {
+          "id": "pdfToWord",
+          "name": "PDFdan Wordga",
+          "description": "PDF hujjatlarni tahrirlanadigan Word (DOCX) fayllariga aylantiring.",
+          "badge": ""
+        },
+        {
+          "id": "pdfToPpt",
+          "name": "PDFdan PowerPointga",
+          "description": "PDF sahifalarini tahrirlanadigan PowerPoint (PPTX) slaydlariga aylantiring.",
+          "badge": "Yangi"
+        },
+        {
+          "id": "jpgToPdf",
+          "name": "JPGdan PDFga",
+          "description": "JPG rasmini PDF hujjatiga aylantiring.",
+          "badge": "Yangi"
+        },
+        {
+          "id": "pngToPdf",
+          "name": "PNGdan PDFga",
+          "description": "PNG rasmini PDF hujjatiga aylantiring.",
+          "badge": "Yangi"
+        },
+        {
+          "id": "mdToPdf",
+          "name": "Markdown'dan PDFga",
+          "description": "Markdown (.md) faylini formatlangan PDFga aylantiring.",
+          "badge": "Yangi"
+        },
+        {
+          "id": "textToPdf",
+          "name": "TXTdan PDFga",
+          "description": "Oddiy matn (.txt) faylini PDF hujjatiga aylantiring.",
+          "badge": "Yangi"
+        },
+        {
+          "id": "pdfToText",
+          "name": "PDFdan TXTga",
+          "description": "PDF fayldan matnni oddiy .txt fayliga ajratib oling.",
+          "badge": "Yangi"
+        },
+        {
+          "id": "pdfToAutocad",
+          "name": "PDFdan AutoCADga",
+          "description": "Vektorli PDFni AutoCAD DXF tahrirlanadigan chizmasiga aylantiring.",
+          "badge": "Yangi"
+        },
+        {
+          "id": "mergePdf",
+          "name": "PDF birlashtirish",
+          "description": "Bir nechta PDF faylni bitta hujjatga birlashtiring.",
+          "badge": "Yangi"
+        },
+        {
+          "id": "splitPdf",
+          "name": "PDF ajratish",
+          "description": "PDFni alohida bir sahifali fayllarga ajrating (ZIP).",
+          "badge": "Yangi"
+        },
+        {
+          "id": "deletePdfPages",
+          "name": "PDF sahifalarni o‘chirish",
+          "description": "PDF hujjatdan muayyan sahifalarni olib tashlang.",
+          "badge": "Yangi"
+        },
+        {
+          "id": "compressPdf",
+          "name": "PDF siqish",
+          "description": "PDF hujjatning fayl hajmini kichraytiring.",
+          "badge": "Yangi"
+        },
+        {
+          "id": "rotatePdf",
+          "name": "PDF aylantirish",
+          "description": "PDF ning barcha sahifalarini 90, 180 yoki 270 gradusga aylantiring.",
+          "badge": "Yangi"
+        },
+        {
+          "id": "flattenPdf",
+          "name": "PDF tekislash",
+          "description": "Shakl maydonlarini sahifa bilan birlashtiring, shunda PDF endi tahrir qilib bo‘lmaydi.",
+          "badge": "Yangi"
+        },
+        {
+          "id": "extractPages",
+          "name": "Sahifalarni ajratish",
+          "description": "PDF'dan faqat siz tanlagan sahifalarni qoldiring.",
+          "badge": "New"
+        },
+        {
+          "id": "watermarkPdf",
+          "name": "PDF suv belgisi",
+          "description": "Har bir sahifaga diagonal matnli suv belgisini qo‘yadi.",
+          "badge": "New"
+        },
+        {
+          "id": "addPageNumbers",
+          "name": "Sahifa raqamlari qo‘shish",
+          "description": "PDF'ingizning pastki qismida har bir sahifani raqamlaydi.",
+          "badge": "New"
+        }
       ]
     },
     "pdfToExcel": {
@@ -111,12 +207,30 @@
       "faq": {
         "heading": "Savol-javob",
         "items": [
-          { "q": "PDFni Excelga qanday o‘tkazish mumkin?", "a": "Yuqoridagi maydonga PDF yuklang, \"Excelga o‘girish\" tugmasini bosing va hosil bo‘lgan XLSX jadvalini yuklab oling. Butun jarayon bir necha soniya davom etadi." },
-          { "q": "PDFni Excelga konverterlash bepulmi?", "a": "Ha. PDFConvertMe butunlay bepul - ro‘yxatdan o‘tmasdan, obuna bo‘lmasdan va yashirin to‘lovlarsiz." },
-          { "q": "Jadval, qator va ustunlarim saqlanib qoladimi?", "a": "Ha. Biz matnning har bir bo‘lagining o‘rnini aniqlaymiz va satrlar hamda ustunlarni to‘liq jadval ko‘rinishida tiklaymiz, sonlar esa sonlar sifatida saqlanadi, shuning uchun ular bilan darhol hisoblash ishlarini bajarish mumkin." },
-          { "q": "Fayllarim xavfsiz va maxfiymi?", "a": "Faylingiz shifrlangan (SSL) ulanish orqali uzatiladi va hech kim ko‘rmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar serverlarimizdan bir necha soat ichida avtomatik ravishda o‘chirib tashlanadi." },
-          { "q": "Skanerlangan PDF faylni o‘girish mumkinmi?", "a": "Konvertor raqamli matnli PDF fayllar bilan eng yaxshi ishlaydi. Skanerlangan PDF (rasmlar) matn qatlamiga ega emas, shuning uchun ular hozircha o‘girilmasligi mumkin - OCR qo‘llab-quvvatlanishi rejalashtirilgan." },
-          { "q": "Bu Windows, Mac va mobil qurilmalarda ishlaydimi?", "a": "Ha. PDFConvertMe bevosita brauzerda ishlaydi, shuning uchun u har qanday operatsion tizim va qurilma - Windows, Mac, Linux, Android va iOS uchun mos keladi." }
+          {
+            "q": "PDFni Excelga qanday o‘tkazish mumkin?",
+            "a": "Yuqoridagi maydonga PDF yuklang, \"Excelga o‘girish\" tugmasini bosing va hosil bo‘lgan XLSX jadvalini yuklab oling. Butun jarayon bir necha soniya davom etadi."
+          },
+          {
+            "q": "PDFni Excelga konverterlash bepulmi?",
+            "a": "Ha. PDFConvertMe butunlay bepul - ro‘yxatdan o‘tmasdan, obuna bo‘lmasdan va yashirin to‘lovlarsiz."
+          },
+          {
+            "q": "Jadval, qator va ustunlarim saqlanib qoladimi?",
+            "a": "Ha. Biz matnning har bir bo‘lagining o‘rnini aniqlaymiz va satrlar hamda ustunlarni to‘liq jadval ko‘rinishida tiklaymiz, sonlar esa sonlar sifatida saqlanadi, shuning uchun ular bilan darhol hisoblash ishlarini bajarish mumkin."
+          },
+          {
+            "q": "Fayllarim xavfsiz va maxfiymi?",
+            "a": "Faylingiz shifrlangan (SSL) ulanish orqali uzatiladi va hech kim ko‘rmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar serverlarimizdan bir necha soat ichida avtomatik ravishda o‘chirib tashlanadi."
+          },
+          {
+            "q": "Skanerlangan PDF faylni o‘girish mumkinmi?",
+            "a": "Konvertor raqamli matnli PDF fayllar bilan eng yaxshi ishlaydi. Skanerlangan PDF (rasmlar) matn qatlamiga ega emas, shuning uchun ular hozircha o‘girilmasligi mumkin - OCR qo‘llab-quvvatlanishi rejalashtirilgan."
+          },
+          {
+            "q": "Bu Windows, Mac va mobil qurilmalarda ishlaydimi?",
+            "a": "Ha. PDFConvertMe bevosita brauzerda ishlaydi, shuning uchun u har qanday operatsion tizim va qurilma - Windows, Mac, Linux, Android va iOS uchun mos keladi."
+          }
         ]
       }
     },
@@ -140,20 +254,47 @@
       "howTo": {
         "heading": "PDFni Wordga bepul qanday o‘girish mumkin",
         "steps": [
-          { "title": "Yuklash", "text": "O‘girmoqchi bo‘lgan PDF faylingizni tanlang. Uni yuqoridagi katakchaga tortib tashlang yoki qurilmangizdan kezing." },
-          { "title": "Qayta ishlashni boshlash", "text": "Bepul onlayn konvertorimiz PDF faylingizdan matnni ajratib oladi va uni bir necha soniya ichida tahrirlanadigan Word hujjatiga aylantiradi." },
-          { "title": "Yuklab olish", "text": "Yangi Word hujjatingiz darhol yuklab olishga tayyor bo‘ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan tozalab tashlanadi." }
+          {
+            "title": "Yuklash",
+            "text": "O‘girmoqchi bo‘lgan PDF faylingizni tanlang. Uni yuqoridagi katakchaga tortib tashlang yoki qurilmangizdan kezing."
+          },
+          {
+            "title": "Qayta ishlashni boshlash",
+            "text": "Bepul onlayn konvertorimiz PDF faylingizdan matnni ajratib oladi va uni bir necha soniya ichida tahrirlanadigan Word hujjatiga aylantiradi."
+          },
+          {
+            "title": "Yuklab olish",
+            "text": "Yangi Word hujjatingiz darhol yuklab olishga tayyor bo‘ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan tozalab tashlanadi."
+          }
         ]
       },
       "faq": {
         "heading": "Savol-javob",
         "items": [
-          { "q": "PDFni Wordga qanday o‘tkazaman?", "a": "Yuqoridagi katakchaga PDF faylingizni yuklang, \"Wordga o‘girish\" tugmasini bosing va hosil bo‘lgan DOCX hujjatini yuklab oling. Butun jarayon atigi bir necha soniya vaqt oladi." },
-          { "q": "PDFni Wordga aylantirish bepulmi?", "a": "Ha. PDFConvertMe ro‘yxatdan o‘tish, obuna va yashirin to‘lovlarsiz foydalanish uchun mutlaqo bepul." },
-          { "q": "Mening matnimni Wordda tahrirlash mumkin bo‘ladimi?", "a": "Ha. PDF faylingizdan matnni ajratib olamiz va uni tahrirlash mumkin bo‘lgan Word hujjatiga joylashtiramiz, shunda siz uni erkin o‘zgartirish, nusxalash va qayta formatlashingiz mumkin." },
-          { "q": "Fayllarim xavfsiz va maxfiymi?", "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o‘chirib tashlanadi." },
-          { "q": "Skanerlangan PDF faylni o‘girish mumkinmi?", "a": "Konvertor raqamli, matnli PDF fayllar bilan yaxshi ishlaydi. Skanerlangan yoki faqat rasmli PDF fayllarda matn qatlami mavjud emas, shuning uchun ular hali o‘girilmasligi mumkin — OCR qo‘llab-quvvatlanishi rejalashtirilgan." },
-          { "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?", "a": "Ha. PDFConvertMe butunlay brauzeringizda ishlaydi, shuning uchun u har qanday operatsion tizim yoki qurilmada - Windows, Mac, Linux, Android va iOS tizimlarida ishlaydi." }
+          {
+            "q": "PDFni Wordga qanday o‘tkazaman?",
+            "a": "Yuqoridagi katakchaga PDF faylingizni yuklang, \"Wordga o‘girish\" tugmasini bosing va hosil bo‘lgan DOCX hujjatini yuklab oling. Butun jarayon atigi bir necha soniya vaqt oladi."
+          },
+          {
+            "q": "PDFni Wordga aylantirish bepulmi?",
+            "a": "Ha. PDFConvertMe ro‘yxatdan o‘tish, obuna va yashirin to‘lovlarsiz foydalanish uchun mutlaqo bepul."
+          },
+          {
+            "q": "Mening matnimni Wordda tahrirlash mumkin bo‘ladimi?",
+            "a": "Ha. PDF faylingizdan matnni ajratib olamiz va uni tahrirlash mumkin bo‘lgan Word hujjatiga joylashtiramiz, shunda siz uni erkin o‘zgartirish, nusxalash va qayta formatlashingiz mumkin."
+          },
+          {
+            "q": "Fayllarim xavfsiz va maxfiymi?",
+            "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o‘chirib tashlanadi."
+          },
+          {
+            "q": "Skanerlangan PDF faylni o‘girish mumkinmi?",
+            "a": "Konvertor raqamli, matnli PDF fayllar bilan yaxshi ishlaydi. Skanerlangan yoki faqat rasmli PDF fayllarda matn qatlami mavjud emas, shuning uchun ular hali o‘girilmasligi mumkin — OCR qo‘llab-quvvatlanishi rejalashtirilgan."
+          },
+          {
+            "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?",
+            "a": "Ha. PDFConvertMe butunlay brauzeringizda ishlaydi, shuning uchun u har qanday operatsion tizim yoki qurilmada - Windows, Mac, Linux, Android va iOS tizimlarida ishlaydi."
+          }
         ]
       }
     },
@@ -177,20 +318,47 @@
       "howTo": {
         "heading": "PDFni PowerPointga bepul qanday o‘girish mumkin",
         "steps": [
-          { "title": "Yuklash", "text": "O‘girmoqchi bo‘lgan PDF faylingizni tanlang. Uni yuqoridagi katakchaga tortib tashlang yoki qurilmangizdan kezing." },
-          { "title": "Qayta ishlashni boshlash", "text": "Bepul onlayn konvertorimiz PDF faylingizdan kontentni ajratib oladi va har bir sahifani bir necha soniyada tahrirlanadigan PowerPoint slaydiga aylantiradi." },
-          { "title": "Yuklab olish", "text": "Yangi PowerPoint taqdimoti darhol yuklab olishga tayyor bo‘ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan tozalab tashlanadi." }
+          {
+            "title": "Yuklash",
+            "text": "O‘girmoqchi bo‘lgan PDF faylingizni tanlang. Uni yuqoridagi katakchaga tortib tashlang yoki qurilmangizdan kezing."
+          },
+          {
+            "title": "Qayta ishlashni boshlash",
+            "text": "Bepul onlayn konvertorimiz PDF faylingizdan kontentni ajratib oladi va har bir sahifani bir necha soniyada tahrirlanadigan PowerPoint slaydiga aylantiradi."
+          },
+          {
+            "title": "Yuklab olish",
+            "text": "Yangi PowerPoint taqdimoti darhol yuklab olishga tayyor bo‘ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan tozalab tashlanadi."
+          }
         ]
       },
       "faq": {
         "heading": "Savol-javob",
         "items": [
-          { "q": "PDFni PowerPointga qanday o‘tkazaman?", "a": "Yuqoridagi katakchaga PDF faylingizni yuklang, \"PowerPointga o‘girish\" tugmasini bosing va hosil bo‘lgan PPTX taqdimotini yuklab oling. Butun jarayon atigi bir necha soniya vaqt oladi." },
-          { "q": "PDFni PowerPointga aylantirish bepulmi?", "a": "Ha. PDFConvertMe ro‘yxatdan o‘tish, obuna va yashirin to‘lovlarsiz foydalanish uchun mutlaqo bepul." },
-          { "q": "Slaydlarni tahrirlash mumkinmi?", "a": "Ha. Biz har bir PDF sahifasidagi matnni o‘zingizning tahrirlanadigan PowerPoint slaydingizga joylashtiramiz, shunda siz uni erkin qayta ishlashingiz mumkin." },
-          { "q": "Fayllarim xavfsiz va maxfiymi?", "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o‘chirib tashlanadi." },
-          { "q": "Skanerlangan PDF faylni o‘girish mumkinmi?", "a": "Konvertor raqamli, matnli PDF fayllar bilan yaxshi ishlaydi. Skanerlangan yoki faqat rasmli PDF fayllarda matn qatlami mavjud emas, shuning uchun ular hali o‘girilmasligi mumkin — OCR qo‘llab-quvvatlanishi rejalashtirilgan." },
-          { "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?", "a": "Ha. PDFConvertMe butunlay brauzeringizda ishlaydi, shuning uchun u har qanday operatsion tizim yoki qurilmada - Windows, Mac, Linux, Android va iOS tizimlarida ishlaydi." }
+          {
+            "q": "PDFni PowerPointga qanday o‘tkazaman?",
+            "a": "Yuqoridagi katakchaga PDF faylingizni yuklang, \"PowerPointga o‘girish\" tugmasini bosing va hosil bo‘lgan PPTX taqdimotini yuklab oling. Butun jarayon atigi bir necha soniya vaqt oladi."
+          },
+          {
+            "q": "PDFni PowerPointga aylantirish bepulmi?",
+            "a": "Ha. PDFConvertMe ro‘yxatdan o‘tish, obuna va yashirin to‘lovlarsiz foydalanish uchun mutlaqo bepul."
+          },
+          {
+            "q": "Slaydlarni tahrirlash mumkinmi?",
+            "a": "Ha. Biz har bir PDF sahifasidagi matnni o‘zingizning tahrirlanadigan PowerPoint slaydingizga joylashtiramiz, shunda siz uni erkin qayta ishlashingiz mumkin."
+          },
+          {
+            "q": "Fayllarim xavfsiz va maxfiymi?",
+            "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o‘chirib tashlanadi."
+          },
+          {
+            "q": "Skanerlangan PDF faylni o‘girish mumkinmi?",
+            "a": "Konvertor raqamli, matnli PDF fayllar bilan yaxshi ishlaydi. Skanerlangan yoki faqat rasmli PDF fayllarda matn qatlami mavjud emas, shuning uchun ular hali o‘girilmasligi mumkin — OCR qo‘llab-quvvatlanishi rejalashtirilgan."
+          },
+          {
+            "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?",
+            "a": "Ha. PDFConvertMe butunlay brauzeringizda ishlaydi, shuning uchun u har qanday operatsion tizim yoki qurilmada - Windows, Mac, Linux, Android va iOS tizimlarida ishlaydi."
+          }
         ]
       }
     },
@@ -214,19 +382,43 @@
       "howTo": {
         "heading": "JPGni PDFga bepul qanday o‘girish mumkin",
         "steps": [
-          { "title": "Yuklash", "text": "O‘girmoqchi bo‘lgan JPG tasvirni tanlang. Uni yuqoridagi katakchaga tortib tashlang yoki qurilmangizdan kezing." },
-          { "title": "Qayta ishlashni boshlash", "text": "Bepul onlayn konvertorimiz rasmingizni bir necha soniya ichida toza, to‘g‘ri o‘lchamli PDF sahifasiga joylashtiradi." },
-          { "title": "Yuklab olish", "text": "Yangi PDF fayl darhol yuklab olishga tayyor bo‘ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan tozalab tashlanadi." }
+          {
+            "title": "Yuklash",
+            "text": "O‘girmoqchi bo‘lgan JPG tasvirni tanlang. Uni yuqoridagi katakchaga tortib tashlang yoki qurilmangizdan kezing."
+          },
+          {
+            "title": "Qayta ishlashni boshlash",
+            "text": "Bepul onlayn konvertorimiz rasmingizni bir necha soniya ichida toza, to‘g‘ri o‘lchamli PDF sahifasiga joylashtiradi."
+          },
+          {
+            "title": "Yuklab olish",
+            "text": "Yangi PDF fayl darhol yuklab olishga tayyor bo‘ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan tozalab tashlanadi."
+          }
         ]
       },
       "faq": {
         "heading": "Savol-javob",
         "items": [
-          { "q": "JPGni PDFga qanday o‘girish mumkin?", "a": "Yuqoridagi maydonga JPG faylni yuklang, \"PDFga o‘girish\" tugmasini bosing va hosil bo‘lgan PDF faylni yuklab oling. Butun jarayon atigi bir necha soniya vaqt oladi." },
-          { "q": "JPG-PDF konverteri bepulmi?", "a": "Ha. PDFConvertMe ro‘yxatdan o‘tish, obuna va yashirin to‘lovlarsiz foydalanish uchun mutlaqo bepul." },
-          { "q": "Rasm sifati saqlanib qoladimi?", "a": "Ha. Rasmingiz PDF faylga to‘liq sifatda joylashtiriladi va sahifaga moslash uchun masshtablanadi." },
-          { "q": "Fayllarim xavfsiz va maxfiymi?", "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o‘chirib tashlanadi." },
-          { "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?", "a": "Ha. PDFConvertMe butunlay brauzeringizda ishlaydi, shuning uchun u har qanday operatsion tizim yoki qurilmada - Windows, Mac, Linux, Android va iOS tizimlarida ishlaydi." }
+          {
+            "q": "JPGni PDFga qanday o‘girish mumkin?",
+            "a": "Yuqoridagi maydonga JPG faylni yuklang, \"PDFga o‘girish\" tugmasini bosing va hosil bo‘lgan PDF faylni yuklab oling. Butun jarayon atigi bir necha soniya vaqt oladi."
+          },
+          {
+            "q": "JPG-PDF konverteri bepulmi?",
+            "a": "Ha. PDFConvertMe ro‘yxatdan o‘tish, obuna va yashirin to‘lovlarsiz foydalanish uchun mutlaqo bepul."
+          },
+          {
+            "q": "Rasm sifati saqlanib qoladimi?",
+            "a": "Ha. Rasmingiz PDF faylga to‘liq sifatda joylashtiriladi va sahifaga moslash uchun masshtablanadi."
+          },
+          {
+            "q": "Fayllarim xavfsiz va maxfiymi?",
+            "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o‘chirib tashlanadi."
+          },
+          {
+            "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?",
+            "a": "Ha. PDFConvertMe butunlay brauzeringizda ishlaydi, shuning uchun u har qanday operatsion tizim yoki qurilmada - Windows, Mac, Linux, Android va iOS tizimlarida ishlaydi."
+          }
         ]
       }
     },
@@ -250,19 +442,43 @@
       "howTo": {
         "heading": "PNGni PDFga bepul qanday o‘girish mumkin",
         "steps": [
-          { "title": "Yuklash", "text": "O‘girmoqchi bo‘lgan PNG tasvirni tanlang. Uni yuqoridagi katakchaga tortib tashlang yoki qurilmangizdan kezing." },
-          { "title": "Qayta ishlashni boshlash", "text": "Bepul onlayn konvertorimiz rasmingizni bir necha soniya ichida toza, to‘g‘ri o‘lchamli PDF sahifasiga joylashtiradi." },
-          { "title": "Yuklab olish", "text": "Yangi PDF fayl darhol yuklab olishga tayyor bo‘ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan tozalab tashlanadi." }
+          {
+            "title": "Yuklash",
+            "text": "O‘girmoqchi bo‘lgan PNG tasvirni tanlang. Uni yuqoridagi katakchaga tortib tashlang yoki qurilmangizdan kezing."
+          },
+          {
+            "title": "Qayta ishlashni boshlash",
+            "text": "Bepul onlayn konvertorimiz rasmingizni bir necha soniya ichida toza, to‘g‘ri o‘lchamli PDF sahifasiga joylashtiradi."
+          },
+          {
+            "title": "Yuklab olish",
+            "text": "Yangi PDF fayl darhol yuklab olishga tayyor bo‘ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan tozalab tashlanadi."
+          }
         ]
       },
       "faq": {
         "heading": "Savol-javob",
         "items": [
-          { "q": "PNGni PDFga qanday o‘girish mumkin?", "a": "Yuqoridagi katakchaga PNG faylingizni yuklang, \"PDFga o‘girish\" tugmasini bosing va hosil bo‘lgan PDF faylni yuklab oling. Butun jarayon atigi bir necha soniya vaqt oladi." },
-          { "q": "PNG-PDF konverteri bepulmi?", "a": "Ha. PDFConvertMe ro‘yxatdan o‘tish, obuna va yashirin to‘lovlarsiz foydalanish uchun mutlaqo bepul." },
-          { "q": "Oshkoralik ta’minlanadimi?", "a": "PNG faylingiz PDF faylga joylangan va sahifaga moslash uchun masshtablangan; shaffof sohalar sahifaning oq fonida ko‘rinadi." },
-          { "q": "Fayllarim xavfsiz va maxfiymi?", "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o‘chirib tashlanadi." },
-          { "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?", "a": "Ha. PDFConvertMe butunlay brauzeringizda ishlaydi, shuning uchun u har qanday operatsion tizim yoki qurilmada - Windows, Mac, Linux, Android va iOS tizimlarida ishlaydi." }
+          {
+            "q": "PNGni PDFga qanday o‘girish mumkin?",
+            "a": "Yuqoridagi katakchaga PNG faylingizni yuklang, \"PDFga o‘girish\" tugmasini bosing va hosil bo‘lgan PDF faylni yuklab oling. Butun jarayon atigi bir necha soniya vaqt oladi."
+          },
+          {
+            "q": "PNG-PDF konverteri bepulmi?",
+            "a": "Ha. PDFConvertMe ro‘yxatdan o‘tish, obuna va yashirin to‘lovlarsiz foydalanish uchun mutlaqo bepul."
+          },
+          {
+            "q": "Oshkoralik ta’minlanadimi?",
+            "a": "PNG faylingiz PDF faylga joylangan va sahifaga moslash uchun masshtablangan; shaffof sohalar sahifaning oq fonida ko‘rinadi."
+          },
+          {
+            "q": "Fayllarim xavfsiz va maxfiymi?",
+            "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o‘chirib tashlanadi."
+          },
+          {
+            "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?",
+            "a": "Ha. PDFConvertMe butunlay brauzeringizda ishlaydi, shuning uchun u har qanday operatsion tizim yoki qurilmada - Windows, Mac, Linux, Android va iOS tizimlarida ishlaydi."
+          }
         ]
       }
     },
@@ -287,19 +503,43 @@
       "howTo": {
         "heading": "PDF fayllarni bepul qanday birlashtirish mumkin",
         "steps": [
-          { "title": "Yuklash", "text": "Birlashtirmoqchi bo‘lgan ikki yoki undan ortiq PDF faylni tanlang. Ularni yuqoridagi katakchaga tortib tashlang yoki qurilmangizdan kezing." },
-          { "title": "Qayta ishlashni boshlash", "text": "Bepul onlayn vositamiz siz tanlagan tartibda PDF fayllarni bir necha soniya ichida yagona hujjatga birlashtiradi." },
-          { "title": "Yuklab olish", "text": "Birlashtirilgan PDF fayl darhol yuklab olishga tayyor bo‘ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan tozalab tashlanadi." }
+          {
+            "title": "Yuklash",
+            "text": "Birlashtirmoqchi bo‘lgan ikki yoki undan ortiq PDF faylni tanlang. Ularni yuqoridagi katakchaga tortib tashlang yoki qurilmangizdan kezing."
+          },
+          {
+            "title": "Qayta ishlashni boshlash",
+            "text": "Bepul onlayn vositamiz siz tanlagan tartibda PDF fayllarni bir necha soniya ichida yagona hujjatga birlashtiradi."
+          },
+          {
+            "title": "Yuklab olish",
+            "text": "Birlashtirilgan PDF fayl darhol yuklab olishga tayyor bo‘ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan tozalab tashlanadi."
+          }
         ]
       },
       "faq": {
         "heading": "Savol-javob",
         "items": [
-          { "q": "PDF fayllarni qanday birlashtiraman?", "a": "Yuqoridagi maydonga ikki yoki undan ortiq PDF faylni yuklang, \"PDF fayllarni birlashtirish\" tugmasini bosing va birlashtirilgan hujjatni yuklab oling. Butun jarayon atigi bir necha soniya vaqt oladi." },
-          { "q": "PDF birlashtirish bepulmi?", "a": "Ha. PDFConvertMe ro‘yxatdan o‘tish, obuna va yashirin to‘lovlarsiz foydalanish uchun mutlaqo bepul." },
-          { "q": "PDF fayllar qanday tartibda birlashtiriladi?", "a": "Ular siz tanlagan tartibda birlashtiriladi, shuning uchun fayllarni siz xohlagan tartibda tanlang." },
-          { "q": "Fayllarim xavfsiz va maxfiymi?", "a": "Fayllaringiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o‘chirib tashlanadi." },
-          { "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?", "a": "Ha. PDFConvertMe butunlay brauzeringizda ishlaydi, shuning uchun u har qanday operatsion tizim yoki qurilmada - Windows, Mac, Linux, Android va iOS tizimlarida ishlaydi." }
+          {
+            "q": "PDF fayllarni qanday birlashtiraman?",
+            "a": "Yuqoridagi maydonga ikki yoki undan ortiq PDF faylni yuklang, \"PDF fayllarni birlashtirish\" tugmasini bosing va birlashtirilgan hujjatni yuklab oling. Butun jarayon atigi bir necha soniya vaqt oladi."
+          },
+          {
+            "q": "PDF birlashtirish bepulmi?",
+            "a": "Ha. PDFConvertMe ro‘yxatdan o‘tish, obuna va yashirin to‘lovlarsiz foydalanish uchun mutlaqo bepul."
+          },
+          {
+            "q": "PDF fayllar qanday tartibda birlashtiriladi?",
+            "a": "Ular siz tanlagan tartibda birlashtiriladi, shuning uchun fayllarni siz xohlagan tartibda tanlang."
+          },
+          {
+            "q": "Fayllarim xavfsiz va maxfiymi?",
+            "a": "Fayllaringiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o‘chirib tashlanadi."
+          },
+          {
+            "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?",
+            "a": "Ha. PDFConvertMe butunlay brauzeringizda ishlaydi, shuning uchun u har qanday operatsion tizim yoki qurilmada - Windows, Mac, Linux, Android va iOS tizimlarida ishlaydi."
+          }
         ]
       }
     },
@@ -323,19 +563,43 @@
       "howTo": {
         "heading": "PDF faylni bepul qanday ajratish mumkin",
         "steps": [
-          { "title": "Yuklash", "text": "Ajratmoqchi bo‘lgan PDF faylni tanlang. Uni yuqoridagi katakchaga tortib tashlang yoki qurilmangizdan kezing." },
-          { "title": "Qayta ishlashni boshlash", "text": "Bepul onlayn vositamiz PDF faylingizning har bir sahifasini alohida faylga ajratadi va ularni bir necha soniya ichida ZIP formatida jamlaydi." },
-          { "title": "Yuklab olish", "text": "Bir sahifali PDF fayllarning ZIP fayli darhol yuklab olishga tayyor bo‘ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan tozalab tashlanadi." }
+          {
+            "title": "Yuklash",
+            "text": "Ajratmoqchi bo‘lgan PDF faylni tanlang. Uni yuqoridagi katakchaga tortib tashlang yoki qurilmangizdan kezing."
+          },
+          {
+            "title": "Qayta ishlashni boshlash",
+            "text": "Bepul onlayn vositamiz PDF faylingizning har bir sahifasini alohida faylga ajratadi va ularni bir necha soniya ichida ZIP formatida jamlaydi."
+          },
+          {
+            "title": "Yuklab olish",
+            "text": "Bir sahifali PDF fayllarning ZIP fayli darhol yuklab olishga tayyor bo‘ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan tozalab tashlanadi."
+          }
         ]
       },
       "faq": {
         "heading": "Savol-javob",
         "items": [
-          { "q": "PDF faylni qanday ajratish mumkin?", "a": "PDF faylingizni yuqoridagi katakchaga yuklang, \"PDF faylni ajratish\" tugmasini bosing va hosil bo‘lgan ZIP faylni yuklab oling — u har bir sahifada bitta PDF fayldan iborat. Butun jarayon atigi bir necha soniya vaqt oladi." },
-          { "q": "PDF bo‘lish bepulmi?", "a": "Ha. PDFConvertMe ro‘yxatdan o‘tish, obuna va yashirin to‘lovlarsiz foydalanish uchun mutlaqo bepul." },
-          { "q": "Men nima olaman?", "a": "PDF faylingizning har bir sahifasini alohida, bir sahifali PDF sifatida o‘z ichiga olgan ZIP fayl (sahifa-1.pdf, sahifa-2.pdf va hokazo)." },
-          { "q": "Fayllarim xavfsiz va maxfiymi?", "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o‘chirib tashlanadi." },
-          { "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?", "a": "Ha. PDFConvertMe butunlay brauzeringizda ishlaydi, shuning uchun u har qanday operatsion tizim yoki qurilmada - Windows, Mac, Linux, Android va iOS tizimlarida ishlaydi." }
+          {
+            "q": "PDF faylni qanday ajratish mumkin?",
+            "a": "PDF faylingizni yuqoridagi katakchaga yuklang, \"PDF faylni ajratish\" tugmasini bosing va hosil bo‘lgan ZIP faylni yuklab oling — u har bir sahifada bitta PDF fayldan iborat. Butun jarayon atigi bir necha soniya vaqt oladi."
+          },
+          {
+            "q": "PDF bo‘lish bepulmi?",
+            "a": "Ha. PDFConvertMe ro‘yxatdan o‘tish, obuna va yashirin to‘lovlarsiz foydalanish uchun mutlaqo bepul."
+          },
+          {
+            "q": "Men nima olaman?",
+            "a": "PDF faylingizning har bir sahifasini alohida, bir sahifali PDF sifatida o‘z ichiga olgan ZIP fayl (sahifa-1.pdf, sahifa-2.pdf va hokazo)."
+          },
+          {
+            "q": "Fayllarim xavfsiz va maxfiymi?",
+            "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o‘chirib tashlanadi."
+          },
+          {
+            "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?",
+            "a": "Ha. PDFConvertMe butunlay brauzeringizda ishlaydi, shuning uchun u har qanday operatsion tizim yoki qurilmada - Windows, Mac, Linux, Android va iOS tizimlarida ishlaydi."
+          }
         ]
       }
     },
@@ -812,6 +1076,188 @@
           },
           {
             "q": "PDF tekislagich bepulmi?",
+            "a": "Ha. PDFConvertMe ro‘yxatdan o‘tish, obuna va yashirin to‘lovlarsiz foydalanish uchun mutlaqo bepul."
+          },
+          {
+            "q": "Fayllarim xavfsiz va maxfiymi?",
+            "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o‘chirib tashlanadi."
+          },
+          {
+            "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?",
+            "a": "Ha. PDFConvertMe butunlay brauzeringizda ishlaydi, shuning uchun u har qanday operatsion tizim yoki qurilmada - Windows, Mac, Linux, Android va iOS tizimlarida ishlaydi."
+          }
+        ]
+      }
+    },
+    "extractPages": {
+      "slug": "extract-pages",
+      "title": "PDF sahifalarini ajratish — Bepul onlayn PDF sahifa ajratgich",
+      "metaDescription": "PDF'dan sahifalarni bepul onlayn ajratib oling. Faqat kerakli sahifalarni bir necha soniyada qoldiring — o‘rnatish va ro‘yxatdan o‘tmasdan. Tez va xavfsiz.",
+      "h1": "PDF sahifalarini BEPUL ajrating",
+      "subtitle": "PDF hujjatidan faqat siz tanlagan sahifalarni bir necha soniyada qoldiring — bepul, onlayn va xavfsiz.",
+      "paramPlaceholder": "Qoldiriladigan sahifalar, masalan 1, 4, 8-10",
+      "uploader": {
+        "dropText": "PDF faylni shu yerga tashlang yoki yuklash uchun bosing",
+        "hint": "Maksimal fayl hajmi: 20 MB · Faylingiz xavfsiz qayta ishlanadi",
+        "button": "Sahifalarni ajratish",
+        "converting": "Sahifalar ajratilmoqda…",
+        "downloadReady": "Tayyor! Tahrirlangan PDF faylingiz tayyor.",
+        "download": "PDF yuklab olish",
+        "errorGeneric": "Sahifalarni o‘chirishda xatolik yuz berdi. Iltimos, qaytadan urinib ko‘ring.",
+        "errorFileType": "PDF faylni tanlang.",
+        "errorTooLarge": "Bu fayl juda katta. Maksimal hajmi 20 MB."
+      },
+      "howTo": {
+        "heading": "PDF'dan sahifalarni qanday qilib bepul ajratish mumkin",
+        "steps": [
+          {
+            "title": "Yuklash",
+            "text": "Tahrirlanadigan PDF faylni tanlang. Uni yuqoridagi katakchaga tortib tashlang yoki qurilmangizdan tanlang."
+          },
+          {
+            "title": "Sahifalarni tanlash",
+            "text": "Qoldirmoqchi bo‘lgan sahifalarni yozing — alohida sahifalar ham, oraliqlar ham ishlaydi, masalan 1, 4, 8-10."
+          },
+          {
+            "title": "Yuklab olish",
+            "text": "Faqat o‘sha sahifalardan iborat yangi PDF darhol yuklab olishga tayyor bo‘ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan o‘chirib tashlanadi."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Savol-javob",
+        "items": [
+          {
+            "q": "PDF'dan sahifalarni qanday ajrataman?",
+            "a": "PDF faylingizni yuklang, qoldiriladigan sahifalarni kiriting (masalan, 1, 4, 8-10), «Sahifalarni ajratish» tugmasini bosing va yangi PDF faylni yuklab oling. Butun jarayon atigi bir necha soniya vaqt oladi."
+          },
+          {
+            "q": "Sahifalarni qanday ko‘rsatish mumkin?",
+            "a": "Vergul bilan ajratilgan 1 raqamli sahifa raqamlaridan foydalaning. Siz bitta sahifa va oraliqlarni aralashtirishingiz mumkin, masalan: 1, 4, 8-10."
+          },
+          {
+            "q": "PDF sahifa ajratgich bepulmi?",
+            "a": "Ha. PDFConvertMe ro‘yxatdan o‘tish, obuna va yashirin to‘lovlarsiz foydalanish uchun mutlaqo bepul."
+          },
+          {
+            "q": "Fayllarim xavfsiz va maxfiymi?",
+            "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o‘chirib tashlanadi."
+          },
+          {
+            "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?",
+            "a": "Ha. PDFConvertMe butunlay brauzeringizda ishlaydi, shuning uchun u har qanday operatsion tizim yoki qurilmada - Windows, Mac, Linux, Android va iOS tizimlarida ishlaydi."
+          }
+        ]
+      }
+    },
+    "watermarkPdf": {
+      "slug": "watermark-pdf",
+      "title": "PDF suv belgisi — Bepul onlayn PDF suv belgisi vositasi",
+      "metaDescription": "PDF'ga bepul onlayn suv belgisini qo‘shing. MAXFIY kabi matnni bir necha soniyada har bir sahifaga qo‘ying — o‘rnatish va ro‘yxatdan o‘tmasdan. Tez va xavfsiz.",
+      "h1": "PDF'ga BEPUL suv belgisi qo‘shing",
+      "subtitle": "PDF'ning har bir sahifasiga bir necha soniyada diagonal matnli suv belgisini qo‘ying — bepul, onlayn va xavfsiz.",
+      "paramPlaceholder": "Suv belgisi matni, masalan MAXFIY",
+      "uploader": {
+        "dropText": "PDF faylni shu yerga tashlang yoki yuklash uchun bosing",
+        "hint": "Maksimal fayl hajmi: 20 MB · Faylingiz xavfsiz qayta ishlanadi",
+        "button": "Suv belgisi qo‘shish",
+        "converting": "Suv belgisi qo‘shilmoqda…",
+        "downloadReady": "Tayyor! Suv belgili PDF faylingiz tayyor.",
+        "download": "PDF yuklab olish",
+        "errorGeneric": "Sahifalarni o‘chirishda xatolik yuz berdi. Iltimos, qaytadan urinib ko‘ring.",
+        "errorFileType": "PDF faylni tanlang.",
+        "errorTooLarge": "Bu fayl juda katta. Maksimal hajmi 20 MB."
+      },
+      "howTo": {
+        "heading": "PDF'ga suv belgisini qanday qilib bepul qo‘shish mumkin",
+        "steps": [
+          {
+            "title": "Yuklash",
+            "text": "Tahrirlanadigan PDF faylni tanlang. Uni yuqoridagi katakchaga tortib tashlang yoki qurilmangizdan tanlang."
+          },
+          {
+            "title": "Matnni kiriting",
+            "text": "O‘zingiz xohlagan suv belgisi matnini yozing, masalan ismingizni, sanani yoki MAXFIY."
+          },
+          {
+            "title": "Yuklab olish",
+            "text": "Suv belgili PDF faylingiz darhol yuklab olishga tayyor bo‘ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan o‘chirib tashlanadi."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Savol-javob",
+        "items": [
+          {
+            "q": "PDF'ga suv belgisini qanday qo‘shaman?",
+            "a": "PDF faylingizni yuklang, suv belgisi matnini yozing, «Suv belgisi qo‘shish» tugmasini bosing va suv belgili PDF faylni yuklab oling. Butun jarayon atigi bir necha soniya vaqt oladi."
+          },
+          {
+            "q": "Suv belgisi qayerda ko‘rinadi?",
+            "a": "Matn har bir sahifaning markaziga diagonal ravishda, och kulrang va yarim shaffof qilib joylashtiriladi, shuning uchun ostidagi tarkib o‘qilishi mumkin bo‘lib qoladi."
+          },
+          {
+            "q": "PDF suv belgisi vositasi bepulmi?",
+            "a": "Ha. PDFConvertMe ro‘yxatdan o‘tish, obuna va yashirin to‘lovlarsiz foydalanish uchun mutlaqo bepul."
+          },
+          {
+            "q": "Fayllarim xavfsiz va maxfiymi?",
+            "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o‘chirib tashlanadi."
+          },
+          {
+            "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?",
+            "a": "Ha. PDFConvertMe butunlay brauzeringizda ishlaydi, shuning uchun u har qanday operatsion tizim yoki qurilmada - Windows, Mac, Linux, Android va iOS tizimlarida ishlaydi."
+          }
+        ]
+      }
+    },
+    "addPageNumbers": {
+      "slug": "add-page-numbers",
+      "title": "PDF'ga sahifa raqamlari qo‘shish — Bepul onlayn vosita",
+      "metaDescription": "PDF'ga bepul onlayn sahifa raqamlarini qo‘shing. Har bir sahifani bir necha soniyada raqamlang — o‘rnatish va ro‘yxatdan o‘tmasdan. Tez va xavfsiz.",
+      "h1": "PDF'ga BEPUL sahifa raqamlari qo‘shing",
+      "subtitle": "PDF'ning har bir sahifasi pastiga bir necha soniyada sahifa raqamini qo‘shing — bepul, onlayn va xavfsiz.",
+      "uploader": {
+        "dropText": "PDF faylni shu yerga tashlang yoki yuklash uchun bosing",
+        "hint": "Maksimal fayl hajmi: 20 MB · Faylingiz xavfsiz qayta ishlanadi",
+        "button": "Sahifa raqamlari qo‘shish",
+        "converting": "Sahifa raqamlari qo‘shilmoqda…",
+        "downloadReady": "Tayyor! Raqamlangan PDF faylingiz tayyor.",
+        "download": "PDF yuklab olish",
+        "errorGeneric": "Sahifalarni o‘chirishda xatolik yuz berdi. Iltimos, qaytadan urinib ko‘ring.",
+        "errorFileType": "PDF faylni tanlang.",
+        "errorTooLarge": "Bu fayl juda katta. Maksimal hajmi 20 MB."
+      },
+      "howTo": {
+        "heading": "PDF'ga sahifa raqamlarini qanday qilib bepul qo‘shish mumkin",
+        "steps": [
+          {
+            "title": "Yuklash",
+            "text": "Tahrirlanadigan PDF faylni tanlang. Uni yuqoridagi katakchaga tortib tashlang yoki qurilmangizdan tanlang."
+          },
+          {
+            "title": "Qayta ishlashni boshlash",
+            "text": "Bizning bepul onlayn vositamiz bir necha soniyada har bir sahifaning pastki qismiga markazlashtirilgan sahifa raqamini qo‘shadi."
+          },
+          {
+            "title": "Yuklab olish",
+            "text": "Raqamlangan PDF faylingiz darhol yuklab olishga tayyor bo‘ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan o‘chirib tashlanadi."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Savol-javob",
+        "items": [
+          {
+            "q": "PDF'ga sahifa raqamlarini qanday qo‘shaman?",
+            "a": "PDF faylingizni yuklang, «Sahifa raqamlari qo‘shish» tugmasini bosing va raqamlangan PDF faylni yuklab oling. Butun jarayon atigi bir necha soniya vaqt oladi."
+          },
+          {
+            "q": "Sahifa raqamlari qayerga joylashtiriladi?",
+            "a": "Har bir sahifa pastki qismida markazlashtirilgan raqam oladi, u sahifaning umumiy sondan o‘rni sifatida ko‘rsatiladi (masalan, 3 / 12)."
+          },
+          {
+            "q": "Sahifa raqamlash vositasi bepulmi?",
             "a": "Ha. PDFConvertMe ro‘yxatdan o‘tish, obuna va yashirin to‘lovlarsiz foydalanish uchun mutlaqo bepul."
           },
           {

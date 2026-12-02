@@ -25,7 +25,10 @@
     "deletePdfPages": "PDF-Seiten löschen",
     "compressPdf": "PDF komprimieren",
     "rotatePdf": "PDF drehen",
-    "flattenPdf": "PDF glätten"
+    "flattenPdf": "PDF glätten",
+    "extractPages": "Seiten extrahieren",
+    "watermarkPdf": "PDF-Wasserzeichen",
+    "addPageNumbers": "Seitenzahlen hinzufügen"
   },
   "footer": {
     "rights": "Alle Rechte vorbehalten.",
@@ -146,6 +149,24 @@
           "name": "PDF glätten",
           "description": "Führen Sie Formularfelder in die Seite ein, sodass ein PDF nicht mehr bearbeitet werden kann.",
           "badge": "Neu"
+        },
+        {
+          "id": "extractPages",
+          "name": "Seiten extrahieren",
+          "description": "Behalten Sie nur die Seiten, die Sie aus einem PDF auswählen.",
+          "badge": "New"
+        },
+        {
+          "id": "watermarkPdf",
+          "name": "PDF-Wasserzeichen",
+          "description": "Setzt ein diagonales Text-Wasserzeichen auf jede Seite.",
+          "badge": "New"
+        },
+        {
+          "id": "addPageNumbers",
+          "name": "Seitenzahlen hinzufügen",
+          "description": "Nummeriert jede Seite unten in Ihrem PDF.",
+          "badge": "New"
         }
       ]
     },
@@ -1055,6 +1076,188 @@
           },
           {
             "q": "Ist das PDF-Glätt-Tool kostenlos?",
+            "a": "Ja. PDFConvertMe ist völlig kostenlos nutzbar, ohne Registrierung, ohne Abonnement und ohne versteckte Gebühren."
+          },
+          {
+            "q": "Sind meine Dateien sicher und vertraulich?",
+            "a": "Ihre Datei wird über eine verschlüsselte (SSL) Verbindung gesendet und automatisch verarbeitet, ohne dass sie jemand einsieht. Hochgeladene Dateien werden automatisch innerhalb weniger Stunden von unseren Servern gelöscht."
+          },
+          {
+            "q": "Funktioniert es auf Windows, Mac und Mobilgeräten?",
+            "a": "Ja. PDFConvertMe läuft vollständig in Ihrem Browser und funktioniert daher auf jedem Betriebssystem und Gerät – Windows, Mac, Linux, Android und iOS."
+          }
+        ]
+      }
+    },
+    "extractPages": {
+      "slug": "extract-pages",
+      "title": "PDF-Seiten extrahieren — Kostenloser PDF-Seitenextraktor online",
+      "metaDescription": "Extrahieren Sie Seiten aus einem PDF online kostenlos. Behalten Sie in Sekunden nur die benötigten Seiten – ohne Installation, ohne Registrierung. Schnell und sicher.",
+      "h1": "PDF-Seiten KOSTENLOS extrahieren",
+      "subtitle": "Behalten Sie in Sekunden nur die Seiten, die Sie aus einem PDF-Dokument auswählen – kostenlos, online und sicher.",
+      "paramPlaceholder": "Zu behaltende Seiten, z. B. 1, 4, 8-10",
+      "uploader": {
+        "dropText": "PDF hier ablegen oder zum Hochladen klicken",
+        "hint": "Maximale Dateigröße: 20 MB · Ihre Datei wird sicher verarbeitet",
+        "button": "Seiten extrahieren",
+        "converting": "Seiten werden extrahiert…",
+        "downloadReady": "Fertig! Ihr bearbeitetes PDF ist bereit.",
+        "download": "PDF herunterladen",
+        "errorGeneric": "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut.",
+        "errorFileType": "Bitte wählen Sie eine PDF-Datei.",
+        "errorTooLarge": "Diese Datei ist zu groß. Die maximale Größe beträgt 20 MB."
+      },
+      "howTo": {
+        "heading": "So extrahieren Sie Seiten aus einem PDF kostenlos",
+        "steps": [
+          {
+            "title": "Hochladen",
+            "text": "Wählen Sie die PDF-Datei, die Sie bearbeiten möchten. Ziehen Sie sie in das Feld oben oder suchen Sie sie auf Ihrem Gerät."
+          },
+          {
+            "title": "Seiten auswählen",
+            "text": "Geben Sie die Seiten ein, die Sie behalten möchten – einzelne Seiten und Bereiche funktionieren beide, zum Beispiel 1, 4, 8-10."
+          },
+          {
+            "title": "Herunterladen",
+            "text": "Ihr neues PDF mit nur diesen Seiten steht sofort zum Download bereit. Nach Abschluss des Downloads werden alle verbleibenden von Ihnen hochgeladenen Dateien von unserem Server gelöscht."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Häufig gestellte Fragen",
+        "items": [
+          {
+            "q": "Wie extrahiere ich Seiten aus einem PDF?",
+            "a": "Laden Sie Ihr PDF hoch, geben Sie die zu behaltenden Seiten ein (z. B. 1, 4, 8-10), klicken Sie auf “Seiten extrahieren” und laden Sie das neue PDF herunter. Der gesamte Vorgang dauert nur wenige Sekunden."
+          },
+          {
+            "q": "Wie gebe ich die Seiten an?",
+            "a": "Verwenden Sie Seitenzahlen ab 1, durch Kommas getrennt. Sie können einzelne Seiten und Bereiche mischen, zum Beispiel: 1, 4, 8-10."
+          },
+          {
+            "q": "Ist der PDF-Seitenextraktor kostenlos?",
+            "a": "Ja. PDFConvertMe ist völlig kostenlos nutzbar, ohne Registrierung, ohne Abonnement und ohne versteckte Gebühren."
+          },
+          {
+            "q": "Sind meine Dateien sicher und vertraulich?",
+            "a": "Ihre Datei wird über eine verschlüsselte (SSL) Verbindung gesendet und automatisch verarbeitet, ohne dass sie jemand einsieht. Hochgeladene Dateien werden automatisch innerhalb weniger Stunden von unseren Servern gelöscht."
+          },
+          {
+            "q": "Funktioniert es auf Windows, Mac und Mobilgeräten?",
+            "a": "Ja. PDFConvertMe läuft vollständig in Ihrem Browser und funktioniert daher auf jedem Betriebssystem und Gerät – Windows, Mac, Linux, Android und iOS."
+          }
+        ]
+      }
+    },
+    "watermarkPdf": {
+      "slug": "watermark-pdf",
+      "title": "PDF mit Wasserzeichen — Kostenloses PDF-Wasserzeichen-Tool online",
+      "metaDescription": "Fügen Sie einem PDF online kostenlos ein Wasserzeichen hinzu. Setzen Sie in Sekunden Text wie VERTRAULICH auf jede Seite – ohne Installation, ohne Registrierung. Schnell und sicher.",
+      "h1": "PDF KOSTENLOS mit Wasserzeichen versehen",
+      "subtitle": "Setzen Sie in Sekunden ein diagonales Text-Wasserzeichen auf jede Seite eines PDFs – kostenlos, online und sicher.",
+      "paramPlaceholder": "Wasserzeichen-Text, z. B. VERTRAULICH",
+      "uploader": {
+        "dropText": "PDF hier ablegen oder zum Hochladen klicken",
+        "hint": "Maximale Dateigröße: 20 MB · Ihre Datei wird sicher verarbeitet",
+        "button": "Wasserzeichen hinzufügen",
+        "converting": "Wasserzeichen wird hinzugefügt…",
+        "downloadReady": "Fertig! Ihr PDF mit Wasserzeichen ist bereit.",
+        "download": "PDF herunterladen",
+        "errorGeneric": "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut.",
+        "errorFileType": "Bitte wählen Sie eine PDF-Datei.",
+        "errorTooLarge": "Diese Datei ist zu groß. Die maximale Größe beträgt 20 MB."
+      },
+      "howTo": {
+        "heading": "So versehen Sie ein PDF kostenlos mit einem Wasserzeichen",
+        "steps": [
+          {
+            "title": "Hochladen",
+            "text": "Wählen Sie die PDF-Datei, die Sie bearbeiten möchten. Ziehen Sie sie in das Feld oben oder suchen Sie sie auf Ihrem Gerät."
+          },
+          {
+            "title": "Text eingeben",
+            "text": "Geben Sie den gewünschten Wasserzeichen-Text ein, zum Beispiel Ihren Namen, ein Datum oder VERTRAULICH."
+          },
+          {
+            "title": "Herunterladen",
+            "text": "Ihr PDF mit Wasserzeichen steht sofort zum Download bereit. Nach Abschluss des Downloads werden alle verbleibenden von Ihnen hochgeladenen Dateien von unserem Server gelöscht."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Häufig gestellte Fragen",
+        "items": [
+          {
+            "q": "Wie füge ich einem PDF ein Wasserzeichen hinzu?",
+            "a": "Laden Sie Ihr PDF hoch, geben Sie den Wasserzeichen-Text ein, klicken Sie auf “Wasserzeichen hinzufügen” und laden Sie das versehene PDF herunter. Der gesamte Vorgang dauert nur wenige Sekunden."
+          },
+          {
+            "q": "Wo erscheint das Wasserzeichen?",
+            "a": "Der Text wird diagonal in der Mitte jeder Seite platziert, in Hellgrau und halbtransparent, sodass der darunterliegende Inhalt lesbar bleibt."
+          },
+          {
+            "q": "Ist das PDF-Wasserzeichen-Tool kostenlos?",
+            "a": "Ja. PDFConvertMe ist völlig kostenlos nutzbar, ohne Registrierung, ohne Abonnement und ohne versteckte Gebühren."
+          },
+          {
+            "q": "Sind meine Dateien sicher und vertraulich?",
+            "a": "Ihre Datei wird über eine verschlüsselte (SSL) Verbindung gesendet und automatisch verarbeitet, ohne dass sie jemand einsieht. Hochgeladene Dateien werden automatisch innerhalb weniger Stunden von unseren Servern gelöscht."
+          },
+          {
+            "q": "Funktioniert es auf Windows, Mac und Mobilgeräten?",
+            "a": "Ja. PDFConvertMe läuft vollständig in Ihrem Browser und funktioniert daher auf jedem Betriebssystem und Gerät – Windows, Mac, Linux, Android und iOS."
+          }
+        ]
+      }
+    },
+    "addPageNumbers": {
+      "slug": "add-page-numbers",
+      "title": "Seitenzahlen zu PDF hinzufügen — Kostenloses Online-Tool",
+      "metaDescription": "Fügen Sie einem PDF online kostenlos Seitenzahlen hinzu. Nummerieren Sie jede Seite in Sekunden – ohne Installation, ohne Registrierung. Schnell und sicher.",
+      "h1": "Seitenzahlen KOSTENLOS zu PDF hinzufügen",
+      "subtitle": "Fügen Sie in Sekunden unten auf jeder Seite eines PDFs eine Seitenzahl hinzu – kostenlos, online und sicher.",
+      "uploader": {
+        "dropText": "PDF hier ablegen oder zum Hochladen klicken",
+        "hint": "Maximale Dateigröße: 20 MB · Ihre Datei wird sicher verarbeitet",
+        "button": "Seitenzahlen hinzufügen",
+        "converting": "Seitenzahlen werden hinzugefügt…",
+        "downloadReady": "Fertig! Ihr nummeriertes PDF ist bereit.",
+        "download": "PDF herunterladen",
+        "errorGeneric": "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut.",
+        "errorFileType": "Bitte wählen Sie eine PDF-Datei.",
+        "errorTooLarge": "Diese Datei ist zu groß. Die maximale Größe beträgt 20 MB."
+      },
+      "howTo": {
+        "heading": "So fügen Sie einem PDF kostenlos Seitenzahlen hinzu",
+        "steps": [
+          {
+            "title": "Hochladen",
+            "text": "Wählen Sie die PDF-Datei, die Sie bearbeiten möchten. Ziehen Sie sie in das Feld oben oder suchen Sie sie auf Ihrem Gerät."
+          },
+          {
+            "title": "Verarbeitung starten",
+            "text": "Unser kostenloses Online-Tool fügt in Sekunden unten auf jeder Seite eine zentrierte Seitenzahl hinzu."
+          },
+          {
+            "title": "Herunterladen",
+            "text": "Ihr nummeriertes PDF steht sofort zum Download bereit. Nach Abschluss des Downloads werden alle verbleibenden von Ihnen hochgeladenen Dateien von unserem Server gelöscht."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Häufig gestellte Fragen",
+        "items": [
+          {
+            "q": "Wie füge ich einem PDF Seitenzahlen hinzu?",
+            "a": "Laden Sie Ihr PDF hoch, klicken Sie auf “Seitenzahlen hinzufügen” und laden Sie das nummerierte PDF herunter. Der gesamte Vorgang dauert nur wenige Sekunden."
+          },
+          {
+            "q": "Wo werden die Seitenzahlen platziert?",
+            "a": "Jede Seite erhält unten eine zentrierte Zahl, angezeigt als Position der Seite von der Gesamtzahl (zum Beispiel 3 / 12)."
+          },
+          {
+            "q": "Ist das Tool zum Nummerieren von Seiten kostenlos?",
             "a": "Ja. PDFConvertMe ist völlig kostenlos nutzbar, ohne Registrierung, ohne Abonnement und ohne versteckte Gebühren."
           },
           {

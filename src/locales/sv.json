@@ -25,7 +25,10 @@
     "deletePdfPages": "Ta bort PDF-sidor",
     "compressPdf": "Komprimera PDF",
     "rotatePdf": "Rotera PDF",
-    "flattenPdf": "Platta till PDF"
+    "flattenPdf": "Platta till PDF",
+    "extractPages": "Extrahera sidor",
+    "watermarkPdf": "PDF-vattenstämpel",
+    "addPageNumbers": "Lägg till sidnummer"
   },
   "footer": {
     "rights": "Med ensamrätt.",
@@ -146,6 +149,24 @@
           "name": "Platta till PDF",
           "description": "Slå samman formulärfält i sidan så att en PDF inte längre kan redigeras.",
           "badge": "Ny"
+        },
+        {
+          "id": "extractPages",
+          "name": "Extrahera sidor",
+          "description": "Behåll bara de sidor du väljer från en PDF.",
+          "badge": "New"
+        },
+        {
+          "id": "watermarkPdf",
+          "name": "PDF-vattenstämpel",
+          "description": "Stämplar en diagonal textvattenstämpel på varje sida.",
+          "badge": "New"
+        },
+        {
+          "id": "addPageNumbers",
+          "name": "Lägg till sidnummer",
+          "description": "Numrerar varje sida längst ner i din PDF.",
+          "badge": "New"
         }
       ]
     },
@@ -1055,6 +1076,188 @@
           },
           {
             "q": "Är PDF-tillplattaren gratis?",
+            "a": "Ja. PDFConvertMe är helt gratis att använda, utan registrering, utan abonnemang och utan dolda avgifter."
+          },
+          {
+            "q": "Är mina filer säkra och privata?",
+            "a": "Din fil skickas via en krypterad (SSL) anslutning och behandlas automatiskt utan att någon granskar den. Uppladdade filer raderas automatiskt från våra servrar inom några timmar."
+          },
+          {
+            "q": "Fungerar det på Windows, Mac och mobil?",
+            "a": "Ja. PDFConvertMe körs helt i din webbläsare, så det fungerar på vilket operativsystem eller enhet som helst — Windows, Mac, Linux, Android och iOS."
+          }
+        ]
+      }
+    },
+    "extractPages": {
+      "slug": "extract-pages",
+      "title": "Extrahera PDF-sidor — Gratis PDF-sidextraktor online",
+      "metaDescription": "Extrahera sidor från en PDF online gratis. Behåll bara de sidor du behöver på några sekunder – ingen installation, ingen registrering. Snabbt och säkert.",
+      "h1": "Extrahera PDF-sidor GRATIS",
+      "subtitle": "Behåll på några sekunder bara de sidor du väljer från ett PDF-dokument – gratis, online och säkert.",
+      "paramPlaceholder": "Sidor att behålla, t.ex. 1, 4, 8-10",
+      "uploader": {
+        "dropText": "Släpp din PDF här eller klicka för att ladda upp",
+        "hint": "Maximal filstorlek: 20 MB · Din fil behandlas säkert",
+        "button": "Extrahera sidor",
+        "converting": "Extraherar sidor…",
+        "downloadReady": "Klart! Din redigerade PDF är redo.",
+        "download": "Ladda ner PDF",
+        "errorGeneric": "Något gick fel. Försök igen.",
+        "errorFileType": "Välj en PDF-fil.",
+        "errorTooLarge": "Den filen är för stor. Maxstorleken är 20 MB."
+      },
+      "howTo": {
+        "heading": "Så extraherar du sidor från en PDF gratis",
+        "steps": [
+          {
+            "title": "Ladda upp",
+            "text": "Välj PDF-filen du vill redigera. Dra och släpp den i rutan ovan eller bläddra från din enhet."
+          },
+          {
+            "title": "Välj sidor",
+            "text": "Skriv de sidor du vill behålla — både enskilda sidor och intervall fungerar, till exempel 1, 4, 8-10."
+          },
+          {
+            "title": "Ladda ner",
+            "text": "Din nya PDF med bara de sidorna är redo att laddas ner direkt. När nedladdningen är klar raderas eventuella kvarvarande filer du laddat upp från vår server."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Vanliga frågor",
+        "items": [
+          {
+            "q": "Hur extraherar jag sidor från en PDF?",
+            "a": "Ladda upp din PDF, ange sidorna att behålla (t.ex. 1, 4, 8-10), klicka på ”Extrahera sidor” och ladda ner den nya PDF:en. Hela processen tar bara några sekunder."
+          },
+          {
+            "q": "Hur anger jag sidorna?",
+            "a": "Använd sidnummer som börjar från 1, åtskilda med kommatecken. Du kan blanda enskilda sidor och intervall, till exempel: 1, 4, 8-10."
+          },
+          {
+            "q": "Är PDF-sidextraktorn gratis?",
+            "a": "Ja. PDFConvertMe är helt gratis att använda, utan registrering, utan abonnemang och utan dolda avgifter."
+          },
+          {
+            "q": "Är mina filer säkra och privata?",
+            "a": "Din fil skickas via en krypterad (SSL) anslutning och behandlas automatiskt utan att någon granskar den. Uppladdade filer raderas automatiskt från våra servrar inom några timmar."
+          },
+          {
+            "q": "Fungerar det på Windows, Mac och mobil?",
+            "a": "Ja. PDFConvertMe körs helt i din webbläsare, så det fungerar på vilket operativsystem eller enhet som helst — Windows, Mac, Linux, Android och iOS."
+          }
+        ]
+      }
+    },
+    "watermarkPdf": {
+      "slug": "watermark-pdf",
+      "title": "PDF-vattenstämpel — Gratis verktyg för PDF-vattenstämpel online",
+      "metaDescription": "Lägg till en vattenstämpel i en PDF online gratis. Stämpla text som KONFIDENTIELLT på varje sida på några sekunder – ingen installation, ingen registrering. Snabbt och säkert.",
+      "h1": "Lägg till en vattenstämpel i en PDF GRATIS",
+      "subtitle": "Stämpla på några sekunder en diagonal textvattenstämpel på varje sida i en PDF – gratis, online och säkert.",
+      "paramPlaceholder": "Vattenstämpeltext, t.ex. KONFIDENTIELLT",
+      "uploader": {
+        "dropText": "Släpp din PDF här eller klicka för att ladda upp",
+        "hint": "Maximal filstorlek: 20 MB · Din fil behandlas säkert",
+        "button": "Lägg till vattenstämpel",
+        "converting": "Lägger till vattenstämpel…",
+        "downloadReady": "Klart! Din PDF med vattenstämpel är redo.",
+        "download": "Ladda ner PDF",
+        "errorGeneric": "Något gick fel. Försök igen.",
+        "errorFileType": "Välj en PDF-fil.",
+        "errorTooLarge": "Den filen är för stor. Maxstorleken är 20 MB."
+      },
+      "howTo": {
+        "heading": "Så lägger du till en vattenstämpel i en PDF gratis",
+        "steps": [
+          {
+            "title": "Ladda upp",
+            "text": "Välj PDF-filen du vill redigera. Dra och släpp den i rutan ovan eller bläddra från din enhet."
+          },
+          {
+            "title": "Ange text",
+            "text": "Skriv den vattenstämpeltext du vill ha, till exempel ditt namn, ett datum eller KONFIDENTIELLT."
+          },
+          {
+            "title": "Ladda ner",
+            "text": "Din PDF med vattenstämpel är redo att laddas ner direkt. När nedladdningen är klar raderas eventuella kvarvarande filer du laddat upp från vår server."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Vanliga frågor",
+        "items": [
+          {
+            "q": "Hur lägger jag till en vattenstämpel i en PDF?",
+            "a": "Ladda upp din PDF, skriv vattenstämpeltexten, klicka på ”Lägg till vattenstämpel” och ladda ner den stämplade PDF:en. Hela processen tar bara några sekunder."
+          },
+          {
+            "q": "Var visas vattenstämpeln?",
+            "a": "Texten placeras diagonalt i mitten av varje sida, i ljusgrått och halvtransparent så att innehållet under förblir läsbart."
+          },
+          {
+            "q": "Är verktyget för PDF-vattenstämpel gratis?",
+            "a": "Ja. PDFConvertMe är helt gratis att använda, utan registrering, utan abonnemang och utan dolda avgifter."
+          },
+          {
+            "q": "Är mina filer säkra och privata?",
+            "a": "Din fil skickas via en krypterad (SSL) anslutning och behandlas automatiskt utan att någon granskar den. Uppladdade filer raderas automatiskt från våra servrar inom några timmar."
+          },
+          {
+            "q": "Fungerar det på Windows, Mac och mobil?",
+            "a": "Ja. PDFConvertMe körs helt i din webbläsare, så det fungerar på vilket operativsystem eller enhet som helst — Windows, Mac, Linux, Android och iOS."
+          }
+        ]
+      }
+    },
+    "addPageNumbers": {
+      "slug": "add-page-numbers",
+      "title": "Lägg till sidnummer i PDF — Gratis onlineverktyg",
+      "metaDescription": "Lägg till sidnummer i en PDF online gratis. Numrera varje sida på några sekunder – ingen installation, ingen registrering. Snabbt och säkert.",
+      "h1": "Lägg till sidnummer i en PDF GRATIS",
+      "subtitle": "Lägg på några sekunder till ett sidnummer längst ner på varje sida i en PDF – gratis, online och säkert.",
+      "uploader": {
+        "dropText": "Släpp din PDF här eller klicka för att ladda upp",
+        "hint": "Maximal filstorlek: 20 MB · Din fil behandlas säkert",
+        "button": "Lägg till sidnummer",
+        "converting": "Lägger till sidnummer…",
+        "downloadReady": "Klart! Din numrerade PDF är redo.",
+        "download": "Ladda ner PDF",
+        "errorGeneric": "Något gick fel. Försök igen.",
+        "errorFileType": "Välj en PDF-fil.",
+        "errorTooLarge": "Den filen är för stor. Maxstorleken är 20 MB."
+      },
+      "howTo": {
+        "heading": "Så lägger du till sidnummer i en PDF gratis",
+        "steps": [
+          {
+            "title": "Ladda upp",
+            "text": "Välj PDF-filen du vill redigera. Dra och släpp den i rutan ovan eller bläddra från din enhet."
+          },
+          {
+            "title": "Starta bearbetningen",
+            "text": "Vårt gratis onlineverktyg lägger till ett centrerat sidnummer längst ner på varje sida på några sekunder."
+          },
+          {
+            "title": "Ladda ner",
+            "text": "Din numrerade PDF är redo att laddas ner direkt. När nedladdningen är klar raderas eventuella kvarvarande filer du laddat upp från vår server."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Vanliga frågor",
+        "items": [
+          {
+            "q": "Hur lägger jag till sidnummer i en PDF?",
+            "a": "Ladda upp din PDF, klicka på ”Lägg till sidnummer” och ladda ner den numrerade PDF:en. Hela processen tar bara några sekunder."
+          },
+          {
+            "q": "Var placeras sidnumren?",
+            "a": "Varje sida får ett centrerat nummer längst ner, visat som sidans position av totalen (till exempel 3 / 12)."
+          },
+          {
+            "q": "Är verktyget för att numrera sidor gratis?",
             "a": "Ja. PDFConvertMe är helt gratis att använda, utan registrering, utan abonnemang och utan dolda avgifter."
           },
           {

@@ -25,7 +25,10 @@
     "deletePdfPages": "Eliminar páginas de PDF",
     "compressPdf": "Comprimir PDF",
     "rotatePdf": "Rotar PDF",
-    "flattenPdf": "Aplanar PDF"
+    "flattenPdf": "Aplanar PDF",
+    "extractPages": "Extraer páginas",
+    "watermarkPdf": "Marca de agua PDF",
+    "addPageNumbers": "Añadir números de página"
   },
   "footer": {
     "rights": "Todos los derechos reservados.",
@@ -146,6 +149,24 @@
           "name": "Aplanar PDF",
           "description": "Combina los campos de formulario con la página para que un PDF ya no se pueda editar.",
           "badge": "Nuevo"
+        },
+        {
+          "id": "extractPages",
+          "name": "Extraer páginas",
+          "description": "Conserva solo las páginas que elijas de un PDF.",
+          "badge": "New"
+        },
+        {
+          "id": "watermarkPdf",
+          "name": "Marca de agua PDF",
+          "description": "Estampa una marca de agua de texto en diagonal en todas las páginas.",
+          "badge": "New"
+        },
+        {
+          "id": "addPageNumbers",
+          "name": "Añadir números de página",
+          "description": "Numera todas las páginas en la parte inferior de tu PDF.",
+          "badge": "New"
         }
       ]
     },
@@ -1055,6 +1076,188 @@
           },
           {
             "q": "¿El aplanador de PDF es gratis?",
+            "a": "Sí. PDFConvertMe es completamente gratis, sin registro, sin suscripción y sin comisiones ocultas."
+          },
+          {
+            "q": "¿Mis archivos son seguros y privados?",
+            "a": "Tu archivo se envía a través de una conexión cifrada (SSL) y se procesa automáticamente sin que nadie lo revise. Los archivos subidos se eliminan de nuestros servidores automáticamente en unas horas."
+          },
+          {
+            "q": "¿Funciona en Windows, Mac y móviles?",
+            "a": "Sí. PDFConvertMe funciona totalmente en tu navegador, así que funciona en cualquier sistema operativo o dispositivo: Windows, Mac, Linux, Android e iOS."
+          }
+        ]
+      }
+    },
+    "extractPages": {
+      "slug": "extract-pages",
+      "title": "Extraer páginas de PDF — Extractor de páginas PDF en línea gratis",
+      "metaDescription": "Extrae páginas de un PDF en línea gratis. Conserva solo las páginas que necesitas en segundos, sin instalación ni registro. Rápido y seguro.",
+      "h1": "Extrae páginas de PDF GRATIS",
+      "subtitle": "Conserva solo las páginas que elijas de un documento PDF en segundos: gratis, en línea y seguro.",
+      "paramPlaceholder": "Páginas a conservar, p. ej. 1, 4, 8-10",
+      "uploader": {
+        "dropText": "Suelta tu PDF aquí o haz clic para subirlo",
+        "hint": "Tamaño máximo de archivo: 20 MB · Tu archivo se procesa de forma segura",
+        "button": "Extraer páginas",
+        "converting": "Extrayendo páginas…",
+        "downloadReady": "¡Listo! Tu PDF editado está listo.",
+        "download": "Descargar PDF",
+        "errorGeneric": "Algo salió mal. Inténtalo de nuevo.",
+        "errorFileType": "Elige un archivo PDF.",
+        "errorTooLarge": "Ese archivo es demasiado grande. El tamaño máximo es 20 MB."
+      },
+      "howTo": {
+        "heading": "Cómo extraer páginas de un PDF gratis",
+        "steps": [
+          {
+            "title": "Sube el archivo",
+            "text": "Selecciona el archivo PDF que quieres editar. Arrástralo al recuadro de arriba o búscalo en tu dispositivo."
+          },
+          {
+            "title": "Elige las páginas",
+            "text": "Escribe las páginas que quieres conservar: funcionan tanto páginas sueltas como rangos, por ejemplo 1, 4, 8-10."
+          },
+          {
+            "title": "Descarga",
+            "text": "Tu nuevo PDF con solo esas páginas estará listo para descargar de inmediato. Una vez completada la descarga, los archivos que hayas subido se eliminarán de nuestro servidor."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Preguntas frecuentes",
+        "items": [
+          {
+            "q": "¿Cómo extraigo páginas de un PDF?",
+            "a": "Sube tu PDF, introduce las páginas que quieres conservar (p. ej. 1, 4, 8-10), haz clic en «Extraer páginas» y descarga el nuevo PDF. Todo el proceso dura solo unos segundos."
+          },
+          {
+            "q": "¿Cómo indico las páginas?",
+            "a": "Usa números de página empezando por 1, separados por comas. Puedes combinar páginas sueltas y rangos, por ejemplo: 1, 4, 8-10."
+          },
+          {
+            "q": "¿El extractor de páginas PDF es gratis?",
+            "a": "Sí. PDFConvertMe es completamente gratis, sin registro, sin suscripción y sin comisiones ocultas."
+          },
+          {
+            "q": "¿Mis archivos son seguros y privados?",
+            "a": "Tu archivo se envía a través de una conexión cifrada (SSL) y se procesa automáticamente sin que nadie lo revise. Los archivos subidos se eliminan de nuestros servidores automáticamente en unas horas."
+          },
+          {
+            "q": "¿Funciona en Windows, Mac y móviles?",
+            "a": "Sí. PDFConvertMe funciona totalmente en tu navegador, así que funciona en cualquier sistema operativo o dispositivo: Windows, Mac, Linux, Android e iOS."
+          }
+        ]
+      }
+    },
+    "watermarkPdf": {
+      "slug": "watermark-pdf",
+      "title": "Marca de agua en PDF — Herramienta de marca de agua PDF en línea gratis",
+      "metaDescription": "Añade una marca de agua a un PDF en línea gratis. Estampa texto como CONFIDENCIAL en todas las páginas en segundos, sin instalación ni registro. Rápido y seguro.",
+      "h1": "Añade una marca de agua a un PDF GRATIS",
+      "subtitle": "Estampa una marca de agua de texto en diagonal en todas las páginas de un PDF en segundos: gratis, en línea y seguro.",
+      "paramPlaceholder": "Texto de la marca de agua, p. ej. CONFIDENCIAL",
+      "uploader": {
+        "dropText": "Suelta tu PDF aquí o haz clic para subirlo",
+        "hint": "Tamaño máximo de archivo: 20 MB · Tu archivo se procesa de forma segura",
+        "button": "Añadir marca de agua",
+        "converting": "Añadiendo marca de agua…",
+        "downloadReady": "¡Listo! Tu PDF con marca de agua está listo.",
+        "download": "Descargar PDF",
+        "errorGeneric": "Algo salió mal. Inténtalo de nuevo.",
+        "errorFileType": "Elige un archivo PDF.",
+        "errorTooLarge": "Ese archivo es demasiado grande. El tamaño máximo es 20 MB."
+      },
+      "howTo": {
+        "heading": "Cómo poner una marca de agua a un PDF gratis",
+        "steps": [
+          {
+            "title": "Sube el archivo",
+            "text": "Selecciona el archivo PDF que quieres editar. Arrástralo al recuadro de arriba o búscalo en tu dispositivo."
+          },
+          {
+            "title": "Introduce el texto",
+            "text": "Escribe el texto de la marca de agua que quieras, por ejemplo tu nombre, una fecha o CONFIDENCIAL."
+          },
+          {
+            "title": "Descarga",
+            "text": "Tu PDF con marca de agua estará listo para descargar de inmediato. Una vez completada la descarga, los archivos que hayas subido se eliminarán de nuestro servidor."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Preguntas frecuentes",
+        "items": [
+          {
+            "q": "¿Cómo añado una marca de agua a un PDF?",
+            "a": "Sube tu PDF, escribe el texto de la marca de agua, haz clic en «Añadir marca de agua» y descarga el PDF estampado. Todo el proceso dura solo unos segundos."
+          },
+          {
+            "q": "¿Dónde aparece la marca de agua?",
+            "a": "El texto se coloca en diagonal en el centro de todas las páginas, en gris claro y semitransparente para que el contenido de debajo siga siendo legible."
+          },
+          {
+            "q": "¿La herramienta de marca de agua PDF es gratis?",
+            "a": "Sí. PDFConvertMe es completamente gratis, sin registro, sin suscripción y sin comisiones ocultas."
+          },
+          {
+            "q": "¿Mis archivos son seguros y privados?",
+            "a": "Tu archivo se envía a través de una conexión cifrada (SSL) y se procesa automáticamente sin que nadie lo revise. Los archivos subidos se eliminan de nuestros servidores automáticamente en unas horas."
+          },
+          {
+            "q": "¿Funciona en Windows, Mac y móviles?",
+            "a": "Sí. PDFConvertMe funciona totalmente en tu navegador, así que funciona en cualquier sistema operativo o dispositivo: Windows, Mac, Linux, Android e iOS."
+          }
+        ]
+      }
+    },
+    "addPageNumbers": {
+      "slug": "add-page-numbers",
+      "title": "Añadir números de página a PDF — Herramienta en línea gratis",
+      "metaDescription": "Añade números de página a un PDF en línea gratis. Numera todas las páginas en segundos, sin instalación ni registro. Rápido y seguro.",
+      "h1": "Añade números de página a un PDF GRATIS",
+      "subtitle": "Añade un número de página en la parte inferior de todas las páginas de un PDF en segundos: gratis, en línea y seguro.",
+      "uploader": {
+        "dropText": "Suelta tu PDF aquí o haz clic para subirlo",
+        "hint": "Tamaño máximo de archivo: 20 MB · Tu archivo se procesa de forma segura",
+        "button": "Añadir números de página",
+        "converting": "Añadiendo números de página…",
+        "downloadReady": "¡Listo! Tu PDF numerado está listo.",
+        "download": "Descargar PDF",
+        "errorGeneric": "Algo salió mal. Inténtalo de nuevo.",
+        "errorFileType": "Elige un archivo PDF.",
+        "errorTooLarge": "Ese archivo es demasiado grande. El tamaño máximo es 20 MB."
+      },
+      "howTo": {
+        "heading": "Cómo añadir números de página a un PDF gratis",
+        "steps": [
+          {
+            "title": "Sube el archivo",
+            "text": "Selecciona el archivo PDF que quieres editar. Arrástralo al recuadro de arriba o búscalo en tu dispositivo."
+          },
+          {
+            "title": "Inicia el procesamiento",
+            "text": "Nuestra herramienta en línea gratuita añade un número de página centrado en la parte inferior de todas las páginas en segundos."
+          },
+          {
+            "title": "Descarga",
+            "text": "Tu PDF numerado estará listo para descargar de inmediato. Una vez completada la descarga, los archivos que hayas subido se eliminarán de nuestro servidor."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Preguntas frecuentes",
+        "items": [
+          {
+            "q": "¿Cómo añado números de página a un PDF?",
+            "a": "Sube tu PDF, haz clic en «Añadir números de página» y descarga el PDF numerado. Todo el proceso dura solo unos segundos."
+          },
+          {
+            "q": "¿Dónde se colocan los números de página?",
+            "a": "Cada página recibe un número centrado en la parte inferior, mostrado como la posición de la página sobre el total (por ejemplo, 3 / 12)."
+          },
+          {
+            "q": "¿La herramienta para numerar páginas es gratis?",
             "a": "Sí. PDFConvertMe es completamente gratis, sin registro, sin suscripción y sin comisiones ocultas."
           },
           {

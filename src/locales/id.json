@@ -25,7 +25,10 @@
     "deletePdfPages": "Hapus Halaman PDF",
     "compressPdf": "Kompres PDF",
     "rotatePdf": "Putar PDF",
-    "flattenPdf": "Ratakan PDF"
+    "flattenPdf": "Ratakan PDF",
+    "extractPages": "Ekstrak Halaman",
+    "watermarkPdf": "Tanda Air PDF",
+    "addPageNumbers": "Tambah Nomor Halaman"
   },
   "footer": {
     "rights": "Semua hak dilindungi.",
@@ -146,6 +149,24 @@
           "name": "Ratakan PDF",
           "description": "Gabungkan bidang formulir ke dalam halaman sehingga PDF tidak dapat diedit lagi.",
           "badge": "Baru"
+        },
+        {
+          "id": "extractPages",
+          "name": "Ekstrak Halaman",
+          "description": "Simpan hanya halaman yang Anda pilih dari PDF.",
+          "badge": "New"
+        },
+        {
+          "id": "watermarkPdf",
+          "name": "Tanda Air PDF",
+          "description": "Membubuhkan tanda air teks diagonal di setiap halaman.",
+          "badge": "New"
+        },
+        {
+          "id": "addPageNumbers",
+          "name": "Tambah Nomor Halaman",
+          "description": "Memberi nomor pada setiap halaman di bagian bawah PDF Anda.",
+          "badge": "New"
         }
       ]
     },
@@ -1055,6 +1076,188 @@
           },
           {
             "q": "Apakah perata PDF gratis?",
+            "a": "Ya. PDFConvertMe sepenuhnya gratis digunakan, tanpa pendaftaran, tanpa langganan, dan tanpa biaya tersembunyi."
+          },
+          {
+            "q": "Apakah file saya aman dan privat?",
+            "a": "File Anda dikirim melalui koneksi terenkripsi (SSL) dan diproses secara otomatis tanpa ditinjau oleh siapa pun. File yang diunggah dihapus dari server kami secara otomatis dalam beberapa jam."
+          },
+          {
+            "q": "Apakah berfungsi di Windows, Mac, dan ponsel?",
+            "a": "Ya. PDFConvertMe berjalan sepenuhnya di browser Anda, jadi berfungsi di sistem operasi atau perangkat apa pun – Windows, Mac, Linux, Android, dan iOS."
+          }
+        ]
+      }
+    },
+    "extractPages": {
+      "slug": "extract-pages",
+      "title": "Ekstrak Halaman PDF — Pengekstrak Halaman PDF Online Gratis",
+      "metaDescription": "Ekstrak halaman dari PDF online secara gratis. Simpan hanya halaman yang Anda butuhkan dalam hitungan detik – tanpa instalasi, tanpa pendaftaran. Cepat dan aman.",
+      "h1": "Ekstrak Halaman PDF GRATIS",
+      "subtitle": "Simpan hanya halaman yang Anda pilih dari dokumen PDF dalam hitungan detik – gratis, online, dan aman.",
+      "paramPlaceholder": "Halaman yang disimpan, mis. 1, 4, 8-10",
+      "uploader": {
+        "dropText": "Letakkan PDF Anda di sini atau klik untuk mengunggah",
+        "hint": "Ukuran file maksimum: 20 MB · File Anda diproses dengan aman",
+        "button": "Ekstrak Halaman",
+        "converting": "Mengekstrak halaman…",
+        "downloadReady": "Selesai! PDF yang telah diedit sudah siap.",
+        "download": "Unduh PDF",
+        "errorGeneric": "Terjadi kesalahan. Silakan coba lagi.",
+        "errorFileType": "Silakan pilih file PDF.",
+        "errorTooLarge": "File itu terlalu besar. Ukuran maksimum adalah 20 MB."
+      },
+      "howTo": {
+        "heading": "Cara Mengekstrak Halaman dari PDF secara Gratis",
+        "steps": [
+          {
+            "title": "Unggah",
+            "text": "Pilih file PDF yang ingin Anda edit. Seret dan letakkan ke dalam kotak di atas atau telusuri dari perangkat Anda."
+          },
+          {
+            "title": "Pilih halaman",
+            "text": "Ketik halaman yang ingin Anda simpan – halaman tunggal maupun rentang keduanya bisa, misalnya 1, 4, 8-10."
+          },
+          {
+            "title": "Unduh",
+            "text": "PDF baru Anda yang hanya berisi halaman tersebut akan siap diunduh segera. Setelah unduhan selesai, semua file tersisa yang Anda unggah akan dihapus dari server kami."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Pertanyaan yang Sering Diajukan",
+        "items": [
+          {
+            "q": "Bagaimana cara mengekstrak halaman dari PDF?",
+            "a": "Unggah PDF Anda, masukkan halaman yang akan disimpan (mis. 1, 4, 8-10), klik “Ekstrak Halaman”, lalu unduh PDF baru. Seluruh proses hanya memakan waktu beberapa detik."
+          },
+          {
+            "q": "Bagaimana cara menentukan halaman?",
+            "a": "Gunakan nomor halaman berbasis 1, dipisahkan dengan koma. Anda bisa menggabungkan halaman tunggal dan rentang, misalnya: 1, 4, 8-10."
+          },
+          {
+            "q": "Apakah pengekstrak halaman PDF gratis?",
+            "a": "Ya. PDFConvertMe sepenuhnya gratis digunakan, tanpa pendaftaran, tanpa langganan, dan tanpa biaya tersembunyi."
+          },
+          {
+            "q": "Apakah file saya aman dan privat?",
+            "a": "File Anda dikirim melalui koneksi terenkripsi (SSL) dan diproses secara otomatis tanpa ditinjau oleh siapa pun. File yang diunggah dihapus dari server kami secara otomatis dalam beberapa jam."
+          },
+          {
+            "q": "Apakah berfungsi di Windows, Mac, dan ponsel?",
+            "a": "Ya. PDFConvertMe berjalan sepenuhnya di browser Anda, jadi berfungsi di sistem operasi atau perangkat apa pun – Windows, Mac, Linux, Android, dan iOS."
+          }
+        ]
+      }
+    },
+    "watermarkPdf": {
+      "slug": "watermark-pdf",
+      "title": "Tanda Air PDF — Alat Tanda Air PDF Online Gratis",
+      "metaDescription": "Tambahkan tanda air ke PDF online secara gratis. Bubuhkan teks seperti RAHASIA di setiap halaman dalam hitungan detik – tanpa instalasi, tanpa pendaftaran. Cepat dan aman.",
+      "h1": "Tambah Tanda Air ke PDF GRATIS",
+      "subtitle": "Bubuhkan tanda air teks diagonal di setiap halaman PDF dalam hitungan detik – gratis, online, dan aman.",
+      "paramPlaceholder": "Teks tanda air, mis. RAHASIA",
+      "uploader": {
+        "dropText": "Letakkan PDF Anda di sini atau klik untuk mengunggah",
+        "hint": "Ukuran file maksimum: 20 MB · File Anda diproses dengan aman",
+        "button": "Tambah Tanda Air",
+        "converting": "Menambahkan tanda air…",
+        "downloadReady": "Selesai! PDF bertanda air Anda sudah siap.",
+        "download": "Unduh PDF",
+        "errorGeneric": "Terjadi kesalahan. Silakan coba lagi.",
+        "errorFileType": "Silakan pilih file PDF.",
+        "errorTooLarge": "File itu terlalu besar. Ukuran maksimum adalah 20 MB."
+      },
+      "howTo": {
+        "heading": "Cara Menambahkan Tanda Air ke PDF secara Gratis",
+        "steps": [
+          {
+            "title": "Unggah",
+            "text": "Pilih file PDF yang ingin Anda edit. Seret dan letakkan ke dalam kotak di atas atau telusuri dari perangkat Anda."
+          },
+          {
+            "title": "Masukkan teks",
+            "text": "Ketik teks tanda air yang Anda inginkan, misalnya nama Anda, tanggal, atau RAHASIA."
+          },
+          {
+            "title": "Unduh",
+            "text": "PDF bertanda air Anda akan siap diunduh segera. Setelah unduhan selesai, semua file tersisa yang Anda unggah akan dihapus dari server kami."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Pertanyaan yang Sering Diajukan",
+        "items": [
+          {
+            "q": "Bagaimana cara menambahkan tanda air ke PDF?",
+            "a": "Unggah PDF Anda, ketik teks tanda air, klik “Tambah Tanda Air”, lalu unduh PDF bertanda air. Seluruh proses hanya memakan waktu beberapa detik."
+          },
+          {
+            "q": "Di mana tanda air muncul?",
+            "a": "Teks ditempatkan secara diagonal di tengah setiap halaman, dengan warna abu-abu muda dan semitransparan agar konten di bawahnya tetap terbaca."
+          },
+          {
+            "q": "Apakah alat tanda air PDF gratis?",
+            "a": "Ya. PDFConvertMe sepenuhnya gratis digunakan, tanpa pendaftaran, tanpa langganan, dan tanpa biaya tersembunyi."
+          },
+          {
+            "q": "Apakah file saya aman dan privat?",
+            "a": "File Anda dikirim melalui koneksi terenkripsi (SSL) dan diproses secara otomatis tanpa ditinjau oleh siapa pun. File yang diunggah dihapus dari server kami secara otomatis dalam beberapa jam."
+          },
+          {
+            "q": "Apakah berfungsi di Windows, Mac, dan ponsel?",
+            "a": "Ya. PDFConvertMe berjalan sepenuhnya di browser Anda, jadi berfungsi di sistem operasi atau perangkat apa pun – Windows, Mac, Linux, Android, dan iOS."
+          }
+        ]
+      }
+    },
+    "addPageNumbers": {
+      "slug": "add-page-numbers",
+      "title": "Tambah Nomor Halaman ke PDF — Alat Online Gratis",
+      "metaDescription": "Tambahkan nomor halaman ke PDF online secara gratis. Beri nomor setiap halaman dalam hitungan detik – tanpa instalasi, tanpa pendaftaran. Cepat dan aman.",
+      "h1": "Tambah Nomor Halaman ke PDF GRATIS",
+      "subtitle": "Tambahkan nomor halaman di bagian bawah setiap halaman PDF dalam hitungan detik – gratis, online, dan aman.",
+      "uploader": {
+        "dropText": "Letakkan PDF Anda di sini atau klik untuk mengunggah",
+        "hint": "Ukuran file maksimum: 20 MB · File Anda diproses dengan aman",
+        "button": "Tambah Nomor Halaman",
+        "converting": "Menambahkan nomor halaman…",
+        "downloadReady": "Selesai! PDF bernomor Anda sudah siap.",
+        "download": "Unduh PDF",
+        "errorGeneric": "Terjadi kesalahan. Silakan coba lagi.",
+        "errorFileType": "Silakan pilih file PDF.",
+        "errorTooLarge": "File itu terlalu besar. Ukuran maksimum adalah 20 MB."
+      },
+      "howTo": {
+        "heading": "Cara Menambahkan Nomor Halaman ke PDF secara Gratis",
+        "steps": [
+          {
+            "title": "Unggah",
+            "text": "Pilih file PDF yang ingin Anda edit. Seret dan letakkan ke dalam kotak di atas atau telusuri dari perangkat Anda."
+          },
+          {
+            "title": "Mulai proses",
+            "text": "Alat online gratis kami menambahkan nomor halaman di tengah bagian bawah setiap halaman dalam hitungan detik."
+          },
+          {
+            "title": "Unduh",
+            "text": "PDF bernomor Anda akan siap diunduh segera. Setelah unduhan selesai, semua file tersisa yang Anda unggah akan dihapus dari server kami."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Pertanyaan yang Sering Diajukan",
+        "items": [
+          {
+            "q": "Bagaimana cara menambahkan nomor halaman ke PDF?",
+            "a": "Unggah PDF Anda, klik “Tambah Nomor Halaman”, lalu unduh PDF bernomor. Seluruh proses hanya memakan waktu beberapa detik."
+          },
+          {
+            "q": "Di mana nomor halaman ditempatkan?",
+            "a": "Setiap halaman mendapat nomor di tengah bagian bawah, ditampilkan sebagai posisi halaman dari total (misalnya 3 / 12)."
+          },
+          {
+            "q": "Apakah alat penomoran halaman gratis?",
             "a": "Ya. PDFConvertMe sepenuhnya gratis digunakan, tanpa pendaftaran, tanpa langganan, dan tanpa biaya tersembunyi."
           },
           {

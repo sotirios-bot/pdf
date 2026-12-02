@@ -25,7 +25,10 @@
     "deletePdfPages": "Delete PDF Pages",
     "compressPdf": "Compress PDF",
     "rotatePdf": "Rotate PDF",
-    "flattenPdf": "Flatten PDF"
+    "flattenPdf": "Flatten PDF",
+    "extractPages": "Extract Pages",
+    "watermarkPdf": "Watermark PDF",
+    "addPageNumbers": "Add Page Numbers"
   },
   "footer": {
     "rights": "All rights reserved.",
@@ -57,21 +60,114 @@
       "subtitle": "Convert your PDFs in seconds — free, online, and secure. Choose a tool to get started.",
       "toolsHeading": "Choose a tool",
       "tools": [
-        { "id": "pdfToExcel", "name": "PDF to Excel", "description": "Convert PDF tables into fully editable XLSX spreadsheets.", "badge": "" },
-        { "id": "pdfToWord", "name": "PDF to Word", "description": "Turn PDF documents into editable Word (DOCX) files.", "badge": "" },
-        { "id": "pdfToPpt", "name": "PDF to PowerPoint", "description": "Convert PDF pages into editable PowerPoint (PPTX) slides.", "badge": "" },
-        { "id": "jpgToPdf", "name": "JPG to PDF", "description": "Turn a JPG image into a PDF document.", "badge": "" },
-        { "id": "pngToPdf", "name": "PNG to PDF", "description": "Turn a PNG image into a PDF document.", "badge": "" },
-        { "id": "mdToPdf", "name": "Markdown to PDF", "description": "Convert a Markdown (.md) file into a formatted PDF.", "badge": "New" },
-        { "id": "textToPdf", "name": "TXT to PDF", "description": "Turn a plain text (.txt) file into a PDF document.", "badge": "New" },
-        { "id": "pdfToText", "name": "PDF to TXT", "description": "Extract the text from a PDF into a plain .txt file.", "badge": "New" },
-        { "id": "pdfToAutocad", "name": "PDF to AutoCAD", "description": "Convert a vector PDF into an editable AutoCAD DXF drawing.", "badge": "New" },
-        { "id": "mergePdf", "name": "Merge PDF", "description": "Combine several PDF files into one document.", "badge": "New" },
-        { "id": "splitPdf", "name": "Split PDF", "description": "Split a PDF into separate one-page files (ZIP).", "badge": "New" },
-        { "id": "deletePdfPages", "name": "Delete PDF Pages", "description": "Remove specific pages from a PDF document.", "badge": "New" },
-        { "id": "compressPdf", "name": "Compress PDF", "description": "Reduce the file size of a PDF document.", "badge": "New" },
-        { "id": "rotatePdf", "name": "Rotate PDF", "description": "Rotate all pages of a PDF by 90, 180, or 270 degrees.", "badge": "New" },
-        { "id": "flattenPdf", "name": "Flatten PDF", "description": "Merge form fields into the page so a PDF can no longer be edited.", "badge": "New" }
+        {
+          "id": "pdfToExcel",
+          "name": "PDF to Excel",
+          "description": "Convert PDF tables into fully editable XLSX spreadsheets.",
+          "badge": ""
+        },
+        {
+          "id": "pdfToWord",
+          "name": "PDF to Word",
+          "description": "Turn PDF documents into editable Word (DOCX) files.",
+          "badge": ""
+        },
+        {
+          "id": "pdfToPpt",
+          "name": "PDF to PowerPoint",
+          "description": "Convert PDF pages into editable PowerPoint (PPTX) slides.",
+          "badge": ""
+        },
+        {
+          "id": "jpgToPdf",
+          "name": "JPG to PDF",
+          "description": "Turn a JPG image into a PDF document.",
+          "badge": ""
+        },
+        {
+          "id": "pngToPdf",
+          "name": "PNG to PDF",
+          "description": "Turn a PNG image into a PDF document.",
+          "badge": ""
+        },
+        {
+          "id": "mdToPdf",
+          "name": "Markdown to PDF",
+          "description": "Convert a Markdown (.md) file into a formatted PDF.",
+          "badge": "New"
+        },
+        {
+          "id": "textToPdf",
+          "name": "TXT to PDF",
+          "description": "Turn a plain text (.txt) file into a PDF document.",
+          "badge": "New"
+        },
+        {
+          "id": "pdfToText",
+          "name": "PDF to TXT",
+          "description": "Extract the text from a PDF into a plain .txt file.",
+          "badge": "New"
+        },
+        {
+          "id": "pdfToAutocad",
+          "name": "PDF to AutoCAD",
+          "description": "Convert a vector PDF into an editable AutoCAD DXF drawing.",
+          "badge": "New"
+        },
+        {
+          "id": "mergePdf",
+          "name": "Merge PDF",
+          "description": "Combine several PDF files into one document.",
+          "badge": "New"
+        },
+        {
+          "id": "splitPdf",
+          "name": "Split PDF",
+          "description": "Split a PDF into separate one-page files (ZIP).",
+          "badge": "New"
+        },
+        {
+          "id": "deletePdfPages",
+          "name": "Delete PDF Pages",
+          "description": "Remove specific pages from a PDF document.",
+          "badge": "New"
+        },
+        {
+          "id": "compressPdf",
+          "name": "Compress PDF",
+          "description": "Reduce the file size of a PDF document.",
+          "badge": "New"
+        },
+        {
+          "id": "rotatePdf",
+          "name": "Rotate PDF",
+          "description": "Rotate all pages of a PDF by 90, 180, or 270 degrees.",
+          "badge": "New"
+        },
+        {
+          "id": "flattenPdf",
+          "name": "Flatten PDF",
+          "description": "Merge form fields into the page so a PDF can no longer be edited.",
+          "badge": "New"
+        },
+        {
+          "id": "extractPages",
+          "name": "Extract Pages",
+          "description": "Keep only the pages you choose from a PDF.",
+          "badge": "New"
+        },
+        {
+          "id": "watermarkPdf",
+          "name": "Watermark PDF",
+          "description": "Stamp a diagonal text watermark across every page.",
+          "badge": "New"
+        },
+        {
+          "id": "addPageNumbers",
+          "name": "Add Page Numbers",
+          "description": "Number every page at the bottom of your PDF.",
+          "badge": "New"
+        }
       ]
     },
     "pdfToExcel": {
@@ -111,12 +207,30 @@
       "faq": {
         "heading": "Frequently Asked Questions",
         "items": [
-          { "q": "How do I convert a PDF to Excel?", "a": "Upload your PDF in the box above, click \"Convert to Excel\", and download the resulting XLSX spreadsheet. The whole process takes just a few seconds." },
-          { "q": "Is the PDF to Excel converter free?", "a": "Yes. PDFConvertMe is completely free to use, with no sign-up, no subscription, and no hidden fees." },
-          { "q": "Will my tables, rows, and columns be preserved?", "a": "Yes. We detect the position of every piece of text and rebuild the rows and columns into a proper spreadsheet, and numbers are kept as numbers so you can calculate with them right away." },
-          { "q": "Are my files secure and private?", "a": "Your file is sent over an encrypted (SSL) connection and processed automatically without anyone reviewing it. Uploaded files are deleted from our servers automatically within a few hours." },
-          { "q": "Can I convert a scanned PDF?", "a": "The converter works best with digital, text-based PDFs. Scanned or image-only PDFs have no text layer, so they may not convert yet — OCR support is planned." },
-          { "q": "Does it work on Windows, Mac, and mobile?", "a": "Yes. PDFConvertMe runs entirely in your browser, so it works on any operating system or device — Windows, Mac, Linux, Android, and iOS." }
+          {
+            "q": "How do I convert a PDF to Excel?",
+            "a": "Upload your PDF in the box above, click \"Convert to Excel\", and download the resulting XLSX spreadsheet. The whole process takes just a few seconds."
+          },
+          {
+            "q": "Is the PDF to Excel converter free?",
+            "a": "Yes. PDFConvertMe is completely free to use, with no sign-up, no subscription, and no hidden fees."
+          },
+          {
+            "q": "Will my tables, rows, and columns be preserved?",
+            "a": "Yes. We detect the position of every piece of text and rebuild the rows and columns into a proper spreadsheet, and numbers are kept as numbers so you can calculate with them right away."
+          },
+          {
+            "q": "Are my files secure and private?",
+            "a": "Your file is sent over an encrypted (SSL) connection and processed automatically without anyone reviewing it. Uploaded files are deleted from our servers automatically within a few hours."
+          },
+          {
+            "q": "Can I convert a scanned PDF?",
+            "a": "The converter works best with digital, text-based PDFs. Scanned or image-only PDFs have no text layer, so they may not convert yet — OCR support is planned."
+          },
+          {
+            "q": "Does it work on Windows, Mac, and mobile?",
+            "a": "Yes. PDFConvertMe runs entirely in your browser, so it works on any operating system or device — Windows, Mac, Linux, Android, and iOS."
+          }
         ]
       }
     },
@@ -140,20 +254,47 @@
       "howTo": {
         "heading": "How to Convert PDF to Word Free",
         "steps": [
-          { "title": "Upload", "text": "Select the PDF file you wish to convert. Drag and drop it into the box above or browse from your device." },
-          { "title": "Start processing", "text": "Our free online converter extracts the text from your PDF and rebuilds it into an editable Word document in seconds." },
-          { "title": "Download", "text": "Your new Word document will be ready to download immediately. After the download is complete, any remaining files you uploaded will be purged from our server." }
+          {
+            "title": "Upload",
+            "text": "Select the PDF file you wish to convert. Drag and drop it into the box above or browse from your device."
+          },
+          {
+            "title": "Start processing",
+            "text": "Our free online converter extracts the text from your PDF and rebuilds it into an editable Word document in seconds."
+          },
+          {
+            "title": "Download",
+            "text": "Your new Word document will be ready to download immediately. After the download is complete, any remaining files you uploaded will be purged from our server."
+          }
         ]
       },
       "faq": {
         "heading": "Frequently Asked Questions",
         "items": [
-          { "q": "How do I convert a PDF to Word?", "a": "Upload your PDF in the box above, click \"Convert to Word\", and download the resulting DOCX document. The whole process takes just a few seconds." },
-          { "q": "Is the PDF to Word converter free?", "a": "Yes. PDFConvertMe is completely free to use, with no sign-up, no subscription, and no hidden fees." },
-          { "q": "Will my text be editable in Word?", "a": "Yes. We extract the text from your PDF and place it into an editable Word document so you can change, copy, and reformat it freely." },
-          { "q": "Are my files secure and private?", "a": "Your file is sent over an encrypted (SSL) connection and processed automatically without anyone reviewing it. Uploaded files are deleted from our servers automatically within a few hours." },
-          { "q": "Can I convert a scanned PDF?", "a": "The converter works best with digital, text-based PDFs. Scanned or image-only PDFs have no text layer, so they may not convert yet — OCR support is planned." },
-          { "q": "Does it work on Windows, Mac, and mobile?", "a": "Yes. PDFConvertMe runs entirely in your browser, so it works on any operating system or device — Windows, Mac, Linux, Android, and iOS." }
+          {
+            "q": "How do I convert a PDF to Word?",
+            "a": "Upload your PDF in the box above, click \"Convert to Word\", and download the resulting DOCX document. The whole process takes just a few seconds."
+          },
+          {
+            "q": "Is the PDF to Word converter free?",
+            "a": "Yes. PDFConvertMe is completely free to use, with no sign-up, no subscription, and no hidden fees."
+          },
+          {
+            "q": "Will my text be editable in Word?",
+            "a": "Yes. We extract the text from your PDF and place it into an editable Word document so you can change, copy, and reformat it freely."
+          },
+          {
+            "q": "Are my files secure and private?",
+            "a": "Your file is sent over an encrypted (SSL) connection and processed automatically without anyone reviewing it. Uploaded files are deleted from our servers automatically within a few hours."
+          },
+          {
+            "q": "Can I convert a scanned PDF?",
+            "a": "The converter works best with digital, text-based PDFs. Scanned or image-only PDFs have no text layer, so they may not convert yet — OCR support is planned."
+          },
+          {
+            "q": "Does it work on Windows, Mac, and mobile?",
+            "a": "Yes. PDFConvertMe runs entirely in your browser, so it works on any operating system or device — Windows, Mac, Linux, Android, and iOS."
+          }
         ]
       }
     },
@@ -177,20 +318,47 @@
       "howTo": {
         "heading": "How to Convert PDF to PowerPoint Free",
         "steps": [
-          { "title": "Upload", "text": "Select the PDF file you wish to convert. Drag and drop it into the box above or browse from your device." },
-          { "title": "Start processing", "text": "Our free online converter extracts the content from your PDF and turns each page into an editable PowerPoint slide in seconds." },
-          { "title": "Download", "text": "Your new PowerPoint presentation will be ready to download immediately. After the download is complete, any remaining files you uploaded will be purged from our server." }
+          {
+            "title": "Upload",
+            "text": "Select the PDF file you wish to convert. Drag and drop it into the box above or browse from your device."
+          },
+          {
+            "title": "Start processing",
+            "text": "Our free online converter extracts the content from your PDF and turns each page into an editable PowerPoint slide in seconds."
+          },
+          {
+            "title": "Download",
+            "text": "Your new PowerPoint presentation will be ready to download immediately. After the download is complete, any remaining files you uploaded will be purged from our server."
+          }
         ]
       },
       "faq": {
         "heading": "Frequently Asked Questions",
         "items": [
-          { "q": "How do I convert a PDF to PowerPoint?", "a": "Upload your PDF in the box above, click \"Convert to PowerPoint\", and download the resulting PPTX presentation. The whole process takes just a few seconds." },
-          { "q": "Is the PDF to PowerPoint converter free?", "a": "Yes. PDFConvertMe is completely free to use, with no sign-up, no subscription, and no hidden fees." },
-          { "q": "Will the slides be editable?", "a": "Yes. We place the text from each PDF page onto its own editable PowerPoint slide so you can rework it freely." },
-          { "q": "Are my files secure and private?", "a": "Your file is sent over an encrypted (SSL) connection and processed automatically without anyone reviewing it. Uploaded files are deleted from our servers automatically within a few hours." },
-          { "q": "Can I convert a scanned PDF?", "a": "The converter works best with digital, text-based PDFs. Scanned or image-only PDFs have no text layer, so they may not convert yet — OCR support is planned." },
-          { "q": "Does it work on Windows, Mac, and mobile?", "a": "Yes. PDFConvertMe runs entirely in your browser, so it works on any operating system or device — Windows, Mac, Linux, Android, and iOS." }
+          {
+            "q": "How do I convert a PDF to PowerPoint?",
+            "a": "Upload your PDF in the box above, click \"Convert to PowerPoint\", and download the resulting PPTX presentation. The whole process takes just a few seconds."
+          },
+          {
+            "q": "Is the PDF to PowerPoint converter free?",
+            "a": "Yes. PDFConvertMe is completely free to use, with no sign-up, no subscription, and no hidden fees."
+          },
+          {
+            "q": "Will the slides be editable?",
+            "a": "Yes. We place the text from each PDF page onto its own editable PowerPoint slide so you can rework it freely."
+          },
+          {
+            "q": "Are my files secure and private?",
+            "a": "Your file is sent over an encrypted (SSL) connection and processed automatically without anyone reviewing it. Uploaded files are deleted from our servers automatically within a few hours."
+          },
+          {
+            "q": "Can I convert a scanned PDF?",
+            "a": "The converter works best with digital, text-based PDFs. Scanned or image-only PDFs have no text layer, so they may not convert yet — OCR support is planned."
+          },
+          {
+            "q": "Does it work on Windows, Mac, and mobile?",
+            "a": "Yes. PDFConvertMe runs entirely in your browser, so it works on any operating system or device — Windows, Mac, Linux, Android, and iOS."
+          }
         ]
       }
     },
@@ -214,19 +382,43 @@
       "howTo": {
         "heading": "How to Convert JPG to PDF Free",
         "steps": [
-          { "title": "Upload", "text": "Select the JPG image you wish to convert. Drag and drop it into the box above or browse from your device." },
-          { "title": "Start processing", "text": "Our free online converter places your image onto a clean, correctly sized PDF page in seconds." },
-          { "title": "Download", "text": "Your new PDF will be ready to download immediately. After the download is complete, any remaining files you uploaded will be purged from our server." }
+          {
+            "title": "Upload",
+            "text": "Select the JPG image you wish to convert. Drag and drop it into the box above or browse from your device."
+          },
+          {
+            "title": "Start processing",
+            "text": "Our free online converter places your image onto a clean, correctly sized PDF page in seconds."
+          },
+          {
+            "title": "Download",
+            "text": "Your new PDF will be ready to download immediately. After the download is complete, any remaining files you uploaded will be purged from our server."
+          }
         ]
       },
       "faq": {
         "heading": "Frequently Asked Questions",
         "items": [
-          { "q": "How do I convert a JPG to PDF?", "a": "Upload your JPG in the box above, click \"Convert to PDF\", and download the resulting PDF. The whole process takes just a few seconds." },
-          { "q": "Is the JPG to PDF converter free?", "a": "Yes. PDFConvertMe is completely free to use, with no sign-up, no subscription, and no hidden fees." },
-          { "q": "Will my image quality be kept?", "a": "Yes. Your image is embedded into the PDF at full quality and scaled to fit the page without distortion." },
-          { "q": "Are my files secure and private?", "a": "Your file is sent over an encrypted (SSL) connection and processed automatically without anyone reviewing it. Uploaded files are deleted from our servers automatically within a few hours." },
-          { "q": "Does it work on Windows, Mac, and mobile?", "a": "Yes. PDFConvertMe runs entirely in your browser, so it works on any operating system or device — Windows, Mac, Linux, Android, and iOS." }
+          {
+            "q": "How do I convert a JPG to PDF?",
+            "a": "Upload your JPG in the box above, click \"Convert to PDF\", and download the resulting PDF. The whole process takes just a few seconds."
+          },
+          {
+            "q": "Is the JPG to PDF converter free?",
+            "a": "Yes. PDFConvertMe is completely free to use, with no sign-up, no subscription, and no hidden fees."
+          },
+          {
+            "q": "Will my image quality be kept?",
+            "a": "Yes. Your image is embedded into the PDF at full quality and scaled to fit the page without distortion."
+          },
+          {
+            "q": "Are my files secure and private?",
+            "a": "Your file is sent over an encrypted (SSL) connection and processed automatically without anyone reviewing it. Uploaded files are deleted from our servers automatically within a few hours."
+          },
+          {
+            "q": "Does it work on Windows, Mac, and mobile?",
+            "a": "Yes. PDFConvertMe runs entirely in your browser, so it works on any operating system or device — Windows, Mac, Linux, Android, and iOS."
+          }
         ]
       }
     },
@@ -250,19 +442,43 @@
       "howTo": {
         "heading": "How to Convert PNG to PDF Free",
         "steps": [
-          { "title": "Upload", "text": "Select the PNG image you wish to convert. Drag and drop it into the box above or browse from your device." },
-          { "title": "Start processing", "text": "Our free online converter places your image onto a clean, correctly sized PDF page in seconds." },
-          { "title": "Download", "text": "Your new PDF will be ready to download immediately. After the download is complete, any remaining files you uploaded will be purged from our server." }
+          {
+            "title": "Upload",
+            "text": "Select the PNG image you wish to convert. Drag and drop it into the box above or browse from your device."
+          },
+          {
+            "title": "Start processing",
+            "text": "Our free online converter places your image onto a clean, correctly sized PDF page in seconds."
+          },
+          {
+            "title": "Download",
+            "text": "Your new PDF will be ready to download immediately. After the download is complete, any remaining files you uploaded will be purged from our server."
+          }
         ]
       },
       "faq": {
         "heading": "Frequently Asked Questions",
         "items": [
-          { "q": "How do I convert a PNG to PDF?", "a": "Upload your PNG in the box above, click \"Convert to PDF\", and download the resulting PDF. The whole process takes just a few seconds." },
-          { "q": "Is the PNG to PDF converter free?", "a": "Yes. PDFConvertMe is completely free to use, with no sign-up, no subscription, and no hidden fees." },
-          { "q": "Will transparency be handled?", "a": "Your PNG is embedded into the PDF and scaled to fit the page; transparent areas appear on a white page background." },
-          { "q": "Are my files secure and private?", "a": "Your file is sent over an encrypted (SSL) connection and processed automatically without anyone reviewing it. Uploaded files are deleted from our servers automatically within a few hours." },
-          { "q": "Does it work on Windows, Mac, and mobile?", "a": "Yes. PDFConvertMe runs entirely in your browser, so it works on any operating system or device — Windows, Mac, Linux, Android, and iOS." }
+          {
+            "q": "How do I convert a PNG to PDF?",
+            "a": "Upload your PNG in the box above, click \"Convert to PDF\", and download the resulting PDF. The whole process takes just a few seconds."
+          },
+          {
+            "q": "Is the PNG to PDF converter free?",
+            "a": "Yes. PDFConvertMe is completely free to use, with no sign-up, no subscription, and no hidden fees."
+          },
+          {
+            "q": "Will transparency be handled?",
+            "a": "Your PNG is embedded into the PDF and scaled to fit the page; transparent areas appear on a white page background."
+          },
+          {
+            "q": "Are my files secure and private?",
+            "a": "Your file is sent over an encrypted (SSL) connection and processed automatically without anyone reviewing it. Uploaded files are deleted from our servers automatically within a few hours."
+          },
+          {
+            "q": "Does it work on Windows, Mac, and mobile?",
+            "a": "Yes. PDFConvertMe runs entirely in your browser, so it works on any operating system or device — Windows, Mac, Linux, Android, and iOS."
+          }
         ]
       }
     },
@@ -287,19 +503,43 @@
       "howTo": {
         "heading": "How to Merge PDF Files Free",
         "steps": [
-          { "title": "Upload", "text": "Select two or more PDF files you want to combine. Drag and drop them into the box above or browse from your device." },
-          { "title": "Start processing", "text": "Our free online tool joins your PDFs, in the order you selected, into a single document in seconds." },
-          { "title": "Download", "text": "Your merged PDF will be ready to download immediately. After the download is complete, any remaining files you uploaded will be purged from our server." }
+          {
+            "title": "Upload",
+            "text": "Select two or more PDF files you want to combine. Drag and drop them into the box above or browse from your device."
+          },
+          {
+            "title": "Start processing",
+            "text": "Our free online tool joins your PDFs, in the order you selected, into a single document in seconds."
+          },
+          {
+            "title": "Download",
+            "text": "Your merged PDF will be ready to download immediately. After the download is complete, any remaining files you uploaded will be purged from our server."
+          }
         ]
       },
       "faq": {
         "heading": "Frequently Asked Questions",
         "items": [
-          { "q": "How do I merge PDF files?", "a": "Upload two or more PDFs in the box above, click \"Merge PDFs\", and download the combined document. The whole process takes just a few seconds." },
-          { "q": "Is the PDF merger free?", "a": "Yes. PDFConvertMe is completely free to use, with no sign-up, no subscription, and no hidden fees." },
-          { "q": "In what order are the PDFs combined?", "a": "They are merged in the order you select them, so choose your files in the sequence you want them to appear." },
-          { "q": "Are my files secure and private?", "a": "Your files are sent over an encrypted (SSL) connection and processed automatically without anyone reviewing them. Uploaded files are deleted from our servers automatically within a few hours." },
-          { "q": "Does it work on Windows, Mac, and mobile?", "a": "Yes. PDFConvertMe runs entirely in your browser, so it works on any operating system or device — Windows, Mac, Linux, Android, and iOS." }
+          {
+            "q": "How do I merge PDF files?",
+            "a": "Upload two or more PDFs in the box above, click \"Merge PDFs\", and download the combined document. The whole process takes just a few seconds."
+          },
+          {
+            "q": "Is the PDF merger free?",
+            "a": "Yes. PDFConvertMe is completely free to use, with no sign-up, no subscription, and no hidden fees."
+          },
+          {
+            "q": "In what order are the PDFs combined?",
+            "a": "They are merged in the order you select them, so choose your files in the sequence you want them to appear."
+          },
+          {
+            "q": "Are my files secure and private?",
+            "a": "Your files are sent over an encrypted (SSL) connection and processed automatically without anyone reviewing them. Uploaded files are deleted from our servers automatically within a few hours."
+          },
+          {
+            "q": "Does it work on Windows, Mac, and mobile?",
+            "a": "Yes. PDFConvertMe runs entirely in your browser, so it works on any operating system or device — Windows, Mac, Linux, Android, and iOS."
+          }
         ]
       }
     },
@@ -323,19 +563,43 @@
       "howTo": {
         "heading": "How to Split a PDF Free",
         "steps": [
-          { "title": "Upload", "text": "Select the PDF file you wish to split. Drag and drop it into the box above or browse from your device." },
-          { "title": "Start processing", "text": "Our free online tool separates every page of your PDF into its own file and bundles them into a ZIP in seconds." },
-          { "title": "Download", "text": "Your ZIP of single-page PDFs will be ready to download immediately. After the download is complete, any remaining files you uploaded will be purged from our server." }
+          {
+            "title": "Upload",
+            "text": "Select the PDF file you wish to split. Drag and drop it into the box above or browse from your device."
+          },
+          {
+            "title": "Start processing",
+            "text": "Our free online tool separates every page of your PDF into its own file and bundles them into a ZIP in seconds."
+          },
+          {
+            "title": "Download",
+            "text": "Your ZIP of single-page PDFs will be ready to download immediately. After the download is complete, any remaining files you uploaded will be purged from our server."
+          }
         ]
       },
       "faq": {
         "heading": "Frequently Asked Questions",
         "items": [
-          { "q": "How do I split a PDF?", "a": "Upload your PDF in the box above, click \"Split PDF\", and download the resulting ZIP — it contains one PDF per page. The whole process takes just a few seconds." },
-          { "q": "Is the PDF splitter free?", "a": "Yes. PDFConvertMe is completely free to use, with no sign-up, no subscription, and no hidden fees." },
-          { "q": "What do I get back?", "a": "A ZIP file containing each page of your PDF as a separate, single-page PDF (page-1.pdf, page-2.pdf, and so on)." },
-          { "q": "Are my files secure and private?", "a": "Your file is sent over an encrypted (SSL) connection and processed automatically without anyone reviewing it. Uploaded files are deleted from our servers automatically within a few hours." },
-          { "q": "Does it work on Windows, Mac, and mobile?", "a": "Yes. PDFConvertMe runs entirely in your browser, so it works on any operating system or device — Windows, Mac, Linux, Android, and iOS." }
+          {
+            "q": "How do I split a PDF?",
+            "a": "Upload your PDF in the box above, click \"Split PDF\", and download the resulting ZIP — it contains one PDF per page. The whole process takes just a few seconds."
+          },
+          {
+            "q": "Is the PDF splitter free?",
+            "a": "Yes. PDFConvertMe is completely free to use, with no sign-up, no subscription, and no hidden fees."
+          },
+          {
+            "q": "What do I get back?",
+            "a": "A ZIP file containing each page of your PDF as a separate, single-page PDF (page-1.pdf, page-2.pdf, and so on)."
+          },
+          {
+            "q": "Are my files secure and private?",
+            "a": "Your file is sent over an encrypted (SSL) connection and processed automatically without anyone reviewing it. Uploaded files are deleted from our servers automatically within a few hours."
+          },
+          {
+            "q": "Does it work on Windows, Mac, and mobile?",
+            "a": "Yes. PDFConvertMe runs entirely in your browser, so it works on any operating system or device — Windows, Mac, Linux, Android, and iOS."
+          }
         ]
       }
     },
@@ -360,19 +624,43 @@
       "howTo": {
         "heading": "How to Delete Pages from a PDF Free",
         "steps": [
-          { "title": "Upload", "text": "Select the PDF file you wish to edit. Drag and drop it into the box above or browse from your device." },
-          { "title": "Choose pages", "text": "Type the pages you want to remove — single pages and ranges both work, for example 2, 5-7." },
-          { "title": "Download", "text": "Your new PDF without those pages will be ready to download immediately. After the download is complete, any remaining files you uploaded will be purged from our server." }
+          {
+            "title": "Upload",
+            "text": "Select the PDF file you wish to edit. Drag and drop it into the box above or browse from your device."
+          },
+          {
+            "title": "Choose pages",
+            "text": "Type the pages you want to remove — single pages and ranges both work, for example 2, 5-7."
+          },
+          {
+            "title": "Download",
+            "text": "Your new PDF without those pages will be ready to download immediately. After the download is complete, any remaining files you uploaded will be purged from our server."
+          }
         ]
       },
       "faq": {
         "heading": "Frequently Asked Questions",
         "items": [
-          { "q": "How do I delete pages from a PDF?", "a": "Upload your PDF, enter the pages to remove (e.g. 2, 5-7), click \"Delete Pages\", and download the edited PDF. The whole process takes just a few seconds." },
-          { "q": "How do I specify the pages?", "a": "Use 1-based page numbers separated by commas. You can mix single pages and ranges, for example: 1, 4, 8-10." },
-          { "q": "Is the PDF page remover free?", "a": "Yes. PDFConvertMe is completely free to use, with no sign-up, no subscription, and no hidden fees." },
-          { "q": "Are my files secure and private?", "a": "Your file is sent over an encrypted (SSL) connection and processed automatically without anyone reviewing it. Uploaded files are deleted from our servers automatically within a few hours." },
-          { "q": "Does it work on Windows, Mac, and mobile?", "a": "Yes. PDFConvertMe runs entirely in your browser, so it works on any operating system or device — Windows, Mac, Linux, Android, and iOS." }
+          {
+            "q": "How do I delete pages from a PDF?",
+            "a": "Upload your PDF, enter the pages to remove (e.g. 2, 5-7), click \"Delete Pages\", and download the edited PDF. The whole process takes just a few seconds."
+          },
+          {
+            "q": "How do I specify the pages?",
+            "a": "Use 1-based page numbers separated by commas. You can mix single pages and ranges, for example: 1, 4, 8-10."
+          },
+          {
+            "q": "Is the PDF page remover free?",
+            "a": "Yes. PDFConvertMe is completely free to use, with no sign-up, no subscription, and no hidden fees."
+          },
+          {
+            "q": "Are my files secure and private?",
+            "a": "Your file is sent over an encrypted (SSL) connection and processed automatically without anyone reviewing it. Uploaded files are deleted from our servers automatically within a few hours."
+          },
+          {
+            "q": "Does it work on Windows, Mac, and mobile?",
+            "a": "Yes. PDFConvertMe runs entirely in your browser, so it works on any operating system or device — Windows, Mac, Linux, Android, and iOS."
+          }
         ]
       }
     },
@@ -396,19 +684,43 @@
       "howTo": {
         "heading": "How to Compress a PDF Free",
         "steps": [
-          { "title": "Upload", "text": "Select the PDF file you wish to compress. Drag and drop it into the box above or browse from your device." },
-          { "title": "Start processing", "text": "Our free online tool optimizes the internal structure of your PDF to reduce its file size in seconds." },
-          { "title": "Download", "text": "Your smaller PDF will be ready to download immediately. After the download is complete, any remaining files you uploaded will be purged from our server." }
+          {
+            "title": "Upload",
+            "text": "Select the PDF file you wish to compress. Drag and drop it into the box above or browse from your device."
+          },
+          {
+            "title": "Start processing",
+            "text": "Our free online tool optimizes the internal structure of your PDF to reduce its file size in seconds."
+          },
+          {
+            "title": "Download",
+            "text": "Your smaller PDF will be ready to download immediately. After the download is complete, any remaining files you uploaded will be purged from our server."
+          }
         ]
       },
       "faq": {
         "heading": "Frequently Asked Questions",
         "items": [
-          { "q": "How do I compress a PDF?", "a": "Upload your PDF in the box above, click \"Compress PDF\", and download the smaller file. The whole process takes just a few seconds." },
-          { "q": "How much smaller will my PDF get?", "a": "It depends on the file. We optimize the PDF's internal structure to reduce its size, so PDFs that aren't already optimized can shrink noticeably, while highly optimized or image-heavy PDFs may shrink less. We never return a file larger than the original." },
-          { "q": "Is the PDF compressor free?", "a": "Yes. PDFConvertMe is completely free to use, with no sign-up, no subscription, and no hidden fees." },
-          { "q": "Are my files secure and private?", "a": "Your file is sent over an encrypted (SSL) connection and processed automatically without anyone reviewing it. Uploaded files are deleted from our servers automatically within a few hours." },
-          { "q": "Does it work on Windows, Mac, and mobile?", "a": "Yes. PDFConvertMe runs entirely in your browser, so it works on any operating system or device — Windows, Mac, Linux, Android, and iOS." }
+          {
+            "q": "How do I compress a PDF?",
+            "a": "Upload your PDF in the box above, click \"Compress PDF\", and download the smaller file. The whole process takes just a few seconds."
+          },
+          {
+            "q": "How much smaller will my PDF get?",
+            "a": "It depends on the file. We optimize the PDF's internal structure to reduce its size, so PDFs that aren't already optimized can shrink noticeably, while highly optimized or image-heavy PDFs may shrink less. We never return a file larger than the original."
+          },
+          {
+            "q": "Is the PDF compressor free?",
+            "a": "Yes. PDFConvertMe is completely free to use, with no sign-up, no subscription, and no hidden fees."
+          },
+          {
+            "q": "Are my files secure and private?",
+            "a": "Your file is sent over an encrypted (SSL) connection and processed automatically without anyone reviewing it. Uploaded files are deleted from our servers automatically within a few hours."
+          },
+          {
+            "q": "Does it work on Windows, Mac, and mobile?",
+            "a": "Yes. PDFConvertMe runs entirely in your browser, so it works on any operating system or device — Windows, Mac, Linux, Android, and iOS."
+          }
         ]
       }
     },
@@ -764,6 +1076,188 @@
           },
           {
             "q": "Is the PDF flattener free?",
+            "a": "Yes. PDFConvertMe is completely free to use, with no sign-up, no subscription, and no hidden fees."
+          },
+          {
+            "q": "Are my files secure and private?",
+            "a": "Your file is sent over an encrypted (SSL) connection and processed automatically without anyone reviewing it. Uploaded files are deleted from our servers automatically within a few hours."
+          },
+          {
+            "q": "Does it work on Windows, Mac, and mobile?",
+            "a": "Yes. PDFConvertMe runs entirely in your browser, so it works on any operating system or device — Windows, Mac, Linux, Android, and iOS."
+          }
+        ]
+      }
+    },
+    "extractPages": {
+      "slug": "extract-pages",
+      "title": "Extract PDF Pages — Free Online PDF Page Extractor",
+      "metaDescription": "Extract pages from a PDF online for free. Keep only the pages you need in seconds — no installation, no sign-up. Fast and secure.",
+      "h1": "Extract PDF Pages for FREE",
+      "subtitle": "Keep only the pages you choose from a PDF document in seconds — free, online, and secure.",
+      "paramPlaceholder": "Pages to keep, e.g. 1, 4, 8-10",
+      "uploader": {
+        "dropText": "Drop your PDF here or click to upload",
+        "hint": "Maximum file size: 20 MB · Your file is processed securely",
+        "button": "Extract Pages",
+        "converting": "Extracting pages…",
+        "downloadReady": "Done! Your edited PDF is ready.",
+        "download": "Download PDF",
+        "errorGeneric": "Something went wrong. Please try again.",
+        "errorFileType": "Please choose a PDF file.",
+        "errorTooLarge": "That file is too large. The maximum size is 20 MB."
+      },
+      "howTo": {
+        "heading": "How to Extract Pages from a PDF Free",
+        "steps": [
+          {
+            "title": "Upload",
+            "text": "Select the PDF file you wish to edit. Drag and drop it into the box above or browse from your device."
+          },
+          {
+            "title": "Choose pages",
+            "text": "Type the pages you want to keep — single pages and ranges both work, for example 1, 4, 8-10."
+          },
+          {
+            "title": "Download",
+            "text": "Your new PDF with only those pages will be ready to download immediately. After the download is complete, any remaining files you uploaded will be purged from our server."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Frequently Asked Questions",
+        "items": [
+          {
+            "q": "How do I extract pages from a PDF?",
+            "a": "Upload your PDF, enter the pages to keep (e.g. 1, 4, 8-10), click \"Extract Pages\", and download the new PDF. The whole process takes just a few seconds."
+          },
+          {
+            "q": "How do I specify the pages?",
+            "a": "Use 1-based page numbers separated by commas. You can mix single pages and ranges, for example: 1, 4, 8-10."
+          },
+          {
+            "q": "Is the PDF page extractor free?",
+            "a": "Yes. PDFConvertMe is completely free to use, with no sign-up, no subscription, and no hidden fees."
+          },
+          {
+            "q": "Are my files secure and private?",
+            "a": "Your file is sent over an encrypted (SSL) connection and processed automatically without anyone reviewing it. Uploaded files are deleted from our servers automatically within a few hours."
+          },
+          {
+            "q": "Does it work on Windows, Mac, and mobile?",
+            "a": "Yes. PDFConvertMe runs entirely in your browser, so it works on any operating system or device — Windows, Mac, Linux, Android, and iOS."
+          }
+        ]
+      }
+    },
+    "watermarkPdf": {
+      "slug": "watermark-pdf",
+      "title": "Watermark PDF — Free Online PDF Watermark Tool",
+      "metaDescription": "Add a watermark to a PDF online for free. Stamp text like CONFIDENTIAL across every page in seconds — no installation, no sign-up. Fast and secure.",
+      "h1": "Watermark PDF for FREE",
+      "subtitle": "Stamp a diagonal text watermark across every page of a PDF in seconds — free, online, and secure.",
+      "paramPlaceholder": "Watermark text, e.g. CONFIDENTIAL",
+      "uploader": {
+        "dropText": "Drop your PDF here or click to upload",
+        "hint": "Maximum file size: 20 MB · Your file is processed securely",
+        "button": "Add Watermark",
+        "converting": "Adding watermark…",
+        "downloadReady": "Done! Your watermarked PDF is ready.",
+        "download": "Download PDF",
+        "errorGeneric": "Something went wrong. Please try again.",
+        "errorFileType": "Please choose a PDF file.",
+        "errorTooLarge": "That file is too large. The maximum size is 20 MB."
+      },
+      "howTo": {
+        "heading": "How to Watermark a PDF Free",
+        "steps": [
+          {
+            "title": "Upload",
+            "text": "Select the PDF file you wish to edit. Drag and drop it into the box above or browse from your device."
+          },
+          {
+            "title": "Enter text",
+            "text": "Type the watermark text you want — for example your name, a date, or CONFIDENTIAL."
+          },
+          {
+            "title": "Download",
+            "text": "Your watermarked PDF will be ready to download immediately. After the download is complete, any remaining files you uploaded will be purged from our server."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Frequently Asked Questions",
+        "items": [
+          {
+            "q": "How do I add a watermark to a PDF?",
+            "a": "Upload your PDF, type the watermark text, click \"Add Watermark\", and download the stamped PDF. The whole process takes just a few seconds."
+          },
+          {
+            "q": "Where does the watermark appear?",
+            "a": "The text is placed diagonally across the center of every page, in light gray and semi-transparent so the content underneath stays readable."
+          },
+          {
+            "q": "Is the PDF watermark tool free?",
+            "a": "Yes. PDFConvertMe is completely free to use, with no sign-up, no subscription, and no hidden fees."
+          },
+          {
+            "q": "Are my files secure and private?",
+            "a": "Your file is sent over an encrypted (SSL) connection and processed automatically without anyone reviewing it. Uploaded files are deleted from our servers automatically within a few hours."
+          },
+          {
+            "q": "Does it work on Windows, Mac, and mobile?",
+            "a": "Yes. PDFConvertMe runs entirely in your browser, so it works on any operating system or device — Windows, Mac, Linux, Android, and iOS."
+          }
+        ]
+      }
+    },
+    "addPageNumbers": {
+      "slug": "add-page-numbers",
+      "title": "Add Page Numbers to PDF — Free Online Tool",
+      "metaDescription": "Add page numbers to a PDF online for free. Number every page in seconds — no installation, no sign-up. Fast and secure.",
+      "h1": "Add Page Numbers to PDF for FREE",
+      "subtitle": "Add a page number to the bottom of every page of a PDF in seconds — free, online, and secure.",
+      "uploader": {
+        "dropText": "Drop your PDF here or click to upload",
+        "hint": "Maximum file size: 20 MB · Your file is processed securely",
+        "button": "Add Page Numbers",
+        "converting": "Adding page numbers…",
+        "downloadReady": "Done! Your numbered PDF is ready.",
+        "download": "Download PDF",
+        "errorGeneric": "Something went wrong. Please try again.",
+        "errorFileType": "Please choose a PDF file.",
+        "errorTooLarge": "That file is too large. The maximum size is 20 MB."
+      },
+      "howTo": {
+        "heading": "How to Add Page Numbers to a PDF Free",
+        "steps": [
+          {
+            "title": "Upload",
+            "text": "Select the PDF file you wish to edit. Drag and drop it into the box above or browse from your device."
+          },
+          {
+            "title": "Start processing",
+            "text": "Our free online tool adds a centered page number to the bottom of every page in seconds."
+          },
+          {
+            "title": "Download",
+            "text": "Your numbered PDF will be ready to download immediately. After the download is complete, any remaining files you uploaded will be purged from our server."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Frequently Asked Questions",
+        "items": [
+          {
+            "q": "How do I add page numbers to a PDF?",
+            "a": "Upload your PDF, click \"Add Page Numbers\", and download the numbered PDF. The whole process takes just a few seconds."
+          },
+          {
+            "q": "Where are the page numbers placed?",
+            "a": "Each page gets a number centered at the bottom, shown as the page's position out of the total (for example 3 / 12)."
+          },
+          {
+            "q": "Is the page numbering tool free?",
             "a": "Yes. PDFConvertMe is completely free to use, with no sign-up, no subscription, and no hidden fees."
           },
           {

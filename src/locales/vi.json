@@ -25,7 +25,10 @@
     "deletePdfPages": "Xóa trang PDF",
     "compressPdf": "Nén PDF",
     "rotatePdf": "Xoay PDF",
-    "flattenPdf": "Làm phẳng PDF"
+    "flattenPdf": "Làm phẳng PDF",
+    "extractPages": "Trích xuất trang",
+    "watermarkPdf": "Hình mờ PDF",
+    "addPageNumbers": "Thêm số trang"
   },
   "footer": {
     "rights": "Bảo lưu mọi quyền.",
@@ -146,6 +149,24 @@
           "name": "Làm phẳng PDF",
           "description": "Hợp nhất các trường biểu mẫu vào trang để PDF không thể chỉnh sửa được nữa.",
           "badge": "Mới"
+        },
+        {
+          "id": "extractPages",
+          "name": "Trích xuất trang",
+          "description": "Chỉ giữ lại những trang bạn chọn từ một PDF.",
+          "badge": "New"
+        },
+        {
+          "id": "watermarkPdf",
+          "name": "Hình mờ PDF",
+          "description": "Đóng hình mờ văn bản theo đường chéo lên mọi trang.",
+          "badge": "New"
+        },
+        {
+          "id": "addPageNumbers",
+          "name": "Thêm số trang",
+          "description": "Đánh số mọi trang ở cuối PDF của bạn.",
+          "badge": "New"
         }
       ]
     },
@@ -1055,6 +1076,188 @@
           },
           {
             "q": "Công cụ làm phẳng PDF có miễn phí không?",
+            "a": "Có. PDFConvertMe hoàn toàn miễn phí sử dụng, không cần đăng ký, không cần đăng ký thuê bao và không có phí ẩn."
+          },
+          {
+            "q": "Tệp của tôi có an toàn và riêng tư không?",
+            "a": "Tệp của bạn được gửi qua kết nối được mã hóa (SSL) và được xử lý tự động mà không có ai xem xét. Các tệp đã tải lên được tự động xóa khỏi máy chủ của chúng tôi trong vòng vài giờ."
+          },
+          {
+            "q": "Nó có hoạt động trên Windows, Mac và di động không?",
+            "a": "Có. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn, vì vậy nó hoạt động trên mọi hệ điều hành hoặc thiết bị – Windows, Mac, Linux, Android và iOS."
+          }
+        ]
+      }
+    },
+    "extractPages": {
+      "slug": "extract-pages",
+      "title": "Trích xuất trang PDF — Công cụ trích xuất trang PDF trực tuyến miễn phí",
+      "metaDescription": "Trích xuất trang từ PDF trực tuyến miễn phí. Chỉ giữ lại những trang bạn cần trong vài giây – không cần cài đặt, không cần đăng ký. Nhanh chóng và an toàn.",
+      "h1": "Trích xuất trang PDF MIỄN PHÍ",
+      "subtitle": "Chỉ giữ lại những trang bạn chọn từ một tài liệu PDF trong vài giây – miễn phí, trực tuyến và an toàn.",
+      "paramPlaceholder": "Trang cần giữ, ví dụ: 1, 4, 8-10",
+      "uploader": {
+        "dropText": "Thả tệp PDF của bạn vào đây hoặc nhấp để tải lên",
+        "hint": "Kích thước tệp tối đa: 20 MB · Tệp của bạn được xử lý an toàn",
+        "button": "Trích xuất trang",
+        "converting": "Đang trích xuất trang…",
+        "downloadReady": "Xong! PDF đã chỉnh sửa của bạn đã sẵn sàng.",
+        "download": "Tải xuống PDF",
+        "errorGeneric": "Đã xảy ra lỗi. Vui lòng thử lại.",
+        "errorFileType": "Vui lòng chọn một tệp PDF.",
+        "errorTooLarge": "Tệp đó quá lớn. Kích thước tối đa là 20 MB."
+      },
+      "howTo": {
+        "heading": "Cách trích xuất trang từ PDF miễn phí",
+        "steps": [
+          {
+            "title": "Tải lên",
+            "text": "Chọn tệp PDF bạn muốn chỉnh sửa. Kéo và thả vào ô bên trên hoặc duyệt từ thiết bị của bạn."
+          },
+          {
+            "title": "Chọn trang",
+            "text": "Nhập các trang bạn muốn giữ – cả trang đơn và dải trang đều được, ví dụ 1, 4, 8-10."
+          },
+          {
+            "title": "Tải xuống",
+            "text": "PDF mới chỉ gồm những trang đó của bạn sẽ sẵn sàng tải xuống ngay lập tức. Sau khi tải xuống hoàn tất, mọi tệp còn lại bạn đã tải lên sẽ bị xóa khỏi máy chủ của chúng tôi."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Câu hỏi thường gặp",
+        "items": [
+          {
+            "q": "Làm cách nào để trích xuất trang từ PDF?",
+            "a": "Tải lên PDF của bạn, nhập các trang cần giữ (ví dụ: 1, 4, 8-10), nhấp vào “Trích xuất trang” và tải xuống PDF mới. Toàn bộ quá trình chỉ mất vài giây."
+          },
+          {
+            "q": "Làm cách nào để chỉ định các trang?",
+            "a": "Sử dụng số trang bắt đầu từ 1, phân tách bằng dấu phẩy. Bạn có thể kết hợp trang đơn và dải trang, ví dụ: 1, 4, 8-10."
+          },
+          {
+            "q": "Công cụ trích xuất trang PDF có miễn phí không?",
+            "a": "Có. PDFConvertMe hoàn toàn miễn phí sử dụng, không cần đăng ký, không cần đăng ký thuê bao và không có phí ẩn."
+          },
+          {
+            "q": "Tệp của tôi có an toàn và riêng tư không?",
+            "a": "Tệp của bạn được gửi qua kết nối được mã hóa (SSL) và được xử lý tự động mà không có ai xem xét. Các tệp đã tải lên được tự động xóa khỏi máy chủ của chúng tôi trong vòng vài giờ."
+          },
+          {
+            "q": "Nó có hoạt động trên Windows, Mac và di động không?",
+            "a": "Có. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn, vì vậy nó hoạt động trên mọi hệ điều hành hoặc thiết bị – Windows, Mac, Linux, Android và iOS."
+          }
+        ]
+      }
+    },
+    "watermarkPdf": {
+      "slug": "watermark-pdf",
+      "title": "Hình mờ PDF — Công cụ đóng hình mờ PDF trực tuyến miễn phí",
+      "metaDescription": "Thêm hình mờ vào PDF trực tuyến miễn phí. Đóng văn bản như MẬT lên mọi trang trong vài giây – không cần cài đặt, không cần đăng ký. Nhanh chóng và an toàn.",
+      "h1": "Thêm hình mờ vào PDF MIỄN PHÍ",
+      "subtitle": "Đóng hình mờ văn bản theo đường chéo lên mọi trang của một PDF trong vài giây – miễn phí, trực tuyến và an toàn.",
+      "paramPlaceholder": "Văn bản hình mờ, ví dụ: MẬT",
+      "uploader": {
+        "dropText": "Thả tệp PDF của bạn vào đây hoặc nhấp để tải lên",
+        "hint": "Kích thước tệp tối đa: 20 MB · Tệp của bạn được xử lý an toàn",
+        "button": "Thêm hình mờ",
+        "converting": "Đang thêm hình mờ…",
+        "downloadReady": "Xong! PDF có hình mờ của bạn đã sẵn sàng.",
+        "download": "Tải xuống PDF",
+        "errorGeneric": "Đã xảy ra lỗi. Vui lòng thử lại.",
+        "errorFileType": "Vui lòng chọn một tệp PDF.",
+        "errorTooLarge": "Tệp đó quá lớn. Kích thước tối đa là 20 MB."
+      },
+      "howTo": {
+        "heading": "Cách thêm hình mờ vào PDF miễn phí",
+        "steps": [
+          {
+            "title": "Tải lên",
+            "text": "Chọn tệp PDF bạn muốn chỉnh sửa. Kéo và thả vào ô bên trên hoặc duyệt từ thiết bị của bạn."
+          },
+          {
+            "title": "Nhập văn bản",
+            "text": "Nhập văn bản hình mờ bạn muốn, ví dụ tên của bạn, một ngày tháng, hoặc MẬT."
+          },
+          {
+            "title": "Tải xuống",
+            "text": "PDF có hình mờ của bạn sẽ sẵn sàng tải xuống ngay lập tức. Sau khi tải xuống hoàn tất, mọi tệp còn lại bạn đã tải lên sẽ bị xóa khỏi máy chủ của chúng tôi."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Câu hỏi thường gặp",
+        "items": [
+          {
+            "q": "Làm cách nào để thêm hình mờ vào PDF?",
+            "a": "Tải lên PDF của bạn, nhập văn bản hình mờ, nhấp vào “Thêm hình mờ” và tải xuống PDF đã đóng dấu. Toàn bộ quá trình chỉ mất vài giây."
+          },
+          {
+            "q": "Hình mờ xuất hiện ở đâu?",
+            "a": "Văn bản được đặt theo đường chéo ở giữa mọi trang, màu xám nhạt và bán trong suốt để nội dung bên dưới vẫn đọc được."
+          },
+          {
+            "q": "Công cụ hình mờ PDF có miễn phí không?",
+            "a": "Có. PDFConvertMe hoàn toàn miễn phí sử dụng, không cần đăng ký, không cần đăng ký thuê bao và không có phí ẩn."
+          },
+          {
+            "q": "Tệp của tôi có an toàn và riêng tư không?",
+            "a": "Tệp của bạn được gửi qua kết nối được mã hóa (SSL) và được xử lý tự động mà không có ai xem xét. Các tệp đã tải lên được tự động xóa khỏi máy chủ của chúng tôi trong vòng vài giờ."
+          },
+          {
+            "q": "Nó có hoạt động trên Windows, Mac và di động không?",
+            "a": "Có. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn, vì vậy nó hoạt động trên mọi hệ điều hành hoặc thiết bị – Windows, Mac, Linux, Android và iOS."
+          }
+        ]
+      }
+    },
+    "addPageNumbers": {
+      "slug": "add-page-numbers",
+      "title": "Thêm số trang vào PDF — Công cụ trực tuyến miễn phí",
+      "metaDescription": "Thêm số trang vào PDF trực tuyến miễn phí. Đánh số mọi trang trong vài giây – không cần cài đặt, không cần đăng ký. Nhanh chóng và an toàn.",
+      "h1": "Thêm số trang vào PDF MIỄN PHÍ",
+      "subtitle": "Thêm số trang ở cuối mọi trang của một PDF trong vài giây – miễn phí, trực tuyến và an toàn.",
+      "uploader": {
+        "dropText": "Thả tệp PDF của bạn vào đây hoặc nhấp để tải lên",
+        "hint": "Kích thước tệp tối đa: 20 MB · Tệp của bạn được xử lý an toàn",
+        "button": "Thêm số trang",
+        "converting": "Đang thêm số trang…",
+        "downloadReady": "Xong! PDF đã đánh số của bạn đã sẵn sàng.",
+        "download": "Tải xuống PDF",
+        "errorGeneric": "Đã xảy ra lỗi. Vui lòng thử lại.",
+        "errorFileType": "Vui lòng chọn một tệp PDF.",
+        "errorTooLarge": "Tệp đó quá lớn. Kích thước tối đa là 20 MB."
+      },
+      "howTo": {
+        "heading": "Cách thêm số trang vào PDF miễn phí",
+        "steps": [
+          {
+            "title": "Tải lên",
+            "text": "Chọn tệp PDF bạn muốn chỉnh sửa. Kéo và thả vào ô bên trên hoặc duyệt từ thiết bị của bạn."
+          },
+          {
+            "title": "Bắt đầu xử lý",
+            "text": "Công cụ trực tuyến miễn phí của chúng tôi thêm một số trang căn giữa ở cuối mọi trang trong vài giây."
+          },
+          {
+            "title": "Tải xuống",
+            "text": "PDF đã đánh số của bạn sẽ sẵn sàng tải xuống ngay lập tức. Sau khi tải xuống hoàn tất, mọi tệp còn lại bạn đã tải lên sẽ bị xóa khỏi máy chủ của chúng tôi."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Câu hỏi thường gặp",
+        "items": [
+          {
+            "q": "Làm cách nào để thêm số trang vào PDF?",
+            "a": "Tải lên PDF của bạn, nhấp vào “Thêm số trang” và tải xuống PDF đã đánh số. Toàn bộ quá trình chỉ mất vài giây."
+          },
+          {
+            "q": "Số trang được đặt ở đâu?",
+            "a": "Mỗi trang nhận một số căn giữa ở cuối, hiển thị dưới dạng vị trí của trang trên tổng số (ví dụ 3 / 12)."
+          },
+          {
+            "q": "Công cụ đánh số trang có miễn phí không?",
             "a": "Có. PDFConvertMe hoàn toàn miễn phí sử dụng, không cần đăng ký, không cần đăng ký thuê bao và không có phí ẩn."
           },
           {

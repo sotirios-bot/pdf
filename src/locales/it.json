@@ -25,7 +25,10 @@
     "deletePdfPages": "Elimina pagine PDF",
     "compressPdf": "Comprimi PDF",
     "rotatePdf": "Ruota PDF",
-    "flattenPdf": "Appiattisci PDF"
+    "flattenPdf": "Appiattisci PDF",
+    "extractPages": "Estrai pagine",
+    "watermarkPdf": "Filigrana PDF",
+    "addPageNumbers": "Aggiungi numeri di pagina"
   },
   "footer": {
     "rights": "Tutti i diritti riservati.",
@@ -146,6 +149,24 @@
           "name": "Appiattisci PDF",
           "description": "Unisci i campi modulo alla pagina in modo che un PDF non possa più essere modificato.",
           "badge": "Nuovo"
+        },
+        {
+          "id": "extractPages",
+          "name": "Estrai pagine",
+          "description": "Mantieni solo le pagine che scegli da un PDF.",
+          "badge": "New"
+        },
+        {
+          "id": "watermarkPdf",
+          "name": "Filigrana PDF",
+          "description": "Applica una filigrana di testo in diagonale su ogni pagina.",
+          "badge": "New"
+        },
+        {
+          "id": "addPageNumbers",
+          "name": "Aggiungi numeri di pagina",
+          "description": "Numera ogni pagina in fondo al tuo PDF.",
+          "badge": "New"
         }
       ]
     },
@@ -1055,6 +1076,188 @@
           },
           {
             "q": "Lo strumento per appiattire PDF è gratuito?",
+            "a": "Sì. PDFConvertMe è completamente gratuito, senza registrazione, senza abbonamento e senza costi nascosti."
+          },
+          {
+            "q": "I miei file sono sicuri e privati?",
+            "a": "Il tuo file viene inviato tramite una connessione crittografata (SSL) ed elaborato automaticamente senza che nessuno lo esamini. I file caricati vengono eliminati dai nostri server automaticamente entro poche ore."
+          },
+          {
+            "q": "Funziona su Windows, Mac e dispositivi mobili?",
+            "a": "Sì. PDFConvertMe funziona interamente nel tuo browser, quindi funziona su qualsiasi sistema operativo o dispositivo: Windows, Mac, Linux, Android e iOS."
+          }
+        ]
+      }
+    },
+    "extractPages": {
+      "slug": "extract-pages",
+      "title": "Estrai pagine PDF — Estrattore di pagine PDF online gratis",
+      "metaDescription": "Estrai pagine da un PDF online gratis. Mantieni solo le pagine che ti servono in pochi secondi, senza installazione né registrazione. Veloce e sicuro.",
+      "h1": "Estrai pagine PDF GRATIS",
+      "subtitle": "Mantieni solo le pagine che scegli da un documento PDF in pochi secondi: gratis, online e sicuro.",
+      "paramPlaceholder": "Pagine da mantenere, es. 1, 4, 8-10",
+      "uploader": {
+        "dropText": "Trascina qui il tuo PDF o fai clic per caricarlo",
+        "hint": "Dimensione massima del file: 20 MB · Il tuo file viene elaborato in modo sicuro",
+        "button": "Estrai pagine",
+        "converting": "Estrazione delle pagine…",
+        "downloadReady": "Fatto! Il tuo PDF modificato è pronto.",
+        "download": "Scarica PDF",
+        "errorGeneric": "Si è verificato un errore. Riprova.",
+        "errorFileType": "Scegli un file PDF.",
+        "errorTooLarge": "Questo file è troppo grande. La dimensione massima è 20 MB."
+      },
+      "howTo": {
+        "heading": "Come estrarre pagine da un PDF gratis",
+        "steps": [
+          {
+            "title": "Carica",
+            "text": "Seleziona il file PDF che desideri modificare. Trascinalo nel riquadro sopra o cercalo sul tuo dispositivo."
+          },
+          {
+            "title": "Scegli le pagine",
+            "text": "Digita le pagine che vuoi mantenere: funzionano sia le pagine singole sia gli intervalli, per esempio 1, 4, 8-10."
+          },
+          {
+            "title": "Scarica",
+            "text": "Il tuo nuovo PDF con solo quelle pagine sarà pronto per il download immediatamente. Una volta completato il download, gli eventuali file residui che hai caricato verranno eliminati dal nostro server."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Domande frequenti",
+        "items": [
+          {
+            "q": "Come estraggo le pagine da un PDF?",
+            "a": "Carica il tuo PDF, inserisci le pagine da mantenere (es. 1, 4, 8-10), fai clic su «Estrai pagine» e scarica il nuovo PDF. L'intero processo richiede solo pochi secondi."
+          },
+          {
+            "q": "Come indico le pagine?",
+            "a": "Usa i numeri di pagina a partire da 1, separati da virgole. Puoi combinare singole pagine e intervalli, ad esempio: 1, 4, 8-10."
+          },
+          {
+            "q": "L'estrattore di pagine PDF è gratis?",
+            "a": "Sì. PDFConvertMe è completamente gratuito, senza registrazione, senza abbonamento e senza costi nascosti."
+          },
+          {
+            "q": "I miei file sono sicuri e privati?",
+            "a": "Il tuo file viene inviato tramite una connessione crittografata (SSL) ed elaborato automaticamente senza che nessuno lo esamini. I file caricati vengono eliminati dai nostri server automaticamente entro poche ore."
+          },
+          {
+            "q": "Funziona su Windows, Mac e dispositivi mobili?",
+            "a": "Sì. PDFConvertMe funziona interamente nel tuo browser, quindi funziona su qualsiasi sistema operativo o dispositivo: Windows, Mac, Linux, Android e iOS."
+          }
+        ]
+      }
+    },
+    "watermarkPdf": {
+      "slug": "watermark-pdf",
+      "title": "Filigrana PDF — Strumento per filigrana PDF online gratis",
+      "metaDescription": "Aggiungi una filigrana a un PDF online gratis. Applica un testo come RISERVATO su ogni pagina in pochi secondi, senza installazione né registrazione. Veloce e sicuro.",
+      "h1": "Aggiungi una filigrana a un PDF GRATIS",
+      "subtitle": "Applica una filigrana di testo in diagonale su ogni pagina di un PDF in pochi secondi: gratis, online e sicuro.",
+      "paramPlaceholder": "Testo della filigrana, es. RISERVATO",
+      "uploader": {
+        "dropText": "Trascina qui il tuo PDF o fai clic per caricarlo",
+        "hint": "Dimensione massima del file: 20 MB · Il tuo file viene elaborato in modo sicuro",
+        "button": "Aggiungi filigrana",
+        "converting": "Aggiunta della filigrana…",
+        "downloadReady": "Fatto! Il tuo PDF con filigrana è pronto.",
+        "download": "Scarica PDF",
+        "errorGeneric": "Si è verificato un errore. Riprova.",
+        "errorFileType": "Scegli un file PDF.",
+        "errorTooLarge": "Questo file è troppo grande. La dimensione massima è 20 MB."
+      },
+      "howTo": {
+        "heading": "Come aggiungere una filigrana a un PDF gratis",
+        "steps": [
+          {
+            "title": "Carica",
+            "text": "Seleziona il file PDF che desideri modificare. Trascinalo nel riquadro sopra o cercalo sul tuo dispositivo."
+          },
+          {
+            "title": "Inserisci il testo",
+            "text": "Digita il testo della filigrana che vuoi, per esempio il tuo nome, una data o RISERVATO."
+          },
+          {
+            "title": "Scarica",
+            "text": "Il tuo PDF con filigrana sarà pronto per il download immediatamente. Una volta completato il download, gli eventuali file residui che hai caricato verranno eliminati dal nostro server."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Domande frequenti",
+        "items": [
+          {
+            "q": "Come aggiungo una filigrana a un PDF?",
+            "a": "Carica il tuo PDF, digita il testo della filigrana, fai clic su «Aggiungi filigrana» e scarica il PDF con filigrana. L'intero processo richiede solo pochi secondi."
+          },
+          {
+            "q": "Dove compare la filigrana?",
+            "a": "Il testo è posizionato in diagonale al centro di ogni pagina, in grigio chiaro e semitrasparente così il contenuto sottostante resta leggibile."
+          },
+          {
+            "q": "Lo strumento per filigrana PDF è gratis?",
+            "a": "Sì. PDFConvertMe è completamente gratuito, senza registrazione, senza abbonamento e senza costi nascosti."
+          },
+          {
+            "q": "I miei file sono sicuri e privati?",
+            "a": "Il tuo file viene inviato tramite una connessione crittografata (SSL) ed elaborato automaticamente senza che nessuno lo esamini. I file caricati vengono eliminati dai nostri server automaticamente entro poche ore."
+          },
+          {
+            "q": "Funziona su Windows, Mac e dispositivi mobili?",
+            "a": "Sì. PDFConvertMe funziona interamente nel tuo browser, quindi funziona su qualsiasi sistema operativo o dispositivo: Windows, Mac, Linux, Android e iOS."
+          }
+        ]
+      }
+    },
+    "addPageNumbers": {
+      "slug": "add-page-numbers",
+      "title": "Aggiungi numeri di pagina al PDF — Strumento online gratis",
+      "metaDescription": "Aggiungi numeri di pagina a un PDF online gratis. Numera ogni pagina in pochi secondi, senza installazione né registrazione. Veloce e sicuro.",
+      "h1": "Aggiungi numeri di pagina a un PDF GRATIS",
+      "subtitle": "Aggiungi un numero di pagina in fondo a ogni pagina di un PDF in pochi secondi: gratis, online e sicuro.",
+      "uploader": {
+        "dropText": "Trascina qui il tuo PDF o fai clic per caricarlo",
+        "hint": "Dimensione massima del file: 20 MB · Il tuo file viene elaborato in modo sicuro",
+        "button": "Aggiungi numeri di pagina",
+        "converting": "Aggiunta dei numeri di pagina…",
+        "downloadReady": "Fatto! Il tuo PDF numerato è pronto.",
+        "download": "Scarica PDF",
+        "errorGeneric": "Si è verificato un errore. Riprova.",
+        "errorFileType": "Scegli un file PDF.",
+        "errorTooLarge": "Questo file è troppo grande. La dimensione massima è 20 MB."
+      },
+      "howTo": {
+        "heading": "Come aggiungere numeri di pagina a un PDF gratis",
+        "steps": [
+          {
+            "title": "Carica",
+            "text": "Seleziona il file PDF che desideri modificare. Trascinalo nel riquadro sopra o cercalo sul tuo dispositivo."
+          },
+          {
+            "title": "Avvia l'elaborazione",
+            "text": "Il nostro strumento online gratuito aggiunge un numero di pagina centrato in fondo a ogni pagina in pochi secondi."
+          },
+          {
+            "title": "Scarica",
+            "text": "Il tuo PDF numerato sarà pronto per il download immediatamente. Una volta completato il download, gli eventuali file residui che hai caricato verranno eliminati dal nostro server."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Domande frequenti",
+        "items": [
+          {
+            "q": "Come aggiungo numeri di pagina a un PDF?",
+            "a": "Carica il tuo PDF, fai clic su «Aggiungi numeri di pagina» e scarica il PDF numerato. L'intero processo richiede solo pochi secondi."
+          },
+          {
+            "q": "Dove vengono posizionati i numeri di pagina?",
+            "a": "Ogni pagina riceve un numero centrato in fondo, mostrato come la posizione della pagina sul totale (per esempio 3 / 12)."
+          },
+          {
+            "q": "Lo strumento per numerare le pagine è gratis?",
             "a": "Sì. PDFConvertMe è completamente gratuito, senza registrazione, senza abbonamento e senza costi nascosti."
           },
           {

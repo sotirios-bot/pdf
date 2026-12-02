@@ -25,7 +25,10 @@
     "deletePdfPages": "Șterge pagini PDF",
     "compressPdf": "Comprimă PDF",
     "rotatePdf": "Rotește PDF",
-    "flattenPdf": "Aplatizează PDF"
+    "flattenPdf": "Aplatizează PDF",
+    "extractPages": "Extrage pagini",
+    "watermarkPdf": "Filigran PDF",
+    "addPageNumbers": "Adaugă numere de pagină"
   },
   "footer": {
     "rights": "Toate drepturile rezervate.",
@@ -146,6 +149,24 @@
           "name": "Aplatizează PDF",
           "description": "Îmbină câmpurile de formular în pagină astfel încât un PDF să nu mai poată fi editat.",
           "badge": "Nou"
+        },
+        {
+          "id": "extractPages",
+          "name": "Extrage pagini",
+          "description": "Păstrează doar paginile pe care le alegi dintr-un PDF.",
+          "badge": "New"
+        },
+        {
+          "id": "watermarkPdf",
+          "name": "Filigran PDF",
+          "description": "Aplică un filigran text pe diagonală pe fiecare pagină.",
+          "badge": "New"
+        },
+        {
+          "id": "addPageNumbers",
+          "name": "Adaugă numere de pagină",
+          "description": "Numerotează fiecare pagină în partea de jos a PDF-ului tău.",
+          "badge": "New"
         }
       ]
     },
@@ -1055,6 +1076,188 @@
           },
           {
             "q": "Instrumentul de aplatizare PDF este gratuit?",
+            "a": "Da. PDFConvertMe este complet gratuit de utilizat, fără înregistrare, fără abonament și fără taxe ascunse."
+          },
+          {
+            "q": "Fișierele mele sunt sigure și private?",
+            "a": "Fișierul tău este trimis printr-o conexiune criptată (SSL) și procesat automat fără ca cineva să îl examineze. Fișierele încărcate sunt șterse automat de pe serverele noastre în câteva ore."
+          },
+          {
+            "q": "Funcționează pe Windows, Mac și mobil?",
+            "a": "Da. PDFConvertMe rulează în întregime în browserul tău, așa că funcționează pe orice sistem de operare sau dispozitiv — Windows, Mac, Linux, Android și iOS."
+          }
+        ]
+      }
+    },
+    "extractPages": {
+      "slug": "extract-pages",
+      "title": "Extrage pagini PDF — Extractor de pagini PDF online gratuit",
+      "metaDescription": "Extrage pagini dintr-un PDF online gratuit. Păstrează în câteva secunde doar paginile de care ai nevoie, fără instalare și fără înregistrare. Rapid și sigur.",
+      "h1": "Extrage pagini PDF GRATIS",
+      "subtitle": "Păstrează în câteva secunde doar paginile pe care le alegi dintr-un document PDF – gratuit, online și sigur.",
+      "paramPlaceholder": "Pagini de păstrat, de ex. 1, 4, 8-10",
+      "uploader": {
+        "dropText": "Trage PDF-ul aici sau fă clic pentru a încărca",
+        "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
+        "button": "Extrage pagini",
+        "converting": "Se extrag paginile…",
+        "downloadReady": "Gata! PDF-ul tău editat este pregătit.",
+        "download": "Descarcă PDF",
+        "errorGeneric": "A apărut o eroare. Încearcă din nou.",
+        "errorFileType": "Alege un fișier PDF.",
+        "errorTooLarge": "Acest fișier este prea mare. Dimensiunea maximă este 20 MB."
+      },
+      "howTo": {
+        "heading": "Cum extragi pagini dintr-un PDF gratuit",
+        "steps": [
+          {
+            "title": "Încarcă",
+            "text": "Selectează fișierul PDF pe care vrei să îl editezi. Trage-l în caseta de mai sus sau caută-l pe dispozitivul tău."
+          },
+          {
+            "title": "Alege paginile",
+            "text": "Scrie paginile pe care vrei să le păstrezi — funcționează atât paginile individuale, cât și intervalele, de exemplu 1, 4, 8-10."
+          },
+          {
+            "title": "Descarcă",
+            "text": "Noul tău PDF cu doar acele pagini va fi gata de descărcare imediat. După ce descărcarea este finalizată, orice fișiere rămase pe care le-ai încărcat vor fi șterse de pe serverul nostru."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Întrebări frecvente",
+        "items": [
+          {
+            "q": "Cum extrag pagini dintr-un PDF?",
+            "a": "Încarcă PDF-ul, introdu paginile de păstrat (de ex. 1, 4, 8-10), fă clic pe „Extrage pagini” și descarcă noul PDF. Întregul proces durează doar câteva secunde."
+          },
+          {
+            "q": "Cum specific paginile?",
+            "a": "Folosește numere de pagină începând de la 1, separate prin virgule. Poți combina pagini individuale și intervale, de exemplu: 1, 4, 8-10."
+          },
+          {
+            "q": "Extractorul de pagini PDF este gratuit?",
+            "a": "Da. PDFConvertMe este complet gratuit de utilizat, fără înregistrare, fără abonament și fără taxe ascunse."
+          },
+          {
+            "q": "Fișierele mele sunt sigure și private?",
+            "a": "Fișierul tău este trimis printr-o conexiune criptată (SSL) și procesat automat fără ca cineva să îl examineze. Fișierele încărcate sunt șterse automat de pe serverele noastre în câteva ore."
+          },
+          {
+            "q": "Funcționează pe Windows, Mac și mobil?",
+            "a": "Da. PDFConvertMe rulează în întregime în browserul tău, așa că funcționează pe orice sistem de operare sau dispozitiv — Windows, Mac, Linux, Android și iOS."
+          }
+        ]
+      }
+    },
+    "watermarkPdf": {
+      "slug": "watermark-pdf",
+      "title": "Filigran PDF — Instrument online gratuit pentru filigran PDF",
+      "metaDescription": "Adaugă un filigran într-un PDF online gratuit. Aplică în câteva secunde un text precum CONFIDENȚIAL pe fiecare pagină, fără instalare și fără înregistrare. Rapid și sigur.",
+      "h1": "Adaugă un filigran într-un PDF GRATIS",
+      "subtitle": "Aplică în câteva secunde un filigran text pe diagonală pe fiecare pagină a unui PDF – gratuit, online și sigur.",
+      "paramPlaceholder": "Text filigran, de ex. CONFIDENȚIAL",
+      "uploader": {
+        "dropText": "Trage PDF-ul aici sau fă clic pentru a încărca",
+        "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
+        "button": "Adaugă filigran",
+        "converting": "Se adaugă filigranul…",
+        "downloadReady": "Gata! PDF-ul tău cu filigran este pregătit.",
+        "download": "Descarcă PDF",
+        "errorGeneric": "A apărut o eroare. Încearcă din nou.",
+        "errorFileType": "Alege un fișier PDF.",
+        "errorTooLarge": "Acest fișier este prea mare. Dimensiunea maximă este 20 MB."
+      },
+      "howTo": {
+        "heading": "Cum adaugi un filigran într-un PDF gratuit",
+        "steps": [
+          {
+            "title": "Încarcă",
+            "text": "Selectează fișierul PDF pe care vrei să îl editezi. Trage-l în caseta de mai sus sau caută-l pe dispozitivul tău."
+          },
+          {
+            "title": "Introdu textul",
+            "text": "Scrie textul de filigran dorit, de exemplu numele tău, o dată sau CONFIDENȚIAL."
+          },
+          {
+            "title": "Descarcă",
+            "text": "PDF-ul tău cu filigran va fi gata de descărcare imediat. După ce descărcarea este finalizată, orice fișiere rămase pe care le-ai încărcat vor fi șterse de pe serverul nostru."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Întrebări frecvente",
+        "items": [
+          {
+            "q": "Cum adaug un filigran într-un PDF?",
+            "a": "Încarcă PDF-ul, scrie textul filigranului, fă clic pe „Adaugă filigran” și descarcă PDF-ul cu filigran. Întregul proces durează doar câteva secunde."
+          },
+          {
+            "q": "Unde apare filigranul?",
+            "a": "Textul este plasat pe diagonală în centrul fiecărei pagini, în gri deschis și semitransparent, astfel încât conținutul de dedesubt rămâne lizibil."
+          },
+          {
+            "q": "Instrumentul de filigran PDF este gratuit?",
+            "a": "Da. PDFConvertMe este complet gratuit de utilizat, fără înregistrare, fără abonament și fără taxe ascunse."
+          },
+          {
+            "q": "Fișierele mele sunt sigure și private?",
+            "a": "Fișierul tău este trimis printr-o conexiune criptată (SSL) și procesat automat fără ca cineva să îl examineze. Fișierele încărcate sunt șterse automat de pe serverele noastre în câteva ore."
+          },
+          {
+            "q": "Funcționează pe Windows, Mac și mobil?",
+            "a": "Da. PDFConvertMe rulează în întregime în browserul tău, așa că funcționează pe orice sistem de operare sau dispozitiv — Windows, Mac, Linux, Android și iOS."
+          }
+        ]
+      }
+    },
+    "addPageNumbers": {
+      "slug": "add-page-numbers",
+      "title": "Adaugă numere de pagină în PDF — Instrument online gratuit",
+      "metaDescription": "Adaugă numere de pagină într-un PDF online gratuit. Numerotează fiecare pagină în câteva secunde, fără instalare și fără înregistrare. Rapid și sigur.",
+      "h1": "Adaugă numere de pagină într-un PDF GRATIS",
+      "subtitle": "Adaugă în câteva secunde un număr de pagină în partea de jos a fiecărei pagini a unui PDF – gratuit, online și sigur.",
+      "uploader": {
+        "dropText": "Trage PDF-ul aici sau fă clic pentru a încărca",
+        "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
+        "button": "Adaugă numere de pagină",
+        "converting": "Se adaugă numerele de pagină…",
+        "downloadReady": "Gata! PDF-ul tău numerotat este pregătit.",
+        "download": "Descarcă PDF",
+        "errorGeneric": "A apărut o eroare. Încearcă din nou.",
+        "errorFileType": "Alege un fișier PDF.",
+        "errorTooLarge": "Acest fișier este prea mare. Dimensiunea maximă este 20 MB."
+      },
+      "howTo": {
+        "heading": "Cum adaugi numere de pagină într-un PDF gratuit",
+        "steps": [
+          {
+            "title": "Încarcă",
+            "text": "Selectează fișierul PDF pe care vrei să îl editezi. Trage-l în caseta de mai sus sau caută-l pe dispozitivul tău."
+          },
+          {
+            "title": "Începe procesarea",
+            "text": "Instrumentul nostru online gratuit adaugă în câteva secunde un număr de pagină centrat în partea de jos a fiecărei pagini."
+          },
+          {
+            "title": "Descarcă",
+            "text": "PDF-ul tău numerotat va fi gata de descărcare imediat. După ce descărcarea este finalizată, orice fișiere rămase pe care le-ai încărcat vor fi șterse de pe serverul nostru."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Întrebări frecvente",
+        "items": [
+          {
+            "q": "Cum adaug numere de pagină într-un PDF?",
+            "a": "Încarcă PDF-ul, fă clic pe „Adaugă numere de pagină” și descarcă PDF-ul numerotat. Întregul proces durează doar câteva secunde."
+          },
+          {
+            "q": "Unde sunt plasate numerele de pagină?",
+            "a": "Fiecare pagină primește un număr centrat în partea de jos, afișat ca poziția paginii din total (de exemplu 3 / 12)."
+          },
+          {
+            "q": "Instrumentul de numerotare a paginilor este gratuit?",
             "a": "Da. PDFConvertMe este complet gratuit de utilizat, fără înregistrare, fără abonament și fără taxe ascunse."
           },
           {

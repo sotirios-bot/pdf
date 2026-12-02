@@ -25,7 +25,10 @@
     "deletePdfPages": "Usuń strony PDF",
     "compressPdf": "Kompresuj PDF",
     "rotatePdf": "Obróć PDF",
-    "flattenPdf": "Spłaszcz PDF"
+    "flattenPdf": "Spłaszcz PDF",
+    "extractPages": "Wyodrębnij strony",
+    "watermarkPdf": "Znak wodny PDF",
+    "addPageNumbers": "Dodaj numery stron"
   },
   "footer": {
     "rights": "Wszelkie prawa zastrzeżone.",
@@ -146,6 +149,24 @@
           "name": "Spłaszcz PDF",
           "description": "Scal pola formularza ze stroną, aby pliku PDF nie można było już edytować.",
           "badge": "Nowość"
+        },
+        {
+          "id": "extractPages",
+          "name": "Wyodrębnij strony",
+          "description": "Zachowaj tylko wybrane strony z pliku PDF.",
+          "badge": "New"
+        },
+        {
+          "id": "watermarkPdf",
+          "name": "Znak wodny PDF",
+          "description": "Nanosi ukośny tekstowy znak wodny na każdą stronę.",
+          "badge": "New"
+        },
+        {
+          "id": "addPageNumbers",
+          "name": "Dodaj numery stron",
+          "description": "Numeruje każdą stronę na dole pliku PDF.",
+          "badge": "New"
         }
       ]
     },
@@ -1055,6 +1076,188 @@
           },
           {
             "q": "Czy narzędzie do spłaszczania PDF jest darmowe?",
+            "a": "Tak. PDFConvertMe jest całkowicie darmowy, bez rejestracji, bez subskrypcji i bez ukrytych opłat."
+          },
+          {
+            "q": "Czy moje pliki są bezpieczne i prywatne?",
+            "a": "Twój plik jest wysyłany przez szyfrowane połączenie (SSL) i przetwarzany automatycznie, bez przeglądania przez nikogo. Przesłane pliki są automatycznie usuwane z naszych serwerów w ciągu kilku godzin."
+          },
+          {
+            "q": "Czy działa na Windows, Mac i urządzeniach mobilnych?",
+            "a": "Tak. PDFConvertMe działa w całości w Twojej przeglądarce, więc działa w każdym systemie operacyjnym i na każdym urządzeniu – Windows, Mac, Linux, Android i iOS."
+          }
+        ]
+      }
+    },
+    "extractPages": {
+      "slug": "extract-pages",
+      "title": "Wyodrębnij strony PDF — Darmowy ekstraktor stron PDF online",
+      "metaDescription": "Wyodrębniaj strony z pliku PDF online za darmo. Zachowaj tylko potrzebne strony w kilka sekund – bez instalacji, bez rejestracji. Szybko i bezpiecznie.",
+      "h1": "Wyodrębnij strony PDF ZA DARMO",
+      "subtitle": "Zachowaj tylko wybrane strony z dokumentu PDF w kilka sekund – za darmo, online i bezpiecznie.",
+      "paramPlaceholder": "Strony do zachowania, np. 1, 4, 8-10",
+      "uploader": {
+        "dropText": "Upuść tutaj plik PDF lub kliknij, aby przesłać",
+        "hint": "Maksymalny rozmiar pliku: 20 MB · Twój plik jest przetwarzany bezpiecznie",
+        "button": "Wyodrębnij strony",
+        "converting": "Wyodrębnianie stron…",
+        "downloadReady": "Gotowe! Twój edytowany plik PDF jest gotowy.",
+        "download": "Pobierz PDF",
+        "errorGeneric": "Coś poszło nie tak. Spróbuj ponownie.",
+        "errorFileType": "Wybierz plik PDF.",
+        "errorTooLarge": "Ten plik jest za duży. Maksymalny rozmiar to 20 MB."
+      },
+      "howTo": {
+        "heading": "Jak wyodrębnić strony z PDF za darmo",
+        "steps": [
+          {
+            "title": "Prześlij",
+            "text": "Wybierz plik PDF, który chcesz edytować. Przeciągnij i upuść go w polu powyżej lub wyszukaj na swoim urządzeniu."
+          },
+          {
+            "title": "Wybierz strony",
+            "text": "Wpisz strony, które chcesz zachować – działają zarówno pojedyncze strony, jak i zakresy, na przykład 1, 4, 8-10."
+          },
+          {
+            "title": "Pobierz",
+            "text": "Twój nowy plik PDF tylko z tymi stronami będzie gotowy do pobrania natychmiast. Po zakończeniu pobierania wszystkie pozostałe przesłane przez Ciebie pliki zostaną usunięte z naszego serwera."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Najczęściej zadawane pytania",
+        "items": [
+          {
+            "q": "Jak wyodrębnić strony z pliku PDF?",
+            "a": "Prześlij swój plik PDF, wpisz strony do zachowania (np. 1, 4, 8-10), kliknij „Wyodrębnij strony” i pobierz nowy plik PDF. Cały proces trwa tylko kilka sekund."
+          },
+          {
+            "q": "Jak określić strony?",
+            "a": "Użyj numerów stron liczonych od 1, oddzielonych przecinkami. Możesz łączyć pojedyncze strony i zakresy, na przykład: 1, 4, 8-10."
+          },
+          {
+            "q": "Czy ekstraktor stron PDF jest darmowy?",
+            "a": "Tak. PDFConvertMe jest całkowicie darmowy, bez rejestracji, bez subskrypcji i bez ukrytych opłat."
+          },
+          {
+            "q": "Czy moje pliki są bezpieczne i prywatne?",
+            "a": "Twój plik jest wysyłany przez szyfrowane połączenie (SSL) i przetwarzany automatycznie, bez przeglądania przez nikogo. Przesłane pliki są automatycznie usuwane z naszych serwerów w ciągu kilku godzin."
+          },
+          {
+            "q": "Czy działa na Windows, Mac i urządzeniach mobilnych?",
+            "a": "Tak. PDFConvertMe działa w całości w Twojej przeglądarce, więc działa w każdym systemie operacyjnym i na każdym urządzeniu – Windows, Mac, Linux, Android i iOS."
+          }
+        ]
+      }
+    },
+    "watermarkPdf": {
+      "slug": "watermark-pdf",
+      "title": "Znak wodny PDF — Darmowe narzędzie do znaków wodnych PDF online",
+      "metaDescription": "Dodaj znak wodny do pliku PDF online za darmo. Nanieś tekst taki jak POUFNE na każdą stronę w kilka sekund – bez instalacji, bez rejestracji. Szybko i bezpiecznie.",
+      "h1": "Dodaj znak wodny do PDF ZA DARMO",
+      "subtitle": "Nanieś ukośny tekstowy znak wodny na każdą stronę pliku PDF w kilka sekund – za darmo, online i bezpiecznie.",
+      "paramPlaceholder": "Tekst znaku wodnego, np. POUFNE",
+      "uploader": {
+        "dropText": "Upuść tutaj plik PDF lub kliknij, aby przesłać",
+        "hint": "Maksymalny rozmiar pliku: 20 MB · Twój plik jest przetwarzany bezpiecznie",
+        "button": "Dodaj znak wodny",
+        "converting": "Dodawanie znaku wodnego…",
+        "downloadReady": "Gotowe! Twój plik PDF ze znakiem wodnym jest gotowy.",
+        "download": "Pobierz PDF",
+        "errorGeneric": "Coś poszło nie tak. Spróbuj ponownie.",
+        "errorFileType": "Wybierz plik PDF.",
+        "errorTooLarge": "Ten plik jest za duży. Maksymalny rozmiar to 20 MB."
+      },
+      "howTo": {
+        "heading": "Jak dodać znak wodny do PDF za darmo",
+        "steps": [
+          {
+            "title": "Prześlij",
+            "text": "Wybierz plik PDF, który chcesz edytować. Przeciągnij i upuść go w polu powyżej lub wyszukaj na swoim urządzeniu."
+          },
+          {
+            "title": "Wpisz tekst",
+            "text": "Wpisz żądany tekst znaku wodnego, na przykład swoje imię, datę lub POUFNE."
+          },
+          {
+            "title": "Pobierz",
+            "text": "Twój plik PDF ze znakiem wodnym będzie gotowy do pobrania natychmiast. Po zakończeniu pobierania wszystkie pozostałe przesłane przez Ciebie pliki zostaną usunięte z naszego serwera."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Najczęściej zadawane pytania",
+        "items": [
+          {
+            "q": "Jak dodać znak wodny do pliku PDF?",
+            "a": "Prześlij swój plik PDF, wpisz tekst znaku wodnego, kliknij „Dodaj znak wodny” i pobierz oznaczony plik PDF. Cały proces trwa tylko kilka sekund."
+          },
+          {
+            "q": "Gdzie pojawia się znak wodny?",
+            "a": "Tekst jest umieszczany ukośnie na środku każdej strony, w jasnoszarym i półprzezroczystym kolorze, aby treść pod spodem pozostała czytelna."
+          },
+          {
+            "q": "Czy narzędzie do znaków wodnych PDF jest darmowe?",
+            "a": "Tak. PDFConvertMe jest całkowicie darmowy, bez rejestracji, bez subskrypcji i bez ukrytych opłat."
+          },
+          {
+            "q": "Czy moje pliki są bezpieczne i prywatne?",
+            "a": "Twój plik jest wysyłany przez szyfrowane połączenie (SSL) i przetwarzany automatycznie, bez przeglądania przez nikogo. Przesłane pliki są automatycznie usuwane z naszych serwerów w ciągu kilku godzin."
+          },
+          {
+            "q": "Czy działa na Windows, Mac i urządzeniach mobilnych?",
+            "a": "Tak. PDFConvertMe działa w całości w Twojej przeglądarce, więc działa w każdym systemie operacyjnym i na każdym urządzeniu – Windows, Mac, Linux, Android i iOS."
+          }
+        ]
+      }
+    },
+    "addPageNumbers": {
+      "slug": "add-page-numbers",
+      "title": "Dodaj numery stron do PDF — Darmowe narzędzie online",
+      "metaDescription": "Dodaj numery stron do pliku PDF online za darmo. Ponumeruj każdą stronę w kilka sekund – bez instalacji, bez rejestracji. Szybko i bezpiecznie.",
+      "h1": "Dodaj numery stron do PDF ZA DARMO",
+      "subtitle": "Dodaj numer strony na dole każdej strony pliku PDF w kilka sekund – za darmo, online i bezpiecznie.",
+      "uploader": {
+        "dropText": "Upuść tutaj plik PDF lub kliknij, aby przesłać",
+        "hint": "Maksymalny rozmiar pliku: 20 MB · Twój plik jest przetwarzany bezpiecznie",
+        "button": "Dodaj numery stron",
+        "converting": "Dodawanie numerów stron…",
+        "downloadReady": "Gotowe! Twój ponumerowany plik PDF jest gotowy.",
+        "download": "Pobierz PDF",
+        "errorGeneric": "Coś poszło nie tak. Spróbuj ponownie.",
+        "errorFileType": "Wybierz plik PDF.",
+        "errorTooLarge": "Ten plik jest za duży. Maksymalny rozmiar to 20 MB."
+      },
+      "howTo": {
+        "heading": "Jak dodać numery stron do PDF za darmo",
+        "steps": [
+          {
+            "title": "Prześlij",
+            "text": "Wybierz plik PDF, który chcesz edytować. Przeciągnij i upuść go w polu powyżej lub wyszukaj na swoim urządzeniu."
+          },
+          {
+            "title": "Rozpocznij przetwarzanie",
+            "text": "Nasze darmowe narzędzie online dodaje wyśrodkowany numer strony na dole każdej strony w kilka sekund."
+          },
+          {
+            "title": "Pobierz",
+            "text": "Twój ponumerowany plik PDF będzie gotowy do pobrania natychmiast. Po zakończeniu pobierania wszystkie pozostałe przesłane przez Ciebie pliki zostaną usunięte z naszego serwera."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Najczęściej zadawane pytania",
+        "items": [
+          {
+            "q": "Jak dodać numery stron do pliku PDF?",
+            "a": "Prześlij swój plik PDF, kliknij „Dodaj numery stron” i pobierz ponumerowany plik PDF. Cały proces trwa tylko kilka sekund."
+          },
+          {
+            "q": "Gdzie umieszczane są numery stron?",
+            "a": "Każda strona otrzymuje numer wyśrodkowany na dole, pokazany jako pozycja strony spośród wszystkich (na przykład 3 / 12)."
+          },
+          {
+            "q": "Czy narzędzie do numerowania stron jest darmowe?",
             "a": "Tak. PDFConvertMe jest całkowicie darmowy, bez rejestracji, bez subskrypcji i bez ukrytych opłat."
           },
           {
