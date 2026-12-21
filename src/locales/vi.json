@@ -328,6 +328,98 @@
           {
             "q": "Nó có hoạt động trên Windows, Mac và di động không?",
             "a": "Có. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn, vì vậy nó hoạt động trên mọi hệ điều hành hoặc thiết bị – Windows, Mac, Linux, Android và iOS."
+          },
+          {
+            "q": "Tôi có cần cài đặt gì hoặc đăng ký không?",
+            "a": "Không. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn — không có gì để tải xuống hay cài đặt, và không cần tài khoản hay đăng ký."
+          },
+          {
+            "q": "Số của tôi có còn là số không?",
+            "a": "Có. Các con số được giữ dưới dạng giá trị số, nên bạn có thể tính tổng, sắp xếp và tạo công thức ngay khi mở bảng tính — chúng không bị dán vào dưới dạng văn bản thuần."
+          },
+          {
+            "q": "Độ chính xác của việc chuyển đổi ra sao?",
+            "a": "Độ chính xác phụ thuộc vào cách tạo PDF. Các bảng dựa trên văn bản, có cấu trúc rõ ràng sẽ chuyển đổi rất chính xác, còn bố cục dày đặc hoặc bất quy tắc có thể cần điều chỉnh nhỏ sau đó. Chúng tôi không bao giờ đoán — chỉ đặt văn bản đúng nơi nó xuất hiện trên trang."
+          },
+          {
+            "q": "Tôi nhận được định dạng bảng tính nào?",
+            "a": "Bạn nhận được tệp .xlsx tiêu chuẩn, mở được trong Microsoft Excel, Google Sheets, LibreOffice Calc, Apple Numbers và mọi ứng dụng bảng tính hiện đại khác."
+          },
+          {
+            "q": "Có giới hạn số lượng PDF tôi có thể chuyển đổi không?",
+            "a": "Không. Bạn có thể chuyển đổi bao nhiêu PDF tùy thích, lần lượt từng tệp, hoàn toàn miễn phí và không cần tạo tài khoản."
+          },
+          {
+            "q": "Có giới hạn kích thước tệp không?",
+            "a": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Vì sao chọn PDFConvertMe",
+        "intro": "Trình chuyển đổi PDF sang Excel miễn phí của chúng tôi dựng lại các bảng của bạn thành bảng tính thực sự, có thể chỉnh sửa — chính xác, trong vài giây và không gửi dữ liệu của bạn cho bất kỳ ai.",
+        "items": [
+          {
+            "title": "Riêng tư và an toàn",
+            "text": "Mỗi lần tải lên đều đi qua kết nối được mã hóa (SSL) và tự động bị xóa trong vài giờ. Không ai xem tệp của bạn."
+          },
+          {
+            "title": "Nhanh và chính xác",
+            "text": "Các lần chuyển đổi hoàn tất trong vài giây và giữ nguyên bảng, bố cục và định dạng của bạn trung thực nhất có thể."
+          },
+          {
+            "title": "Hoàn toàn miễn phí",
+            "text": "Mọi công cụ đều miễn phí, không cần đăng ký, không đăng ký thuê bao, không hình mờ và không giới hạn ẩn."
+          },
+          {
+            "title": "Hoạt động trên mọi thiết bị",
+            "text": "PDFConvertMe chạy trong trình duyệt của bạn, nên hoạt động trên Windows, Mac, Linux, Android và iOS — không cần cài đặt gì."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Các trường hợp sử dụng phổ biến",
+        "items": [
+          {
+            "title": "Tài chính và kế toán",
+            "text": "Rút số liệu từ sao kê ngân hàng, hóa đơn và báo cáo tài chính vào một bảng tính mà bạn có thể đối chiếu, tính tổng và kiểm toán."
+          },
+          {
+            "title": "Nhà phân tích và nghiên cứu",
+            "text": "Biến các bảng bị khóa trong báo cáo PDF thành dữ liệu mà bạn có thể lọc, vẽ biểu đồ và tạo pivot."
+          },
+          {
+            "title": "Hành chính và vận hành",
+            "text": "Đưa bảng giá, danh mục tồn kho và lịch trình ra khỏi PDF tĩnh và vào Excel có thể chỉnh sửa."
+          },
+          {
+            "title": "Học sinh và giáo viên",
+            "text": "Trích xuất các bảng dữ liệu từ bài báo học thuật, bộ dữ liệu và sách giáo khoa vào Excel để phân tích, làm bài tập hoặc giảng dạy."
+          },
+          {
+            "title": "Pháp lý và hồ sơ",
+            "text": "Rút các bảng số liệu, ngày tháng và tham chiếu từ hợp đồng, hồ sơ nộp và tài liệu vụ việc vào một bảng tính có thể làm việc được."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Mẹo và hạn chế",
+        "items": [
+          {
+            "title": "Tốt nhất với PDF kỹ thuật số",
+            "text": "Công cụ hoạt động tốt nhất với PDF kỹ thuật số dựa trên văn bản. PDF được quét hoặc chỉ có ảnh không có lớp văn bản, nên có thể chưa chuyển đổi được — tính năng OCR đang được lên kế hoạch."
+          },
+          {
+            "title": "Kích thước tệp",
+            "text": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
+          },
+          {
+            "title": "Tệp của bạn được xóa",
+            "text": "Các tệp đã tải lên được mã hóa khi truyền và tự động xóa khỏi máy chủ của chúng tôi trong vài giờ."
+          },
+          {
+            "title": "Bảng phức tạp",
+            "text": "Các bảng rất phức tạp với ô được gộp hoặc tiêu đề lồng nhau có thể cần chỉnh sửa đôi chút sau khi chuyển đổi."
           }
         ]
       }

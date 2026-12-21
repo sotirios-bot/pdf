@@ -328,6 +328,98 @@
           {
             "q": "Fungerar det på Windows, Mac och mobil?",
             "a": "Ja. PDFConvertMe körs helt i din webbläsare, så det fungerar på vilket operativsystem eller enhet som helst — Windows, Mac, Linux, Android och iOS."
+          },
+          {
+            "q": "Behöver jag installera något eller registrera mig?",
+            "a": "Nej. PDFConvertMe körs helt i din webbläsare — det finns inget att ladda ner eller installera, och inget konto eller någon registrering krävs."
+          },
+          {
+            "q": "Förblir mina siffror siffror?",
+            "a": "Ja. Siffror behålls som numeriska värden, så du kan summera, sortera och bygga formler så fort kalkylbladet öppnas — de klistras inte in som ren text."
+          },
+          {
+            "q": "Hur exakt är konverteringen?",
+            "a": "Noggrannheten beror på hur PDF:en skapades. Rent strukturerade, textbaserade tabeller konverteras mycket exakt, medan täta eller oregelbundna layouter kan behöva mindre justeringar efteråt. Ingenting gissas — vi placerar bara text där den faktiskt visas på sidan."
+          },
+          {
+            "q": "Vilket kalkylbladsformat får jag?",
+            "a": "Du får en standard-.xlsx-fil som öppnas i Microsoft Excel, Google Kalkylark, LibreOffice Calc, Apple Numbers och alla andra moderna kalkylprogram."
+          },
+          {
+            "q": "Finns det en gräns för hur många PDF-filer jag kan konvertera?",
+            "a": "Nej. Du kan konvertera hur många PDF-filer du vill, en efter en, helt gratis och utan att skapa ett konto."
+          },
+          {
+            "q": "Finns det en gräns för filstorleken?",
+            "a": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Varför PDFConvertMe",
+        "intro": "Vår gratis PDF-till-Excel-konverterare bygger om dina tabeller till riktiga, redigerbara kalkylblad — exakt, på några sekunder och utan att skicka dina data till någon.",
+        "items": [
+          {
+            "title": "Privat och säkert",
+            "text": "Varje uppladdning går via en krypterad (SSL) anslutning och raderas automatiskt inom några timmar. Ingen granskar dina filer."
+          },
+          {
+            "title": "Snabbt och exakt",
+            "text": "Konverteringar är klara på några sekunder och bevarar dina tabeller, din layout och formatering så troget som möjligt."
+          },
+          {
+            "title": "Helt gratis",
+            "text": "Varje verktyg är gratis, utan registrering, utan prenumeration, utan vattenstämplar och utan dolda gränser."
+          },
+          {
+            "title": "Fungerar på alla enheter",
+            "text": "PDFConvertMe körs i din webbläsare, så det fungerar på Windows, Mac, Linux, Android och iOS — utan att installera något."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Vanliga användningsområden",
+        "items": [
+          {
+            "title": "Ekonomi och bokföring",
+            "text": "Hämta siffror från kontoutdrag, fakturor och finansiella rapporter till ett kalkylblad som du kan stämma av, summera och granska."
+          },
+          {
+            "title": "Analytiker och forskare",
+            "text": "Förvandla tabeller som är inlåsta i PDF-rapporter till data som du kan filtrera, diagramföra och pivotera."
+          },
+          {
+            "title": "Administration och drift",
+            "text": "Få ut prislistor, lager och scheman ur statiska PDF-filer och in i redigerbart Excel."
+          },
+          {
+            "title": "Studenter och lärare",
+            "text": "Extrahera datatabeller från vetenskapliga artiklar, datamängder och läroböcker till Excel för analys, uppgifter eller undervisning."
+          },
+          {
+            "title": "Juridik och arkiv",
+            "text": "Hämta tabeller med siffror, datum och referenser ur avtal, inlagor och ärendedokument till ett användbart kalkylblad."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips och begränsningar",
+        "items": [
+          {
+            "title": "Bäst med digitala PDF-filer",
+            "text": "Verktyget fungerar bäst med digitala, textbaserade PDF-filer. Skannade eller bildbaserade PDF-filer har inget textlager, så de kanske inte kan konverteras ännu — OCR-stöd är planerat."
+          },
+          {
+            "title": "Filstorlek",
+            "text": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
+          },
+          {
+            "title": "Dina filer raderas",
+            "text": "Uppladdade filer krypteras under överföringen och raderas automatiskt från våra servrar inom några timmar."
+          },
+          {
+            "title": "Komplexa tabeller",
+            "text": "Mycket komplexa tabeller med sammanfogade celler eller nästlade rubriker kan behöva en liten justering efter konverteringen."
           }
         ]
       }

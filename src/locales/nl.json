@@ -328,6 +328,98 @@
           {
             "q": "Werkt het op Windows, Mac en mobiel?",
             "a": "Ja. PDFConvertMe draait volledig in je browser en werkt dus op elk besturingssysteem of apparaat — Windows, Mac, Linux, Android en iOS."
+          },
+          {
+            "q": "Moet ik iets installeren of me aanmelden?",
+            "a": "Nee. PDFConvertMe draait volledig in je browser — er is niets te downloaden of te installeren, en er is geen account of aanmelding nodig."
+          },
+          {
+            "q": "Blijven mijn getallen getallen?",
+            "a": "Ja. Cijfers worden als numerieke waarden bewaard, dus je kunt optellen, sorteren en formules maken zodra de spreadsheet opent — ze worden niet als platte tekst geplakt."
+          },
+          {
+            "q": "Hoe nauwkeurig is de conversie?",
+            "a": "De nauwkeurigheid hangt af van hoe de PDF is gemaakt. Netjes gestructureerde, op tekst gebaseerde tabellen worden zeer nauwkeurig geconverteerd, terwijl dichte of onregelmatige lay-outs achteraf kleine aanpassingen kunnen vereisen. Er wordt nooit iets geraden — we plaatsen tekst alleen waar die echt op de pagina staat."
+          },
+          {
+            "q": "Welk spreadsheetformaat krijg ik?",
+            "a": "Je krijgt een standaard .xlsx-bestand dat opent in Microsoft Excel, Google Spreadsheets, LibreOffice Calc, Apple Numbers en elke andere moderne spreadsheet-app."
+          },
+          {
+            "q": "Is er een limiet aan hoeveel PDF's ik kan converteren?",
+            "a": "Nee. Je kunt zoveel PDF's converteren als je wilt, de een na de ander, volledig gratis en zonder een account aan te maken."
+          },
+          {
+            "q": "Is er een limiet voor de bestandsgrootte?",
+            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Waarom PDFConvertMe",
+        "intro": "Onze gratis PDF-naar-Excel-converter bouwt je tabellen opnieuw op tot echte, bewerkbare spreadsheets — nauwkeurig, in enkele seconden en zonder je gegevens naar iemand te sturen.",
+        "items": [
+          {
+            "title": "Privé en veilig",
+            "text": "Elke upload gaat over een versleutelde (SSL) verbinding en wordt binnen enkele uren automatisch verwijderd. Niemand bekijkt je bestanden."
+          },
+          {
+            "title": "Snel en nauwkeurig",
+            "text": "Conversies zijn in enkele seconden klaar en behouden je tabellen, lay-out en opmaak zo getrouw mogelijk."
+          },
+          {
+            "title": "Helemaal gratis",
+            "text": "Elke tool is gratis, zonder aanmelden, zonder abonnement, zonder watermerken en zonder verborgen limieten."
+          },
+          {
+            "title": "Werkt op elk apparaat",
+            "text": "PDFConvertMe draait in je browser, dus het werkt op Windows, Mac, Linux, Android en iOS — zonder iets te installeren."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Veelvoorkomende toepassingen",
+        "items": [
+          {
+            "title": "Financiën en boekhouding",
+            "text": "Haal cijfers uit bankafschriften, facturen en financiële rapporten naar een spreadsheet die je kunt afstemmen, optellen en controleren."
+          },
+          {
+            "title": "Analisten en onderzoekers",
+            "text": "Zet tabellen die vastzitten in PDF-rapporten om in gegevens die je kunt filteren, in grafieken zetten en draaien."
+          },
+          {
+            "title": "Administratie en operatie",
+            "text": "Haal prijslijsten, voorraden en roosters uit statische PDF's en zet ze in bewerkbaar Excel."
+          },
+          {
+            "title": "Studenten en docenten",
+            "text": "Haal gegevenstabellen uit wetenschappelijke artikelen, datasets en studieboeken naar Excel voor analyse, opdrachten of lesgeven."
+          },
+          {
+            "title": "Juridisch en dossiers",
+            "text": "Haal tabellen met cijfers, datums en verwijzingen uit contracten, stukken en dossiers naar een bruikbare spreadsheet."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips en beperkingen",
+        "items": [
+          {
+            "title": "Het beste met digitale PDF's",
+            "text": "De tool werkt het best met digitale, op tekst gebaseerde PDF's. Gescande of alleen-afbeelding-PDF's hebben geen tekstlaag, dus die kunnen nog niet altijd worden geconverteerd — OCR-ondersteuning is gepland."
+          },
+          {
+            "title": "Bestandsgrootte",
+            "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+          },
+          {
+            "title": "Je bestanden worden verwijderd",
+            "text": "Geüploade bestanden worden tijdens het versturen versleuteld en binnen enkele uren automatisch van onze servers verwijderd."
+          },
+          {
+            "title": "Complexe tabellen",
+            "text": "Zeer complexe tabellen met samengevoegde cellen of geneste kopteksten hebben na de conversie misschien een kleine opschoning nodig."
           }
         ]
       }

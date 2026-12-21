@@ -328,6 +328,98 @@
           {
             "q": "Bu Windows, Mac va mobil qurilmalarda ishlaydimi?",
             "a": "Ha. PDFConvertMe bevosita brauzerda ishlaydi, shuning uchun u har qanday operatsion tizim va qurilma - Windows, Mac, Linux, Android va iOS uchun mos keladi."
+          },
+          {
+            "q": "Biror narsa o'rnatishim yoki ro'yxatdan o'tishim kerakmi?",
+            "a": "Yo'q. PDFConvertMe to'liq brauzeringizda ishlaydi — yuklab olish yoki o'rnatish uchun hech narsa yo'q, hisob yoki ro'yxatdan o'tish talab qilinmaydi."
+          },
+          {
+            "q": "Raqamlarim raqam bo'lib qoladimi?",
+            "a": "Ha. Raqamlar sonli qiymatlar sifatida saqlanadi, shuning uchun elektron jadval ochilishi bilan jamlash, saralash va formulalar yaratishingiz mumkin — ular oddiy matn sifatida joylashtirilmaydi."
+          },
+          {
+            "q": "O'tkazish qanchalik aniq?",
+            "a": "Aniqlik PDF qanday yaratilganiga bog'liq. Yaxshi tuzilgan, matnga asoslangan jadvallar juda aniq o'tkaziladi, zич yoki notekis joylashuvlar esa keyin ozgina tuzatishni talab qilishi mumkin. Biz hech narsani taxmin qilmaymiz — matnni faqat u sahifada haqiqatan ko'ringan joyga qo'yamiz."
+          },
+          {
+            "q": "Qanday elektron jadval formatini olaman?",
+            "a": "Siz Microsoft Excel, Google Sheets, LibreOffice Calc, Apple Numbers va boshqa har qanday zamonaviy elektron jadval ilovasida ochiladigan standart .xlsx faylini olasiz."
+          },
+          {
+            "q": "Qancha PDF o'tkaza olishimga cheklov bormi?",
+            "a": "Yo'q. Istagancha ko'p PDF'ni birin-ketin, mutlaqo bepul va hisob yaratmasdan o'tkazishingiz mumkin."
+          },
+          {
+            "q": "Fayl hajmi chegarasi bormi?",
+            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Nega PDFConvertMe",
+        "intro": "Bizning bepul PDF'dan Excel'ga o'tkazgichimiz jadvallaringizni haqiqiy, tahrirlanadigan elektron jadvallarga qayta quradi — aniq, bir necha soniyada va ma'lumotlaringizni hech kimga yubormasdan.",
+        "items": [
+          {
+            "title": "Maxfiy va xavfsiz",
+            "text": "Har bir yuklash shifrlangan (SSL) ulanish orqali o'tadi va bir necha soat ichida avtomatik o'chiriladi. Fayllaringizni hech kim ko'rib chiqmaydi."
+          },
+          {
+            "title": "Tez va aniq",
+            "text": "O'tkazishlar bir necha soniyada tugaydi va jadvallaringiz, tartibingiz va formatlashni imkon qadar aniq saqlaydi."
+          },
+          {
+            "title": "To'liq bepul",
+            "text": "Har bir vosita bepul — ro'yxatdan o'tishsiz, obunasiz, suv belgisisiz va yashirin cheklovlarsiz."
+          },
+          {
+            "title": "Har qanday qurilmada ishlaydi",
+            "text": "PDFConvertMe brauzeringizda ishlaydi, shuning uchun Windows, Mac, Linux, Android va iOS'da ishlaydi — hech narsa o'rnatmasdan."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Keng tarqalgan foydalanish holatlari",
+        "items": [
+          {
+            "title": "Moliya va buxgalteriya",
+            "text": "Bank ko'chirmalari, hisob-fakturalar va moliyaviy hisobotlardan raqamlarni solishtirish, jamlash va tekshirish mumkin bo'lgan elektron jadvalga chiqaring."
+          },
+          {
+            "title": "Tahlilchilar va tadqiqotchilar",
+            "text": "PDF hisobotlarida qulflangan jadvallarni filtrlash, grafik chizish va pivot qilish mumkin bo'lgan ma'lumotlarga aylantiring."
+          },
+          {
+            "title": "Ma'muriyat va operatsiyalar",
+            "text": "Narxlar ro'yxatlari, inventarlar va jadvallarni statik PDF'lardan tahrirlanadigan Excel'ga chiqaring."
+          },
+          {
+            "title": "Talabalar va o'qituvchilar",
+            "text": "Ilmiy maqolalar, ma'lumotlar to'plamlari va darsliklardan ma'lumot jadvallarini tahlil, topshiriq yoki o'qitish uchun Excel'ga ajratib oling."
+          },
+          {
+            "title": "Yuridik va hujjatlar",
+            "text": "Shartnomalar, arizalar va ish hujjatlaridan raqamlar, sanalar va havolalar jadvallarini qulay elektron jadvalga chiqaring."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Maslahatlar va cheklovlar",
+        "items": [
+          {
+            "title": "Raqamli PDF'lar bilan eng yaxshi ishlaydi",
+            "text": "Vosita matnga asoslangan raqamli PDF'lar bilan eng yaxshi ishlaydi. Skanerlangan yoki faqat rasmli PDF'larda matn qatlami yo'q, shuning uchun ular hali o'tkazilmasligi mumkin — OCR qo'llab-quvvatlashi rejalashtirilgan."
+          },
+          {
+            "title": "Fayl hajmi",
+            "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+          },
+          {
+            "title": "Fayllaringiz o'chiriladi",
+            "text": "Yuklangan fayllar uzatish vaqtida shifrlanadi va bir necha soat ichida serverlarimizdan avtomatik o'chiriladi."
+          },
+          {
+            "title": "Murakkab jadvallar",
+            "text": "Birlashtirilgan katakchalari yoki ichki sarlavhalari bo'lgan juda murakkab jadvallar o'tkazishdan keyin bir oz tartibga solishni talab qilishi mumkin."
           }
         ]
       }

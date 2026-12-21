@@ -328,6 +328,98 @@
           {
             "q": "Czy działa na Windows, Mac i urządzeniach mobilnych?",
             "a": "Tak. PDFConvertMe działa w całości w Twojej przeglądarce, więc działa w każdym systemie operacyjnym i na każdym urządzeniu – Windows, Mac, Linux, Android i iOS."
+          },
+          {
+            "q": "Czy muszę coś instalować lub się rejestrować?",
+            "a": "Nie. PDFConvertMe działa w całości w Twojej przeglądarce – nie ma nic do pobrania ani instalowania, a konto ani rejestracja nie są wymagane."
+          },
+          {
+            "q": "Czy moje liczby pozostaną liczbami?",
+            "a": "Tak. Wartości są zachowywane jako liczby, więc możesz sumować, sortować i tworzyć formuły zaraz po otwarciu arkusza — nie są wklejane jako zwykły tekst."
+          },
+          {
+            "q": "Jak dokładna jest konwersja?",
+            "a": "Dokładność zależy od tego, jak utworzono PDF. Czysto ustrukturyzowane, tekstowe tabele konwertują się bardzo dokładnie, a gęste lub nieregularne układy mogą wymagać drobnych poprawek. Niczego nie zgadujemy — umieszczamy tekst tylko tam, gdzie faktycznie pojawia się na stronie."
+          },
+          {
+            "q": "Jaki format arkusza otrzymam?",
+            "a": "Otrzymasz standardowy plik .xlsx, który otwiera się w Microsoft Excel, Arkuszach Google, LibreOffice Calc, Apple Numbers i każdej innej nowoczesnej aplikacji arkuszy kalkulacyjnych."
+          },
+          {
+            "q": "Czy jest limit liczby plików PDF, które mogę przekonwertować?",
+            "a": "Nie. Możesz konwertować dowolną liczbę plików PDF, jeden po drugim, całkowicie za darmo i bez zakładania konta."
+          },
+          {
+            "q": "Czy jest limit rozmiaru pliku?",
+            "a": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Dlaczego warto wybrać PDFConvertMe",
+        "intro": "Nasz darmowy konwerter PDF na Excel odtwarza Twoje tabele w prawdziwe, edytowalne arkusze — dokładnie, w kilka sekund i bez wysyłania Twoich danych komukolwiek.",
+        "items": [
+          {
+            "title": "Prywatnie i bezpiecznie",
+            "text": "Każdy plik jest przesyłany szyfrowanym połączeniem (SSL) i automatycznie usuwany w ciągu kilku godzin. Nikt nie przegląda Twoich plików."
+          },
+          {
+            "title": "Szybko i dokładnie",
+            "text": "Konwersje kończą się w kilka sekund i zachowują tabele, układ i formatowanie tak wiernie, jak to możliwe."
+          },
+          {
+            "title": "Całkowicie za darmo",
+            "text": "Każde narzędzie jest darmowe – bez rejestracji, bez subskrypcji, bez znaków wodnych i bez ukrytych limitów."
+          },
+          {
+            "title": "Działa na każdym urządzeniu",
+            "text": "PDFConvertMe działa w przeglądarce, więc działa w systemach Windows, Mac, Linux, Android i iOS – bez instalowania czegokolwiek."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Typowe zastosowania",
+        "items": [
+          {
+            "title": "Finanse i księgowość",
+            "text": "Przenieś kwoty z wyciągów bankowych, faktur i raportów finansowych do arkusza, który możesz uzgadniać, sumować i audytować."
+          },
+          {
+            "title": "Analitycy i badacze",
+            "text": "Zamień tabele uwięzione w raportach PDF w dane, które możesz filtrować, wykreślać i analizować w tabelach przestawnych."
+          },
+          {
+            "title": "Administracja i operacje",
+            "text": "Wyciągnij cenniki, inwentarze i harmonogramy ze statycznych plików PDF do edytowalnego Excela."
+          },
+          {
+            "title": "Studenci i nauczyciele",
+            "text": "Wyodrębniaj tabele danych z artykułów naukowych, zbiorów danych i podręczników do Excela na potrzeby analizy, zajęć lub nauczania."
+          },
+          {
+            "title": "Prawo i dokumentacja",
+            "text": "Wyciągaj tabele z kwotami, datami i odniesieniami z umów, pism i akt spraw do użytecznego arkusza."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Wskazówki i ograniczenia",
+        "items": [
+          {
+            "title": "Najlepiej z cyfrowymi plikami PDF",
+            "text": "Narzędzie działa najlepiej z cyfrowymi plikami PDF opartymi na tekście. Zeskanowane lub wyłącznie obrazowe pliki PDF nie mają warstwy tekstowej, więc mogą się jeszcze nie konwertować — obsługa OCR jest planowana."
+          },
+          {
+            "title": "Rozmiar pliku",
+            "text": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+          },
+          {
+            "title": "Twoje pliki są usuwane",
+            "text": "Przesłane pliki są szyfrowane podczas przesyłania i automatycznie usuwane z naszych serwerów w ciągu kilku godzin."
+          },
+          {
+            "title": "Złożone tabele",
+            "text": "Bardzo złożone tabele ze scalonymi komórkami lub zagnieżdżonymi nagłówkami mogą wymagać drobnych poprawek po konwersji."
           }
         ]
       }

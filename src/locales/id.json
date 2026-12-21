@@ -328,6 +328,98 @@
           {
             "q": "Apakah berfungsi di Windows, Mac, dan ponsel?",
             "a": "Ya. PDFConvertMe berjalan sepenuhnya di browser Anda, jadi berfungsi di sistem operasi atau perangkat apa pun – Windows, Mac, Linux, Android, dan iOS."
+          },
+          {
+            "q": "Apakah saya perlu memasang sesuatu atau mendaftar?",
+            "a": "Tidak. PDFConvertMe berjalan sepenuhnya di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
+          },
+          {
+            "q": "Apakah angka saya tetap menjadi angka?",
+            "a": "Ya. Angka dipertahankan sebagai nilai numerik, jadi Anda bisa menjumlahkan, mengurutkan, dan membuat rumus begitu spreadsheet terbuka — tidak ditempel sebagai teks biasa."
+          },
+          {
+            "q": "Seberapa akurat konversinya?",
+            "a": "Akurasi tergantung pada cara PDF dibuat. Tabel berbasis teks yang terstruktur rapi dikonversi dengan sangat akurat, sedangkan tata letak padat atau tidak beraturan mungkin perlu sedikit penyesuaian setelahnya. Tidak ada yang ditebak — kami hanya menempatkan teks di tempat yang benar-benar muncul di halaman."
+          },
+          {
+            "q": "Format spreadsheet apa yang saya dapat?",
+            "a": "Anda mendapat berkas .xlsx standar yang bisa dibuka di Microsoft Excel, Google Sheets, LibreOffice Calc, Apple Numbers, dan aplikasi spreadsheet modern lainnya."
+          },
+          {
+            "q": "Apakah ada batasan berapa banyak PDF yang bisa saya konversi?",
+            "a": "Tidak. Anda bisa mengonversi sebanyak mungkin PDF, satu demi satu, sepenuhnya gratis dan tanpa membuat akun."
+          },
+          {
+            "q": "Apakah ada batas ukuran berkas?",
+            "a": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Mengapa memakai PDFConvertMe",
+        "intro": "Konverter PDF ke Excel gratis kami menyusun ulang tabel Anda menjadi spreadsheet nyata yang bisa diedit — akurat, dalam hitungan detik, dan tanpa mengirim data Anda ke siapa pun.",
+        "items": [
+          {
+            "title": "Privat dan aman",
+            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau berkas Anda."
+          },
+          {
+            "title": "Cepat dan akurat",
+            "text": "Konversi selesai dalam hitungan detik dan mempertahankan tabel, tata letak, dan format Anda sesetia mungkin."
+          },
+          {
+            "title": "Sepenuhnya gratis",
+            "text": "Setiap alat gratis tanpa pendaftaran, tanpa langganan, tanpa tanda air, dan tanpa batas tersembunyi."
+          },
+          {
+            "title": "Berfungsi di semua perangkat",
+            "text": "PDFConvertMe berjalan di peramban Anda, jadi berfungsi di Windows, Mac, Linux, Android, dan iOS — tanpa memasang apa pun."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Kasus penggunaan umum",
+        "items": [
+          {
+            "title": "Keuangan dan akuntansi",
+            "text": "Tarik angka dari rekening koran, faktur, dan laporan keuangan ke spreadsheet yang bisa Anda rekonsiliasi, totalkan, dan audit."
+          },
+          {
+            "title": "Analis dan peneliti",
+            "text": "Ubah tabel yang terkunci di dalam laporan PDF menjadi data yang bisa Anda saring, grafikkan, dan pivot."
+          },
+          {
+            "title": "Administrasi dan operasi",
+            "text": "Keluarkan daftar harga, inventaris, dan jadwal dari PDF statis ke Excel yang bisa diedit."
+          },
+          {
+            "title": "Pelajar dan pendidik",
+            "text": "Ekstrak tabel data dari makalah akademis, kumpulan data, dan buku teks ke Excel untuk analisis, tugas, atau pengajaran."
+          },
+          {
+            "title": "Hukum dan arsip",
+            "text": "Tarik tabel angka, tanggal, dan referensi dari kontrak, berkas, dan dokumen perkara ke spreadsheet yang bisa dikerjakan."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips dan batasan",
+        "items": [
+          {
+            "title": "Terbaik dengan PDF digital",
+            "text": "Alat ini bekerja paling baik dengan PDF digital berbasis teks. PDF hasil pindaian atau hanya gambar tidak memiliki lapisan teks, jadi mungkin belum bisa dikonversi — dukungan OCR sedang direncanakan."
+          },
+          {
+            "title": "Ukuran berkas",
+            "text": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+          },
+          {
+            "title": "Berkas Anda dihapus",
+            "text": "Berkas yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+          },
+          {
+            "title": "Tabel kompleks",
+            "text": "Tabel yang sangat kompleks dengan sel yang digabung atau header bertingkat mungkin perlu sedikit dirapikan setelah konversi."
           }
         ]
       }

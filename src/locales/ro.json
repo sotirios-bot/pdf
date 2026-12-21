@@ -328,6 +328,98 @@
           {
             "q": "Funcționează pe Windows, Mac și mobil?",
             "a": "Da. PDFConvertMe rulează în întregime în browserul tău, așa că funcționează pe orice sistem de operare sau dispozitiv — Windows, Mac, Linux, Android și iOS."
+          },
+          {
+            "q": "Trebuie să instalez ceva sau să mă înregistrez?",
+            "a": "Nu. PDFConvertMe rulează în întregime în browserul tău — nu ai nimic de descărcat sau de instalat și nu este nevoie de cont sau înregistrare."
+          },
+          {
+            "q": "Numerele mele vor rămâne numere?",
+            "a": "Da. Cifrele sunt păstrate ca valori numerice, așa că poți aduna, sorta și crea formule imediat ce se deschide foaia de calcul — nu sunt lipite ca text simplu."
+          },
+          {
+            "q": "Cât de precisă este conversia?",
+            "a": "Precizia depinde de modul în care a fost creat PDF-ul. Tabelele bine structurate, bazate pe text, se convertesc foarte precis, în timp ce aspectele dense sau neregulate pot necesita mici ajustări ulterioare. Nu ghicim nimic — plasăm textul doar acolo unde apare cu adevărat pe pagină."
+          },
+          {
+            "q": "Ce format de foaie de calcul primesc?",
+            "a": "Primești un fișier .xlsx standard care se deschide în Microsoft Excel, Google Sheets, LibreOffice Calc, Apple Numbers și orice altă aplicație modernă de foi de calcul."
+          },
+          {
+            "q": "Există o limită a numărului de PDF-uri pe care le pot converti?",
+            "a": "Nu. Poți converti oricâte PDF-uri dorești, unul după altul, complet gratuit și fără a crea un cont."
+          },
+          {
+            "q": "Există o limită de dimensiune a fișierului?",
+            "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "De ce să folosești PDFConvertMe",
+        "intro": "Convertorul nostru gratuit PDF în Excel reconstruiește tabelele tale în foi de calcul reale, editabile — cu precizie, în câteva secunde și fără a trimite datele tale cuiva.",
+        "items": [
+          {
+            "title": "Privat și sigur",
+            "text": "Fiecare încărcare trece printr-o conexiune criptată (SSL) și este ștearsă automat în câteva ore. Nimeni nu îți examinează fișierele."
+          },
+          {
+            "title": "Rapid și precis",
+            "text": "Conversiile se termină în câteva secunde și păstrează tabelele, aspectul și formatarea cât mai fidel posibil."
+          },
+          {
+            "title": "Complet gratuit",
+            "text": "Fiecare instrument este gratuit, fără înregistrare, fără abonament, fără filigrane și fără limite ascunse."
+          },
+          {
+            "title": "Funcționează pe orice dispozitiv",
+            "text": "PDFConvertMe rulează în browserul tău, așa că funcționează pe Windows, Mac, Linux, Android și iOS — fără a instala nimic."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Cazuri de utilizare frecvente",
+        "items": [
+          {
+            "title": "Finanțe și contabilitate",
+            "text": "Extrage cifre din extrase bancare, facturi și rapoarte financiare într-o foaie de calcul pe care o poți reconcilia, totaliza și audita."
+          },
+          {
+            "title": "Analiști și cercetători",
+            "text": "Transformă tabelele blocate în rapoarte PDF în date pe care le poți filtra, reprezenta grafic și analiza cu tabele pivot."
+          },
+          {
+            "title": "Administrație și operațiuni",
+            "text": "Scoate listele de prețuri, inventarele și programele din PDF-uri statice și pune-le într-un Excel editabil."
+          },
+          {
+            "title": "Studenți și profesori",
+            "text": "Extrage tabele de date din articole academice, seturi de date și manuale în Excel pentru analiză, teme sau predare."
+          },
+          {
+            "title": "Juridic și evidențe",
+            "text": "Extrage tabele cu cifre, date și referințe din contracte, acte și documente de caz într-o foaie de calcul utilizabilă."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Sfaturi și limitări",
+        "items": [
+          {
+            "title": "Cel mai bine cu PDF-uri digitale",
+            "text": "Instrumentul funcționează cel mai bine cu PDF-uri digitale bazate pe text. PDF-urile scanate sau care conțin doar imagini nu au un strat de text, așa că este posibil să nu se convertească încă — suportul OCR este planificat."
+          },
+          {
+            "title": "Dimensiunea fișierului",
+            "text": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+          },
+          {
+            "title": "Fișierele tale sunt șterse",
+            "text": "Fișierele încărcate sunt criptate în tranzit și șterse automat de pe serverele noastre în câteva ore."
+          },
+          {
+            "title": "Tabele complexe",
+            "text": "Tabelele foarte complexe cu celule îmbinate sau anteturi imbricate pot necesita o mică ajustare după conversie."
           }
         ]
       }

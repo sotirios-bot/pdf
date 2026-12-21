@@ -328,6 +328,98 @@
           {
             "q": "Funziona su Windows, Mac e dispositivi mobili?",
             "a": "Sì. PDFConvertMe funziona interamente nel tuo browser, quindi funziona su qualsiasi sistema operativo o dispositivo: Windows, Mac, Linux, Android e iOS."
+          },
+          {
+            "q": "Devo installare qualcosa o registrarmi?",
+            "a": "No. PDFConvertMe gira interamente nel tuo browser: non c'è nulla da scaricare o installare e non serve alcun account né registrazione."
+          },
+          {
+            "q": "I miei numeri resteranno numeri?",
+            "a": "Sì. Le cifre vengono mantenute come valori numerici, così puoi sommare, ordinare e creare formule non appena il foglio di calcolo si apre — non vengono incollate come testo semplice."
+          },
+          {
+            "q": "Quanto è accurata la conversione?",
+            "a": "L'accuratezza dipende da come è stato creato il PDF. Le tabelle basate su testo e ben strutturate si convertono con grande precisione, mentre i layout densi o irregolari possono richiedere piccoli ritocchi. Non viene mai indovinato nulla: posizioniamo il testo solo dove appare davvero nella pagina."
+          },
+          {
+            "q": "Che formato di foglio di calcolo ottengo?",
+            "a": "Ottieni un file .xlsx standard che si apre in Microsoft Excel, Google Fogli, LibreOffice Calc, Apple Numbers e qualsiasi altra applicazione di fogli di calcolo moderna."
+          },
+          {
+            "q": "C'è un limite al numero di PDF che posso convertire?",
+            "a": "No. Puoi convertire tutti i PDF che vuoi, uno dopo l'altro, in modo totalmente gratuito e senza creare un account."
+          },
+          {
+            "q": "C'è un limite di dimensione del file?",
+            "a": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Perché usare PDFConvertMe",
+        "intro": "Il nostro convertitore gratuito da PDF a Excel ricostruisce le tue tabelle in veri fogli di calcolo modificabili — con precisione, in pochi secondi e senza inviare i tuoi dati a nessuno.",
+        "items": [
+          {
+            "title": "Privato e sicuro",
+            "text": "Ogni caricamento viaggia su una connessione cifrata (SSL) e viene eliminato automaticamente entro poche ore. Nessuno esamina i tuoi file."
+          },
+          {
+            "title": "Veloce e preciso",
+            "text": "Le conversioni finiscono in pochi secondi e conservano tabelle, impaginazione e formattazione il più fedelmente possibile."
+          },
+          {
+            "title": "Completamente gratis",
+            "text": "Ogni strumento è gratis, senza registrazione, senza abbonamento, senza filigrane e senza limiti nascosti."
+          },
+          {
+            "title": "Funziona su ogni dispositivo",
+            "text": "PDFConvertMe gira nel tuo browser, quindi funziona su Windows, Mac, Linux, Android e iOS, senza installare nulla."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Casi d'uso comuni",
+        "items": [
+          {
+            "title": "Finanza e contabilità",
+            "text": "Estrai cifre da estratti conto, fatture e report finanziari in un foglio di calcolo che puoi riconciliare, totalizzare e verificare."
+          },
+          {
+            "title": "Analisti e ricercatori",
+            "text": "Trasforma le tabelle intrappolate nei report PDF in dati che puoi filtrare, rappresentare in grafici e analizzare con le tabelle pivot."
+          },
+          {
+            "title": "Amministrazione e operazioni",
+            "text": "Porta listini prezzi, inventari e calendari fuori dai PDF statici e dentro un Excel modificabile."
+          },
+          {
+            "title": "Studenti e docenti",
+            "text": "Estrai tabelle di dati da articoli accademici, dataset e libri di testo in Excel per analisi, compiti o insegnamento."
+          },
+          {
+            "title": "Legale e archivi",
+            "text": "Estrai tabelle di cifre, date e riferimenti da contratti, atti e documenti di causa in un foglio di calcolo utilizzabile."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Consigli e limiti",
+        "items": [
+          {
+            "title": "Ideale con i PDF digitali",
+            "text": "Lo strumento funziona meglio con i PDF digitali basati su testo. I PDF scansionati o composti solo da immagini non hanno un livello di testo, quindi potrebbero non convertirsi ancora — il supporto OCR è previsto."
+          },
+          {
+            "title": "Dimensione del file",
+            "text": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
+          },
+          {
+            "title": "I tuoi file vengono eliminati",
+            "text": "I file caricati sono cifrati durante il trasferimento ed eliminati automaticamente dai nostri server entro poche ore."
+          },
+          {
+            "title": "Tabelle complesse",
+            "text": "Le tabelle molto complesse con celle unite o intestazioni annidate potrebbero richiedere una piccola sistemazione dopo la conversione."
           }
         ]
       }
