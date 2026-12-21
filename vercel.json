@@ -4,6 +4,14 @@
   "outputDirectory": "public",
   "cleanUrls": true,
   "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "pdfconvertme.com" }],
+      "destination": "https://www.pdfconvertme.com/:path*",
+      "permanent": true
+    }
+  ],
   "functions": {
     "api/convert.js": {
       "maxDuration": 30

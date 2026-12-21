@@ -12,7 +12,7 @@ const OUT = path.join(__dirname, "public");
 // ----- Site configuration -------------------------------------------------
 const config = {
   // Used for canonical URLs / hreflang / sitemap. Update to your real domain.
-  baseUrl: "https://pdfconvertme.com",
+  baseUrl: "https://www.pdfconvertme.com",
   // Google AdSense publisher id (also in the head meta tag). Used for ads.txt.
   adsensePublisherId: "pub-5220550180754289",
   defaultLocale: "en",

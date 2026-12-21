@@ -20,6 +20,12 @@
   --max: 960px;
 }
 
+/* The HTML `hidden` attribute only sets display:none at user-agent specificity,
+   so any element with its own `display` rule (e.g. .btn-download) would otherwise
+   stay visible. Enforce it globally so the download button, file name, etc. stay
+   hidden until JS reveals them. */
+[hidden] { display: none !important; }
+
 * { box-sizing: border-box; }
 
 body {
@@ -244,7 +250,9 @@ body {
   cursor: pointer;
 }
 .btn-primary:hover:not(:disabled) { background: var(--primary-dark); }
-.btn-primary:disabled { opacity: 0.5; cursor: not-allowed; }
+/* Distinct, intentional "not ready yet" look — a muted grey, not a faded brand
+   button (which read as broken). The active button stays solid brand. */
+.btn-primary:disabled { background: #e8eaed; color: #9aa1ac; cursor: not-allowed; }
 
 .trust-note {
   text-align: center;
