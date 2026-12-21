@@ -1002,6 +1002,102 @@
           {
             "q": "Apakah berfungsi di Windows, Mac, dan ponsel?",
             "a": "Ya. PDFConvertMe berjalan sepenuhnya di browser Anda, jadi berfungsi di sistem operasi atau perangkat apa pun – Windows, Mac, Linux, Android, dan iOS."
+          },
+          {
+            "q": "Apakah saya perlu memasang sesuatu atau mendaftar?",
+            "a": "Tidak. PDFConvertMe berjalan sepenuhnya di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
+          },
+          {
+            "q": "Apakah ada batas ukuran berkas?",
+            "a": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+          },
+          {
+            "q": "Apakah kualitas menurun?",
+            "a": "Kami mengoptimalkan struktur internal PDF alih-alih mengompres ulang gambar secara agresif, jadi teks tetap tajam dan dokumen tetap terlihat baik."
+          },
+          {
+            "q": "Mengapa PDF saya tidak banyak mengecil?",
+            "a": "Jika PDF Anda sudah dioptimalkan atau sebagian besar berupa gambar resolusi tinggi, mungkin sedikit yang bisa dihapus. Dalam hal itu kami mengembalikan aslinya tanpa perubahan, bukan berkas yang lebih besar."
+          },
+          {
+            "q": "Apakah kompresi mengubah berkas asli saya?",
+            "a": "Tidak. Anda tetap punya aslinya — kompresi hanya memengaruhi salinan baru yang Anda unduh, jadi tidak ada yang perlu dibatalkan."
+          },
+          {
+            "q": "Bisakah saya mengompres beberapa PDF sekaligus?",
+            "a": "Anda mengompres satu PDF dalam satu waktu. Jika ingin satu berkas lebih kecil dari beberapa PDF, gabungkan dulu dengan alat Gabungkan PDF kami lalu kompres hasilnya."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Mengapa memakai PDFConvertMe",
+        "intro": "Kompresor PDF gratis kami memperkecil berkas Anda agar lebih mudah dikirim lewat email, diunggah, dan disimpan — dalam hitungan detik, langsung di peramban — dan kami tidak pernah mengembalikan berkas yang lebih besar dari aslinya.",
+        "items": [
+          {
+            "title": "Privat dan aman",
+            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau berkas Anda."
+          },
+          {
+            "title": "Cepat dan akurat",
+            "text": "Konversi selesai dalam hitungan detik dan mempertahankan tabel, tata letak, dan format Anda sesetia mungkin."
+          },
+          {
+            "title": "Sepenuhnya gratis",
+            "text": "Setiap alat gratis tanpa pendaftaran, tanpa langganan, tanpa tanda air, dan tanpa batas tersembunyi."
+          },
+          {
+            "title": "Berfungsi di semua perangkat",
+            "text": "PDFConvertMe berjalan di peramban Anda, jadi berfungsi di Windows, Mac, Linux, Android, dan iOS — tanpa memasang apa pun."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Kasus penggunaan umum",
+        "items": [
+          {
+            "title": "Lampiran email",
+            "text": "Buat PDF besar berada di bawah batas lampiran penyedia email Anda agar benar-benar terkirim."
+          },
+          {
+            "title": "Unggahan lebih cepat",
+            "text": "Kompres laporan dan portofolio sebelum mengunggahnya ke portal, formulir, atau lamaran kerja."
+          },
+          {
+            "title": "Web dan berbagi",
+            "text": "Buat PDF lebih ringan agar cepat terbuka bagi pengguna koneksi lambat atau data seluler."
+          },
+          {
+            "title": "Penyimpanan dan arsip",
+            "text": "Simpan banyak dokumen tanpa memenuhi drive, kotak masuk, atau kuota awan Anda."
+          },
+          {
+            "title": "Portal pemerintah dan bank",
+            "text": "Sesuaikan formulir pindaian dan dokumen pendukung dengan batas ukuran ketat situs e-government dan perbankan."
+          },
+          {
+            "title": "Dokumen pindaian",
+            "text": "Perkecil ukuran PDF pindaian yang berat agar praktis dikirim dan disimpan."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips dan batasan",
+        "items": [
+          {
+            "title": "Terbaik dengan PDF digital",
+            "text": "Alat ini bekerja paling baik dengan PDF digital berbasis teks. PDF hasil pindaian atau hanya gambar tidak memiliki lapisan teks, jadi mungkin belum bisa dikonversi — dukungan OCR sedang direncanakan."
+          },
+          {
+            "title": "Ukuran berkas",
+            "text": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+          },
+          {
+            "title": "Berkas Anda dihapus",
+            "text": "Berkas yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+          },
+          {
+            "title": "Seberapa kecil jadinya",
+            "text": "Penghematan tergantung berkasnya. PDF yang belum dioptimalkan bisa menyusut banyak, sedangkan yang sangat dioptimalkan atau penuh gambar menyusut lebih sedikit."
           }
         ]
       }

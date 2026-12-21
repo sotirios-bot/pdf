@@ -1002,6 +1002,102 @@
           {
             "q": "Nó có hoạt động trên Windows, Mac và di động không?",
             "a": "Có. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn, vì vậy nó hoạt động trên mọi hệ điều hành hoặc thiết bị – Windows, Mac, Linux, Android và iOS."
+          },
+          {
+            "q": "Tôi có cần cài đặt gì hoặc đăng ký không?",
+            "a": "Không. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn — không có gì để tải xuống hay cài đặt, và không cần tài khoản hay đăng ký."
+          },
+          {
+            "q": "Có giới hạn kích thước tệp không?",
+            "a": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
+          },
+          {
+            "q": "Chất lượng có giảm không?",
+            "a": "Chúng tôi tối ưu cấu trúc bên trong của PDF thay vì nén lại ảnh một cách quá mạnh, nên chữ vẫn sắc nét và tài liệu vẫn trông đúng."
+          },
+          {
+            "q": "Vì sao PDF của tôi không nhỏ đi nhiều?",
+            "a": "Nếu PDF của bạn đã được tối ưu hoặc chủ yếu là ảnh độ phân giải cao, có thể còn rất ít thứ để loại bỏ. Khi đó chúng tôi trả lại bản gốc không đổi thay vì một tệp lớn hơn."
+          },
+          {
+            "q": "Nén có thay đổi tệp gốc của tôi không?",
+            "a": "Không. Bạn vẫn giữ bản gốc — việc nén chỉ ảnh hưởng đến bản sao mới bạn tải về, nên không có gì phải hoàn tác."
+          },
+          {
+            "q": "Tôi có thể nén nhiều PDF cùng lúc không?",
+            "a": "Bạn nén từng PDF một. Nếu muốn một tệp nhỏ hơn từ nhiều PDF, hãy gộp chúng trước bằng công cụ Gộp PDF của chúng tôi rồi nén kết quả."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Vì sao chọn PDFConvertMe",
+        "intro": "Trình nén PDF miễn phí của chúng tôi thu nhỏ tệp của bạn để dễ gửi email, tải lên và lưu trữ hơn — trong vài giây, ngay trong trình duyệt — và chúng tôi không bao giờ trả về tệp lớn hơn tệp ban đầu.",
+        "items": [
+          {
+            "title": "Riêng tư và an toàn",
+            "text": "Mỗi lần tải lên đều đi qua kết nối được mã hóa (SSL) và tự động bị xóa trong vài giờ. Không ai xem tệp của bạn."
+          },
+          {
+            "title": "Nhanh và chính xác",
+            "text": "Các lần chuyển đổi hoàn tất trong vài giây và giữ nguyên bảng, bố cục và định dạng của bạn trung thực nhất có thể."
+          },
+          {
+            "title": "Hoàn toàn miễn phí",
+            "text": "Mọi công cụ đều miễn phí, không cần đăng ký, không đăng ký thuê bao, không hình mờ và không giới hạn ẩn."
+          },
+          {
+            "title": "Hoạt động trên mọi thiết bị",
+            "text": "PDFConvertMe chạy trong trình duyệt của bạn, nên hoạt động trên Windows, Mac, Linux, Android và iOS — không cần cài đặt gì."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Các trường hợp sử dụng phổ biến",
+        "items": [
+          {
+            "title": "Tệp đính kèm email",
+            "text": "Đưa một PDF cồng kềnh xuống dưới giới hạn đính kèm của nhà cung cấp email để nó thực sự gửi được."
+          },
+          {
+            "title": "Tải lên nhanh hơn",
+            "text": "Nén báo cáo và hồ sơ trước khi tải lên cổng thông tin, biểu mẫu hoặc đơn xin việc."
+          },
+          {
+            "title": "Web và chia sẻ",
+            "text": "Làm PDF nhẹ hơn để mở nhanh với người dùng mạng chậm hoặc dữ liệu di động."
+          },
+          {
+            "title": "Lưu trữ và lưu kho",
+            "text": "Giữ các bộ tài liệu lớn mà không làm đầy ổ đĩa, hộp thư hay hạn mức đám mây."
+          },
+          {
+            "title": "Cổng chính phủ và ngân hàng",
+            "text": "Đưa biểu mẫu quét và tài liệu kèm theo xuống dưới giới hạn kích thước nghiêm ngặt của các trang chính phủ điện tử và ngân hàng."
+          },
+          {
+            "title": "Tài liệu quét",
+            "text": "Giảm kích thước các PDF quét nặng để tiện gửi và lưu trữ."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Mẹo và hạn chế",
+        "items": [
+          {
+            "title": "Tốt nhất với PDF kỹ thuật số",
+            "text": "Công cụ hoạt động tốt nhất với PDF kỹ thuật số dựa trên văn bản. PDF được quét hoặc chỉ có ảnh không có lớp văn bản, nên có thể chưa chuyển đổi được — tính năng OCR đang được lên kế hoạch."
+          },
+          {
+            "title": "Kích thước tệp",
+            "text": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
+          },
+          {
+            "title": "Tệp của bạn được xóa",
+            "text": "Các tệp đã tải lên được mã hóa khi truyền và tự động xóa khỏi máy chủ của chúng tôi trong vài giờ."
+          },
+          {
+            "title": "Thu nhỏ được bao nhiêu",
+            "text": "Mức tiết kiệm tùy vào tệp. PDF chưa được tối ưu có thể nhỏ đi nhiều, còn PDF đã tối ưu kỹ hoặc nhiều ảnh thì nhỏ đi ít hơn."
           }
         ]
       }

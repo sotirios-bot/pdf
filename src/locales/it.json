@@ -1002,6 +1002,102 @@
           {
             "q": "Funziona su Windows, Mac e dispositivi mobili?",
             "a": "Sì. PDFConvertMe funziona interamente nel tuo browser, quindi funziona su qualsiasi sistema operativo o dispositivo: Windows, Mac, Linux, Android e iOS."
+          },
+          {
+            "q": "Devo installare qualcosa o registrarmi?",
+            "a": "No. PDFConvertMe gira interamente nel tuo browser: non c'è nulla da scaricare o installare e non serve alcun account né registrazione."
+          },
+          {
+            "q": "C'è un limite di dimensione del file?",
+            "a": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
+          },
+          {
+            "q": "La qualità peggiora?",
+            "a": "Ottimizziamo la struttura interna del PDF invece di ricomprimere le immagini in modo aggressivo, quindi il testo resta nitido e il documento continua a essere corretto."
+          },
+          {
+            "q": "Perché il mio PDF non si è ridotto molto?",
+            "a": "Se il tuo PDF è già ottimizzato o è fatto soprattutto di immagini ad alta risoluzione, potrebbe esserci poco da rimuovere. In quel caso restituiamo l'originale invariato invece di un file più grande."
+          },
+          {
+            "q": "La compressione modifica il mio file originale?",
+            "a": "No. Mantieni l'originale: la compressione riguarda solo la nuova copia che scarichi, quindi non c'è nulla da annullare."
+          },
+          {
+            "q": "Posso comprimere più PDF insieme?",
+            "a": "Comprimi un PDF alla volta. Se vuoi un unico file più piccolo da più PDF, uniscili prima con il nostro strumento Unisci PDF e poi comprimi il risultato."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Perché usare PDFConvertMe",
+        "intro": "Il nostro compressore PDF gratuito riduce il tuo file per renderlo più facile da inviare via email, caricare e archiviare — in pochi secondi, direttamente nel browser — e non restituiamo mai un file più grande dell'originale.",
+        "items": [
+          {
+            "title": "Privato e sicuro",
+            "text": "Ogni caricamento viaggia su una connessione cifrata (SSL) e viene eliminato automaticamente entro poche ore. Nessuno esamina i tuoi file."
+          },
+          {
+            "title": "Veloce e preciso",
+            "text": "Le conversioni finiscono in pochi secondi e conservano tabelle, impaginazione e formattazione il più fedelmente possibile."
+          },
+          {
+            "title": "Completamente gratis",
+            "text": "Ogni strumento è gratis, senza registrazione, senza abbonamento, senza filigrane e senza limiti nascosti."
+          },
+          {
+            "title": "Funziona su ogni dispositivo",
+            "text": "PDFConvertMe gira nel tuo browser, quindi funziona su Windows, Mac, Linux, Android e iOS, senza installare nulla."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Casi d'uso comuni",
+        "items": [
+          {
+            "title": "Allegati email",
+            "text": "Porta un PDF ingombrante sotto il limite degli allegati del tuo provider di posta così da inviarlo davvero."
+          },
+          {
+            "title": "Caricamenti più rapidi",
+            "text": "Comprimi report e portfolio prima di caricarli su un portale, un modulo o una candidatura."
+          },
+          {
+            "title": "Web e condivisione",
+            "text": "Alleggerisci i PDF così da aprirli in fretta su connessioni lente o dati mobili."
+          },
+          {
+            "title": "Archiviazione e conservazione",
+            "text": "Conserva grandi insiemi di documenti senza riempire disco, casella di posta o spazio nel cloud."
+          },
+          {
+            "title": "Portali pubblici e bancari",
+            "text": "Adatta moduli scansionati e documenti di supporto ai limiti di dimensione rigorosi dei siti di e-government e delle banche."
+          },
+          {
+            "title": "Documenti scansionati",
+            "text": "Riduci la dimensione di PDF scansionati pesanti così da renderli pratici da inviare e conservare."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Consigli e limiti",
+        "items": [
+          {
+            "title": "Ideale con i PDF digitali",
+            "text": "Lo strumento funziona meglio con i PDF digitali basati su testo. I PDF scansionati o composti solo da immagini non hanno un livello di testo, quindi potrebbero non convertirsi ancora — il supporto OCR è previsto."
+          },
+          {
+            "title": "Dimensione del file",
+            "text": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
+          },
+          {
+            "title": "I tuoi file vengono eliminati",
+            "text": "I file caricati sono cifrati durante il trasferimento ed eliminati automaticamente dai nostri server entro poche ore."
+          },
+          {
+            "title": "Quanto si riduce",
+            "text": "Il risparmio dipende dal file. I PDF non ancora ottimizzati possono ridursi molto, mentre quelli molto ottimizzati o ricchi di immagini si riducono meno."
           }
         ]
       }

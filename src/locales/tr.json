@@ -1002,6 +1002,102 @@
           {
             "q": "Windows, Mac ve mobil cihazlarda çalışıyor mu?",
             "a": "Evet. PDFConvertMe tamamen tarayıcınızda çalışır, bu nedenle herhangi bir işletim sistemi veya cihazda — Windows, Mac, Linux, Android ve iOS — çalışır."
+          },
+          {
+            "q": "Taranmış bir PDF'i dönüştürebilir miyim?",
+            "a": "Dönüştürücü dijital, metin tabanlı PDF'ler ile en iyi şekilde çalışır. Taranmış veya yalnızca görüntü içeren PDF'lerin metin katmanı yoktur, bu nedenle henüz dönüştürülemeyebilirler — OCR desteği planlanıyor."
+          },
+          {
+            "q": "Dönüştürebileceğim PDF sayısında bir sınır var mı?",
+            "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+          },
+          {
+            "q": "Kalite düşer mi?",
+            "a": "Görselleri agresif biçimde yeniden sıkıştırmak yerine PDF'in iç yapısını optimize ederiz; böylece metin net kalır ve belge yine düzgün görünür."
+          },
+          {
+            "q": "PDF'im neden pek küçülmedi?",
+            "a": "PDF'iniz zaten optimize edilmişse veya çoğunlukla yüksek çözünürlüklü görsellerden oluşuyorsa, çıkarılacak pek bir şey kalmamış olabilir. Bu durumda daha büyük bir dosya yerine orijinali değiştirmeden döndürürüz."
+          },
+          {
+            "q": "Sıkıştırmak orijinal dosyamı değiştirir mi?",
+            "a": "Hayır. Orijinaliniz sizde kalır — sıkıştırma yalnızca indirdiğiniz yeni kopyayı etkiler, yani geri alınacak bir şey yoktur."
+          },
+          {
+            "q": "Aynı anda birden fazla PDF sıkıştırabilir miyim?",
+            "a": "Aynı anda tek bir PDF sıkıştırırsınız. Birden fazla PDF'ten tek ve daha küçük bir dosya isterseniz, önce PDF Birleştir aracımızla birleştirin, sonra sonucu sıkıştırın."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Neden PDFConvertMe",
+        "intro": "Ücretsiz PDF sıkıştırıcımız dosyanızı e-postayla göndermeyi, yüklemeyi ve saklamayı kolaylaştıracak şekilde küçültür — saniyeler içinde, doğrudan tarayıcınızda — ve asla başladığınızdan daha büyük bir dosya döndürmeyiz.",
+        "items": [
+          {
+            "title": "Gizli ve güvenli",
+            "text": "Her yükleme şifreli (SSL) bir bağlantı üzerinden geçer ve birkaç saat içinde otomatik olarak silinir. Dosyalarınızı kimse incelemez."
+          },
+          {
+            "title": "Hızlı ve doğru",
+            "text": "Dönüştürmeler saniyeler içinde biter ve tablolarınızı, düzeninizi ve biçimlendirmenizi mümkün olduğunca sadık biçimde korur."
+          },
+          {
+            "title": "Tamamen ücretsiz",
+            "text": "Her araç ücretsizdir — kayıt yok, abonelik yok, filigran yok ve gizli sınır yok."
+          },
+          {
+            "title": "Her cihazda çalışır",
+            "text": "PDFConvertMe tarayıcınızda çalışır, bu yüzden Windows, Mac, Linux, Android ve iOS'ta çalışır — hiçbir şey kurmadan."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Yaygın kullanım alanları",
+        "items": [
+          {
+            "title": "E-posta ekleri",
+            "text": "Büyük bir PDF'i, posta sağlayıcınızın ek boyutu sınırının altına indirerek gerçekten gönderilmesini sağlayın."
+          },
+          {
+            "title": "Daha hızlı yüklemeler",
+            "text": "Raporları ve portföyleri bir portala, forma veya iş başvurusuna yüklemeden önce sıkıştırın."
+          },
+          {
+            "title": "Web ve paylaşım",
+            "text": "PDF'leri hafifletin ki yavaş bağlantılarda veya mobil veride hızlı açılsın."
+          },
+          {
+            "title": "Depolama ve arşiv",
+            "text": "Diskinizi, gelen kutunuzu veya bulut kotanızı doldurmadan büyük belge kümelerini saklayın."
+          },
+          {
+            "title": "Devlet ve banka portalları",
+            "text": "Taranmış formları ve destekleyici belgeleri; e-devlet ve banka sitelerinin katı boyut sınırlarına sığdırın."
+          },
+          {
+            "title": "Taranmış belgeler",
+            "text": "Ağır taranmış PDF'lerin boyutunu azaltın ki göndermesi ve saklaması pratik olsun."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "İpuçları ve sınırlamalar",
+        "items": [
+          {
+            "title": "Dijital PDF'lerle en iyi sonucu verir",
+            "text": "Araç, metin tabanlı dijital PDF'lerle en iyi şekilde çalışır. Taranmış veya yalnızca görüntü içeren PDF'lerin metin katmanı yoktur, bu yüzden henüz dönüştürülemeyebilir — OCR desteği planlanıyor."
+          },
+          {
+            "title": "Dosya boyutu",
+            "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+          },
+          {
+            "title": "Dosyalarınız silinir",
+            "text": "Yüklenen dosyalar aktarım sırasında şifrelenir ve birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+          },
+          {
+            "title": "Ne kadar küçülür",
+            "text": "Kazanç dosyaya bağlıdır. Henüz optimize edilmemiş PDF'ler çok küçülebilir, çok optimize edilmiş veya görsel ağırlıklı PDF'ler ise daha az küçülür."
           }
         ]
       }

@@ -1002,6 +1002,102 @@
           {
             "q": "Funcționează pe Windows, Mac și mobil?",
             "a": "Da. PDFConvertMe rulează în întregime în browserul tău, așa că funcționează pe orice sistem de operare sau dispozitiv — Windows, Mac, Linux, Android și iOS."
+          },
+          {
+            "q": "Trebuie să instalez ceva sau să mă înregistrez?",
+            "a": "Nu. PDFConvertMe rulează în întregime în browserul tău — nu ai nimic de descărcat sau de instalat și nu este nevoie de cont sau înregistrare."
+          },
+          {
+            "q": "Există o limită de dimensiune a fișierului?",
+            "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+          },
+          {
+            "q": "Va scădea calitatea?",
+            "a": "Optimizăm structura internă a PDF-ului în loc să recomprimăm agresiv imaginile, așa că textul rămâne clar, iar documentul arată în continuare corect."
+          },
+          {
+            "q": "De ce nu s-a micșorat mult PDF-ul meu?",
+            "a": "Dacă PDF-ul tău este deja optimizat sau conține mai ales imagini de înaltă rezoluție, s-ar putea să mai rămână puțin de eliminat. În acest caz returnăm originalul neschimbat în loc de un fișier mai mare."
+          },
+          {
+            "q": "Comprimarea îmi modifică fișierul original?",
+            "a": "Nu. Îți păstrezi originalul — comprimarea afectează doar noua copie pe care o descarci, așa că nu ai ce să anulezi."
+          },
+          {
+            "q": "Pot comprima mai multe PDF-uri deodată?",
+            "a": "Comprimi câte un PDF pe rând. Dacă vrei un singur fișier mai mic din mai multe PDF-uri, îmbină-le mai întâi cu instrumentul nostru Îmbină PDF și apoi comprimă rezultatul."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "De ce să folosești PDFConvertMe",
+        "intro": "Compresorul nostru gratuit de PDF îți micșorează fișierul ca să fie mai ușor de trimis pe e-mail, de încărcat și de stocat — în câteva secunde, direct în browser — și nu returnăm niciodată un fișier mai mare decât cel inițial.",
+        "items": [
+          {
+            "title": "Privat și sigur",
+            "text": "Fiecare încărcare trece printr-o conexiune criptată (SSL) și este ștearsă automat în câteva ore. Nimeni nu îți examinează fișierele."
+          },
+          {
+            "title": "Rapid și precis",
+            "text": "Conversiile se termină în câteva secunde și păstrează tabelele, aspectul și formatarea cât mai fidel posibil."
+          },
+          {
+            "title": "Complet gratuit",
+            "text": "Fiecare instrument este gratuit, fără înregistrare, fără abonament, fără filigrane și fără limite ascunse."
+          },
+          {
+            "title": "Funcționează pe orice dispozitiv",
+            "text": "PDFConvertMe rulează în browserul tău, așa că funcționează pe Windows, Mac, Linux, Android și iOS — fără a instala nimic."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Cazuri de utilizare frecvente",
+        "items": [
+          {
+            "title": "Atașamente de e-mail",
+            "text": "Adu un PDF voluminos sub limita de atașament a furnizorului tău de e-mail ca să se trimită cu adevărat."
+          },
+          {
+            "title": "Încărcări mai rapide",
+            "text": "Comprimă rapoarte și portofolii înainte de a le încărca pe un portal, formular sau aplicație de angajare."
+          },
+          {
+            "title": "Web și partajare",
+            "text": "Fă PDF-urile mai ușoare ca să se deschidă rapid pe conexiuni lente sau date mobile."
+          },
+          {
+            "title": "Stocare și arhivare",
+            "text": "Păstrează seturi mari de documente fără a-ți umple discul, inboxul sau cota din cloud."
+          },
+          {
+            "title": "Portaluri guvernamentale și bancare",
+            "text": "Potrivește formulare scanate și documente justificative sub limitele stricte de dimensiune ale site-urilor de e-guvernare și bancare."
+          },
+          {
+            "title": "Documente scanate",
+            "text": "Redu dimensiunea PDF-urilor scanate grele ca să fie practice de trimis și de stocat."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Sfaturi și limitări",
+        "items": [
+          {
+            "title": "Cel mai bine cu PDF-uri digitale",
+            "text": "Instrumentul funcționează cel mai bine cu PDF-uri digitale bazate pe text. PDF-urile scanate sau care conțin doar imagini nu au un strat de text, așa că este posibil să nu se convertească încă — suportul OCR este planificat."
+          },
+          {
+            "title": "Dimensiunea fișierului",
+            "text": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+          },
+          {
+            "title": "Fișierele tale sunt șterse",
+            "text": "Fișierele încărcate sunt criptate în tranzit și șterse automat de pe serverele noastre în câteva ore."
+          },
+          {
+            "title": "Cât de mult se micșorează",
+            "text": "Economia depinde de fișier. PDF-urile care nu sunt deja optimizate se pot micșora mult, în timp ce cele foarte optimizate sau pline de imagini se micșorează mai puțin."
           }
         ]
       }

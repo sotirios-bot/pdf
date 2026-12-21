@@ -1002,6 +1002,102 @@
           {
             "q": "Werkt het op Windows, Mac en mobiel?",
             "a": "Ja. PDFConvertMe draait volledig in je browser en werkt dus op elk besturingssysteem of apparaat — Windows, Mac, Linux, Android en iOS."
+          },
+          {
+            "q": "Moet ik iets installeren of me aanmelden?",
+            "a": "Nee. PDFConvertMe draait volledig in je browser — er is niets te downloaden of te installeren, en er is geen account of aanmelding nodig."
+          },
+          {
+            "q": "Is er een limiet voor de bestandsgrootte?",
+            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+          },
+          {
+            "q": "Gaat de kwaliteit achteruit?",
+            "a": "We optimaliseren de interne structuur van de PDF in plaats van afbeeldingen agressief opnieuw te comprimeren, dus tekst blijft scherp en het document ziet er nog goed uit."
+          },
+          {
+            "q": "Waarom is mijn PDF niet veel kleiner geworden?",
+            "a": "Als je PDF al geoptimaliseerd is of vooral uit afbeeldingen met hoge resolutie bestaat, is er misschien weinig te verwijderen. Dan geven we het origineel ongewijzigd terug in plaats van een groter bestand."
+          },
+          {
+            "q": "Verandert comprimeren mijn originele bestand?",
+            "a": "Nee. Je houdt je origineel — compressie treft alleen de nieuwe kopie die je downloadt, dus er valt niets ongedaan te maken."
+          },
+          {
+            "q": "Kan ik meerdere PDF's tegelijk comprimeren?",
+            "a": "Je comprimeert één PDF tegelijk. Wil je één kleiner bestand uit meerdere PDF's, voeg ze dan eerst samen met onze tool PDF samenvoegen en comprimeer daarna het resultaat."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Waarom PDFConvertMe",
+        "intro": "Onze gratis PDF-compressor verkleint je bestand zodat het makkelijker te e-mailen, uploaden en bewaren is — in enkele seconden, direct in je browser — en we geven nooit een bestand terug dat groter is dan het origineel.",
+        "items": [
+          {
+            "title": "Privé en veilig",
+            "text": "Elke upload gaat over een versleutelde (SSL) verbinding en wordt binnen enkele uren automatisch verwijderd. Niemand bekijkt je bestanden."
+          },
+          {
+            "title": "Snel en nauwkeurig",
+            "text": "Conversies zijn in enkele seconden klaar en behouden je tabellen, lay-out en opmaak zo getrouw mogelijk."
+          },
+          {
+            "title": "Helemaal gratis",
+            "text": "Elke tool is gratis, zonder aanmelden, zonder abonnement, zonder watermerken en zonder verborgen limieten."
+          },
+          {
+            "title": "Werkt op elk apparaat",
+            "text": "PDFConvertMe draait in je browser, dus het werkt op Windows, Mac, Linux, Android en iOS — zonder iets te installeren."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Veelvoorkomende toepassingen",
+        "items": [
+          {
+            "title": "E-mailbijlagen",
+            "text": "Krijg een omvangrijke PDF onder de bijlagelimiet van je mailprovider zodat hij echt verstuurt."
+          },
+          {
+            "title": "Snellere uploads",
+            "text": "Comprimeer rapporten en portfolio's voordat je ze uploadt naar een portaal, formulier of sollicitatie."
+          },
+          {
+            "title": "Web en delen",
+            "text": "Maak PDF's lichter zodat ze snel openen bij trage verbindingen of mobiele data."
+          },
+          {
+            "title": "Opslag en archief",
+            "text": "Bewaar grote sets documenten zonder je schijf, inbox of cloudquotum te vullen."
+          },
+          {
+            "title": "Overheids- en bankportalen",
+            "text": "Pas gescande formulieren en bewijsstukken aan de strenge groottelimieten van e-overheids- en banksites aan."
+          },
+          {
+            "title": "Gescande documenten",
+            "text": "Verklein de omvang van zware gescande PDF's zodat ze praktisch te versturen en bewaren zijn."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips en beperkingen",
+        "items": [
+          {
+            "title": "Het beste met digitale PDF's",
+            "text": "De tool werkt het best met digitale, op tekst gebaseerde PDF's. Gescande of alleen-afbeelding-PDF's hebben geen tekstlaag, dus die kunnen nog niet altijd worden geconverteerd — OCR-ondersteuning is gepland."
+          },
+          {
+            "title": "Bestandsgrootte",
+            "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+          },
+          {
+            "title": "Je bestanden worden verwijderd",
+            "text": "Geüploade bestanden worden tijdens het versturen versleuteld en binnen enkele uren automatisch van onze servers verwijderd."
+          },
+          {
+            "title": "Hoeveel het krimpt",
+            "text": "De besparing hangt van het bestand af. PDF's die nog niet geoptimaliseerd zijn kunnen flink krimpen, terwijl sterk geoptimaliseerde of beeldrijke PDF's minder krimpen."
           }
         ]
       }

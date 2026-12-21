@@ -1002,6 +1002,102 @@
           {
             "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?",
             "a": "Ha. PDFConvertMe butunlay brauzeringizda ishlaydi, shuning uchun u har qanday operatsion tizim yoki qurilmada - Windows, Mac, Linux, Android va iOS tizimlarida ishlaydi."
+          },
+          {
+            "q": "Biror narsa o'rnatishim yoki ro'yxatdan o'tishim kerakmi?",
+            "a": "Yo'q. PDFConvertMe to'liq brauzeringizda ishlaydi — yuklab olish yoki o'rnatish uchun hech narsa yo'q, hisob yoki ro'yxatdan o'tish talab qilinmaydi."
+          },
+          {
+            "q": "Fayl hajmi chegarasi bormi?",
+            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+          },
+          {
+            "q": "Sifat pasayadimi?",
+            "a": "Biz rasmlarni keskin qayta siqish o'rniga PDF'ning ichki tuzilishini optimallashtiramiz, shuning uchun matn tiniq qoladi va hujjat hamon to'g'ri ko'rinadi."
+          },
+          {
+            "q": "Nega PDF'im ko'p kichraymadi?",
+            "a": "Agar PDF'ingiz allaqachon optimallangan bo'lsa yoki asosan yuqori aniqlikdagi rasmlardan iborat bo'lsa, olib tashlanadigan narsa kam qolishi mumkin. Bunday holda biz kattaroq fayl o'rniga asl nusxani o'zgarishsiz qaytaramiz."
+          },
+          {
+            "q": "Siqish asl faylimni o'zgartiradimi?",
+            "a": "Yo'q. Asl nusxa sizda qoladi — siqish faqat siz yuklab oladigan yangi nusxaga ta'sir qiladi, shuning uchun bekor qiladigan narsa yo'q."
+          },
+          {
+            "q": "Bir vaqtning o'zida bir nechta PDF'ni siqa olamanmi?",
+            "a": "Siz bir vaqtda bitta PDF'ni siqasiz. Bir nechta PDF'dan bitta kichikroq fayl kerak bo'lsa, avval ularni «PDF birlashtirish» vositamiz bilan birlashtiring va keyin natijani siqing."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Nega PDFConvertMe",
+        "intro": "Bizning bepul PDF siqgichimiz faylingizni elektron pochta orqali yuborish, yuklash va saqlashni osonlashtirish uchun kichraytiradi — bir necha soniyada, to'g'ridan-to'g'ri brauzerda — va biz hech qachon boshlang'ichdan kattaroq fayl qaytarmaymiz.",
+        "items": [
+          {
+            "title": "Maxfiy va xavfsiz",
+            "text": "Har bir yuklash shifrlangan (SSL) ulanish orqali o'tadi va bir necha soat ichida avtomatik o'chiriladi. Fayllaringizni hech kim ko'rib chiqmaydi."
+          },
+          {
+            "title": "Tez va aniq",
+            "text": "O'tkazishlar bir necha soniyada tugaydi va jadvallaringiz, tartibingiz va formatlashni imkon qadar aniq saqlaydi."
+          },
+          {
+            "title": "To'liq bepul",
+            "text": "Har bir vosita bepul — ro'yxatdan o'tishsiz, obunasiz, suv belgisisiz va yashirin cheklovlarsiz."
+          },
+          {
+            "title": "Har qanday qurilmada ishlaydi",
+            "text": "PDFConvertMe brauzeringizda ishlaydi, shuning uchun Windows, Mac, Linux, Android va iOS'da ishlaydi — hech narsa o'rnatmasdan."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Keng tarqalgan foydalanish holatlari",
+        "items": [
+          {
+            "title": "Elektron pochta ilovalari",
+            "text": "Katta PDF'ni pochta provayderingizning ilova chegarasidan pastga tushirib, xat haqiqatan yuborilishini ta'minlang."
+          },
+          {
+            "title": "Tezroq yuklashlar",
+            "text": "Hisobotlar va portfoliolarni portal, forma yoki ish arizasiga yuklashdan oldin siqing."
+          },
+          {
+            "title": "Veb va ulashish",
+            "text": "Sekin ulanish yoki mobil internetda tez ochilishi uchun PDF'larni yengillashtiring."
+          },
+          {
+            "title": "Saqlash va arxiv",
+            "text": "Diskingiz, pochta qutingiz yoki bulut kvotangizni to'ldirmasdan katta hujjat to'plamlarini saqlang."
+          },
+          {
+            "title": "Davlat va bank portallari",
+            "text": "Skanerlangan formalar va qo'shimcha hujjatlarni elektron hukumat va bank saytlarining qat'iy o'lcham chegaralariga moslang."
+          },
+          {
+            "title": "Skanerlangan hujjatlar",
+            "text": "Og'ir skanerlangan PDF'lar hajmini kamaytiring, toki ularni yuborish va saqlash qulay bo'lsin."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Maslahatlar va cheklovlar",
+        "items": [
+          {
+            "title": "Raqamli PDF'lar bilan eng yaxshi ishlaydi",
+            "text": "Vosita matnga asoslangan raqamli PDF'lar bilan eng yaxshi ishlaydi. Skanerlangan yoki faqat rasmli PDF'larda matn qatlami yo'q, shuning uchun ular hali o'tkazilmasligi mumkin — OCR qo'llab-quvvatlashi rejalashtirilgan."
+          },
+          {
+            "title": "Fayl hajmi",
+            "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+          },
+          {
+            "title": "Fayllaringiz o'chiriladi",
+            "text": "Yuklangan fayllar uzatish vaqtida shifrlanadi va bir necha soat ichida serverlarimizdan avtomatik o'chiriladi."
+          },
+          {
+            "title": "Qanchalik kichrayadi",
+            "text": "Tejash faylga bog'liq. Hali optimallanmagan PDF'lar ko'p kichrayishi mumkin, kuchli optimallangan yoki rasmga boy PDF'lar esa kamroq kichrayadi."
           }
         ]
       }

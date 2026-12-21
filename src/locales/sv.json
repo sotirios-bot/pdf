@@ -1002,6 +1002,102 @@
           {
             "q": "Fungerar det på Windows, Mac och mobil?",
             "a": "Ja. PDFConvertMe körs helt i din webbläsare, så det fungerar på vilket operativsystem eller enhet som helst — Windows, Mac, Linux, Android och iOS."
+          },
+          {
+            "q": "Behöver jag installera något eller registrera mig?",
+            "a": "Nej. PDFConvertMe körs helt i din webbläsare — det finns inget att ladda ner eller installera, och inget konto eller någon registrering krävs."
+          },
+          {
+            "q": "Finns det en gräns för filstorleken?",
+            "a": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
+          },
+          {
+            "q": "Försämras kvaliteten?",
+            "a": "Vi optimerar PDF:ens interna struktur i stället för att komprimera om bilder aggressivt, så texten förblir skarp och dokumentet ser fortfarande rätt ut."
+          },
+          {
+            "q": "Varför blev min PDF inte mycket mindre?",
+            "a": "Om din PDF redan är optimerad eller mest består av högupplösta bilder kan det finnas lite kvar att ta bort. Då returnerar vi originalet oförändrat i stället för en större fil."
+          },
+          {
+            "q": "Ändrar komprimeringen min originalfil?",
+            "a": "Nej. Du behåller originalet — komprimeringen påverkar bara den nya kopian du laddar ner, så det finns inget att ångra."
+          },
+          {
+            "q": "Kan jag komprimera flera PDF-filer samtidigt?",
+            "a": "Du komprimerar en PDF i taget. Vill du ha en enda mindre fil av flera PDF-filer slår du först ihop dem med vårt verktyg Slå ihop PDF och komprimerar sedan resultatet."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Varför PDFConvertMe",
+        "intro": "Vår gratis PDF-komprimerare krymper din fil så att den blir lättare att mejla, ladda upp och spara — på några sekunder, direkt i webbläsaren — och vi returnerar aldrig en fil som är större än den du började med.",
+        "items": [
+          {
+            "title": "Privat och säkert",
+            "text": "Varje uppladdning går via en krypterad (SSL) anslutning och raderas automatiskt inom några timmar. Ingen granskar dina filer."
+          },
+          {
+            "title": "Snabbt och exakt",
+            "text": "Konverteringar är klara på några sekunder och bevarar dina tabeller, din layout och formatering så troget som möjligt."
+          },
+          {
+            "title": "Helt gratis",
+            "text": "Varje verktyg är gratis, utan registrering, utan prenumeration, utan vattenstämplar och utan dolda gränser."
+          },
+          {
+            "title": "Fungerar på alla enheter",
+            "text": "PDFConvertMe körs i din webbläsare, så det fungerar på Windows, Mac, Linux, Android och iOS — utan att installera något."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Vanliga användningsområden",
+        "items": [
+          {
+            "title": "E-postbilagor",
+            "text": "Få en skrymmande PDF under din e-postleverantörs bilagegräns så att den faktiskt skickas."
+          },
+          {
+            "title": "Snabbare uppladdningar",
+            "text": "Komprimera rapporter och portföljer innan du laddar upp dem till en portal, ett formulär eller en jobbansökan."
+          },
+          {
+            "title": "Webb och delning",
+            "text": "Gör PDF-filer lättare så att de öppnas snabbt på långsamma anslutningar eller mobildata."
+          },
+          {
+            "title": "Lagring och arkivering",
+            "text": "Spara stora mängder dokument utan att fylla din disk, inkorg eller molnkvot."
+          },
+          {
+            "title": "Myndighets- och bankportaler",
+            "text": "Anpassa skannade formulär och underlag till de strikta storleksgränserna på e-förvaltnings- och banksajter."
+          },
+          {
+            "title": "Skannade dokument",
+            "text": "Minska storleken på tunga skannade PDF-filer så att de blir praktiska att skicka och spara."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips och begränsningar",
+        "items": [
+          {
+            "title": "Bäst med digitala PDF-filer",
+            "text": "Verktyget fungerar bäst med digitala, textbaserade PDF-filer. Skannade eller bildbaserade PDF-filer har inget textlager, så de kanske inte kan konverteras ännu — OCR-stöd är planerat."
+          },
+          {
+            "title": "Filstorlek",
+            "text": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
+          },
+          {
+            "title": "Dina filer raderas",
+            "text": "Uppladdade filer krypteras under överföringen och raderas automatiskt från våra servrar inom några timmar."
+          },
+          {
+            "title": "Hur mycket den krymper",
+            "text": "Besparingen beror på filen. PDF-filer som inte redan är optimerade kan krympa mycket, medan starkt optimerade eller bildtunga PDF-filer krymper mindre."
           }
         ]
       }
