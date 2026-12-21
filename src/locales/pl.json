@@ -821,6 +821,98 @@
           {
             "q": "Czy działa na Windows, Mac i urządzeniach mobilnych?",
             "a": "Tak. PDFConvertMe działa w całości w Twojej przeglądarce, więc działa w każdym systemie operacyjnym i na każdym urządzeniu – Windows, Mac, Linux, Android i iOS."
+          },
+          {
+            "q": "Czy muszę coś instalować lub się rejestrować?",
+            "a": "Nie. PDFConvertMe działa w całości w Twojej przeglądarce – nie ma nic do pobrania ani instalowania, a konto ani rejestracja nie są wymagane."
+          },
+          {
+            "q": "Czy jest limit rozmiaru pliku?",
+            "a": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+          },
+          {
+            "q": "Ile plików PDF mogę połączyć naraz?",
+            "a": "Możesz zaznaczyć kilka plików PDF naraz; dopóki łączny rozmiar nie przekracza 40 MB, nie ma stałego limitu liczby plików."
+          },
+          {
+            "q": "Czy mogę wybrać kolejność stron?",
+            "a": "Tak. Pliki są łączone w kolejności, w jakiej je wybierasz, więc zaznaczaj je w takiej sekwencji, w jakiej mają się pojawić w gotowym PDF."
+          },
+          {
+            "q": "Czy moje oryginalne pliki się zmieniają?",
+            "a": "Nie. Łączenie tworzy nowy plik PDF do pobrania, a Twoje oryginalne pliki pozostają dokładnie takie, jakie były."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Dlaczego warto wybrać PDFConvertMe",
+        "intro": "Nasze darmowe narzędzie do łączenia PDF scala kilka plików PDF w jeden czysty dokument, w wybranej przez Ciebie kolejności — w kilka sekund, prosto w przeglądarce, bez instalowania czegokolwiek i bez udostępniania Twoich plików.",
+        "items": [
+          {
+            "title": "Prywatnie i bezpiecznie",
+            "text": "Każdy plik jest przesyłany szyfrowanym połączeniem (SSL) i automatycznie usuwany w ciągu kilku godzin. Nikt nie przegląda Twoich plików."
+          },
+          {
+            "title": "Szybko i dokładnie",
+            "text": "Konwersje kończą się w kilka sekund i zachowują tabele, układ i formatowanie tak wiernie, jak to możliwe."
+          },
+          {
+            "title": "Całkowicie za darmo",
+            "text": "Każde narzędzie jest darmowe – bez rejestracji, bez subskrypcji, bez znaków wodnych i bez ukrytych limitów."
+          },
+          {
+            "title": "Działa na każdym urządzeniu",
+            "text": "PDFConvertMe działa w przeglądarce, więc działa w systemach Windows, Mac, Linux, Android i iOS – bez instalowania czegokolwiek."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Typowe zastosowania",
+        "items": [
+          {
+            "title": "Raporty i zgłoszenia",
+            "text": "Połącz list motywacyjny, CV i certyfikaty albo raport i jego załączniki w jeden plik do wysłania lub przesłania."
+          },
+          {
+            "title": "Zeskanowane strony",
+            "text": "Scal strony zeskanowane osobno —umowy, formularze, paragony— w jeden uporządkowany dokument."
+          },
+          {
+            "title": "Faktury i dokumenty",
+            "text": "Połącz miesięczne faktury, wyciągi lub paragony w jeden PDF do księgowości lub rozliczenia wydatków."
+          },
+          {
+            "title": "Nauka i dydaktyka",
+            "text": "Zbierz slajdy, notatki i lektury w jeden materiał, który studenci pobiorą jednym kliknięciem."
+          },
+          {
+            "title": "Portfolia i oferty",
+            "text": "Złóż wieloczęściowe portfolio, prezentację lub ofertę przetargową z osobnych PDF w jeden dopracowany dokument."
+          },
+          {
+            "title": "Prawo i administracja",
+            "text": "Zestaw dowody, załączniki i dokumenty uzupełniające w jeden plik do złożenia lub archiwizacji."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Wskazówki i ograniczenia",
+        "items": [
+          {
+            "title": "Najlepiej z cyfrowymi plikami PDF",
+            "text": "Narzędzie działa najlepiej z cyfrowymi plikami PDF opartymi na tekście. Zeskanowane lub wyłącznie obrazowe pliki PDF nie mają warstwy tekstowej, więc mogą się jeszcze nie konwertować — obsługa OCR jest planowana."
+          },
+          {
+            "title": "Rozmiar pliku",
+            "text": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+          },
+          {
+            "title": "Twoje pliki są usuwane",
+            "text": "Przesłane pliki są szyfrowane podczas przesyłania i automatycznie usuwane z naszych serwerów w ciągu kilku godzin."
+          },
+          {
+            "title": "Kolejność ma znaczenie",
+            "text": "Pliki są łączone w kolejności, w jakiej je zaznaczasz, więc wybieraj je w takiej sekwencji, w jakiej mają się pojawić."
           }
         ]
       }

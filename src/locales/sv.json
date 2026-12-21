@@ -821,6 +821,98 @@
           {
             "q": "Fungerar det på Windows, Mac och mobil?",
             "a": "Ja. PDFConvertMe körs helt i din webbläsare, så det fungerar på vilket operativsystem eller enhet som helst — Windows, Mac, Linux, Android och iOS."
+          },
+          {
+            "q": "Behöver jag installera något eller registrera mig?",
+            "a": "Nej. PDFConvertMe körs helt i din webbläsare — det finns inget att ladda ner eller installera, och inget konto eller någon registrering krävs."
+          },
+          {
+            "q": "Finns det en gräns för filstorleken?",
+            "a": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
+          },
+          {
+            "q": "Hur många PDF-filer kan jag slå ihop samtidigt?",
+            "a": "Du kan välja flera PDF-filer samtidigt; så länge den sammanlagda storleken håller sig under 40 MB finns ingen fast gräns för antalet filer."
+          },
+          {
+            "q": "Kan jag välja sidornas ordning?",
+            "a": "Ja. Filerna slås ihop i den ordning du väljer dem, så välj dem i den följd du vill att de ska visas i den färdiga PDF:en."
+          },
+          {
+            "q": "Ändras mina originalfiler?",
+            "a": "Nej. Sammanslagningen skapar en ny kombinerad PDF att ladda ner, och dina originalfiler lämnas precis som de var."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Varför PDFConvertMe",
+        "intro": "Vårt gratis verktyg för att slå ihop PDF kombinerar flera PDF-filer till ett rent dokument, i den ordning du väljer — på några sekunder, direkt i webbläsaren, utan att installera något och utan att någonsin dela dina filer.",
+        "items": [
+          {
+            "title": "Privat och säkert",
+            "text": "Varje uppladdning går via en krypterad (SSL) anslutning och raderas automatiskt inom några timmar. Ingen granskar dina filer."
+          },
+          {
+            "title": "Snabbt och exakt",
+            "text": "Konverteringar är klara på några sekunder och bevarar dina tabeller, din layout och formatering så troget som möjligt."
+          },
+          {
+            "title": "Helt gratis",
+            "text": "Varje verktyg är gratis, utan registrering, utan prenumeration, utan vattenstämplar och utan dolda gränser."
+          },
+          {
+            "title": "Fungerar på alla enheter",
+            "text": "PDFConvertMe körs i din webbläsare, så det fungerar på Windows, Mac, Linux, Android och iOS — utan att installera något."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Vanliga användningsområden",
+        "items": [
+          {
+            "title": "Rapporter och inlämningar",
+            "text": "Kombinera personligt brev, CV och intyg, eller en rapport och dess bilagor, till en fil att skicka eller ladda upp."
+          },
+          {
+            "title": "Skannade sidor",
+            "text": "Foga samman sidor du skannat var för sig —avtal, formulär, kvitton— till ett enda ordnat dokument."
+          },
+          {
+            "title": "Fakturor och underlag",
+            "text": "Slå ihop månadsfakturor, kontoutdrag eller kvitton till en PDF för bokföring eller utläggsredovisning."
+          },
+          {
+            "title": "Studier och undervisning",
+            "text": "Samla föreläsningsbilder, anteckningar och texter till ett utdelat material som studenter laddar ner med ett klick."
+          },
+          {
+            "title": "Portföljer och förslag",
+            "text": "Sätt ihop en flerdelad portfölj, pitch eller anbud från separata PDF-filer till ett genomarbetat dokument."
+          },
+          {
+            "title": "Juridik och administration",
+            "text": "Sammanställ bevis, bilagor och underlag till en fil för inlämning eller arkivering."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips och begränsningar",
+        "items": [
+          {
+            "title": "Bäst med digitala PDF-filer",
+            "text": "Verktyget fungerar bäst med digitala, textbaserade PDF-filer. Skannade eller bildbaserade PDF-filer har inget textlager, så de kanske inte kan konverteras ännu — OCR-stöd är planerat."
+          },
+          {
+            "title": "Filstorlek",
+            "text": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
+          },
+          {
+            "title": "Dina filer raderas",
+            "text": "Uppladdade filer krypteras under överföringen och raderas automatiskt från våra servrar inom några timmar."
+          },
+          {
+            "title": "Ordningen spelar roll",
+            "text": "Filerna slås ihop i den ordning du väljer dem, så välj dem i den följd du vill att de ska visas."
           }
         ]
       }

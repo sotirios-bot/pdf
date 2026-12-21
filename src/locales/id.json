@@ -821,6 +821,98 @@
           {
             "q": "Apakah berfungsi di Windows, Mac, dan ponsel?",
             "a": "Ya. PDFConvertMe berjalan sepenuhnya di browser Anda, jadi berfungsi di sistem operasi atau perangkat apa pun – Windows, Mac, Linux, Android, dan iOS."
+          },
+          {
+            "q": "Apakah saya perlu memasang sesuatu atau mendaftar?",
+            "a": "Tidak. PDFConvertMe berjalan sepenuhnya di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
+          },
+          {
+            "q": "Apakah ada batas ukuran berkas?",
+            "a": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+          },
+          {
+            "q": "Berapa banyak PDF yang bisa saya gabung sekaligus?",
+            "a": "Anda bisa memilih beberapa PDF sekaligus; selama total gabungannya di bawah 40 MB, tidak ada batas tetap jumlah berkas."
+          },
+          {
+            "q": "Bisakah saya memilih urutan halaman?",
+            "a": "Ya. Berkas digabung sesuai urutan Anda memilihnya, jadi pilih dalam urutan yang Anda inginkan untuk PDF akhir."
+          },
+          {
+            "q": "Apakah berkas asli saya berubah?",
+            "a": "Tidak. Penggabungan membuat PDF gabungan baru untuk diunduh, dan berkas asli Anda tetap persis seperti semula."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Mengapa memakai PDFConvertMe",
+        "intro": "Alat penggabung PDF gratis kami menyatukan beberapa PDF menjadi satu dokumen rapi, dalam urutan yang Anda pilih — dalam hitungan detik, langsung di peramban, tanpa memasang apa pun dan tanpa membagikan berkas Anda.",
+        "items": [
+          {
+            "title": "Privat dan aman",
+            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau berkas Anda."
+          },
+          {
+            "title": "Cepat dan akurat",
+            "text": "Konversi selesai dalam hitungan detik dan mempertahankan tabel, tata letak, dan format Anda sesetia mungkin."
+          },
+          {
+            "title": "Sepenuhnya gratis",
+            "text": "Setiap alat gratis tanpa pendaftaran, tanpa langganan, tanpa tanda air, dan tanpa batas tersembunyi."
+          },
+          {
+            "title": "Berfungsi di semua perangkat",
+            "text": "PDFConvertMe berjalan di peramban Anda, jadi berfungsi di Windows, Mac, Linux, Android, dan iOS — tanpa memasang apa pun."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Kasus penggunaan umum",
+        "items": [
+          {
+            "title": "Laporan dan pengiriman",
+            "text": "Gabungkan surat lamaran, CV, dan sertifikat, atau laporan dan lampirannya, menjadi satu berkas untuk dikirim atau diunggah."
+          },
+          {
+            "title": "Halaman pindaian",
+            "text": "Satukan halaman yang Anda pindai terpisah —kontrak, formulir, struk— menjadi satu dokumen yang berurutan."
+          },
+          {
+            "title": "Faktur dan catatan",
+            "text": "Gabungkan faktur, rekening, atau struk bulanan menjadi satu PDF untuk pembukuan atau klaim pengeluaran."
+          },
+          {
+            "title": "Belajar dan mengajar",
+            "text": "Satukan slide, catatan, dan bacaan menjadi satu handout yang bisa diunduh siswa dengan sekali klik."
+          },
+          {
+            "title": "Portofolio dan proposal",
+            "text": "Rangkai portofolio, pitch, atau tender multibagian dari PDF terpisah menjadi satu dokumen rapi."
+          },
+          {
+            "title": "Hukum dan administrasi",
+            "text": "Himpun bukti, lampiran, dan dokumen pendukung menjadi satu berkas untuk pengarsipan atau pengajuan."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips dan batasan",
+        "items": [
+          {
+            "title": "Terbaik dengan PDF digital",
+            "text": "Alat ini bekerja paling baik dengan PDF digital berbasis teks. PDF hasil pindaian atau hanya gambar tidak memiliki lapisan teks, jadi mungkin belum bisa dikonversi — dukungan OCR sedang direncanakan."
+          },
+          {
+            "title": "Ukuran berkas",
+            "text": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+          },
+          {
+            "title": "Berkas Anda dihapus",
+            "text": "Berkas yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+          },
+          {
+            "title": "Urutan penting",
+            "text": "Berkas digabung sesuai urutan Anda memilihnya, jadi pilihlah dalam urutan yang Anda inginkan agar tampil."
           }
         ]
       }

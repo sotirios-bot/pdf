@@ -821,6 +821,98 @@
           {
             "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?",
             "a": "Ha. PDFConvertMe butunlay brauzeringizda ishlaydi, shuning uchun u har qanday operatsion tizim yoki qurilmada - Windows, Mac, Linux, Android va iOS tizimlarida ishlaydi."
+          },
+          {
+            "q": "Biror narsa o'rnatishim yoki ro'yxatdan o'tishim kerakmi?",
+            "a": "Yo'q. PDFConvertMe to'liq brauzeringizda ishlaydi — yuklab olish yoki o'rnatish uchun hech narsa yo'q, hisob yoki ro'yxatdan o'tish talab qilinmaydi."
+          },
+          {
+            "q": "Fayl hajmi chegarasi bormi?",
+            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+          },
+          {
+            "q": "Bir vaqtda nechta PDF'ni birlashtira olaman?",
+            "a": "Bir vaqtda bir nechta PDF tanlashingiz mumkin; umumiy hajm 40 MB dan oshmas ekan, fayllar soniga belgilangan cheklov yo'q."
+          },
+          {
+            "q": "Sahifalar tartibini tanlay olamanmi?",
+            "a": "Ha. Fayllar siz tanlagan tartibda birlashtiriladi, shuning uchun ularni yakuniy PDF'da paydo bo'lishini istagan tartibda tanlang."
+          },
+          {
+            "q": "Asl fayllarim o'zgaradimi?",
+            "a": "Yo'q. Birlashtirish yuklab olish uchun yangi birlashtirilgan PDF yaratadi, asl fayllaringiz esa aynan o'zgarishsiz qoladi."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Nega PDFConvertMe",
+        "intro": "Bizning bepul PDF birlashtirgichimiz bir nechta PDF'ni siz tanlagan tartibda bitta toza hujjatga birlashtiradi — bir necha soniyada, to'g'ridan-to'g'ri brauzerda, hech narsa o'rnatmasdan va fayllaringizni hech qachon ulashmasdan.",
+        "items": [
+          {
+            "title": "Maxfiy va xavfsiz",
+            "text": "Har bir yuklash shifrlangan (SSL) ulanish orqali o'tadi va bir necha soat ichida avtomatik o'chiriladi. Fayllaringizni hech kim ko'rib chiqmaydi."
+          },
+          {
+            "title": "Tez va aniq",
+            "text": "O'tkazishlar bir necha soniyada tugaydi va jadvallaringiz, tartibingiz va formatlashni imkon qadar aniq saqlaydi."
+          },
+          {
+            "title": "To'liq bepul",
+            "text": "Har bir vosita bepul — ro'yxatdan o'tishsiz, obunasiz, suv belgisisiz va yashirin cheklovlarsiz."
+          },
+          {
+            "title": "Har qanday qurilmada ishlaydi",
+            "text": "PDFConvertMe brauzeringizda ishlaydi, shuning uchun Windows, Mac, Linux, Android va iOS'da ishlaydi — hech narsa o'rnatmasdan."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Keng tarqalgan foydalanish holatlari",
+        "items": [
+          {
+            "title": "Hisobotlar va topshirishlar",
+            "text": "Yo'llanma xat, rezyume va sertifikatlarni yoki hisobot va uning ilovalarini yuborish yoki yuklash uchun bitta faylga birlashtiring."
+          },
+          {
+            "title": "Skanerlangan sahifalar",
+            "text": "Alohida skanerlangan sahifalarni —shartnomalar, formalar, cheklar— bitta tartiblangan hujjatga birlashtiring."
+          },
+          {
+            "title": "Hisob-fakturalar va yozuvlar",
+            "text": "Oylik hisob-fakturalar, ko'chirmalar yoki cheklarni buxgalteriya yoki xarajat hisoboti uchun bitta PDF'ga birlashtiring."
+          },
+          {
+            "title": "O'qish va o'qitish",
+            "text": "Slaydlar, qaydlar va o'qish materiallarini talabalar bir marta bosib yuklab oladigan bitta tarqatmaga jamlang."
+          },
+          {
+            "title": "Portfolio va takliflar",
+            "text": "Ko'p qismli portfolio, taqdimot yoki tenderni alohida PDF'lardan bitta ozoda hujjatga jamlang."
+          },
+          {
+            "title": "Yuridik va ma'muriyat",
+            "text": "Dalillar, ilovalar va tasdiqlovchi hujjatlarni topshirish yoki arxivlash uchun bitta faylga jamlang."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Maslahatlar va cheklovlar",
+        "items": [
+          {
+            "title": "Raqamli PDF'lar bilan eng yaxshi ishlaydi",
+            "text": "Vosita matnga asoslangan raqamli PDF'lar bilan eng yaxshi ishlaydi. Skanerlangan yoki faqat rasmli PDF'larda matn qatlami yo'q, shuning uchun ular hali o'tkazilmasligi mumkin — OCR qo'llab-quvvatlashi rejalashtirilgan."
+          },
+          {
+            "title": "Fayl hajmi",
+            "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+          },
+          {
+            "title": "Fayllaringiz o'chiriladi",
+            "text": "Yuklangan fayllar uzatish vaqtida shifrlanadi va bir necha soat ichida serverlarimizdan avtomatik o'chiriladi."
+          },
+          {
+            "title": "Tartib muhim",
+            "text": "Fayllar siz tanlagan tartibda birlashtiriladi, shuning uchun ularni paydo bo'lishini istagan tartibda tanlang."
           }
         ]
       }

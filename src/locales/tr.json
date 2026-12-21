@@ -821,6 +821,98 @@
           {
             "q": "Windows, Mac ve mobil cihazlarda çalışır mı?",
             "a": "Evet. PDFConvertMe tamamen tarayıcınızda çalışır, bu nedenle herhangi bir işletim sistemi veya cihazda — Windows, Mac, Linux, Android ve iOS — çalışır."
+          },
+          {
+            "q": "Taranmış bir PDF'i dönüştürebilir miyim?",
+            "a": "Dönüştürücü dijital, metin tabanlı PDF'ler ile en iyi şekilde çalışır. Taranmış veya yalnızca görüntü içeren PDF'lerin metin katmanı yoktur, bu nedenle henüz dönüştürülemeyebilirler — OCR desteği planlanıyor."
+          },
+          {
+            "q": "Dönüştürebileceğim PDF sayısında bir sınır var mı?",
+            "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+          },
+          {
+            "q": "Aynı anda kaç PDF birleştirebilirim?",
+            "a": "Aynı anda birkaç PDF seçebilirsiniz; birleşik toplam 40 MB'ın altında kaldığı sürece dosya sayısında sabit bir sınır yoktur."
+          },
+          {
+            "q": "Sayfaların sırasını seçebilir miyim?",
+            "a": "Evet. Dosyalar, onları seçtiğiniz sırayla birleştirilir; bu yüzden nihai PDF'te görünmelerini istediğiniz sırada seçin."
+          },
+          {
+            "q": "Orijinal dosyalarım değişir mi?",
+            "a": "Hayır. Birleştirme, indirmeniz için yepyeni bir birleşik PDF oluşturur ve orijinal dosyalarınız olduğu gibi kalır."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Neden PDFConvertMe",
+        "intro": "Ücretsiz PDF birleştiricimiz birkaç PDF'i seçtiğiniz sırayla tek bir temiz belgede birleştirir — saniyeler içinde, doğrudan tarayıcınızda, hiçbir şey kurmadan ve dosyalarınızı asla paylaşmadan.",
+        "items": [
+          {
+            "title": "Gizli ve güvenli",
+            "text": "Her yükleme şifreli (SSL) bir bağlantı üzerinden geçer ve birkaç saat içinde otomatik olarak silinir. Dosyalarınızı kimse incelemez."
+          },
+          {
+            "title": "Hızlı ve doğru",
+            "text": "Dönüştürmeler saniyeler içinde biter ve tablolarınızı, düzeninizi ve biçimlendirmenizi mümkün olduğunca sadık biçimde korur."
+          },
+          {
+            "title": "Tamamen ücretsiz",
+            "text": "Her araç ücretsizdir — kayıt yok, abonelik yok, filigran yok ve gizli sınır yok."
+          },
+          {
+            "title": "Her cihazda çalışır",
+            "text": "PDFConvertMe tarayıcınızda çalışır, bu yüzden Windows, Mac, Linux, Android ve iOS'ta çalışır — hiçbir şey kurmadan."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Yaygın kullanım alanları",
+        "items": [
+          {
+            "title": "Raporlar ve başvurular",
+            "text": "Bir ön yazı, özgeçmiş ve sertifikaları ya da bir raporu ve eklerini; gönderilecek veya yüklenecek tek bir dosyada birleştirin."
+          },
+          {
+            "title": "Taranmış sayfalar",
+            "text": "Ayrı ayrı taradığınız sayfaları —sözleşmeler, formlar, fişler— tek ve sıralı bir belgede birleştirin."
+          },
+          {
+            "title": "Faturalar ve kayıtlar",
+            "text": "Aylık faturaları, ekstreleri veya fişleri muhasebe ya da masraf bildirimi için tek bir PDF'te birleştirin."
+          },
+          {
+            "title": "Eğitim ve öğretim",
+            "text": "Slaytları, notları ve okuma metinlerini; öğrencilerin tek tıkla indireceği tek bir belgede toplayın."
+          },
+          {
+            "title": "Portföyler ve teklifler",
+            "text": "Çok parçalı bir portföyü, sunumu veya ihale dosyasını ayrı PDF'lerden tek bir özenli belgede birleştirin."
+          },
+          {
+            "title": "Hukuk ve idare",
+            "text": "Delilleri, ekleri ve destekleyici belgeleri dosyalama veya arşivleme için tek bir dosyada toplayın."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "İpuçları ve sınırlamalar",
+        "items": [
+          {
+            "title": "Dijital PDF'lerle en iyi sonucu verir",
+            "text": "Araç, metin tabanlı dijital PDF'lerle en iyi şekilde çalışır. Taranmış veya yalnızca görüntü içeren PDF'lerin metin katmanı yoktur, bu yüzden henüz dönüştürülemeyebilir — OCR desteği planlanıyor."
+          },
+          {
+            "title": "Dosya boyutu",
+            "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+          },
+          {
+            "title": "Dosyalarınız silinir",
+            "text": "Yüklenen dosyalar aktarım sırasında şifrelenir ve birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+          },
+          {
+            "title": "Sıra önemlidir",
+            "text": "Dosyalar, seçtiğiniz sırayla birleştirilir; bu yüzden görünmelerini istediğiniz sırada seçin."
           }
         ]
       }

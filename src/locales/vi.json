@@ -821,6 +821,98 @@
           {
             "q": "Nó có hoạt động trên Windows, Mac và di động không?",
             "a": "Có. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn, vì vậy nó hoạt động trên mọi hệ điều hành hoặc thiết bị – Windows, Mac, Linux, Android và iOS."
+          },
+          {
+            "q": "Tôi có cần cài đặt gì hoặc đăng ký không?",
+            "a": "Không. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn — không có gì để tải xuống hay cài đặt, và không cần tài khoản hay đăng ký."
+          },
+          {
+            "q": "Có giới hạn kích thước tệp không?",
+            "a": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
+          },
+          {
+            "q": "Tôi có thể gộp bao nhiêu PDF cùng lúc?",
+            "a": "Bạn có thể chọn nhiều PDF cùng lúc; miễn là tổng dung lượng dưới 40 MB thì không có giới hạn cố định về số tệp."
+          },
+          {
+            "q": "Tôi có thể chọn thứ tự các trang không?",
+            "a": "Có. Các tệp được gộp theo thứ tự bạn chọn, nên hãy chọn theo trình tự bạn muốn chúng xuất hiện trong PDF cuối cùng."
+          },
+          {
+            "q": "Tệp gốc của tôi có thay đổi không?",
+            "a": "Không. Việc gộp tạo một PDF mới để bạn tải về, còn các tệp gốc vẫn giữ nguyên như cũ."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Vì sao chọn PDFConvertMe",
+        "intro": "Công cụ gộp PDF miễn phí của chúng tôi kết hợp nhiều PDF thành một tài liệu gọn gàng, theo thứ tự bạn chọn — trong vài giây, ngay trong trình duyệt, không cần cài đặt gì và không bao giờ chia sẻ tệp của bạn.",
+        "items": [
+          {
+            "title": "Riêng tư và an toàn",
+            "text": "Mỗi lần tải lên đều đi qua kết nối được mã hóa (SSL) và tự động bị xóa trong vài giờ. Không ai xem tệp của bạn."
+          },
+          {
+            "title": "Nhanh và chính xác",
+            "text": "Các lần chuyển đổi hoàn tất trong vài giây và giữ nguyên bảng, bố cục và định dạng của bạn trung thực nhất có thể."
+          },
+          {
+            "title": "Hoàn toàn miễn phí",
+            "text": "Mọi công cụ đều miễn phí, không cần đăng ký, không đăng ký thuê bao, không hình mờ và không giới hạn ẩn."
+          },
+          {
+            "title": "Hoạt động trên mọi thiết bị",
+            "text": "PDFConvertMe chạy trong trình duyệt của bạn, nên hoạt động trên Windows, Mac, Linux, Android và iOS — không cần cài đặt gì."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Các trường hợp sử dụng phổ biến",
+        "items": [
+          {
+            "title": "Báo cáo và nộp hồ sơ",
+            "text": "Kết hợp thư xin việc, CV và chứng chỉ, hoặc một báo cáo và các phụ lục, thành một tệp để gửi hoặc tải lên."
+          },
+          {
+            "title": "Trang đã quét",
+            "text": "Ghép các trang bạn quét riêng lẻ —hợp đồng, biểu mẫu, hóa đơn— thành một tài liệu có thứ tự duy nhất."
+          },
+          {
+            "title": "Hóa đơn và sổ sách",
+            "text": "Gộp hóa đơn, sao kê hoặc biên lai hằng tháng thành một PDF để ghi sổ hoặc kê khai chi phí."
+          },
+          {
+            "title": "Học tập và giảng dạy",
+            "text": "Gói slide, ghi chú và tài liệu đọc thành một bản phát tay mà học viên tải về bằng một cú nhấp."
+          },
+          {
+            "title": "Hồ sơ năng lực và đề xuất",
+            "text": "Dựng một hồ sơ năng lực, bài chào hoặc hồ sơ thầu nhiều phần từ các PDF riêng thành một tài liệu chỉn chu."
+          },
+          {
+            "title": "Pháp lý và hành chính",
+            "text": "Tập hợp chứng cứ, phụ lục và tài liệu kèm theo thành một tệp để nộp hoặc lưu trữ."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Mẹo và hạn chế",
+        "items": [
+          {
+            "title": "Tốt nhất với PDF kỹ thuật số",
+            "text": "Công cụ hoạt động tốt nhất với PDF kỹ thuật số dựa trên văn bản. PDF được quét hoặc chỉ có ảnh không có lớp văn bản, nên có thể chưa chuyển đổi được — tính năng OCR đang được lên kế hoạch."
+          },
+          {
+            "title": "Kích thước tệp",
+            "text": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
+          },
+          {
+            "title": "Tệp của bạn được xóa",
+            "text": "Các tệp đã tải lên được mã hóa khi truyền và tự động xóa khỏi máy chủ của chúng tôi trong vài giờ."
+          },
+          {
+            "title": "Thứ tự quan trọng",
+            "text": "Các tệp được gộp theo thứ tự bạn chọn, vì vậy hãy chọn chúng theo trình tự bạn muốn chúng xuất hiện."
           }
         ]
       }

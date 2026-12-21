@@ -821,6 +821,98 @@
           {
             "q": "Funziona su Windows, Mac e dispositivi mobili?",
             "a": "Sì. PDFConvertMe funziona interamente nel tuo browser, quindi funziona su qualsiasi sistema operativo o dispositivo: Windows, Mac, Linux, Android e iOS."
+          },
+          {
+            "q": "Devo installare qualcosa o registrarmi?",
+            "a": "No. PDFConvertMe gira interamente nel tuo browser: non c'è nulla da scaricare o installare e non serve alcun account né registrazione."
+          },
+          {
+            "q": "C'è un limite di dimensione del file?",
+            "a": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
+          },
+          {
+            "q": "Quanti PDF posso unire alla volta?",
+            "a": "Puoi selezionare più PDF alla volta; finché il totale combinato resta sotto i 40 MB non c'è un limite fisso al numero di file."
+          },
+          {
+            "q": "Posso scegliere l'ordine delle pagine?",
+            "a": "Sì. I file vengono uniti nell'ordine in cui li scegli, quindi selezionali nella sequenza in cui vuoi che appaiano nel PDF finale."
+          },
+          {
+            "q": "I miei file originali cambiano?",
+            "a": "No. L'unione crea un nuovo PDF combinato da scaricare e i tuoi file originali restano esattamente com'erano."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Perché usare PDFConvertMe",
+        "intro": "Il nostro strumento gratuito per unire PDF combina più PDF in un unico documento ordinato, nell'ordine che scegli — in pochi secondi, direttamente nel browser, senza installare nulla e senza mai condividere i tuoi file.",
+        "items": [
+          {
+            "title": "Privato e sicuro",
+            "text": "Ogni caricamento viaggia su una connessione cifrata (SSL) e viene eliminato automaticamente entro poche ore. Nessuno esamina i tuoi file."
+          },
+          {
+            "title": "Veloce e preciso",
+            "text": "Le conversioni finiscono in pochi secondi e conservano tabelle, impaginazione e formattazione il più fedelmente possibile."
+          },
+          {
+            "title": "Completamente gratis",
+            "text": "Ogni strumento è gratis, senza registrazione, senza abbonamento, senza filigrane e senza limiti nascosti."
+          },
+          {
+            "title": "Funziona su ogni dispositivo",
+            "text": "PDFConvertMe gira nel tuo browser, quindi funziona su Windows, Mac, Linux, Android e iOS, senza installare nulla."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Casi d'uso comuni",
+        "items": [
+          {
+            "title": "Report e candidature",
+            "text": "Combina lettera di presentazione, CV e certificati, oppure un report e i suoi allegati, in un unico file da inviare o caricare."
+          },
+          {
+            "title": "Pagine scansionate",
+            "text": "Unisci pagine scansionate separatamente —contratti, moduli, ricevute— in un unico documento ordinato."
+          },
+          {
+            "title": "Fatture e registri",
+            "text": "Unisci fatture, estratti conto o ricevute mensili in un PDF per la contabilità o le note spese."
+          },
+          {
+            "title": "Studio e insegnamento",
+            "text": "Raccogli slide, appunti e letture in un'unica dispensa che gli studenti scaricano con un clic."
+          },
+          {
+            "title": "Portfolio e proposte",
+            "text": "Assembla un portfolio, un pitch o una gara in più parti da PDF separati in un documento curato."
+          },
+          {
+            "title": "Legale e amministrazione",
+            "text": "Componi prove, allegati e documenti di supporto in un unico file da depositare o archiviare."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Consigli e limiti",
+        "items": [
+          {
+            "title": "Ideale con i PDF digitali",
+            "text": "Lo strumento funziona meglio con i PDF digitali basati su testo. I PDF scansionati o composti solo da immagini non hanno un livello di testo, quindi potrebbero non convertirsi ancora — il supporto OCR è previsto."
+          },
+          {
+            "title": "Dimensione del file",
+            "text": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
+          },
+          {
+            "title": "I tuoi file vengono eliminati",
+            "text": "I file caricati sono cifrati durante il trasferimento ed eliminati automaticamente dai nostri server entro poche ore."
+          },
+          {
+            "title": "L'ordine conta",
+            "text": "I file vengono uniti nell'ordine in cui li selezioni, quindi scegli l'ordine in cui vuoi che compaiano."
           }
         ]
       }

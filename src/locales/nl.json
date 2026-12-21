@@ -821,6 +821,98 @@
           {
             "q": "Werkt het op Windows, Mac en mobiel?",
             "a": "Ja. PDFConvertMe draait volledig in je browser en werkt dus op elk besturingssysteem of apparaat — Windows, Mac, Linux, Android en iOS."
+          },
+          {
+            "q": "Moet ik iets installeren of me aanmelden?",
+            "a": "Nee. PDFConvertMe draait volledig in je browser — er is niets te downloaden of te installeren, en er is geen account of aanmelding nodig."
+          },
+          {
+            "q": "Is er een limiet voor de bestandsgrootte?",
+            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+          },
+          {
+            "q": "Hoeveel PDF's kan ik tegelijk samenvoegen?",
+            "a": "Je kunt meerdere PDF's tegelijk selecteren; zolang het totaal onder 40 MB blijft, is er geen vast maximum aantal bestanden."
+          },
+          {
+            "q": "Kan ik de volgorde van de pagina's kiezen?",
+            "a": "Ja. Bestanden worden samengevoegd in de volgorde waarin je ze kiest, dus selecteer ze in de volgorde waarin ze in de uiteindelijke PDF moeten staan."
+          },
+          {
+            "q": "Veranderen mijn originele bestanden?",
+            "a": "Nee. Samenvoegen maakt een nieuw gecombineerd PDF om te downloaden, en je originele bestanden blijven precies zoals ze waren."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Waarom PDFConvertMe",
+        "intro": "Onze gratis PDF-samenvoeger combineert meerdere PDF's tot één net document, in de volgorde die je kiest — in enkele seconden, direct in je browser, zonder iets te installeren en zonder je bestanden ooit te delen.",
+        "items": [
+          {
+            "title": "Privé en veilig",
+            "text": "Elke upload gaat over een versleutelde (SSL) verbinding en wordt binnen enkele uren automatisch verwijderd. Niemand bekijkt je bestanden."
+          },
+          {
+            "title": "Snel en nauwkeurig",
+            "text": "Conversies zijn in enkele seconden klaar en behouden je tabellen, lay-out en opmaak zo getrouw mogelijk."
+          },
+          {
+            "title": "Helemaal gratis",
+            "text": "Elke tool is gratis, zonder aanmelden, zonder abonnement, zonder watermerken en zonder verborgen limieten."
+          },
+          {
+            "title": "Werkt op elk apparaat",
+            "text": "PDFConvertMe draait in je browser, dus het werkt op Windows, Mac, Linux, Android en iOS — zonder iets te installeren."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Veelvoorkomende toepassingen",
+        "items": [
+          {
+            "title": "Rapporten en inzendingen",
+            "text": "Combineer een motivatiebrief, cv en certificaten, of een rapport en de bijlagen, tot één bestand om te versturen of uploaden."
+          },
+          {
+            "title": "Gescande pagina's",
+            "text": "Voeg apart gescande pagina's —contracten, formulieren, bonnen— samen tot één geordend document."
+          },
+          {
+            "title": "Facturen en administratie",
+            "text": "Voeg maandelijkse facturen, afschriften of bonnen samen tot één PDF voor de boekhouding of declaraties."
+          },
+          {
+            "title": "Studie en onderwijs",
+            "text": "Bundel dia's, aantekeningen en teksten tot één hand-out die studenten met één klik downloaden."
+          },
+          {
+            "title": "Portfolio's en voorstellen",
+            "text": "Stel een meerdelig portfolio, pitch of aanbesteding uit losse PDF's samen tot één verzorgd document."
+          },
+          {
+            "title": "Juridisch en administratie",
+            "text": "Breng bewijsstukken, bijlagen en onderbouwing samen in één bestand om in te dienen of te archiveren."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips en beperkingen",
+        "items": [
+          {
+            "title": "Het beste met digitale PDF's",
+            "text": "De tool werkt het best met digitale, op tekst gebaseerde PDF's. Gescande of alleen-afbeelding-PDF's hebben geen tekstlaag, dus die kunnen nog niet altijd worden geconverteerd — OCR-ondersteuning is gepland."
+          },
+          {
+            "title": "Bestandsgrootte",
+            "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+          },
+          {
+            "title": "Je bestanden worden verwijderd",
+            "text": "Geüploade bestanden worden tijdens het versturen versleuteld en binnen enkele uren automatisch van onze servers verwijderd."
+          },
+          {
+            "title": "Volgorde telt",
+            "text": "Bestanden worden samengevoegd in de volgorde waarin je ze selecteert, dus kies ze in de volgorde waarin ze moeten verschijnen."
           }
         ]
       }
