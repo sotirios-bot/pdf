@@ -168,7 +168,104 @@
           "description": "在 PDF 底部为每一页编号。",
           "badge": "New"
         }
-      ]
+      ],
+      "heroUploader": {
+        "dropText": "将 PDF 或图片拖放到此处，或点击选择",
+        "hint": "PDF、JPG、PNG、Markdown 或 TXT · 最大 20 MB",
+        "urlLabel": "或从网址导入",
+        "urlPlaceholder": "粘贴文件网址",
+        "urlButton": "导入",
+        "suggestHeading": "您想做什么？",
+        "suggestNone": "我们还没有适用于该文件类型的工具。请浏览下方的所有工具。",
+        "orBrowse": "或在下方选择一个工具"
+      },
+      "groups": {
+        "convertFrom": "从 PDF 转换",
+        "convertTo": "转换为 PDF",
+        "organize": "整理 PDF",
+        "optimize": "优化 PDF",
+        "edit": "编辑 PDF",
+        "security": "保护 PDF"
+      },
+      "howItWorks": {
+        "heading": "PDFConvertMe 的工作原理",
+        "steps": [
+          {
+            "title": "上传您的文件",
+            "text": "将您的 PDF、图片或文档拖放到上方的框中，或从您的设备中选择。无需安装任何东西。"
+          },
+          {
+            "title": "选择工具并转换",
+            "text": "选择您想做的操作——转换、合并、拆分、压缩、添加水印等。处理会立即开始，就在您的浏览器中。"
+          },
+          {
+            "title": "下载结果",
+            "text": "您的新文件将在几秒钟内就绪。上传的文件在传输过程中会加密，并在数小时内自动从我们的服务器上删除。"
+          }
+        ]
+      },
+      "whyUs": {
+        "heading": "为什么选择 PDFConvertMe",
+        "items": [
+          {
+            "title": "私密且安全",
+            "text": "每次上传都通过加密（SSL）连接进行，并在数小时内自动删除。没有人会查看您的文件。"
+          },
+          {
+            "title": "快速且准确",
+            "text": "转换在几秒钟内完成，并尽可能忠实地保留您的表格、版式和格式。"
+          },
+          {
+            "title": "完全免费",
+            "text": "每个工具都免费——无需注册、无需订阅、没有水印、没有隐藏限制。"
+          },
+          {
+            "title": "适用于各种设备",
+            "text": "PDFConvertMe 在您的浏览器中运行，因此可在 Windows、Mac、Linux、Android 和 iOS 上使用——无需安装任何东西。"
+          },
+          {
+            "title": "支持 18 种语言",
+            "text": "整个网站——每个工具及其所有帮助内容——均提供 18 种语言。"
+          },
+          {
+            "title": "20 多种 PDF 工具",
+            "text": "转换、编辑、整理、优化和保护您的 PDF，全部集于一处。"
+          }
+        ]
+      },
+      "faq": {
+        "heading": "常见问题",
+        "items": [
+          {
+            "q": "PDFConvertMe 免费吗？",
+            "a": "是的。PDFConvertMe 完全免费使用，无需注册、无需订阅、没有任何隐藏费用。"
+          },
+          {
+            "q": "我的文件安全且私密吗？",
+            "a": "您的文件通过加密 (SSL) 连接发送，并自动处理，无人查看。上传的文件会在几小时内自动从我们的服务器上删除。"
+          },
+          {
+            "q": "我需要安装任何东西或注册吗？",
+            "a": "不需要。PDFConvertMe 完全在您的浏览器中运行——无需下载或安装任何东西，也不需要任何账户或注册。"
+          },
+          {
+            "q": "我可以转换哪些文件类型？",
+            "a": "您可以将 PDF 转换为 Word、Excel、PowerPoint、文本和图片；将图片、Markdown 和文本文件转换为 PDF；以及合并、拆分、压缩、旋转、添加水印、提取和为 PDF 页面编号。"
+          },
+          {
+            "q": "有文件大小限制吗？",
+            "a": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
+          },
+          {
+            "q": "它能在 Windows、Mac 和移动设备上使用吗？",
+            "a": "是的。PDFConvertMe 完全在您的浏览器中运行，因此可在任何操作系统或设备上使用 — Windows、Mac、Linux、Android 和 iOS。"
+          },
+          {
+            "q": "我可以转换扫描的 PDF 吗？",
+            "a": "此转换器最适合处理数字的、基于文本的 PDF。扫描的或仅含图片的 PDF 没有文本层，因此可能暂时无法转换 — 我们计划支持 OCR。"
+          }
+        ]
+      }
     },
     "pdfToExcel": {
       "slug": "pdf-to-excel",

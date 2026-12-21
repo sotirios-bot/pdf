@@ -168,7 +168,104 @@
           "description": "PDF'inizin alt kısmında her sayfayı numaralandırır.",
           "badge": "New"
         }
-      ]
+      ],
+      "heroUploader": {
+        "dropText": "PDF veya resmi buraya bırakın ya da seçmek için tıklayın",
+        "hint": "PDF, JPG, PNG, Markdown veya TXT · en fazla 20 MB",
+        "urlLabel": "veya bir URL'den içe aktarın",
+        "urlPlaceholder": "Dosya URL'sini yapıştırın",
+        "urlButton": "İçe aktar",
+        "suggestHeading": "Ne yapmak istersiniz?",
+        "suggestNone": "Bu dosya türü için henüz bir aracımız yok. Aşağıdaki tüm araçlara göz atın.",
+        "orBrowse": "ya da aşağıdan bir araç seçin"
+      },
+      "groups": {
+        "convertFrom": "PDF'ten dönüştür",
+        "convertTo": "PDF'e dönüştür",
+        "organize": "PDF düzenle",
+        "optimize": "PDF optimize et",
+        "edit": "PDF'i düzenle",
+        "security": "PDF koru"
+      },
+      "howItWorks": {
+        "heading": "PDFConvertMe nasıl çalışır",
+        "steps": [
+          {
+            "title": "Dosyanızı yükleyin",
+            "text": "PDF, resim veya belgenizi yukarıdaki kutuya sürükleyip bırakın ya da cihazınızdan seçin. Kurulması gereken bir şey yok."
+          },
+          {
+            "title": "Bir araç seçin ve dönüştürün",
+            "text": "Ne yapmak istediğinizi seçin — dönüştürün, birleştirin, bölün, sıkıştırın, filigran ekleyin ve daha fazlası. İşleme hemen, doğrudan tarayıcınızdan başlar."
+          },
+          {
+            "title": "Sonucu indirin",
+            "text": "Yeni dosyanız saniyeler içinde hazır olur. Yüklenen dosyalar aktarım sırasında şifrelenir ve birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+          }
+        ]
+      },
+      "whyUs": {
+        "heading": "Neden PDFConvertMe",
+        "items": [
+          {
+            "title": "Gizli ve güvenli",
+            "text": "Her yükleme şifreli (SSL) bir bağlantı üzerinden geçer ve birkaç saat içinde otomatik olarak silinir. Dosyalarınızı kimse incelemez."
+          },
+          {
+            "title": "Hızlı ve doğru",
+            "text": "Dönüştürmeler saniyeler içinde biter ve tablolarınızı, düzeninizi ve biçimlendirmenizi mümkün olduğunca sadık biçimde korur."
+          },
+          {
+            "title": "Tamamen ücretsiz",
+            "text": "Her araç ücretsizdir — kayıt yok, abonelik yok, filigran yok ve gizli sınır yok."
+          },
+          {
+            "title": "Her cihazda çalışır",
+            "text": "PDFConvertMe tarayıcınızda çalışır, bu yüzden Windows, Mac, Linux, Android ve iOS'ta çalışır — hiçbir şey kurmadan."
+          },
+          {
+            "title": "18 dilde mevcut",
+            "text": "Tüm site — her araç ve tüm yardım içeriği — 18 dilde mevcuttur."
+          },
+          {
+            "title": "20'den fazla PDF aracı",
+            "text": "PDF'lerinizi dönüştürün, düzenleyin, düzenleyin, optimize edin ve koruyun — hepsi tek bir yerde."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Sıkça Sorulan Sorular",
+        "items": [
+          {
+            "q": "PDFConvertMe ücretsiz mi?",
+            "a": "Evet. PDFConvertMe, kayıt yaptırmadan, abonelik yapmadan ve gizli ücret almadan tamamen ücretsizdir."
+          },
+          {
+            "q": "Dosyalarım güvenli ve özel mi?",
+            "a": "Dosyanız şifrelenmiş (SSL) bağlantı üzerinden gönderilir ve kimse tarafından gözden geçirilmeden otomatik olarak işlenir. Yüklenen dosyalar birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+          },
+          {
+            "q": "Bir şey kurmam veya kaydolmam gerekiyor mu?",
+            "a": "Hayır. PDFConvertMe tamamen tarayıcınızda çalışır — indirilecek veya kurulacak bir şey yoktur ve herhangi bir hesap ya da kayıt gerekmez."
+          },
+          {
+            "q": "Hangi dosya türlerini dönüştürebilirim?",
+            "a": "PDF'leri Word, Excel, PowerPoint, metin ve resimlere dönüştürebilir; resimleri, Markdown ve metin dosyalarını PDF'e çevirebilir; ve PDF sayfalarını birleştirebilir, bölebilir, sıkıştırabilir, döndürebilir, filigranlayabilir, çıkarabilir ve numaralandırabilirsiniz."
+          },
+          {
+            "q": "Dosya boyutu sınırı var mı?",
+            "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+          },
+          {
+            "q": "Windows, Mac ve mobil cihazlarda çalışır mı?",
+            "a": "Evet. PDFConvertMe tamamen tarayıcınızda çalışır, bu nedenle herhangi bir işletim sistemi veya cihazda — Windows, Mac, Linux, Android ve iOS — çalışır."
+          },
+          {
+            "q": "Taranmış bir PDF'i dönüştürebilir miyim?",
+            "a": "Dönüştürücü dijital, metin tabanlı PDF'ler ile en iyi şekilde çalışır. Taranmış veya yalnızca görüntü içeren PDF'lerin metin katmanı yoktur, bu nedenle henüz dönüştürülemeyebilirler — OCR desteği planlanıyor."
+          }
+        ]
+      }
     },
     "pdfToExcel": {
       "slug": "pdf-to-excel",

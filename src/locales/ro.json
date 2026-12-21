@@ -168,7 +168,104 @@
           "description": "Numerotează fiecare pagină în partea de jos a PDF-ului tău.",
           "badge": "New"
         }
-      ]
+      ],
+      "heroUploader": {
+        "dropText": "Trage aici un PDF sau o imagine, ori fă clic pentru a alege",
+        "hint": "PDF, JPG, PNG, Markdown sau TXT · până la 20 MB",
+        "urlLabel": "sau importă de la un URL",
+        "urlPlaceholder": "Lipește URL-ul unui fișier",
+        "urlButton": "Importă",
+        "suggestHeading": "Ce ai vrea să faci?",
+        "suggestNone": "Încă nu avem un instrument pentru acel tip de fișier. Explorează toate instrumentele de mai jos.",
+        "orBrowse": "sau alege un instrument mai jos"
+      },
+      "groups": {
+        "convertFrom": "Convertește din PDF",
+        "convertTo": "Convertește în PDF",
+        "organize": "Organizează PDF",
+        "optimize": "Optimizează PDF",
+        "edit": "Editează PDF",
+        "security": "Protejează PDF"
+      },
+      "howItWorks": {
+        "heading": "Cum funcționează PDFConvertMe",
+        "steps": [
+          {
+            "title": "Încarcă fișierul",
+            "text": "Trage și plasează PDF-ul, imaginea sau documentul în caseta de mai sus, sau alege-l de pe dispozitivul tău. Nu ai nimic de instalat."
+          },
+          {
+            "title": "Alege un instrument și convertește",
+            "text": "Alege ce vrei să faci — convertește, îmbină, împarte, comprimă, adaugă filigran și altele. Procesarea începe instantaneu, direct din browserul tău."
+          },
+          {
+            "title": "Descarcă rezultatul",
+            "text": "Noul fișier este gata în câteva secunde. Fișierele încărcate sunt criptate în tranzit și șterse automat de pe serverele noastre în câteva ore."
+          }
+        ]
+      },
+      "whyUs": {
+        "heading": "De ce să folosești PDFConvertMe",
+        "items": [
+          {
+            "title": "Privat și sigur",
+            "text": "Fiecare încărcare trece printr-o conexiune criptată (SSL) și este ștearsă automat în câteva ore. Nimeni nu îți examinează fișierele."
+          },
+          {
+            "title": "Rapid și precis",
+            "text": "Conversiile se termină în câteva secunde și păstrează tabelele, aspectul și formatarea cât mai fidel posibil."
+          },
+          {
+            "title": "Complet gratuit",
+            "text": "Fiecare instrument este gratuit, fără înregistrare, fără abonament, fără filigrane și fără limite ascunse."
+          },
+          {
+            "title": "Funcționează pe orice dispozitiv",
+            "text": "PDFConvertMe rulează în browserul tău, așa că funcționează pe Windows, Mac, Linux, Android și iOS — fără a instala nimic."
+          },
+          {
+            "title": "Disponibil în 18 limbi",
+            "text": "Întregul site — fiecare instrument și tot conținutul de ajutor — este disponibil în 18 limbi."
+          },
+          {
+            "title": "Peste 20 de instrumente PDF",
+            "text": "Convertește, editează, organizează, optimizează și protejează PDF-urile tale, toate într-un singur loc."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Întrebări frecvente",
+        "items": [
+          {
+            "q": "PDFConvertMe este gratuit?",
+            "a": "Da. PDFConvertMe este complet gratuit de utilizat, fără înregistrare, fără abonament și fără taxe ascunse."
+          },
+          {
+            "q": "Fișierele mele sunt sigure și private?",
+            "a": "Fișierul tău este trimis printr-o conexiune criptată (SSL) și procesat automat fără ca cineva să îl examineze. Fișierele încărcate sunt șterse automat de pe serverele noastre în câteva ore."
+          },
+          {
+            "q": "Trebuie să instalez ceva sau să mă înregistrez?",
+            "a": "Nu. PDFConvertMe rulează în întregime în browserul tău — nu ai nimic de descărcat sau de instalat și nu este nevoie de cont sau înregistrare."
+          },
+          {
+            "q": "Ce tipuri de fișiere pot converti?",
+            "a": "Poți converti PDF-uri în Word, Excel, PowerPoint, text și imagini; transforma imagini, fișiere Markdown și text în PDF; și îmbina, împărți, comprima, roti, filigrana, extrage și numerota paginile PDF."
+          },
+          {
+            "q": "Există o limită de dimensiune a fișierului?",
+            "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+          },
+          {
+            "q": "Funcționează pe Windows, Mac și mobil?",
+            "a": "Da. PDFConvertMe rulează în întregime în browserul tău, așa că funcționează pe orice sistem de operare sau dispozitiv — Windows, Mac, Linux, Android și iOS."
+          },
+          {
+            "q": "Pot converti un PDF scanat?",
+            "a": "Convertorul funcționează cel mai bine cu PDF-uri digitale bazate pe text. PDF-urile scanate sau care conțin doar imagini nu au un strat de text, așa că este posibil să nu se convertească încă — suportul OCR este planificat."
+          }
+        ]
+      }
     },
     "pdfToExcel": {
       "slug": "pdf-to-excel",

@@ -168,7 +168,104 @@
           "description": "Nummert elke pagina onderaan je PDF.",
           "badge": "New"
         }
-      ]
+      ],
+      "heroUploader": {
+        "dropText": "Zet hier een PDF of afbeelding neer, of klik om te kiezen",
+        "hint": "PDF, JPG, PNG, Markdown of TXT · tot 20 MB",
+        "urlLabel": "of importeer vanaf een URL",
+        "urlPlaceholder": "Plak een bestands-URL",
+        "urlButton": "Importeren",
+        "suggestHeading": "Wat wil je doen?",
+        "suggestNone": "We hebben nog geen tool voor dat bestandstype. Bekijk alle tools hieronder.",
+        "orBrowse": "of kies hieronder een tool"
+      },
+      "groups": {
+        "convertFrom": "Converteren vanuit PDF",
+        "convertTo": "Converteren naar PDF",
+        "organize": "PDF ordenen",
+        "optimize": "PDF optimaliseren",
+        "edit": "PDF bewerken",
+        "security": "PDF beveiligen"
+      },
+      "howItWorks": {
+        "heading": "Hoe PDFConvertMe werkt",
+        "steps": [
+          {
+            "title": "Upload je bestand",
+            "text": "Sleep je PDF, afbeelding of document naar het vak hierboven, of kies het op je apparaat. Er valt niets te installeren."
+          },
+          {
+            "title": "Kies een tool en converteer",
+            "text": "Kies wat je wilt doen — converteren, samenvoegen, splitsen, comprimeren, een watermerk toevoegen en meer. Het verwerken begint meteen, direct in je browser."
+          },
+          {
+            "title": "Download het resultaat",
+            "text": "Je nieuwe bestand is binnen enkele seconden klaar. Geüploade bestanden worden tijdens het versturen versleuteld en binnen enkele uren automatisch van onze servers verwijderd."
+          }
+        ]
+      },
+      "whyUs": {
+        "heading": "Waarom PDFConvertMe",
+        "items": [
+          {
+            "title": "Privé en veilig",
+            "text": "Elke upload gaat over een versleutelde (SSL) verbinding en wordt binnen enkele uren automatisch verwijderd. Niemand bekijkt je bestanden."
+          },
+          {
+            "title": "Snel en nauwkeurig",
+            "text": "Conversies zijn in enkele seconden klaar en behouden je tabellen, lay-out en opmaak zo getrouw mogelijk."
+          },
+          {
+            "title": "Helemaal gratis",
+            "text": "Elke tool is gratis, zonder aanmelden, zonder abonnement, zonder watermerken en zonder verborgen limieten."
+          },
+          {
+            "title": "Werkt op elk apparaat",
+            "text": "PDFConvertMe draait in je browser, dus het werkt op Windows, Mac, Linux, Android en iOS — zonder iets te installeren."
+          },
+          {
+            "title": "Beschikbaar in 18 talen",
+            "text": "De hele site — elke tool en alle bijbehorende hulp — is beschikbaar in 18 talen."
+          },
+          {
+            "title": "20+ PDF-tools",
+            "text": "Converteer, bewerk, orden, optimaliseer en beveilig je PDF's, allemaal op één plek."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Veelgestelde vragen",
+        "items": [
+          {
+            "q": "Is PDFConvertMe gratis?",
+            "a": "Ja. PDFConvertMe is volledig gratis te gebruiken, zonder registratie, zonder abonnement en zonder verborgen kosten."
+          },
+          {
+            "q": "Zijn mijn bestanden veilig en privé?",
+            "a": "Je bestand wordt verzonden via een versleutelde (SSL) verbinding en automatisch verwerkt zonder dat iemand het bekijkt. Geüploade bestanden worden automatisch binnen enkele uren van onze servers verwijderd."
+          },
+          {
+            "q": "Moet ik iets installeren of me aanmelden?",
+            "a": "Nee. PDFConvertMe draait volledig in je browser — er is niets te downloaden of te installeren, en er is geen account of aanmelding nodig."
+          },
+          {
+            "q": "Welke bestandstypen kan ik converteren?",
+            "a": "Je kunt PDF's omzetten naar Word, Excel, PowerPoint, tekst en afbeeldingen; afbeeldingen, Markdown en tekstbestanden omzetten naar PDF; en PDF-pagina's samenvoegen, splitsen, comprimeren, draaien, van een watermerk voorzien, extraheren en nummeren."
+          },
+          {
+            "q": "Is er een limiet voor de bestandsgrootte?",
+            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+          },
+          {
+            "q": "Werkt het op Windows, Mac en mobiel?",
+            "a": "Ja. PDFConvertMe draait volledig in je browser en werkt dus op elk besturingssysteem of apparaat — Windows, Mac, Linux, Android en iOS."
+          },
+          {
+            "q": "Kan ik een gescande PDF converteren?",
+            "a": "De converter werkt het best met digitale, op tekst gebaseerde PDF's. Gescande PDF's of PDF's met alleen afbeeldingen hebben geen tekstlaag, dus mogelijk worden ze nog niet geconverteerd — OCR-ondersteuning is gepland."
+          }
+        ]
+      }
     },
     "pdfToExcel": {
       "slug": "pdf-to-excel",

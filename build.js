@@ -116,6 +116,23 @@ const toolPages = config.pages.filter((p) => p.type === "converter");
 const toolIcons = { pdfToExcel: "📊", pdfToWord: "📝", pdfToPpt: "📽️", jpgToPdf: "🖼️", pngToPdf: "🖼️", mdToPdf: "📑", textToPdf: "📄", pdfToText: "🔤", pdfToAutocad: "📐", mergePdf: "🔗", splitPdf: "✂️", deletePdfPages: "🗑️", compressPdf: "🗜️", rotatePdf: "🔄", flattenPdf: "📃", extractPages: "🔖", watermarkPdf: "💧", addPageNumbers: "#️⃣" };
 // Category of a tool id ("convert" | "edit"), used to colour-code icon tiles.
 const categoryOf = (id) => { const c = config.pages.find((p) => p.id === id); return (c && c.category) || "convert"; };
+
+// Homepage tool groups (keyed to home.groups labels). Empty groups are skipped,
+// so "security" stays hidden until protect/unlock ship.
+const toolGroups = [
+  { key: "convertFrom", ids: ["pdfToExcel", "pdfToWord", "pdfToPpt", "pdfToText", "pdfToAutocad"] },
+  { key: "convertTo", ids: ["jpgToPdf", "pngToPdf", "mdToPdf", "textToPdf"] },
+  { key: "organize", ids: ["mergePdf", "splitPdf", "deletePdfPages", "extractPages", "addPageNumbers", "rotatePdf"] },
+  { key: "optimize", ids: ["compressPdf"] },
+  { key: "edit", ids: ["watermarkPdf", "flattenPdf"] },
+  { key: "security", ids: [] }
+];
+// Hero uploader: which tools to suggest for a dropped file, by extension.
+const suggestByExt = {
+  pdf: ["pdfToWord", "pdfToExcel", "pdfToPpt", "compressPdf", "mergePdf", "splitPdf", "pdfToText"],
+  jpg: ["jpgToPdf"], jpeg: ["jpgToPdf"], png: ["pngToPdf"],
+  md: ["mdToPdf"], markdown: ["mdToPdf"], txt: ["textToPdf"]
+};
 // <a> links to the tools in `category` available in `locale` (labelled locally).
 function toolLinksFor(locale, t, category) {
   return toolPages
@@ -390,6 +407,17 @@ for (const locale of config.locales) {
           { "@type": "ListItem", position: 2, name: pdata.h1, item: canonical }
         ]
       });
+    } else if (page.type === "hub" && pdata.faq && pdata.faq.items) {
+      ldBlocks.push({
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        inLanguage: t.lang,
+        mainEntity: pdata.faq.items.map((it) => ({
+          "@type": "Question",
+          name: it.q,
+          acceptedAnswer: { "@type": "Answer", text: it.a }
+        }))
+      });
     }
     const jsonLd = ldBlocks.map(ld).join("\n  ");
 
@@ -502,20 +530,110 @@ for (const locale of config.locales) {
     } else if (page.type === "hub") {
       ctx.subtitle = pdata.subtitle;
       ctx.toolsHeading = pdata.toolsHeading;
-      const icons = toolIcons;
-      ctx.toolsList = pdata.tools
-        .map((tool) => {
-          const href = urlPath(locale, getLocale(locale).pages[tool.id].slug || "");
-          const badge = tool.badge
-            ? `<span class="tool-badge">${tool.badge}</span>`
-            : "";
-          return `<a class="tool-card" href="${href}">
-          <span class="tool-icon tool-icon--${categoryOf(tool.id)}">${icons[tool.id] || "📄"}</span>
-          <span class="tool-name">${tool.name}${badge}</span>
-          <span class="tool-desc">${tool.description}</span>
+      const builtForLocale = (id) => pageLocales(config.pages.find((p) => p.id === id) || {}).includes(locale);
+      const cardOf = (id) => {
+        const tp = getLocale(locale).pages[id];
+        const meta = (pdata.tools || []).find((c) => c.id === id);
+        if (!tp || !meta) return "";
+        const badge = meta.badge ? `<span class="tool-badge">${meta.badge}</span>` : "";
+        return `<a class="tool-card" href="${urlPath(locale, tp.slug || "")}">
+          <span class="tool-icon tool-icon--${categoryOf(id)}">${toolIcons[id] || "📄"}</span>
+          <span class="tool-name">${meta.name}${badge}</span>
+          <span class="tool-desc">${meta.description}</span>
         </a>`;
-        })
-        .join("\n        ");
+      };
+
+      // Category-grouped grid (falls back to a flat grid before groups exist).
+      if (pdata.groups) {
+        ctx.groupedTools = toolGroups
+          .map((g) => {
+            const cards = g.ids.filter(builtForLocale).map(cardOf).filter(Boolean);
+            if (!cards.length) return "";
+            return `<section class="tool-group">
+        <h2>${pdata.groups[g.key]}</h2>
+        <div class="tools-grid">
+          ${cards.join("\n          ")}
+        </div>
+      </section>`;
+          })
+          .filter(Boolean)
+          .join("\n      ");
+      } else {
+        ctx.groupedTools = `<section class="tools">
+        <h2>${pdata.toolsHeading}</h2>
+        <div class="tools-grid">
+          ${(pdata.tools || []).map((c) => cardOf(c.id)).join("\n          ")}
+        </div>
+      </section>`;
+      }
+
+      // Hero uploader + per-filetype tool suggestions (JSON read by app.js).
+      if (pdata.heroUploader) {
+        const hu = pdata.heroUploader;
+        const suggest = {};
+        for (const ext in suggestByExt) {
+          suggest[ext] = suggestByExt[ext].filter(builtForLocale).map((id) => {
+            const tp = getLocale(locale).pages[id];
+            const meta = (pdata.tools || []).find((c) => c.id === id);
+            return tp && meta ? { name: meta.name, href: urlPath(locale, tp.slug || "") } : null;
+          }).filter(Boolean);
+        }
+        const suggestJson = JSON.stringify(suggest).replace(/</g, "\\u003c");
+        ctx.heroUploaderSection = `<div class="hero-upload" id="heroUpload">
+      <label class="drop-zone drop-zone--hero" for="heroFile">
+        <span class="drop-icon" aria-hidden="true">⬆️</span>
+        <span class="drop-text">${hu.dropText}</span>
+        <span class="drop-hint">${hu.hint}</span>
+        <input id="heroFile" type="file" accept=".pdf,.jpg,.jpeg,.png,.md,.markdown,.txt" hidden />
+      </label>
+      <div class="hero-url">
+        <span class="hero-url-label">${hu.urlLabel}</span>
+        <div class="hero-url-row">
+          <input id="heroUrl" type="url" class="param-input" placeholder="${hu.urlPlaceholder}" aria-label="${hu.urlPlaceholder}" />
+          <button type="button" id="heroUrlBtn" class="btn-primary btn-inline">${hu.urlButton}</button>
+        </div>
+      </div>
+      <div id="heroSuggest" class="hero-suggest" hidden aria-live="polite">
+        <p class="hero-suggest-heading" id="heroSuggestHeading"></p>
+        <div class="hero-suggest-list"></div>
+        <a class="hero-suggest-browse" href="#all-tools">${hu.orBrowse}</a>
+      </div>
+      <script type="application/json" id="heroSuggestData">${suggestJson}</script>
+      <script type="application/json" id="heroSuggestCopy">${JSON.stringify({ heading: hu.suggestHeading, none: hu.suggestNone }).replace(/</g, "\\u003c")}</script>
+    </div>`;
+      } else {
+        ctx.heroUploaderSection = "";
+      }
+
+      // How it works (optional until translated).
+      ctx.howItWorksSection = pdata.howItWorks
+        ? `<section class="how-to">
+      <h2>${pdata.howItWorks.heading}</h2>
+      <ol class="steps-list">
+        ${pdata.howItWorks.steps.map((s, i) => `<li class="step"><span class="step-num">${i + 1}</span><div class="step-body"><h3>${s.title}</h3><p>${s.text}</p></div></li>`).join("\n        ")}
+      </ol>
+    </section>`
+        : "";
+
+      // Why us (optional).
+      ctx.whyUsSection = pdata.whyUs
+        ? `<section class="benefits">
+      <h2>${pdata.whyUs.heading}</h2>
+      <div class="benefits-grid">
+        ${pdata.whyUs.items.map((f) => `<div class="benefit"><h3>${f.title}</h3><p>${f.text}</p></div>`).join("\n        ")}
+      </div>
+    </section>`
+        : "";
+
+      // Homepage FAQ (optional).
+      ctx.homeFaqSection = pdata.faq
+        ? `<section class="faq">
+      <h2>${pdata.faq.heading}</h2>
+      <div class="faq-list">
+        ${pdata.faq.items.map((it) => `<details class="faq-item"><summary>${it.q}</summary><p>${it.a}</p></details>`).join("\n        ")}
+      </div>
+    </section>`
+        : "";
     } else if (page.type === "legal") {
       ctx.lastUpdatedLabel = pdata.lastUpdatedLabel;
       ctx.lastUpdated = pdata.lastUpdated;

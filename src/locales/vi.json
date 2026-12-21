@@ -168,7 +168,104 @@
           "description": "Đánh số mọi trang ở cuối PDF của bạn.",
           "badge": "New"
         }
-      ]
+      ],
+      "heroUploader": {
+        "dropText": "Thả PDF hoặc ảnh vào đây, hoặc nhấp để chọn",
+        "hint": "PDF, JPG, PNG, Markdown hoặc TXT · tối đa 20 MB",
+        "urlLabel": "hoặc nhập từ một URL",
+        "urlPlaceholder": "Dán URL của tệp",
+        "urlButton": "Nhập",
+        "suggestHeading": "Bạn muốn làm gì?",
+        "suggestNone": "Chúng tôi chưa có công cụ cho loại tệp đó. Hãy xem tất cả công cụ bên dưới.",
+        "orBrowse": "hoặc chọn một công cụ bên dưới"
+      },
+      "groups": {
+        "convertFrom": "Chuyển đổi từ PDF",
+        "convertTo": "Chuyển đổi sang PDF",
+        "organize": "Sắp xếp PDF",
+        "optimize": "Tối ưu PDF",
+        "edit": "Chỉnh sửa PDF",
+        "security": "Bảo mật PDF"
+      },
+      "howItWorks": {
+        "heading": "PDFConvertMe hoạt động như thế nào",
+        "steps": [
+          {
+            "title": "Tải tệp của bạn lên",
+            "text": "Kéo và thả PDF, ảnh hoặc tài liệu của bạn vào ô ở trên, hoặc chọn từ thiết bị của bạn. Không cần cài đặt gì."
+          },
+          {
+            "title": "Chọn công cụ và chuyển đổi",
+            "text": "Chọn điều bạn muốn làm — chuyển đổi, gộp, tách, nén, thêm hình mờ và hơn thế. Quá trình xử lý bắt đầu ngay lập tức, ngay trong trình duyệt của bạn."
+          },
+          {
+            "title": "Tải kết quả về",
+            "text": "Tệp mới của bạn sẵn sàng trong vài giây. Các tệp đã tải lên được mã hóa khi truyền và tự động xóa khỏi máy chủ của chúng tôi trong vài giờ."
+          }
+        ]
+      },
+      "whyUs": {
+        "heading": "Vì sao chọn PDFConvertMe",
+        "items": [
+          {
+            "title": "Riêng tư và an toàn",
+            "text": "Mỗi lần tải lên đều đi qua kết nối được mã hóa (SSL) và tự động bị xóa trong vài giờ. Không ai xem tệp của bạn."
+          },
+          {
+            "title": "Nhanh và chính xác",
+            "text": "Các lần chuyển đổi hoàn tất trong vài giây và giữ nguyên bảng, bố cục và định dạng của bạn trung thực nhất có thể."
+          },
+          {
+            "title": "Hoàn toàn miễn phí",
+            "text": "Mọi công cụ đều miễn phí, không cần đăng ký, không đăng ký thuê bao, không hình mờ và không giới hạn ẩn."
+          },
+          {
+            "title": "Hoạt động trên mọi thiết bị",
+            "text": "PDFConvertMe chạy trong trình duyệt của bạn, nên hoạt động trên Windows, Mac, Linux, Android và iOS — không cần cài đặt gì."
+          },
+          {
+            "title": "Có sẵn bằng 18 ngôn ngữ",
+            "text": "Toàn bộ trang web — mọi công cụ và tất cả nội dung trợ giúp — đều có bằng 18 ngôn ngữ."
+          },
+          {
+            "title": "Hơn 20 công cụ PDF",
+            "text": "Chuyển đổi, chỉnh sửa, sắp xếp, tối ưu và bảo mật PDF của bạn, tất cả ở một nơi."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Câu hỏi thường gặp",
+        "items": [
+          {
+            "q": "PDFConvertMe có miễn phí không?",
+            "a": "Có. PDFConvertMe hoàn toàn miễn phí sử dụng, không cần đăng ký, không cần đăng ký thuê bao và không có phí ẩn."
+          },
+          {
+            "q": "Tệp của tôi có an toàn và riêng tư không?",
+            "a": "Tệp của bạn được gửi qua kết nối được mã hóa (SSL) và được xử lý tự động mà không có ai xem xét. Các tệp đã tải lên được tự động xóa khỏi máy chủ của chúng tôi trong vòng vài giờ."
+          },
+          {
+            "q": "Tôi có cần cài đặt gì hoặc đăng ký không?",
+            "a": "Không. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn — không có gì để tải xuống hay cài đặt, và không cần tài khoản hay đăng ký."
+          },
+          {
+            "q": "Tôi có thể chuyển đổi những loại tệp nào?",
+            "a": "Bạn có thể chuyển PDF sang Word, Excel, PowerPoint, văn bản và ảnh; chuyển ảnh, Markdown và tệp văn bản thành PDF; cũng như gộp, tách, nén, xoay, thêm hình mờ, trích xuất và đánh số trang PDF."
+          },
+          {
+            "q": "Có giới hạn kích thước tệp không?",
+            "a": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
+          },
+          {
+            "q": "Nó có hoạt động trên Windows, Mac và di động không?",
+            "a": "Có. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn, vì vậy nó hoạt động trên mọi hệ điều hành hoặc thiết bị – Windows, Mac, Linux, Android và iOS."
+          },
+          {
+            "q": "Tôi có thể chuyển đổi PDF được quét không?",
+            "a": "Trình chuyển đổi hoạt động tốt nhất với các tệp PDF kỹ thuật số dựa trên văn bản. Các tệp PDF được quét hoặc chỉ có hình ảnh không có lớp văn bản, vì vậy có thể chưa chuyển đổi được – hỗ trợ OCR đang được lên kế hoạch."
+          }
+        ]
+      }
     },
     "pdfToExcel": {
       "slug": "pdf-to-excel",

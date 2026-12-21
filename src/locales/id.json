@@ -168,7 +168,104 @@
           "description": "Memberi nomor pada setiap halaman di bagian bawah PDF Anda.",
           "badge": "New"
         }
-      ]
+      ],
+      "heroUploader": {
+        "dropText": "Letakkan PDF atau gambar di sini, atau klik untuk memilih",
+        "hint": "PDF, JPG, PNG, Markdown, atau TXT · hingga 20 MB",
+        "urlLabel": "atau impor dari URL",
+        "urlPlaceholder": "Tempel URL berkas",
+        "urlButton": "Impor",
+        "suggestHeading": "Apa yang ingin Anda lakukan?",
+        "suggestNone": "Kami belum memiliki alat untuk jenis berkas itu. Jelajahi semua alat di bawah.",
+        "orBrowse": "atau pilih alat di bawah"
+      },
+      "groups": {
+        "convertFrom": "Konversi dari PDF",
+        "convertTo": "Konversi ke PDF",
+        "organize": "Atur PDF",
+        "optimize": "Optimalkan PDF",
+        "edit": "Edit PDF",
+        "security": "Amankan PDF"
+      },
+      "howItWorks": {
+        "heading": "Cara kerja PDFConvertMe",
+        "steps": [
+          {
+            "title": "Unggah berkas Anda",
+            "text": "Seret dan letakkan PDF, gambar, atau dokumen Anda ke kotak di atas, atau pilih dari perangkat Anda. Tidak ada yang perlu dipasang."
+          },
+          {
+            "title": "Pilih alat dan konversi",
+            "text": "Pilih yang ingin Anda lakukan — konversi, gabung, pisah, kompres, beri tanda air, dan lainnya. Pemrosesan langsung dimulai, dari peramban Anda."
+          },
+          {
+            "title": "Unduh hasilnya",
+            "text": "Berkas baru Anda siap dalam hitungan detik. Berkas yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+          }
+        ]
+      },
+      "whyUs": {
+        "heading": "Mengapa memakai PDFConvertMe",
+        "items": [
+          {
+            "title": "Privat dan aman",
+            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau berkas Anda."
+          },
+          {
+            "title": "Cepat dan akurat",
+            "text": "Konversi selesai dalam hitungan detik dan mempertahankan tabel, tata letak, dan format Anda sesetia mungkin."
+          },
+          {
+            "title": "Sepenuhnya gratis",
+            "text": "Setiap alat gratis tanpa pendaftaran, tanpa langganan, tanpa tanda air, dan tanpa batas tersembunyi."
+          },
+          {
+            "title": "Berfungsi di semua perangkat",
+            "text": "PDFConvertMe berjalan di peramban Anda, jadi berfungsi di Windows, Mac, Linux, Android, dan iOS — tanpa memasang apa pun."
+          },
+          {
+            "title": "Tersedia dalam 18 bahasa",
+            "text": "Seluruh situs — setiap alat dan semua kontennya — tersedia dalam 18 bahasa."
+          },
+          {
+            "title": "20+ alat PDF",
+            "text": "Konversi, edit, atur, optimalkan, dan amankan PDF Anda, semua di satu tempat."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Pertanyaan yang Sering Diajukan",
+        "items": [
+          {
+            "q": "Apakah PDFConvertMe gratis?",
+            "a": "Ya. PDFConvertMe sepenuhnya gratis digunakan, tanpa pendaftaran, tanpa langganan, dan tanpa biaya tersembunyi."
+          },
+          {
+            "q": "Apakah file saya aman dan privat?",
+            "a": "File Anda dikirim melalui koneksi terenkripsi (SSL) dan diproses secara otomatis tanpa ditinjau oleh siapa pun. File yang diunggah dihapus dari server kami secara otomatis dalam beberapa jam."
+          },
+          {
+            "q": "Apakah saya perlu memasang sesuatu atau mendaftar?",
+            "a": "Tidak. PDFConvertMe berjalan sepenuhnya di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
+          },
+          {
+            "q": "Jenis berkas apa yang bisa saya konversi?",
+            "a": "Anda dapat mengonversi PDF ke Word, Excel, PowerPoint, teks, dan gambar; mengubah gambar, Markdown, dan berkas teks menjadi PDF; serta menggabungkan, memisah, mengompres, memutar, memberi tanda air, mengekstrak, dan menomori halaman PDF."
+          },
+          {
+            "q": "Apakah ada batas ukuran berkas?",
+            "a": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+          },
+          {
+            "q": "Apakah berfungsi di Windows, Mac, dan ponsel?",
+            "a": "Ya. PDFConvertMe berjalan sepenuhnya di browser Anda, jadi berfungsi di sistem operasi atau perangkat apa pun – Windows, Mac, Linux, Android, dan iOS."
+          },
+          {
+            "q": "Dapatkah saya mengonversi PDF hasil pindaian?",
+            "a": "Konverter bekerja paling baik dengan PDF digital berbasis teks. PDF hasil pindaian atau yang hanya berisi gambar tidak memiliki lapisan teks, sehingga mungkin belum dapat dikonversi – dukungan OCR sedang direncanakan."
+          }
+        ]
+      }
     },
     "pdfToExcel": {
       "slug": "pdf-to-excel",

@@ -168,7 +168,104 @@
           "description": "Numrerar varje sida längst ner i din PDF.",
           "badge": "New"
         }
-      ]
+      ],
+      "heroUploader": {
+        "dropText": "Släpp en PDF eller bild här, eller klicka för att välja",
+        "hint": "PDF, JPG, PNG, Markdown eller TXT · upp till 20 MB",
+        "urlLabel": "eller importera från en URL",
+        "urlPlaceholder": "Klistra in en fil-URL",
+        "urlButton": "Importera",
+        "suggestHeading": "Vad vill du göra?",
+        "suggestNone": "Vi har inget verktyg för den filtypen ännu. Bläddra bland alla verktyg nedan.",
+        "orBrowse": "eller välj ett verktyg nedan"
+      },
+      "groups": {
+        "convertFrom": "Konvertera från PDF",
+        "convertTo": "Konvertera till PDF",
+        "organize": "Organisera PDF",
+        "optimize": "Optimera PDF",
+        "edit": "Redigera PDF",
+        "security": "Skydda PDF"
+      },
+      "howItWorks": {
+        "heading": "Så fungerar PDFConvertMe",
+        "steps": [
+          {
+            "title": "Ladda upp din fil",
+            "text": "Dra och släpp din PDF, bild eller ditt dokument i rutan ovan, eller välj den från din enhet. Det finns inget att installera."
+          },
+          {
+            "title": "Välj ett verktyg och konvertera",
+            "text": "Välj vad du vill göra — konvertera, slå ihop, dela, komprimera, lägga till en vattenstämpel och mer. Bearbetningen börjar direkt, i din webbläsare."
+          },
+          {
+            "title": "Ladda ner resultatet",
+            "text": "Din nya fil är klar på några sekunder. Uppladdade filer krypteras under överföringen och raderas automatiskt från våra servrar inom några timmar."
+          }
+        ]
+      },
+      "whyUs": {
+        "heading": "Varför PDFConvertMe",
+        "items": [
+          {
+            "title": "Privat och säkert",
+            "text": "Varje uppladdning går via en krypterad (SSL) anslutning och raderas automatiskt inom några timmar. Ingen granskar dina filer."
+          },
+          {
+            "title": "Snabbt och exakt",
+            "text": "Konverteringar är klara på några sekunder och bevarar dina tabeller, din layout och formatering så troget som möjligt."
+          },
+          {
+            "title": "Helt gratis",
+            "text": "Varje verktyg är gratis, utan registrering, utan prenumeration, utan vattenstämplar och utan dolda gränser."
+          },
+          {
+            "title": "Fungerar på alla enheter",
+            "text": "PDFConvertMe körs i din webbläsare, så det fungerar på Windows, Mac, Linux, Android och iOS — utan att installera något."
+          },
+          {
+            "title": "Tillgängligt på 18 språk",
+            "text": "Hela webbplatsen — varje verktyg och allt dess hjälpinnehåll — finns på 18 språk."
+          },
+          {
+            "title": "20+ PDF-verktyg",
+            "text": "Konvertera, redigera, organisera, optimera och skydda dina PDF-filer, allt på ett ställe."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Vanliga frågor",
+        "items": [
+          {
+            "q": "Är PDFConvertMe gratis?",
+            "a": "Ja. PDFConvertMe är helt gratis att använda, utan registrering, utan abonnemang och utan dolda avgifter."
+          },
+          {
+            "q": "Är mina filer säkra och privata?",
+            "a": "Din fil skickas via en krypterad (SSL) anslutning och behandlas automatiskt utan att någon granskar den. Uppladdade filer raderas automatiskt från våra servrar inom några timmar."
+          },
+          {
+            "q": "Behöver jag installera något eller registrera mig?",
+            "a": "Nej. PDFConvertMe körs helt i din webbläsare — det finns inget att ladda ner eller installera, och inget konto eller någon registrering krävs."
+          },
+          {
+            "q": "Vilka filtyper kan jag konvertera?",
+            "a": "Du kan konvertera PDF-filer till Word, Excel, PowerPoint, text och bilder; göra om bilder, Markdown och textfiler till PDF; och slå ihop, dela, komprimera, rotera, vattenstämpla, extrahera och numrera PDF-sidor."
+          },
+          {
+            "q": "Finns det en gräns för filstorleken?",
+            "a": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
+          },
+          {
+            "q": "Fungerar det på Windows, Mac och mobil?",
+            "a": "Ja. PDFConvertMe körs helt i din webbläsare, så det fungerar på vilket operativsystem eller enhet som helst — Windows, Mac, Linux, Android och iOS."
+          },
+          {
+            "q": "Kan jag konvertera en skannad PDF?",
+            "a": "Konverteraren fungerar bäst med digitala, textbaserade PDF-filer. Skannade eller bildbaserade PDF-filer har inget textlager, så de kanske inte kan konverteras än — OCR-stöd är planerat."
+          }
+        ]
+      }
     },
     "pdfToExcel": {
       "slug": "pdf-to-excel",

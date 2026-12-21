@@ -20,7 +20,63 @@
     });
   }
 
-  // ----- Converter (home page only) -----
+  // ----- Homepage hero uploader: detect the dropped file's type and suggest
+  // matching tools (the actual conversion happens on the tool page). -----
+  var heroUpload = document.getElementById("heroUpload");
+  if (heroUpload) {
+    var heroFile = document.getElementById("heroFile");
+    var heroDrop = heroUpload.querySelector(".drop-zone--hero");
+    var heroSuggest = document.getElementById("heroSuggest");
+    var heroList = heroSuggest.querySelector(".hero-suggest-list");
+    var heroHeadingEl = document.getElementById("heroSuggestHeading");
+    var heroUrl = document.getElementById("heroUrl");
+    var heroUrlBtn = document.getElementById("heroUrlBtn");
+    var suggestData = {}, suggestCopy = {};
+    try { suggestData = JSON.parse(document.getElementById("heroSuggestData").textContent); } catch (e) {}
+    try { suggestCopy = JSON.parse(document.getElementById("heroSuggestCopy").textContent); } catch (e) {}
+
+    var extOf = function (name) {
+      var m = /\.([a-z0-9]+)$/i.exec(name || "");
+      return m ? m[1].toLowerCase() : "";
+    };
+    var showSuggestions = function (ext) {
+      var tools = suggestData[ext] || [];
+      heroList.innerHTML = "";
+      if (tools.length) {
+        heroHeadingEl.textContent = suggestCopy.heading || "";
+        tools.forEach(function (t) {
+          var a = document.createElement("a");
+          a.className = "hero-suggest-tool";
+          a.href = t.href;
+          a.textContent = t.name;
+          heroList.appendChild(a);
+        });
+      } else {
+        heroHeadingEl.textContent = suggestCopy.none || "";
+      }
+      heroSuggest.hidden = false;
+      track("home_file_detected", { language: lang, file_type: ext || "unknown" });
+    };
+    heroFile.addEventListener("change", function () {
+      if (this.files && this.files[0]) showSuggestions(extOf(this.files[0].name));
+    });
+    ["dragenter", "dragover"].forEach(function (ev) {
+      heroDrop.addEventListener(ev, function (e) { e.preventDefault(); heroDrop.classList.add("dragover"); });
+    });
+    ["dragleave", "drop"].forEach(function (ev) {
+      heroDrop.addEventListener(ev, function (e) { e.preventDefault(); heroDrop.classList.remove("dragover"); });
+    });
+    heroDrop.addEventListener("drop", function (e) {
+      if (e.dataTransfer.files.length) showSuggestions(extOf(e.dataTransfer.files[0].name));
+    });
+    if (heroUrlBtn) {
+      heroUrlBtn.addEventListener("click", function () {
+        showSuggestions(extOf((heroUrl.value || "").split("?")[0].split("#")[0]));
+      });
+    }
+  }
+
+  // ----- Converter (tool pages only) -----
   var form = document.getElementById("convertForm");
   if (!form) return;
 

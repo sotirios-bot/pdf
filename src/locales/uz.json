@@ -168,7 +168,104 @@
           "description": "PDF'ingizning pastki qismida har bir sahifani raqamlaydi.",
           "badge": "New"
         }
-      ]
+      ],
+      "heroUploader": {
+        "dropText": "PDF yoki rasmni shu yerga tashlang yoki tanlash uchun bosing",
+        "hint": "PDF, JPG, PNG, Markdown yoki TXT · 20 MB gacha",
+        "urlLabel": "yoki URL'dan import qiling",
+        "urlPlaceholder": "Fayl URL manzilini joylashtiring",
+        "urlButton": "Import qilish",
+        "suggestHeading": "Nima qilmoqchisiz?",
+        "suggestNone": "Bu fayl turi uchun bizda hali vosita yo'q. Quyidagi barcha vositalarni ko'rib chiqing.",
+        "orBrowse": "yoki quyidan vosita tanlang"
+      },
+      "groups": {
+        "convertFrom": "PDF'dan o'tkazish",
+        "convertTo": "PDF'ga o'tkazish",
+        "organize": "PDF'ni tartiblash",
+        "optimize": "PDF'ni optimallash",
+        "edit": "PDF'ni tahrirlash",
+        "security": "PDF'ni himoyalash"
+      },
+      "howItWorks": {
+        "heading": "PDFConvertMe qanday ishlaydi",
+        "steps": [
+          {
+            "title": "Faylingizni yuklang",
+            "text": "PDF, rasm yoki hujjatingizni yuqoridagi katakka sudrab tashlang yoki qurilmangizdan tanlang. Hech narsa o'rnatish shart emas."
+          },
+          {
+            "title": "Vosita tanlang va o'tkazing",
+            "text": "Nima qilmoqchi ekaningizni tanlang — o'tkazing, birlashtiring, bo'ling, siqing, suv belgisi qo'shing va boshqalar. Ishlov berish darhol, to'g'ridan-to'g'ri brauzeringizda boshlanadi."
+          },
+          {
+            "title": "Natijani yuklab oling",
+            "text": "Yangi faylingiz bir necha soniyada tayyor bo'ladi. Yuklangan fayllar uzatish vaqtida shifrlanadi va bir necha soat ichida serverlarimizdan avtomatik o'chiriladi."
+          }
+        ]
+      },
+      "whyUs": {
+        "heading": "Nega PDFConvertMe",
+        "items": [
+          {
+            "title": "Maxfiy va xavfsiz",
+            "text": "Har bir yuklash shifrlangan (SSL) ulanish orqali o'tadi va bir necha soat ichida avtomatik o'chiriladi. Fayllaringizni hech kim ko'rib chiqmaydi."
+          },
+          {
+            "title": "Tez va aniq",
+            "text": "O'tkazishlar bir necha soniyada tugaydi va jadvallaringiz, tartibingiz va formatlashni imkon qadar aniq saqlaydi."
+          },
+          {
+            "title": "To'liq bepul",
+            "text": "Har bir vosita bepul — ro'yxatdan o'tishsiz, obunasiz, suv belgisisiz va yashirin cheklovlarsiz."
+          },
+          {
+            "title": "Har qanday qurilmada ishlaydi",
+            "text": "PDFConvertMe brauzeringizda ishlaydi, shuning uchun Windows, Mac, Linux, Android va iOS'da ishlaydi — hech narsa o'rnatmasdan."
+          },
+          {
+            "title": "18 tilda mavjud",
+            "text": "Butun sayt — har bir vosita va uning barcha yordam mazmuni — 18 tilda mavjud."
+          },
+          {
+            "title": "20+ PDF vositasi",
+            "text": "PDF'laringizni o'tkazing, tahrirlang, tartiblang, optimallang va himoyalang — barchasi bir joyda."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Savol-javob",
+        "items": [
+          {
+            "q": "PDFConvertMe bepulmi?",
+            "a": "Ha. PDFConvertMe ro‘yxatdan o‘tish, obuna va yashirin to‘lovlarsiz foydalanish uchun mutlaqo bepul."
+          },
+          {
+            "q": "Fayllarim xavfsiz va maxfiymi?",
+            "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o‘chirib tashlanadi."
+          },
+          {
+            "q": "Biror narsa o'rnatishim yoki ro'yxatdan o'tishim kerakmi?",
+            "a": "Yo'q. PDFConvertMe to'liq brauzeringizda ishlaydi — yuklab olish yoki o'rnatish uchun hech narsa yo'q, hisob yoki ro'yxatdan o'tish talab qilinmaydi."
+          },
+          {
+            "q": "Qanday fayl turlarini o'tkaza olaman?",
+            "a": "PDF'larni Word, Excel, PowerPoint, matn va rasmlarga o'tkazishingiz; rasm, Markdown va matn fayllarini PDF'ga aylantirishingiz; shuningdek PDF sahifalarini birlashtirishingiz, bo'lishingiz, siqishingiz, aylantirishingiz, suv belgisi qo'yishingiz, ajratib olishingiz va raqamlashingiz mumkin."
+          },
+          {
+            "q": "Fayl hajmi chegarasi bormi?",
+            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+          },
+          {
+            "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?",
+            "a": "Ha. PDFConvertMe butunlay brauzeringizda ishlaydi, shuning uchun u har qanday operatsion tizim yoki qurilmada - Windows, Mac, Linux, Android va iOS tizimlarida ishlaydi."
+          },
+          {
+            "q": "Skanerlangan PDF faylni o‘girish mumkinmi?",
+            "a": "Konvertor raqamli, matnli PDF fayllar bilan yaxshi ishlaydi. Skanerlangan yoki faqat rasmli PDF fayllarda matn qatlami mavjud emas, shuning uchun ular hali o‘girilmasligi mumkin — OCR qo‘llab-quvvatlanishi rejalashtirilgan."
+          }
+        ]
+      }
     },
     "pdfToExcel": {
       "slug": "pdf-to-excel",

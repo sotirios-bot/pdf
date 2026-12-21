@@ -9,17 +9,21 @@
   {{header}}
 
   <main class="container">
-    <section class="hero">
+    <section class="hero hero--home">
       <h1>{{h1}}</h1>
       <p class="subtitle">{{subtitle}}</p>
+      {{heroUploaderSection}}
     </section>
 
-    <section class="tools">
-      <h2>{{toolsHeading}}</h2>
-      <div class="tools-grid">
-        {{toolsList}}
-      </div>
-    </section>
+    <div id="all-tools" class="tool-groups">
+      {{groupedTools}}
+    </div>
+
+    {{howItWorksSection}}
+
+    {{whyUsSection}}
+
+    {{homeFaqSection}}
   </main>
 
   {{footer}}

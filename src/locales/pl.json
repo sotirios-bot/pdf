@@ -168,7 +168,104 @@
           "description": "Numeruje każdą stronę na dole pliku PDF.",
           "badge": "New"
         }
-      ]
+      ],
+      "heroUploader": {
+        "dropText": "Upuść tutaj plik PDF lub obraz albo kliknij, aby wybrać",
+        "hint": "PDF, JPG, PNG, Markdown lub TXT · do 20 MB",
+        "urlLabel": "lub zaimportuj z adresu URL",
+        "urlPlaceholder": "Wklej adres URL pliku",
+        "urlButton": "Importuj",
+        "suggestHeading": "Co chcesz zrobić?",
+        "suggestNone": "Nie mamy jeszcze narzędzia dla tego typu pliku. Przejrzyj wszystkie narzędzia poniżej.",
+        "orBrowse": "lub wybierz narzędzie poniżej"
+      },
+      "groups": {
+        "convertFrom": "Konwersja z PDF",
+        "convertTo": "Konwersja do PDF",
+        "organize": "Porządkowanie PDF",
+        "optimize": "Optymalizacja PDF",
+        "edit": "Edycja PDF",
+        "security": "Zabezpieczanie PDF"
+      },
+      "howItWorks": {
+        "heading": "Jak działa PDFConvertMe",
+        "steps": [
+          {
+            "title": "Prześlij plik",
+            "text": "Przeciągnij i upuść swój plik PDF, obraz lub dokument do pola powyżej albo wybierz go z urządzenia. Nie trzeba niczego instalować."
+          },
+          {
+            "title": "Wybierz narzędzie i konwertuj",
+            "text": "Wybierz, co chcesz zrobić – konwertuj, łącz, dziel, kompresuj, dodawaj znak wodny i więcej. Przetwarzanie zaczyna się natychmiast, prosto z przeglądarki."
+          },
+          {
+            "title": "Pobierz wynik",
+            "text": "Twój nowy plik jest gotowy w kilka sekund. Przesłane pliki są szyfrowane podczas przesyłania i automatycznie usuwane z naszych serwerów w ciągu kilku godzin."
+          }
+        ]
+      },
+      "whyUs": {
+        "heading": "Dlaczego warto wybrać PDFConvertMe",
+        "items": [
+          {
+            "title": "Prywatnie i bezpiecznie",
+            "text": "Każdy plik jest przesyłany szyfrowanym połączeniem (SSL) i automatycznie usuwany w ciągu kilku godzin. Nikt nie przegląda Twoich plików."
+          },
+          {
+            "title": "Szybko i dokładnie",
+            "text": "Konwersje kończą się w kilka sekund i zachowują tabele, układ i formatowanie tak wiernie, jak to możliwe."
+          },
+          {
+            "title": "Całkowicie za darmo",
+            "text": "Każde narzędzie jest darmowe – bez rejestracji, bez subskrypcji, bez znaków wodnych i bez ukrytych limitów."
+          },
+          {
+            "title": "Działa na każdym urządzeniu",
+            "text": "PDFConvertMe działa w przeglądarce, więc działa w systemach Windows, Mac, Linux, Android i iOS – bez instalowania czegokolwiek."
+          },
+          {
+            "title": "Dostępne w 18 językach",
+            "text": "Cała witryna – każde narzędzie i cała jego pomoc – jest dostępna w 18 językach."
+          },
+          {
+            "title": "Ponad 20 narzędzi PDF",
+            "text": "Konwertuj, edytuj, porządkuj, optymalizuj i zabezpieczaj swoje pliki PDF – wszystko w jednym miejscu."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Najczęściej zadawane pytania",
+        "items": [
+          {
+            "q": "Czy PDFConvertMe jest darmowy?",
+            "a": "Tak. PDFConvertMe jest całkowicie darmowy, bez rejestracji, bez subskrypcji i bez ukrytych opłat."
+          },
+          {
+            "q": "Czy moje pliki są bezpieczne i prywatne?",
+            "a": "Twój plik jest wysyłany przez szyfrowane połączenie (SSL) i przetwarzany automatycznie, bez przeglądania przez nikogo. Przesłane pliki są automatycznie usuwane z naszych serwerów w ciągu kilku godzin."
+          },
+          {
+            "q": "Czy muszę coś instalować lub się rejestrować?",
+            "a": "Nie. PDFConvertMe działa w całości w Twojej przeglądarce – nie ma nic do pobrania ani instalowania, a konto ani rejestracja nie są wymagane."
+          },
+          {
+            "q": "Jakie typy plików mogę konwertować?",
+            "a": "Możesz konwertować pliki PDF na Word, Excel, PowerPoint, tekst i obrazy; zamieniać obrazy, pliki Markdown i tekstowe na PDF; a także łączyć, dzielić, kompresować, obracać, dodawać znak wodny, wyodrębniać i numerować strony PDF."
+          },
+          {
+            "q": "Czy jest limit rozmiaru pliku?",
+            "a": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+          },
+          {
+            "q": "Czy działa na Windows, Mac i urządzeniach mobilnych?",
+            "a": "Tak. PDFConvertMe działa w całości w Twojej przeglądarce, więc działa w każdym systemie operacyjnym i na każdym urządzeniu – Windows, Mac, Linux, Android i iOS."
+          },
+          {
+            "q": "Czy mogę przekonwertować zeskanowany plik PDF?",
+            "a": "Konwerter działa najlepiej z cyfrowymi plikami PDF opartymi na tekście. Zeskanowane pliki PDF lub zawierające wyłącznie obrazy nie mają warstwy tekstowej, więc mogą jeszcze nie dać się przekonwertować – obsługa OCR jest planowana."
+          }
+        ]
+      }
     },
     "pdfToExcel": {
       "slug": "pdf-to-excel",
