@@ -51,6 +51,19 @@
     statusMsg.classList.toggle("error", !!isError);
   }
 
+  // Indeterminate progress bar, created once and shown during a conversion.
+  var progressBar = null;
+  function showProgress(on) {
+    if (on && !progressBar) {
+      progressBar = document.createElement("div");
+      progressBar.className = "progress";
+      progressBar.setAttribute("aria-hidden", "true");
+      progressBar.innerHTML = "<span></span>";
+      statusMsg.parentNode.insertBefore(progressBar, statusMsg.nextSibling);
+    }
+    if (progressBar) progressBar.hidden = !on;
+  }
+
   function isAccepted(file) {
     return acceptRe.test(file.name);
   }
@@ -124,6 +137,7 @@
     convertBtn.disabled = true;
     downloadLink.hidden = true;
     setStatus(msg.converting);
+    showProgress(true);
 
     var request;
     if (multiple) {
@@ -163,10 +177,12 @@
         downloadLink.download = base + "." + outputExt;
         downloadLink.hidden = false;
         setStatus(msg.ready);
+        showProgress(false);
         convertBtn.disabled = false;
       })
       .catch(function () {
         setStatus(msg.error, true);
+        showProgress(false);
         convertBtn.disabled = false;
       });
   });

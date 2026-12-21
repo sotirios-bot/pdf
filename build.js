@@ -114,6 +114,8 @@ function toolHref(locale, pageId) {
 // All converter pages, in config order.
 const toolPages = config.pages.filter((p) => p.type === "converter");
 const toolIcons = { pdfToExcel: "📊", pdfToWord: "📝", pdfToPpt: "📽️", jpgToPdf: "🖼️", pngToPdf: "🖼️", mdToPdf: "📑", textToPdf: "📄", pdfToText: "🔤", pdfToAutocad: "📐", mergePdf: "🔗", splitPdf: "✂️", deletePdfPages: "🗑️", compressPdf: "🗜️", rotatePdf: "🔄", flattenPdf: "📃", extractPages: "🔖", watermarkPdf: "💧", addPageNumbers: "#️⃣" };
+// Category of a tool id ("convert" | "edit"), used to colour-code icon tiles.
+const categoryOf = (id) => { const c = config.pages.find((p) => p.id === id); return (c && c.category) || "convert"; };
 // <a> links to the tools in `category` available in `locale` (labelled locally).
 function toolLinksFor(locale, t, category) {
   return toolPages
@@ -220,7 +222,7 @@ function relatedSection(locale, t, currentId) {
     const page = t.pages[id];
     if (!meta || !page) continue;
     cards.push(`<a class="tool-card" href="${urlPath(locale, page.slug || "")}">
-          <span class="tool-icon">${toolIcons[id] || "📄"}</span>
+          <span class="tool-icon tool-icon--${categoryOf(id)}">${toolIcons[id] || "📄"}</span>
           <span class="tool-name">${meta.name}</span>
           <span class="tool-desc">${meta.description}</span>
         </a>`);
@@ -508,7 +510,7 @@ for (const locale of config.locales) {
             ? `<span class="tool-badge">${tool.badge}</span>`
             : "";
           return `<a class="tool-card" href="${href}">
-          <span class="tool-icon">${icons[tool.id] || "📄"}</span>
+          <span class="tool-icon tool-icon--${categoryOf(tool.id)}">${icons[tool.id] || "📄"}</span>
           <span class="tool-name">${tool.name}${badge}</span>
           <span class="tool-desc">${tool.description}</span>
         </a>`;
