@@ -973,6 +973,98 @@
           {
             "q": "Apakah berfungsi di Windows, Mac, dan ponsel?",
             "a": "Ya. PDFConvertMe berjalan sepenuhnya di browser Anda, jadi berfungsi di sistem operasi atau perangkat apa pun – Windows, Mac, Linux, Android, dan iOS."
+          },
+          {
+            "q": "Apakah saya perlu memasang sesuatu atau mendaftar?",
+            "a": "Tidak. PDFConvertMe berjalan sepenuhnya di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
+          },
+          {
+            "q": "Apakah ada batas ukuran berkas?",
+            "a": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+          },
+          {
+            "q": "Bagaimana penamaan halaman hasil pemisahan?",
+            "a": "Tiap halaman disimpan sebagai page-1.pdf, page-2.pdf, dan seterusnya, berurutan, agar Anda cepat menemukan yang dibutuhkan di dalam ZIP."
+          },
+          {
+            "q": "Bisakah saya mengambil hanya satu halaman atau rentang?",
+            "a": "Alat ini memisahkan tiap halaman menjadi berkasnya sendiri. Untuk menyimpan hanya halaman tertentu, gunakan alat Ekstrak Halaman; untuk menghapus, gunakan Hapus Halaman PDF."
+          },
+          {
+            "q": "Apakah kualitas halaman tetap terjaga?",
+            "a": "Ya. Tiap halaman disalin persis seperti di PDF asli, jadi tidak ada penurunan kualitas dan tidak ada yang dikompres ulang."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Mengapa memakai PDFConvertMe",
+        "intro": "Pemisah PDF gratis kami memecah PDF menjadi berkas satu halaman terpisah dan mengembalikannya sebagai ZIP — dalam hitungan detik, langsung di peramban, tanpa memasang apa pun dan tanpa membagikan berkas Anda.",
+        "items": [
+          {
+            "title": "Privat dan aman",
+            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau berkas Anda."
+          },
+          {
+            "title": "Cepat dan akurat",
+            "text": "Konversi selesai dalam hitungan detik dan mempertahankan tabel, tata letak, dan format Anda sesetia mungkin."
+          },
+          {
+            "title": "Sepenuhnya gratis",
+            "text": "Setiap alat gratis tanpa pendaftaran, tanpa langganan, tanpa tanda air, dan tanpa batas tersembunyi."
+          },
+          {
+            "title": "Berfungsi di semua perangkat",
+            "text": "PDFConvertMe berjalan di peramban Anda, jadi berfungsi di Windows, Mac, Linux, Android, dan iOS — tanpa memasang apa pun."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Kasus penggunaan umum",
+        "items": [
+          {
+            "title": "Ambil satu halaman",
+            "text": "Hanya butuh halaman tanda tangan, satu faktur, atau satu sertifikat? Pisahkan PDF dan simpan halaman yang Anda mau."
+          },
+          {
+            "title": "Bagikan selektif",
+            "text": "Kirimkan hanya halaman yang relevan dari laporan panjang, bukan seluruh dokumen."
+          },
+          {
+            "title": "Batch pindaian",
+            "text": "Pecah pindaian batch menjadi berkas terpisah — satu per formulir, struk, atau catatan."
+          },
+          {
+            "title": "Olah ulang",
+            "text": "Pisahkan PDF menjadi halaman agar bisa menghapus, mengurutkan ulang, atau menggabungkan kembali sesuka Anda."
+          },
+          {
+            "title": "Cetak dan arsip",
+            "text": "Pisahkan halaman yang perlu dicetak, ditandatangani, atau diarsipkan sendiri."
+          },
+          {
+            "title": "Pengarsipan",
+            "text": "Simpan tiap halaman atau bagian sebagai berkas sendiri agar mudah ditemukan dan dirujuk nanti."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips dan batasan",
+        "items": [
+          {
+            "title": "Terbaik dengan PDF digital",
+            "text": "Alat ini bekerja paling baik dengan PDF digital berbasis teks. PDF hasil pindaian atau hanya gambar tidak memiliki lapisan teks, jadi mungkin belum bisa dikonversi — dukungan OCR sedang direncanakan."
+          },
+          {
+            "title": "Ukuran berkas",
+            "text": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+          },
+          {
+            "title": "Berkas Anda dihapus",
+            "text": "Berkas yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+          },
+          {
+            "title": "Yang Anda terima",
+            "text": "Anda menerima berkas ZIP berisi satu PDF satu halaman per halaman (page-1.pdf, page-2.pdf, dan seterusnya)."
           }
         ]
       }

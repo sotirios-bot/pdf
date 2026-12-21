@@ -973,6 +973,98 @@
           {
             "q": "Nó có hoạt động trên Windows, Mac và di động không?",
             "a": "Có. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn, vì vậy nó hoạt động trên mọi hệ điều hành hoặc thiết bị – Windows, Mac, Linux, Android và iOS."
+          },
+          {
+            "q": "Tôi có cần cài đặt gì hoặc đăng ký không?",
+            "a": "Không. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn — không có gì để tải xuống hay cài đặt, và không cần tài khoản hay đăng ký."
+          },
+          {
+            "q": "Có giới hạn kích thước tệp không?",
+            "a": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
+          },
+          {
+            "q": "Các trang được tách đặt tên thế nào?",
+            "a": "Mỗi trang được lưu thành page-1.pdf, page-2.pdf, v.v., theo thứ tự, để bạn nhanh chóng tìm được trang cần trong tệp ZIP."
+          },
+          {
+            "q": "Tôi có thể tách riêng một trang hoặc một dải không?",
+            "a": "Công cụ này tách mỗi trang thành tệp riêng. Để chỉ giữ một số trang, hãy dùng công cụ Trích xuất trang; để xóa trang, hãy dùng Xóa trang PDF."
+          },
+          {
+            "q": "Các trang có giữ nguyên chất lượng không?",
+            "a": "Có. Mỗi trang được sao chép đúng như trong PDF gốc, nên không giảm chất lượng và không nén lại."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Vì sao chọn PDFConvertMe",
+        "intro": "Công cụ tách PDF miễn phí của chúng tôi chia một PDF thành các tệp một trang riêng lẻ và trả về dưới dạng ZIP — trong vài giây, ngay trong trình duyệt, không cần cài đặt gì và không bao giờ chia sẻ tệp của bạn.",
+        "items": [
+          {
+            "title": "Riêng tư và an toàn",
+            "text": "Mỗi lần tải lên đều đi qua kết nối được mã hóa (SSL) và tự động bị xóa trong vài giờ. Không ai xem tệp của bạn."
+          },
+          {
+            "title": "Nhanh và chính xác",
+            "text": "Các lần chuyển đổi hoàn tất trong vài giây và giữ nguyên bảng, bố cục và định dạng của bạn trung thực nhất có thể."
+          },
+          {
+            "title": "Hoàn toàn miễn phí",
+            "text": "Mọi công cụ đều miễn phí, không cần đăng ký, không đăng ký thuê bao, không hình mờ và không giới hạn ẩn."
+          },
+          {
+            "title": "Hoạt động trên mọi thiết bị",
+            "text": "PDFConvertMe chạy trong trình duyệt của bạn, nên hoạt động trên Windows, Mac, Linux, Android và iOS — không cần cài đặt gì."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Các trường hợp sử dụng phổ biến",
+        "items": [
+          {
+            "title": "Lấy ra một trang",
+            "text": "Chỉ cần trang chữ ký, một hóa đơn hay một chứng chỉ? Tách PDF và giữ lại trang bạn muốn."
+          },
+          {
+            "title": "Chia sẻ có chọn lọc",
+            "text": "Chỉ gửi cho ai đó những trang liên quan của một báo cáo dài thay vì cả tài liệu."
+          },
+          {
+            "title": "Lô quét",
+            "text": "Tách một bản quét theo lô thành các tệp riêng — mỗi biểu mẫu, hóa đơn hoặc hồ sơ một tệp."
+          },
+          {
+            "title": "Chỉnh sửa lại",
+            "text": "Tách PDF thành các trang để có thể bỏ bớt, sắp xếp lại hoặc gộp lại đúng ý bạn."
+          },
+          {
+            "title": "In và lưu hồ sơ",
+            "text": "Tách các trang cần in, ký hoặc lưu riêng."
+          },
+          {
+            "title": "Lưu trữ",
+            "text": "Lưu mỗi trang hoặc phần thành một tệp riêng để dễ tìm và tham chiếu sau này."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Mẹo và hạn chế",
+        "items": [
+          {
+            "title": "Tốt nhất với PDF kỹ thuật số",
+            "text": "Công cụ hoạt động tốt nhất với PDF kỹ thuật số dựa trên văn bản. PDF được quét hoặc chỉ có ảnh không có lớp văn bản, nên có thể chưa chuyển đổi được — tính năng OCR đang được lên kế hoạch."
+          },
+          {
+            "title": "Kích thước tệp",
+            "text": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
+          },
+          {
+            "title": "Tệp của bạn được xóa",
+            "text": "Các tệp đã tải lên được mã hóa khi truyền và tự động xóa khỏi máy chủ của chúng tôi trong vài giờ."
+          },
+          {
+            "title": "Bạn nhận được gì",
+            "text": "Bạn nhận được một tệp ZIP chứa mỗi trang là một PDF một trang (page-1.pdf, page-2.pdf, v.v.)."
           }
         ]
       }

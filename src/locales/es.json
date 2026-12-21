@@ -973,6 +973,98 @@
           {
             "q": "¿Funciona en Windows, Mac y móviles?",
             "a": "Sí. PDFConvertMe funciona totalmente en tu navegador, así que funciona en cualquier sistema operativo o dispositivo: Windows, Mac, Linux, Android e iOS."
+          },
+          {
+            "q": "¿Necesito instalar algo o registrarme?",
+            "a": "No. PDFConvertMe se ejecuta por completo en tu navegador: no hay nada que descargar ni instalar, y no se necesita ninguna cuenta ni registro."
+          },
+          {
+            "q": "¿Hay un límite de tamaño de archivo?",
+            "a": "Cada archivo puede tener hasta 20 MB. Al combinar varios PDF, el total combinado puede ser de hasta 40 MB."
+          },
+          {
+            "q": "¿Cómo se nombran las páginas divididas?",
+            "a": "Cada página se guarda como page-1.pdf, page-2.pdf, etc., en orden, para que encuentres rápido la que necesitas dentro del ZIP."
+          },
+          {
+            "q": "¿Puedo extraer solo una página o un rango?",
+            "a": "Esta herramienta divide cada página en su propio archivo. Para conservar solo ciertas páginas, usa nuestra herramienta Extraer páginas; para eliminarlas, usa Eliminar páginas de PDF."
+          },
+          {
+            "q": "¿Mantendrán las páginas su calidad?",
+            "a": "Sí. Cada página se copia exactamente como estaba en el PDF original, así que no hay pérdida de calidad ni se recomprime nada."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Por qué usar PDFConvertMe",
+        "intro": "Nuestro divisor de PDF gratuito separa un PDF en archivos individuales de una página y te los devuelve en un ZIP —en segundos, en tu navegador, sin instalar nada y sin compartir tu archivo.",
+        "items": [
+          {
+            "title": "Privado y seguro",
+            "text": "Cada subida viaja por una conexión cifrada (SSL) y se elimina automáticamente en unas horas. Nadie revisa tus archivos."
+          },
+          {
+            "title": "Rápido y preciso",
+            "text": "Las conversiones terminan en segundos y conservan tus tablas, diseño y formato con la mayor fidelidad posible."
+          },
+          {
+            "title": "Totalmente gratis",
+            "text": "Todas las herramientas son gratis, sin registro, sin suscripción, sin marcas de agua y sin límites ocultos."
+          },
+          {
+            "title": "Funciona en todos los dispositivos",
+            "text": "PDFConvertMe se ejecuta en tu navegador, así que funciona en Windows, Mac, Linux, Android e iOS, sin instalar nada."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Casos de uso habituales",
+        "items": [
+          {
+            "title": "Extraer una página",
+            "text": "¿Solo necesitas la página de la firma, una factura o un certificado? Divide el PDF y quédate con la página que quieras."
+          },
+          {
+            "title": "Compartir de forma selectiva",
+            "text": "Envía a alguien solo las páginas relevantes de un informe largo en lugar del documento entero."
+          },
+          {
+            "title": "Lotes escaneados",
+            "text": "Separa un escaneo por lotes en archivos individuales: uno por formulario, recibo o registro."
+          },
+          {
+            "title": "Reorganizar",
+            "text": "Divide un PDF en páginas para poder quitar, reordenar o volver a combinarlas como quieras."
+          },
+          {
+            "title": "Imprimir y archivar",
+            "text": "Separa las páginas que hay que imprimir, firmar o archivar por separado."
+          },
+          {
+            "title": "Archivo",
+            "text": "Guarda cada página o sección como su propio archivo para encontrarla y consultarla fácilmente después."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Consejos y limitaciones",
+        "items": [
+          {
+            "title": "Mejor con PDF digitales",
+            "text": "La herramienta funciona mejor con PDF digitales basados en texto. Los PDF escaneados o solo de imagen no tienen capa de texto, por lo que puede que aún no se conviertan; el soporte de OCR está previsto."
+          },
+          {
+            "title": "Tamaño de archivo",
+            "text": "Cada archivo puede tener hasta 20 MB. Al combinar varios PDF, el total combinado puede ser de hasta 40 MB."
+          },
+          {
+            "title": "Tus archivos se eliminan",
+            "text": "Los archivos subidos se cifran en tránsito y se eliminan automáticamente de nuestros servidores en unas horas."
+          },
+          {
+            "title": "Qué obtienes",
+            "text": "Recibes un archivo ZIP que contiene un PDF de una sola página por cada página (page-1.pdf, page-2.pdf, etc.)."
           }
         ]
       }

@@ -973,6 +973,98 @@
           {
             "q": "Fungerar det på Windows, Mac och mobil?",
             "a": "Ja. PDFConvertMe körs helt i din webbläsare, så det fungerar på vilket operativsystem eller enhet som helst — Windows, Mac, Linux, Android och iOS."
+          },
+          {
+            "q": "Behöver jag installera något eller registrera mig?",
+            "a": "Nej. PDFConvertMe körs helt i din webbläsare — det finns inget att ladda ner eller installera, och inget konto eller någon registrering krävs."
+          },
+          {
+            "q": "Finns det en gräns för filstorleken?",
+            "a": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
+          },
+          {
+            "q": "Hur namnges de delade sidorna?",
+            "a": "Varje sida sparas som page-1.pdf, page-2.pdf och så vidare, i ordning, så att du snabbt hittar den du behöver i ZIP-filen."
+          },
+          {
+            "q": "Kan jag plocka ut bara en sida eller ett intervall?",
+            "a": "Det här verktyget delar varje sida i en egen fil. Vill du bara behålla vissa sidor använder du verktyget Extrahera sidor; för att ta bort sidor använder du Ta bort PDF-sidor."
+          },
+          {
+            "q": "Behåller sidorna sin kvalitet?",
+            "a": "Ja. Varje sida kopieras exakt som den var i original-PDF:en, så det blir ingen kvalitetsförlust och inget komprimeras om."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Varför PDFConvertMe",
+        "intro": "Vår gratis PDF-delare delar en PDF i separata ensidiga filer och ger tillbaka dem som en ZIP — på några sekunder, direkt i webbläsaren, utan att installera något och utan att dela din fil.",
+        "items": [
+          {
+            "title": "Privat och säkert",
+            "text": "Varje uppladdning går via en krypterad (SSL) anslutning och raderas automatiskt inom några timmar. Ingen granskar dina filer."
+          },
+          {
+            "title": "Snabbt och exakt",
+            "text": "Konverteringar är klara på några sekunder och bevarar dina tabeller, din layout och formatering så troget som möjligt."
+          },
+          {
+            "title": "Helt gratis",
+            "text": "Varje verktyg är gratis, utan registrering, utan prenumeration, utan vattenstämplar och utan dolda gränser."
+          },
+          {
+            "title": "Fungerar på alla enheter",
+            "text": "PDFConvertMe körs i din webbläsare, så det fungerar på Windows, Mac, Linux, Android och iOS — utan att installera något."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Vanliga användningsområden",
+        "items": [
+          {
+            "title": "Plocka ut en sida",
+            "text": "Behöver du bara signatursidan, en faktura eller ett intyg? Dela PDF:en och behåll sidan du vill ha."
+          },
+          {
+            "title": "Dela selektivt",
+            "text": "Skicka bara de relevanta sidorna av en lång rapport till någon i stället för hela dokumentet."
+          },
+          {
+            "title": "Batchskanningar",
+            "text": "Dela upp en batchskanning i separata filer — en per formulär, kvitto eller post."
+          },
+          {
+            "title": "Bearbeta om",
+            "text": "Dela en PDF i sidor så att du kan ta bort, ordna om eller slå ihop dem precis som du vill."
+          },
+          {
+            "title": "Utskrift och arkivering",
+            "text": "Separera sidor som behöver skrivas ut, signeras eller arkiveras var för sig."
+          },
+          {
+            "title": "Arkivering",
+            "text": "Spara varje sida eller avsnitt som en egen fil så att den är lätt att hitta och hänvisa till senare."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips och begränsningar",
+        "items": [
+          {
+            "title": "Bäst med digitala PDF-filer",
+            "text": "Verktyget fungerar bäst med digitala, textbaserade PDF-filer. Skannade eller bildbaserade PDF-filer har inget textlager, så de kanske inte kan konverteras ännu — OCR-stöd är planerat."
+          },
+          {
+            "title": "Filstorlek",
+            "text": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
+          },
+          {
+            "title": "Dina filer raderas",
+            "text": "Uppladdade filer krypteras under överföringen och raderas automatiskt från våra servrar inom några timmar."
+          },
+          {
+            "title": "Vad du får tillbaka",
+            "text": "Du får en ZIP-fil som innehåller en ensidig PDF per sida (page-1.pdf, page-2.pdf och så vidare)."
           }
         ]
       }

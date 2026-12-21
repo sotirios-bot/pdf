@@ -973,6 +973,98 @@
           {
             "q": "Werkt het op Windows, Mac en mobiel?",
             "a": "Ja. PDFConvertMe draait volledig in je browser en werkt dus op elk besturingssysteem of apparaat — Windows, Mac, Linux, Android en iOS."
+          },
+          {
+            "q": "Moet ik iets installeren of me aanmelden?",
+            "a": "Nee. PDFConvertMe draait volledig in je browser — er is niets te downloaden of te installeren, en er is geen account of aanmelding nodig."
+          },
+          {
+            "q": "Is er een limiet voor de bestandsgrootte?",
+            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+          },
+          {
+            "q": "Hoe worden de gesplitste pagina's genoemd?",
+            "a": "Elke pagina wordt op volgorde opgeslagen als page-1.pdf, page-2.pdf, enzovoort, zodat je de juiste snel vindt in de ZIP."
+          },
+          {
+            "q": "Kan ik maar één pagina of een bereik eruit halen?",
+            "a": "Deze tool splitst elke pagina in een eigen bestand. Wil je alleen bepaalde pagina's houden, gebruik dan onze tool Pagina's extraheren; om ze te verwijderen, gebruik PDF-pagina's verwijderen."
+          },
+          {
+            "q": "Behouden de pagina's hun kwaliteit?",
+            "a": "Ja. Elke pagina wordt precies gekopieerd zoals die in de originele PDF stond, dus er is geen kwaliteitsverlies en niets wordt opnieuw gecomprimeerd."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Waarom PDFConvertMe",
+        "intro": "Onze gratis PDF-splitser splitst een PDF in losse pagina's van één pagina en geeft ze terug als ZIP — in enkele seconden, direct in je browser, zonder iets te installeren en zonder je bestand te delen.",
+        "items": [
+          {
+            "title": "Privé en veilig",
+            "text": "Elke upload gaat over een versleutelde (SSL) verbinding en wordt binnen enkele uren automatisch verwijderd. Niemand bekijkt je bestanden."
+          },
+          {
+            "title": "Snel en nauwkeurig",
+            "text": "Conversies zijn in enkele seconden klaar en behouden je tabellen, lay-out en opmaak zo getrouw mogelijk."
+          },
+          {
+            "title": "Helemaal gratis",
+            "text": "Elke tool is gratis, zonder aanmelden, zonder abonnement, zonder watermerken en zonder verborgen limieten."
+          },
+          {
+            "title": "Werkt op elk apparaat",
+            "text": "PDFConvertMe draait in je browser, dus het werkt op Windows, Mac, Linux, Android en iOS — zonder iets te installeren."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Veelvoorkomende toepassingen",
+        "items": [
+          {
+            "title": "Eén pagina eruit halen",
+            "text": "Heb je alleen de handtekeningpagina, één factuur of één certificaat nodig? Splits de PDF en houd de gewenste pagina."
+          },
+          {
+            "title": "Selectief delen",
+            "text": "Stuur iemand alleen de relevante pagina's van een lang rapport in plaats van het hele document."
+          },
+          {
+            "title": "Batchscans",
+            "text": "Splits een batchscan in losse bestanden — één per formulier, bon of record."
+          },
+          {
+            "title": "Herwerken",
+            "text": "Splits een PDF in pagina's zodat je ze kunt verwijderen, herordenen of opnieuw samenvoegen zoals je wilt."
+          },
+          {
+            "title": "Printen en archiveren",
+            "text": "Scheid pagina's die apart geprint, ondertekend of gearchiveerd moeten worden."
+          },
+          {
+            "title": "Archiveren",
+            "text": "Bewaar elke pagina of sectie als eigen bestand zodat je het later makkelijk terugvindt en kunt aanhalen."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips en beperkingen",
+        "items": [
+          {
+            "title": "Het beste met digitale PDF's",
+            "text": "De tool werkt het best met digitale, op tekst gebaseerde PDF's. Gescande of alleen-afbeelding-PDF's hebben geen tekstlaag, dus die kunnen nog niet altijd worden geconverteerd — OCR-ondersteuning is gepland."
+          },
+          {
+            "title": "Bestandsgrootte",
+            "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+          },
+          {
+            "title": "Je bestanden worden verwijderd",
+            "text": "Geüploade bestanden worden tijdens het versturen versleuteld en binnen enkele uren automatisch van onze servers verwijderd."
+          },
+          {
+            "title": "Wat je terugkrijgt",
+            "text": "Je krijgt een ZIP-bestand met per pagina één PDF van één pagina (page-1.pdf, page-2.pdf, enzovoort)."
           }
         ]
       }
