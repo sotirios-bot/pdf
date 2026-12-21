@@ -484,6 +484,98 @@
           {
             "q": "Funciona no Windows, Mac e celular?",
             "a": "Sim. A PDFConvertMe funciona totalmente no seu navegador, então funciona em qualquer sistema operacional ou dispositivo — Windows, Mac, Linux, Android e iOS."
+          },
+          {
+            "q": "Preciso instalar algo ou me cadastrar?",
+            "a": "Não. O PDFConvertMe roda inteiramente no seu navegador: não há nada para baixar ou instalar, e nenhuma conta ou cadastro é necessário."
+          },
+          {
+            "q": "Há um limite de tamanho de arquivo?",
+            "a": "Cada arquivo pode ter até 20 MB. Ao juntar vários PDFs, o total combinado pode chegar a 40 MB."
+          },
+          {
+            "q": "O layout e a formatação serão mantidos?",
+            "a": "Preservamos o texto, sua ordem de leitura e o estilo básico, como títulos e negrito. Layouts de página muito complexos podem ficar um pouco diferentes no Word e podem ser ajustados em um minuto."
+          },
+          {
+            "q": "Quais aplicativos abrem o arquivo do Word?",
+            "a": "Você recebe um arquivo .docx padrão que abre no Microsoft Word, Google Docs, LibreOffice Writer, Apple Pages e outros processadores de texto modernos."
+          },
+          {
+            "q": "As imagens do PDF virão junto?",
+            "a": "Este conversor foca no texto editável, que vem limpo. Imagens incorporadas nem sempre são mantidas — se você precisa principalmente das imagens, use nossas ferramentas de imagem."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Por que usar o PDFConvertMe",
+        "intro": "Nosso conversor gratuito de PDF para Word reconstrói seu documento como texto totalmente editável —títulos, parágrafos e listas— em segundos, sem instalar nada e sem compartilhar seu arquivo.",
+        "items": [
+          {
+            "title": "Privado e seguro",
+            "text": "Cada envio trafega por uma conexão criptografada (SSL) e é removido automaticamente em algumas horas. Ninguém revisa seus arquivos."
+          },
+          {
+            "title": "Rápido e preciso",
+            "text": "As conversões terminam em segundos e preservam suas tabelas, layout e formatação com a maior fidelidade possível."
+          },
+          {
+            "title": "Totalmente grátis",
+            "text": "Todas as ferramentas são grátis, sem cadastro, sem assinatura, sem marcas d'água e sem limites ocultos."
+          },
+          {
+            "title": "Funciona em todos os dispositivos",
+            "text": "O PDFConvertMe roda no seu navegador, então funciona no Windows, Mac, Linux, Android e iOS, sem instalar nada."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Casos de uso comuns",
+        "items": [
+          {
+            "title": "Edição e revisões",
+            "text": "Reabra um PDF cujo arquivo original já se perdeu e edite o texto, corrija um erro ou atualize um número diretamente no Word."
+          },
+          {
+            "title": "Reutilizar conteúdo",
+            "text": "Retire parágrafos, citações e seções inteiras de um PDF para reutilizá-los em um novo documento, e-mail ou relatório."
+          },
+          {
+            "title": "Estudantes e acadêmicos",
+            "text": "Transforme artigos, anotações e apostilas em documentos editáveis que você pode anotar, citar e expandir."
+          },
+          {
+            "title": "Empresas e administração",
+            "text": "Atualize contratos, propostas e cartas que só existem em PDF sem redigitá-los do zero."
+          },
+          {
+            "title": "Tradução",
+            "text": "Obtenha texto limpo e editável de um PDF para traduzi-lo, localizá-lo ou processá-lo em uma ferramenta de tradução."
+          },
+          {
+            "title": "Acessibilidade e refluxo",
+            "text": "Transforme um PDF de layout fixo em texto fluido do Word, mais fácil de redimensionar, ler em voz alta ou usar com tecnologia assistiva."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Dicas e limitações",
+        "items": [
+          {
+            "title": "Melhor com PDFs digitais",
+            "text": "A ferramenta funciona melhor com PDFs digitais baseados em texto. PDFs digitalizados ou só de imagem não têm camada de texto, então podem não converter ainda; o suporte a OCR está planejado."
+          },
+          {
+            "title": "Tamanho do arquivo",
+            "text": "Cada arquivo pode ter até 20 MB. Ao juntar vários PDFs, o total combinado pode chegar a 40 MB."
+          },
+          {
+            "title": "Seus arquivos são excluídos",
+            "text": "Os arquivos enviados são criptografados em trânsito e removidos automaticamente dos nossos servidores em algumas horas."
+          },
+          {
+            "title": "Fidelidade de formatação",
+            "text": "Documentos simples convertem com muita limpeza. Layouts densos em várias colunas, caixas de texto e fontes incomuns podem deslocar um pouco e precisar de um pequeno ajuste depois."
           }
         ]
       }

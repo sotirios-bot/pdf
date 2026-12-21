@@ -484,6 +484,98 @@
           {
             "q": "Nó có hoạt động trên Windows, Mac và di động không?",
             "a": "Có. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn, vì vậy nó hoạt động trên mọi hệ điều hành hoặc thiết bị – Windows, Mac, Linux, Android và iOS."
+          },
+          {
+            "q": "Tôi có cần cài đặt gì hoặc đăng ký không?",
+            "a": "Không. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn — không có gì để tải xuống hay cài đặt, và không cần tài khoản hay đăng ký."
+          },
+          {
+            "q": "Có giới hạn kích thước tệp không?",
+            "a": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
+          },
+          {
+            "q": "Bố cục và định dạng có được giữ không?",
+            "a": "Chúng tôi giữ lại văn bản, thứ tự đọc và định dạng cơ bản như tiêu đề và in đậm. Bố cục trang rất phức tạp có thể trông hơi khác trong Word và có thể chỉnh trong một phút."
+          },
+          {
+            "q": "Ứng dụng nào mở được tệp Word?",
+            "a": "Bạn nhận được tệp .docx tiêu chuẩn, mở được trong Microsoft Word, Google Docs, LibreOffice Writer, Apple Pages và các trình xử lý văn bản hiện đại khác."
+          },
+          {
+            "q": "Hình ảnh trong PDF có được chuyển sang không?",
+            "a": "Trình chuyển đổi này tập trung vào văn bản có thể chỉnh sửa và chuyển sang rất gọn. Hình ảnh nhúng không phải lúc nào cũng được giữ — nếu bạn chủ yếu cần hình ảnh, hãy dùng các công cụ hình ảnh của chúng tôi."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Vì sao chọn PDFConvertMe",
+        "intro": "Trình chuyển đổi PDF sang Word miễn phí của chúng tôi dựng lại tài liệu của bạn thành văn bản hoàn toàn có thể chỉnh sửa — tiêu đề, đoạn văn và danh sách — trong vài giây, không cần cài đặt gì và không bao giờ chia sẻ tệp của bạn.",
+        "items": [
+          {
+            "title": "Riêng tư và an toàn",
+            "text": "Mỗi lần tải lên đều đi qua kết nối được mã hóa (SSL) và tự động bị xóa trong vài giờ. Không ai xem tệp của bạn."
+          },
+          {
+            "title": "Nhanh và chính xác",
+            "text": "Các lần chuyển đổi hoàn tất trong vài giây và giữ nguyên bảng, bố cục và định dạng của bạn trung thực nhất có thể."
+          },
+          {
+            "title": "Hoàn toàn miễn phí",
+            "text": "Mọi công cụ đều miễn phí, không cần đăng ký, không đăng ký thuê bao, không hình mờ và không giới hạn ẩn."
+          },
+          {
+            "title": "Hoạt động trên mọi thiết bị",
+            "text": "PDFConvertMe chạy trong trình duyệt của bạn, nên hoạt động trên Windows, Mac, Linux, Android và iOS — không cần cài đặt gì."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Các trường hợp sử dụng phổ biến",
+        "items": [
+          {
+            "title": "Chỉnh sửa và soát lại",
+            "text": "Mở lại một PDF đã mất tệp gốc từ lâu và chỉnh sửa câu chữ, sửa lỗi chính tả hoặc cập nhật một con số ngay trong Word."
+          },
+          {
+            "title": "Tái sử dụng nội dung",
+            "text": "Lấy các đoạn văn, trích dẫn và cả phần ra khỏi PDF để dùng lại trong tài liệu, email hay báo cáo mới."
+          },
+          {
+            "title": "Học sinh và học thuật",
+            "text": "Biến bài báo, ghi chú bài giảng và tài liệu phát tay thành tài liệu có thể chỉnh sửa để chú thích, trích dẫn và phát triển thêm."
+          },
+          {
+            "title": "Doanh nghiệp và hành chính",
+            "text": "Cập nhật hợp đồng, đề xuất và thư từ chỉ tồn tại dưới dạng PDF mà không phải gõ lại từ đầu."
+          },
+          {
+            "title": "Dịch thuật",
+            "text": "Lấy văn bản sạch, có thể chỉnh sửa từ PDF để dịch, bản địa hóa hoặc đưa qua công cụ dịch."
+          },
+          {
+            "title": "Khả năng tiếp cận và dàn lại chữ",
+            "text": "Biến một PDF bố cục cố định thành văn bản Word trôi chảy, dễ thay đổi cỡ chữ, đọc to hoặc dùng với công nghệ hỗ trợ."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Mẹo và hạn chế",
+        "items": [
+          {
+            "title": "Tốt nhất với PDF kỹ thuật số",
+            "text": "Công cụ hoạt động tốt nhất với PDF kỹ thuật số dựa trên văn bản. PDF được quét hoặc chỉ có ảnh không có lớp văn bản, nên có thể chưa chuyển đổi được — tính năng OCR đang được lên kế hoạch."
+          },
+          {
+            "title": "Kích thước tệp",
+            "text": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
+          },
+          {
+            "title": "Tệp của bạn được xóa",
+            "text": "Các tệp đã tải lên được mã hóa khi truyền và tự động xóa khỏi máy chủ của chúng tôi trong vài giờ."
+          },
+          {
+            "title": "Độ trung thực định dạng",
+            "text": "Tài liệu đơn giản chuyển đổi rất gọn gàng. Bố cục nhiều cột dày đặc, hộp văn bản và phông chữ không phổ biến có thể xê dịch đôi chút và cần chỉnh lại nhanh sau đó."
           }
         ]
       }

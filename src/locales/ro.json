@@ -484,6 +484,98 @@
           {
             "q": "Funcționează pe Windows, Mac și mobil?",
             "a": "Da. PDFConvertMe rulează în întregime în browserul tău, așa că funcționează pe orice sistem de operare sau dispozitiv — Windows, Mac, Linux, Android și iOS."
+          },
+          {
+            "q": "Trebuie să instalez ceva sau să mă înregistrez?",
+            "a": "Nu. PDFConvertMe rulează în întregime în browserul tău — nu ai nimic de descărcat sau de instalat și nu este nevoie de cont sau înregistrare."
+          },
+          {
+            "q": "Există o limită de dimensiune a fișierului?",
+            "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+          },
+          {
+            "q": "Se păstrează aspectul și formatarea?",
+            "a": "Păstrăm textul, ordinea de citire și stilul de bază, precum titlurile și aldinele. Aspectele de pagină foarte complexe pot arăta puțin diferit în Word și se pot ajusta într-un minut."
+          },
+          {
+            "q": "Ce aplicații deschid fișierul Word?",
+            "a": "Primești un fișier .docx standard care se deschide în Microsoft Word, Google Docs, LibreOffice Writer, Apple Pages și alte procesoare de text moderne."
+          },
+          {
+            "q": "Imaginile din PDF vor fi transferate?",
+            "a": "Acest convertor se concentrează pe textul editabil, care este transferat curat. Imaginile încorporate nu sunt întotdeauna păstrate — dacă ai nevoie mai ales de imagini, folosește instrumentele noastre pentru imagini."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "De ce să folosești PDFConvertMe",
+        "intro": "Convertorul nostru gratuit PDF în Word reconstruiește documentul tău ca text complet editabil — titluri, paragrafe și liste — în câteva secunde, fără a instala nimic și fără a-ți partaja vreodată fișierul.",
+        "items": [
+          {
+            "title": "Privat și sigur",
+            "text": "Fiecare încărcare trece printr-o conexiune criptată (SSL) și este ștearsă automat în câteva ore. Nimeni nu îți examinează fișierele."
+          },
+          {
+            "title": "Rapid și precis",
+            "text": "Conversiile se termină în câteva secunde și păstrează tabelele, aspectul și formatarea cât mai fidel posibil."
+          },
+          {
+            "title": "Complet gratuit",
+            "text": "Fiecare instrument este gratuit, fără înregistrare, fără abonament, fără filigrane și fără limite ascunse."
+          },
+          {
+            "title": "Funcționează pe orice dispozitiv",
+            "text": "PDFConvertMe rulează în browserul tău, așa că funcționează pe Windows, Mac, Linux, Android și iOS — fără a instala nimic."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Cazuri de utilizare frecvente",
+        "items": [
+          {
+            "title": "Editare și revizuiri",
+            "text": "Redeschide un PDF al cărui fișier sursă s-a pierdut demult și editează textul, corectează o greșeală sau actualizează o cifră direct în Word."
+          },
+          {
+            "title": "Reutilizarea conținutului",
+            "text": "Extrage paragrafe, citate și secțiuni întregi dintr-un PDF pentru a le reutiliza într-un document, e-mail sau raport nou."
+          },
+          {
+            "title": "Studenți și mediul academic",
+            "text": "Transformă articole, notițe de curs și materiale în documente editabile pe care le poți adnota, cita și dezvolta."
+          },
+          {
+            "title": "Afaceri și administrație",
+            "text": "Actualizează contracte, propuneri și scrisori care există doar în PDF fără a le rescrie de la zero."
+          },
+          {
+            "title": "Traducere",
+            "text": "Obține text curat, editabil dintr-un PDF pentru a-l traduce, localiza sau trece printr-un instrument de traducere."
+          },
+          {
+            "title": "Accesibilitate și rearanjare",
+            "text": "Transformă un PDF cu aspect fix în text Word fluid, mai ușor de redimensionat, de citit cu voce tare sau de folosit cu tehnologie asistivă."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Sfaturi și limitări",
+        "items": [
+          {
+            "title": "Cel mai bine cu PDF-uri digitale",
+            "text": "Instrumentul funcționează cel mai bine cu PDF-uri digitale bazate pe text. PDF-urile scanate sau care conțin doar imagini nu au un strat de text, așa că este posibil să nu se convertească încă — suportul OCR este planificat."
+          },
+          {
+            "title": "Dimensiunea fișierului",
+            "text": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+          },
+          {
+            "title": "Fișierele tale sunt șterse",
+            "text": "Fișierele încărcate sunt criptate în tranzit și șterse automat de pe serverele noastre în câteva ore."
+          },
+          {
+            "title": "Fidelitatea formatării",
+            "text": "Documentele simple se convertesc foarte curat. Aspectele dense pe mai multe coloane, casetele de text și fonturile neobișnuite se pot deplasa ușor și pot necesita o mică ajustare ulterioară."
           }
         ]
       }

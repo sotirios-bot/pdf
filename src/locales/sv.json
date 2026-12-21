@@ -484,6 +484,98 @@
           {
             "q": "Fungerar det på Windows, Mac och mobil?",
             "a": "Ja. PDFConvertMe körs helt i din webbläsare, så det fungerar på vilket operativsystem eller enhet som helst — Windows, Mac, Linux, Android och iOS."
+          },
+          {
+            "q": "Behöver jag installera något eller registrera mig?",
+            "a": "Nej. PDFConvertMe körs helt i din webbläsare — det finns inget att ladda ner eller installera, och inget konto eller någon registrering krävs."
+          },
+          {
+            "q": "Finns det en gräns för filstorleken?",
+            "a": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
+          },
+          {
+            "q": "Bevaras layout och formatering?",
+            "a": "Vi bevarar texten, dess läsordning och grundläggande formatering som rubriker och fetstil. Mycket komplexa sidlayouter kan se lite annorlunda ut i Word och går att justera på en minut."
+          },
+          {
+            "q": "Vilka appar öppnar Word-filen?",
+            "a": "Du får en standard-.docx-fil som öppnas i Microsoft Word, Google Dokument, LibreOffice Writer, Apple Pages och andra moderna ordbehandlare."
+          },
+          {
+            "q": "Följer bilderna i PDF:en med?",
+            "a": "Den här konverteraren fokuserar på redigerbar text, som följer med rent. Inbäddade bilder följer inte alltid med — om du främst behöver bilderna, använd våra bildverktyg i stället."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Varför PDFConvertMe",
+        "intro": "Vår gratis PDF-till-Word-konverterare bygger om ditt dokument till fullt redigerbar text — rubriker, stycken och listor — på några sekunder, utan att installera något och utan att någonsin dela din fil.",
+        "items": [
+          {
+            "title": "Privat och säkert",
+            "text": "Varje uppladdning går via en krypterad (SSL) anslutning och raderas automatiskt inom några timmar. Ingen granskar dina filer."
+          },
+          {
+            "title": "Snabbt och exakt",
+            "text": "Konverteringar är klara på några sekunder och bevarar dina tabeller, din layout och formatering så troget som möjligt."
+          },
+          {
+            "title": "Helt gratis",
+            "text": "Varje verktyg är gratis, utan registrering, utan prenumeration, utan vattenstämplar och utan dolda gränser."
+          },
+          {
+            "title": "Fungerar på alla enheter",
+            "text": "PDFConvertMe körs i din webbläsare, så det fungerar på Windows, Mac, Linux, Android och iOS — utan att installera något."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Vanliga användningsområden",
+        "items": [
+          {
+            "title": "Redigering och ändringar",
+            "text": "Öppna en PDF vars källfil sedan länge är borta och redigera texten, rätta ett stavfel eller uppdatera en siffra direkt i Word."
+          },
+          {
+            "title": "Återanvända innehåll",
+            "text": "Plocka ut stycken, citat och hela avsnitt ur en PDF för att återanvända dem i ett nytt dokument, mejl eller en rapport."
+          },
+          {
+            "title": "Studenter och akademi",
+            "text": "Gör om artiklar, föreläsningsanteckningar och utdelat material till redigerbara dokument som du kan kommentera, citera och bygga vidare på."
+          },
+          {
+            "title": "Företag och administration",
+            "text": "Uppdatera avtal, offerter och brev som bara finns som PDF utan att skriva om dem från grunden."
+          },
+          {
+            "title": "Översättning",
+            "text": "Få ren, redigerbar text ur en PDF så att den kan översättas, lokaliseras eller köras genom ett översättningsverktyg."
+          },
+          {
+            "title": "Tillgänglighet och omflöde",
+            "text": "Gör om en PDF med fast layout till flödande Word-text som är lättare att ändra storlek på, läsa upp eller använda med hjälpmedelsteknik."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips och begränsningar",
+        "items": [
+          {
+            "title": "Bäst med digitala PDF-filer",
+            "text": "Verktyget fungerar bäst med digitala, textbaserade PDF-filer. Skannade eller bildbaserade PDF-filer har inget textlager, så de kanske inte kan konverteras ännu — OCR-stöd är planerat."
+          },
+          {
+            "title": "Filstorlek",
+            "text": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
+          },
+          {
+            "title": "Dina filer raderas",
+            "text": "Uppladdade filer krypteras under överföringen och raderas automatiskt från våra servrar inom några timmar."
+          },
+          {
+            "title": "Formattrohet",
+            "text": "Enkla dokument konverteras mycket rent. Täta flerspaltiga layouter, textrutor och ovanliga teckensnitt kan förskjutas något och behöva en snabb justering efteråt."
           }
         ]
       }

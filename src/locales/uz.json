@@ -484,6 +484,98 @@
           {
             "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?",
             "a": "Ha. PDFConvertMe butunlay brauzeringizda ishlaydi, shuning uchun u har qanday operatsion tizim yoki qurilmada - Windows, Mac, Linux, Android va iOS tizimlarida ishlaydi."
+          },
+          {
+            "q": "Biror narsa o'rnatishim yoki ro'yxatdan o'tishim kerakmi?",
+            "a": "Yo'q. PDFConvertMe to'liq brauzeringizda ishlaydi — yuklab olish yoki o'rnatish uchun hech narsa yo'q, hisob yoki ro'yxatdan o'tish talab qilinmaydi."
+          },
+          {
+            "q": "Fayl hajmi chegarasi bormi?",
+            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+          },
+          {
+            "q": "Joylashuv va format saqlanadimi?",
+            "a": "Biz matnni, uning o'qish tartibini va sarlavhalar hamda qalin kabi asosiy formatlashni saqlaymiz. Juda murakkab sahifa joylashuvlari Word'da biroz boshqacha ko'rinishi va bir daqiqada sozlanishi mumkin."
+          },
+          {
+            "q": "Word faylini qaysi ilovalar ochadi?",
+            "a": "Siz Microsoft Word, Google Docs, LibreOffice Writer, Apple Pages va boshqa zamonaviy matn protsessorlarida ochiladigan standart .docx faylini olasiz."
+          },
+          {
+            "q": "PDF'dagi rasmlar o'tadimi?",
+            "a": "Bu o'tkazgich toza o'tadigan tahrirlanadigan matnga qaratilgan. O'rnatilgan rasmlar har doim ham o'tavermaydi — asosan rasmlar kerak bo'lsa, rasm vositalarimizdan foydalaning."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Nega PDFConvertMe",
+        "intro": "Bizning bepul PDF'dan Word'ga o'tkazgichimiz hujjatingizni bir necha soniyada to'liq tahrirlanadigan matnga —sarlavhalar, paragraflar va ro'yxatlar— qayta quradi; hech narsa o'rnatmasdan va faylingizni hech qachon ulashmasdan.",
+        "items": [
+          {
+            "title": "Maxfiy va xavfsiz",
+            "text": "Har bir yuklash shifrlangan (SSL) ulanish orqali o'tadi va bir necha soat ichida avtomatik o'chiriladi. Fayllaringizni hech kim ko'rib chiqmaydi."
+          },
+          {
+            "title": "Tez va aniq",
+            "text": "O'tkazishlar bir necha soniyada tugaydi va jadvallaringiz, tartibingiz va formatlashni imkon qadar aniq saqlaydi."
+          },
+          {
+            "title": "To'liq bepul",
+            "text": "Har bir vosita bepul — ro'yxatdan o'tishsiz, obunasiz, suv belgisisiz va yashirin cheklovlarsiz."
+          },
+          {
+            "title": "Har qanday qurilmada ishlaydi",
+            "text": "PDFConvertMe brauzeringizda ishlaydi, shuning uchun Windows, Mac, Linux, Android va iOS'da ishlaydi — hech narsa o'rnatmasdan."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Keng tarqalgan foydalanish holatlari",
+        "items": [
+          {
+            "title": "Tahrirlash va tuzatishlar",
+            "text": "Manba fayli allaqachon yo'qolgan PDF'ni qayta oching va matnni tahrirlang, xatoni tuzating yoki raqamni to'g'ridan-to'g'ri Word'da yangilang."
+          },
+          {
+            "title": "Kontentni qayta ishlatish",
+            "text": "Paragraflar, iqtiboslar va butun bo'limlarni PDF'dan olib, ularni yangi hujjat, elektron pochta yoki hisobotda qayta ishlating."
+          },
+          {
+            "title": "Talabalar va olimlar",
+            "text": "Maqolalar, ma'ruza qaydlari va tarqatmalarni izohlash, iqtibos keltirish va kengaytirish mumkin bo'lgan tahrirlanadigan hujjatlarga aylantiring."
+          },
+          {
+            "title": "Biznes va ma'muriyat",
+            "text": "Faqat PDF shaklida mavjud shartnomalar, takliflar va xatlarni qaytadan yozmasdan yangilang."
+          },
+          {
+            "title": "Tarjima",
+            "text": "Tarjima qilish, mahalliylashtirish yoki tarjima vositasidan o'tkazish uchun PDF'dan toza, tahrirlanadigan matn oling."
+          },
+          {
+            "title": "Qulaylik va qayta oqim",
+            "text": "Qattiq joylashuvli PDF'ni Word'ning erkin oqadigan matniga aylantiring — uning o'lchamini o'zgartirish, ovoz chiqarib o'qish yoki yordamchi texnologiya bilan ishlatish osonroq."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Maslahatlar va cheklovlar",
+        "items": [
+          {
+            "title": "Raqamli PDF'lar bilan eng yaxshi ishlaydi",
+            "text": "Vosita matnga asoslangan raqamli PDF'lar bilan eng yaxshi ishlaydi. Skanerlangan yoki faqat rasmli PDF'larda matn qatlami yo'q, shuning uchun ular hali o'tkazilmasligi mumkin — OCR qo'llab-quvvatlashi rejalashtirilgan."
+          },
+          {
+            "title": "Fayl hajmi",
+            "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+          },
+          {
+            "title": "Fayllaringiz o'chiriladi",
+            "text": "Yuklangan fayllar uzatish vaqtida shifrlanadi va bir necha soat ichida serverlarimizdan avtomatik o'chiriladi."
+          },
+          {
+            "title": "Format aniqligi",
+            "text": "Oddiy hujjatlar juda toza o'tkaziladi. Zich ko'p ustunli joylashuvlar, matn maydonlari va g'ayrioddiy shriftlar biroz siljishi va keyin qisqa tartibga solishni talab qilishi mumkin."
           }
         ]
       }

@@ -484,6 +484,98 @@
           {
             "q": "Apakah berfungsi di Windows, Mac, dan ponsel?",
             "a": "Ya. PDFConvertMe berjalan sepenuhnya di browser Anda, jadi berfungsi di sistem operasi atau perangkat apa pun – Windows, Mac, Linux, Android, dan iOS."
+          },
+          {
+            "q": "Apakah saya perlu memasang sesuatu atau mendaftar?",
+            "a": "Tidak. PDFConvertMe berjalan sepenuhnya di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
+          },
+          {
+            "q": "Apakah ada batas ukuran berkas?",
+            "a": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+          },
+          {
+            "q": "Apakah tata letak dan format dipertahankan?",
+            "a": "Kami mempertahankan teks, urutan bacanya, dan gaya dasar seperti judul dan tebal. Tata letak halaman yang sangat kompleks mungkin terlihat sedikit berbeda di Word dan bisa disesuaikan dalam semenit."
+          },
+          {
+            "q": "Aplikasi apa yang bisa membuka berkas Word?",
+            "a": "Anda mendapat berkas .docx standar yang bisa dibuka di Microsoft Word, Google Docs, LibreOffice Writer, Apple Pages, dan pengolah kata modern lainnya."
+          },
+          {
+            "q": "Apakah gambar di PDF ikut terbawa?",
+            "a": "Konverter ini berfokus pada teks yang bisa diedit, yang terbawa dengan rapi. Gambar yang tertanam tidak selalu ikut — jika Anda terutama butuh gambarnya, gunakan alat gambar kami."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Mengapa memakai PDFConvertMe",
+        "intro": "Konverter PDF ke Word gratis kami menyusun ulang dokumen Anda menjadi teks yang sepenuhnya bisa diedit — judul, paragraf, dan daftar — dalam hitungan detik, tanpa memasang apa pun dan tanpa membagikan berkas Anda.",
+        "items": [
+          {
+            "title": "Privat dan aman",
+            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau berkas Anda."
+          },
+          {
+            "title": "Cepat dan akurat",
+            "text": "Konversi selesai dalam hitungan detik dan mempertahankan tabel, tata letak, dan format Anda sesetia mungkin."
+          },
+          {
+            "title": "Sepenuhnya gratis",
+            "text": "Setiap alat gratis tanpa pendaftaran, tanpa langganan, tanpa tanda air, dan tanpa batas tersembunyi."
+          },
+          {
+            "title": "Berfungsi di semua perangkat",
+            "text": "PDFConvertMe berjalan di peramban Anda, jadi berfungsi di Windows, Mac, Linux, Android, dan iOS — tanpa memasang apa pun."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Kasus penggunaan umum",
+        "items": [
+          {
+            "title": "Pengeditan dan revisi",
+            "text": "Buka kembali PDF yang berkas sumbernya sudah lama hilang dan edit kata-katanya, perbaiki salah ketik, atau perbarui angka langsung di Word."
+          },
+          {
+            "title": "Menggunakan ulang konten",
+            "text": "Ambil paragraf, kutipan, dan seluruh bagian dari PDF untuk digunakan kembali di dokumen, email, atau laporan baru."
+          },
+          {
+            "title": "Pelajar dan akademisi",
+            "text": "Ubah makalah, catatan kuliah, dan handout menjadi dokumen yang bisa diedit, dianotasi, dikutip, dan dikembangkan."
+          },
+          {
+            "title": "Bisnis dan administrasi",
+            "text": "Perbarui kontrak, proposal, dan surat yang hanya ada dalam PDF tanpa mengetik ulang dari awal."
+          },
+          {
+            "title": "Penerjemahan",
+            "text": "Dapatkan teks bersih yang bisa diedit dari PDF agar bisa diterjemahkan, dilokalkan, atau diproses dengan alat penerjemahan."
+          },
+          {
+            "title": "Aksesibilitas dan reflow",
+            "text": "Ubah PDF bertata letak tetap menjadi teks Word yang mengalir, lebih mudah diubah ukurannya, dibacakan, atau digunakan dengan teknologi bantu."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips dan batasan",
+        "items": [
+          {
+            "title": "Terbaik dengan PDF digital",
+            "text": "Alat ini bekerja paling baik dengan PDF digital berbasis teks. PDF hasil pindaian atau hanya gambar tidak memiliki lapisan teks, jadi mungkin belum bisa dikonversi — dukungan OCR sedang direncanakan."
+          },
+          {
+            "title": "Ukuran berkas",
+            "text": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+          },
+          {
+            "title": "Berkas Anda dihapus",
+            "text": "Berkas yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+          },
+          {
+            "title": "Kesetiaan format",
+            "text": "Dokumen sederhana dikonversi dengan sangat rapi. Tata letak padat berkolom banyak, kotak teks, dan font tidak biasa mungkin sedikit bergeser dan perlu dirapikan sedikit setelahnya."
           }
         ]
       }
