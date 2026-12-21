@@ -231,7 +231,7 @@ function relatedSection(locale, t, currentId) {
   const order = toolPages.map((p) => p.id);
   const idx = order.indexOf(currentId);
   const cards = [];
-  for (let i = 1; i < order.length && cards.length < 3; i++) {
+  for (let i = 1; i < order.length && cards.length < 6; i++) {
     const id = order[(idx + i) % order.length];
     const cfg = config.pages.find((p) => p.id === id);
     if (!pageLocales(cfg).includes(locale)) continue;
@@ -484,6 +484,7 @@ for (const locale of config.locales) {
       ctx.uploaderConverting = pdata.uploader.converting;
       ctx.uploaderDownloadReady = pdata.uploader.downloadReady;
       ctx.uploaderDownload = pdata.uploader.download;
+      ctx.uploaderConvertAnother = t.common.convertAnother || "Convert another";
       ctx.uploaderErrorGeneric = pdata.uploader.errorGeneric;
       ctx.uploaderErrorFileType = pdata.uploader.errorFileType;
       ctx.uploaderErrorTooLarge = pdata.uploader.errorTooLarge;
@@ -513,6 +514,24 @@ for (const locale of config.locales) {
       } else {
         ctx.benefitsSection = "";
       }
+      // Use-cases section (optional): "who it's for" — H3 + paragraph per item.
+      ctx.useCasesSection = pdata.useCases && pdata.useCases.items && pdata.useCases.items.length
+        ? `<section class="use-cases">
+      <h2>${pdata.useCases.heading}</h2>
+      <div class="use-cases-grid">
+        ${pdata.useCases.items.map((u) => `<div class="use-case">${u.title ? `<h3>${u.title}</h3>` : ""}<p>${u.text}</p></div>`).join("\n        ")}
+      </div>
+    </section>`
+        : "";
+      // Tips & limitations section (optional).
+      ctx.tipsSection = pdata.tips && pdata.tips.items && pdata.tips.items.length
+        ? `<section class="tips">
+      <h2>${pdata.tips.heading}</h2>
+      <ul class="tips-list">
+        ${pdata.tips.items.map((u) => `<li>${u.title ? `<strong>${u.title}:</strong> ` : ""}${u.text}</li>`).join("\n        ")}
+      </ul>
+    </section>`
+        : "";
       // FAQ section (optional).
       ctx.faqSection = pdata.faq
         ? `<section class="faq">

@@ -42,7 +42,8 @@
   "common": {
     "languageLabel": "語言",
     "relatedTools": "相關工具",
-    "trustNote": "🔒 {type} 檔案通過 SSL 處理，並在數小時內刪除 — 無需註冊"
+    "trustNote": "🔒 {type} 檔案通過 SSL 處理，並在數小時內刪除 — 無需註冊",
+    "convertAnother": "轉換另一個"
   },
   "meta": {
     "manifestDescription": "免費將 PDF 轉換為 Excel — 快速、線上、安全。",

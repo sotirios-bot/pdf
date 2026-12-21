@@ -42,7 +42,8 @@
   "common": {
     "languageLabel": "Sprache",
     "relatedTools": "Verwandte Werkzeuge",
-    "trustNote": "🔒 {type}-Dateien werden über SSL verarbeitet und innerhalb weniger Stunden gelöscht — ohne Registrierung"
+    "trustNote": "🔒 {type}-Dateien werden über SSL verarbeitet und innerhalb weniger Stunden gelöscht — ohne Registrierung",
+    "convertAnother": "Weiteres konvertieren"
   },
   "meta": {
     "manifestDescription": "PDF kostenlos in Excel umwandeln – schnell, online und sicher.",

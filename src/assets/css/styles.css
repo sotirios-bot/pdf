@@ -326,12 +326,48 @@ input:focus-visible, .drop-zone:focus-within {
   display: inline-block;
   margin-top: 1rem;
   padding: 0.75rem 1.5rem;
-  background: #16a34a;
+  background: var(--success);
   color: #fff;
   text-decoration: none;
   border-radius: 10px;
   font-weight: 600;
 }
+.result-info { margin: 0.9rem 0 0; font-size: 0.92rem; color: var(--muted); font-weight: 600; }
+.btn-ghost {
+  display: inline-block;
+  margin-top: 0.85rem;
+  margin-left: 0.5rem;
+  padding: 0.7rem 1.25rem;
+  background: none;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  color: var(--primary);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+.btn-ghost:hover { border-color: var(--primary); background: var(--primary-soft); }
+
+/* Use cases ("who it's for") */
+.use-cases { margin: 3.5rem 0; }
+.use-cases h2 { text-align: center; margin-bottom: 1.5rem; }
+.use-cases-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.25rem;
+  max-width: 900px;
+  margin: 0 auto;
+}
+.use-case { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.4rem; box-shadow: var(--shadow-sm); }
+.use-case h3 { margin: 0 0 0.5rem; font-size: 1.1rem; }
+.use-case p { margin: 0; color: var(--muted); }
+
+/* Tips & limitations */
+.tips { max-width: 760px; margin: 3.5rem auto; }
+.tips h2 { text-align: center; margin-bottom: 1.5rem; }
+.tips-list { padding-left: 1.25rem; margin: 0; }
+.tips-list li { margin: 0 0 0.75rem; color: #374151; }
+.tips-list strong { color: var(--text); }
 
 /* Homepage hero uploader */
 .hero--home { padding-bottom: 0.5rem; }

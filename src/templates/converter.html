@@ -31,9 +31,10 @@
             data-msg-error="{{uploaderErrorGeneric}}"
             data-msg-filetype="{{uploaderErrorFileType}}"
             data-msg-toolarge="{{uploaderErrorTooLarge}}"
-            data-msg-min="{{uploaderErrorMin}}">
+            data-msg-min="{{uploaderErrorMin}}"
+            data-msg-another="{{uploaderConvertAnother}}">
         <label id="dropZone" class="drop-zone" for="fileInput">
-          <span class="drop-icon">⬆️</span>
+          <span class="drop-icon" aria-hidden="true">⬆️</span>
           <span class="drop-text">{{uploaderDropText}}</span>
           <span class="drop-hint">{{uploaderHint}}</span>
           <input id="fileInput" type="file" accept="{{inputAccept}}"{{fileMultiple}} hidden />
@@ -42,7 +43,9 @@
         {{paramField}}
         <button id="convertBtn" type="submit" class="btn-primary" disabled>{{uploaderButton}}</button>
         <p id="statusMsg" class="status-msg" role="status" aria-live="polite"></p>
+        <p id="resultInfo" class="result-info" hidden></p>
         <a id="downloadLink" class="btn-download" hidden download>{{uploaderDownload}}</a>
+        <button id="againBtn" type="button" class="btn-ghost" hidden>{{uploaderConvertAnother}}</button>
       </form>
       <p class="trust-note">{{trustNote}}</p>
     </section>
@@ -56,9 +59,13 @@
 
     {{benefitsSection}}
 
-    {{relatedSection}}
+    {{useCasesSection}}
+
+    {{tipsSection}}
 
     {{faqSection}}
+
+    {{relatedSection}}
   </main>
 
   {{footer}}

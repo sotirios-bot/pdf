@@ -42,7 +42,8 @@
   "common": {
     "languageLabel": "Dil",
     "relatedTools": "İlgili Araçlar",
-    "trustNote": "🔒 {type} dosyaları SSL üzerinden işlenir ve saat içinde silinir - kayıt yaptırmak gerekmez"
+    "trustNote": "🔒 {type} dosyaları SSL üzerinden işlenir ve saat içinde silinir - kayıt yaptırmak gerekmez",
+    "convertAnother": "Başka birini dönüştür"
   },
   "meta": {
     "manifestDescription": "PDF'yi ücretsiz Excel'e dönüştürün — hızlı, çevrimiçi ve güvenli.",

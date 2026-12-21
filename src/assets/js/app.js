@@ -86,6 +86,30 @@
   var convertBtn = document.getElementById("convertBtn");
   var statusMsg = document.getElementById("statusMsg");
   var downloadLink = document.getElementById("downloadLink");
+  var resultInfo = document.getElementById("resultInfo");
+  var againBtn = document.getElementById("againBtn");
+  var originalSize = 0;
+
+  function fmtSize(bytes) {
+    if (bytes < 1024) return bytes + " B";
+    var kb = bytes / 1024;
+    if (kb < 1024) return (kb < 10 ? kb.toFixed(1) : Math.round(kb)) + " KB";
+    var mb = kb / 1024;
+    return (mb < 10 ? mb.toFixed(1) : Math.round(mb)) + " MB";
+  }
+  function resetForm() {
+    selectedFiles = [];
+    fileInput.value = "";
+    fileNameEl.hidden = true;
+    if (downloadLink.href) { try { URL.revokeObjectURL(downloadLink.href); } catch (e) {} }
+    downloadLink.hidden = true;
+    if (resultInfo) resultInfo.hidden = true;
+    if (againBtn) againBtn.hidden = true;
+    if (paramInput) paramInput.value = "";
+    convertBtn.disabled = true;
+    setStatus("");
+    showProgress(false);
+  }
 
   var MAX_BYTES = 20 * 1024 * 1024; // 20 MB
   var msg = {
@@ -138,12 +162,17 @@
     }
     if (!multiple) arr = arr.slice(0, 1);
     selectedFiles = arr;
+    originalSize = arr.reduce(function (s, f) { return s + f.size; }, 0);
     fileNameEl.textContent = arr.length === 1 ? arr[0].name : arr.length + " files";
     fileNameEl.hidden = false;
     convertBtn.disabled = false;
     setStatus("");
     downloadLink.hidden = true;
+    if (resultInfo) resultInfo.hidden = true;
+    if (againBtn) againBtn.hidden = true;
   }
+
+  if (againBtn) againBtn.addEventListener("click", resetForm);
 
   fileInput.addEventListener("change", function () {
     chooseFiles(this.files);
@@ -232,6 +261,11 @@
         var base = multiple ? "merged" : selectedFiles[0].name.replace(/\.[^.]+$/, "");
         downloadLink.download = base + "." + outputExt;
         downloadLink.hidden = false;
+        if (resultInfo) {
+          resultInfo.textContent = base + "." + outputExt + " · " + fmtSize(originalSize) + " → " + fmtSize(blob.size);
+          resultInfo.hidden = false;
+        }
+        if (againBtn) againBtn.hidden = false;
         setStatus(msg.ready);
         showProgress(false);
         convertBtn.disabled = false;

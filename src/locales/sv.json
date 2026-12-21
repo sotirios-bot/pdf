@@ -42,7 +42,8 @@
   "common": {
     "languageLabel": "Språk",
     "relatedTools": "Relaterade verktyg",
-    "trustNote": "🔒 {type}-filer behandlas via SSL och raderas inom några timmar — ingen registrering"
+    "trustNote": "🔒 {type}-filer behandlas via SSL och raderas inom några timmar — ingen registrering",
+    "convertAnother": "Konvertera en till"
   },
   "meta": {
     "manifestDescription": "Konvertera PDF till Excel gratis – snabbt, online och säkert.",

@@ -42,7 +42,8 @@
   "common": {
     "languageLabel": "Idioma",
     "relatedTools": "Herramientas relacionadas",
-    "trustNote": "🔒 Los archivos {type} se procesan mediante SSL y se eliminan en unas horas — sin registro"
+    "trustNote": "🔒 Los archivos {type} se procesan mediante SSL y se eliminan en unas horas — sin registro",
+    "convertAnother": "Convertir otro"
   },
   "meta": {
     "manifestDescription": "Convierte PDF a Excel gratis: rápido, en línea y seguro.",
