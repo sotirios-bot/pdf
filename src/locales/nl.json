@@ -1310,6 +1310,98 @@
           {
             "q": "Werkt het op Windows, Mac en mobiel?",
             "a": "Ja. PDFConvertMe draait volledig in je browser en werkt dus op elk besturingssysteem of apparaat — Windows, Mac, Linux, Android en iOS."
+          },
+          {
+            "q": "Moet ik iets installeren of me aanmelden?",
+            "a": "Nee. PDFConvertMe draait volledig in je browser — er is niets te downloaden of te installeren, en er is geen account of aanmelding nodig."
+          },
+          {
+            "q": "Is er een limiet voor de bestandsgrootte?",
+            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+          },
+          {
+            "q": "Kan ik een paginabereik verwijderen?",
+            "a": "Ja. Meng losse pagina's en reeksen gescheiden door komma's, bijvoorbeeld 1, 4, 8-10. Alles wat je opgeeft wordt verwijderd en de rest blijft."
+          },
+          {
+            "q": "En als ik maar een paar pagina's wil houden?",
+            "a": "Als het makkelijker is de te behouden pagina's op te geven dan de te verwijderen, gebruik dan onze tool Pagina's extraheren — die doet het omgekeerde."
+          },
+          {
+            "q": "Veranderen mijn originele bestanden?",
+            "a": "Nee. We maken een nieuwe PDF zonder de gekozen pagina's om te downloaden; je originele bestand blijft ongewijzigd."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Waarom PDFConvertMe",
+        "intro": "Onze gratis tool om PDF-pagina's te verwijderen haalt de pagina's weg die je niet wilt —lege, dubbele, advertenties of vertrouwelijke secties— en geeft je in enkele seconden een nette PDF terug, direct in je browser, zonder iets te installeren.",
+        "items": [
+          {
+            "title": "Privé en veilig",
+            "text": "Elke upload gaat over een versleutelde (SSL) verbinding en wordt binnen enkele uren automatisch verwijderd. Niemand bekijkt je bestanden."
+          },
+          {
+            "title": "Snel en nauwkeurig",
+            "text": "Conversies zijn in enkele seconden klaar en behouden je tabellen, lay-out en opmaak zo getrouw mogelijk."
+          },
+          {
+            "title": "Helemaal gratis",
+            "text": "Elke tool is gratis, zonder aanmelden, zonder abonnement, zonder watermerken en zonder verborgen limieten."
+          },
+          {
+            "title": "Werkt op elk apparaat",
+            "text": "PDFConvertMe draait in je browser, dus het werkt op Windows, Mac, Linux, Android en iOS — zonder iets te installeren."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Veelvoorkomende toepassingen",
+        "items": [
+          {
+            "title": "Lege pagina's verwijderen",
+            "text": "Haal lege of scheidingspagina's weg die een scanner of printer achterlaat."
+          },
+          {
+            "title": "Vertrouwelijke secties weghalen",
+            "text": "Verwijder interne, persoonlijke of vertrouwelijke pagina's voordat je een document deelt."
+          },
+          {
+            "title": "Advertenties en covers bijsnijden",
+            "text": "Verwijder advertenties, voorbladen of faxkoppen die je niet hoeft te bewaren."
+          },
+          {
+            "title": "Lange documenten inkorten",
+            "text": "Houd een rapport gericht door irrelevante bijlagen of secties te verwijderen."
+          },
+          {
+            "title": "Scans opschonen",
+            "text": "Verwijder scheef ingevoerde, dubbele of ondersteboven pagina's uit een batchscan."
+          },
+          {
+            "title": "Voorbereiden om te delen",
+            "text": "Stuur alleen de pagina's die ertoe doen in plaats van het hele bestand."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips en beperkingen",
+        "items": [
+          {
+            "title": "Het beste met digitale PDF's",
+            "text": "De tool werkt het best met digitale, op tekst gebaseerde PDF's. Gescande of alleen-afbeelding-PDF's hebben geen tekstlaag, dus die kunnen nog niet altijd worden geconverteerd — OCR-ondersteuning is gepland."
+          },
+          {
+            "title": "Bestandsgrootte",
+            "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+          },
+          {
+            "title": "Je bestanden worden verwijderd",
+            "text": "Geüploade bestanden worden tijdens het versturen versleuteld en binnen enkele uren automatisch van onze servers verwijderd."
+          },
+          {
+            "title": "Hoe geef je pagina's op",
+            "text": "Voer paginanummers in vanaf 1, gescheiden door komma's. Je kunt losse pagina's en reeksen mengen, bijvoorbeeld 2, 5-7."
           }
         ]
       }

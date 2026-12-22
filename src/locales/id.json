@@ -1310,6 +1310,98 @@
           {
             "q": "Apakah berfungsi di Windows, Mac, dan ponsel?",
             "a": "Ya. PDFConvertMe berjalan sepenuhnya di browser Anda, jadi berfungsi di sistem operasi atau perangkat apa pun – Windows, Mac, Linux, Android, dan iOS."
+          },
+          {
+            "q": "Apakah saya perlu memasang sesuatu atau mendaftar?",
+            "a": "Tidak. PDFConvertMe berjalan sepenuhnya di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
+          },
+          {
+            "q": "Apakah ada batas ukuran berkas?",
+            "a": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+          },
+          {
+            "q": "Bisakah saya menghapus rentang halaman?",
+            "a": "Ya. Campur halaman tunggal dan rentang dipisah koma, misalnya 1, 4, 8-10. Semua yang Anda sebut dihapus dan sisanya disimpan."
+          },
+          {
+            "q": "Bagaimana jika saya hanya ingin menyimpan beberapa halaman?",
+            "a": "Jika lebih mudah menyebut halaman yang disimpan ketimbang dihapus, gunakan alat Ekstrak Halaman kami — fungsinya kebalikannya."
+          },
+          {
+            "q": "Apakah berkas asli saya berubah?",
+            "a": "Tidak. Kami membuat PDF baru tanpa halaman yang dipilih untuk Anda unduh; berkas asli Anda tetap utuh."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Mengapa memakai PDFConvertMe",
+        "intro": "Alat gratis Hapus Halaman PDF kami menghapus halaman yang tidak Anda inginkan —kosong, duplikat, iklan, atau bagian rahasia— dan mengembalikan PDF yang rapi dalam hitungan detik, langsung di peramban, tanpa memasang apa pun.",
+        "items": [
+          {
+            "title": "Privat dan aman",
+            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau berkas Anda."
+          },
+          {
+            "title": "Cepat dan akurat",
+            "text": "Konversi selesai dalam hitungan detik dan mempertahankan tabel, tata letak, dan format Anda sesetia mungkin."
+          },
+          {
+            "title": "Sepenuhnya gratis",
+            "text": "Setiap alat gratis tanpa pendaftaran, tanpa langganan, tanpa tanda air, dan tanpa batas tersembunyi."
+          },
+          {
+            "title": "Berfungsi di semua perangkat",
+            "text": "PDFConvertMe berjalan di peramban Anda, jadi berfungsi di Windows, Mac, Linux, Android, dan iOS — tanpa memasang apa pun."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Kasus penggunaan umum",
+        "items": [
+          {
+            "title": "Hapus halaman kosong",
+            "text": "Buang halaman kosong atau pemisah yang ditinggalkan pemindai atau printer."
+          },
+          {
+            "title": "Hilangkan bagian rahasia",
+            "text": "Hapus halaman internal, pribadi, atau rahasia sebelum membagikan dokumen."
+          },
+          {
+            "title": "Pangkas iklan dan sampul",
+            "text": "Hapus iklan, lembar sampul, atau kepala faks yang tidak perlu disimpan."
+          },
+          {
+            "title": "Perpendek dokumen panjang",
+            "text": "Jaga laporan tetap fokus dengan menghapus lampiran atau bagian yang tidak relevan."
+          },
+          {
+            "title": "Rapikan pindaian",
+            "text": "Hapus halaman yang salah masuk, duplikat, atau terbalik dari pindaian batch."
+          },
+          {
+            "title": "Siapkan untuk dibagikan",
+            "text": "Kirim hanya halaman yang penting, bukan seluruh berkas."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips dan batasan",
+        "items": [
+          {
+            "title": "Terbaik dengan PDF digital",
+            "text": "Alat ini bekerja paling baik dengan PDF digital berbasis teks. PDF hasil pindaian atau hanya gambar tidak memiliki lapisan teks, jadi mungkin belum bisa dikonversi — dukungan OCR sedang direncanakan."
+          },
+          {
+            "title": "Ukuran berkas",
+            "text": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+          },
+          {
+            "title": "Berkas Anda dihapus",
+            "text": "Berkas yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+          },
+          {
+            "title": "Cara menentukan halaman",
+            "text": "Masukkan nomor halaman mulai dari 1, dipisah koma. Anda bisa mencampur halaman tunggal dan rentang, misalnya 2, 5-7."
           }
         ]
       }

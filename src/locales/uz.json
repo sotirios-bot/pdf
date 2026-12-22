@@ -1310,6 +1310,98 @@
           {
             "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?",
             "a": "Ha. PDFConvertMe butunlay brauzeringizda ishlaydi, shuning uchun u har qanday operatsion tizim yoki qurilmada - Windows, Mac, Linux, Android va iOS tizimlarida ishlaydi."
+          },
+          {
+            "q": "Biror narsa o'rnatishim yoki ro'yxatdan o'tishim kerakmi?",
+            "a": "Yo'q. PDFConvertMe to'liq brauzeringizda ishlaydi — yuklab olish yoki o'rnatish uchun hech narsa yo'q, hisob yoki ro'yxatdan o'tish talab qilinmaydi."
+          },
+          {
+            "q": "Fayl hajmi chegarasi bormi?",
+            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+          },
+          {
+            "q": "Sahifalar oralig'ini o'chira olamanmi?",
+            "a": "Ha. Alohida sahifalar va oraliqlarni vergul bilan ajratib aralashtiring, masalan 1, 4, 8-10. Siz ko'rsatgan hamma narsa o'chiriladi, qolgani saqlanadi."
+          },
+          {
+            "q": "Faqat bir nechta sahifani saqlamoqchi bo'lsam-chi?",
+            "a": "Agar o'chiriladigan emas, saqlanadigan sahifalarni yozish osonroq bo'lsa, buning teskarisini qiladigan «Sahifalarni ajratish» vositamizdan foydalaning."
+          },
+          {
+            "q": "Asl fayllarim o'zgaradimi?",
+            "a": "Yo'q. Biz tanlangan sahifalarsiz yangi PDF yaratamiz; asl faylingiz o'zgarishsiz qoladi."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Nega PDFConvertMe",
+        "intro": "Bizning bepul PDF sahifalarini o'chirish vositamiz keraksiz sahifalarni —bo'sh, takroriy, reklama yoki maxfiy bo'limlarni— olib tashlaydi va bir necha soniyada toza PDF qaytaradi, to'g'ridan-to'g'ri brauzerda, hech narsa o'rnatmasdan.",
+        "items": [
+          {
+            "title": "Maxfiy va xavfsiz",
+            "text": "Har bir yuklash shifrlangan (SSL) ulanish orqali o'tadi va bir necha soat ichida avtomatik o'chiriladi. Fayllaringizni hech kim ko'rib chiqmaydi."
+          },
+          {
+            "title": "Tez va aniq",
+            "text": "O'tkazishlar bir necha soniyada tugaydi va jadvallaringiz, tartibingiz va formatlashni imkon qadar aniq saqlaydi."
+          },
+          {
+            "title": "To'liq bepul",
+            "text": "Har bir vosita bepul — ro'yxatdan o'tishsiz, obunasiz, suv belgisisiz va yashirin cheklovlarsiz."
+          },
+          {
+            "title": "Har qanday qurilmada ishlaydi",
+            "text": "PDFConvertMe brauzeringizda ishlaydi, shuning uchun Windows, Mac, Linux, Android va iOS'da ishlaydi — hech narsa o'rnatmasdan."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Keng tarqalgan foydalanish holatlari",
+        "items": [
+          {
+            "title": "Bo'sh sahifalarni o'chirish",
+            "text": "Skaner yoki printer qoldirgan bo'sh yoki ajratuvchi sahifalarni olib tashlang."
+          },
+          {
+            "title": "Maxfiy bo'limlarni olib tashlash",
+            "text": "Hujjatni ulashishdan oldin ichki, shaxsiy yoki maxfiy sahifalarni o'chiring."
+          },
+          {
+            "title": "Reklama va muqovalarni qisqartirish",
+            "text": "Saqlash shart bo'lmagan reklamalar, muqova sahifalari yoki faks sarlavhalarini o'chiring."
+          },
+          {
+            "title": "Uzun hujjatlarni qisqartirish",
+            "text": "Ahamiyatsiz ilovalar yoki bo'limlarni olib tashlab, hisobotni fokusda saqlang."
+          },
+          {
+            "title": "Skanerlarni tozalash",
+            "text": "Partiyali skanerdan noto'g'ri berilgan, takroriy yoki teskari sahifalarni olib tashlang."
+          },
+          {
+            "title": "Ulashishga tayyorlash",
+            "text": "Butun fayl o'rniga faqat muhim sahifalarni yuboring."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Maslahatlar va cheklovlar",
+        "items": [
+          {
+            "title": "Raqamli PDF'lar bilan eng yaxshi ishlaydi",
+            "text": "Vosita matnga asoslangan raqamli PDF'lar bilan eng yaxshi ishlaydi. Skanerlangan yoki faqat rasmli PDF'larda matn qatlami yo'q, shuning uchun ular hali o'tkazilmasligi mumkin — OCR qo'llab-quvvatlashi rejalashtirilgan."
+          },
+          {
+            "title": "Fayl hajmi",
+            "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+          },
+          {
+            "title": "Fayllaringiz o'chiriladi",
+            "text": "Yuklangan fayllar uzatish vaqtida shifrlanadi va bir necha soat ichida serverlarimizdan avtomatik o'chiriladi."
+          },
+          {
+            "title": "Sahifalarni qanday ko'rsatish",
+            "text": "1 dan boshlanadigan sahifa raqamlarini vergul bilan ajratib kiriting. Alohida sahifalar va oraliqlarni aralashtira olasiz, masalan 2, 5-7."
           }
         ]
       }

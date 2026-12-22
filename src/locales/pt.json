@@ -1310,6 +1310,98 @@
           {
             "q": "Funciona no Windows, Mac e celular?",
             "a": "Sim. A PDFConvertMe funciona totalmente no seu navegador, então funciona em qualquer sistema operacional ou dispositivo — Windows, Mac, Linux, Android e iOS."
+          },
+          {
+            "q": "Preciso instalar algo ou me cadastrar?",
+            "a": "Não. O PDFConvertMe roda inteiramente no seu navegador: não há nada para baixar ou instalar, e nenhuma conta ou cadastro é necessário."
+          },
+          {
+            "q": "Há um limite de tamanho de arquivo?",
+            "a": "Cada arquivo pode ter até 20 MB. Ao juntar vários PDFs, o total combinado pode chegar a 40 MB."
+          },
+          {
+            "q": "Posso excluir um intervalo de páginas?",
+            "a": "Sim. Misture páginas avulsas e intervalos separados por vírgulas, por exemplo 1, 4, 8-10. Tudo que você listar é removido e o resto é mantido."
+          },
+          {
+            "q": "E se eu quiser manter só algumas páginas?",
+            "a": "Se for mais fácil listar as páginas a manter em vez de remover, use nossa ferramenta Extrair páginas: faz o contrário."
+          },
+          {
+            "q": "Meus arquivos originais mudam?",
+            "a": "Não. Criamos um PDF novo sem as páginas escolhidas para você baixar; seu arquivo original fica intacto."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Por que usar o PDFConvertMe",
+        "intro": "Nossa ferramenta gratuita para excluir páginas de PDF remove as páginas que você não quer —em branco, duplicadas, anúncios ou seções confidenciais— e devolve um PDF limpo em segundos, no navegador, sem instalar nada.",
+        "items": [
+          {
+            "title": "Privado e seguro",
+            "text": "Cada envio trafega por uma conexão criptografada (SSL) e é removido automaticamente em algumas horas. Ninguém revisa seus arquivos."
+          },
+          {
+            "title": "Rápido e preciso",
+            "text": "As conversões terminam em segundos e preservam suas tabelas, layout e formatação com a maior fidelidade possível."
+          },
+          {
+            "title": "Totalmente grátis",
+            "text": "Todas as ferramentas são grátis, sem cadastro, sem assinatura, sem marcas d'água e sem limites ocultos."
+          },
+          {
+            "title": "Funciona em todos os dispositivos",
+            "text": "O PDFConvertMe roda no seu navegador, então funciona no Windows, Mac, Linux, Android e iOS, sem instalar nada."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Casos de uso comuns",
+        "items": [
+          {
+            "title": "Remover páginas em branco",
+            "text": "Tire páginas em branco ou separadoras deixadas por um scanner ou impressora."
+          },
+          {
+            "title": "Excluir seções confidenciais",
+            "text": "Remova páginas internas, pessoais ou confidenciais antes de compartilhar um documento."
+          },
+          {
+            "title": "Cortar anúncios e capas",
+            "text": "Exclua anúncios, folhas de rosto ou cabeçalhos de fax que não precisa guardar."
+          },
+          {
+            "title": "Encurtar documentos longos",
+            "text": "Mantenha um relatório focado removendo anexos ou seções irrelevantes."
+          },
+          {
+            "title": "Limpar digitalizações",
+            "text": "Remova páginas tortas, duplicadas ou de cabeça para baixo de uma digitalização em lote."
+          },
+          {
+            "title": "Preparar para compartilhar",
+            "text": "Envie só as páginas que importam em vez do arquivo inteiro."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Dicas e limitações",
+        "items": [
+          {
+            "title": "Melhor com PDFs digitais",
+            "text": "A ferramenta funciona melhor com PDFs digitais baseados em texto. PDFs digitalizados ou só de imagem não têm camada de texto, então podem não converter ainda; o suporte a OCR está planejado."
+          },
+          {
+            "title": "Tamanho do arquivo",
+            "text": "Cada arquivo pode ter até 20 MB. Ao juntar vários PDFs, o total combinado pode chegar a 40 MB."
+          },
+          {
+            "title": "Seus arquivos são excluídos",
+            "text": "Os arquivos enviados são criptografados em trânsito e removidos automaticamente dos nossos servidores em algumas horas."
+          },
+          {
+            "title": "Como indicar as páginas",
+            "text": "Informe números de página começando em 1, separados por vírgulas. Você pode misturar páginas avulsas e intervalos, por exemplo 2, 5-7."
           }
         ]
       }

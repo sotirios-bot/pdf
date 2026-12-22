@@ -1310,6 +1310,98 @@
           {
             "q": "Fonctionne-t-il sur Windows, Mac et mobile ?",
             "a": "Oui. PDFConvertMe fonctionne entièrement dans votre navigateur, il fonctionne donc sur n’importe quel système d’exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
+          },
+          {
+            "q": "Dois-je installer quelque chose ou m'inscrire ?",
+            "a": "Non. PDFConvertMe s'exécute entièrement dans votre navigateur : il n'y a rien à télécharger ni à installer, et aucun compte ni inscription n'est requis."
+          },
+          {
+            "q": "Y a-t-il une limite de taille de fichier ?",
+            "a": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+          },
+          {
+            "q": "Puis-je supprimer une plage de pages ?",
+            "a": "Oui. Mêlez pages seules et plages séparées par des virgules, par exemple 1, 4, 8-10. Tout ce que vous indiquez est retiré et le reste est conservé."
+          },
+          {
+            "q": "Et si je veux ne garder que quelques pages ?",
+            "a": "S'il est plus simple d'indiquer les pages à garder plutôt qu'à retirer, utilisez notre outil Extraire des pages : il fait l'inverse."
+          },
+          {
+            "q": "Mes fichiers d'origine changent-ils ?",
+            "a": "Non. Nous créons un nouveau PDF sans les pages choisies à télécharger ; votre fichier d'origine reste intact."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Pourquoi utiliser PDFConvertMe",
+        "intro": "Notre outil gratuit de suppression de pages PDF retire les pages dont vous ne voulez pas —vierges, en double, publicités ou sections confidentielles— et vous rend un PDF propre en quelques secondes, dans votre navigateur, sans rien installer.",
+        "items": [
+          {
+            "title": "Privé et sécurisé",
+            "text": "Chaque import transite par une connexion chiffrée (SSL) et est supprimé automatiquement en quelques heures. Personne ne consulte vos fichiers."
+          },
+          {
+            "title": "Rapide et précis",
+            "text": "Les conversions se terminent en quelques secondes et préservent vos tableaux, votre mise en page et votre mise en forme aussi fidèlement que possible."
+          },
+          {
+            "title": "Entièrement gratuit",
+            "text": "Tous les outils sont gratuits, sans inscription, sans abonnement, sans filigrane et sans limites cachées."
+          },
+          {
+            "title": "Fonctionne sur tous les appareils",
+            "text": "PDFConvertMe s'exécute dans votre navigateur : il fonctionne sur Windows, Mac, Linux, Android et iOS, sans rien installer."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Cas d'usage courants",
+        "items": [
+          {
+            "title": "Retirer les pages vierges",
+            "text": "Supprimez les pages vierges ou de séparation laissées par un scanner ou une imprimante."
+          },
+          {
+            "title": "Enlever les sections confidentielles",
+            "text": "Retirez les pages internes, personnelles ou confidentielles avant de partager un document."
+          },
+          {
+            "title": "Couper pubs et couvertures",
+            "text": "Supprimez publicités, pages de garde ou en-têtes de fax inutiles à conserver."
+          },
+          {
+            "title": "Raccourcir les longs documents",
+            "text": "Gardez un rapport ciblé en retirant annexes ou sections non pertinentes."
+          },
+          {
+            "title": "Nettoyer les scans",
+            "text": "Retirez les pages mal entraînées, en double ou à l'envers d'un scan par lot."
+          },
+          {
+            "title": "Préparer au partage",
+            "text": "Envoyez seulement les pages utiles au lieu de tout le fichier."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Conseils et limites",
+        "items": [
+          {
+            "title": "Idéal avec les PDF numériques",
+            "text": "L'outil fonctionne mieux avec des PDF numériques basés sur du texte. Les PDF scannés ou uniquement composés d'images n'ont pas de couche de texte et peuvent ne pas se convertir encore ; la prise en charge de l'OCR est prévue."
+          },
+          {
+            "title": "Taille du fichier",
+            "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+          },
+          {
+            "title": "Vos fichiers sont supprimés",
+            "text": "Les fichiers importés sont chiffrés pendant le transfert et automatiquement supprimés de nos serveurs en quelques heures."
+          },
+          {
+            "title": "Comment indiquer les pages",
+            "text": "Saisissez des numéros de page à partir de 1, séparés par des virgules. Vous pouvez mêler pages seules et plages, par exemple 2, 5-7."
           }
         ]
       }

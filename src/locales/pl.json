@@ -1310,6 +1310,98 @@
           {
             "q": "Czy działa na Windows, Mac i urządzeniach mobilnych?",
             "a": "Tak. PDFConvertMe działa w całości w Twojej przeglądarce, więc działa w każdym systemie operacyjnym i na każdym urządzeniu – Windows, Mac, Linux, Android i iOS."
+          },
+          {
+            "q": "Czy muszę coś instalować lub się rejestrować?",
+            "a": "Nie. PDFConvertMe działa w całości w Twojej przeglądarce – nie ma nic do pobrania ani instalowania, a konto ani rejestracja nie są wymagane."
+          },
+          {
+            "q": "Czy jest limit rozmiaru pliku?",
+            "a": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+          },
+          {
+            "q": "Czy mogę usunąć zakres stron?",
+            "a": "Tak. Łącz pojedyncze strony i zakresy oddzielone przecinkami, na przykład 1, 4, 8-10. Wszystko, co wypiszesz, zostaje usunięte, a reszta zachowana."
+          },
+          {
+            "q": "A jeśli chcę zachować tylko kilka stron?",
+            "a": "Jeśli łatwiej wypisać strony do zachowania niż do usunięcia, użyj naszego narzędzia Wyodrębnij strony — robi odwrotnie."
+          },
+          {
+            "q": "Czy moje oryginalne pliki się zmieniają?",
+            "a": "Nie. Tworzymy nowy PDF bez wybranych stron do pobrania; Twój oryginalny plik pozostaje nietknięty."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Dlaczego warto wybrać PDFConvertMe",
+        "intro": "Nasze darmowe narzędzie do usuwania stron PDF usuwa niechciane strony —puste, zduplikowane, reklamy lub sekcje poufne— i zwraca czysty PDF w kilka sekund, prosto w przeglądarce, bez instalowania czegokolwiek.",
+        "items": [
+          {
+            "title": "Prywatnie i bezpiecznie",
+            "text": "Każdy plik jest przesyłany szyfrowanym połączeniem (SSL) i automatycznie usuwany w ciągu kilku godzin. Nikt nie przegląda Twoich plików."
+          },
+          {
+            "title": "Szybko i dokładnie",
+            "text": "Konwersje kończą się w kilka sekund i zachowują tabele, układ i formatowanie tak wiernie, jak to możliwe."
+          },
+          {
+            "title": "Całkowicie za darmo",
+            "text": "Każde narzędzie jest darmowe – bez rejestracji, bez subskrypcji, bez znaków wodnych i bez ukrytych limitów."
+          },
+          {
+            "title": "Działa na każdym urządzeniu",
+            "text": "PDFConvertMe działa w przeglądarce, więc działa w systemach Windows, Mac, Linux, Android i iOS – bez instalowania czegokolwiek."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Typowe zastosowania",
+        "items": [
+          {
+            "title": "Usuń puste strony",
+            "text": "Usuń puste strony lub strony rozdzielające pozostawione przez skaner lub drukarkę."
+          },
+          {
+            "title": "Usuń sekcje poufne",
+            "text": "Usuń strony wewnętrzne, osobiste lub poufne przed udostępnieniem dokumentu."
+          },
+          {
+            "title": "Przytnij reklamy i okładki",
+            "text": "Usuń reklamy, strony tytułowe lub nagłówki faksu, których nie musisz zachowywać."
+          },
+          {
+            "title": "Skróć długie dokumenty",
+            "text": "Utrzymaj raport skupiony, usuwając nieistotne załączniki lub sekcje."
+          },
+          {
+            "title": "Oczyść skany",
+            "text": "Usuń źle podane, zduplikowane lub odwrócone strony ze skanu wsadowego."
+          },
+          {
+            "title": "Przygotuj do udostępnienia",
+            "text": "Wyślij tylko istotne strony zamiast całego pliku."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Wskazówki i ograniczenia",
+        "items": [
+          {
+            "title": "Najlepiej z cyfrowymi plikami PDF",
+            "text": "Narzędzie działa najlepiej z cyfrowymi plikami PDF opartymi na tekście. Zeskanowane lub wyłącznie obrazowe pliki PDF nie mają warstwy tekstowej, więc mogą się jeszcze nie konwertować — obsługa OCR jest planowana."
+          },
+          {
+            "title": "Rozmiar pliku",
+            "text": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+          },
+          {
+            "title": "Twoje pliki są usuwane",
+            "text": "Przesłane pliki są szyfrowane podczas przesyłania i automatycznie usuwane z naszych serwerów w ciągu kilku godzin."
+          },
+          {
+            "title": "Jak wskazać strony",
+            "text": "Wpisz numery stron zaczynając od 1, oddzielone przecinkami. Możesz łączyć pojedyncze strony i zakresy, na przykład 2, 5-7."
           }
         ]
       }
