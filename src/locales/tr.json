@@ -31,7 +31,8 @@
     "addPageNumbers": "Sayfa Numarası Ekle",
     "pdfToJpg": "PDF'ten JPG'ye",
     "pdfToPng": "PDF'ten PNG'ye",
-    "extractImages": "Görsel Çıkarma"
+    "extractImages": "Görsel Çıkarma",
+    "protectPdf": "PDF Koru"
   },
   "footer": {
     "rights": "Tüm hakları saklıdır.",
@@ -188,6 +189,12 @@
           "id": "extractImages",
           "name": "Görsel Çıkarma",
           "description": "Bir PDF'e gömülü orijinal fotoğraf ve grafikleri çıkarın.",
+          "badge": "New"
+        },
+        {
+          "id": "protectPdf",
+          "name": "PDF Koru",
+          "description": "Yalnızca güvendiğiniz kişiler açsın diye PDF'inize parola ekleyin.",
           "badge": "New"
         }
       ],
@@ -3632,6 +3639,151 @@
           {
             "title": "Orijinal biçim",
             "text": "Fotoğraflar genellikle JPG, grafikler ise PNG olarak çıkar; dosyada nasıl saklandıklarına göre."
+          },
+          {
+            "title": "Dosya boyutu",
+            "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+          },
+          {
+            "title": "Dosyalarınız silinir",
+            "text": "Yüklenen dosyalar aktarım sırasında şifrelenir ve birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+          }
+        ]
+      }
+    },
+    "protectPdf": {
+      "slug": "protect-pdf",
+      "title": "PDF Koru — Ücretsiz PDF Parola Koruması",
+      "metaDescription": "PDF'i çevrimiçi ücretsiz parolayla koruyun. Yalnızca güvendiğiniz kişilerin PDF'inizi açabilmesi için saniyeler içinde parola ekleyin, kurulum ve kayıt olmadan. Hızlı ve güvenli.",
+      "h1": "PDF Koru ÜCRETSİZ",
+      "subtitle": "Yalnızca güvendiğiniz kişilerin PDF'inizi açabilmesi için parola ekleyin: ücretsiz, çevrimiçi ve güvenli.",
+      "paramPlaceholder": "Bir parola seçin",
+      "uploader": {
+        "dropText": "PDF'i buraya bırakın veya yüklemek için tıklayın",
+        "hint": "Maksimum dosya boyutu: 20 MB · Dosyanız güvenli bir şekilde işlenir",
+        "button": "PDF Koru",
+        "converting": "PDF'iniz korunuyor…",
+        "downloadReady": "Bitti! Parolayla korunan PDF'iniz hazır.",
+        "download": "PDF indir",
+        "errorGeneric": "Bir şeyler ters gitti. Lütfen tekrar deneyin.",
+        "errorFileType": "Lütfen bir PDF dosyası seçin.",
+        "errorTooLarge": "Bu dosya çok büyük. Maksimum boyut 20 MB'dir."
+      },
+      "howTo": {
+        "heading": "Bir PDF'i ücretsiz parolayla nasıl korursunuz",
+        "steps": [
+          {
+            "title": "Yükle",
+            "text": "Korumak istediğiniz PDF'i seçin. Yukarıdaki kutuya sürükleyin veya cihazınızdan göz atın."
+          },
+          {
+            "title": "Parola belirle",
+            "text": "Kullanmak istediğiniz parolayı yazın, ardından “PDF Koru”a tıklayın. Dosyanız saniyeler içinde şifrelenir."
+          },
+          {
+            "title": "İndir",
+            "text": "Parolayla korunan PDF'inizi indirin. Artık onu açan herkesin seçtiğiniz parolaya ihtiyacı olacak."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Sıkça Sorulan Sorular",
+        "items": [
+          {
+            "q": "Bir PDF'i parolayla nasıl korurum?",
+            "a": "PDF'inizi yukarıya yükleyin, kullanmak istediğiniz parolayı yazın, “PDF Koru”a tıklayın ve şifrelenmiş dosyayı indirin. Tüm işlem yalnızca birkaç saniye sürer."
+          },
+          {
+            "q": "Parola ne işe yarar?",
+            "a": "PDF'i şifreler; böylece açmak isteyen herkesin önce parolayı girmesi gerekir. Parola olmadan içerik okunamaz."
+          },
+          {
+            "q": "Parolayı unutursam ne olur?",
+            "a": "Parolanızı saklamadığımız için unutulan bir parola kurtarılamaz ve dosya açılamaz. Parolanın bir kopyasını her zaman güvenli bir yerde tutun."
+          },
+          {
+            "q": "Parolam güvenle mi gönderilir?",
+            "a": "Evet. Parola şifreli bir bağlantıyla gönderilir ve yalnızca dosyanızı korumak için kullanılır: asla saklanmaz veya kaydedilmez."
+          },
+          {
+            "q": "Zaten parolalı bir PDF'i koruyabilir miyim?",
+            "a": "Önce PDF Kilidini Aç aracımızla kilidini açın, sonra istediğiniz yeni parolayla tekrar koruyun."
+          },
+          {
+            "q": "PDF'i korumak içeriğini değiştirir mi?",
+            "a": "Hayır. Sayfalar, metin ve görseller tam olarak aynı kalır; tek değişiklik, dosyayı açmak için artık bir parola gerekmesidir."
+          },
+          {
+            "q": "Taranmış bir PDF'i dönüştürebilir miyim?",
+            "a": "Dönüştürücü dijital, metin tabanlı PDF'ler ile en iyi şekilde çalışır. Taranmış veya yalnızca görüntü içeren PDF'lerin metin katmanı yoktur, bu nedenle henüz dönüştürülemeyebilirler — OCR desteği planlanıyor."
+          },
+          {
+            "q": "Dönüştürebileceğim PDF sayısında bir sınır var mı?",
+            "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Neden PDFConvertMe",
+        "intro": "Ücretsiz PDF Koru aracımız belgenizi bir parolayla şifreler; böylece yalnızca parolaya sahip olanlar açabilir, saniyeler içinde, doğrudan tarayıcınızda, hiçbir şey kurmadan ve parolanız güvenle gönderilir, asla saklanmaz.",
+        "items": [
+          {
+            "title": "Gizli ve güvenli",
+            "text": "Her yükleme şifreli (SSL) bir bağlantı üzerinden geçer ve birkaç saat içinde otomatik olarak silinir. Dosyalarınızı kimse incelemez."
+          },
+          {
+            "title": "Hızlı ve doğru",
+            "text": "Dönüştürmeler saniyeler içinde biter ve tablolarınızı, düzeninizi ve biçimlendirmenizi mümkün olduğunca sadık biçimde korur."
+          },
+          {
+            "title": "Tamamen ücretsiz",
+            "text": "Her araç ücretsizdir — kayıt yok, abonelik yok, filigran yok ve gizli sınır yok."
+          },
+          {
+            "title": "Her cihazda çalışır",
+            "text": "PDFConvertMe tarayıcınızda çalışır, bu yüzden Windows, Mac, Linux, Android ve iOS'ta çalışır — hiçbir şey kurmadan."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Yaygın kullanım alanları",
+        "items": [
+          {
+            "title": "Gizli belgeler",
+            "text": "Sözleşmeleri, raporları veya iç dosyaları yalnızca yetkili kişiler açabilsin diye kilitleyin."
+          },
+          {
+            "title": "Kişisel ve finansal dosyalar",
+            "text": "Banka ekstrelerini, maaş bordrolarını, kimlikleri veya sağlık kayıtlarını saklamadan ya da göndermeden önce koruyun."
+          },
+          {
+            "title": "E-postayla paylaşma",
+            "text": "Hassas bir dosyayı e-postayla göndermeden önce parola ekleyin, parolayı ayrı bir kanaldan paylaşın."
+          },
+          {
+            "title": "Gizlilik ve uyum",
+            "text": "Kişisel veri içeren belgeleri şifreleme gerekliliğini karşılayın."
+          },
+          {
+            "title": "Müşteri teslimatları",
+            "text": "Yalnızca müşterinizin açabileceği bir prova veya teslimat gönderin."
+          },
+          {
+            "title": "Paylaşılan cihazlar",
+            "text": "Başkalarının erişebildiği bir bilgisayarda bile bir dosyayı gizli tutun."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "İpuçları ve sınırlamalar",
+        "items": [
+          {
+            "title": "Parolanızı unutmayın",
+            "text": "Parolanızı asla saklamayız; unutursanız dosya açılamaz veya kurtarılamaz. Güvenli bir yerde saklayın."
+          },
+          {
+            "title": "Parolayı ayrı paylaşın",
+            "text": "Gerçek koruma için parolayı, dosyanın kendisinden farklı bir kanaldan gönderin."
           },
           {
             "title": "Dosya boyutu",

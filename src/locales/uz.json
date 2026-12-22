@@ -31,7 +31,8 @@
     "addPageNumbers": "Sahifa raqamlari qo‘shish",
     "pdfToJpg": "PDF'dan JPG'ga",
     "pdfToPng": "PDF'dan PNG'ga",
-    "extractImages": "Rasmlarni chiqarish"
+    "extractImages": "Rasmlarni chiqarish",
+    "protectPdf": "PDF'ni himoyalash"
   },
   "footer": {
     "rights": "Barcha huquqlar himoyalangan.",
@@ -188,6 +189,12 @@
           "id": "extractImages",
           "name": "Rasmlarni chiqarish",
           "description": "PDF'ga joylangan asl foto va grafikani chiqaring.",
+          "badge": "New"
+        },
+        {
+          "id": "protectPdf",
+          "name": "PDF'ni himoyalash",
+          "description": "PDF'ingizni faqat ishonchli odamlar ochishi uchun parol qo'shing.",
           "badge": "New"
         }
       ],
@@ -3470,6 +3477,151 @@
           {
             "title": "Asl format",
             "text": "Fotolar odatda JPG, grafika esa PNG sifatida chiqadi — ular faylda qanday saqlanganiga qarab."
+          },
+          {
+            "title": "Fayl hajmi",
+            "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+          },
+          {
+            "title": "Fayllaringiz o'chiriladi",
+            "text": "Yuklangan fayllar uzatish vaqtida shifrlanadi va bir necha soat ichida serverlarimizdan avtomatik o'chiriladi."
+          }
+        ]
+      }
+    },
+    "protectPdf": {
+      "slug": "protect-pdf",
+      "title": "PDF'ni himoyalash — Bepul PDF parol himoyasi",
+      "metaDescription": "PDF'ni onlayn bepul parol bilan himoyalang. PDF'ingizni faqat ishonchli odamlar ocha olishi uchun bir necha soniyada parol qo'shing, o'rnatishsiz va ro'yxatdan o'tishsiz. Tez va xavfsiz.",
+      "h1": "PDF'ni himoyalash BEPUL",
+      "subtitle": "PDF'ingizni faqat ishonchli odamlar ocha olishi uchun parol qo'shing: bepul, onlayn va xavfsiz.",
+      "paramPlaceholder": "Parol tanlang",
+      "uploader": {
+        "dropText": "PDF faylni shu yerga tashlang yoki yuklash uchun bosing",
+        "hint": "Maksimal fayl hajmi: 20 MB · Faylingiz xavfsiz qayta ishlanadi",
+        "button": "PDF'ni himoyalash",
+        "converting": "PDF'ingiz himoyalanmoqda…",
+        "downloadReady": "Tayyor! Parol bilan himoyalangan PDF'ingiz tayyor.",
+        "download": "PDF yuklab olish",
+        "errorGeneric": "Xatolik yuz berdi. Qayta urinib ko'ring.",
+        "errorFileType": "PDF faylni tanlang.",
+        "errorTooLarge": "Bu fayl juda katta. Maksimal hajmi 20 MB."
+      },
+      "howTo": {
+        "heading": "PDF'ni bepul parol bilan qanday himoyalash mumkin",
+        "steps": [
+          {
+            "title": "Yuklash",
+            "text": "Himoyalamoqchi bo'lgan PDF'ni tanlang. Uni yuqoridagi katakka torting yoki qurilmangizdan ko'rib chiqing."
+          },
+          {
+            "title": "Parol o'rnatish",
+            "text": "Ishlatmoqchi bo'lgan parolni yozing, so'ng “PDF'ni himoyalash” tugmasini bosing. Faylingiz bir necha soniyada shifrlanadi."
+          },
+          {
+            "title": "Yuklab olish",
+            "text": "Parol bilan himoyalangan PDF'ingizni yuklab oling. Endi uni ochmoqchi bo'lgan har kimga siz tanlagan parol kerak bo'ladi."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Savol-javob",
+        "items": [
+          {
+            "q": "PDF'ni parol bilan qanday himoyalayman?",
+            "a": "PDF'ingizni yuqoriga yuklang, ishlatmoqchi bo'lgan parolni yozing, “PDF'ni himoyalash” tugmasini bosing va shifrlangan faylni yuklab oling. Butun jarayon bir necha soniya oladi."
+          },
+          {
+            "q": "Parol nima qiladi?",
+            "a": "U PDF'ni shifrlaydi, shunda uni ochmoqchi bo'lgan har kim avval parolni kiritishi kerak. Usiz tarkibni o'qib bo'lmaydi."
+          },
+          {
+            "q": "Parolni unutsam-chi?",
+            "a": "Biz parolingizni saqlamaymiz, shuning uchun unutilgan parolni tiklab bo'lmaydi va fayl ochilmaydi. Har doim parol nusxasini xavfsiz joyda saqlang."
+          },
+          {
+            "q": "Parolim xavfsiz yuboriladimi?",
+            "a": "Ha. Parol shifrlangan ulanish orqali yuboriladi va faqat faylingizni himoyalash uchun ishlatiladi: u hech qachon saqlanmaydi yoki jurnalga yozilmaydi."
+          },
+          {
+            "q": "Allaqachon parolli PDF'ni himoyalay olamanmi?",
+            "a": "Avval uni “PDF qulfini ochish” vositamiz bilan oching, so'ng xohlagan yangi parol bilan qayta himoyalang."
+          },
+          {
+            "q": "PDF'ni himoyalash uning tarkibini o'zgartiradimi?",
+            "a": "Yo'q. Sahifalar, matn va rasmlar aynan o'sha holicha qoladi: yagona o'zgarish — endi faylni ochish uchun parol kerak bo'ladi."
+          },
+          {
+            "q": "Biror narsa o'rnatishim yoki ro'yxatdan o'tishim kerakmi?",
+            "a": "Yo'q. PDFConvertMe to'liq brauzeringizda ishlaydi — yuklab olish yoki o'rnatish uchun hech narsa yo'q, hisob yoki ro'yxatdan o'tish talab qilinmaydi."
+          },
+          {
+            "q": "Fayl hajmi chegarasi bormi?",
+            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Nega PDFConvertMe",
+        "intro": "Bizning bepul PDF'ni himoyalash vositamiz hujjatingizni parol bilan shifrlaydi, shunda uni faqat paroli borlar ocha oladi, bir necha soniyada, to'g'ridan-to'g'ri brauzerda, hech narsa o'rnatmasdan, parolingiz esa xavfsiz yuboriladi va hech qachon saqlanmaydi.",
+        "items": [
+          {
+            "title": "Maxfiy va xavfsiz",
+            "text": "Har bir yuklash shifrlangan (SSL) ulanish orqali o'tadi va bir necha soat ichida avtomatik o'chiriladi. Fayllaringizni hech kim ko'rib chiqmaydi."
+          },
+          {
+            "title": "Tez va aniq",
+            "text": "O'tkazishlar bir necha soniyada tugaydi va jadvallaringiz, tartibingiz va formatlashni imkon qadar aniq saqlaydi."
+          },
+          {
+            "title": "To'liq bepul",
+            "text": "Har bir vosita bepul — ro'yxatdan o'tishsiz, obunasiz, suv belgisisiz va yashirin cheklovlarsiz."
+          },
+          {
+            "title": "Har qanday qurilmada ishlaydi",
+            "text": "PDFConvertMe brauzeringizda ishlaydi, shuning uchun Windows, Mac, Linux, Android va iOS'da ishlaydi — hech narsa o'rnatmasdan."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Keng tarqalgan foydalanish holatlari",
+        "items": [
+          {
+            "title": "Maxfiy hujjatlar",
+            "text": "Shartnomalar, hisobotlar yoki ichki fayllarni faqat vakolatli odamlar ocha olishi uchun qulflang."
+          },
+          {
+            "title": "Shaxsiy va moliyaviy fayllar",
+            "text": "Bank ko'chirmalari, oylik varaqalari, shaxsiy guvohnomalar yoki tibbiy yozuvlarni saqlashdan yoki yuborishdan oldin himoyalang."
+          },
+          {
+            "title": "E-pochta orqali ulashish",
+            "text": "Nozik faylni e-pochta orqali yuborishdan oldin parol qo'shing, parolni esa alohida yuboring."
+          },
+          {
+            "title": "Maxfiylik va muvofiqlik",
+            "text": "Shaxsiy ma'lumotli hujjatlarni shifrlash talabini bajaring."
+          },
+          {
+            "title": "Mijozga topshiriqlar",
+            "text": "Faqat mijozingiz ocha oladigan namuna yoki natijani yuboring."
+          },
+          {
+            "title": "Umumiy qurilmalar",
+            "text": "Boshqalar kira oladigan kompyuterda ham faylni maxfiy saqlang."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Maslahatlar va cheklovlar",
+        "items": [
+          {
+            "title": "Parolingizni eslang",
+            "text": "Biz parolingizni hech qachon saqlamaymiz, shuning uchun uni unutsangiz, fayl ochilmaydi va tiklanmaydi. Uni xavfsiz joyda saqlang."
+          },
+          {
+            "title": "Parolni alohida ulashing",
+            "text": "Haqiqiy himoya uchun parolni faylning o'zidan boshqa kanal orqali yuboring."
           },
           {
             "title": "Fayl hajmi",

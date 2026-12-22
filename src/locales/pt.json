@@ -31,7 +31,8 @@
     "addPageNumbers": "Adicionar números de página",
     "pdfToJpg": "PDF para JPG",
     "pdfToPng": "PDF para PNG",
-    "extractImages": "Extrair imagens"
+    "extractImages": "Extrair imagens",
+    "protectPdf": "Proteger PDF"
   },
   "footer": {
     "rights": "Todos os direitos reservados.",
@@ -188,6 +189,12 @@
           "id": "extractImages",
           "name": "Extrair imagens",
           "description": "Tire as fotos e gráficos originais embutidos em um PDF.",
+          "badge": "New"
+        },
+        {
+          "id": "protectPdf",
+          "name": "Proteger PDF",
+          "description": "Adicione uma senha para que só quem você decidir abra seu PDF.",
           "badge": "New"
         }
       ],
@@ -3470,6 +3477,151 @@
           {
             "title": "Formato original",
             "text": "As fotos geralmente saem como JPG e os gráficos como PNG, conforme estavam guardados no arquivo."
+          },
+          {
+            "title": "Tamanho do arquivo",
+            "text": "Cada arquivo pode ter até 20 MB. Ao juntar vários PDFs, o total combinado pode chegar a 40 MB."
+          },
+          {
+            "title": "Seus arquivos são excluídos",
+            "text": "Os arquivos enviados são criptografados em trânsito e removidos automaticamente dos nossos servidores em algumas horas."
+          }
+        ]
+      }
+    },
+    "protectPdf": {
+      "slug": "protect-pdf",
+      "title": "Proteger PDF — Proteção de PDF com senha grátis",
+      "metaDescription": "Proteja um PDF com senha online grátis. Adicione uma senha para que só quem você decidir possa abrir seu PDF, em segundos, sem instalar nada nem se cadastrar. Rápido e seguro.",
+      "h1": "Proteger PDF GRÁTIS",
+      "subtitle": "Adicione uma senha para que só pessoas de confiança possam abrir seu PDF: grátis, online e seguro.",
+      "paramPlaceholder": "Escolha uma senha",
+      "uploader": {
+        "dropText": "Solte seu PDF aqui ou clique para enviar",
+        "hint": "Tamanho máximo do arquivo: 20 MB · Seu arquivo é processado com segurança",
+        "button": "Proteger PDF",
+        "converting": "Protegendo seu PDF…",
+        "downloadReady": "Pronto! Seu PDF protegido por senha está pronto.",
+        "download": "Baixar PDF",
+        "errorGeneric": "Algo deu errado. Tente novamente.",
+        "errorFileType": "Escolha um arquivo PDF.",
+        "errorTooLarge": "Esse arquivo é muito grande. O tamanho máximo é 20 MB."
+      },
+      "howTo": {
+        "heading": "Como proteger um PDF com senha grátis",
+        "steps": [
+          {
+            "title": "Enviar",
+            "text": "Selecione o PDF que deseja proteger. Arraste-o para a caixa acima ou procure no seu dispositivo."
+          },
+          {
+            "title": "Defina uma senha",
+            "text": "Digite a senha que quer usar e clique em “Proteger PDF”. Seu arquivo é criptografado em segundos."
+          },
+          {
+            "title": "Baixar",
+            "text": "Baixe seu PDF protegido por senha. Quem abri-lo precisará agora da senha que você escolheu."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Perguntas frequentes",
+        "items": [
+          {
+            "q": "Como protejo um PDF com senha?",
+            "a": "Envie seu PDF acima, digite a senha que quer usar, clique em “Proteger PDF” e baixe o arquivo criptografado. Todo o processo leva alguns segundos."
+          },
+          {
+            "q": "O que a senha faz?",
+            "a": "Criptografa o PDF para que quem quiser abri-lo tenha de digitar a senha primeiro. Sem ela, o conteúdo não pode ser lido."
+          },
+          {
+            "q": "E se eu esquecer a senha?",
+            "a": "Não armazenamos sua senha, então uma senha esquecida não pode ser recuperada e o arquivo não poderá ser aberto. Guarde sempre uma cópia em lugar seguro."
+          },
+          {
+            "q": "Minha senha é enviada com segurança?",
+            "a": "Sim. A senha é enviada por uma conexão criptografada e usada apenas para proteger seu arquivo: nunca é armazenada nem registrada."
+          },
+          {
+            "q": "Posso proteger um PDF que já tem senha?",
+            "a": "Desbloqueie-o primeiro com nossa ferramenta Desbloquear PDF e depois proteja-o de novo com a nova senha que quiser."
+          },
+          {
+            "q": "Proteger um PDF muda seu conteúdo?",
+            "a": "Não. As páginas, o texto e as imagens continuam exatamente iguais: a única mudança é que agora uma senha é necessária para abrir o arquivo."
+          },
+          {
+            "q": "Preciso instalar algo ou me cadastrar?",
+            "a": "Não. O PDFConvertMe roda inteiramente no seu navegador: não há nada para baixar ou instalar, e nenhuma conta ou cadastro é necessário."
+          },
+          {
+            "q": "Há um limite de tamanho de arquivo?",
+            "a": "Cada arquivo pode ter até 20 MB. Ao juntar vários PDFs, o total combinado pode chegar a 40 MB."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Por que usar o PDFConvertMe",
+        "intro": "Nossa ferramenta gratuita Proteger PDF criptografa seu documento com uma senha para que só quem a tiver possa abri-lo, em segundos, no navegador, sem instalar nada e com sua senha enviada com segurança, nunca armazenada.",
+        "items": [
+          {
+            "title": "Privado e seguro",
+            "text": "Cada envio trafega por uma conexão criptografada (SSL) e é removido automaticamente em algumas horas. Ninguém revisa seus arquivos."
+          },
+          {
+            "title": "Rápido e preciso",
+            "text": "As conversões terminam em segundos e preservam suas tabelas, layout e formatação com a maior fidelidade possível."
+          },
+          {
+            "title": "Totalmente grátis",
+            "text": "Todas as ferramentas são grátis, sem cadastro, sem assinatura, sem marcas d'água e sem limites ocultos."
+          },
+          {
+            "title": "Funciona em todos os dispositivos",
+            "text": "O PDFConvertMe roda no seu navegador, então funciona no Windows, Mac, Linux, Android e iOS, sem instalar nada."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Casos de uso comuns",
+        "items": [
+          {
+            "title": "Documentos confidenciais",
+            "text": "Bloqueie contratos, relatórios ou arquivos internos para que só pessoas autorizadas possam abri-los."
+          },
+          {
+            "title": "Arquivos pessoais e financeiros",
+            "text": "Proteja extratos bancários, holerites, documentos de identidade ou registros médicos antes de guardar ou enviar."
+          },
+          {
+            "title": "Compartilhar por e-mail",
+            "text": "Adicione uma senha antes de enviar um arquivo sensível por e-mail e compartilhe a senha separadamente."
+          },
+          {
+            "title": "Privacidade e conformidade",
+            "text": "Cumpra a exigência de criptografar documentos que contêm dados pessoais."
+          },
+          {
+            "title": "Entregas a clientes",
+            "text": "Envie uma prova ou entrega que só seu cliente possa abrir."
+          },
+          {
+            "title": "Dispositivos compartilhados",
+            "text": "Mantenha um arquivo privado mesmo em um computador que outras pessoas acessam."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Dicas e limitações",
+        "items": [
+          {
+            "title": "Lembre-se da senha",
+            "text": "Nunca armazenamos sua senha, então se você esquecê-la o arquivo não poderá ser aberto nem recuperado. Guarde-a em lugar seguro."
+          },
+          {
+            "title": "Compartilhe a senha separadamente",
+            "text": "Para proteção real, envie a senha por um canal diferente do próprio arquivo."
           },
           {
             "title": "Tamanho do arquivo",

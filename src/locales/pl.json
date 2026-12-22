@@ -31,7 +31,8 @@
     "addPageNumbers": "Dodaj numery stron",
     "pdfToJpg": "PDF na JPG",
     "pdfToPng": "PDF na PNG",
-    "extractImages": "Wyodrębnij obrazy"
+    "extractImages": "Wyodrębnij obrazy",
+    "protectPdf": "Zabezpiecz PDF"
   },
   "footer": {
     "rights": "Wszelkie prawa zastrzeżone.",
@@ -188,6 +189,12 @@
           "id": "extractImages",
           "name": "Wyodrębnij obrazy",
           "description": "Wyciągnij oryginalne zdjęcia i grafiki osadzone w PDF.",
+          "badge": "New"
+        },
+        {
+          "id": "protectPdf",
+          "name": "Zabezpiecz PDF",
+          "description": "Dodaj hasło, aby tylko wybrane osoby otworzyły Twój PDF.",
           "badge": "New"
         }
       ],
@@ -3470,6 +3477,151 @@
           {
             "title": "Oryginalny format",
             "text": "Zdjęcia zwykle wychodzą jako JPG, a grafiki jako PNG, zależnie od tego, jak były zapisane w pliku."
+          },
+          {
+            "title": "Rozmiar pliku",
+            "text": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+          },
+          {
+            "title": "Twoje pliki są usuwane",
+            "text": "Przesłane pliki są szyfrowane podczas przesyłania i automatycznie usuwane z naszych serwerów w ciągu kilku godzin."
+          }
+        ]
+      }
+    },
+    "protectPdf": {
+      "slug": "protect-pdf",
+      "title": "Zabezpiecz PDF — Darmowa ochrona PDF hasłem",
+      "metaDescription": "Zabezpiecz PDF hasłem online za darmo. Dodaj hasło, aby tylko wybrane osoby mogły otworzyć Twój PDF, w kilka sekund, bez instalacji i rejestracji. Szybko i bezpiecznie.",
+      "h1": "Zabezpiecz PDF ZA DARMO",
+      "subtitle": "Dodaj hasło, aby tylko zaufane osoby mogły otworzyć Twój PDF: za darmo, online i bezpiecznie.",
+      "paramPlaceholder": "Wybierz hasło",
+      "uploader": {
+        "dropText": "Upuść tutaj plik PDF lub kliknij, aby przesłać",
+        "hint": "Maksymalny rozmiar pliku: 20 MB · Twój plik jest przetwarzany bezpiecznie",
+        "button": "Zabezpiecz PDF",
+        "converting": "Zabezpieczanie PDF…",
+        "downloadReady": "Gotowe! Twój PDF zabezpieczony hasłem jest gotowy.",
+        "download": "Pobierz PDF",
+        "errorGeneric": "Coś poszło nie tak. Spróbuj ponownie.",
+        "errorFileType": "Wybierz plik PDF.",
+        "errorTooLarge": "Ten plik jest za duży. Maksymalny rozmiar to 20 MB."
+      },
+      "howTo": {
+        "heading": "Jak zabezpieczyć PDF hasłem za darmo",
+        "steps": [
+          {
+            "title": "Prześlij",
+            "text": "Wybierz plik PDF do zabezpieczenia. Przeciągnij go do pola powyżej lub wyszukaj na urządzeniu."
+          },
+          {
+            "title": "Ustaw hasło",
+            "text": "Wpisz hasło, którego chcesz użyć, i kliknij „Zabezpiecz PDF”. Plik zostanie zaszyfrowany w kilka sekund."
+          },
+          {
+            "title": "Pobierz",
+            "text": "Pobierz swój PDF zabezpieczony hasłem. Każdy, kto go otworzy, będzie teraz potrzebował wybranego przez Ciebie hasła."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Najczęściej zadawane pytania",
+        "items": [
+          {
+            "q": "Jak zabezpieczyć PDF hasłem?",
+            "a": "Prześlij PDF powyżej, wpisz hasło, którego chcesz użyć, kliknij „Zabezpiecz PDF” i pobierz zaszyfrowany plik. Cały proces trwa kilka sekund."
+          },
+          {
+            "q": "Co robi hasło?",
+            "a": "Szyfruje PDF, tak że każdy, kto chce go otworzyć, musi najpierw wpisać hasło. Bez niego treść jest nieczytelna."
+          },
+          {
+            "q": "Co, jeśli zapomnę hasła?",
+            "a": "Nie przechowujemy Twojego hasła, więc zapomnianego hasła nie da się odzyskać, a pliku nie będzie można otworzyć. Zawsze zachowuj kopię w bezpiecznym miejscu."
+          },
+          {
+            "q": "Czy moje hasło jest wysyłane bezpiecznie?",
+            "a": "Tak. Hasło jest wysyłane szyfrowanym połączeniem i używane tylko do zabezpieczenia pliku: nigdy nie jest przechowywane ani rejestrowane."
+          },
+          {
+            "q": "Czy mogę zabezpieczyć PDF, który już ma hasło?",
+            "a": "Najpierw odblokuj go naszym narzędziem Odblokuj PDF, a potem zabezpiecz ponownie nowym hasłem."
+          },
+          {
+            "q": "Czy zabezpieczenie PDF zmienia jego treść?",
+            "a": "Nie. Strony, tekst i obrazy pozostają dokładnie takie same — jedyna zmiana to konieczność podania hasła, aby otworzyć plik."
+          },
+          {
+            "q": "Czy muszę coś instalować lub się rejestrować?",
+            "a": "Nie. PDFConvertMe działa w całości w Twojej przeglądarce – nie ma nic do pobrania ani instalowania, a konto ani rejestracja nie są wymagane."
+          },
+          {
+            "q": "Czy jest limit rozmiaru pliku?",
+            "a": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Dlaczego warto wybrać PDFConvertMe",
+        "intro": "Nasze darmowe narzędzie Zabezpiecz PDF szyfruje Twój dokument hasłem, aby tylko osoby, które je mają, mogły go otworzyć, w kilka sekund, prosto w przeglądarce, bez instalowania czegokolwiek, a Twoje hasło jest wysyłane bezpiecznie i nigdy nie przechowywane.",
+        "items": [
+          {
+            "title": "Prywatnie i bezpiecznie",
+            "text": "Każdy plik jest przesyłany szyfrowanym połączeniem (SSL) i automatycznie usuwany w ciągu kilku godzin. Nikt nie przegląda Twoich plików."
+          },
+          {
+            "title": "Szybko i dokładnie",
+            "text": "Konwersje kończą się w kilka sekund i zachowują tabele, układ i formatowanie tak wiernie, jak to możliwe."
+          },
+          {
+            "title": "Całkowicie za darmo",
+            "text": "Każde narzędzie jest darmowe – bez rejestracji, bez subskrypcji, bez znaków wodnych i bez ukrytych limitów."
+          },
+          {
+            "title": "Działa na każdym urządzeniu",
+            "text": "PDFConvertMe działa w przeglądarce, więc działa w systemach Windows, Mac, Linux, Android i iOS – bez instalowania czegokolwiek."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Typowe zastosowania",
+        "items": [
+          {
+            "title": "Dokumenty poufne",
+            "text": "Zablokuj umowy, raporty lub pliki wewnętrzne, aby tylko upoważnione osoby mogły je otworzyć."
+          },
+          {
+            "title": "Pliki osobiste i finansowe",
+            "text": "Zabezpiecz wyciągi bankowe, paski wypłat, dowody tożsamości lub dokumentację medyczną przed zapisaniem lub wysłaniem."
+          },
+          {
+            "title": "Udostępnianie e-mailem",
+            "text": "Dodaj hasło przed wysłaniem wrażliwego pliku e-mailem, a hasło przekaż osobnym kanałem."
+          },
+          {
+            "title": "Prywatność i zgodność",
+            "text": "Spełnij wymóg szyfrowania dokumentów zawierających dane osobowe."
+          },
+          {
+            "title": "Materiały dla klientów",
+            "text": "Wyślij odbitkę lub materiał, który może otworzyć tylko Twój klient."
+          },
+          {
+            "title": "Współdzielone urządzenia",
+            "text": "Zachowaj plik prywatny nawet na komputerze, do którego mają dostęp inne osoby."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Wskazówki i ograniczenia",
+        "items": [
+          {
+            "title": "Zapamiętaj hasło",
+            "text": "Nigdy nie przechowujemy Twojego hasła, więc jeśli je zapomnisz, pliku nie da się otworzyć ani odzyskać. Zachowaj je w bezpiecznym miejscu."
+          },
+          {
+            "title": "Przekaż hasło osobno",
+            "text": "Dla prawdziwej ochrony wyślij hasło innym kanałem niż sam plik."
           },
           {
             "title": "Rozmiar pliku",

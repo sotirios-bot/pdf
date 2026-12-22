@@ -31,7 +31,8 @@
     "addPageNumbers": "Ajouter des numéros de page",
     "pdfToJpg": "PDF en JPG",
     "pdfToPng": "PDF en PNG",
-    "extractImages": "Extraire les images"
+    "extractImages": "Extraire les images",
+    "protectPdf": "Protéger un PDF"
   },
   "footer": {
     "rights": "Tous droits réservés.",
@@ -188,6 +189,12 @@
           "id": "extractImages",
           "name": "Extraire les images",
           "description": "Récupérez les photos et graphiques d'origine intégrés dans un PDF.",
+          "badge": "New"
+        },
+        {
+          "id": "protectPdf",
+          "name": "Protéger un PDF",
+          "description": "Ajoutez un mot de passe pour que seules les personnes choisies ouvrent votre PDF.",
           "badge": "New"
         }
       ],
@@ -3470,6 +3477,151 @@
           {
             "title": "Format d'origine",
             "text": "Les photos ressortent généralement en JPG et les graphiques en PNG, selon leur mode de stockage dans le fichier."
+          },
+          {
+            "title": "Taille du fichier",
+            "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+          },
+          {
+            "title": "Vos fichiers sont supprimés",
+            "text": "Les fichiers importés sont chiffrés pendant le transfert et automatiquement supprimés de nos serveurs en quelques heures."
+          }
+        ]
+      }
+    },
+    "protectPdf": {
+      "slug": "protect-pdf",
+      "title": "Protéger un PDF — Protection de PDF par mot de passe gratuite",
+      "metaDescription": "Protégez un PDF par mot de passe en ligne gratuitement. Ajoutez un mot de passe pour que seules les personnes choisies puissent ouvrir votre PDF, en quelques secondes, sans installation ni inscription. Rapide et sécurisé.",
+      "h1": "Protéger un PDF GRATUIT",
+      "subtitle": "Ajoutez un mot de passe pour que seules les personnes de confiance puissent ouvrir votre PDF : gratuit, en ligne et sécurisé.",
+      "paramPlaceholder": "Choisissez un mot de passe",
+      "uploader": {
+        "dropText": "Déposez votre PDF ici ou cliquez pour l’importer",
+        "hint": "Taille maximale du fichier : 20 Mo · Votre fichier est traité en toute sécurité",
+        "button": "Protéger le PDF",
+        "converting": "Protection de votre PDF…",
+        "downloadReady": "Terminé ! Votre PDF protégé par mot de passe est prêt.",
+        "download": "Télécharger le PDF",
+        "errorGeneric": "Une erreur s'est produite. Veuillez réessayer.",
+        "errorFileType": "Veuillez choisir un fichier PDF.",
+        "errorTooLarge": "Ce fichier est trop volumineux. La taille maximale est de 20 Mo."
+      },
+      "howTo": {
+        "heading": "Comment protéger un PDF par mot de passe gratuitement",
+        "steps": [
+          {
+            "title": "Importer",
+            "text": "Sélectionnez le PDF à protéger. Glissez-le dans la zone ci-dessus ou parcourez votre appareil."
+          },
+          {
+            "title": "Définir un mot de passe",
+            "text": "Saisissez le mot de passe à utiliser, puis cliquez sur « Protéger le PDF ». Votre fichier est chiffré en quelques secondes."
+          },
+          {
+            "title": "Télécharger",
+            "text": "Téléchargez votre PDF protégé par mot de passe. Quiconque l'ouvrira devra désormais saisir le mot de passe choisi."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Foire aux questions",
+        "items": [
+          {
+            "q": "Comment protéger un PDF par mot de passe ?",
+            "a": "Importez votre PDF ci-dessus, saisissez le mot de passe à utiliser, cliquez sur « Protéger le PDF » et téléchargez le fichier chiffré. Tout le processus prend quelques secondes."
+          },
+          {
+            "q": "Que fait le mot de passe ?",
+            "a": "Il chiffre le PDF pour que quiconque veut l'ouvrir doive d'abord saisir le mot de passe. Sans lui, le contenu est illisible."
+          },
+          {
+            "q": "Que se passe-t-il si j'oublie le mot de passe ?",
+            "a": "Nous ne stockons pas votre mot de passe : un mot de passe oublié ne peut pas être récupéré et le fichier ne pourra pas être ouvert. Gardez toujours une copie en lieu sûr."
+          },
+          {
+            "q": "Mon mot de passe est-il transmis de façon sécurisée ?",
+            "a": "Oui. Le mot de passe est transmis par une connexion chiffrée et sert uniquement à protéger votre fichier : il n'est jamais stocké ni journalisé."
+          },
+          {
+            "q": "Puis-je protéger un PDF qui a déjà un mot de passe ?",
+            "a": "Déverrouillez-le d'abord avec notre outil Déverrouiller un PDF, puis protégez-le à nouveau avec le mot de passe souhaité."
+          },
+          {
+            "q": "Protéger un PDF change-t-il son contenu ?",
+            "a": "Non. Les pages, le texte et les images restent exactement identiques : le seul changement est qu'un mot de passe est désormais requis pour ouvrir le fichier."
+          },
+          {
+            "q": "Dois-je installer quelque chose ou m'inscrire ?",
+            "a": "Non. PDFConvertMe s'exécute entièrement dans votre navigateur : il n'y a rien à télécharger ni à installer, et aucun compte ni inscription n'est requis."
+          },
+          {
+            "q": "Y a-t-il une limite de taille de fichier ?",
+            "a": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Pourquoi utiliser PDFConvertMe",
+        "intro": "Notre outil gratuit Protéger un PDF chiffre votre document avec un mot de passe pour que seules les personnes qui l'ont puissent l'ouvrir, en quelques secondes, dans votre navigateur, sans rien installer et avec votre mot de passe transmis de façon sécurisée, jamais stocké.",
+        "items": [
+          {
+            "title": "Privé et sécurisé",
+            "text": "Chaque import transite par une connexion chiffrée (SSL) et est supprimé automatiquement en quelques heures. Personne ne consulte vos fichiers."
+          },
+          {
+            "title": "Rapide et précis",
+            "text": "Les conversions se terminent en quelques secondes et préservent vos tableaux, votre mise en page et votre mise en forme aussi fidèlement que possible."
+          },
+          {
+            "title": "Entièrement gratuit",
+            "text": "Tous les outils sont gratuits, sans inscription, sans abonnement, sans filigrane et sans limites cachées."
+          },
+          {
+            "title": "Fonctionne sur tous les appareils",
+            "text": "PDFConvertMe s'exécute dans votre navigateur : il fonctionne sur Windows, Mac, Linux, Android et iOS, sans rien installer."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Cas d'usage courants",
+        "items": [
+          {
+            "title": "Documents confidentiels",
+            "text": "Verrouillez contrats, rapports ou fichiers internes pour que seules les personnes autorisées puissent les ouvrir."
+          },
+          {
+            "title": "Fichiers personnels et financiers",
+            "text": "Protégez relevés bancaires, bulletins de paie, pièces d'identité ou dossiers médicaux avant de les stocker ou de les envoyer."
+          },
+          {
+            "title": "Partage par e-mail",
+            "text": "Ajoutez un mot de passe avant d'envoyer un fichier sensible par e-mail, puis communiquez le mot de passe séparément."
+          },
+          {
+            "title": "Confidentialité et conformité",
+            "text": "Répondez à une exigence de chiffrement des documents contenant des données personnelles."
+          },
+          {
+            "title": "Livrables clients",
+            "text": "Envoyez une épreuve ou un livrable que seul votre client peut ouvrir."
+          },
+          {
+            "title": "Appareils partagés",
+            "text": "Gardez un fichier privé même sur un ordinateur auquel d'autres personnes ont accès."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Conseils et limites",
+        "items": [
+          {
+            "title": "Retenez votre mot de passe",
+            "text": "Nous ne stockons jamais votre mot de passe : si vous l'oubliez, le fichier ne pourra pas être ouvert ni récupéré. Conservez-le en lieu sûr."
+          },
+          {
+            "title": "Communiquez le mot de passe séparément",
+            "text": "Pour une vraie protection, envoyez le mot de passe par un canal différent de celui du fichier."
           },
           {
             "title": "Taille du fichier",

@@ -31,7 +31,8 @@
     "addPageNumbers": "Paginanummers toevoegen",
     "pdfToJpg": "PDF naar JPG",
     "pdfToPng": "PDF naar PNG",
-    "extractImages": "Afbeeldingen halen"
+    "extractImages": "Afbeeldingen halen",
+    "protectPdf": "PDF beveiligen"
   },
   "footer": {
     "rights": "Alle rechten voorbehouden.",
@@ -188,6 +189,12 @@
           "id": "extractImages",
           "name": "Afbeeldingen halen",
           "description": "Haal de originele ingesloten foto's en graphics uit een PDF.",
+          "badge": "New"
+        },
+        {
+          "id": "protectPdf",
+          "name": "PDF beveiligen",
+          "description": "Voeg een wachtwoord toe zodat alleen wie jij kiest je PDF opent.",
           "badge": "New"
         }
       ],
@@ -3470,6 +3477,151 @@
           {
             "title": "Origineel formaat",
             "text": "Foto's komen meestal als JPG en graphics als PNG, afhankelijk van hoe ze in het bestand waren opgeslagen."
+          },
+          {
+            "title": "Bestandsgrootte",
+            "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+          },
+          {
+            "title": "Je bestanden worden verwijderd",
+            "text": "Geüploade bestanden worden tijdens het versturen versleuteld en binnen enkele uren automatisch van onze servers verwijderd."
+          }
+        ]
+      }
+    },
+    "protectPdf": {
+      "slug": "protect-pdf",
+      "title": "PDF beveiligen — Gratis PDF-wachtwoordbeveiliging",
+      "metaDescription": "Beveilig een PDF gratis online met een wachtwoord. Voeg een wachtwoord toe zodat alleen wie jij kiest je PDF kan openen, in enkele seconden, zonder installatie of registratie. Snel en veilig.",
+      "h1": "PDF beveiligen GRATIS",
+      "subtitle": "Voeg een wachtwoord toe zodat alleen vertrouwde personen je PDF kunnen openen: gratis, online en veilig.",
+      "paramPlaceholder": "Kies een wachtwoord",
+      "uploader": {
+        "dropText": "Sleep je PDF hierheen of klik om te uploaden",
+        "hint": "Maximale bestandsgrootte: 20 MB · Je bestand wordt veilig verwerkt",
+        "button": "PDF beveiligen",
+        "converting": "Je PDF wordt beveiligd…",
+        "downloadReady": "Klaar! Je met een wachtwoord beveiligde PDF staat klaar.",
+        "download": "PDF downloaden",
+        "errorGeneric": "Er ging iets mis. Probeer het opnieuw.",
+        "errorFileType": "Kies een PDF-bestand.",
+        "errorTooLarge": "Dat bestand is te groot. De maximale grootte is 20 MB."
+      },
+      "howTo": {
+        "heading": "Hoe beveilig je een PDF gratis met een wachtwoord",
+        "steps": [
+          {
+            "title": "Uploaden",
+            "text": "Kies de PDF die je wilt beveiligen. Sleep hem naar het vak hierboven of blader op je apparaat."
+          },
+          {
+            "title": "Stel een wachtwoord in",
+            "text": "Typ het wachtwoord dat je wilt gebruiken en klik op “PDF beveiligen”. Je bestand wordt in enkele seconden versleuteld."
+          },
+          {
+            "title": "Downloaden",
+            "text": "Download je met een wachtwoord beveiligde PDF. Wie hem opent heeft nu het door jou gekozen wachtwoord nodig."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Veelgestelde vragen",
+        "items": [
+          {
+            "q": "Hoe beveilig ik een PDF met een wachtwoord?",
+            "a": "Upload je PDF hierboven, typ het wachtwoord dat je wilt gebruiken, klik op “PDF beveiligen” en download het versleutelde bestand. Het hele proces duurt enkele seconden."
+          },
+          {
+            "q": "Wat doet het wachtwoord?",
+            "a": "Het versleutelt de PDF zodat iedereen die hem wil openen eerst het wachtwoord moet invoeren. Zonder is de inhoud niet leesbaar."
+          },
+          {
+            "q": "Wat als ik het wachtwoord vergeet?",
+            "a": "We slaan je wachtwoord niet op, dus een vergeten wachtwoord kan niet worden hersteld en het bestand gaat niet open. Bewaar altijd een kopie op een veilige plek."
+          },
+          {
+            "q": "Wordt mijn wachtwoord veilig verzonden?",
+            "a": "Ja. Het wachtwoord wordt via een versleutelde verbinding verzonden en alleen gebruikt om je bestand te beveiligen: het wordt nooit opgeslagen of gelogd."
+          },
+          {
+            "q": "Kan ik een PDF beveiligen die al een wachtwoord heeft?",
+            "a": "Ontgrendel hem eerst met onze tool PDF ontgrendelen en beveilig hem daarna opnieuw met het nieuwe wachtwoord dat je wilt."
+          },
+          {
+            "q": "Verandert het beveiligen van een PDF de inhoud?",
+            "a": "Nee. De pagina's, tekst en afbeeldingen blijven precies hetzelfde: de enige verandering is dat er nu een wachtwoord nodig is om het bestand te openen."
+          },
+          {
+            "q": "Moet ik iets installeren of me aanmelden?",
+            "a": "Nee. PDFConvertMe draait volledig in je browser — er is niets te downloaden of te installeren, en er is geen account of aanmelding nodig."
+          },
+          {
+            "q": "Is er een limiet voor de bestandsgrootte?",
+            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Waarom PDFConvertMe",
+        "intro": "Onze gratis tool PDF beveiligen versleutelt je document met een wachtwoord zodat alleen wie het heeft het kan openen, in enkele seconden, direct in je browser, zonder iets te installeren en met je wachtwoord veilig verzonden, nooit opgeslagen.",
+        "items": [
+          {
+            "title": "Privé en veilig",
+            "text": "Elke upload gaat over een versleutelde (SSL) verbinding en wordt binnen enkele uren automatisch verwijderd. Niemand bekijkt je bestanden."
+          },
+          {
+            "title": "Snel en nauwkeurig",
+            "text": "Conversies zijn in enkele seconden klaar en behouden je tabellen, lay-out en opmaak zo getrouw mogelijk."
+          },
+          {
+            "title": "Helemaal gratis",
+            "text": "Elke tool is gratis, zonder aanmelden, zonder abonnement, zonder watermerken en zonder verborgen limieten."
+          },
+          {
+            "title": "Werkt op elk apparaat",
+            "text": "PDFConvertMe draait in je browser, dus het werkt op Windows, Mac, Linux, Android en iOS — zonder iets te installeren."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Veelvoorkomende toepassingen",
+        "items": [
+          {
+            "title": "Vertrouwelijke documenten",
+            "text": "Vergrendel contracten, rapporten of interne bestanden zodat alleen bevoegde personen ze kunnen openen."
+          },
+          {
+            "title": "Persoonlijke en financiële bestanden",
+            "text": "Beveilig bankafschriften, loonstroken, ID's of medische dossiers voordat je ze opslaat of verstuurt."
+          },
+          {
+            "title": "Delen per e-mail",
+            "text": "Voeg een wachtwoord toe voordat je een gevoelig bestand e-mailt en deel het wachtwoord apart."
+          },
+          {
+            "title": "Privacy en compliance",
+            "text": "Voldoe aan een eis om documenten met persoonsgegevens te versleutelen."
+          },
+          {
+            "title": "Opleveringen aan klanten",
+            "text": "Stuur een proef of oplevering die alleen je klant kan openen."
+          },
+          {
+            "title": "Gedeelde apparaten",
+            "text": "Houd een bestand privé, zelfs op een computer waar anderen toegang toe hebben."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips en beperkingen",
+        "items": [
+          {
+            "title": "Onthoud je wachtwoord",
+            "text": "We slaan je wachtwoord nooit op, dus als je het vergeet kan het bestand niet worden geopend of hersteld. Bewaar het op een veilige plek."
+          },
+          {
+            "title": "Deel het wachtwoord apart",
+            "text": "Voor echte bescherming stuur je het wachtwoord via een ander kanaal dan het bestand zelf."
           },
           {
             "title": "Bestandsgrootte",

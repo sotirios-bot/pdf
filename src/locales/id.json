@@ -31,7 +31,8 @@
     "addPageNumbers": "Tambah Nomor Halaman",
     "pdfToJpg": "PDF ke JPG",
     "pdfToPng": "PDF ke PNG",
-    "extractImages": "Ekstrak Gambar"
+    "extractImages": "Ekstrak Gambar",
+    "protectPdf": "Lindungi PDF"
   },
   "footer": {
     "rights": "Semua hak dilindungi.",
@@ -188,6 +189,12 @@
           "id": "extractImages",
           "name": "Ekstrak Gambar",
           "description": "Tarik foto dan grafik asli yang tertanam di PDF.",
+          "badge": "New"
+        },
+        {
+          "id": "protectPdf",
+          "name": "Lindungi PDF",
+          "description": "Tambahkan kata sandi agar hanya orang tepercaya yang membuka PDF Anda.",
           "badge": "New"
         }
       ],
@@ -3470,6 +3477,151 @@
           {
             "title": "Format asli",
             "text": "Foto biasanya keluar sebagai JPG dan grafik sebagai PNG, sesuai cara penyimpanannya di berkas."
+          },
+          {
+            "title": "Ukuran berkas",
+            "text": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+          },
+          {
+            "title": "Berkas Anda dihapus",
+            "text": "Berkas yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+          }
+        ]
+      }
+    },
+    "protectPdf": {
+      "slug": "protect-pdf",
+      "title": "Lindungi PDF — Proteksi Kata Sandi PDF Gratis",
+      "metaDescription": "Lindungi PDF dengan kata sandi online gratis. Tambahkan kata sandi agar hanya orang yang Anda percaya bisa membuka PDF Anda, dalam hitungan detik, tanpa pemasangan atau pendaftaran. Cepat dan aman.",
+      "h1": "Lindungi PDF GRATIS",
+      "subtitle": "Tambahkan kata sandi agar hanya orang yang Anda percaya bisa membuka PDF Anda: gratis, online, dan aman.",
+      "paramPlaceholder": "Pilih kata sandi",
+      "uploader": {
+        "dropText": "Letakkan PDF Anda di sini atau klik untuk mengunggah",
+        "hint": "Ukuran file maksimum: 20 MB · File Anda diproses dengan aman",
+        "button": "Lindungi PDF",
+        "converting": "Melindungi PDF Anda…",
+        "downloadReady": "Selesai! PDF Anda yang dilindungi kata sandi sudah siap.",
+        "download": "Unduh PDF",
+        "errorGeneric": "Terjadi kesalahan. Silakan coba lagi.",
+        "errorFileType": "Silakan pilih file PDF.",
+        "errorTooLarge": "File itu terlalu besar. Ukuran maksimum adalah 20 MB."
+      },
+      "howTo": {
+        "heading": "Cara Melindungi PDF dengan Kata Sandi Gratis",
+        "steps": [
+          {
+            "title": "Unggah",
+            "text": "Pilih PDF yang ingin Anda lindungi. Seret ke kotak di atas atau telusuri dari perangkat Anda."
+          },
+          {
+            "title": "Atur kata sandi",
+            "text": "Ketik kata sandi yang ingin Anda pakai, lalu klik “Lindungi PDF”. Berkas Anda dienkripsi dalam hitungan detik."
+          },
+          {
+            "title": "Unduh",
+            "text": "Unduh PDF Anda yang dilindungi kata sandi. Siapa pun yang membukanya kini butuh kata sandi yang Anda pilih."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Pertanyaan yang Sering Diajukan",
+        "items": [
+          {
+            "q": "Bagaimana cara melindungi PDF dengan kata sandi?",
+            "a": "Unggah PDF Anda di atas, ketik kata sandi yang ingin dipakai, klik “Lindungi PDF”, dan unduh berkas terenkripsi. Seluruh proses hanya beberapa detik."
+          },
+          {
+            "q": "Apa fungsi kata sandi?",
+            "a": "Mengenkripsi PDF sehingga siapa pun yang ingin membukanya harus memasukkan kata sandi dulu. Tanpa itu, isinya tidak bisa dibaca."
+          },
+          {
+            "q": "Bagaimana jika saya lupa kata sandi?",
+            "a": "Kami tidak menyimpan kata sandi Anda, jadi kata sandi yang lupa tidak bisa dipulihkan dan berkas tidak bisa dibuka. Selalu simpan salinannya di tempat aman."
+          },
+          {
+            "q": "Apakah kata sandi saya dikirim dengan aman?",
+            "a": "Ya. Kata sandi dikirim lewat koneksi terenkripsi dan hanya dipakai untuk melindungi berkas Anda: tidak pernah disimpan atau dicatat."
+          },
+          {
+            "q": "Bisakah saya melindungi PDF yang sudah berkata sandi?",
+            "a": "Buka dulu dengan alat Buka Kunci PDF kami, lalu lindungi lagi dengan kata sandi baru yang Anda mau."
+          },
+          {
+            "q": "Apakah melindungi PDF mengubah isinya?",
+            "a": "Tidak. Halaman, teks, dan gambar tetap persis sama: satu-satunya perubahan adalah kini dibutuhkan kata sandi untuk membuka berkas."
+          },
+          {
+            "q": "Apakah saya perlu memasang sesuatu atau mendaftar?",
+            "a": "Tidak. PDFConvertMe berjalan sepenuhnya di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
+          },
+          {
+            "q": "Apakah ada batas ukuran berkas?",
+            "a": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Mengapa memakai PDFConvertMe",
+        "intro": "Alat gratis Lindungi PDF kami mengenkripsi dokumen Anda dengan kata sandi agar hanya orang yang memilikinya bisa membukanya, dalam hitungan detik, langsung di peramban, tanpa memasang apa pun, dan kata sandi Anda dikirim dengan aman, tidak pernah disimpan.",
+        "items": [
+          {
+            "title": "Privat dan aman",
+            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau berkas Anda."
+          },
+          {
+            "title": "Cepat dan akurat",
+            "text": "Konversi selesai dalam hitungan detik dan mempertahankan tabel, tata letak, dan format Anda sesetia mungkin."
+          },
+          {
+            "title": "Sepenuhnya gratis",
+            "text": "Setiap alat gratis tanpa pendaftaran, tanpa langganan, tanpa tanda air, dan tanpa batas tersembunyi."
+          },
+          {
+            "title": "Berfungsi di semua perangkat",
+            "text": "PDFConvertMe berjalan di peramban Anda, jadi berfungsi di Windows, Mac, Linux, Android, dan iOS — tanpa memasang apa pun."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Kasus penggunaan umum",
+        "items": [
+          {
+            "title": "Dokumen rahasia",
+            "text": "Kunci kontrak, laporan, atau berkas internal agar hanya orang berwenang yang bisa membukanya."
+          },
+          {
+            "title": "Berkas pribadi dan keuangan",
+            "text": "Lindungi rekening koran, slip gaji, identitas, atau catatan medis sebelum disimpan atau dikirim."
+          },
+          {
+            "title": "Berbagi lewat email",
+            "text": "Tambahkan kata sandi sebelum mengirim berkas sensitif lewat email, lalu bagikan kata sandinya terpisah."
+          },
+          {
+            "title": "Privasi dan kepatuhan",
+            "text": "Penuhi syarat mengenkripsi dokumen yang berisi data pribadi."
+          },
+          {
+            "title": "Kiriman untuk klien",
+            "text": "Kirim proof atau hasil kerja yang hanya bisa dibuka klien Anda."
+          },
+          {
+            "title": "Perangkat bersama",
+            "text": "Jaga berkas tetap privat bahkan di komputer yang bisa diakses orang lain."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips dan batasan",
+        "items": [
+          {
+            "title": "Ingat kata sandi Anda",
+            "text": "Kami tidak pernah menyimpan kata sandi Anda, jadi jika lupa, berkas tidak bisa dibuka atau dipulihkan. Simpan di tempat aman."
+          },
+          {
+            "title": "Bagikan kata sandi terpisah",
+            "text": "Untuk proteksi nyata, kirim kata sandi lewat jalur berbeda dari berkasnya."
           },
           {
             "title": "Ukuran berkas",

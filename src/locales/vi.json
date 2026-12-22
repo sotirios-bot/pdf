@@ -31,7 +31,8 @@
     "addPageNumbers": "Thêm số trang",
     "pdfToJpg": "PDF sang JPG",
     "pdfToPng": "PDF sang PNG",
-    "extractImages": "Trích xuất ảnh"
+    "extractImages": "Trích xuất ảnh",
+    "protectPdf": "Bảo vệ PDF"
   },
   "footer": {
     "rights": "Bảo lưu mọi quyền.",
@@ -188,6 +189,12 @@
           "id": "extractImages",
           "name": "Trích xuất ảnh",
           "description": "Lấy các ảnh và đồ họa gốc được nhúng trong PDF.",
+          "badge": "New"
+        },
+        {
+          "id": "protectPdf",
+          "name": "Bảo vệ PDF",
+          "description": "Thêm mật khẩu để chỉ người bạn tin tưởng mở được PDF.",
           "badge": "New"
         }
       ],
@@ -3470,6 +3477,151 @@
           {
             "title": "Định dạng gốc",
             "text": "Ảnh thường ra dưới dạng JPG và đồ họa dưới dạng PNG, tùy theo cách chúng được lưu trong tệp."
+          },
+          {
+            "title": "Kích thước tệp",
+            "text": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
+          },
+          {
+            "title": "Tệp của bạn được xóa",
+            "text": "Các tệp đã tải lên được mã hóa khi truyền và tự động xóa khỏi máy chủ của chúng tôi trong vài giờ."
+          }
+        ]
+      }
+    },
+    "protectPdf": {
+      "slug": "protect-pdf",
+      "title": "Bảo vệ PDF — Bảo vệ PDF bằng mật khẩu miễn phí",
+      "metaDescription": "Bảo vệ PDF bằng mật khẩu trực tuyến miễn phí. Thêm mật khẩu để chỉ người bạn tin tưởng mới mở được PDF, trong vài giây, không cần cài đặt hay đăng ký. Nhanh và an toàn.",
+      "h1": "Bảo vệ PDF MIỄN PHÍ",
+      "subtitle": "Thêm mật khẩu để chỉ những người bạn tin tưởng mới mở được PDF: miễn phí, trực tuyến và an toàn.",
+      "paramPlaceholder": "Chọn một mật khẩu",
+      "uploader": {
+        "dropText": "Thả tệp PDF của bạn vào đây hoặc nhấp để tải lên",
+        "hint": "Kích thước tệp tối đa: 20 MB · Tệp của bạn được xử lý an toàn",
+        "button": "Bảo vệ PDF",
+        "converting": "Đang bảo vệ PDF của bạn…",
+        "downloadReady": "Xong! PDF được bảo vệ bằng mật khẩu của bạn đã sẵn sàng.",
+        "download": "Tải PDF",
+        "errorGeneric": "Đã xảy ra lỗi. Vui lòng thử lại.",
+        "errorFileType": "Vui lòng chọn một tệp PDF.",
+        "errorTooLarge": "Tệp đó quá lớn. Kích thước tối đa là 20 MB."
+      },
+      "howTo": {
+        "heading": "Cách bảo vệ PDF bằng mật khẩu miễn phí",
+        "steps": [
+          {
+            "title": "Tải lên",
+            "text": "Chọn tệp PDF bạn muốn bảo vệ. Kéo thả vào ô bên trên hoặc duyệt từ thiết bị của bạn."
+          },
+          {
+            "title": "Đặt mật khẩu",
+            "text": "Nhập mật khẩu bạn muốn dùng, rồi nhấp “Bảo vệ PDF”. Tệp của bạn được mã hóa trong vài giây."
+          },
+          {
+            "title": "Tải về",
+            "text": "Tải PDF được bảo vệ bằng mật khẩu của bạn. Người mở nó giờ sẽ cần mật khẩu bạn đã chọn."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Câu hỏi thường gặp",
+        "items": [
+          {
+            "q": "Làm sao để bảo vệ PDF bằng mật khẩu?",
+            "a": "Tải PDF lên ở trên, nhập mật khẩu bạn muốn dùng, nhấp “Bảo vệ PDF” và tải tệp đã mã hóa. Toàn bộ quá trình chỉ mất vài giây."
+          },
+          {
+            "q": "Mật khẩu có tác dụng gì?",
+            "a": "Nó mã hóa PDF để ai muốn mở đều phải nhập mật khẩu trước. Không có mật khẩu thì không đọc được nội dung."
+          },
+          {
+            "q": "Nếu tôi quên mật khẩu thì sao?",
+            "a": "Chúng tôi không lưu mật khẩu của bạn, nên mật khẩu bị quên không thể khôi phục và tệp không thể mở. Hãy luôn giữ một bản sao ở nơi an toàn."
+          },
+          {
+            "q": "Mật khẩu của tôi có được gửi an toàn không?",
+            "a": "Có. Mật khẩu được gửi qua kết nối mã hóa và chỉ dùng để bảo vệ tệp của bạn: không bao giờ được lưu hay ghi nhật ký."
+          },
+          {
+            "q": "Tôi có thể bảo vệ một PDF đã có mật khẩu không?",
+            "a": "Hãy mở khóa trước bằng công cụ Mở khóa PDF của chúng tôi, rồi bảo vệ lại bằng mật khẩu mới bạn muốn."
+          },
+          {
+            "q": "Bảo vệ PDF có thay đổi nội dung không?",
+            "a": "Không. Trang, chữ và hình vẫn y nguyên: thay đổi duy nhất là giờ cần mật khẩu để mở tệp."
+          },
+          {
+            "q": "Tôi có cần cài đặt gì hoặc đăng ký không?",
+            "a": "Không. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn — không có gì để tải xuống hay cài đặt, và không cần tài khoản hay đăng ký."
+          },
+          {
+            "q": "Có giới hạn kích thước tệp không?",
+            "a": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Vì sao chọn PDFConvertMe",
+        "intro": "Công cụ Bảo vệ PDF miễn phí của chúng tôi mã hóa tài liệu của bạn bằng mật khẩu để chỉ người có mật khẩu mới mở được, trong vài giây, ngay trong trình duyệt, không cần cài đặt gì, và mật khẩu của bạn được gửi an toàn, không bao giờ được lưu.",
+        "items": [
+          {
+            "title": "Riêng tư và an toàn",
+            "text": "Mỗi lần tải lên đều đi qua kết nối được mã hóa (SSL) và tự động bị xóa trong vài giờ. Không ai xem tệp của bạn."
+          },
+          {
+            "title": "Nhanh và chính xác",
+            "text": "Các lần chuyển đổi hoàn tất trong vài giây và giữ nguyên bảng, bố cục và định dạng của bạn trung thực nhất có thể."
+          },
+          {
+            "title": "Hoàn toàn miễn phí",
+            "text": "Mọi công cụ đều miễn phí, không cần đăng ký, không đăng ký thuê bao, không hình mờ và không giới hạn ẩn."
+          },
+          {
+            "title": "Hoạt động trên mọi thiết bị",
+            "text": "PDFConvertMe chạy trong trình duyệt của bạn, nên hoạt động trên Windows, Mac, Linux, Android và iOS — không cần cài đặt gì."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Các trường hợp sử dụng phổ biến",
+        "items": [
+          {
+            "title": "Tài liệu mật",
+            "text": "Khóa hợp đồng, báo cáo hoặc tệp nội bộ để chỉ người được phép mới mở được."
+          },
+          {
+            "title": "Tệp cá nhân và tài chính",
+            "text": "Bảo vệ sao kê ngân hàng, phiếu lương, giấy tờ tùy thân hoặc hồ sơ y tế trước khi lưu hoặc gửi."
+          },
+          {
+            "title": "Chia sẻ qua email",
+            "text": "Thêm mật khẩu trước khi gửi tệp nhạy cảm qua email, rồi chia sẻ mật khẩu theo cách riêng."
+          },
+          {
+            "title": "Riêng tư và tuân thủ",
+            "text": "Đáp ứng yêu cầu mã hóa tài liệu chứa dữ liệu cá nhân."
+          },
+          {
+            "title": "Bàn giao cho khách hàng",
+            "text": "Gửi bản in thử hoặc sản phẩm mà chỉ khách hàng của bạn mở được."
+          },
+          {
+            "title": "Thiết bị dùng chung",
+            "text": "Giữ một tệp riêng tư ngay cả trên máy tính mà người khác có thể truy cập."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Mẹo và hạn chế",
+        "items": [
+          {
+            "title": "Ghi nhớ mật khẩu",
+            "text": "Chúng tôi không bao giờ lưu mật khẩu của bạn, nên nếu quên thì tệp không thể mở hay khôi phục. Hãy giữ nó ở nơi an toàn."
+          },
+          {
+            "title": "Chia sẻ mật khẩu riêng",
+            "text": "Để bảo vệ thực sự, hãy gửi mật khẩu qua một kênh khác với chính tệp đó."
           },
           {
             "title": "Kích thước tệp",

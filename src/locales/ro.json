@@ -31,7 +31,8 @@
     "addPageNumbers": "Adaugă numere de pagină",
     "pdfToJpg": "PDF în JPG",
     "pdfToPng": "PDF în PNG",
-    "extractImages": "Extrage imagini"
+    "extractImages": "Extrage imagini",
+    "protectPdf": "Protejează PDF"
   },
   "footer": {
     "rights": "Toate drepturile rezervate.",
@@ -188,6 +189,12 @@
           "id": "extractImages",
           "name": "Extrage imagini",
           "description": "Scoate fotografiile și graficele originale încorporate într-un PDF.",
+          "badge": "New"
+        },
+        {
+          "id": "protectPdf",
+          "name": "Protejează PDF",
+          "description": "Adaugă o parolă ca doar cine decizi tu să-ți deschidă PDF-ul.",
           "badge": "New"
         }
       ],
@@ -3470,6 +3477,151 @@
           {
             "title": "Format original",
             "text": "Fotografiile ies de obicei ca JPG, iar graficele ca PNG, în funcție de cum au fost salvate în fișier."
+          },
+          {
+            "title": "Dimensiunea fișierului",
+            "text": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+          },
+          {
+            "title": "Fișierele tale sunt șterse",
+            "text": "Fișierele încărcate sunt criptate în tranzit și șterse automat de pe serverele noastre în câteva ore."
+          }
+        ]
+      }
+    },
+    "protectPdf": {
+      "slug": "protect-pdf",
+      "title": "Protejează PDF — Protecție PDF cu parolă gratuită",
+      "metaDescription": "Protejează un PDF cu parolă online gratuit. Adaugă o parolă ca doar cine decizi tu să-ți poată deschide PDF-ul, în câteva secunde, fără instalare și fără înregistrare. Rapid și sigur.",
+      "h1": "Protejează PDF GRATUIT",
+      "subtitle": "Adaugă o parolă ca doar persoanele de încredere să-ți poată deschide PDF-ul: gratuit, online și sigur.",
+      "paramPlaceholder": "Alege o parolă",
+      "uploader": {
+        "dropText": "Trage PDF-ul aici sau fă clic pentru a încărca",
+        "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
+        "button": "Protejează PDF",
+        "converting": "Se protejează PDF-ul…",
+        "downloadReady": "Gata! PDF-ul tău protejat cu parolă este pregatit.",
+        "download": "Descarcă PDF",
+        "errorGeneric": "Ceva nu a mers bine. Încearcă din nou.",
+        "errorFileType": "Alege un fișier PDF.",
+        "errorTooLarge": "Acest fișier este prea mare. Dimensiunea maximă este 20 MB."
+      },
+      "howTo": {
+        "heading": "Cum protejezi un PDF cu parolă gratuit",
+        "steps": [
+          {
+            "title": "Încarcă",
+            "text": "Selectează PDF-ul de protejat. Trage-l în caseta de mai sus sau răsfoiește de pe dispozitiv."
+          },
+          {
+            "title": "Setează o parolă",
+            "text": "Scrie parola pe care vrei s-o folosești, apoi apasă „Protejează PDF”. Fișierul tău este criptat în câteva secunde."
+          },
+          {
+            "title": "Descarcă",
+            "text": "Descarcă PDF-ul tău protejat cu parolă. Oricine îl deschide va avea acum nevoie de parola aleasă de tine."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Întrebări frecvente",
+        "items": [
+          {
+            "q": "Cum protejez un PDF cu parolă?",
+            "a": "Încarcă PDF-ul mai sus, scrie parola pe care vrei s-o folosești, apasă „Protejează PDF” și descarcă fișierul criptat. Tot procesul durează câteva secunde."
+          },
+          {
+            "q": "Ce face parola?",
+            "a": "Criptează PDF-ul astfel încât oricine vrea să-l deschidă trebuie mai întâi să introducă parola. Fără ea, conținutul nu poate fi citit."
+          },
+          {
+            "q": "Ce se întâmplă dacă uit parola?",
+            "a": "Nu stocăm parola ta, deci o parolă uitată nu poate fi recuperată și fișierul nu va putea fi deschis. Păstrează mereu o copie într-un loc sigur."
+          },
+          {
+            "q": "Parola mea este trimisă în siguranță?",
+            "a": "Da. Parola este trimisă printr-o conexiune criptată și folosită doar pentru a-ți proteja fișierul: nu este niciodată stocată sau înregistrată."
+          },
+          {
+            "q": "Pot proteja un PDF care are deja parolă?",
+            "a": "Deblochează-l mai întâi cu instrumentul nostru Deblochează PDF, apoi protejează-l din nou cu noua parolă dorită."
+          },
+          {
+            "q": "Protejarea unui PDF îi schimbă conținutul?",
+            "a": "Nu. Paginile, textul și imaginile rămân exact la fel: singura schimbare este că acum e nevoie de o parolă pentru a deschide fișierul."
+          },
+          {
+            "q": "Trebuie să instalez ceva sau să mă înregistrez?",
+            "a": "Nu. PDFConvertMe rulează în întregime în browserul tău — nu ai nimic de descărcat sau de instalat și nu este nevoie de cont sau înregistrare."
+          },
+          {
+            "q": "Există o limită de dimensiune a fișierului?",
+            "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "De ce să folosești PDFConvertMe",
+        "intro": "Instrumentul nostru gratuit Protejează PDF îți criptează documentul cu o parolă astfel încât doar cine o are să-l poată deschide, în câteva secunde, direct în browser, fără a instala nimic, iar parola ta este trimisă în siguranță și niciodată stocată.",
+        "items": [
+          {
+            "title": "Privat și sigur",
+            "text": "Fiecare încărcare trece printr-o conexiune criptată (SSL) și este ștearsă automat în câteva ore. Nimeni nu îți examinează fișierele."
+          },
+          {
+            "title": "Rapid și precis",
+            "text": "Conversiile se termină în câteva secunde și păstrează tabelele, aspectul și formatarea cât mai fidel posibil."
+          },
+          {
+            "title": "Complet gratuit",
+            "text": "Fiecare instrument este gratuit, fără înregistrare, fără abonament, fără filigrane și fără limite ascunse."
+          },
+          {
+            "title": "Funcționează pe orice dispozitiv",
+            "text": "PDFConvertMe rulează în browserul tău, așa că funcționează pe Windows, Mac, Linux, Android și iOS — fără a instala nimic."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Cazuri de utilizare frecvente",
+        "items": [
+          {
+            "title": "Documente confidențiale",
+            "text": "Blochează contracte, rapoarte sau fișiere interne ca doar persoanele autorizate să le poată deschide."
+          },
+          {
+            "title": "Fișiere personale și financiare",
+            "text": "Protejează extrase de cont, fluturași de salariu, acte de identitate sau dosare medicale înainte de a le salva sau trimite."
+          },
+          {
+            "title": "Partajare prin e-mail",
+            "text": "Adaugă o parolă înainte de a trimite un fișier sensibil prin e-mail și comunică parola separat."
+          },
+          {
+            "title": "Confidențialitate și conformitate",
+            "text": "Îndeplinește o cerință de a cripta documentele care conțin date personale."
+          },
+          {
+            "title": "Livrabile pentru clienți",
+            "text": "Trimite o probă sau un livrabil pe care doar clientul tău îl poate deschide."
+          },
+          {
+            "title": "Dispozitive partajate",
+            "text": "Păstrează un fișier privat chiar și pe un computer la care au acces și alții."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Sfaturi și limitări",
+        "items": [
+          {
+            "title": "Ține minte parola",
+            "text": "Nu stocăm niciodată parola ta, deci dacă o uiți fișierul nu poate fi deschis sau recuperat. Păstreaz-o într-un loc sigur."
+          },
+          {
+            "title": "Comunică parola separat",
+            "text": "Pentru o protecție reală, trimite parola pe un canal diferit de cel al fișierului."
           },
           {
             "title": "Dimensiunea fișierului",

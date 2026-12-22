@@ -31,7 +31,8 @@
     "addPageNumbers": "Añadir números de página",
     "pdfToJpg": "PDF a JPG",
     "pdfToPng": "PDF a PNG",
-    "extractImages": "Extraer imágenes"
+    "extractImages": "Extraer imágenes",
+    "protectPdf": "Proteger PDF"
   },
   "footer": {
     "rights": "Todos los derechos reservados.",
@@ -188,6 +189,12 @@
           "id": "extractImages",
           "name": "Extraer imágenes",
           "description": "Saca las fotos y gráficos originales incrustados en un PDF.",
+          "badge": "New"
+        },
+        {
+          "id": "protectPdf",
+          "name": "Proteger PDF",
+          "description": "Añade una contraseña para que solo quien tú decidas abra tu PDF.",
           "badge": "New"
         }
       ],
@@ -3470,6 +3477,151 @@
           {
             "title": "Formato original",
             "text": "Las fotos suelen salir como JPG y los gráficos como PNG, según cómo estuvieran guardados en el archivo."
+          },
+          {
+            "title": "Tamaño de archivo",
+            "text": "Cada archivo puede tener hasta 20 MB. Al combinar varios PDF, el total combinado puede ser de hasta 40 MB."
+          },
+          {
+            "title": "Tus archivos se eliminan",
+            "text": "Los archivos subidos se cifran en tránsito y se eliminan automáticamente de nuestros servidores en unas horas."
+          }
+        ]
+      }
+    },
+    "protectPdf": {
+      "slug": "protect-pdf",
+      "title": "Proteger PDF — Protección de PDF con contraseña gratis",
+      "metaDescription": "Protege un PDF con contraseña online gratis. Añade una contraseña para que solo quien tú decidas pueda abrir tu PDF, en segundos, sin instalar nada ni registrarte. Rápido y seguro.",
+      "h1": "Proteger PDF GRATIS",
+      "subtitle": "Añade una contraseña para que solo las personas de confianza puedan abrir tu PDF: gratis, online y seguro.",
+      "paramPlaceholder": "Elige una contraseña",
+      "uploader": {
+        "dropText": "Suelta tu PDF aquí o haz clic para subirlo",
+        "hint": "Tamaño máximo de archivo: 20 MB · Tu archivo se procesa de forma segura",
+        "button": "Proteger PDF",
+        "converting": "Protegiendo tu PDF…",
+        "downloadReady": "¡Listo! Tu PDF protegido con contraseña está preparado.",
+        "download": "Descargar PDF",
+        "errorGeneric": "Algo salió mal. Inténtalo de nuevo.",
+        "errorFileType": "Elige un archivo PDF.",
+        "errorTooLarge": "Ese archivo es demasiado grande. El tamaño máximo es 20 MB."
+      },
+      "howTo": {
+        "heading": "Cómo proteger un PDF con contraseña gratis",
+        "steps": [
+          {
+            "title": "Subir",
+            "text": "Selecciona el PDF que quieras proteger. Arrástralo al recuadro de arriba o búscalo en tu dispositivo."
+          },
+          {
+            "title": "Pon una contraseña",
+            "text": "Escribe la contraseña que quieras usar y haz clic en «Proteger PDF». Tu archivo se cifra en segundos."
+          },
+          {
+            "title": "Descargar",
+            "text": "Descarga tu PDF protegido con contraseña. Quien lo abra necesitará ahora la contraseña que elegiste."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Preguntas frecuentes",
+        "items": [
+          {
+            "q": "¿Cómo protejo un PDF con contraseña?",
+            "a": "Sube tu PDF arriba, escribe la contraseña que quieras usar, haz clic en «Proteger PDF» y descarga el archivo cifrado. Todo el proceso tarda unos segundos."
+          },
+          {
+            "q": "¿Qué hace la contraseña?",
+            "a": "Cifra el PDF para que quien quiera abrirlo tenga que introducir la contraseña primero. Sin ella, no se puede leer el contenido."
+          },
+          {
+            "q": "¿Qué pasa si olvido la contraseña?",
+            "a": "No almacenamos tu contraseña, así que una contraseña olvidada no se puede recuperar y el archivo no podrá abrirse. Guarda siempre una copia en un lugar seguro."
+          },
+          {
+            "q": "¿Se envía mi contraseña de forma segura?",
+            "a": "Sí. La contraseña se envía por una conexión cifrada y se usa solo para proteger tu archivo: nunca se almacena ni se registra."
+          },
+          {
+            "q": "¿Puedo proteger un PDF que ya tiene contraseña?",
+            "a": "Desbloquéalo primero con nuestra herramienta Desbloquear PDF y luego protégelo de nuevo con la nueva contraseña que quieras."
+          },
+          {
+            "q": "¿Proteger un PDF cambia su contenido?",
+            "a": "No. Las páginas, el texto y las imágenes siguen siendo exactamente iguales: el único cambio es que ahora se necesita una contraseña para abrir el archivo."
+          },
+          {
+            "q": "¿Necesito instalar algo o registrarme?",
+            "a": "No. PDFConvertMe se ejecuta por completo en tu navegador: no hay nada que descargar ni instalar, y no se necesita ninguna cuenta ni registro."
+          },
+          {
+            "q": "¿Hay un límite de tamaño de archivo?",
+            "a": "Cada archivo puede tener hasta 20 MB. Al combinar varios PDF, el total combinado puede ser de hasta 40 MB."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Por qué usar PDFConvertMe",
+        "intro": "Nuestra herramienta gratuita Proteger PDF cifra tu documento con una contraseña para que solo quienes la tengan puedan abrirlo, en segundos, en tu navegador, sin instalar nada y con tu contraseña enviada de forma segura, nunca almacenada.",
+        "items": [
+          {
+            "title": "Privado y seguro",
+            "text": "Cada subida viaja por una conexión cifrada (SSL) y se elimina automáticamente en unas horas. Nadie revisa tus archivos."
+          },
+          {
+            "title": "Rápido y preciso",
+            "text": "Las conversiones terminan en segundos y conservan tus tablas, diseño y formato con la mayor fidelidad posible."
+          },
+          {
+            "title": "Totalmente gratis",
+            "text": "Todas las herramientas son gratis, sin registro, sin suscripción, sin marcas de agua y sin límites ocultos."
+          },
+          {
+            "title": "Funciona en todos los dispositivos",
+            "text": "PDFConvertMe se ejecuta en tu navegador, así que funciona en Windows, Mac, Linux, Android e iOS, sin instalar nada."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Casos de uso habituales",
+        "items": [
+          {
+            "title": "Documentos confidenciales",
+            "text": "Bloquea contratos, informes o archivos internos para que solo las personas autorizadas puedan abrirlos."
+          },
+          {
+            "title": "Archivos personales y financieros",
+            "text": "Protege extractos bancarios, nóminas, documentos de identidad o historiales médicos antes de guardarlos o enviarlos."
+          },
+          {
+            "title": "Compartir por correo",
+            "text": "Añade una contraseña antes de enviar un archivo sensible por correo y comparte la contraseña por separado."
+          },
+          {
+            "title": "Privacidad y cumplimiento",
+            "text": "Cumple el requisito de cifrar documentos que contengan datos personales."
+          },
+          {
+            "title": "Entregas a clientes",
+            "text": "Envía una prueba o entrega que solo tu cliente pueda abrir."
+          },
+          {
+            "title": "Dispositivos compartidos",
+            "text": "Mantén un archivo privado incluso en un ordenador al que otras personas tienen acceso."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Consejos y limitaciones",
+        "items": [
+          {
+            "title": "Recuerda tu contraseña",
+            "text": "Nunca almacenamos tu contraseña, así que si la olvidas el archivo no podrá abrirse ni recuperarse. Guárdala en un lugar seguro."
+          },
+          {
+            "title": "Comparte la contraseña por separado",
+            "text": "Para una protección real, envía la contraseña por un canal distinto al del propio archivo."
           },
           {
             "title": "Tamaño de archivo",
