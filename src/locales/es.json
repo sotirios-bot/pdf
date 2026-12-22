@@ -32,7 +32,8 @@
     "pdfToJpg": "PDF a JPG",
     "pdfToPng": "PDF a PNG",
     "extractImages": "Extraer imágenes",
-    "protectPdf": "Proteger PDF"
+    "protectPdf": "Proteger PDF",
+    "unlockPdf": "Desbloquear PDF"
   },
   "footer": {
     "rights": "Todos los derechos reservados.",
@@ -195,6 +196,12 @@
           "id": "protectPdf",
           "name": "Proteger PDF",
           "description": "Añade una contraseña para que solo quien tú decidas abra tu PDF.",
+          "badge": "New"
+        },
+        {
+          "id": "unlockPdf",
+          "name": "Desbloquear PDF",
+          "description": "Elimina la contraseña de un PDF que ya puedes abrir.",
           "badge": "New"
         }
       ],
@@ -3622,6 +3629,151 @@
           {
             "title": "Comparte la contraseña por separado",
             "text": "Para una protección real, envía la contraseña por un canal distinto al del propio archivo."
+          },
+          {
+            "title": "Tamaño de archivo",
+            "text": "Cada archivo puede tener hasta 20 MB. Al combinar varios PDF, el total combinado puede ser de hasta 40 MB."
+          },
+          {
+            "title": "Tus archivos se eliminan",
+            "text": "Los archivos subidos se cifran en tránsito y se eliminan automáticamente de nuestros servidores en unas horas."
+          }
+        ]
+      }
+    },
+    "unlockPdf": {
+      "slug": "unlock-pdf",
+      "title": "Desbloquear PDF — Eliminar contraseña de PDF gratis",
+      "metaDescription": "Desbloquea un PDF online gratis. Elimina la contraseña de un PDF del que ya tienes la contraseña, en segundos, sin instalar nada ni registrarte. Rápido y seguro.",
+      "h1": "Desbloquear PDF GRATIS",
+      "subtitle": "Elimina la contraseña de un PDF que ya puedes abrir: gratis, online y seguro.",
+      "paramPlaceholder": "Introduce la contraseña del PDF",
+      "uploader": {
+        "dropText": "Suelta tu PDF aquí o haz clic para subirlo",
+        "hint": "Tamaño máximo de archivo: 20 MB · Tu archivo se procesa de forma segura",
+        "button": "Desbloquear PDF",
+        "converting": "Desbloqueando tu PDF…",
+        "downloadReady": "¡Listo! Tu PDF desbloqueado está preparado.",
+        "download": "Descargar PDF",
+        "errorGeneric": "Algo salió mal. Inténtalo de nuevo.",
+        "errorFileType": "Elige un archivo PDF.",
+        "errorTooLarge": "Ese archivo es demasiado grande. El tamaño máximo es 20 MB."
+      },
+      "howTo": {
+        "heading": "Cómo desbloquear un PDF gratis",
+        "steps": [
+          {
+            "title": "Subir",
+            "text": "Selecciona el PDF protegido con contraseña. Arrástralo al recuadro de arriba o búscalo en tu dispositivo."
+          },
+          {
+            "title": "Introduce la contraseña",
+            "text": "Escribe la contraseña actual del PDF y haz clic en «Desbloquear PDF». La contraseña se elimina en segundos."
+          },
+          {
+            "title": "Descargar",
+            "text": "Descarga tu PDF desbloqueado: a partir de ahora se abre sin contraseña."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Preguntas frecuentes",
+        "items": [
+          {
+            "q": "¿Cómo desbloqueo un PDF?",
+            "a": "Sube el PDF protegido arriba, introduce su contraseña actual, haz clic en «Desbloquear PDF» y descarga el archivo desbloqueado. Todo el proceso tarda unos segundos."
+          },
+          {
+            "q": "¿Necesito saber la contraseña?",
+            "a": "Sí. Debes introducir la contraseña actual del PDF. Esta herramienta elimina una contraseña que ya tienes: no puede abrir un archivo al que no tienes acceso."
+          },
+          {
+            "q": "¿Podéis quitar una contraseña que no conozco?",
+            "a": "No. No desciframos, adivinamos ni evitamos contraseñas. Si no puedes abrir el archivo tú mismo, no se puede desbloquear aquí."
+          },
+          {
+            "q": "¿Qué hace exactamente el desbloqueo?",
+            "a": "Descifra el PDF con tu contraseña y guarda una copia nueva sin cifrado, de modo que el archivo se abre a partir de entonces sin ninguna contraseña."
+          },
+          {
+            "q": "¿Es seguro y legal?",
+            "a": "Desbloquear es seguro para archivos que posees o a los que tienes permiso de acceso. Elimina la protección solo de documentos a los que tienes derecho."
+          },
+          {
+            "q": "¿El desbloqueo cambia el contenido?",
+            "a": "No. Las páginas, el texto y las imágenes siguen siendo exactamente iguales: el único cambio es que se elimina el requisito de contraseña."
+          },
+          {
+            "q": "¿Necesito instalar algo o registrarme?",
+            "a": "No. PDFConvertMe se ejecuta por completo en tu navegador: no hay nada que descargar ni instalar, y no se necesita ninguna cuenta ni registro."
+          },
+          {
+            "q": "¿Hay un límite de tamaño de archivo?",
+            "a": "Cada archivo puede tener hasta 20 MB. Al combinar varios PDF, el total combinado puede ser de hasta 40 MB."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Por qué usar PDFConvertMe",
+        "intro": "Nuestra herramienta gratuita Desbloquear PDF elimina la contraseña de un documento que ya puedes abrir, para que no tengas que escribirla cada vez, en segundos, en tu navegador, sin instalar nada y sin compartir tu archivo.",
+        "items": [
+          {
+            "title": "Privado y seguro",
+            "text": "Cada subida viaja por una conexión cifrada (SSL) y se elimina automáticamente en unas horas. Nadie revisa tus archivos."
+          },
+          {
+            "title": "Rápido y preciso",
+            "text": "Las conversiones terminan en segundos y conservan tus tablas, diseño y formato con la mayor fidelidad posible."
+          },
+          {
+            "title": "Totalmente gratis",
+            "text": "Todas las herramientas son gratis, sin registro, sin suscripción, sin marcas de agua y sin límites ocultos."
+          },
+          {
+            "title": "Funciona en todos los dispositivos",
+            "text": "PDFConvertMe se ejecuta en tu navegador, así que funciona en Windows, Mac, Linux, Android e iOS, sin instalar nada."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Casos de uso habituales",
+        "items": [
+          {
+            "title": "Dejar de escribir la contraseña",
+            "text": "Elimina la contraseña de un archivo que abres a menudo para no tener que escribirla cada vez."
+          },
+          {
+            "title": "Antes de editar o combinar",
+            "text": "Desbloquea un PDF para que otras herramientas —combinar, dividir, convertir— puedan trabajar con él."
+          },
+          {
+            "title": "Imprimir",
+            "text": "Elimina una contraseña para que el archivo se imprima sin un aviso cada vez."
+          },
+          {
+            "title": "Archivo",
+            "text": "Guarda una copia final sin una contraseña que tendrías que recordar durante años."
+          },
+          {
+            "title": "Compartir con un equipo",
+            "text": "Quita la contraseña de un archivo que todo tu equipo tiene permiso para ver de todos modos."
+          },
+          {
+            "title": "Ordenar descargas",
+            "text": "Elimina la contraseña de extractos o facturas que ya has guardado de forma segura."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Consejos y limitaciones",
+        "items": [
+          {
+            "title": "Necesitas la contraseña",
+            "text": "Esta herramienta elimina una contraseña que ya conoces. No descifra ni evita contraseñas de archivos que no puedes abrir."
+          },
+          {
+            "title": "Solo tus propios archivos",
+            "text": "Elimina la protección únicamente de documentos que posees o que tienes permiso para desbloquear."
           },
           {
             "title": "Tamaño de archivo",

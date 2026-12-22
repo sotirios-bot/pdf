@@ -32,7 +32,8 @@
     "pdfToJpg": "PDF naar JPG",
     "pdfToPng": "PDF naar PNG",
     "extractImages": "Afbeeldingen halen",
-    "protectPdf": "PDF beveiligen"
+    "protectPdf": "PDF beveiligen",
+    "unlockPdf": "PDF ontgrendelen"
   },
   "footer": {
     "rights": "Alle rechten voorbehouden.",
@@ -195,6 +196,12 @@
           "id": "protectPdf",
           "name": "PDF beveiligen",
           "description": "Voeg een wachtwoord toe zodat alleen wie jij kiest je PDF opent.",
+          "badge": "New"
+        },
+        {
+          "id": "unlockPdf",
+          "name": "PDF ontgrendelen",
+          "description": "Verwijder het wachtwoord uit een PDF die je al kunt openen.",
           "badge": "New"
         }
       ],
@@ -3622,6 +3629,151 @@
           {
             "title": "Deel het wachtwoord apart",
             "text": "Voor echte bescherming stuur je het wachtwoord via een ander kanaal dan het bestand zelf."
+          },
+          {
+            "title": "Bestandsgrootte",
+            "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+          },
+          {
+            "title": "Je bestanden worden verwijderd",
+            "text": "Geüploade bestanden worden tijdens het versturen versleuteld en binnen enkele uren automatisch van onze servers verwijderd."
+          }
+        ]
+      }
+    },
+    "unlockPdf": {
+      "slug": "unlock-pdf",
+      "title": "PDF ontgrendelen — Gratis PDF-wachtwoord verwijderen",
+      "metaDescription": "Ontgrendel een PDF gratis online. Verwijder het wachtwoord uit een PDF waarvan je het wachtwoord al hebt, in enkele seconden, zonder installatie of registratie. Snel en veilig.",
+      "h1": "PDF ontgrendelen GRATIS",
+      "subtitle": "Verwijder het wachtwoord uit een PDF die je al kunt openen: gratis, online en veilig.",
+      "paramPlaceholder": "Voer het wachtwoord van de PDF in",
+      "uploader": {
+        "dropText": "Sleep je PDF hierheen of klik om te uploaden",
+        "hint": "Maximale bestandsgrootte: 20 MB · Je bestand wordt veilig verwerkt",
+        "button": "PDF ontgrendelen",
+        "converting": "Je PDF wordt ontgrendeld…",
+        "downloadReady": "Klaar! Je ontgrendelde PDF staat klaar.",
+        "download": "PDF downloaden",
+        "errorGeneric": "Er ging iets mis. Probeer het opnieuw.",
+        "errorFileType": "Kies een PDF-bestand.",
+        "errorTooLarge": "Dat bestand is te groot. De maximale grootte is 20 MB."
+      },
+      "howTo": {
+        "heading": "Hoe ontgrendel je een PDF gratis",
+        "steps": [
+          {
+            "title": "Uploaden",
+            "text": "Kies de met een wachtwoord beveiligde PDF. Sleep hem naar het vak hierboven of blader op je apparaat."
+          },
+          {
+            "title": "Voer het wachtwoord in",
+            "text": "Typ het huidige wachtwoord van de PDF en klik op “PDF ontgrendelen”. Het wachtwoord wordt in enkele seconden verwijderd."
+          },
+          {
+            "title": "Downloaden",
+            "text": "Download je ontgrendelde PDF: hij opent vanaf nu zonder wachtwoord."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Veelgestelde vragen",
+        "items": [
+          {
+            "q": "Hoe ontgrendel ik een PDF?",
+            "a": "Upload de beveiligde PDF hierboven, voer het huidige wachtwoord in, klik op “PDF ontgrendelen” en download het ontgrendelde bestand. Het hele proces duurt enkele seconden."
+          },
+          {
+            "q": "Moet ik het wachtwoord weten?",
+            "a": "Ja. Je moet het huidige wachtwoord van de PDF invoeren. Deze tool verwijdert een wachtwoord dat je al hebt: hij kan geen bestand openen waar je geen toegang toe hebt."
+          },
+          {
+            "q": "Kunnen jullie een wachtwoord verwijderen dat ik niet ken?",
+            "a": "Nee. We kraken, raden of omzeilen geen wachtwoorden. Als je het bestand zelf niet kunt openen, kan het hier niet worden ontgrendeld."
+          },
+          {
+            "q": "Wat doet ontgrendelen precies?",
+            "a": "Het ontsleutelt de PDF met jouw wachtwoord en slaat een nieuwe kopie op zonder versleuteling, zodat het bestand voortaan zonder wachtwoord opent."
+          },
+          {
+            "q": "Is het veilig en legaal?",
+            "a": "Ontgrendelen is veilig voor bestanden die je bezit of mag openen. Verwijder de beveiliging alleen van documenten waar je recht op hebt."
+          },
+          {
+            "q": "Verandert ontgrendelen de inhoud?",
+            "a": "Nee. De pagina's, tekst en afbeeldingen blijven precies hetzelfde: de enige verandering is dat de wachtwoordvereiste wordt verwijderd."
+          },
+          {
+            "q": "Moet ik iets installeren of me aanmelden?",
+            "a": "Nee. PDFConvertMe draait volledig in je browser — er is niets te downloaden of te installeren, en er is geen account of aanmelding nodig."
+          },
+          {
+            "q": "Is er een limiet voor de bestandsgrootte?",
+            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Waarom PDFConvertMe",
+        "intro": "Onze gratis tool PDF ontgrendelen verwijdert het wachtwoord uit een document dat je al kunt openen, zodat je het niet elke keer hoeft te typen, in enkele seconden, direct in je browser, zonder iets te installeren en zonder je bestand te delen.",
+        "items": [
+          {
+            "title": "Privé en veilig",
+            "text": "Elke upload gaat over een versleutelde (SSL) verbinding en wordt binnen enkele uren automatisch verwijderd. Niemand bekijkt je bestanden."
+          },
+          {
+            "title": "Snel en nauwkeurig",
+            "text": "Conversies zijn in enkele seconden klaar en behouden je tabellen, lay-out en opmaak zo getrouw mogelijk."
+          },
+          {
+            "title": "Helemaal gratis",
+            "text": "Elke tool is gratis, zonder aanmelden, zonder abonnement, zonder watermerken en zonder verborgen limieten."
+          },
+          {
+            "title": "Werkt op elk apparaat",
+            "text": "PDFConvertMe draait in je browser, dus het werkt op Windows, Mac, Linux, Android en iOS — zonder iets te installeren."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Veelvoorkomende toepassingen",
+        "items": [
+          {
+            "title": "Niet meer steeds een wachtwoord typen",
+            "text": "Verwijder het wachtwoord uit een bestand dat je vaak opent zodat je het niet elke keer hoeft te typen."
+          },
+          {
+            "title": "Vóór bewerken of samenvoegen",
+            "text": "Ontgrendel een PDF zodat andere tools — samenvoegen, splitsen, omzetten — ermee kunnen werken."
+          },
+          {
+            "title": "Afdrukken",
+            "text": "Verwijder een wachtwoord zodat het bestand afdrukt zonder elke keer een prompt."
+          },
+          {
+            "title": "Archiveren",
+            "text": "Bewaar een definitieve kopie zonder een wachtwoord dat je jarenlang zou moeten onthouden."
+          },
+          {
+            "title": "Delen met een team",
+            "text": "Haal het wachtwoord van een bestand dat je hele team toch al mag zien."
+          },
+          {
+            "title": "Downloads opruimen",
+            "text": "Verwijder het wachtwoord uit afschriften of rekeningen die je al veilig hebt opgeslagen."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips en beperkingen",
+        "items": [
+          {
+            "title": "Je hebt het wachtwoord nodig",
+            "text": "Deze tool verwijdert een wachtwoord dat je al kent. Hij kraakt of omzeilt geen wachtwoorden van bestanden die je niet kunt openen."
+          },
+          {
+            "title": "Alleen je eigen bestanden",
+            "text": "Verwijder de beveiliging alleen van documenten die je bezit of die je mag ontgrendelen."
           },
           {
             "title": "Bestandsgrootte",

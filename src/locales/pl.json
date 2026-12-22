@@ -32,7 +32,8 @@
     "pdfToJpg": "PDF na JPG",
     "pdfToPng": "PDF na PNG",
     "extractImages": "Wyodrębnij obrazy",
-    "protectPdf": "Zabezpiecz PDF"
+    "protectPdf": "Zabezpiecz PDF",
+    "unlockPdf": "Odblokuj PDF"
   },
   "footer": {
     "rights": "Wszelkie prawa zastrzeżone.",
@@ -195,6 +196,12 @@
           "id": "protectPdf",
           "name": "Zabezpiecz PDF",
           "description": "Dodaj hasło, aby tylko wybrane osoby otworzyły Twój PDF.",
+          "badge": "New"
+        },
+        {
+          "id": "unlockPdf",
+          "name": "Odblokuj PDF",
+          "description": "Usuń hasło z pliku PDF, który już możesz otworzyć.",
           "badge": "New"
         }
       ],
@@ -3622,6 +3629,151 @@
           {
             "title": "Przekaż hasło osobno",
             "text": "Dla prawdziwej ochrony wyślij hasło innym kanałem niż sam plik."
+          },
+          {
+            "title": "Rozmiar pliku",
+            "text": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+          },
+          {
+            "title": "Twoje pliki są usuwane",
+            "text": "Przesłane pliki są szyfrowane podczas przesyłania i automatycznie usuwane z naszych serwerów w ciągu kilku godzin."
+          }
+        ]
+      }
+    },
+    "unlockPdf": {
+      "slug": "unlock-pdf",
+      "title": "Odblokuj PDF — Darmowe usuwanie hasła z PDF",
+      "metaDescription": "Odblokuj PDF online za darmo. Usuń hasło z pliku PDF, do którego już masz hasło, w kilka sekund, bez instalacji i rejestracji. Szybko i bezpiecznie.",
+      "h1": "Odblokuj PDF ZA DARMO",
+      "subtitle": "Usuń hasło z pliku PDF, który już możesz otworzyć: za darmo, online i bezpiecznie.",
+      "paramPlaceholder": "Wpisz hasło do PDF",
+      "uploader": {
+        "dropText": "Upuść tutaj plik PDF lub kliknij, aby przesłać",
+        "hint": "Maksymalny rozmiar pliku: 20 MB · Twój plik jest przetwarzany bezpiecznie",
+        "button": "Odblokuj PDF",
+        "converting": "Odblokowywanie PDF…",
+        "downloadReady": "Gotowe! Twój odblokowany PDF jest gotowy.",
+        "download": "Pobierz PDF",
+        "errorGeneric": "Coś poszło nie tak. Spróbuj ponownie.",
+        "errorFileType": "Wybierz plik PDF.",
+        "errorTooLarge": "Ten plik jest za duży. Maksymalny rozmiar to 20 MB."
+      },
+      "howTo": {
+        "heading": "Jak odblokować PDF za darmo",
+        "steps": [
+          {
+            "title": "Prześlij",
+            "text": "Wybierz plik PDF zabezpieczony hasłem. Przeciągnij go do pola powyżej lub wyszukaj na urządzeniu."
+          },
+          {
+            "title": "Wpisz hasło",
+            "text": "Wpisz obecne hasło pliku PDF i kliknij „Odblokuj PDF”. Hasło zostanie usunięte w kilka sekund."
+          },
+          {
+            "title": "Pobierz",
+            "text": "Pobierz odblokowany PDF: od teraz otwiera się bez hasła."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Najczęściej zadawane pytania",
+        "items": [
+          {
+            "q": "Jak odblokować PDF?",
+            "a": "Prześlij zabezpieczony PDF powyżej, wpisz jego obecne hasło, kliknij „Odblokuj PDF” i pobierz odblokowany plik. Cały proces trwa kilka sekund."
+          },
+          {
+            "q": "Czy muszę znać hasło?",
+            "a": "Tak. Musisz wpisać obecne hasło pliku PDF. To narzędzie usuwa hasło, które już masz: nie otworzy pliku, do którego nie masz dostępu."
+          },
+          {
+            "q": "Czy możecie usunąć hasło, którego nie znam?",
+            "a": "Nie. Nie łamiemy, nie zgadujemy ani nie obchodzimy haseł. Jeśli sam nie możesz otworzyć pliku, nie da się go tu odblokować."
+          },
+          {
+            "q": "Co właściwie robi odblokowanie?",
+            "a": "Odszyfrowuje PDF Twoim hasłem i zapisuje nową kopię bez szyfrowania, tak że plik otwiera się od tej pory bez żadnego hasła."
+          },
+          {
+            "q": "Czy to bezpieczne i legalne?",
+            "a": "Odblokowywanie jest bezpieczne dla plików, które posiadasz lub do których masz dostęp. Usuwaj ochronę tylko z dokumentów, do których masz prawo."
+          },
+          {
+            "q": "Czy odblokowanie zmienia treść?",
+            "a": "Nie. Strony, tekst i obrazy pozostają dokładnie takie same — jedyna zmiana to usunięcie wymogu hasła."
+          },
+          {
+            "q": "Czy muszę coś instalować lub się rejestrować?",
+            "a": "Nie. PDFConvertMe działa w całości w Twojej przeglądarce – nie ma nic do pobrania ani instalowania, a konto ani rejestracja nie są wymagane."
+          },
+          {
+            "q": "Czy jest limit rozmiaru pliku?",
+            "a": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Dlaczego warto wybrać PDFConvertMe",
+        "intro": "Nasze darmowe narzędzie Odblokuj PDF usuwa hasło z dokumentu, który już możesz otworzyć, abyś nie musiał go wpisywać za każdym razem, w kilka sekund, prosto w przeglądarce, bez instalowania czegokolwiek i bez udostępniania pliku.",
+        "items": [
+          {
+            "title": "Prywatnie i bezpiecznie",
+            "text": "Każdy plik jest przesyłany szyfrowanym połączeniem (SSL) i automatycznie usuwany w ciągu kilku godzin. Nikt nie przegląda Twoich plików."
+          },
+          {
+            "title": "Szybko i dokładnie",
+            "text": "Konwersje kończą się w kilka sekund i zachowują tabele, układ i formatowanie tak wiernie, jak to możliwe."
+          },
+          {
+            "title": "Całkowicie za darmo",
+            "text": "Każde narzędzie jest darmowe – bez rejestracji, bez subskrypcji, bez znaków wodnych i bez ukrytych limitów."
+          },
+          {
+            "title": "Działa na każdym urządzeniu",
+            "text": "PDFConvertMe działa w przeglądarce, więc działa w systemach Windows, Mac, Linux, Android i iOS – bez instalowania czegokolwiek."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Typowe zastosowania",
+        "items": [
+          {
+            "title": "Przestań wpisywać hasło",
+            "text": "Usuń hasło z pliku, który często otwierasz, aby nie wpisywać go za każdym razem."
+          },
+          {
+            "title": "Przed edycją lub łączeniem",
+            "text": "Odblokuj PDF, aby inne narzędzia — łączenie, dzielenie, konwersja — mogły na nim pracować."
+          },
+          {
+            "title": "Drukowanie",
+            "text": "Usuń hasło, aby plik drukował się bez monitu za każdym razem."
+          },
+          {
+            "title": "Archiwizacja",
+            "text": "Zachowaj ostateczną kopię bez hasła, które musiałbyś pamiętać latami."
+          },
+          {
+            "title": "Udostępnianie zespołowi",
+            "text": "Zdejmij hasło z pliku, który i tak cały Twój zespół ma prawo widzieć."
+          },
+          {
+            "title": "Porządkowanie pobranych plików",
+            "text": "Usuń hasło z wyciągów lub rachunków, które już bezpiecznie zapisałeś."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Wskazówki i ograniczenia",
+        "items": [
+          {
+            "title": "Potrzebujesz hasła",
+            "text": "To narzędzie usuwa hasło, które już znasz. Nie łamie ani nie obchodzi haseł plików, których nie możesz otworzyć."
+          },
+          {
+            "title": "Tylko własne pliki",
+            "text": "Usuwaj ochronę tylko z dokumentów, które posiadasz lub masz prawo odblokować."
           },
           {
             "title": "Rozmiar pliku",

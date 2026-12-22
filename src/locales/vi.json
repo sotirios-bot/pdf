@@ -32,7 +32,8 @@
     "pdfToJpg": "PDF sang JPG",
     "pdfToPng": "PDF sang PNG",
     "extractImages": "Trích xuất ảnh",
-    "protectPdf": "Bảo vệ PDF"
+    "protectPdf": "Bảo vệ PDF",
+    "unlockPdf": "Mở khóa PDF"
   },
   "footer": {
     "rights": "Bảo lưu mọi quyền.",
@@ -195,6 +196,12 @@
           "id": "protectPdf",
           "name": "Bảo vệ PDF",
           "description": "Thêm mật khẩu để chỉ người bạn tin tưởng mở được PDF.",
+          "badge": "New"
+        },
+        {
+          "id": "unlockPdf",
+          "name": "Mở khóa PDF",
+          "description": "Gỡ mật khẩu khỏi một PDF mà bạn đã mở được.",
           "badge": "New"
         }
       ],
@@ -3622,6 +3629,151 @@
           {
             "title": "Chia sẻ mật khẩu riêng",
             "text": "Để bảo vệ thực sự, hãy gửi mật khẩu qua một kênh khác với chính tệp đó."
+          },
+          {
+            "title": "Kích thước tệp",
+            "text": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
+          },
+          {
+            "title": "Tệp của bạn được xóa",
+            "text": "Các tệp đã tải lên được mã hóa khi truyền và tự động xóa khỏi máy chủ của chúng tôi trong vài giờ."
+          }
+        ]
+      }
+    },
+    "unlockPdf": {
+      "slug": "unlock-pdf",
+      "title": "Mở khóa PDF — Gỡ mật khẩu PDF miễn phí",
+      "metaDescription": "Mở khóa PDF trực tuyến miễn phí. Gỡ mật khẩu khỏi một PDF mà bạn đã có mật khẩu, trong vài giây, không cần cài đặt hay đăng ký. Nhanh và an toàn.",
+      "h1": "Mở khóa PDF MIỄN PHÍ",
+      "subtitle": "Gỡ mật khẩu khỏi một PDF mà bạn đã mở được: miễn phí, trực tuyến và an toàn.",
+      "paramPlaceholder": "Nhập mật khẩu của PDF",
+      "uploader": {
+        "dropText": "Thả tệp PDF của bạn vào đây hoặc nhấp để tải lên",
+        "hint": "Kích thước tệp tối đa: 20 MB · Tệp của bạn được xử lý an toàn",
+        "button": "Mở khóa PDF",
+        "converting": "Đang mở khóa PDF của bạn…",
+        "downloadReady": "Xong! PDF đã mở khóa của bạn đã sẵn sàng.",
+        "download": "Tải PDF",
+        "errorGeneric": "Đã xảy ra lỗi. Vui lòng thử lại.",
+        "errorFileType": "Vui lòng chọn một tệp PDF.",
+        "errorTooLarge": "Tệp đó quá lớn. Kích thước tối đa là 20 MB."
+      },
+      "howTo": {
+        "heading": "Cách mở khóa PDF miễn phí",
+        "steps": [
+          {
+            "title": "Tải lên",
+            "text": "Chọn tệp PDF được bảo vệ bằng mật khẩu. Kéo thả vào ô bên trên hoặc duyệt từ thiết bị của bạn."
+          },
+          {
+            "title": "Nhập mật khẩu",
+            "text": "Nhập mật khẩu hiện tại của PDF, rồi nhấp “Mở khóa PDF”. Mật khẩu được gỡ trong vài giây."
+          },
+          {
+            "title": "Tải về",
+            "text": "Tải PDF đã mở khóa của bạn: từ giờ nó mở mà không cần mật khẩu."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Câu hỏi thường gặp",
+        "items": [
+          {
+            "q": "Làm sao để mở khóa PDF?",
+            "a": "Tải PDF được bảo vệ lên ở trên, nhập mật khẩu hiện tại của nó, nhấp “Mở khóa PDF” và tải tệp đã mở khóa. Toàn bộ quá trình chỉ mất vài giây."
+          },
+          {
+            "q": "Tôi có cần biết mật khẩu không?",
+            "a": "Có. Bạn phải nhập mật khẩu hiện tại của PDF. Công cụ này gỡ một mật khẩu bạn đã có: nó không thể mở một tệp mà bạn bị khóa."
+          },
+          {
+            "q": "Bạn có thể gỡ mật khẩu tôi không biết không?",
+            "a": "Không. Chúng tôi không bẻ khóa, đoán hay vượt qua mật khẩu. Nếu chính bạn không mở được tệp thì không thể mở khóa tại đây."
+          },
+          {
+            "q": "Mở khóa thực sự làm gì?",
+            "a": "Nó giải mã PDF bằng mật khẩu của bạn và lưu một bản sao mới không mã hóa, nên từ đó tệp mở mà không cần mật khẩu nào."
+          },
+          {
+            "q": "Có an toàn và hợp pháp không?",
+            "a": "Mở khóa là an toàn với tệp bạn sở hữu hoặc được phép truy cập. Chỉ gỡ bảo vệ khỏi tài liệu bạn có quyền."
+          },
+          {
+            "q": "Mở khóa có thay đổi nội dung không?",
+            "a": "Không. Trang, chữ và hình vẫn y nguyên: thay đổi duy nhất là yêu cầu mật khẩu được gỡ bỏ."
+          },
+          {
+            "q": "Tôi có cần cài đặt gì hoặc đăng ký không?",
+            "a": "Không. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn — không có gì để tải xuống hay cài đặt, và không cần tài khoản hay đăng ký."
+          },
+          {
+            "q": "Có giới hạn kích thước tệp không?",
+            "a": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Vì sao chọn PDFConvertMe",
+        "intro": "Công cụ Mở khóa PDF miễn phí của chúng tôi gỡ mật khẩu khỏi một tài liệu mà bạn đã mở được, để bạn không phải nhập lại mỗi lần, trong vài giây, ngay trong trình duyệt, không cần cài đặt gì và không bao giờ chia sẻ tệp của bạn.",
+        "items": [
+          {
+            "title": "Riêng tư và an toàn",
+            "text": "Mỗi lần tải lên đều đi qua kết nối được mã hóa (SSL) và tự động bị xóa trong vài giờ. Không ai xem tệp của bạn."
+          },
+          {
+            "title": "Nhanh và chính xác",
+            "text": "Các lần chuyển đổi hoàn tất trong vài giây và giữ nguyên bảng, bố cục và định dạng của bạn trung thực nhất có thể."
+          },
+          {
+            "title": "Hoàn toàn miễn phí",
+            "text": "Mọi công cụ đều miễn phí, không cần đăng ký, không đăng ký thuê bao, không hình mờ và không giới hạn ẩn."
+          },
+          {
+            "title": "Hoạt động trên mọi thiết bị",
+            "text": "PDFConvertMe chạy trong trình duyệt của bạn, nên hoạt động trên Windows, Mac, Linux, Android và iOS — không cần cài đặt gì."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Các trường hợp sử dụng phổ biến",
+        "items": [
+          {
+            "title": "Khỏi phải nhập lại mật khẩu",
+            "text": "Gỡ mật khẩu khỏi tệp bạn hay mở để không phải nhập lại mỗi lần."
+          },
+          {
+            "title": "Trước khi chỉnh sửa hoặc gộp",
+            "text": "Mở khóa PDF để các công cụ khác — gộp, tách, chuyển đổi — có thể làm việc với nó."
+          },
+          {
+            "title": "In",
+            "text": "Gỡ mật khẩu để tệp in mà không hỏi mỗi lần."
+          },
+          {
+            "title": "Lưu trữ",
+            "text": "Giữ một bản sao cuối cùng không kèm mật khẩu mà lẽ ra bạn phải nhớ nhiều năm."
+          },
+          {
+            "title": "Chia sẻ với nhóm",
+            "text": "Gỡ mật khẩu khỏi tệp mà dù sao cả nhóm bạn cũng được phép xem."
+          },
+          {
+            "title": "Dọn gọn tải xuống",
+            "text": "Gỡ mật khẩu khỏi sao kê hoặc hóa đơn bạn đã lưu an toàn."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Mẹo và hạn chế",
+        "items": [
+          {
+            "title": "Bạn cần mật khẩu",
+            "text": "Công cụ này gỡ một mật khẩu bạn đã biết. Nó không bẻ khóa hay vượt qua mật khẩu trên tệp bạn không mở được."
+          },
+          {
+            "title": "Chỉ tệp của riêng bạn",
+            "text": "Chỉ gỡ bảo vệ khỏi tài liệu bạn sở hữu hoặc được phép mở khóa."
           },
           {
             "title": "Kích thước tệp",

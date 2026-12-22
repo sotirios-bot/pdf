@@ -32,7 +32,8 @@
     "pdfToJpg": "PDF ke JPG",
     "pdfToPng": "PDF ke PNG",
     "extractImages": "Ekstrak Gambar",
-    "protectPdf": "Lindungi PDF"
+    "protectPdf": "Lindungi PDF",
+    "unlockPdf": "Buka Kunci PDF"
   },
   "footer": {
     "rights": "Semua hak dilindungi.",
@@ -195,6 +196,12 @@
           "id": "protectPdf",
           "name": "Lindungi PDF",
           "description": "Tambahkan kata sandi agar hanya orang tepercaya yang membuka PDF Anda.",
+          "badge": "New"
+        },
+        {
+          "id": "unlockPdf",
+          "name": "Buka Kunci PDF",
+          "description": "Hapus kata sandi dari PDF yang sudah bisa Anda buka.",
           "badge": "New"
         }
       ],
@@ -3622,6 +3629,151 @@
           {
             "title": "Bagikan kata sandi terpisah",
             "text": "Untuk proteksi nyata, kirim kata sandi lewat jalur berbeda dari berkasnya."
+          },
+          {
+            "title": "Ukuran berkas",
+            "text": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+          },
+          {
+            "title": "Berkas Anda dihapus",
+            "text": "Berkas yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+          }
+        ]
+      }
+    },
+    "unlockPdf": {
+      "slug": "unlock-pdf",
+      "title": "Buka Kunci PDF — Hapus Kata Sandi PDF Gratis",
+      "metaDescription": "Buka kunci PDF online gratis. Hapus kata sandi dari PDF yang kata sandinya sudah Anda miliki, dalam hitungan detik, tanpa pemasangan atau pendaftaran. Cepat dan aman.",
+      "h1": "Buka Kunci PDF GRATIS",
+      "subtitle": "Hapus kata sandi dari PDF yang sudah bisa Anda buka: gratis, online, dan aman.",
+      "paramPlaceholder": "Masukkan kata sandi PDF",
+      "uploader": {
+        "dropText": "Letakkan PDF Anda di sini atau klik untuk mengunggah",
+        "hint": "Ukuran file maksimum: 20 MB · File Anda diproses dengan aman",
+        "button": "Buka Kunci PDF",
+        "converting": "Membuka kunci PDF Anda…",
+        "downloadReady": "Selesai! PDF Anda yang sudah terbuka kuncinya sudah siap.",
+        "download": "Unduh PDF",
+        "errorGeneric": "Terjadi kesalahan. Silakan coba lagi.",
+        "errorFileType": "Silakan pilih file PDF.",
+        "errorTooLarge": "File itu terlalu besar. Ukuran maksimum adalah 20 MB."
+      },
+      "howTo": {
+        "heading": "Cara Membuka Kunci PDF Gratis",
+        "steps": [
+          {
+            "title": "Unggah",
+            "text": "Pilih PDF yang dilindungi kata sandi. Seret ke kotak di atas atau telusuri dari perangkat Anda."
+          },
+          {
+            "title": "Masukkan kata sandi",
+            "text": "Ketik kata sandi PDF saat ini, lalu klik “Buka Kunci PDF”. Kata sandi dihapus dalam hitungan detik."
+          },
+          {
+            "title": "Unduh",
+            "text": "Unduh PDF Anda yang sudah terbuka kuncinya: mulai sekarang terbuka tanpa kata sandi."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Pertanyaan yang Sering Diajukan",
+        "items": [
+          {
+            "q": "Bagaimana cara membuka kunci PDF?",
+            "a": "Unggah PDF terlindungi di atas, masukkan kata sandinya saat ini, klik “Buka Kunci PDF”, dan unduh berkas yang sudah terbuka. Seluruh proses hanya beberapa detik."
+          },
+          {
+            "q": "Apakah saya perlu tahu kata sandinya?",
+            "a": "Ya. Anda harus memasukkan kata sandi PDF saat ini. Alat ini menghapus kata sandi yang sudah Anda miliki: alat ini tidak bisa membuka berkas yang tak bisa Anda akses."
+          },
+          {
+            "q": "Bisakah Anda menghapus kata sandi yang tidak saya ketahui?",
+            "a": "Tidak. Kami tidak membobol, menebak, atau melewati kata sandi. Jika Anda sendiri tak bisa membuka berkasnya, berkas itu tak bisa dibuka kuncinya di sini."
+          },
+          {
+            "q": "Apa sebenarnya yang dilakukan buka kunci?",
+            "a": "Ia mendekripsi PDF dengan kata sandi Anda dan menyimpan salinan baru tanpa enkripsi, sehingga berkas selanjutnya terbuka tanpa kata sandi apa pun."
+          },
+          {
+            "q": "Apakah aman dan legal?",
+            "a": "Membuka kunci aman untuk berkas yang Anda miliki atau boleh Anda akses. Hapus proteksi hanya dari dokumen yang menjadi hak Anda."
+          },
+          {
+            "q": "Apakah buka kunci mengubah isinya?",
+            "a": "Tidak. Halaman, teks, dan gambar tetap persis sama: satu-satunya perubahan adalah syarat kata sandi dihapus."
+          },
+          {
+            "q": "Apakah saya perlu memasang sesuatu atau mendaftar?",
+            "a": "Tidak. PDFConvertMe berjalan sepenuhnya di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
+          },
+          {
+            "q": "Apakah ada batas ukuran berkas?",
+            "a": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Mengapa memakai PDFConvertMe",
+        "intro": "Alat gratis Buka Kunci PDF kami menghapus kata sandi dari dokumen yang sudah bisa Anda buka, agar tak perlu mengetiknya setiap kali, dalam hitungan detik, langsung di peramban, tanpa memasang apa pun dan tanpa membagikan berkas Anda.",
+        "items": [
+          {
+            "title": "Privat dan aman",
+            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau berkas Anda."
+          },
+          {
+            "title": "Cepat dan akurat",
+            "text": "Konversi selesai dalam hitungan detik dan mempertahankan tabel, tata letak, dan format Anda sesetia mungkin."
+          },
+          {
+            "title": "Sepenuhnya gratis",
+            "text": "Setiap alat gratis tanpa pendaftaran, tanpa langganan, tanpa tanda air, dan tanpa batas tersembunyi."
+          },
+          {
+            "title": "Berfungsi di semua perangkat",
+            "text": "PDFConvertMe berjalan di peramban Anda, jadi berfungsi di Windows, Mac, Linux, Android, dan iOS — tanpa memasang apa pun."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Kasus penggunaan umum",
+        "items": [
+          {
+            "title": "Berhenti mengetik ulang kata sandi",
+            "text": "Hapus kata sandi dari berkas yang sering Anda buka agar tak perlu mengetiknya tiap kali."
+          },
+          {
+            "title": "Sebelum mengedit atau menggabungkan",
+            "text": "Buka kunci PDF agar alat lain — gabung, pisah, konversi — bisa mengerjakannya."
+          },
+          {
+            "title": "Mencetak",
+            "text": "Hapus kata sandi agar berkas tercetak tanpa prompt tiap kali."
+          },
+          {
+            "title": "Pengarsipan",
+            "text": "Simpan salinan final tanpa kata sandi yang harus Anda ingat bertahun-tahun."
+          },
+          {
+            "title": "Berbagi dengan tim",
+            "text": "Lepas kata sandi dari berkas yang memang boleh dilihat seluruh tim Anda."
+          },
+          {
+            "title": "Merapikan unduhan",
+            "text": "Hapus kata sandi dari rekening atau tagihan yang sudah Anda simpan dengan aman."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips dan batasan",
+        "items": [
+          {
+            "title": "Anda perlu kata sandinya",
+            "text": "Alat ini menghapus kata sandi yang sudah Anda ketahui. Alat ini tidak membobol atau melewati kata sandi pada berkas yang tak bisa Anda buka."
+          },
+          {
+            "title": "Hanya berkas milik Anda",
+            "text": "Hapus proteksi hanya dari dokumen yang Anda miliki atau yang boleh Anda buka kuncinya."
           },
           {
             "title": "Ukuran berkas",

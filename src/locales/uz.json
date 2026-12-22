@@ -32,7 +32,8 @@
     "pdfToJpg": "PDF'dan JPG'ga",
     "pdfToPng": "PDF'dan PNG'ga",
     "extractImages": "Rasmlarni chiqarish",
-    "protectPdf": "PDF'ni himoyalash"
+    "protectPdf": "PDF'ni himoyalash",
+    "unlockPdf": "PDF qulfini ochish"
   },
   "footer": {
     "rights": "Barcha huquqlar himoyalangan.",
@@ -195,6 +196,12 @@
           "id": "protectPdf",
           "name": "PDF'ni himoyalash",
           "description": "PDF'ingizni faqat ishonchli odamlar ochishi uchun parol qo'shing.",
+          "badge": "New"
+        },
+        {
+          "id": "unlockPdf",
+          "name": "PDF qulfini ochish",
+          "description": "O'zingiz ocha oladigan PDF'dan parolni olib tashlang.",
           "badge": "New"
         }
       ],
@@ -3622,6 +3629,151 @@
           {
             "title": "Parolni alohida ulashing",
             "text": "Haqiqiy himoya uchun parolni faylning o'zidan boshqa kanal orqali yuboring."
+          },
+          {
+            "title": "Fayl hajmi",
+            "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+          },
+          {
+            "title": "Fayllaringiz o'chiriladi",
+            "text": "Yuklangan fayllar uzatish vaqtida shifrlanadi va bir necha soat ichida serverlarimizdan avtomatik o'chiriladi."
+          }
+        ]
+      }
+    },
+    "unlockPdf": {
+      "slug": "unlock-pdf",
+      "title": "PDF qulfini ochish — Bepul PDF parolini olib tashlash",
+      "metaDescription": "PDF qulfini onlayn bepul oching. Paroli sizda bor PDF'dan parolni bir necha soniyada olib tashlang, o'rnatishsiz va ro'yxatdan o'tishsiz. Tez va xavfsiz.",
+      "h1": "PDF qulfini ochish BEPUL",
+      "subtitle": "O'zingiz ocha oladigan PDF'dan parolni olib tashlang: bepul, onlayn va xavfsiz.",
+      "paramPlaceholder": "PDF parolini kiriting",
+      "uploader": {
+        "dropText": "PDF faylni shu yerga tashlang yoki yuklash uchun bosing",
+        "hint": "Maksimal fayl hajmi: 20 MB · Faylingiz xavfsiz qayta ishlanadi",
+        "button": "PDF qulfini ochish",
+        "converting": "PDF'ingiz qulfi ochilmoqda…",
+        "downloadReady": "Tayyor! Qulfi ochilgan PDF'ingiz tayyor.",
+        "download": "PDF yuklab olish",
+        "errorGeneric": "Xatolik yuz berdi. Qayta urinib ko'ring.",
+        "errorFileType": "PDF faylni tanlang.",
+        "errorTooLarge": "Bu fayl juda katta. Maksimal hajmi 20 MB."
+      },
+      "howTo": {
+        "heading": "PDF qulfini bepul qanday ochish mumkin",
+        "steps": [
+          {
+            "title": "Yuklash",
+            "text": "Parol bilan himoyalangan PDF'ni tanlang. Uni yuqoridagi katakka torting yoki qurilmangizdan ko'rib chiqing."
+          },
+          {
+            "title": "Parolni kiriting",
+            "text": "PDF'ning joriy parolini yozing, so'ng “PDF qulfini ochish” tugmasini bosing. Parol bir necha soniyada olib tashlanadi."
+          },
+          {
+            "title": "Yuklab olish",
+            "text": "Qulfi ochilgan PDF'ingizni yuklab oling: u endi parolsiz ochiladi."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Savol-javob",
+        "items": [
+          {
+            "q": "PDF qulfini qanday ochaman?",
+            "a": "Himoyalangan PDF'ni yuqoriga yuklang, uning joriy parolini kiriting, “PDF qulfini ochish” tugmasini bosing va qulfi ochilgan faylni yuklab oling. Butun jarayon bir necha soniya oladi."
+          },
+          {
+            "q": "Parolni bilishim kerakmi?",
+            "a": "Ha. PDF'ning joriy parolini kiritishingiz kerak. Bu vosita sizda bor parolni olib tashlaydi: u siz kira olmaydigan faylni ocholmaydi."
+          },
+          {
+            "q": "Men bilmaydigan parolni olib tashlay olasizmi?",
+            "a": "Yo'q. Biz parollarni buzmaymiz, taxmin qilmaymiz yoki chetlab o'tmaymiz. Agar faylni o'zingiz ocholmasangiz, uni bu yerda ochib bo'lmaydi."
+          },
+          {
+            "q": "Qulfni ochish aslida nima qiladi?",
+            "a": "U PDF'ni parolingiz bilan shifrdan chiqaradi va shifrlashsiz yangi nusxa saqlaydi, shunda fayl bundan buyon hech qanday parolsiz ochiladi."
+          },
+          {
+            "q": "Bu xavfsiz va qonuniymi?",
+            "a": "Qulfni ochish o'zingizga tegishli yoki kirishga ruxsat berilgan fayllar uchun xavfsiz. Himoyani faqat huquqingiz bor hujjatlardan oling."
+          },
+          {
+            "q": "Qulfni ochish tarkibni o'zgartiradimi?",
+            "a": "Yo'q. Sahifalar, matn va rasmlar aynan o'sha holicha qoladi: yagona o'zgarish — parol talabi olib tashlanadi."
+          },
+          {
+            "q": "Biror narsa o'rnatishim yoki ro'yxatdan o'tishim kerakmi?",
+            "a": "Yo'q. PDFConvertMe to'liq brauzeringizda ishlaydi — yuklab olish yoki o'rnatish uchun hech narsa yo'q, hisob yoki ro'yxatdan o'tish talab qilinmaydi."
+          },
+          {
+            "q": "Fayl hajmi chegarasi bormi?",
+            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Nega PDFConvertMe",
+        "intro": "Bizning bepul PDF qulfini ochish vositamiz o'zingiz ocha oladigan hujjatdan parolni olib tashlaydi, shunda uni har safar yozishingiz shart emas, bir necha soniyada, to'g'ridan-to'g'ri brauzerda, hech narsa o'rnatmasdan va faylingizni hech qachon ulashmasdan.",
+        "items": [
+          {
+            "title": "Maxfiy va xavfsiz",
+            "text": "Har bir yuklash shifrlangan (SSL) ulanish orqali o'tadi va bir necha soat ichida avtomatik o'chiriladi. Fayllaringizni hech kim ko'rib chiqmaydi."
+          },
+          {
+            "title": "Tez va aniq",
+            "text": "O'tkazishlar bir necha soniyada tugaydi va jadvallaringiz, tartibingiz va formatlashni imkon qadar aniq saqlaydi."
+          },
+          {
+            "title": "To'liq bepul",
+            "text": "Har bir vosita bepul — ro'yxatdan o'tishsiz, obunasiz, suv belgisisiz va yashirin cheklovlarsiz."
+          },
+          {
+            "title": "Har qanday qurilmada ishlaydi",
+            "text": "PDFConvertMe brauzeringizda ishlaydi, shuning uchun Windows, Mac, Linux, Android va iOS'da ishlaydi — hech narsa o'rnatmasdan."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Keng tarqalgan foydalanish holatlari",
+        "items": [
+          {
+            "title": "Parolni qayta yozmaslik",
+            "text": "Tez-tez ochadigan fayldan parolni olib tashlang, shunda uni har safar yozishingiz shart emas."
+          },
+          {
+            "title": "Tahrirlash yoki birlashtirishdan oldin",
+            "text": "Boshqa vositalar — birlashtirish, bo'lish, aylantirish — ishlashi uchun PDF qulfini oching."
+          },
+          {
+            "title": "Chop etish",
+            "text": "Fayl har safar so'rovsiz chop etilishi uchun parolni olib tashlang."
+          },
+          {
+            "title": "Arxivlash",
+            "text": "Yillar davomida eslab yurishingiz kerak bo'lgan parolsiz yakuniy nusxani saqlang."
+          },
+          {
+            "title": "Jamoa bilan ulashish",
+            "text": "Jamoangiz baribir ko'rishga haqli bo'lgan fayldan parolni oling."
+          },
+          {
+            "title": "Yuklamalarni tartibga solish",
+            "text": "Allaqachon xavfsiz saqlagan ko'chirmalar yoki hisoblardan parolni olib tashlang."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Maslahatlar va cheklovlar",
+        "items": [
+          {
+            "title": "Sizga parol kerak",
+            "text": "Bu vosita siz biladigan parolni olib tashlaydi. U siz ocholmaydigan fayllardagi parollarni buzmaydi yoki chetlab o'tmaydi."
+          },
+          {
+            "title": "Faqat o'z fayllaringiz",
+            "text": "Himoyani faqat o'zingizga tegishli yoki qulfini ochishga ruxsatingiz bor hujjatlardan oling."
           },
           {
             "title": "Fayl hajmi",

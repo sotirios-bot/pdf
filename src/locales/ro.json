@@ -32,7 +32,8 @@
     "pdfToJpg": "PDF în JPG",
     "pdfToPng": "PDF în PNG",
     "extractImages": "Extrage imagini",
-    "protectPdf": "Protejează PDF"
+    "protectPdf": "Protejează PDF",
+    "unlockPdf": "Deblochează PDF"
   },
   "footer": {
     "rights": "Toate drepturile rezervate.",
@@ -195,6 +196,12 @@
           "id": "protectPdf",
           "name": "Protejează PDF",
           "description": "Adaugă o parolă ca doar cine decizi tu să-ți deschidă PDF-ul.",
+          "badge": "New"
+        },
+        {
+          "id": "unlockPdf",
+          "name": "Deblochează PDF",
+          "description": "Elimină parola dintr-un PDF pe care îl poți deschide deja.",
           "badge": "New"
         }
       ],
@@ -3622,6 +3629,151 @@
           {
             "title": "Comunică parola separat",
             "text": "Pentru o protecție reală, trimite parola pe un canal diferit de cel al fișierului."
+          },
+          {
+            "title": "Dimensiunea fișierului",
+            "text": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+          },
+          {
+            "title": "Fișierele tale sunt șterse",
+            "text": "Fișierele încărcate sunt criptate în tranzit și șterse automat de pe serverele noastre în câteva ore."
+          }
+        ]
+      }
+    },
+    "unlockPdf": {
+      "slug": "unlock-pdf",
+      "title": "Deblochează PDF — Eliminare parolă PDF gratuită",
+      "metaDescription": "Deblochează un PDF online gratuit. Elimină parola dintr-un PDF a cărui parolă o ai deja, în câteva secunde, fără instalare și fără înregistrare. Rapid și sigur.",
+      "h1": "Deblochează PDF GRATUIT",
+      "subtitle": "Elimină parola dintr-un PDF pe care îl poți deschide deja: gratuit, online și sigur.",
+      "paramPlaceholder": "Introdu parola PDF-ului",
+      "uploader": {
+        "dropText": "Trage PDF-ul aici sau fă clic pentru a încărca",
+        "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
+        "button": "Deblochează PDF",
+        "converting": "Se deblochează PDF-ul…",
+        "downloadReady": "Gata! PDF-ul tău deblocat este pregatit.",
+        "download": "Descarcă PDF",
+        "errorGeneric": "Ceva nu a mers bine. Încearcă din nou.",
+        "errorFileType": "Alege un fișier PDF.",
+        "errorTooLarge": "Acest fișier este prea mare. Dimensiunea maximă este 20 MB."
+      },
+      "howTo": {
+        "heading": "Cum deblochezi un PDF gratuit",
+        "steps": [
+          {
+            "title": "Încarcă",
+            "text": "Selectează PDF-ul protejat cu parolă. Trage-l în caseta de mai sus sau răsfoiește de pe dispozitiv."
+          },
+          {
+            "title": "Introdu parola",
+            "text": "Scrie parola actuală a PDF-ului, apoi apasă „Deblochează PDF”. Parola este eliminată în câteva secunde."
+          },
+          {
+            "title": "Descarcă",
+            "text": "Descarcă PDF-ul tău deblocat: de acum se deschide fără parolă."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Întrebări frecvente",
+        "items": [
+          {
+            "q": "Cum deblochez un PDF?",
+            "a": "Încarcă PDF-ul protejat mai sus, introdu parola lui actuală, apasă „Deblochează PDF” și descarcă fișierul deblocat. Tot procesul durează câteva secunde."
+          },
+          {
+            "q": "Trebuie să știu parola?",
+            "a": "Da. Trebuie să introduci parola actuală a PDF-ului. Acest instrument elimină o parolă pe care o ai deja: nu poate deschide un fișier la care nu ai acces."
+          },
+          {
+            "q": "Puteți elimina o parolă pe care nu o știu?",
+            "a": "Nu. Nu spargem, nu ghicim și nu ocolim parole. Dacă nu poți deschide fișierul singur, nu poate fi deblocat aici."
+          },
+          {
+            "q": "Ce face de fapt deblocarea?",
+            "a": "Decriptează PDF-ul cu parola ta și salvează o copie nouă fără criptare, astfel încât fișierul se deschide de atunci fără nicio parolă."
+          },
+          {
+            "q": "Este sigur și legal?",
+            "a": "Deblocarea este sigură pentru fișierele pe care le deții sau la care ai permisiunea de a accesa. Elimină protecția doar din documente la care ai dreptul."
+          },
+          {
+            "q": "Deblocarea schimbă conținutul?",
+            "a": "Nu. Paginile, textul și imaginile rămân exact la fel: singura schimbare este eliminarea cerinței de parolă."
+          },
+          {
+            "q": "Trebuie să instalez ceva sau să mă înregistrez?",
+            "a": "Nu. PDFConvertMe rulează în întregime în browserul tău — nu ai nimic de descărcat sau de instalat și nu este nevoie de cont sau înregistrare."
+          },
+          {
+            "q": "Există o limită de dimensiune a fișierului?",
+            "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "De ce să folosești PDFConvertMe",
+        "intro": "Instrumentul nostru gratuit Deblochează PDF elimină parola dintr-un document pe care îl poți deschide deja, ca să nu fie nevoie să o scrii de fiecare dată, în câteva secunde, direct în browser, fără a instala nimic și fără a-ți partaja fișierul.",
+        "items": [
+          {
+            "title": "Privat și sigur",
+            "text": "Fiecare încărcare trece printr-o conexiune criptată (SSL) și este ștearsă automat în câteva ore. Nimeni nu îți examinează fișierele."
+          },
+          {
+            "title": "Rapid și precis",
+            "text": "Conversiile se termină în câteva secunde și păstrează tabelele, aspectul și formatarea cât mai fidel posibil."
+          },
+          {
+            "title": "Complet gratuit",
+            "text": "Fiecare instrument este gratuit, fără înregistrare, fără abonament, fără filigrane și fără limite ascunse."
+          },
+          {
+            "title": "Funcționează pe orice dispozitiv",
+            "text": "PDFConvertMe rulează în browserul tău, așa că funcționează pe Windows, Mac, Linux, Android și iOS — fără a instala nimic."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Cazuri de utilizare frecvente",
+        "items": [
+          {
+            "title": "Nu mai reintroduce parola",
+            "text": "Elimină parola dintr-un fișier pe care îl deschizi des, ca să nu o scrii de fiecare dată."
+          },
+          {
+            "title": "Înainte de editare sau îmbinare",
+            "text": "Deblochează un PDF ca alte instrumente — îmbină, împarte, convertește — să poată lucra cu el."
+          },
+          {
+            "title": "Tipărire",
+            "text": "Elimină o parolă ca fișierul să se tipărească fără o solicitare de fiecare dată."
+          },
+          {
+            "title": "Arhivare",
+            "text": "Păstrează o copie finală fără o parolă pe care ar trebui s-o ții minte ani de zile."
+          },
+          {
+            "title": "Partajare cu o echipă",
+            "text": "Scoate parola dintr-un fișier pe care oricum toată echipa ta are dreptul să-l vadă."
+          },
+          {
+            "title": "Ordonarea descărcărilor",
+            "text": "Elimină parola din extrase sau facturi pe care le-ai salvat deja în siguranță."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Sfaturi și limitări",
+        "items": [
+          {
+            "title": "Ai nevoie de parolă",
+            "text": "Acest instrument elimină o parolă pe care o cunoști deja. Nu sparge și nu ocolește parolele fișierelor pe care nu le poți deschide."
+          },
+          {
+            "title": "Doar fișierele tale",
+            "text": "Elimină protecția doar din documente pe care le deții sau pe care ai permisiunea să le deblochezi."
           },
           {
             "title": "Dimensiunea fișierului",

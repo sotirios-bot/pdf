@@ -32,7 +32,8 @@
     "pdfToJpg": "PDF'ten JPG'ye",
     "pdfToPng": "PDF'ten PNG'ye",
     "extractImages": "Görsel Çıkarma",
-    "protectPdf": "PDF Koru"
+    "protectPdf": "PDF Koru",
+    "unlockPdf": "PDF Kilidini Aç"
   },
   "footer": {
     "rights": "Tüm hakları saklıdır.",
@@ -195,6 +196,12 @@
           "id": "protectPdf",
           "name": "PDF Koru",
           "description": "Yalnızca güvendiğiniz kişiler açsın diye PDF'inize parola ekleyin.",
+          "badge": "New"
+        },
+        {
+          "id": "unlockPdf",
+          "name": "PDF Kilidini Aç",
+          "description": "Zaten açabildiğiniz bir PDF'ten parolayı kaldırın.",
           "badge": "New"
         }
       ],
@@ -3784,6 +3791,151 @@
           {
             "title": "Parolayı ayrı paylaşın",
             "text": "Gerçek koruma için parolayı, dosyanın kendisinden farklı bir kanaldan gönderin."
+          },
+          {
+            "title": "Dosya boyutu",
+            "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+          },
+          {
+            "title": "Dosyalarınız silinir",
+            "text": "Yüklenen dosyalar aktarım sırasında şifrelenir ve birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+          }
+        ]
+      }
+    },
+    "unlockPdf": {
+      "slug": "unlock-pdf",
+      "title": "PDF Kilidini Aç — Ücretsiz PDF Parola Kaldırıcı",
+      "metaDescription": "PDF kilidini çevrimiçi ücretsiz açın. Parolasına zaten sahip olduğunuz bir PDF'ten parolayı saniyeler içinde kaldırın, kurulum ve kayıt olmadan. Hızlı ve güvenli.",
+      "h1": "PDF Kilidini Aç ÜCRETSİZ",
+      "subtitle": "Zaten açabildiğiniz bir PDF'ten parolayı kaldırın: ücretsiz, çevrimiçi ve güvenli.",
+      "paramPlaceholder": "PDF'in parolasını girin",
+      "uploader": {
+        "dropText": "PDF'i buraya bırakın veya yüklemek için tıklayın",
+        "hint": "Maksimum dosya boyutu: 20 MB · Dosyanız güvenli bir şekilde işlenir",
+        "button": "PDF Kilidini Aç",
+        "converting": "PDF'inizin kilidi açılıyor…",
+        "downloadReady": "Bitti! Kilidi açılmış PDF'iniz hazır.",
+        "download": "PDF indir",
+        "errorGeneric": "Bir şeyler ters gitti. Lütfen tekrar deneyin.",
+        "errorFileType": "Lütfen bir PDF dosyası seçin.",
+        "errorTooLarge": "Bu dosya çok büyük. Maksimum boyut 20 MB'dir."
+      },
+      "howTo": {
+        "heading": "Bir PDF'in kilidi ücretsiz nasıl açılır",
+        "steps": [
+          {
+            "title": "Yükle",
+            "text": "Parolayla korunan PDF'i seçin. Yukarıdaki kutuya sürükleyin veya cihazınızdan göz atın."
+          },
+          {
+            "title": "Parolayı gir",
+            "text": "PDF'in mevcut parolasını yazın, ardından “PDF Kilidini Aç”a tıklayın. Parola saniyeler içinde kaldırılır."
+          },
+          {
+            "title": "İndir",
+            "text": "Kilidi açılmış PDF'inizi indirin: bundan böyle parolasız açılır."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Sıkça Sorulan Sorular",
+        "items": [
+          {
+            "q": "Bir PDF'in kilidini nasıl açarım?",
+            "a": "Korumalı PDF'i yukarıya yükleyin, mevcut parolasını girin, “PDF Kilidini Aç”a tıklayın ve kilidi açılmış dosyayı indirin. Tüm işlem yalnızca birkaç saniye sürer."
+          },
+          {
+            "q": "Parolayı bilmem gerekiyor mu?",
+            "a": "Evet. PDF'in mevcut parolasını girmeniz gerekir. Bu araç, zaten sahip olduğunuz bir parolayı kaldırır: erişiminiz olmayan bir dosyayı açamaz."
+          },
+          {
+            "q": "Bilmediğim bir parolayı kaldırabilir misiniz?",
+            "a": "Hayır. Parolaları kırmaz, tahmin etmez veya atlamayız. Dosyayı kendiniz açamıyorsanız burada kilidi açılamaz."
+          },
+          {
+            "q": "Kilidi açmak aslında ne yapar?",
+            "a": "PDF'i parolanızla çözer ve şifreleme olmadan yeni bir kopya kaydeder; böylece dosya bundan sonra herhangi bir parola olmadan açılır."
+          },
+          {
+            "q": "Güvenli ve yasal mı?",
+            "a": "Kilidi açmak, sahip olduğunuz veya erişmenize izin verilen dosyalar için güvenlidir. Korumayı yalnızca hakkınız olan belgelerden kaldırın."
+          },
+          {
+            "q": "Kilidi açmak içeriği değiştirir mi?",
+            "a": "Hayır. Sayfalar, metin ve görseller tam olarak aynı kalır; tek değişiklik parola gerekliliğinin kaldırılmasıdır."
+          },
+          {
+            "q": "Taranmış bir PDF'i dönüştürebilir miyim?",
+            "a": "Dönüştürücü dijital, metin tabanlı PDF'ler ile en iyi şekilde çalışır. Taranmış veya yalnızca görüntü içeren PDF'lerin metin katmanı yoktur, bu nedenle henüz dönüştürülemeyebilirler — OCR desteği planlanıyor."
+          },
+          {
+            "q": "Dönüştürebileceğim PDF sayısında bir sınır var mı?",
+            "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Neden PDFConvertMe",
+        "intro": "Ücretsiz PDF Kilidini Aç aracımız zaten açabildiğiniz bir belgeden parolayı kaldırır; böylece her seferinde yazmanız gerekmez, saniyeler içinde, doğrudan tarayıcınızda, hiçbir şey kurmadan ve dosyanızı asla paylaşmadan.",
+        "items": [
+          {
+            "title": "Gizli ve güvenli",
+            "text": "Her yükleme şifreli (SSL) bir bağlantı üzerinden geçer ve birkaç saat içinde otomatik olarak silinir. Dosyalarınızı kimse incelemez."
+          },
+          {
+            "title": "Hızlı ve doğru",
+            "text": "Dönüştürmeler saniyeler içinde biter ve tablolarınızı, düzeninizi ve biçimlendirmenizi mümkün olduğunca sadık biçimde korur."
+          },
+          {
+            "title": "Tamamen ücretsiz",
+            "text": "Her araç ücretsizdir — kayıt yok, abonelik yok, filigran yok ve gizli sınır yok."
+          },
+          {
+            "title": "Her cihazda çalışır",
+            "text": "PDFConvertMe tarayıcınızda çalışır, bu yüzden Windows, Mac, Linux, Android ve iOS'ta çalışır — hiçbir şey kurmadan."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Yaygın kullanım alanları",
+        "items": [
+          {
+            "title": "Parolayı tekrar tekrar girmeyi bırak",
+            "text": "Sık açtığınız bir dosyadan parolayı kaldırın, böylece her seferinde yazmanız gerekmez."
+          },
+          {
+            "title": "Düzenleme veya birleştirmeden önce",
+            "text": "Bir PDF'in kilidini açın ki diğer araçlar — birleştir, böl, dönüştür — üzerinde çalışabilsin."
+          },
+          {
+            "title": "Yazdırma",
+            "text": "Dosya her seferinde bir istem olmadan yazdırılsın diye bir parolayı kaldırın."
+          },
+          {
+            "title": "Arşivleme",
+            "text": "Yıllarca hatırlamanız gereken bir parola olmadan nihai bir kopya saklayın."
+          },
+          {
+            "title": "Ekiple paylaşma",
+            "text": "Ekibinizin zaten görmeye yetkili olduğu bir dosyadan parolayı kaldırın."
+          },
+          {
+            "title": "İndirilenleri düzenleme",
+            "text": "Zaten güvenle kaydettiğiniz ekstre veya faturalardan parolayı kaldırın."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "İpuçları ve sınırlamalar",
+        "items": [
+          {
+            "title": "Parolaya ihtiyacınız var",
+            "text": "Bu araç, zaten bildiğiniz bir parolayı kaldırır. Açamadığınız dosyalardaki parolaları kırmaz veya atlamaz."
+          },
+          {
+            "title": "Yalnızca kendi dosyalarınız",
+            "text": "Korumayı yalnızca sahip olduğunuz veya kilidini açmaya izniniz olan belgelerden kaldırın."
           },
           {
             "title": "Dosya boyutu",

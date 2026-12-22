@@ -32,7 +32,8 @@
     "pdfToJpg": "PDF para JPG",
     "pdfToPng": "PDF para PNG",
     "extractImages": "Extrair imagens",
-    "protectPdf": "Proteger PDF"
+    "protectPdf": "Proteger PDF",
+    "unlockPdf": "Desbloquear PDF"
   },
   "footer": {
     "rights": "Todos os direitos reservados.",
@@ -195,6 +196,12 @@
           "id": "protectPdf",
           "name": "Proteger PDF",
           "description": "Adicione uma senha para que só quem você decidir abra seu PDF.",
+          "badge": "New"
+        },
+        {
+          "id": "unlockPdf",
+          "name": "Desbloquear PDF",
+          "description": "Remova a senha de um PDF que você já consegue abrir.",
           "badge": "New"
         }
       ],
@@ -3622,6 +3629,151 @@
           {
             "title": "Compartilhe a senha separadamente",
             "text": "Para proteção real, envie a senha por um canal diferente do próprio arquivo."
+          },
+          {
+            "title": "Tamanho do arquivo",
+            "text": "Cada arquivo pode ter até 20 MB. Ao juntar vários PDFs, o total combinado pode chegar a 40 MB."
+          },
+          {
+            "title": "Seus arquivos são excluídos",
+            "text": "Os arquivos enviados são criptografados em trânsito e removidos automaticamente dos nossos servidores em algumas horas."
+          }
+        ]
+      }
+    },
+    "unlockPdf": {
+      "slug": "unlock-pdf",
+      "title": "Desbloquear PDF — Remover senha de PDF grátis",
+      "metaDescription": "Desbloqueie um PDF online grátis. Remova a senha de um PDF do qual você já tem a senha, em segundos, sem instalar nada nem se cadastrar. Rápido e seguro.",
+      "h1": "Desbloquear PDF GRÁTIS",
+      "subtitle": "Remova a senha de um PDF que você já consegue abrir: grátis, online e seguro.",
+      "paramPlaceholder": "Digite a senha do PDF",
+      "uploader": {
+        "dropText": "Solte seu PDF aqui ou clique para enviar",
+        "hint": "Tamanho máximo do arquivo: 20 MB · Seu arquivo é processado com segurança",
+        "button": "Desbloquear PDF",
+        "converting": "Desbloqueando seu PDF…",
+        "downloadReady": "Pronto! Seu PDF desbloqueado está pronto.",
+        "download": "Baixar PDF",
+        "errorGeneric": "Algo deu errado. Tente novamente.",
+        "errorFileType": "Escolha um arquivo PDF.",
+        "errorTooLarge": "Esse arquivo é muito grande. O tamanho máximo é 20 MB."
+      },
+      "howTo": {
+        "heading": "Como desbloquear um PDF grátis",
+        "steps": [
+          {
+            "title": "Enviar",
+            "text": "Selecione o PDF protegido por senha. Arraste-o para a caixa acima ou procure no seu dispositivo."
+          },
+          {
+            "title": "Digite a senha",
+            "text": "Digite a senha atual do PDF e clique em “Desbloquear PDF”. A senha é removida em segundos."
+          },
+          {
+            "title": "Baixar",
+            "text": "Baixe seu PDF desbloqueado: de agora em diante ele abre sem senha."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Perguntas frequentes",
+        "items": [
+          {
+            "q": "Como desbloqueio um PDF?",
+            "a": "Envie o PDF protegido acima, digite sua senha atual, clique em “Desbloquear PDF” e baixe o arquivo desbloqueado. Todo o processo leva alguns segundos."
+          },
+          {
+            "q": "Preciso saber a senha?",
+            "a": "Sim. Você precisa digitar a senha atual do PDF. Esta ferramenta remove uma senha que você já tem: ela não pode abrir um arquivo ao qual você não tem acesso."
+          },
+          {
+            "q": "Vocês conseguem remover uma senha que eu não sei?",
+            "a": "Não. Não quebramos, adivinhamos nem contornamos senhas. Se você mesmo não consegue abrir o arquivo, ele não pode ser desbloqueado aqui."
+          },
+          {
+            "q": "O que o desbloqueio faz de fato?",
+            "a": "Descriptografa o PDF com sua senha e salva uma nova cópia sem criptografia, de modo que o arquivo abre a partir daí sem nenhuma senha."
+          },
+          {
+            "q": "É seguro e legal?",
+            "a": "Desbloquear é seguro para arquivos que você possui ou tem permissão de acessar. Remova a proteção só de documentos aos quais você tem direito."
+          },
+          {
+            "q": "O desbloqueio muda o conteúdo?",
+            "a": "Não. As páginas, o texto e as imagens continuam exatamente iguais: a única mudança é que a exigência de senha é removida."
+          },
+          {
+            "q": "Preciso instalar algo ou me cadastrar?",
+            "a": "Não. O PDFConvertMe roda inteiramente no seu navegador: não há nada para baixar ou instalar, e nenhuma conta ou cadastro é necessário."
+          },
+          {
+            "q": "Há um limite de tamanho de arquivo?",
+            "a": "Cada arquivo pode ter até 20 MB. Ao juntar vários PDFs, o total combinado pode chegar a 40 MB."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Por que usar o PDFConvertMe",
+        "intro": "Nossa ferramenta gratuita Desbloquear PDF remove a senha de um documento que você já consegue abrir, para não precisar digitá-la toda vez, em segundos, no navegador, sem instalar nada e sem compartilhar seu arquivo.",
+        "items": [
+          {
+            "title": "Privado e seguro",
+            "text": "Cada envio trafega por uma conexão criptografada (SSL) e é removido automaticamente em algumas horas. Ninguém revisa seus arquivos."
+          },
+          {
+            "title": "Rápido e preciso",
+            "text": "As conversões terminam em segundos e preservam suas tabelas, layout e formatação com a maior fidelidade possível."
+          },
+          {
+            "title": "Totalmente grátis",
+            "text": "Todas as ferramentas são grátis, sem cadastro, sem assinatura, sem marcas d'água e sem limites ocultos."
+          },
+          {
+            "title": "Funciona em todos os dispositivos",
+            "text": "O PDFConvertMe roda no seu navegador, então funciona no Windows, Mac, Linux, Android e iOS, sem instalar nada."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Casos de uso comuns",
+        "items": [
+          {
+            "title": "Pare de digitar a senha",
+            "text": "Remova a senha de um arquivo que você abre com frequência para não precisar digitá-la toda vez."
+          },
+          {
+            "title": "Antes de editar ou juntar",
+            "text": "Desbloqueie um PDF para que outras ferramentas —juntar, dividir, converter— possam trabalhar com ele."
+          },
+          {
+            "title": "Impressão",
+            "text": "Remova uma senha para o arquivo imprimir sem um aviso toda vez."
+          },
+          {
+            "title": "Arquivamento",
+            "text": "Guarde uma cópia final sem uma senha que você teria de lembrar por anos."
+          },
+          {
+            "title": "Compartilhar com a equipe",
+            "text": "Tire a senha de um arquivo que toda a sua equipe já tem permissão para ver."
+          },
+          {
+            "title": "Organizar downloads",
+            "text": "Remova a senha de extratos ou contas que você já salvou com segurança."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Dicas e limitações",
+        "items": [
+          {
+            "title": "Você precisa da senha",
+            "text": "Esta ferramenta remove uma senha que você já conhece. Ela não quebra nem contorna senhas de arquivos que você não consegue abrir."
+          },
+          {
+            "title": "Apenas seus próprios arquivos",
+            "text": "Remova a proteção só de documentos que você possui ou tem permissão para desbloquear."
           },
           {
             "title": "Tamanho do arquivo",

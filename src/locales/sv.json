@@ -32,7 +32,8 @@
     "pdfToJpg": "PDF till JPG",
     "pdfToPng": "PDF till PNG",
     "extractImages": "Extrahera bilder",
-    "protectPdf": "Skydda PDF"
+    "protectPdf": "Skydda PDF",
+    "unlockPdf": "Lås upp PDF"
   },
   "footer": {
     "rights": "Med ensamrätt.",
@@ -195,6 +196,12 @@
           "id": "protectPdf",
           "name": "Skydda PDF",
           "description": "Lägg till ett lösenord så att bara de du väljer öppnar din PDF.",
+          "badge": "New"
+        },
+        {
+          "id": "unlockPdf",
+          "name": "Lås upp PDF",
+          "description": "Ta bort lösenordet från en PDF som du redan kan öppna.",
           "badge": "New"
         }
       ],
@@ -3622,6 +3629,151 @@
           {
             "title": "Dela lösenordet separat",
             "text": "För verkligt skydd, skicka lösenordet via en annan kanal än själva filen."
+          },
+          {
+            "title": "Filstorlek",
+            "text": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
+          },
+          {
+            "title": "Dina filer raderas",
+            "text": "Uppladdade filer krypteras under överföringen och raderas automatiskt från våra servrar inom några timmar."
+          }
+        ]
+      }
+    },
+    "unlockPdf": {
+      "slug": "unlock-pdf",
+      "title": "Lås upp PDF — Gratis borttagning av PDF-lösenord",
+      "metaDescription": "Lås upp en PDF online gratis. Ta bort lösenordet från en PDF vars lösenord du redan har, på några sekunder, utan installation och utan registrering. Snabbt och säkert.",
+      "h1": "Lås upp PDF GRATIS",
+      "subtitle": "Ta bort lösenordet från en PDF som du redan kan öppna: gratis, online och säkert.",
+      "paramPlaceholder": "Ange PDF:ens lösenord",
+      "uploader": {
+        "dropText": "Släpp din PDF här eller klicka för att ladda upp",
+        "hint": "Maximal filstorlek: 20 MB · Din fil behandlas säkert",
+        "button": "Lås upp PDF",
+        "converting": "Låser upp din PDF…",
+        "downloadReady": "Klart! Din upplåsta PDF är redo.",
+        "download": "Ladda ner PDF",
+        "errorGeneric": "Något gick fel. Försök igen.",
+        "errorFileType": "Välj en PDF-fil.",
+        "errorTooLarge": "Den filen är för stor. Maxstorleken är 20 MB."
+      },
+      "howTo": {
+        "heading": "Så låser du upp en PDF gratis",
+        "steps": [
+          {
+            "title": "Ladda upp",
+            "text": "Välj den lösenordsskyddade PDF:en. Dra den till rutan ovan eller bläddra från din enhet."
+          },
+          {
+            "title": "Ange lösenordet",
+            "text": "Skriv PDF:ens nuvarande lösenord och klicka på ”Lås upp PDF”. Lösenordet tas bort på några sekunder."
+          },
+          {
+            "title": "Ladda ner",
+            "text": "Ladda ner din upplåsta PDF: den öppnas nu utan lösenord."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Vanliga frågor",
+        "items": [
+          {
+            "q": "Hur låser jag upp en PDF?",
+            "a": "Ladda upp den skyddade PDF:en ovan, ange dess nuvarande lösenord, klicka på ”Lås upp PDF” och ladda ner den upplåsta filen. Hela processen tar bara några sekunder."
+          },
+          {
+            "q": "Måste jag känna till lösenordet?",
+            "a": "Ja. Du måste ange PDF:ens nuvarande lösenord. Det här verktyget tar bort ett lösenord du redan har: det kan inte öppna en fil som du är utelåst från."
+          },
+          {
+            "q": "Kan ni ta bort ett lösenord jag inte känner till?",
+            "a": "Nej. Vi knäcker, gissar eller kringgår inte lösenord. Om du inte kan öppna filen själv kan den inte låsas upp här."
+          },
+          {
+            "q": "Vad gör upplåsningen egentligen?",
+            "a": "Den dekrypterar PDF:en med ditt lösenord och sparar en ny kopia utan kryptering, så att filen därefter öppnas utan något lösenord."
+          },
+          {
+            "q": "Är det säkert och lagligt?",
+            "a": "Att låsa upp är säkert för filer du äger eller har tillåtelse att öppna. Ta bara bort skyddet från dokument du har rätt till."
+          },
+          {
+            "q": "Ändrar upplåsningen innehållet?",
+            "a": "Nej. Sidorna, texten och bilderna förblir exakt desamma: den enda ändringen är att lösenordskravet tas bort."
+          },
+          {
+            "q": "Behöver jag installera något eller registrera mig?",
+            "a": "Nej. PDFConvertMe körs helt i din webbläsare — det finns inget att ladda ner eller installera, och inget konto eller någon registrering krävs."
+          },
+          {
+            "q": "Finns det en gräns för filstorleken?",
+            "a": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Varför PDFConvertMe",
+        "intro": "Vårt gratis verktyg Lås upp PDF tar bort lösenordet från ett dokument som du redan kan öppna, så att du inte behöver skriva det varje gång, på några sekunder, direkt i webbläsaren, utan att installera något och utan att dela din fil.",
+        "items": [
+          {
+            "title": "Privat och säkert",
+            "text": "Varje uppladdning går via en krypterad (SSL) anslutning och raderas automatiskt inom några timmar. Ingen granskar dina filer."
+          },
+          {
+            "title": "Snabbt och exakt",
+            "text": "Konverteringar är klara på några sekunder och bevarar dina tabeller, din layout och formatering så troget som möjligt."
+          },
+          {
+            "title": "Helt gratis",
+            "text": "Varje verktyg är gratis, utan registrering, utan prenumeration, utan vattenstämplar och utan dolda gränser."
+          },
+          {
+            "title": "Fungerar på alla enheter",
+            "text": "PDFConvertMe körs i din webbläsare, så det fungerar på Windows, Mac, Linux, Android och iOS — utan att installera något."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Vanliga användningsområden",
+        "items": [
+          {
+            "title": "Slipp skriva lösenordet igen",
+            "text": "Ta bort lösenordet från en fil du ofta öppnar så att du inte behöver skriva det varje gång."
+          },
+          {
+            "title": "Före redigering eller sammanfogning",
+            "text": "Lås upp en PDF så att andra verktyg — sammanfoga, dela, konvertera — kan arbeta med den."
+          },
+          {
+            "title": "Utskrift",
+            "text": "Ta bort ett lösenord så att filen skrivs ut utan en fråga varje gång."
+          },
+          {
+            "title": "Arkivering",
+            "text": "Behåll en slutlig kopia utan ett lösenord du annars skulle behöva minnas i åratal."
+          },
+          {
+            "title": "Dela med ett team",
+            "text": "Ta bort lösenordet från en fil som hela ditt team ändå har rätt att se."
+          },
+          {
+            "title": "Rensa nedladdningar",
+            "text": "Ta bort lösenordet från kontoutdrag eller fakturor som du redan sparat säkert."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips och begränsningar",
+        "items": [
+          {
+            "title": "Du behöver lösenordet",
+            "text": "Det här verktyget tar bort ett lösenord som du redan känner till. Det knäcker eller kringgår inte lösenord på filer du inte kan öppna."
+          },
+          {
+            "title": "Endast dina egna filer",
+            "text": "Ta bara bort skyddet från dokument som du äger eller har tillåtelse att låsa upp."
           },
           {
             "title": "Filstorlek",

@@ -32,7 +32,8 @@
     "pdfToJpg": "PDF in JPG",
     "pdfToPng": "PDF in PNG",
     "extractImages": "Bilder extrahieren",
-    "protectPdf": "PDF schützen"
+    "protectPdf": "PDF schützen",
+    "unlockPdf": "PDF entsperren"
   },
   "footer": {
     "rights": "Alle Rechte vorbehalten.",
@@ -195,6 +196,12 @@
           "id": "protectPdf",
           "name": "PDF schützen",
           "description": "Fügen Sie ein Passwort hinzu, damit nur bestimmte Personen Ihr PDF öffnen.",
+          "badge": "New"
+        },
+        {
+          "id": "unlockPdf",
+          "name": "PDF entsperren",
+          "description": "Entfernen Sie das Passwort aus einem PDF, das Sie bereits öffnen können.",
           "badge": "New"
         }
       ],
@@ -3622,6 +3629,151 @@
           {
             "title": "Teilen Sie das Passwort separat",
             "text": "Für echten Schutz senden Sie das Passwort über einen anderen Kanal als die Datei selbst."
+          },
+          {
+            "title": "Dateigröße",
+            "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
+          },
+          {
+            "title": "Ihre Dateien werden gelöscht",
+            "text": "Hochgeladene Dateien werden bei der Übertragung verschlüsselt und innerhalb weniger Stunden automatisch von unseren Servern gelöscht."
+          }
+        ]
+      }
+    },
+    "unlockPdf": {
+      "slug": "unlock-pdf",
+      "title": "PDF entsperren — Kostenloser PDF-Passwort-Entferner",
+      "metaDescription": "Entsperren Sie ein PDF online kostenlos. Entfernen Sie das Passwort aus einem PDF, dessen Passwort Sie bereits haben, in Sekunden, ohne Installation und ohne Anmeldung. Schnell und sicher.",
+      "h1": "PDF entsperren KOSTENLOS",
+      "subtitle": "Entfernen Sie das Passwort aus einem PDF, das Sie bereits öffnen können: kostenlos, online und sicher.",
+      "paramPlaceholder": "Passwort des PDFs eingeben",
+      "uploader": {
+        "dropText": "PDF hier ablegen oder zum Hochladen klicken",
+        "hint": "Maximale Dateigröße: 20 MB · Ihre Datei wird sicher verarbeitet",
+        "button": "PDF entsperren",
+        "converting": "Ihr PDF wird entsperrt…",
+        "downloadReady": "Fertig! Ihr entsperrtes PDF ist bereit.",
+        "download": "PDF herunterladen",
+        "errorGeneric": "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut.",
+        "errorFileType": "Bitte wählen Sie eine PDF-Datei.",
+        "errorTooLarge": "Diese Datei ist zu groß. Die maximale Größe beträgt 20 MB."
+      },
+      "howTo": {
+        "heading": "PDF kostenlos entsperren",
+        "steps": [
+          {
+            "title": "Hochladen",
+            "text": "Wählen Sie das passwortgeschützte PDF. Ziehen Sie es in das Feld oben oder suchen Sie es auf Ihrem Gerät."
+          },
+          {
+            "title": "Passwort eingeben",
+            "text": "Geben Sie das aktuelle Passwort des PDFs ein und klicken Sie auf „PDF entsperren“. Das Passwort wird in Sekunden entfernt."
+          },
+          {
+            "title": "Herunterladen",
+            "text": "Laden Sie Ihr entsperrtes PDF herunter: Es öffnet sich von nun an ohne Passwort."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Häufig gestellte Fragen",
+        "items": [
+          {
+            "q": "Wie entsperre ich ein PDF?",
+            "a": "Laden Sie das geschützte PDF oben hoch, geben Sie sein aktuelles Passwort ein, klicken Sie auf „PDF entsperren“ und laden Sie die entsperrte Datei herunter. Der ganze Vorgang dauert nur Sekunden."
+          },
+          {
+            "q": "Muss ich das Passwort kennen?",
+            "a": "Ja. Sie müssen das aktuelle Passwort des PDFs eingeben. Dieses Tool entfernt ein Passwort, das Sie bereits haben: Es kann keine Datei öffnen, zu der Sie keinen Zugang haben."
+          },
+          {
+            "q": "Können Sie ein Passwort entfernen, das ich nicht kenne?",
+            "a": "Nein. Wir knacken, raten oder umgehen keine Passwörter. Wenn Sie die Datei nicht selbst öffnen können, lässt sie sich hier nicht entsperren."
+          },
+          {
+            "q": "Was macht das Entsperren genau?",
+            "a": "Es entschlüsselt das PDF mit Ihrem Passwort und speichert eine neue Kopie ohne Verschlüsselung, sodass sich die Datei danach ohne jedes Passwort öffnet."
+          },
+          {
+            "q": "Ist es sicher und legal?",
+            "a": "Entsperren ist sicher für Dateien, die Ihnen gehören oder auf die Sie zugreifen dürfen. Entfernen Sie den Schutz nur von Dokumenten, zu denen Sie berechtigt sind."
+          },
+          {
+            "q": "Ändert das Entsperren den Inhalt?",
+            "a": "Nein. Seiten, Text und Bilder bleiben exakt gleich, die einzige Änderung ist, dass die Passwortabfrage entfernt wird."
+          },
+          {
+            "q": "Muss ich etwas installieren oder mich registrieren?",
+            "a": "Nein. PDFConvertMe läuft vollständig in Ihrem Browser – es gibt nichts herunterzuladen oder zu installieren, und es ist kein Konto und keine Registrierung erforderlich."
+          },
+          {
+            "q": "Gibt es eine Dateigrößenbeschränkung?",
+            "a": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Warum PDFConvertMe",
+        "intro": "Unser kostenloses Werkzeug PDF entsperren entfernt das Passwort aus einem Dokument, das Sie bereits öffnen können, damit Sie es nicht jedes Mal eingeben müssen, in Sekunden, direkt im Browser, ohne Installation und ohne Ihre Datei je weiterzugeben.",
+        "items": [
+          {
+            "title": "Privat und sicher",
+            "text": "Jeder Upload läuft über eine verschlüsselte (SSL) Verbindung und wird innerhalb weniger Stunden automatisch gelöscht. Niemand sieht Ihre Dateien ein."
+          },
+          {
+            "title": "Schnell und genau",
+            "text": "Konvertierungen sind in Sekunden fertig und erhalten Ihre Tabellen, Ihr Layout und Ihre Formatierung so originalgetreu wie möglich."
+          },
+          {
+            "title": "Völlig kostenlos",
+            "text": "Jedes Werkzeug ist kostenlos – ohne Registrierung, ohne Abonnement, ohne Wasserzeichen und ohne versteckte Grenzen."
+          },
+          {
+            "title": "Funktioniert auf jedem Gerät",
+            "text": "PDFConvertMe läuft in Ihrem Browser und funktioniert daher unter Windows, Mac, Linux, Android und iOS – ganz ohne Installation."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Häufige Anwendungsfälle",
+        "items": [
+          {
+            "title": "Nicht mehr ständig das Passwort eingeben",
+            "text": "Entfernen Sie das Passwort aus einer häufig geöffneten Datei, damit Sie es nicht jedes Mal eintippen müssen."
+          },
+          {
+            "title": "Vor dem Bearbeiten oder Zusammenführen",
+            "text": "Entsperren Sie ein PDF, damit andere Tools – zusammenführen, teilen, konvertieren – damit arbeiten können."
+          },
+          {
+            "title": "Drucken",
+            "text": "Entfernen Sie ein Passwort, damit die Datei ohne jedes Mal eine Abfrage druckt."
+          },
+          {
+            "title": "Archivierung",
+            "text": "Bewahren Sie eine endgültige Kopie ohne ein Passwort auf, das Sie sich jahrelang merken müssten."
+          },
+          {
+            "title": "Mit einem Team teilen",
+            "text": "Nehmen Sie das Passwort von einer Datei, die Ihr Team ohnehin sehen darf."
+          },
+          {
+            "title": "Downloads aufräumen",
+            "text": "Entfernen Sie das Passwort aus Auszügen oder Rechnungen, die Sie bereits sicher gespeichert haben."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tipps und Grenzen",
+        "items": [
+          {
+            "title": "Sie brauchen das Passwort",
+            "text": "Dieses Tool entfernt ein Passwort, das Sie bereits kennen. Es knackt oder umgeht keine Passwörter von Dateien, die Sie nicht öffnen können."
+          },
+          {
+            "title": "Nur Ihre eigenen Dateien",
+            "text": "Entfernen Sie den Schutz nur von Dokumenten, die Ihnen gehören oder die Sie entsperren dürfen."
           },
           {
             "title": "Dateigröße",
