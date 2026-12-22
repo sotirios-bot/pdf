@@ -700,6 +700,98 @@
           {
             "q": "Funziona su Windows, Mac e dispositivi mobili?",
             "a": "Sì. PDFConvertMe funziona interamente nel tuo browser, quindi funziona su qualsiasi sistema operativo o dispositivo: Windows, Mac, Linux, Android e iOS."
+          },
+          {
+            "q": "Devo installare qualcosa o registrarmi?",
+            "a": "No. PDFConvertMe gira interamente nel tuo browser: non c'è nulla da scaricare o installare e non serve alcun account né registrazione."
+          },
+          {
+            "q": "C'è un limite di dimensione del file?",
+            "a": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
+          },
+          {
+            "q": "Quali formati immagine posso usare?",
+            "a": "Questo strumento accetta immagini JPG e JPEG. Per le immagini PNG usa il nostro strumento PNG in PDF."
+          },
+          {
+            "q": "Posso mettere più immagini in un PDF?",
+            "a": "Questo strumento converte un'immagine per PDF. Per combinarne più, converti ciascuna e poi uniscile con il nostro strumento Unisci PDF."
+          },
+          {
+            "q": "L'intera immagine entrerà nella pagina?",
+            "a": "Sì. La tua immagine viene ridimensionata per adattarsi a una pagina pulita mantenendo le proporzioni, quindi nulla viene tagliato o stirato."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Perché usare PDFConvertMe",
+        "intro": "Il nostro convertitore gratuito da JPG a PDF trasforma le tue foto e immagini in un PDF pulito e condivisibile — in pochi secondi, direttamente nel browser, senza installare nulla e senza condividere la tua immagine.",
+        "items": [
+          {
+            "title": "Privato e sicuro",
+            "text": "Ogni caricamento viaggia su una connessione cifrata (SSL) e viene eliminato automaticamente entro poche ore. Nessuno esamina i tuoi file."
+          },
+          {
+            "title": "Veloce e preciso",
+            "text": "Le conversioni finiscono in pochi secondi e conservano tabelle, impaginazione e formattazione il più fedelmente possibile."
+          },
+          {
+            "title": "Completamente gratis",
+            "text": "Ogni strumento è gratis, senza registrazione, senza abbonamento, senza filigrane e senza limiti nascosti."
+          },
+          {
+            "title": "Funziona su ogni dispositivo",
+            "text": "PDFConvertMe gira nel tuo browser, quindi funziona su Windows, Mac, Linux, Android e iOS, senza installare nulla."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Casi d'uso comuni",
+        "items": [
+          {
+            "title": "Documenti e identità",
+            "text": "Trasforma la foto del passaporto, della carta d'identità o di un modulo firmato in un PDF da inviare o caricare."
+          },
+          {
+            "title": "Ricevute e spese",
+            "text": "Fotografa una ricevuta e salvala come PDF per note spese, contabilità o garanzie."
+          },
+          {
+            "title": "Portfolio e prove",
+            "text": "Metti opere, screenshot o foto di prodotti in un PDF da inviare come portfolio o prova."
+          },
+          {
+            "title": "Candidature e moduli",
+            "text": "Allega una foto dove è richiesto un PDF: molti portali accettano i PDF ma non le immagini sciolte."
+          },
+          {
+            "title": "Appunti e lavagne",
+            "text": "Salva la foto di appunti scritti a mano o di una lavagna come PDF da archiviare e ritrovare."
+          },
+          {
+            "title": "Stampa",
+            "text": "Inserisci un'immagine in una pagina PDF della giusta dimensione così da stamparla pulita e in scala."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Consigli e limiti",
+        "items": [
+          {
+            "title": "Ideale con i PDF digitali",
+            "text": "Lo strumento funziona meglio con i PDF digitali basati su testo. I PDF scansionati o composti solo da immagini non hanno un livello di testo, quindi potrebbero non convertirsi ancora — il supporto OCR è previsto."
+          },
+          {
+            "title": "Dimensione del file",
+            "text": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
+          },
+          {
+            "title": "I tuoi file vengono eliminati",
+            "text": "I file caricati sono cifrati durante il trasferimento ed eliminati automaticamente dai nostri server entro poche ore."
+          },
+          {
+            "title": "Qualità dell'immagine",
+            "text": "La tua immagine viene incorporata a piena qualità e ridimensionata per adattarsi alla pagina senza distorsioni."
           }
         ]
       }

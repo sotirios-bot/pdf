@@ -700,6 +700,98 @@
           {
             "q": "Funcționează pe Windows, Mac și mobil?",
             "a": "Da. PDFConvertMe rulează în întregime în browserul tău, așa că funcționează pe orice sistem de operare sau dispozitiv — Windows, Mac, Linux, Android și iOS."
+          },
+          {
+            "q": "Trebuie să instalez ceva sau să mă înregistrez?",
+            "a": "Nu. PDFConvertMe rulează în întregime în browserul tău — nu ai nimic de descărcat sau de instalat și nu este nevoie de cont sau înregistrare."
+          },
+          {
+            "q": "Există o limită de dimensiune a fișierului?",
+            "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+          },
+          {
+            "q": "Ce formate de imagine pot folosi?",
+            "a": "Acest instrument acceptă imagini JPG și JPEG. Pentru imagini PNG, folosește instrumentul nostru PNG în PDF."
+          },
+          {
+            "q": "Pot pune mai multe imagini într-un PDF?",
+            "a": "Acest instrument convertește câte o imagine pe PDF. Pentru a combina mai multe, convertește fiecare și apoi îmbină-le cu instrumentul Îmbină PDF."
+          },
+          {
+            "q": "Va încăpea toată imaginea pe pagină?",
+            "a": "Da. Imaginea ta este scalată ca să încapă pe o pagină curată păstrându-și proporțiile, așa că nimic nu este tăiat sau întins."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "De ce să folosești PDFConvertMe",
+        "intro": "Convertorul nostru gratuit JPG în PDF transformă fotografiile și imaginile tale într-un PDF curat, ușor de partajat — în câteva secunde, direct în browser, fără a instala nimic și fără a-ți partaja imaginea.",
+        "items": [
+          {
+            "title": "Privat și sigur",
+            "text": "Fiecare încărcare trece printr-o conexiune criptată (SSL) și este ștearsă automat în câteva ore. Nimeni nu îți examinează fișierele."
+          },
+          {
+            "title": "Rapid și precis",
+            "text": "Conversiile se termină în câteva secunde și păstrează tabelele, aspectul și formatarea cât mai fidel posibil."
+          },
+          {
+            "title": "Complet gratuit",
+            "text": "Fiecare instrument este gratuit, fără înregistrare, fără abonament, fără filigrane și fără limite ascunse."
+          },
+          {
+            "title": "Funcționează pe orice dispozitiv",
+            "text": "PDFConvertMe rulează în browserul tău, așa că funcționează pe Windows, Mac, Linux, Android și iOS — fără a instala nimic."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Cazuri de utilizare frecvente",
+        "items": [
+          {
+            "title": "Acte și identitate",
+            "text": "Transformă fotografia pașaportului, a cărții de identitate sau a unui formular semnat într-un PDF de trimis sau încărcat."
+          },
+          {
+            "title": "Bonuri și cheltuieli",
+            "text": "Fotografiază un bon și salvează-l ca PDF pentru deconturi, contabilitate sau garanții."
+          },
+          {
+            "title": "Portofolii și dovezi",
+            "text": "Pune lucrări, capturi de ecran sau fotografii de produs într-un PDF de trimis ca portofoliu sau dovadă."
+          },
+          {
+            "title": "Cereri și formulare",
+            "text": "Atașează o fotografie unde se cere un PDF — multe portaluri acceptă PDF-uri, dar nu imagini separate."
+          },
+          {
+            "title": "Notițe și table",
+            "text": "Salvează o fotografie a notițelor scrise de mână sau a unei table ca PDF pe care îl poți arhiva și regăsi."
+          },
+          {
+            "title": "Tipărire",
+            "text": "Așază o imagine pe o pagină PDF de dimensiunea potrivită ca să se tipărească curat și la scara corectă."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Sfaturi și limitări",
+        "items": [
+          {
+            "title": "Cel mai bine cu PDF-uri digitale",
+            "text": "Instrumentul funcționează cel mai bine cu PDF-uri digitale bazate pe text. PDF-urile scanate sau care conțin doar imagini nu au un strat de text, așa că este posibil să nu se convertească încă — suportul OCR este planificat."
+          },
+          {
+            "title": "Dimensiunea fișierului",
+            "text": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+          },
+          {
+            "title": "Fișierele tale sunt șterse",
+            "text": "Fișierele încărcate sunt criptate în tranzit și șterse automat de pe serverele noastre în câteva ore."
+          },
+          {
+            "title": "Calitatea imaginii",
+            "text": "Imaginea ta este încorporată la calitate maximă și scalată ca să încapă pe pagină fără distorsiune."
           }
         ]
       }

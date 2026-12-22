@@ -700,6 +700,98 @@
           {
             "q": "Windows, Mac ve mobil cihazlarda çalışır mı?",
             "a": "Evet. PDFConvertMe tamamen tarayıcınızda çalışır, bu nedenle herhangi bir işletim sistemi veya cihazda — Windows, Mac, Linux, Android ve iOS — çalışır."
+          },
+          {
+            "q": "Taranmış bir PDF'i dönüştürebilir miyim?",
+            "a": "Dönüştürücü dijital, metin tabanlı PDF'ler ile en iyi şekilde çalışır. Taranmış veya yalnızca görüntü içeren PDF'lerin metin katmanı yoktur, bu nedenle henüz dönüştürülemeyebilirler — OCR desteği planlanıyor."
+          },
+          {
+            "q": "Dönüştürebileceğim PDF sayısında bir sınır var mı?",
+            "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+          },
+          {
+            "q": "Hangi görsel biçimlerini kullanabilirim?",
+            "a": "Bu araç JPG ve JPEG görselleri kabul eder. PNG görseller için PNG'den PDF'e aracımızı kullanın."
+          },
+          {
+            "q": "Birden fazla görseli tek PDF'e koyabilir miyim?",
+            "a": "Bu araç her görseli bir PDF'e dönüştürür. Birkaçını birleştirmek için her birini dönüştürüp sonra PDF Birleştir aracıyla birleştirin."
+          },
+          {
+            "q": "Görselin tamamı sayfaya sığar mı?",
+            "a": "Evet. Görseliniz oranları korunarak temiz bir sayfaya sığacak şekilde ölçeklenir, böylece hiçbir şey kırpılmaz veya gerilmez."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Neden PDFConvertMe",
+        "intro": "Ücretsiz JPG'den PDF'e dönüştürücümüz fotoğraflarınızı ve görsellerinizi temiz, paylaşılabilir bir PDF'e dönüştürür — saniyeler içinde, doğrudan tarayıcınızda, hiçbir şey kurmadan ve görselinizi asla paylaşmadan.",
+        "items": [
+          {
+            "title": "Gizli ve güvenli",
+            "text": "Her yükleme şifreli (SSL) bir bağlantı üzerinden geçer ve birkaç saat içinde otomatik olarak silinir. Dosyalarınızı kimse incelemez."
+          },
+          {
+            "title": "Hızlı ve doğru",
+            "text": "Dönüştürmeler saniyeler içinde biter ve tablolarınızı, düzeninizi ve biçimlendirmenizi mümkün olduğunca sadık biçimde korur."
+          },
+          {
+            "title": "Tamamen ücretsiz",
+            "text": "Her araç ücretsizdir — kayıt yok, abonelik yok, filigran yok ve gizli sınır yok."
+          },
+          {
+            "title": "Her cihazda çalışır",
+            "text": "PDFConvertMe tarayıcınızda çalışır, bu yüzden Windows, Mac, Linux, Android ve iOS'ta çalışır — hiçbir şey kurmadan."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Yaygın kullanım alanları",
+        "items": [
+          {
+            "title": "Kimlik ve belgeler",
+            "text": "Pasaport, kimlik veya imzalı bir formun fotoğrafını; gönderilecek ya da yüklenecek düzgün bir PDF'e dönüştürün."
+          },
+          {
+            "title": "Fişler ve masraflar",
+            "text": "Bir fişin fotoğrafını çekin ve masraf bildirimi, muhasebe ya da garanti için PDF olarak kaydedin."
+          },
+          {
+            "title": "Portföyler ve kanıtlar",
+            "text": "Çalışmaları, ekran görüntülerini veya ürün fotoğraflarını; portföy ya da kanıt olarak göndermek için PDF'e koyun."
+          },
+          {
+            "title": "Başvurular ve formlar",
+            "text": "PDF istenen yere bir fotoğraf ekleyin — birçok portal PDF kabul eder ama ayrı görselleri etmez."
+          },
+          {
+            "title": "Notlar ve beyaz tahtalar",
+            "text": "El yazısı notların veya bir beyaz tahtanın fotoğrafını; dosyalayıp sonra bulabileceğiniz bir PDF olarak kaydedin."
+          },
+          {
+            "title": "Baskı",
+            "text": "Bir görseli doğru boyutlu bir PDF sayfasına yerleştirin ki temiz ve doğru ölçekte bassın."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "İpuçları ve sınırlamalar",
+        "items": [
+          {
+            "title": "Dijital PDF'lerle en iyi sonucu verir",
+            "text": "Araç, metin tabanlı dijital PDF'lerle en iyi şekilde çalışır. Taranmış veya yalnızca görüntü içeren PDF'lerin metin katmanı yoktur, bu yüzden henüz dönüştürülemeyebilir — OCR desteği planlanıyor."
+          },
+          {
+            "title": "Dosya boyutu",
+            "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+          },
+          {
+            "title": "Dosyalarınız silinir",
+            "text": "Yüklenen dosyalar aktarım sırasında şifrelenir ve birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+          },
+          {
+            "title": "Görsel kalitesi",
+            "text": "Görseliniz tam kalitede gömülür ve bozulmadan sayfaya sığacak şekilde ölçeklenir."
           }
         ]
       }

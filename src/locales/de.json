@@ -700,6 +700,98 @@
           {
             "q": "Funktioniert es auf Windows, Mac und Mobilgeräten?",
             "a": "Ja. PDFConvertMe läuft vollständig in Ihrem Browser und funktioniert daher auf jedem Betriebssystem und Gerät – Windows, Mac, Linux, Android und iOS."
+          },
+          {
+            "q": "Muss ich etwas installieren oder mich registrieren?",
+            "a": "Nein. PDFConvertMe läuft vollständig in Ihrem Browser – es gibt nichts herunterzuladen oder zu installieren, und es ist kein Konto und keine Registrierung erforderlich."
+          },
+          {
+            "q": "Gibt es eine Dateigrößenbeschränkung?",
+            "a": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
+          },
+          {
+            "q": "Welche Bildformate kann ich verwenden?",
+            "a": "Dieses Werkzeug nimmt JPG- und JPEG-Bilder. Für PNG-Bilder nutzen Sie stattdessen PNG zu PDF."
+          },
+          {
+            "q": "Kann ich mehrere Bilder in ein PDF packen?",
+            "a": "Dieses Werkzeug konvertiert ein Bild pro PDF. Um mehrere zu kombinieren, konvertieren Sie jedes einzeln und führen sie dann mit PDF zusammenführen zusammen."
+          },
+          {
+            "q": "Passt das ganze Bild auf die Seite?",
+            "a": "Ja. Ihr Bild wird unter Beibehaltung der Proportionen auf eine saubere Seite skaliert, es wird also nichts beschnitten oder verzerrt."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Warum PDFConvertMe",
+        "intro": "Unser kostenloser JPG-zu-PDF-Konverter macht aus Ihren Fotos und Bildern ein sauberes, teilbares PDF — in Sekunden, direkt im Browser, ohne Installation und ohne Ihr Bild je weiterzugeben.",
+        "items": [
+          {
+            "title": "Privat und sicher",
+            "text": "Jeder Upload läuft über eine verschlüsselte (SSL) Verbindung und wird innerhalb weniger Stunden automatisch gelöscht. Niemand sieht Ihre Dateien ein."
+          },
+          {
+            "title": "Schnell und genau",
+            "text": "Konvertierungen sind in Sekunden fertig und erhalten Ihre Tabellen, Ihr Layout und Ihre Formatierung so originalgetreu wie möglich."
+          },
+          {
+            "title": "Völlig kostenlos",
+            "text": "Jedes Werkzeug ist kostenlos – ohne Registrierung, ohne Abonnement, ohne Wasserzeichen und ohne versteckte Grenzen."
+          },
+          {
+            "title": "Funktioniert auf jedem Gerät",
+            "text": "PDFConvertMe läuft in Ihrem Browser und funktioniert daher unter Windows, Mac, Linux, Android und iOS – ganz ohne Installation."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Häufige Anwendungsfälle",
+        "items": [
+          {
+            "title": "Ausweise und Dokumente",
+            "text": "Machen Sie aus einem Foto Ihres Passes, Ausweises oder eines unterschriebenen Formulars ein ordentliches PDF zum Versenden oder Hochladen."
+          },
+          {
+            "title": "Belege und Spesen",
+            "text": "Fotografieren Sie einen Beleg und speichern Sie ihn als PDF für Spesen, Buchhaltung oder Garantie."
+          },
+          {
+            "title": "Portfolios und Nachweise",
+            "text": "Packen Sie Artworks, Screenshots oder Produktfotos in ein PDF, um es als Portfolio oder Nachweis zu senden."
+          },
+          {
+            "title": "Bewerbungen und Formulare",
+            "text": "Hängen Sie ein Foto an, wo ein PDF verlangt wird — viele Portale akzeptieren PDFs, aber keine losen Bilder."
+          },
+          {
+            "title": "Notizen und Whiteboards",
+            "text": "Speichern Sie ein Foto handschriftlicher Notizen oder eines Whiteboards als PDF zum Ablegen und Wiederfinden."
+          },
+          {
+            "title": "Drucken",
+            "text": "Betten Sie ein Bild in eine passend große PDF-Seite ein, damit es sauber und im richtigen Maßstab druckt."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tipps und Grenzen",
+        "items": [
+          {
+            "title": "Am besten mit digitalen PDFs",
+            "text": "Das Werkzeug funktioniert am besten mit digitalen, textbasierten PDFs. Gescannte oder reine Bild-PDFs haben keine Textebene und lassen sich daher möglicherweise noch nicht konvertieren – OCR-Unterstützung ist geplant."
+          },
+          {
+            "title": "Dateigröße",
+            "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
+          },
+          {
+            "title": "Ihre Dateien werden gelöscht",
+            "text": "Hochgeladene Dateien werden bei der Übertragung verschlüsselt und innerhalb weniger Stunden automatisch von unseren Servern gelöscht."
+          },
+          {
+            "title": "Bildqualität",
+            "text": "Ihr Bild wird in voller Qualität eingebettet und ohne Verzerrung auf die Seite skaliert."
           }
         ]
       }

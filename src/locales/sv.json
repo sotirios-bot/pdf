@@ -700,6 +700,98 @@
           {
             "q": "Fungerar det på Windows, Mac och mobil?",
             "a": "Ja. PDFConvertMe körs helt i din webbläsare, så det fungerar på vilket operativsystem eller enhet som helst — Windows, Mac, Linux, Android och iOS."
+          },
+          {
+            "q": "Behöver jag installera något eller registrera mig?",
+            "a": "Nej. PDFConvertMe körs helt i din webbläsare — det finns inget att ladda ner eller installera, och inget konto eller någon registrering krävs."
+          },
+          {
+            "q": "Finns det en gräns för filstorleken?",
+            "a": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
+          },
+          {
+            "q": "Vilka bildformat kan jag använda?",
+            "a": "Det här verktyget tar JPG- och JPEG-bilder. För PNG-bilder använder du vårt verktyg PNG till PDF."
+          },
+          {
+            "q": "Kan jag lägga flera bilder i en PDF?",
+            "a": "Det här verktyget konverterar en bild per PDF. För att kombinera flera konverterar du var och en och slår sedan ihop dem med vårt verktyg Slå ihop PDF."
+          },
+          {
+            "q": "Får hela bilden plats på sidan?",
+            "a": "Ja. Din bild skalas för att passa en ren sida med bibehållna proportioner, så inget beskärs eller sträcks ut."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Varför PDFConvertMe",
+        "intro": "Vår gratis JPG-till-PDF-konverterare gör dina foton och bilder till en ren, delbar PDF — på några sekunder, direkt i webbläsaren, utan att installera något och utan att dela din bild.",
+        "items": [
+          {
+            "title": "Privat och säkert",
+            "text": "Varje uppladdning går via en krypterad (SSL) anslutning och raderas automatiskt inom några timmar. Ingen granskar dina filer."
+          },
+          {
+            "title": "Snabbt och exakt",
+            "text": "Konverteringar är klara på några sekunder och bevarar dina tabeller, din layout och formatering så troget som möjligt."
+          },
+          {
+            "title": "Helt gratis",
+            "text": "Varje verktyg är gratis, utan registrering, utan prenumeration, utan vattenstämplar och utan dolda gränser."
+          },
+          {
+            "title": "Fungerar på alla enheter",
+            "text": "PDFConvertMe körs i din webbläsare, så det fungerar på Windows, Mac, Linux, Android och iOS — utan att installera något."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Vanliga användningsområden",
+        "items": [
+          {
+            "title": "Legitimation och dokument",
+            "text": "Gör ett foto av ditt pass, id-kort eller ett undertecknat formulär till en riktig PDF att mejla eller ladda upp."
+          },
+          {
+            "title": "Kvitton och utlägg",
+            "text": "Ta en bild på ett kvitto och spara det som PDF för utlägg, bokföring eller garanti."
+          },
+          {
+            "title": "Portföljer och underlag",
+            "text": "Lägg konst, skärmdumpar eller produktbilder i en PDF att skicka som portfölj eller underlag."
+          },
+          {
+            "title": "Ansökningar och formulär",
+            "text": "Bifoga ett foto där en PDF krävs — många portaler tar PDF men inte lösa bilder."
+          },
+          {
+            "title": "Anteckningar och whiteboards",
+            "text": "Spara ett foto av handskrivna anteckningar eller en whiteboard som PDF att arkivera och hitta igen."
+          },
+          {
+            "title": "Utskrift",
+            "text": "Lägg en bild på en PDF-sida i rätt storlek så att den skrivs ut rent och i rätt skala."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips och begränsningar",
+        "items": [
+          {
+            "title": "Bäst med digitala PDF-filer",
+            "text": "Verktyget fungerar bäst med digitala, textbaserade PDF-filer. Skannade eller bildbaserade PDF-filer har inget textlager, så de kanske inte kan konverteras ännu — OCR-stöd är planerat."
+          },
+          {
+            "title": "Filstorlek",
+            "text": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
+          },
+          {
+            "title": "Dina filer raderas",
+            "text": "Uppladdade filer krypteras under överföringen och raderas automatiskt från våra servrar inom några timmar."
+          },
+          {
+            "title": "Bildkvalitet",
+            "text": "Din bild bäddas in i full kvalitet och skalas för att passa sidan utan förvrängning."
           }
         ]
       }

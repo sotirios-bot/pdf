@@ -700,6 +700,98 @@
           {
             "q": "Werkt het op Windows, Mac en mobiel?",
             "a": "Ja. PDFConvertMe draait volledig in je browser en werkt dus op elk besturingssysteem of apparaat — Windows, Mac, Linux, Android en iOS."
+          },
+          {
+            "q": "Moet ik iets installeren of me aanmelden?",
+            "a": "Nee. PDFConvertMe draait volledig in je browser — er is niets te downloaden of te installeren, en er is geen account of aanmelding nodig."
+          },
+          {
+            "q": "Is er een limiet voor de bestandsgrootte?",
+            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+          },
+          {
+            "q": "Welke beeldformaten kan ik gebruiken?",
+            "a": "Deze tool accepteert JPG- en JPEG-afbeeldingen. Gebruik voor PNG-afbeeldingen onze tool PNG naar PDF."
+          },
+          {
+            "q": "Kan ik meerdere afbeeldingen in één PDF zetten?",
+            "a": "Deze tool converteert één afbeelding per PDF. Om er meerdere te combineren, converteer je elke afzonderlijk en voeg je ze samen met onze tool PDF samenvoegen."
+          },
+          {
+            "q": "Past de hele afbeelding op de pagina?",
+            "a": "Ja. Je afbeelding wordt met behoud van de verhoudingen op een nette pagina geschaald, dus er wordt niets bijgesneden of uitgerekt."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Waarom PDFConvertMe",
+        "intro": "Onze gratis JPG-naar-PDF-converter maakt van je foto's en afbeeldingen een nette, deelbare PDF — in enkele seconden, direct in je browser, zonder iets te installeren en zonder je afbeelding te delen.",
+        "items": [
+          {
+            "title": "Privé en veilig",
+            "text": "Elke upload gaat over een versleutelde (SSL) verbinding en wordt binnen enkele uren automatisch verwijderd. Niemand bekijkt je bestanden."
+          },
+          {
+            "title": "Snel en nauwkeurig",
+            "text": "Conversies zijn in enkele seconden klaar en behouden je tabellen, lay-out en opmaak zo getrouw mogelijk."
+          },
+          {
+            "title": "Helemaal gratis",
+            "text": "Elke tool is gratis, zonder aanmelden, zonder abonnement, zonder watermerken en zonder verborgen limieten."
+          },
+          {
+            "title": "Werkt op elk apparaat",
+            "text": "PDFConvertMe draait in je browser, dus het werkt op Windows, Mac, Linux, Android en iOS — zonder iets te installeren."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Veelvoorkomende toepassingen",
+        "items": [
+          {
+            "title": "ID's en documenten",
+            "text": "Maak van een foto van je paspoort, ID-kaart of een ondertekend formulier een nette PDF om te mailen of uploaden."
+          },
+          {
+            "title": "Bonnen en uitgaven",
+            "text": "Fotografeer een bon en bewaar hem als PDF voor declaraties, boekhouding of garantie."
+          },
+          {
+            "title": "Portfolio's en bewijzen",
+            "text": "Zet werk, screenshots of productfoto's in een PDF om als portfolio of bewijs te versturen."
+          },
+          {
+            "title": "Aanvragen en formulieren",
+            "text": "Voeg een foto toe waar een PDF vereist is — veel portalen accepteren PDF's maar geen losse afbeeldingen."
+          },
+          {
+            "title": "Notities en whiteboards",
+            "text": "Bewaar een foto van handgeschreven notities of een whiteboard als PDF die je kunt archiveren en terugvinden."
+          },
+          {
+            "title": "Afdrukken",
+            "text": "Plaats een afbeelding op een PDF-pagina met de juiste maat zodat die netjes en op schaal afdrukt."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips en beperkingen",
+        "items": [
+          {
+            "title": "Het beste met digitale PDF's",
+            "text": "De tool werkt het best met digitale, op tekst gebaseerde PDF's. Gescande of alleen-afbeelding-PDF's hebben geen tekstlaag, dus die kunnen nog niet altijd worden geconverteerd — OCR-ondersteuning is gepland."
+          },
+          {
+            "title": "Bestandsgrootte",
+            "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+          },
+          {
+            "title": "Je bestanden worden verwijderd",
+            "text": "Geüploade bestanden worden tijdens het versturen versleuteld en binnen enkele uren automatisch van onze servers verwijderd."
+          },
+          {
+            "title": "Beeldkwaliteit",
+            "text": "Je afbeelding wordt op volledige kwaliteit ingesloten en zonder vervorming op de pagina geschaald."
           }
         ]
       }

@@ -700,6 +700,98 @@
           {
             "q": "Czy działa na Windows, Mac i urządzeniach mobilnych?",
             "a": "Tak. PDFConvertMe działa w całości w Twojej przeglądarce, więc działa w każdym systemie operacyjnym i na każdym urządzeniu – Windows, Mac, Linux, Android i iOS."
+          },
+          {
+            "q": "Czy muszę coś instalować lub się rejestrować?",
+            "a": "Nie. PDFConvertMe działa w całości w Twojej przeglądarce – nie ma nic do pobrania ani instalowania, a konto ani rejestracja nie są wymagane."
+          },
+          {
+            "q": "Czy jest limit rozmiaru pliku?",
+            "a": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+          },
+          {
+            "q": "Jakich formatów obrazów mogę używać?",
+            "a": "To narzędzie przyjmuje obrazy JPG i JPEG. Dla obrazów PNG użyj naszego narzędzia PNG na PDF."
+          },
+          {
+            "q": "Czy mogę umieścić kilka obrazów w jednym PDF?",
+            "a": "To narzędzie konwertuje jeden obraz na PDF. Aby połączyć kilka, przekonwertuj każdy, a następnie połącz je naszym narzędziem Połącz PDF."
+          },
+          {
+            "q": "Czy cały obraz zmieści się na stronie?",
+            "a": "Tak. Twój obraz jest skalowany do czystej strony z zachowaniem proporcji, więc nic nie jest przycinane ani rozciągane."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Dlaczego warto wybrać PDFConvertMe",
+        "intro": "Nasz darmowy konwerter JPG na PDF zamienia Twoje zdjęcia i obrazy w czysty, łatwy do udostępnienia PDF — w kilka sekund, prosto w przeglądarce, bez instalowania czegokolwiek i bez udostępniania Twojego obrazu.",
+        "items": [
+          {
+            "title": "Prywatnie i bezpiecznie",
+            "text": "Każdy plik jest przesyłany szyfrowanym połączeniem (SSL) i automatycznie usuwany w ciągu kilku godzin. Nikt nie przegląda Twoich plików."
+          },
+          {
+            "title": "Szybko i dokładnie",
+            "text": "Konwersje kończą się w kilka sekund i zachowują tabele, układ i formatowanie tak wiernie, jak to możliwe."
+          },
+          {
+            "title": "Całkowicie za darmo",
+            "text": "Każde narzędzie jest darmowe – bez rejestracji, bez subskrypcji, bez znaków wodnych i bez ukrytych limitów."
+          },
+          {
+            "title": "Działa na każdym urządzeniu",
+            "text": "PDFConvertMe działa w przeglądarce, więc działa w systemach Windows, Mac, Linux, Android i iOS – bez instalowania czegokolwiek."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Typowe zastosowania",
+        "items": [
+          {
+            "title": "Dokumenty tożsamości",
+            "text": "Zamień zdjęcie paszportu, dowodu lub podpisanego formularza w porządny PDF do wysłania lub przesłania."
+          },
+          {
+            "title": "Paragony i wydatki",
+            "text": "Zrób zdjęcie paragonu i zapisz go jako PDF do rozliczeń, księgowości lub gwarancji."
+          },
+          {
+            "title": "Portfolia i dowody",
+            "text": "Umieść grafiki, zrzuty ekranu lub zdjęcia produktów w PDF, aby wysłać jako portfolio lub dowód."
+          },
+          {
+            "title": "Wnioski i formularze",
+            "text": "Dołącz zdjęcie tam, gdzie wymagany jest PDF — wiele portali akceptuje PDF, ale nie luźne obrazy."
+          },
+          {
+            "title": "Notatki i tablice",
+            "text": "Zapisz zdjęcie odręcznych notatek lub tablicy jako PDF, który zarchiwizujesz i później znajdziesz."
+          },
+          {
+            "title": "Druk",
+            "text": "Umieść obraz na stronie PDF o właściwym rozmiarze, aby wydrukował się czysto i w odpowiedniej skali."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Wskazówki i ograniczenia",
+        "items": [
+          {
+            "title": "Najlepiej z cyfrowymi plikami PDF",
+            "text": "Narzędzie działa najlepiej z cyfrowymi plikami PDF opartymi na tekście. Zeskanowane lub wyłącznie obrazowe pliki PDF nie mają warstwy tekstowej, więc mogą się jeszcze nie konwertować — obsługa OCR jest planowana."
+          },
+          {
+            "title": "Rozmiar pliku",
+            "text": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+          },
+          {
+            "title": "Twoje pliki są usuwane",
+            "text": "Przesłane pliki są szyfrowane podczas przesyłania i automatycznie usuwane z naszych serwerów w ciągu kilku godzin."
+          },
+          {
+            "title": "Jakość obrazu",
+            "text": "Twój obraz jest osadzany w pełnej jakości i skalowany do strony bez zniekształceń."
           }
         ]
       }

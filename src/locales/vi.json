@@ -700,6 +700,98 @@
           {
             "q": "Nó có hoạt động trên Windows, Mac và di động không?",
             "a": "Có. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn, vì vậy nó hoạt động trên mọi hệ điều hành hoặc thiết bị – Windows, Mac, Linux, Android và iOS."
+          },
+          {
+            "q": "Tôi có cần cài đặt gì hoặc đăng ký không?",
+            "a": "Không. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn — không có gì để tải xuống hay cài đặt, và không cần tài khoản hay đăng ký."
+          },
+          {
+            "q": "Có giới hạn kích thước tệp không?",
+            "a": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
+          },
+          {
+            "q": "Tôi có thể dùng những định dạng ảnh nào?",
+            "a": "Công cụ này nhận ảnh JPG và JPEG. Với ảnh PNG, hãy dùng công cụ PNG sang PDF của chúng tôi."
+          },
+          {
+            "q": "Tôi có thể đưa nhiều ảnh vào một PDF không?",
+            "a": "Công cụ này chuyển mỗi ảnh thành một PDF. Để kết hợp nhiều ảnh, hãy chuyển từng ảnh rồi ghép bằng công cụ Gộp PDF của chúng tôi."
+          },
+          {
+            "q": "Toàn bộ ảnh có vừa trang không?",
+            "a": "Có. Ảnh của bạn được co giãn vừa một trang sạch sẽ mà vẫn giữ tỷ lệ, nên không bị cắt hay kéo giãn."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Vì sao chọn PDFConvertMe",
+        "intro": "Trình chuyển đổi JPG sang PDF miễn phí của chúng tôi biến ảnh và hình của bạn thành một PDF gọn gàng, dễ chia sẻ — trong vài giây, ngay trong trình duyệt, không cần cài đặt gì và không bao giờ chia sẻ hình của bạn.",
+        "items": [
+          {
+            "title": "Riêng tư và an toàn",
+            "text": "Mỗi lần tải lên đều đi qua kết nối được mã hóa (SSL) và tự động bị xóa trong vài giờ. Không ai xem tệp của bạn."
+          },
+          {
+            "title": "Nhanh và chính xác",
+            "text": "Các lần chuyển đổi hoàn tất trong vài giây và giữ nguyên bảng, bố cục và định dạng của bạn trung thực nhất có thể."
+          },
+          {
+            "title": "Hoàn toàn miễn phí",
+            "text": "Mọi công cụ đều miễn phí, không cần đăng ký, không đăng ký thuê bao, không hình mờ và không giới hạn ẩn."
+          },
+          {
+            "title": "Hoạt động trên mọi thiết bị",
+            "text": "PDFConvertMe chạy trong trình duyệt của bạn, nên hoạt động trên Windows, Mac, Linux, Android và iOS — không cần cài đặt gì."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Các trường hợp sử dụng phổ biến",
+        "items": [
+          {
+            "title": "Giấy tờ tùy thân",
+            "text": "Biến ảnh hộ chiếu, CMND/CCCD hoặc biểu mẫu đã ký thành một PDF chỉn chu để gửi hoặc tải lên."
+          },
+          {
+            "title": "Hóa đơn và chi phí",
+            "text": "Chụp một hóa đơn và lưu dưới dạng PDF để kê khai chi phí, ghi sổ hoặc lưu bảo hành."
+          },
+          {
+            "title": "Hồ sơ năng lực và bằng chứng",
+            "text": "Đưa tác phẩm, ảnh chụp màn hình hoặc ảnh sản phẩm vào PDF để gửi làm hồ sơ hoặc bằng chứng."
+          },
+          {
+            "title": "Đơn từ và biểu mẫu",
+            "text": "Đính kèm ảnh ở nơi yêu cầu PDF — nhiều cổng chấp nhận PDF nhưng không nhận ảnh rời."
+          },
+          {
+            "title": "Ghi chú và bảng trắng",
+            "text": "Lưu ảnh ghi chú viết tay hoặc bảng trắng thành PDF để lưu và tìm lại sau."
+          },
+          {
+            "title": "In ấn",
+            "text": "Đặt ảnh vào một trang PDF đúng kích thước để in ra gọn gàng và đúng tỷ lệ."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Mẹo và hạn chế",
+        "items": [
+          {
+            "title": "Tốt nhất với PDF kỹ thuật số",
+            "text": "Công cụ hoạt động tốt nhất với PDF kỹ thuật số dựa trên văn bản. PDF được quét hoặc chỉ có ảnh không có lớp văn bản, nên có thể chưa chuyển đổi được — tính năng OCR đang được lên kế hoạch."
+          },
+          {
+            "title": "Kích thước tệp",
+            "text": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
+          },
+          {
+            "title": "Tệp của bạn được xóa",
+            "text": "Các tệp đã tải lên được mã hóa khi truyền và tự động xóa khỏi máy chủ của chúng tôi trong vài giờ."
+          },
+          {
+            "title": "Chất lượng ảnh",
+            "text": "Ảnh của bạn được nhúng ở chất lượng đầy đủ và co giãn vừa trang mà không méo."
           }
         ]
       }

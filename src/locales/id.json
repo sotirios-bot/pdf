@@ -700,6 +700,98 @@
           {
             "q": "Apakah berfungsi di Windows, Mac, dan ponsel?",
             "a": "Ya. PDFConvertMe berjalan sepenuhnya di browser Anda, jadi berfungsi di sistem operasi atau perangkat apa pun – Windows, Mac, Linux, Android, dan iOS."
+          },
+          {
+            "q": "Apakah saya perlu memasang sesuatu atau mendaftar?",
+            "a": "Tidak. PDFConvertMe berjalan sepenuhnya di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
+          },
+          {
+            "q": "Apakah ada batas ukuran berkas?",
+            "a": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+          },
+          {
+            "q": "Format gambar apa yang bisa saya pakai?",
+            "a": "Alat ini menerima gambar JPG dan JPEG. Untuk gambar PNG, gunakan alat PNG ke PDF kami."
+          },
+          {
+            "q": "Bisakah saya memasukkan beberapa gambar ke satu PDF?",
+            "a": "Alat ini mengonversi satu gambar per PDF. Untuk menggabungkan beberapa, konversi masing-masing lalu gabungkan dengan alat Gabungkan PDF kami."
+          },
+          {
+            "q": "Apakah seluruh gambar muat di halaman?",
+            "a": "Ya. Gambar Anda diskalakan agar pas di halaman yang rapi sambil menjaga proporsinya, jadi tidak ada yang terpotong atau meregang."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Mengapa memakai PDFConvertMe",
+        "intro": "Konverter JPG ke PDF gratis kami mengubah foto dan gambar Anda menjadi PDF rapi yang mudah dibagikan — dalam hitungan detik, langsung di peramban, tanpa memasang apa pun dan tanpa membagikan gambar Anda.",
+        "items": [
+          {
+            "title": "Privat dan aman",
+            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau berkas Anda."
+          },
+          {
+            "title": "Cepat dan akurat",
+            "text": "Konversi selesai dalam hitungan detik dan mempertahankan tabel, tata letak, dan format Anda sesetia mungkin."
+          },
+          {
+            "title": "Sepenuhnya gratis",
+            "text": "Setiap alat gratis tanpa pendaftaran, tanpa langganan, tanpa tanda air, dan tanpa batas tersembunyi."
+          },
+          {
+            "title": "Berfungsi di semua perangkat",
+            "text": "PDFConvertMe berjalan di peramban Anda, jadi berfungsi di Windows, Mac, Linux, Android, dan iOS — tanpa memasang apa pun."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Kasus penggunaan umum",
+        "items": [
+          {
+            "title": "Identitas dan dokumen",
+            "text": "Ubah foto paspor, KTP, atau formulir bertanda tangan menjadi PDF yang layak untuk dikirim atau diunggah."
+          },
+          {
+            "title": "Struk dan pengeluaran",
+            "text": "Foto struk dan simpan sebagai PDF untuk klaim pengeluaran, pembukuan, atau catatan garansi."
+          },
+          {
+            "title": "Portofolio dan bukti",
+            "text": "Masukkan karya, tangkapan layar, atau foto produk ke PDF untuk dikirim sebagai portofolio atau bukti."
+          },
+          {
+            "title": "Lamaran dan formulir",
+            "text": "Lampirkan foto saat diminta PDF — banyak portal menerima PDF tapi bukan gambar lepas."
+          },
+          {
+            "title": "Catatan dan papan tulis",
+            "text": "Simpan foto catatan tangan atau papan tulis sebagai PDF yang bisa Anda arsipkan dan temukan nanti."
+          },
+          {
+            "title": "Cetak",
+            "text": "Bungkus gambar dalam halaman PDF berukuran tepat agar tercetak rapi pada skala yang benar."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips dan batasan",
+        "items": [
+          {
+            "title": "Terbaik dengan PDF digital",
+            "text": "Alat ini bekerja paling baik dengan PDF digital berbasis teks. PDF hasil pindaian atau hanya gambar tidak memiliki lapisan teks, jadi mungkin belum bisa dikonversi — dukungan OCR sedang direncanakan."
+          },
+          {
+            "title": "Ukuran berkas",
+            "text": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+          },
+          {
+            "title": "Berkas Anda dihapus",
+            "text": "Berkas yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+          },
+          {
+            "title": "Kualitas gambar",
+            "text": "Gambar Anda disematkan dengan kualitas penuh dan diskalakan agar pas di halaman tanpa distorsi."
           }
         ]
       }
