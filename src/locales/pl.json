@@ -29,7 +29,8 @@
     "extractPages": "Wyodrębnij strony",
     "watermarkPdf": "Znak wodny PDF",
     "addPageNumbers": "Dodaj numery stron",
-    "pdfToJpg": "PDF na JPG"
+    "pdfToJpg": "PDF na JPG",
+    "pdfToPng": "PDF na PNG"
   },
   "footer": {
     "rights": "Wszelkie prawa zastrzeżone.",
@@ -174,6 +175,12 @@
           "id": "pdfToJpg",
           "name": "PDF na JPG",
           "description": "Zamień każdą stronę PDF w wysokiej jakości obraz JPG.",
+          "badge": "New"
+        },
+        {
+          "id": "pdfToPng",
+          "name": "PDF na PNG",
+          "description": "Zamień każdą stronę PDF w ostry, bezstratny obraz PNG.",
           "badge": "New"
         }
       ],
@@ -3168,6 +3175,150 @@
           {
             "title": "Jeden obraz na stronę",
             "text": "Każda strona staje się własnym JPG, dostarczanym razem w jednym pliku ZIP."
+          },
+          {
+            "title": "Rozmiar pliku",
+            "text": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+          },
+          {
+            "title": "Twoje pliki są usuwane",
+            "text": "Przesłane pliki są szyfrowane podczas przesyłania i automatycznie usuwane z naszych serwerów w ciągu kilku godzin."
+          }
+        ]
+      }
+    },
+    "pdfToPng": {
+      "slug": "pdf-to-png",
+      "title": "PDF na PNG — Darmowy konwerter PDF na obraz",
+      "metaDescription": "Konwertuj PDF na PNG online za darmo. Zamień każdą stronę PDF w ostry, bezstratny obraz PNG w kilka sekund, bez instalacji i rejestracji. Szybko i bezpiecznie.",
+      "h1": "PDF na PNG ZA DARMO",
+      "subtitle": "Zamień każdą stronę PDF w ostry, bezstratny obraz PNG w kilka sekund: za darmo, online i bezpiecznie.",
+      "uploader": {
+        "dropText": "Upuść tutaj plik PDF lub kliknij, aby przesłać",
+        "hint": "Maksymalny rozmiar pliku: 20 MB · Twój plik jest przetwarzany bezpiecznie",
+        "button": "Konwertuj na PNG",
+        "converting": "Konwertowanie PDF na PNG…",
+        "downloadReady": "Gotowe! Twoje obrazy PNG (ZIP) są gotowe.",
+        "download": "Pobierz ZIP",
+        "errorGeneric": "Coś poszło nie tak. Spróbuj ponownie.",
+        "errorFileType": "Wybierz plik PDF.",
+        "errorTooLarge": "Ten plik jest za duży. Maksymalny rozmiar to 20 MB."
+      },
+      "howTo": {
+        "heading": "Jak przekonwertować PDF na PNG za darmo",
+        "steps": [
+          {
+            "title": "Prześlij",
+            "text": "Wybierz plik PDF do konwersji. Przeciągnij go do pola powyżej lub wyszukaj na urządzeniu."
+          },
+          {
+            "title": "Konwertuj",
+            "text": "Kliknij „Konwertuj na PNG”, a nasze darmowe narzędzie wyrenderuje każdą stronę do ostrego, bezstratnego obrazu PNG w kilka sekund."
+          },
+          {
+            "title": "Pobierz",
+            "text": "Pobierz plik ZIP z jednym PNG na stronę, gotowy do użycia, udostępnienia lub edycji gdziekolwiek."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Najczęściej zadawane pytania",
+        "items": [
+          {
+            "q": "Jak przekonwertować PDF na PNG?",
+            "a": "Prześlij PDF powyżej, kliknij „Konwertuj na PNG” i pobierz ZIP: zawiera jeden obraz PNG na stronę. Cały proces trwa kilka sekund."
+          },
+          {
+            "q": "Jaki format i strukturę otrzymam?",
+            "a": "Otrzymasz plik ZIP z jednym PNG na stronę, nazwanym w kolejności stron (page-1.png, page-2.png itd.)."
+          },
+          {
+            "q": "Czy jest jeden obraz na stronę?",
+            "a": "Tak. Każda strona PDF jest renderowana do własnego PNG, w tej samej kolejności co oryginalny dokument."
+          },
+          {
+            "q": "Czy używać PNG czy JPG?",
+            "a": "PNG jest bezstratny i lepszy do ostrego tekstu, linii, logo i przezroczystości. Dla stron z wieloma zdjęciami, gdzie liczy się rozmiar, użyj narzędzia PDF na JPG."
+          },
+          {
+            "q": "Jaka jest rozdzielczość obrazów?",
+            "a": "Strony są renderowane w około 144 DPI, co utrzymuje tekst i linie ostre na ekranie i w dokumentach."
+          },
+          {
+            "q": "Czy mogę przekonwertować zeskanowany PDF?",
+            "a": "Tak. Ponieważ renderujemy każdą stronę do obrazu, zeskanowane lub wyłącznie obrazowe pliki PDF konwertują się tak samo dobrze jak cyfrowe."
+          },
+          {
+            "q": "Czy muszę coś instalować lub się rejestrować?",
+            "a": "Nie. PDFConvertMe działa w całości w Twojej przeglądarce – nie ma nic do pobrania ani instalowania, a konto ani rejestracja nie są wymagane."
+          },
+          {
+            "q": "Czy jest limit rozmiaru pliku?",
+            "a": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Dlaczego warto wybrać PDFConvertMe",
+        "intro": "Nasz darmowy konwerter PDF na PNG renderuje każdą stronę Twojego PDF do ostrego, bezstratnego obrazu PNG i zwraca je w pliku ZIP, w kilka sekund, prosto w przeglądarce, bez instalowania czegokolwiek i bez udostępniania pliku.",
+        "items": [
+          {
+            "title": "Prywatnie i bezpiecznie",
+            "text": "Każdy plik jest przesyłany szyfrowanym połączeniem (SSL) i automatycznie usuwany w ciągu kilku godzin. Nikt nie przegląda Twoich plików."
+          },
+          {
+            "title": "Szybko i dokładnie",
+            "text": "Konwersje kończą się w kilka sekund i zachowują tabele, układ i formatowanie tak wiernie, jak to możliwe."
+          },
+          {
+            "title": "Całkowicie za darmo",
+            "text": "Każde narzędzie jest darmowe – bez rejestracji, bez subskrypcji, bez znaków wodnych i bez ukrytych limitów."
+          },
+          {
+            "title": "Działa na każdym urządzeniu",
+            "text": "PDFConvertMe działa w przeglądarce, więc działa w systemach Windows, Mac, Linux, Android i iOS – bez instalowania czegokolwiek."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Typowe zastosowania",
+        "items": [
+          {
+            "title": "Ostry tekst i grafika liniowa",
+            "text": "PNG zachowuje tekst, tabele i diagramy ostre, bez rozmycia kompresji — idealny do dokumentów."
+          },
+          {
+            "title": "Logo i grafika",
+            "text": "Wyeksportuj stronę z logo, wykresem lub ilustracją bez utraty szczegółów."
+          },
+          {
+            "title": "Zrzuty i dokumenty",
+            "text": "Wstaw czysty obraz strony do poradnika, slajdu lub artykułu pomocy."
+          },
+          {
+            "title": "Edycja w edytorze obrazów",
+            "text": "Uzyskaj wysokiej jakości obraz strony do adnotacji, przycięcia lub edycji."
+          },
+          {
+            "title": "Przesyłaj tam, gdzie dozwolone są tylko obrazy",
+            "text": "Prześlij stronę do formularza lub platformy, która przyjmuje PNG, ale nie PDF."
+          },
+          {
+            "title": "Archiwum wizualne",
+            "text": "Zachowaj idealną pikselowo migawkę tego, jak wygląda każda strona."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Wskazówki i ograniczenia",
+        "items": [
+          {
+            "title": "Jakość bezstratna",
+            "text": "PNG jest bezstratny, więc tekst i linie pozostają ostre. Pliki są większe niż JPG — dla stron z wieloma zdjęciami PDF na JPG może być mniejszy."
+          },
+          {
+            "title": "Jeden obraz na stronę",
+            "text": "Każda strona staje się własnym PNG, dostarczanym razem w jednym pliku ZIP."
           },
           {
             "title": "Rozmiar pliku",

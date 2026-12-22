@@ -29,7 +29,8 @@
     "extractPages": "Trích xuất trang",
     "watermarkPdf": "Hình mờ PDF",
     "addPageNumbers": "Thêm số trang",
-    "pdfToJpg": "PDF sang JPG"
+    "pdfToJpg": "PDF sang JPG",
+    "pdfToPng": "PDF sang PNG"
   },
   "footer": {
     "rights": "Bảo lưu mọi quyền.",
@@ -174,6 +175,12 @@
           "id": "pdfToJpg",
           "name": "PDF sang JPG",
           "description": "Biến mỗi trang PDF thành ảnh JPG chất lượng cao.",
+          "badge": "New"
+        },
+        {
+          "id": "pdfToPng",
+          "name": "PDF sang PNG",
+          "description": "Biến mỗi trang PDF thành ảnh PNG sắc nét, không mất chất lượng.",
           "badge": "New"
         }
       ],
@@ -3168,6 +3175,150 @@
           {
             "title": "Một ảnh mỗi trang",
             "text": "Mỗi trang trở thành một ảnh JPG riêng, được gửi cùng nhau trong một tệp ZIP."
+          },
+          {
+            "title": "Kích thước tệp",
+            "text": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
+          },
+          {
+            "title": "Tệp của bạn được xóa",
+            "text": "Các tệp đã tải lên được mã hóa khi truyền và tự động xóa khỏi máy chủ của chúng tôi trong vài giờ."
+          }
+        ]
+      }
+    },
+    "pdfToPng": {
+      "slug": "pdf-to-png",
+      "title": "PDF sang PNG — Trình chuyển PDF sang ảnh miễn phí",
+      "metaDescription": "Chuyển PDF sang PNG trực tuyến miễn phí. Biến mỗi trang PDF thành ảnh PNG sắc nét, không mất chất lượng trong vài giây, không cần cài đặt hay đăng ký. Nhanh và an toàn.",
+      "h1": "PDF sang PNG MIỄN PHÍ",
+      "subtitle": "Biến mỗi trang PDF của bạn thành ảnh PNG sắc nét, không mất chất lượng trong vài giây: miễn phí, trực tuyến và an toàn.",
+      "uploader": {
+        "dropText": "Thả tệp PDF của bạn vào đây hoặc nhấp để tải lên",
+        "hint": "Kích thước tệp tối đa: 20 MB · Tệp của bạn được xử lý an toàn",
+        "button": "Chuyển sang PNG",
+        "converting": "Đang chuyển PDF của bạn sang PNG…",
+        "downloadReady": "Xong! Ảnh PNG của bạn (ZIP) đã sẵn sàng.",
+        "download": "Tải ZIP",
+        "errorGeneric": "Đã xảy ra lỗi. Vui lòng thử lại.",
+        "errorFileType": "Vui lòng chọn một tệp PDF.",
+        "errorTooLarge": "Tệp đó quá lớn. Kích thước tối đa là 20 MB."
+      },
+      "howTo": {
+        "heading": "Cách chuyển PDF sang PNG miễn phí",
+        "steps": [
+          {
+            "title": "Tải lên",
+            "text": "Chọn tệp PDF bạn muốn chuyển. Kéo thả vào ô bên trên hoặc duyệt từ thiết bị của bạn."
+          },
+          {
+            "title": "Chuyển đổi",
+            "text": "Nhấp “Chuyển sang PNG” và công cụ miễn phí của chúng tôi kết xuất mỗi trang thành ảnh PNG sắc nét, không mất chất lượng trong vài giây."
+          },
+          {
+            "title": "Tải về",
+            "text": "Tải một tệp ZIP chứa một ảnh PNG mỗi trang, sẵn sàng để dùng, chia sẻ hay chỉnh sửa bất cứ đâu."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Câu hỏi thường gặp",
+        "items": [
+          {
+            "q": "Làm sao để chuyển PDF sang PNG?",
+            "a": "Tải PDF lên ở trên, nhấp “Chuyển sang PNG” và tải tệp ZIP: nó chứa một ảnh PNG mỗi trang. Toàn bộ quá trình chỉ mất vài giây."
+          },
+          {
+            "q": "Tôi nhận được định dạng và cấu trúc nào?",
+            "a": "Bạn nhận được một tệp ZIP với một PNG mỗi trang, đặt tên theo thứ tự trang (page-1.png, page-2.png, v.v.)."
+          },
+          {
+            "q": "Có phải một ảnh mỗi trang không?",
+            "a": "Có. Mỗi trang PDF được kết xuất thành ảnh PNG riêng, theo đúng thứ tự của tài liệu gốc."
+          },
+          {
+            "q": "Nên dùng PNG hay JPG?",
+            "a": "PNG không mất chất lượng và tốt nhất cho chữ sắc nét, nét vẽ, logo và độ trong suốt. Với trang nhiều ảnh mà kích thước quan trọng, hãy dùng công cụ PDF sang JPG của chúng tôi."
+          },
+          {
+            "q": "Ảnh có độ phân giải bao nhiêu?",
+            "a": "Các trang được kết xuất ở khoảng 144 DPI, giữ chữ và nét sắc nét trên màn hình và trong tài liệu."
+          },
+          {
+            "q": "Tôi có thể chuyển PDF đã quét không?",
+            "a": "Có. Vì chúng tôi kết xuất mỗi trang thành ảnh, PDF đã quét hoặc chỉ có ảnh chuyển đổi tốt như PDF kỹ thuật số."
+          },
+          {
+            "q": "Tôi có cần cài đặt gì hoặc đăng ký không?",
+            "a": "Không. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn — không có gì để tải xuống hay cài đặt, và không cần tài khoản hay đăng ký."
+          },
+          {
+            "q": "Có giới hạn kích thước tệp không?",
+            "a": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Vì sao chọn PDFConvertMe",
+        "intro": "Trình chuyển đổi PDF sang PNG miễn phí của chúng tôi kết xuất mỗi trang PDF của bạn thành một ảnh PNG sắc nét, không mất chất lượng và trả lại dưới dạng ZIP, trong vài giây, ngay trong trình duyệt, không cần cài đặt gì và không bao giờ chia sẻ tệp của bạn.",
+        "items": [
+          {
+            "title": "Riêng tư và an toàn",
+            "text": "Mỗi lần tải lên đều đi qua kết nối được mã hóa (SSL) và tự động bị xóa trong vài giờ. Không ai xem tệp của bạn."
+          },
+          {
+            "title": "Nhanh và chính xác",
+            "text": "Các lần chuyển đổi hoàn tất trong vài giây và giữ nguyên bảng, bố cục và định dạng của bạn trung thực nhất có thể."
+          },
+          {
+            "title": "Hoàn toàn miễn phí",
+            "text": "Mọi công cụ đều miễn phí, không cần đăng ký, không đăng ký thuê bao, không hình mờ và không giới hạn ẩn."
+          },
+          {
+            "title": "Hoạt động trên mọi thiết bị",
+            "text": "PDFConvertMe chạy trong trình duyệt của bạn, nên hoạt động trên Windows, Mac, Linux, Android và iOS — không cần cài đặt gì."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Các trường hợp sử dụng phổ biến",
+        "items": [
+          {
+            "title": "Chữ và nét vẽ sắc nét",
+            "text": "PNG giữ chữ, bảng và sơ đồ sắc nét không bị mờ do nén — lý tưởng cho tài liệu."
+          },
+          {
+            "title": "Logo và đồ họa",
+            "text": "Xuất một trang có logo, biểu đồ hoặc hình minh họa mà không mất chi tiết."
+          },
+          {
+            "title": "Ảnh chụp và tài liệu",
+            "text": "Đưa một ảnh trang sạch vào hướng dẫn, trang chiếu hoặc bài trợ giúp."
+          },
+          {
+            "title": "Chỉnh sửa trong trình biên tập ảnh",
+            "text": "Có một ảnh trang chất lượng cao để chú thích, cắt hoặc chỉnh sửa."
+          },
+          {
+            "title": "Tải lên nơi chỉ nhận ảnh",
+            "text": "Gửi một trang vào biểu mẫu hoặc nền tảng chấp nhận PNG nhưng không nhận PDF."
+          },
+          {
+            "title": "Lưu trữ hình ảnh",
+            "text": "Giữ một bản chụp hoàn hảo từng điểm ảnh về hình thức của mỗi trang."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Mẹo và hạn chế",
+        "items": [
+          {
+            "title": "Chất lượng không mất mát",
+            "text": "PNG không mất chất lượng nên chữ và nét vẫn sắc nét. Tệp lớn hơn JPG — với trang nhiều ảnh, PDF sang JPG có thể nhỏ hơn."
+          },
+          {
+            "title": "Một ảnh mỗi trang",
+            "text": "Mỗi trang trở thành một ảnh PNG riêng, được gửi cùng nhau trong một tệp ZIP."
           },
           {
             "title": "Kích thước tệp",

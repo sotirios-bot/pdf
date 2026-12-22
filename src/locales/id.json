@@ -29,7 +29,8 @@
     "extractPages": "Ekstrak Halaman",
     "watermarkPdf": "Tanda Air PDF",
     "addPageNumbers": "Tambah Nomor Halaman",
-    "pdfToJpg": "PDF ke JPG"
+    "pdfToJpg": "PDF ke JPG",
+    "pdfToPng": "PDF ke PNG"
   },
   "footer": {
     "rights": "Semua hak dilindungi.",
@@ -174,6 +175,12 @@
           "id": "pdfToJpg",
           "name": "PDF ke JPG",
           "description": "Ubah setiap halaman PDF menjadi gambar JPG berkualitas tinggi.",
+          "badge": "New"
+        },
+        {
+          "id": "pdfToPng",
+          "name": "PDF ke PNG",
+          "description": "Ubah setiap halaman PDF menjadi gambar PNG tajam tanpa kehilangan kualitas.",
           "badge": "New"
         }
       ],
@@ -3168,6 +3175,150 @@
           {
             "title": "Satu gambar per halaman",
             "text": "Setiap halaman menjadi JPG tersendiri, dikirim bersama dalam satu berkas ZIP."
+          },
+          {
+            "title": "Ukuran berkas",
+            "text": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+          },
+          {
+            "title": "Berkas Anda dihapus",
+            "text": "Berkas yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+          }
+        ]
+      }
+    },
+    "pdfToPng": {
+      "slug": "pdf-to-png",
+      "title": "PDF ke PNG — Konverter PDF ke Gambar Gratis",
+      "metaDescription": "Konversi PDF ke PNG online gratis. Ubah setiap halaman PDF menjadi gambar PNG tajam tanpa kehilangan kualitas dalam hitungan detik, tanpa pemasangan atau pendaftaran. Cepat dan aman.",
+      "h1": "PDF ke PNG GRATIS",
+      "subtitle": "Ubah setiap halaman PDF Anda menjadi gambar PNG tajam tanpa kehilangan kualitas dalam hitungan detik: gratis, online, dan aman.",
+      "uploader": {
+        "dropText": "Letakkan PDF Anda di sini atau klik untuk mengunggah",
+        "hint": "Ukuran file maksimum: 20 MB · File Anda diproses dengan aman",
+        "button": "Konversi ke PNG",
+        "converting": "Mengonversi PDF Anda ke PNG…",
+        "downloadReady": "Selesai! Gambar PNG Anda (ZIP) sudah siap.",
+        "download": "Unduh ZIP",
+        "errorGeneric": "Terjadi kesalahan. Silakan coba lagi.",
+        "errorFileType": "Silakan pilih file PDF.",
+        "errorTooLarge": "File itu terlalu besar. Ukuran maksimum adalah 20 MB."
+      },
+      "howTo": {
+        "heading": "Cara Mengonversi PDF ke PNG Gratis",
+        "steps": [
+          {
+            "title": "Unggah",
+            "text": "Pilih PDF yang ingin Anda konversi. Seret ke kotak di atas atau telusuri dari perangkat Anda."
+          },
+          {
+            "title": "Konversi",
+            "text": "Klik “Konversi ke PNG” dan alat gratis kami merender setiap halaman menjadi gambar PNG tajam tanpa kehilangan kualitas dalam hitungan detik."
+          },
+          {
+            "title": "Unduh",
+            "text": "Unduh ZIP berisi satu PNG per halaman, siap digunakan, dibagikan, atau diedit di mana saja."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Pertanyaan yang Sering Diajukan",
+        "items": [
+          {
+            "q": "Bagaimana cara mengonversi PDF ke PNG?",
+            "a": "Unggah PDF Anda di atas, klik “Konversi ke PNG”, dan unduh ZIP: berisi satu gambar PNG per halaman. Seluruh proses hanya beberapa detik."
+          },
+          {
+            "q": "Format dan struktur apa yang saya dapat?",
+            "a": "Anda mendapat berkas ZIP dengan satu PNG per halaman, dinamai dalam urutan halaman (page-1.png, page-2.png, dan seterusnya)."
+          },
+          {
+            "q": "Apakah satu gambar per halaman?",
+            "a": "Ya. Setiap halaman PDF dirender menjadi PNG tersendiri, dalam urutan yang sama dengan dokumen asli."
+          },
+          {
+            "q": "Sebaiknya pakai PNG atau JPG?",
+            "a": "PNG tanpa kehilangan kualitas dan paling baik untuk teks tajam, garis, logo, dan transparansi. Untuk halaman penuh foto yang ukurannya penting, gunakan alat PDF ke JPG kami."
+          },
+          {
+            "q": "Berapa resolusi gambarnya?",
+            "a": "Halaman dirender pada sekitar 144 DPI, yang menjaga teks dan garis tetap tajam di layar dan di dokumen."
+          },
+          {
+            "q": "Bisakah saya mengonversi PDF hasil pindaian?",
+            "a": "Ya. Karena kami merender setiap halaman menjadi gambar, PDF hasil pindaian atau hanya gambar terkonversi sama baiknya dengan yang digital."
+          },
+          {
+            "q": "Apakah saya perlu memasang sesuatu atau mendaftar?",
+            "a": "Tidak. PDFConvertMe berjalan sepenuhnya di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
+          },
+          {
+            "q": "Apakah ada batas ukuran berkas?",
+            "a": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Mengapa memakai PDFConvertMe",
+        "intro": "Konverter PDF ke PNG gratis kami merender setiap halaman PDF Anda menjadi gambar PNG tajam tanpa kehilangan kualitas dan mengembalikannya sebagai ZIP, dalam hitungan detik, langsung di peramban, tanpa memasang apa pun dan tanpa membagikan berkas Anda.",
+        "items": [
+          {
+            "title": "Privat dan aman",
+            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau berkas Anda."
+          },
+          {
+            "title": "Cepat dan akurat",
+            "text": "Konversi selesai dalam hitungan detik dan mempertahankan tabel, tata letak, dan format Anda sesetia mungkin."
+          },
+          {
+            "title": "Sepenuhnya gratis",
+            "text": "Setiap alat gratis tanpa pendaftaran, tanpa langganan, tanpa tanda air, dan tanpa batas tersembunyi."
+          },
+          {
+            "title": "Berfungsi di semua perangkat",
+            "text": "PDFConvertMe berjalan di peramban Anda, jadi berfungsi di Windows, Mac, Linux, Android, dan iOS — tanpa memasang apa pun."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Kasus penggunaan umum",
+        "items": [
+          {
+            "title": "Teks dan garis tajam",
+            "text": "PNG menjaga teks, tabel, dan diagram tetap tajam tanpa blur kompresi — ideal untuk dokumen."
+          },
+          {
+            "title": "Logo dan grafik",
+            "text": "Ekspor halaman berisi logo, bagan, atau ilustrasi tanpa kehilangan detail."
+          },
+          {
+            "title": "Tangkapan layar dan dokumen",
+            "text": "Taruh gambar halaman yang bersih ke panduan, slide, atau artikel bantuan."
+          },
+          {
+            "title": "Edit di editor gambar",
+            "text": "Dapatkan gambar halaman berkualitas tinggi untuk dianotasi, dipotong, atau diedit."
+          },
+          {
+            "title": "Unggah di tempat yang hanya menerima gambar",
+            "text": "Kirim halaman ke formulir atau platform yang menerima PNG tapi bukan PDF."
+          },
+          {
+            "title": "Arsip visual",
+            "text": "Simpan snapshot sempurna piksel tentang tampilan setiap halaman."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips dan batasan",
+        "items": [
+          {
+            "title": "Kualitas tanpa kehilangan",
+            "text": "PNG tanpa kehilangan kualitas, jadi teks dan garis tetap tajam. Berkasnya lebih besar dari JPG — untuk halaman penuh foto, PDF ke JPG bisa lebih kecil."
+          },
+          {
+            "title": "Satu gambar per halaman",
+            "text": "Setiap halaman menjadi PNG tersendiri, dikirim bersama dalam satu berkas ZIP."
           },
           {
             "title": "Ukuran berkas",

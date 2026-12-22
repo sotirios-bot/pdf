@@ -29,7 +29,8 @@
     "extractPages": "Pagina's extraheren",
     "watermarkPdf": "PDF-watermerk",
     "addPageNumbers": "Paginanummers toevoegen",
-    "pdfToJpg": "PDF naar JPG"
+    "pdfToJpg": "PDF naar JPG",
+    "pdfToPng": "PDF naar PNG"
   },
   "footer": {
     "rights": "Alle rechten voorbehouden.",
@@ -174,6 +175,12 @@
           "id": "pdfToJpg",
           "name": "PDF naar JPG",
           "description": "Maak van elke PDF-pagina een JPG-afbeelding van hoge kwaliteit.",
+          "badge": "New"
+        },
+        {
+          "id": "pdfToPng",
+          "name": "PDF naar PNG",
+          "description": "Maak van elke PDF-pagina een scherpe, verliesvrije PNG-afbeelding.",
           "badge": "New"
         }
       ],
@@ -3168,6 +3175,150 @@
           {
             "title": "Eén afbeelding per pagina",
             "text": "Elke pagina wordt een eigen JPG, samen geleverd in één ZIP-bestand."
+          },
+          {
+            "title": "Bestandsgrootte",
+            "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+          },
+          {
+            "title": "Je bestanden worden verwijderd",
+            "text": "Geüploade bestanden worden tijdens het versturen versleuteld en binnen enkele uren automatisch van onze servers verwijderd."
+          }
+        ]
+      }
+    },
+    "pdfToPng": {
+      "slug": "pdf-to-png",
+      "title": "PDF naar PNG — Gratis PDF-naar-afbeelding-converter",
+      "metaDescription": "Zet PDF gratis online om naar PNG. Maak van elke pagina van een PDF in enkele seconden een scherpe, verliesvrije PNG-afbeelding, zonder installatie of registratie. Snel en veilig.",
+      "h1": "PDF naar PNG GRATIS",
+      "subtitle": "Maak van elke pagina van je PDF in enkele seconden een scherpe, verliesvrije PNG-afbeelding: gratis, online en veilig.",
+      "uploader": {
+        "dropText": "Sleep je PDF hierheen of klik om te uploaden",
+        "hint": "Maximale bestandsgrootte: 20 MB · Je bestand wordt veilig verwerkt",
+        "button": "Omzetten naar PNG",
+        "converting": "Je PDF wordt omgezet naar PNG…",
+        "downloadReady": "Klaar! Je PNG-afbeeldingen (ZIP) staan klaar.",
+        "download": "ZIP downloaden",
+        "errorGeneric": "Er ging iets mis. Probeer het opnieuw.",
+        "errorFileType": "Kies een PDF-bestand.",
+        "errorTooLarge": "Dat bestand is te groot. De maximale grootte is 20 MB."
+      },
+      "howTo": {
+        "heading": "Hoe zet je een PDF gratis om naar PNG",
+        "steps": [
+          {
+            "title": "Uploaden",
+            "text": "Kies de PDF die je wilt omzetten. Sleep hem naar het vak hierboven of blader op je apparaat."
+          },
+          {
+            "title": "Omzetten",
+            "text": "Klik op “Omzetten naar PNG” en onze gratis tool rendert elke pagina in enkele seconden tot een scherpe, verliesvrije PNG-afbeelding."
+          },
+          {
+            "title": "Downloaden",
+            "text": "Download een ZIP met één PNG per pagina, klaar om te gebruiken, te delen of te bewerken."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Veelgestelde vragen",
+        "items": [
+          {
+            "q": "Hoe zet ik een PDF om naar PNG?",
+            "a": "Upload je PDF hierboven, klik op “Omzetten naar PNG” en download de ZIP: die bevat één PNG-afbeelding per pagina. Het hele proces duurt enkele seconden."
+          },
+          {
+            "q": "Welk formaat en welke structuur krijg ik?",
+            "a": "Je krijgt een ZIP-bestand met één PNG per pagina, benoemd op paginavolgorde (page-1.png, page-2.png, enzovoort)."
+          },
+          {
+            "q": "Is het één afbeelding per pagina?",
+            "a": "Ja. Elke pagina van de PDF wordt gerenderd tot een eigen PNG, in dezelfde volgorde als het originele document."
+          },
+          {
+            "q": "Moet ik PNG of JPG gebruiken?",
+            "a": "PNG is verliesvrij en beter voor scherpe tekst, lijnen, logo's en transparantie. Voor fotorijke pagina's waar de grootte telt, gebruik je onze PDF-naar-JPG-tool."
+          },
+          {
+            "q": "Welke resolutie hebben de afbeeldingen?",
+            "a": "Pagina's worden gerenderd op ongeveer 144 DPI, wat tekst en lijnen scherp houdt op het scherm en in documenten."
+          },
+          {
+            "q": "Kan ik een gescande PDF omzetten?",
+            "a": "Ja. Omdat we elke pagina tot een afbeelding renderen, worden gescande of alleen-afbeelding-PDF's net zo goed omgezet als digitale."
+          },
+          {
+            "q": "Moet ik iets installeren of me aanmelden?",
+            "a": "Nee. PDFConvertMe draait volledig in je browser — er is niets te downloaden of te installeren, en er is geen account of aanmelding nodig."
+          },
+          {
+            "q": "Is er een limiet voor de bestandsgrootte?",
+            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Waarom PDFConvertMe",
+        "intro": "Onze gratis PDF-naar-PNG-converter rendert elke pagina van je PDF tot een scherpe, verliesvrije PNG-afbeelding en geeft ze terug als ZIP, in enkele seconden, direct in je browser, zonder iets te installeren en zonder je bestand te delen.",
+        "items": [
+          {
+            "title": "Privé en veilig",
+            "text": "Elke upload gaat over een versleutelde (SSL) verbinding en wordt binnen enkele uren automatisch verwijderd. Niemand bekijkt je bestanden."
+          },
+          {
+            "title": "Snel en nauwkeurig",
+            "text": "Conversies zijn in enkele seconden klaar en behouden je tabellen, lay-out en opmaak zo getrouw mogelijk."
+          },
+          {
+            "title": "Helemaal gratis",
+            "text": "Elke tool is gratis, zonder aanmelden, zonder abonnement, zonder watermerken en zonder verborgen limieten."
+          },
+          {
+            "title": "Werkt op elk apparaat",
+            "text": "PDFConvertMe draait in je browser, dus het werkt op Windows, Mac, Linux, Android en iOS — zonder iets te installeren."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Veelvoorkomende toepassingen",
+        "items": [
+          {
+            "title": "Scherpe tekst en lijnwerk",
+            "text": "PNG houdt tekst, tabellen en diagrammen scherp zonder compressievervaging — ideaal voor documenten."
+          },
+          {
+            "title": "Logo's en graphics",
+            "text": "Exporteer een pagina met een logo, grafiek of illustratie zonder detailverlies."
+          },
+          {
+            "title": "Screenshots en documenten",
+            "text": "Plaats een schone pagina-afbeelding in een handleiding, dia of helpartikel."
+          },
+          {
+            "title": "Bewerken in een beeldbewerker",
+            "text": "Krijg een pagina-afbeelding van hoge kwaliteit om te annoteren, bij te snijden of te bewerken."
+          },
+          {
+            "title": "Uploaden waar alleen afbeeldingen mogen",
+            "text": "Dien een pagina in bij een formulier of platform dat PNG maar geen PDF accepteert."
+          },
+          {
+            "title": "Visueel archief",
+            "text": "Bewaar een pixelperfecte momentopname van hoe elke pagina eruitziet."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips en beperkingen",
+        "items": [
+          {
+            "title": "Verliesvrije kwaliteit",
+            "text": "PNG is verliesvrij, dus tekst en lijnen blijven scherp. Bestanden zijn groter dan JPG — voor fotorijke pagina's kan PDF naar JPG kleiner zijn."
+          },
+          {
+            "title": "Eén afbeelding per pagina",
+            "text": "Elke pagina wordt een eigen PNG, samen geleverd in één ZIP-bestand."
           },
           {
             "title": "Bestandsgrootte",

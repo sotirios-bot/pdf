@@ -29,7 +29,8 @@
     "extractPages": "Extrahera sidor",
     "watermarkPdf": "PDF-vattenstämpel",
     "addPageNumbers": "Lägg till sidnummer",
-    "pdfToJpg": "PDF till JPG"
+    "pdfToJpg": "PDF till JPG",
+    "pdfToPng": "PDF till PNG"
   },
   "footer": {
     "rights": "Med ensamrätt.",
@@ -174,6 +175,12 @@
           "id": "pdfToJpg",
           "name": "PDF till JPG",
           "description": "Gör varje PDF-sida till en högkvalitativ JPG-bild.",
+          "badge": "New"
+        },
+        {
+          "id": "pdfToPng",
+          "name": "PDF till PNG",
+          "description": "Gör varje PDF-sida till en skarp, förlustfri PNG-bild.",
           "badge": "New"
         }
       ],
@@ -3168,6 +3175,150 @@
           {
             "title": "En bild per sida",
             "text": "Varje sida blir en egen JPG, levererade tillsammans i en enda ZIP-fil."
+          },
+          {
+            "title": "Filstorlek",
+            "text": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
+          },
+          {
+            "title": "Dina filer raderas",
+            "text": "Uppladdade filer krypteras under överföringen och raderas automatiskt från våra servrar inom några timmar."
+          }
+        ]
+      }
+    },
+    "pdfToPng": {
+      "slug": "pdf-to-png",
+      "title": "PDF till PNG — Gratis PDF-till-bild-konverterare",
+      "metaDescription": "Konvertera PDF till PNG online gratis. Gör varje sida i en PDF till en skarp, förlustfri PNG-bild på några sekunder, utan installation och utan registrering. Snabbt och säkert.",
+      "h1": "PDF till PNG GRATIS",
+      "subtitle": "Gör varje sida i din PDF till en skarp, förlustfri PNG-bild på några sekunder: gratis, online och säkert.",
+      "uploader": {
+        "dropText": "Släpp din PDF här eller klicka för att ladda upp",
+        "hint": "Maximal filstorlek: 20 MB · Din fil behandlas säkert",
+        "button": "Konvertera till PNG",
+        "converting": "Konverterar din PDF till PNG…",
+        "downloadReady": "Klart! Dina PNG-bilder (ZIP) är redo.",
+        "download": "Ladda ner ZIP",
+        "errorGeneric": "Något gick fel. Försök igen.",
+        "errorFileType": "Välj en PDF-fil.",
+        "errorTooLarge": "Den filen är för stor. Maxstorleken är 20 MB."
+      },
+      "howTo": {
+        "heading": "Så konverterar du en PDF till PNG gratis",
+        "steps": [
+          {
+            "title": "Ladda upp",
+            "text": "Välj den PDF du vill konvertera. Dra den till rutan ovan eller bläddra från din enhet."
+          },
+          {
+            "title": "Konvertera",
+            "text": "Klicka på ”Konvertera till PNG” så renderar vårt gratisverktyg varje sida till en skarp, förlustfri PNG-bild på några sekunder."
+          },
+          {
+            "title": "Ladda ner",
+            "text": "Ladda ner en ZIP med en PNG per sida, redo att använda, dela eller redigera var som helst."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Vanliga frågor",
+        "items": [
+          {
+            "q": "Hur konverterar jag en PDF till PNG?",
+            "a": "Ladda upp din PDF ovan, klicka på ”Konvertera till PNG” och ladda ner ZIP:en: den innehåller en PNG-bild per sida. Hela processen tar bara några sekunder."
+          },
+          {
+            "q": "Vilket format och vilken struktur får jag?",
+            "a": "Du får en ZIP-fil med en PNG per sida, namngivna i sidordning (page-1.png, page-2.png och så vidare)."
+          },
+          {
+            "q": "Är det en bild per sida?",
+            "a": "Ja. Varje sida i PDF:en renderas till en egen PNG, i samma ordning som originaldokumentet."
+          },
+          {
+            "q": "Ska jag använda PNG eller JPG?",
+            "a": "PNG är förlustfritt och bäst för skarp text, streck, logotyper och transparens. För bildtunga sidor där storleken spelar roll använder du vårt PDF-till-JPG-verktyg."
+          },
+          {
+            "q": "Vilken upplösning har bilderna?",
+            "a": "Sidor renderas vid ungefär 144 DPI, vilket håller text och linjer skarpa på skärmen och i dokument."
+          },
+          {
+            "q": "Kan jag konvertera en skannad PDF?",
+            "a": "Ja. Eftersom vi renderar varje sida till en bild konverteras skannade eller bildbaserade PDF:er lika bra som digitala."
+          },
+          {
+            "q": "Behöver jag installera något eller registrera mig?",
+            "a": "Nej. PDFConvertMe körs helt i din webbläsare — det finns inget att ladda ner eller installera, och inget konto eller någon registrering krävs."
+          },
+          {
+            "q": "Finns det en gräns för filstorleken?",
+            "a": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Varför PDFConvertMe",
+        "intro": "Vår gratis PDF-till-PNG-konverterare renderar varje sida i din PDF till en skarp, förlustfri PNG-bild och ger dig dem som en ZIP, på några sekunder, direkt i webbläsaren, utan att installera något och utan att dela din fil.",
+        "items": [
+          {
+            "title": "Privat och säkert",
+            "text": "Varje uppladdning går via en krypterad (SSL) anslutning och raderas automatiskt inom några timmar. Ingen granskar dina filer."
+          },
+          {
+            "title": "Snabbt och exakt",
+            "text": "Konverteringar är klara på några sekunder och bevarar dina tabeller, din layout och formatering så troget som möjligt."
+          },
+          {
+            "title": "Helt gratis",
+            "text": "Varje verktyg är gratis, utan registrering, utan prenumeration, utan vattenstämplar och utan dolda gränser."
+          },
+          {
+            "title": "Fungerar på alla enheter",
+            "text": "PDFConvertMe körs i din webbläsare, så det fungerar på Windows, Mac, Linux, Android och iOS — utan att installera något."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Vanliga användningsområden",
+        "items": [
+          {
+            "title": "Skarp text och streck",
+            "text": "PNG håller text, tabeller och diagram skarpa utan komprimeringsoskärpa — perfekt för dokument."
+          },
+          {
+            "title": "Logotyper och grafik",
+            "text": "Exportera en sida med en logotyp, ett diagram eller en illustration utan att tappa detaljer."
+          },
+          {
+            "title": "Skärmdumpar och dokument",
+            "text": "Lägg in en ren sidbild i en guide, en bild eller en hjälpartikel."
+          },
+          {
+            "title": "Redigering i en bildredigerare",
+            "text": "Få en högkvalitativ sidbild att kommentera, beskära eller redigera."
+          },
+          {
+            "title": "Ladda upp där bara bilder tillåts",
+            "text": "Skicka in en sida till ett formulär eller en plattform som tar emot PNG men inte PDF."
+          },
+          {
+            "title": "Visuellt arkiv",
+            "text": "Behåll en pixelperfekt ögonblicksbild av hur varje sida ser ut."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips och begränsningar",
+        "items": [
+          {
+            "title": "Förlustfri kvalitet",
+            "text": "PNG är förlustfritt, så text och linjer förblir skarpa. Filerna är större än JPG — för bildtunga sidor kan PDF till JPG vara mindre."
+          },
+          {
+            "title": "En bild per sida",
+            "text": "Varje sida blir en egen PNG, levererade tillsammans i en enda ZIP-fil."
           },
           {
             "title": "Filstorlek",

@@ -29,7 +29,8 @@
     "extractPages": "Extrair páginas",
     "watermarkPdf": "Marca d'água PDF",
     "addPageNumbers": "Adicionar números de página",
-    "pdfToJpg": "PDF para JPG"
+    "pdfToJpg": "PDF para JPG",
+    "pdfToPng": "PDF para PNG"
   },
   "footer": {
     "rights": "Todos os direitos reservados.",
@@ -174,6 +175,12 @@
           "id": "pdfToJpg",
           "name": "PDF para JPG",
           "description": "Transforme cada página de PDF em uma imagem JPG de alta qualidade.",
+          "badge": "New"
+        },
+        {
+          "id": "pdfToPng",
+          "name": "PDF para PNG",
+          "description": "Transforme cada página de PDF em uma imagem PNG nítida e sem perdas.",
           "badge": "New"
         }
       ],
@@ -3168,6 +3175,150 @@
           {
             "title": "Uma imagem por página",
             "text": "Cada página vira seu próprio JPG, entregues juntos em um único arquivo ZIP."
+          },
+          {
+            "title": "Tamanho do arquivo",
+            "text": "Cada arquivo pode ter até 20 MB. Ao juntar vários PDFs, o total combinado pode chegar a 40 MB."
+          },
+          {
+            "title": "Seus arquivos são excluídos",
+            "text": "Os arquivos enviados são criptografados em trânsito e removidos automaticamente dos nossos servidores em algumas horas."
+          }
+        ]
+      }
+    },
+    "pdfToPng": {
+      "slug": "pdf-to-png",
+      "title": "PDF para PNG — Conversor de PDF em imagem grátis",
+      "metaDescription": "Converta PDF para PNG online grátis. Transforme cada página de um PDF em uma imagem PNG nítida e sem perdas em segundos, sem instalar nada nem se cadastrar. Rápido e seguro.",
+      "h1": "PDF para PNG GRÁTIS",
+      "subtitle": "Transforme cada página do seu PDF em uma imagem PNG nítida e sem perdas em segundos: grátis, online e seguro.",
+      "uploader": {
+        "dropText": "Solte seu PDF aqui ou clique para enviar",
+        "hint": "Tamanho máximo do arquivo: 20 MB · Seu arquivo é processado com segurança",
+        "button": "Converter para PNG",
+        "converting": "Convertendo seu PDF para PNG…",
+        "downloadReady": "Pronto! Suas imagens PNG (ZIP) estão prontas.",
+        "download": "Baixar ZIP",
+        "errorGeneric": "Algo deu errado. Tente novamente.",
+        "errorFileType": "Escolha um arquivo PDF.",
+        "errorTooLarge": "Esse arquivo é muito grande. O tamanho máximo é 20 MB."
+      },
+      "howTo": {
+        "heading": "Como converter PDF para PNG grátis",
+        "steps": [
+          {
+            "title": "Enviar",
+            "text": "Selecione o PDF que deseja converter. Arraste-o para a caixa acima ou procure no seu dispositivo."
+          },
+          {
+            "title": "Converter",
+            "text": "Clique em “Converter para PNG” e nossa ferramenta gratuita renderiza cada página em uma imagem PNG nítida e sem perdas em segundos."
+          },
+          {
+            "title": "Baixar",
+            "text": "Baixe um ZIP com um PNG por página, pronto para usar, compartilhar ou editar onde quiser."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Perguntas frequentes",
+        "items": [
+          {
+            "q": "Como converto um PDF para PNG?",
+            "a": "Envie seu PDF acima, clique em “Converter para PNG” e baixe o ZIP: ele contém uma imagem PNG por página. Todo o processo leva alguns segundos."
+          },
+          {
+            "q": "Que formato e estrutura eu recebo?",
+            "a": "Você recebe um arquivo ZIP com um PNG por página, nomeados em ordem de página (page-1.png, page-2.png, etc.)."
+          },
+          {
+            "q": "É uma imagem por página?",
+            "a": "Sim. Cada página do PDF é renderizada em seu próprio PNG, na mesma ordem do documento original."
+          },
+          {
+            "q": "Devo usar PNG ou JPG?",
+            "a": "O PNG é sem perdas e melhor para texto nítido, linhas, logotipos e transparência. Para páginas com muitas fotos em que o tamanho importa, use nossa ferramenta PDF para JPG."
+          },
+          {
+            "q": "Qual é a resolução das imagens?",
+            "a": "As páginas são renderizadas a cerca de 144 DPI, que mantém texto e linhas nítidos na tela e em documentos."
+          },
+          {
+            "q": "Posso converter um PDF digitalizado?",
+            "a": "Sim. Como renderizamos cada página em uma imagem, PDFs digitalizados ou só de imagem convertem tão bem quanto os digitais."
+          },
+          {
+            "q": "Preciso instalar algo ou me cadastrar?",
+            "a": "Não. O PDFConvertMe roda inteiramente no seu navegador: não há nada para baixar ou instalar, e nenhuma conta ou cadastro é necessário."
+          },
+          {
+            "q": "Há um limite de tamanho de arquivo?",
+            "a": "Cada arquivo pode ter até 20 MB. Ao juntar vários PDFs, o total combinado pode chegar a 40 MB."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Por que usar o PDFConvertMe",
+        "intro": "Nosso conversor gratuito de PDF para PNG renderiza cada página do seu PDF em uma imagem PNG nítida e sem perdas e as devolve em um ZIP, em segundos, no navegador, sem instalar nada e sem compartilhar seu arquivo.",
+        "items": [
+          {
+            "title": "Privado e seguro",
+            "text": "Cada envio trafega por uma conexão criptografada (SSL) e é removido automaticamente em algumas horas. Ninguém revisa seus arquivos."
+          },
+          {
+            "title": "Rápido e preciso",
+            "text": "As conversões terminam em segundos e preservam suas tabelas, layout e formatação com a maior fidelidade possível."
+          },
+          {
+            "title": "Totalmente grátis",
+            "text": "Todas as ferramentas são grátis, sem cadastro, sem assinatura, sem marcas d'água e sem limites ocultos."
+          },
+          {
+            "title": "Funciona em todos os dispositivos",
+            "text": "O PDFConvertMe roda no seu navegador, então funciona no Windows, Mac, Linux, Android e iOS, sem instalar nada."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Casos de uso comuns",
+        "items": [
+          {
+            "title": "Texto e linhas nítidos",
+            "text": "O PNG mantém texto, tabelas e diagramas nítidos sem borrão de compressão, ideal para documentos."
+          },
+          {
+            "title": "Logotipos e gráficos",
+            "text": "Exporte uma página com um logotipo, gráfico ou ilustração sem perder detalhe."
+          },
+          {
+            "title": "Capturas e documentos",
+            "text": "Coloque uma imagem de página limpa em um guia, slide ou artigo de ajuda."
+          },
+          {
+            "title": "Edição em um editor de imagens",
+            "text": "Obtenha uma imagem de página de alta qualidade para anotar, recortar ou editar."
+          },
+          {
+            "title": "Enviar onde só se aceitam imagens",
+            "text": "Envie uma página a um formulário ou plataforma que aceite PNG, mas não PDF."
+          },
+          {
+            "title": "Arquivo visual",
+            "text": "Guarde um instantâneo perfeito em pixels de como cada página fica."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Dicas e limitações",
+        "items": [
+          {
+            "title": "Qualidade sem perdas",
+            "text": "O PNG é sem perdas, então texto e linhas ficam nítidos. Os arquivos são maiores que em JPG: para páginas com muitas fotos, PDF para JPG pode ser menor."
+          },
+          {
+            "title": "Uma imagem por página",
+            "text": "Cada página vira seu próprio PNG, entregues juntos em um único arquivo ZIP."
           },
           {
             "title": "Tamanho do arquivo",

@@ -29,7 +29,8 @@
     "extractPages": "Extrage pagini",
     "watermarkPdf": "Filigran PDF",
     "addPageNumbers": "Adaugă numere de pagină",
-    "pdfToJpg": "PDF în JPG"
+    "pdfToJpg": "PDF în JPG",
+    "pdfToPng": "PDF în PNG"
   },
   "footer": {
     "rights": "Toate drepturile rezervate.",
@@ -174,6 +175,12 @@
           "id": "pdfToJpg",
           "name": "PDF în JPG",
           "description": "Transformă fiecare pagină PDF într-o imagine JPG de înaltă calitate.",
+          "badge": "New"
+        },
+        {
+          "id": "pdfToPng",
+          "name": "PDF în PNG",
+          "description": "Transformă fiecare pagină PDF într-o imagine PNG clară și fără pierderi.",
           "badge": "New"
         }
       ],
@@ -3168,6 +3175,150 @@
           {
             "title": "O imagine pe pagină",
             "text": "Fiecare pagină devine propriul JPG, livrate împreună într-un singur fișier ZIP."
+          },
+          {
+            "title": "Dimensiunea fișierului",
+            "text": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+          },
+          {
+            "title": "Fișierele tale sunt șterse",
+            "text": "Fișierele încărcate sunt criptate în tranzit și șterse automat de pe serverele noastre în câteva ore."
+          }
+        ]
+      }
+    },
+    "pdfToPng": {
+      "slug": "pdf-to-png",
+      "title": "PDF în PNG — Convertor gratuit PDF în imagine",
+      "metaDescription": "Convertește PDF în PNG online gratuit. Transformă fiecare pagină a unui PDF într-o imagine PNG clară și fără pierderi în câteva secunde, fără instalare și fără înregistrare. Rapid și sigur.",
+      "h1": "PDF în PNG GRATUIT",
+      "subtitle": "Transformă fiecare pagină a PDF-ului tău într-o imagine PNG clară și fără pierderi în câteva secunde: gratuit, online și sigur.",
+      "uploader": {
+        "dropText": "Trage PDF-ul aici sau fă clic pentru a încărca",
+        "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
+        "button": "Convertește în PNG",
+        "converting": "Se convertește PDF-ul în PNG…",
+        "downloadReady": "Gata! Imaginile tale PNG (ZIP) sunt pregatite.",
+        "download": "Descarcă ZIP",
+        "errorGeneric": "Ceva nu a mers bine. Încearcă din nou.",
+        "errorFileType": "Alege un fișier PDF.",
+        "errorTooLarge": "Acest fișier este prea mare. Dimensiunea maximă este 20 MB."
+      },
+      "howTo": {
+        "heading": "Cum convertești un PDF în PNG gratuit",
+        "steps": [
+          {
+            "title": "Încarcă",
+            "text": "Selectează PDF-ul de convertit. Trage-l în caseta de mai sus sau răsfoiește de pe dispozitiv."
+          },
+          {
+            "title": "Convertește",
+            "text": "Apasă „Convertește în PNG” și instrumentul nostru gratuit redă fiecare pagină într-o imagine PNG clară și fără pierderi în câteva secunde."
+          },
+          {
+            "title": "Descarcă",
+            "text": "Descarcă un ZIP cu un PNG pe pagină, gata de folosit, partajat sau editat oriunde."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Întrebări frecvente",
+        "items": [
+          {
+            "q": "Cum convertesc un PDF în PNG?",
+            "a": "Încarcă PDF-ul mai sus, apasă „Convertește în PNG” și descarcă ZIP-ul: conține o imagine PNG pe pagină. Tot procesul durează câteva secunde."
+          },
+          {
+            "q": "Ce format și structură primesc?",
+            "a": "Primești un fișier ZIP cu un PNG pe pagină, denumite în ordinea paginilor (page-1.png, page-2.png etc.)."
+          },
+          {
+            "q": "Este o imagine pe pagină?",
+            "a": "Da. Fiecare pagină a PDF-ului este redată în propriul PNG, în aceeași ordine ca documentul original."
+          },
+          {
+            "q": "Să folosesc PNG sau JPG?",
+            "a": "PNG este fără pierderi și mai bun pentru text clar, linii, logouri și transparență. Pentru pagini cu multe fotografii unde contează dimensiunea, folosește instrumentul PDF în JPG."
+          },
+          {
+            "q": "Ce rezoluție au imaginile?",
+            "a": "Paginile sunt redate la aproximativ 144 DPI, ceea ce păstrează textul și liniile clare pe ecran și în documente."
+          },
+          {
+            "q": "Pot converti un PDF scanat?",
+            "a": "Da. Deoarece redăm fiecare pagină într-o imagine, PDF-urile scanate sau doar cu imagini se convertesc la fel de bine ca cele digitale."
+          },
+          {
+            "q": "Trebuie să instalez ceva sau să mă înregistrez?",
+            "a": "Nu. PDFConvertMe rulează în întregime în browserul tău — nu ai nimic de descărcat sau de instalat și nu este nevoie de cont sau înregistrare."
+          },
+          {
+            "q": "Există o limită de dimensiune a fișierului?",
+            "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "De ce să folosești PDFConvertMe",
+        "intro": "Convertorul nostru gratuit PDF în PNG redă fiecare pagină a PDF-ului tău într-o imagine PNG clară și fără pierderi și ți le returnează ca ZIP, în câteva secunde, direct în browser, fără a instala nimic și fără a-ți partaja fișierul.",
+        "items": [
+          {
+            "title": "Privat și sigur",
+            "text": "Fiecare încărcare trece printr-o conexiune criptată (SSL) și este ștearsă automat în câteva ore. Nimeni nu îți examinează fișierele."
+          },
+          {
+            "title": "Rapid și precis",
+            "text": "Conversiile se termină în câteva secunde și păstrează tabelele, aspectul și formatarea cât mai fidel posibil."
+          },
+          {
+            "title": "Complet gratuit",
+            "text": "Fiecare instrument este gratuit, fără înregistrare, fără abonament, fără filigrane și fără limite ascunse."
+          },
+          {
+            "title": "Funcționează pe orice dispozitiv",
+            "text": "PDFConvertMe rulează în browserul tău, așa că funcționează pe Windows, Mac, Linux, Android și iOS — fără a instala nimic."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Cazuri de utilizare frecvente",
+        "items": [
+          {
+            "title": "Text și linii clare",
+            "text": "PNG păstrează textul, tabelele și diagramele clare, fără neclaritate de la compresie — ideal pentru documente."
+          },
+          {
+            "title": "Logouri și grafică",
+            "text": "Exportă o pagină cu un logo, un grafic sau o ilustrație fără a pierde detalii."
+          },
+          {
+            "title": "Capturi și documente",
+            "text": "Pune o imagine de pagină curată într-un ghid, un slide sau un articol de ajutor."
+          },
+          {
+            "title": "Editare într-un editor de imagini",
+            "text": "Obține o imagine de pagină de înaltă calitate pentru a adnota, decupa sau edita."
+          },
+          {
+            "title": "Încarcă unde sunt permise doar imagini",
+            "text": "Trimite o pagină unui formular sau unei platforme care acceptă PNG, dar nu PDF."
+          },
+          {
+            "title": "Arhivă vizuală",
+            "text": "Păstrează un instantaneu perfect la pixel al modului în care arată fiecare pagină."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Sfaturi și limitări",
+        "items": [
+          {
+            "title": "Calitate fără pierderi",
+            "text": "PNG este fără pierderi, așa că textul și liniile rămân clare. Fișierele sunt mai mari decât JPG — pentru pagini cu multe fotografii, PDF în JPG poate fi mai mic."
+          },
+          {
+            "title": "O imagine pe pagină",
+            "text": "Fiecare pagină devine propriul PNG, livrate împreună într-un singur fișier ZIP."
           },
           {
             "title": "Dimensiunea fișierului",

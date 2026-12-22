@@ -29,7 +29,8 @@
     "extractPages": "Sahifalarni ajratish",
     "watermarkPdf": "PDF suv belgisi",
     "addPageNumbers": "Sahifa raqamlari qo‘shish",
-    "pdfToJpg": "PDF'dan JPG'ga"
+    "pdfToJpg": "PDF'dan JPG'ga",
+    "pdfToPng": "PDF'dan PNG'ga"
   },
   "footer": {
     "rights": "Barcha huquqlar himoyalangan.",
@@ -174,6 +175,12 @@
           "id": "pdfToJpg",
           "name": "PDF'dan JPG'ga",
           "description": "PDF'ning har bir sahifasini yuqori sifatli JPG rasmiga aylantiring.",
+          "badge": "New"
+        },
+        {
+          "id": "pdfToPng",
+          "name": "PDF'dan PNG'ga",
+          "description": "PDF'ning har bir sahifasini aniq, yo'qotishsiz PNG rasmiga aylantiring.",
           "badge": "New"
         }
       ],
@@ -3168,6 +3175,150 @@
           {
             "title": "Har sahifaga bitta rasm",
             "text": "Har bir sahifa o'zining JPG'siga aylanadi, bitta ZIP faylida birga beriladi."
+          },
+          {
+            "title": "Fayl hajmi",
+            "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+          },
+          {
+            "title": "Fayllaringiz o'chiriladi",
+            "text": "Yuklangan fayllar uzatish vaqtida shifrlanadi va bir necha soat ichida serverlarimizdan avtomatik o'chiriladi."
+          }
+        ]
+      }
+    },
+    "pdfToPng": {
+      "slug": "pdf-to-png",
+      "title": "PDF'dan PNG'ga — Bepul PDF'dan rasmga o'tkazgich",
+      "metaDescription": "PDF'ni onlayn bepul PNG'ga aylantiring. PDF'ning har bir sahifasini bir necha soniyada aniq, yo'qotishsiz PNG rasmiga aylantiring, o'rnatishsiz va ro'yxatdan o'tishsiz. Tez va xavfsiz.",
+      "h1": "PDF'dan PNG'ga BEPUL",
+      "subtitle": "PDF'ingizning har bir sahifasini bir necha soniyada aniq, yo'qotishsiz PNG rasmiga aylantiring: bepul, onlayn va xavfsiz.",
+      "uploader": {
+        "dropText": "PDF faylni shu yerga tashlang yoki yuklash uchun bosing",
+        "hint": "Maksimal fayl hajmi: 20 MB · Faylingiz xavfsiz qayta ishlanadi",
+        "button": "PNG'ga aylantirish",
+        "converting": "PDF'ingiz PNG'ga aylantirilmoqda…",
+        "downloadReady": "Tayyor! PNG rasmlaringiz (ZIP) tayyor.",
+        "download": "ZIP yuklab olish",
+        "errorGeneric": "Xatolik yuz berdi. Qayta urinib ko'ring.",
+        "errorFileType": "PDF faylni tanlang.",
+        "errorTooLarge": "Bu fayl juda katta. Maksimal hajmi 20 MB."
+      },
+      "howTo": {
+        "heading": "PDF'ni PNG'ga bepul qanday aylantirish mumkin",
+        "steps": [
+          {
+            "title": "Yuklash",
+            "text": "Aylantirmoqchi bo'lgan PDF'ni tanlang. Uni yuqoridagi katakka torting yoki qurilmangizdan ko'rib chiqing."
+          },
+          {
+            "title": "Aylantirish",
+            "text": "“PNG'ga aylantirish” tugmasini bosing, bepul vositamiz har bir sahifani bir necha soniyada aniq, yo'qotishsiz PNG rasmiga render qiladi."
+          },
+          {
+            "title": "Yuklab olish",
+            "text": "Har sahifaga bitta PNG bo'lgan ZIP'ni yuklab oling, ishlatishga, ulashishga yoki tahrirlashga tayyor."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Savol-javob",
+        "items": [
+          {
+            "q": "PDF'ni PNG'ga qanday aylantiraman?",
+            "a": "PDF'ingizni yuqoriga yuklang, “PNG'ga aylantirish” tugmasini bosing va ZIP'ni yuklab oling: unda har sahifaga bitta PNG rasmi bor. Butun jarayon bir necha soniya oladi."
+          },
+          {
+            "q": "Qanday format va tuzilma olaman?",
+            "a": "Har sahifaga bitta PNG bo'lgan, sahifa tartibida nomlangan (page-1.png, page-2.png va hokazo) ZIP faylini olasiz."
+          },
+          {
+            "q": "Har sahifaga bitta rasmmi?",
+            "a": "Ha. PDF'ning har bir sahifasi asl hujjatdagi tartibda o'z PNG'siga render qilinadi."
+          },
+          {
+            "q": "PNG yoki JPG ishlataymi?",
+            "a": "PNG yo'qotishsiz va aniq matn, chiziqlar, logotiplar hamda shaffoflik uchun yaxshiroq. O'lcham muhim bo'lgan foto ko'p sahifalar uchun PDF'dan JPG'ga vositamizdan foydalaning."
+          },
+          {
+            "q": "Rasmlar qanday o'lchamda?",
+            "a": "Sahifalar taxminan 144 DPI'da render qilinadi, bu matn va chiziqlarni ekranda va hujjatlarda aniq saqlaydi."
+          },
+          {
+            "q": "Skanerlangan PDF'ni aylantira olamanmi?",
+            "a": "Ha. Biz har bir sahifani rasmga render qilganimiz uchun skanerlangan yoki faqat rasmli PDF'lar raqamli PDF'lar kabi yaxshi aylanadi."
+          },
+          {
+            "q": "Biror narsa o'rnatishim yoki ro'yxatdan o'tishim kerakmi?",
+            "a": "Yo'q. PDFConvertMe to'liq brauzeringizda ishlaydi — yuklab olish yoki o'rnatish uchun hech narsa yo'q, hisob yoki ro'yxatdan o'tish talab qilinmaydi."
+          },
+          {
+            "q": "Fayl hajmi chegarasi bormi?",
+            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Nega PDFConvertMe",
+        "intro": "Bizning bepul PDF'dan PNG'ga o'tkazgichimiz PDF'ingizning har bir sahifasini aniq, yo'qotishsiz PNG rasmiga render qiladi va ularni ZIP sifatida qaytaradi, bir necha soniyada, to'g'ridan-to'g'ri brauzerda, hech narsa o'rnatmasdan va faylingizni hech qachon ulashmasdan.",
+        "items": [
+          {
+            "title": "Maxfiy va xavfsiz",
+            "text": "Har bir yuklash shifrlangan (SSL) ulanish orqali o'tadi va bir necha soat ichida avtomatik o'chiriladi. Fayllaringizni hech kim ko'rib chiqmaydi."
+          },
+          {
+            "title": "Tez va aniq",
+            "text": "O'tkazishlar bir necha soniyada tugaydi va jadvallaringiz, tartibingiz va formatlashni imkon qadar aniq saqlaydi."
+          },
+          {
+            "title": "To'liq bepul",
+            "text": "Har bir vosita bepul — ro'yxatdan o'tishsiz, obunasiz, suv belgisisiz va yashirin cheklovlarsiz."
+          },
+          {
+            "title": "Har qanday qurilmada ishlaydi",
+            "text": "PDFConvertMe brauzeringizda ishlaydi, shuning uchun Windows, Mac, Linux, Android va iOS'da ishlaydi — hech narsa o'rnatmasdan."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Keng tarqalgan foydalanish holatlari",
+        "items": [
+          {
+            "title": "Aniq matn va chiziqli grafika",
+            "text": "PNG matn, jadval va diagrammalarni siqish xiraligisiz aniq saqlaydi — hujjatlar uchun ideal."
+          },
+          {
+            "title": "Logotiplar va grafika",
+            "text": "Logotip, diagramma yoki illyustratsiyali sahifani tafsilotni yo'qotmasdan eksport qiling."
+          },
+          {
+            "title": "Skrinshotlar va hujjatlar",
+            "text": "Toza sahifa rasmini qo'llanma, slayd yoki yordam maqolasiga joylashtiring."
+          },
+          {
+            "title": "Rasm muharririda tahrirlash",
+            "text": "Izoh qo'shish, kesish yoki tahrirlash uchun yuqori sifatli sahifa rasmini oling."
+          },
+          {
+            "title": "Faqat rasm ruxsat etilgan joyga yuklang",
+            "text": "Sahifani PNG qabul qiladigan, lekin PDF qabul qilmaydigan forma yoki platformaga yuboring."
+          },
+          {
+            "title": "Vizual arxiv",
+            "text": "Har bir sahifa qanday ko'rinishining piksel darajasida aniq nusxasini saqlang."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Maslahatlar va cheklovlar",
+        "items": [
+          {
+            "title": "Yo'qotishsiz sifat",
+            "text": "PNG yo'qotishsiz, shuning uchun matn va chiziqlar aniq qoladi. Fayllar JPG'dan kattaroq — foto ko'p sahifalar uchun PDF'dan JPG'ga kichikroq bo'lishi mumkin."
+          },
+          {
+            "title": "Har sahifaga bitta rasm",
+            "text": "Har bir sahifa o'zining PNG'siga aylanadi, bitta ZIP faylida birga beriladi."
           },
           {
             "title": "Fayl hajmi",
