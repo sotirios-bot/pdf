@@ -30,7 +30,8 @@
     "watermarkPdf": "PDF-watermerk",
     "addPageNumbers": "Paginanummers toevoegen",
     "pdfToJpg": "PDF naar JPG",
-    "pdfToPng": "PDF naar PNG"
+    "pdfToPng": "PDF naar PNG",
+    "extractImages": "Afbeeldingen halen"
   },
   "footer": {
     "rights": "Alle rechten voorbehouden.",
@@ -181,6 +182,12 @@
           "id": "pdfToPng",
           "name": "PDF naar PNG",
           "description": "Maak van elke PDF-pagina een scherpe, verliesvrije PNG-afbeelding.",
+          "badge": "New"
+        },
+        {
+          "id": "extractImages",
+          "name": "Afbeeldingen halen",
+          "description": "Haal de originele ingesloten foto's en graphics uit een PDF.",
           "badge": "New"
         }
       ],
@@ -3319,6 +3326,150 @@
           {
             "title": "Eén afbeelding per pagina",
             "text": "Elke pagina wordt een eigen PNG, samen geleverd in één ZIP-bestand."
+          },
+          {
+            "title": "Bestandsgrootte",
+            "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+          },
+          {
+            "title": "Je bestanden worden verwijderd",
+            "text": "Geüploade bestanden worden tijdens het versturen versleuteld en binnen enkele uren automatisch van onze servers verwijderd."
+          }
+        ]
+      }
+    },
+    "extractImages": {
+      "slug": "extract-images",
+      "title": "Afbeeldingen uit PDF halen — Gratis afbeeldingsextractor",
+      "metaDescription": "Haal afbeeldingen gratis online uit een PDF. Haal de originele ingesloten foto's en graphics in enkele seconden uit een PDF, zonder installatie of registratie. Snel en veilig.",
+      "h1": "Afbeeldingen uit PDF halen GRATIS",
+      "subtitle": "Haal de originele ingesloten foto's en graphics in enkele seconden uit een PDF: gratis, online en veilig.",
+      "uploader": {
+        "dropText": "Sleep je PDF hierheen of klik om te uploaden",
+        "hint": "Maximale bestandsgrootte: 20 MB · Je bestand wordt veilig verwerkt",
+        "button": "Afbeeldingen halen",
+        "converting": "Afbeeldingen worden gehaald…",
+        "downloadReady": "Klaar! Je opgehaalde afbeeldingen (ZIP) staan klaar.",
+        "download": "ZIP downloaden",
+        "errorGeneric": "Er ging iets mis. Probeer het opnieuw.",
+        "errorFileType": "Kies een PDF-bestand.",
+        "errorTooLarge": "Dat bestand is te groot. De maximale grootte is 20 MB."
+      },
+      "howTo": {
+        "heading": "Hoe haal je afbeeldingen gratis uit een PDF",
+        "steps": [
+          {
+            "title": "Uploaden",
+            "text": "Kies de PDF waar je afbeeldingen uit wilt halen. Sleep hem naar het vak hierboven of blader op je apparaat."
+          },
+          {
+            "title": "Halen",
+            "text": "Klik op “Afbeeldingen halen” en onze gratis tool vindt de ingesloten afbeeldingen en haalt ze er in enkele seconden uit."
+          },
+          {
+            "title": "Downloaden",
+            "text": "Download een ZIP van de opgehaalde afbeeldingen in hun originele formaat, klaar om te hergebruiken."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Veelgestelde vragen",
+        "items": [
+          {
+            "q": "Hoe haal ik afbeeldingen uit een PDF?",
+            "a": "Upload je PDF hierboven, klik op “Afbeeldingen halen” en download de ZIP: die bevat de afbeeldingen die in het bestand waren ingesloten. Het hele proces duurt enkele seconden."
+          },
+          {
+            "q": "Wat is het verschil met PDF naar JPG?",
+            "a": "PDF naar JPG rendert elke hele pagina als afbeelding. Afbeeldingen halen haalt de losse foto's en graphics eruit die in de PDF waren ingesloten, op hun originele resolutie."
+          },
+          {
+            "q": "In welk formaat komen de afbeeldingen?",
+            "a": "Ze behouden het formaat waarin ze waren opgeslagen — foto's meestal als JPG en graphics als PNG — gebundeld in een ZIP."
+          },
+          {
+            "q": "En als de PDF geen afbeeldingen heeft?",
+            "a": "Als het document alleen tekst is, of als de “afbeeldingen” eigenlijk vectortekeningen zijn, valt er misschien niets te halen en meldt de tool dat."
+          },
+          {
+            "q": "Wordt de kwaliteit verminderd?",
+            "a": "Nee. De ingesloten afbeeldingen worden gekopieerd zoals ze zijn, op hun originele resolutie en kwaliteit, waar mogelijk zonder hercompressie."
+          },
+          {
+            "q": "Kan ik afbeeldingen uit een gescande PDF halen?",
+            "a": "Ja. Een gescande pagina is meestal één grote ingesloten afbeelding, dus die wordt als één afbeelding per pagina opgehaald."
+          },
+          {
+            "q": "Moet ik iets installeren of me aanmelden?",
+            "a": "Nee. PDFConvertMe draait volledig in je browser — er is niets te downloaden of te installeren, en er is geen account of aanmelding nodig."
+          },
+          {
+            "q": "Is er een limiet voor de bestandsgrootte?",
+            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Waarom PDFConvertMe",
+        "intro": "Onze gratis afbeeldingsextractor haalt de originele ingesloten foto's en graphics uit je PDF — geen pagina-screenshots, maar de echte afbeeldingen — en geeft ze terug als ZIP, in enkele seconden, direct in je browser, zonder iets te installeren en zonder je bestand te delen.",
+        "items": [
+          {
+            "title": "Privé en veilig",
+            "text": "Elke upload gaat over een versleutelde (SSL) verbinding en wordt binnen enkele uren automatisch verwijderd. Niemand bekijkt je bestanden."
+          },
+          {
+            "title": "Snel en nauwkeurig",
+            "text": "Conversies zijn in enkele seconden klaar en behouden je tabellen, lay-out en opmaak zo getrouw mogelijk."
+          },
+          {
+            "title": "Helemaal gratis",
+            "text": "Elke tool is gratis, zonder aanmelden, zonder abonnement, zonder watermerken en zonder verborgen limieten."
+          },
+          {
+            "title": "Werkt op elk apparaat",
+            "text": "PDFConvertMe draait in je browser, dus het werkt op Windows, Mac, Linux, Android en iOS — zonder iets te installeren."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Veelvoorkomende toepassingen",
+        "items": [
+          {
+            "title": "Foto's terughalen",
+            "text": "Haal de originele foto's terug uit een PDF om te hergebruiken of op te slaan."
+          },
+          {
+            "title": "Een logo of graphic pakken",
+            "text": "Haal een logo, pictogram of illustratie uit een brochure of rapport."
+          },
+          {
+            "title": "Figuren hergebruiken",
+            "text": "Haal grafieken, figuren of diagrammen uit een artikel of presentatie."
+          },
+          {
+            "title": "Originele resolutie",
+            "text": "Krijg de ingesloten afbeelding op zijn echte resolutie, geen platte screenshot van de pagina."
+          },
+          {
+            "title": "Een ontwerp opnieuw opbouwen",
+            "text": "Haal de bronafbeeldingen uit een PDF om een lay-out opnieuw op te bouwen of te bewerken."
+          },
+          {
+            "title": "Alle afbeeldingen in één keer opslaan",
+            "text": "Haal alle afbeeldingen uit een lang document in één ZIP in plaats van één voor één."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips en beperkingen",
+        "items": [
+          {
+            "title": "Alleen ingesloten afbeeldingen",
+            "text": "Dit haalt de afbeeldingen eruit die in de PDF zijn opgeslagen. Om hele pagina's in afbeeldingen om te zetten, gebruik je PDF naar JPG of PDF naar PNG."
+          },
+          {
+            "title": "Origineel formaat",
+            "text": "Foto's komen meestal als JPG en graphics als PNG, afhankelijk van hoe ze in het bestand waren opgeslagen."
           },
           {
             "title": "Bestandsgrootte",

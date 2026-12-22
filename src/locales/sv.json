@@ -30,7 +30,8 @@
     "watermarkPdf": "PDF-vattenstämpel",
     "addPageNumbers": "Lägg till sidnummer",
     "pdfToJpg": "PDF till JPG",
-    "pdfToPng": "PDF till PNG"
+    "pdfToPng": "PDF till PNG",
+    "extractImages": "Extrahera bilder"
   },
   "footer": {
     "rights": "Med ensamrätt.",
@@ -181,6 +182,12 @@
           "id": "pdfToPng",
           "name": "PDF till PNG",
           "description": "Gör varje PDF-sida till en skarp, förlustfri PNG-bild.",
+          "badge": "New"
+        },
+        {
+          "id": "extractImages",
+          "name": "Extrahera bilder",
+          "description": "Plocka ut de ursprungliga inbäddade foton och grafiken ur en PDF.",
           "badge": "New"
         }
       ],
@@ -3319,6 +3326,150 @@
           {
             "title": "En bild per sida",
             "text": "Varje sida blir en egen PNG, levererade tillsammans i en enda ZIP-fil."
+          },
+          {
+            "title": "Filstorlek",
+            "text": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
+          },
+          {
+            "title": "Dina filer raderas",
+            "text": "Uppladdade filer krypteras under överföringen och raderas automatiskt från våra servrar inom några timmar."
+          }
+        ]
+      }
+    },
+    "extractImages": {
+      "slug": "extract-images",
+      "title": "Extrahera bilder från PDF — Gratis bildextraktor",
+      "metaDescription": "Extrahera bilder från en PDF online gratis. Plocka ut de ursprungliga inbäddade foton och grafiken ur en PDF på några sekunder, utan installation och utan registrering. Snabbt och säkert.",
+      "h1": "Extrahera bilder från PDF GRATIS",
+      "subtitle": "Plocka ut de ursprungliga inbäddade foton och grafiken ur en PDF på några sekunder: gratis, online och säkert.",
+      "uploader": {
+        "dropText": "Släpp din PDF här eller klicka för att ladda upp",
+        "hint": "Maximal filstorlek: 20 MB · Din fil behandlas säkert",
+        "button": "Extrahera bilder",
+        "converting": "Extraherar bilder…",
+        "downloadReady": "Klart! Dina extraherade bilder (ZIP) är redo.",
+        "download": "Ladda ner ZIP",
+        "errorGeneric": "Något gick fel. Försök igen.",
+        "errorFileType": "Välj en PDF-fil.",
+        "errorTooLarge": "Den filen är för stor. Maxstorleken är 20 MB."
+      },
+      "howTo": {
+        "heading": "Så extraherar du bilder från en PDF gratis",
+        "steps": [
+          {
+            "title": "Ladda upp",
+            "text": "Välj den PDF du vill plocka bilder ur. Dra den till rutan ovan eller bläddra från din enhet."
+          },
+          {
+            "title": "Extrahera",
+            "text": "Klicka på ”Extrahera bilder” så hittar vårt gratisverktyg de inbäddade bilderna och plockar ut dem på några sekunder."
+          },
+          {
+            "title": "Ladda ner",
+            "text": "Ladda ner en ZIP med de extraherade bilderna i sitt originalformat, redo att återanvända."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Vanliga frågor",
+        "items": [
+          {
+            "q": "Hur extraherar jag bilder från en PDF?",
+            "a": "Ladda upp din PDF ovan, klicka på ”Extrahera bilder” och ladda ner ZIP:en: den innehåller bilderna som var inbäddade i filen. Hela processen tar bara några sekunder."
+          },
+          {
+            "q": "Vad är skillnaden mot PDF till JPG?",
+            "a": "PDF till JPG renderar varje hel sida som en bild. Extrahera bilder plockar ut de enskilda foton och grafiken som var inbäddade i PDF:en, i sin originalupplösning."
+          },
+          {
+            "q": "I vilket format kommer bilderna?",
+            "a": "De behåller formatet de var lagrade i — foton oftast som JPG och grafik som PNG — samlade i en ZIP."
+          },
+          {
+            "q": "Tänk om PDF:en inte har några bilder?",
+            "a": "Om dokumentet är bara text, eller om dess ”bilder” egentligen är vektorritningar, finns det kanske inget att extrahera och verktyget talar om det."
+          },
+          {
+            "q": "Minskas kvaliteten?",
+            "a": "Nej. De inbäddade bilderna kopieras som de är, i sin originalupplösning och kvalitet, utan omkomprimering där det går."
+          },
+          {
+            "q": "Kan jag extrahera bilder från en skannad PDF?",
+            "a": "Ja. En skannad sida är oftast en enda stor inbäddad bild, så den extraheras som en bild per sida."
+          },
+          {
+            "q": "Behöver jag installera något eller registrera mig?",
+            "a": "Nej. PDFConvertMe körs helt i din webbläsare — det finns inget att ladda ner eller installera, och inget konto eller någon registrering krävs."
+          },
+          {
+            "q": "Finns det en gräns för filstorleken?",
+            "a": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Varför PDFConvertMe",
+        "intro": "Vår gratis bildextraktor plockar ut de ursprungliga inbäddade foton och grafiken ur din PDF — inte sidskärmdumpar, utan de riktiga bilderna — och ger dig dem som en ZIP, på några sekunder, direkt i webbläsaren, utan att installera något och utan att dela din fil.",
+        "items": [
+          {
+            "title": "Privat och säkert",
+            "text": "Varje uppladdning går via en krypterad (SSL) anslutning och raderas automatiskt inom några timmar. Ingen granskar dina filer."
+          },
+          {
+            "title": "Snabbt och exakt",
+            "text": "Konverteringar är klara på några sekunder och bevarar dina tabeller, din layout och formatering så troget som möjligt."
+          },
+          {
+            "title": "Helt gratis",
+            "text": "Varje verktyg är gratis, utan registrering, utan prenumeration, utan vattenstämplar och utan dolda gränser."
+          },
+          {
+            "title": "Fungerar på alla enheter",
+            "text": "PDFConvertMe körs i din webbläsare, så det fungerar på Windows, Mac, Linux, Android och iOS — utan att installera något."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Vanliga användningsområden",
+        "items": [
+          {
+            "title": "Återställ foton",
+            "text": "Få tillbaka originalfotona ur en PDF för att återanvända eller spara."
+          },
+          {
+            "title": "Plocka ut en logotyp eller grafik",
+            "text": "Extrahera en logotyp, ikon eller illustration ur en broschyr eller rapport."
+          },
+          {
+            "title": "Återanvänd figurer",
+            "text": "Extrahera diagram, figurer eller scheman ur en artikel eller presentation."
+          },
+          {
+            "title": "Originalupplösning",
+            "text": "Få den inbäddade bilden i sin verkliga upplösning, inte en utplattad skärmdump av sidan."
+          },
+          {
+            "title": "Bygg om en design",
+            "text": "Få tillbaka källbilderna ur en PDF för att bygga om eller redigera en layout."
+          },
+          {
+            "title": "Spara alla bilder på en gång",
+            "text": "Plocka ut alla bilder ur ett långt dokument i en enda ZIP i stället för en i taget."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips och begränsningar",
+        "items": [
+          {
+            "title": "Endast inbäddade bilder",
+            "text": "Detta extraherar bilderna som är lagrade inuti PDF:en. För att göra hela sidor till bilder använder du PDF till JPG eller PDF till PNG."
+          },
+          {
+            "title": "Originalformat",
+            "text": "Foton kommer oftast ut som JPG och grafik som PNG, beroende på hur de var lagrade i filen."
           },
           {
             "title": "Filstorlek",

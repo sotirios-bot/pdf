@@ -30,7 +30,8 @@
     "watermarkPdf": "Hình mờ PDF",
     "addPageNumbers": "Thêm số trang",
     "pdfToJpg": "PDF sang JPG",
-    "pdfToPng": "PDF sang PNG"
+    "pdfToPng": "PDF sang PNG",
+    "extractImages": "Trích xuất ảnh"
   },
   "footer": {
     "rights": "Bảo lưu mọi quyền.",
@@ -181,6 +182,12 @@
           "id": "pdfToPng",
           "name": "PDF sang PNG",
           "description": "Biến mỗi trang PDF thành ảnh PNG sắc nét, không mất chất lượng.",
+          "badge": "New"
+        },
+        {
+          "id": "extractImages",
+          "name": "Trích xuất ảnh",
+          "description": "Lấy các ảnh và đồ họa gốc được nhúng trong PDF.",
           "badge": "New"
         }
       ],
@@ -3319,6 +3326,150 @@
           {
             "title": "Một ảnh mỗi trang",
             "text": "Mỗi trang trở thành một ảnh PNG riêng, được gửi cùng nhau trong một tệp ZIP."
+          },
+          {
+            "title": "Kích thước tệp",
+            "text": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
+          },
+          {
+            "title": "Tệp của bạn được xóa",
+            "text": "Các tệp đã tải lên được mã hóa khi truyền và tự động xóa khỏi máy chủ của chúng tôi trong vài giờ."
+          }
+        ]
+      }
+    },
+    "extractImages": {
+      "slug": "extract-images",
+      "title": "Trích xuất ảnh từ PDF — Trình trích ảnh miễn phí",
+      "metaDescription": "Trích xuất ảnh từ PDF trực tuyến miễn phí. Lấy các ảnh và đồ họa gốc được nhúng trong PDF trong vài giây, không cần cài đặt hay đăng ký. Nhanh và an toàn.",
+      "h1": "Trích xuất ảnh từ PDF MIỄN PHÍ",
+      "subtitle": "Lấy các ảnh và đồ họa gốc được nhúng trong PDF trong vài giây: miễn phí, trực tuyến và an toàn.",
+      "uploader": {
+        "dropText": "Thả tệp PDF của bạn vào đây hoặc nhấp để tải lên",
+        "hint": "Kích thước tệp tối đa: 20 MB · Tệp của bạn được xử lý an toàn",
+        "button": "Trích xuất ảnh",
+        "converting": "Đang trích xuất ảnh…",
+        "downloadReady": "Xong! Ảnh đã trích của bạn (ZIP) đã sẵn sàng.",
+        "download": "Tải ZIP",
+        "errorGeneric": "Đã xảy ra lỗi. Vui lòng thử lại.",
+        "errorFileType": "Vui lòng chọn một tệp PDF.",
+        "errorTooLarge": "Tệp đó quá lớn. Kích thước tối đa là 20 MB."
+      },
+      "howTo": {
+        "heading": "Cách trích xuất ảnh từ PDF miễn phí",
+        "steps": [
+          {
+            "title": "Tải lên",
+            "text": "Chọn tệp PDF bạn muốn lấy ảnh. Kéo thả vào ô bên trên hoặc duyệt từ thiết bị của bạn."
+          },
+          {
+            "title": "Trích xuất",
+            "text": "Nhấp “Trích xuất ảnh” và công cụ miễn phí của chúng tôi tìm các ảnh được nhúng và lấy chúng ra trong vài giây."
+          },
+          {
+            "title": "Tải về",
+            "text": "Tải một tệp ZIP gồm các ảnh đã trích ở định dạng gốc, sẵn sàng tái sử dụng."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Câu hỏi thường gặp",
+        "items": [
+          {
+            "q": "Làm sao để trích xuất ảnh từ PDF?",
+            "a": "Tải PDF lên ở trên, nhấp “Trích xuất ảnh” và tải tệp ZIP: nó chứa các ảnh đã được nhúng trong tệp. Toàn bộ quá trình chỉ mất vài giây."
+          },
+          {
+            "q": "Khác gì so với PDF sang JPG?",
+            "a": "PDF sang JPG kết xuất cả trang thành ảnh. Trích xuất ảnh lấy ra các ảnh và đồ họa riêng lẻ được nhúng trong PDF, ở độ phân giải gốc."
+          },
+          {
+            "q": "Ảnh ra ở định dạng nào?",
+            "a": "Chúng giữ định dạng đã được lưu — ảnh thường là JPG và đồ họa là PNG — gói chung trong một tệp ZIP."
+          },
+          {
+            "q": "Nếu PDF không có ảnh thì sao?",
+            "a": "Nếu tài liệu toàn chữ, hoặc “ảnh” của nó thực ra là nét vẽ vector, có thể không có gì để trích và công cụ sẽ báo cho bạn."
+          },
+          {
+            "q": "Chất lượng có bị giảm không?",
+            "a": "Không. Các ảnh được nhúng được sao chép nguyên trạng, ở độ phân giải và chất lượng gốc, không nén lại khi có thể."
+          },
+          {
+            "q": "Tôi có thể trích ảnh từ PDF đã quét không?",
+            "a": "Có. Một trang đã quét thường là một ảnh nhúng lớn, nên sẽ được trích thành một ảnh mỗi trang."
+          },
+          {
+            "q": "Tôi có cần cài đặt gì hoặc đăng ký không?",
+            "a": "Không. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn — không có gì để tải xuống hay cài đặt, và không cần tài khoản hay đăng ký."
+          },
+          {
+            "q": "Có giới hạn kích thước tệp không?",
+            "a": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Vì sao chọn PDFConvertMe",
+        "intro": "Trình trích ảnh miễn phí của chúng tôi lấy ra các ảnh và đồ họa gốc được nhúng trong PDF của bạn — không phải ảnh chụp trang, mà là ảnh thật — và trả lại dưới dạng ZIP, trong vài giây, ngay trong trình duyệt, không cần cài đặt gì và không bao giờ chia sẻ tệp của bạn.",
+        "items": [
+          {
+            "title": "Riêng tư và an toàn",
+            "text": "Mỗi lần tải lên đều đi qua kết nối được mã hóa (SSL) và tự động bị xóa trong vài giờ. Không ai xem tệp của bạn."
+          },
+          {
+            "title": "Nhanh và chính xác",
+            "text": "Các lần chuyển đổi hoàn tất trong vài giây và giữ nguyên bảng, bố cục và định dạng của bạn trung thực nhất có thể."
+          },
+          {
+            "title": "Hoàn toàn miễn phí",
+            "text": "Mọi công cụ đều miễn phí, không cần đăng ký, không đăng ký thuê bao, không hình mờ và không giới hạn ẩn."
+          },
+          {
+            "title": "Hoạt động trên mọi thiết bị",
+            "text": "PDFConvertMe chạy trong trình duyệt của bạn, nên hoạt động trên Windows, Mac, Linux, Android và iOS — không cần cài đặt gì."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Các trường hợp sử dụng phổ biến",
+        "items": [
+          {
+            "title": "Khôi phục ảnh",
+            "text": "Lấy lại các ảnh gốc từ PDF để tái sử dụng hoặc lưu lại."
+          },
+          {
+            "title": "Lấy logo hoặc đồ họa",
+            "text": "Trích một logo, biểu tượng hoặc hình minh họa từ tờ rơi hay báo cáo."
+          },
+          {
+            "title": "Tái sử dụng hình",
+            "text": "Trích biểu đồ, hình hoặc sơ đồ từ một bài báo hay bản trình bày."
+          },
+          {
+            "title": "Độ phân giải gốc",
+            "text": "Lấy ảnh được nhúng ở độ phân giải thật, không phải ảnh chụp trang bị làm phẳng."
+          },
+          {
+            "title": "Dựng lại thiết kế",
+            "text": "Lấy lại các ảnh nguồn từ PDF để dựng lại hoặc chỉnh sửa bố cục."
+          },
+          {
+            "title": "Lưu tất cả ảnh cùng lúc",
+            "text": "Lấy mọi ảnh từ một tài liệu dài trong một tệp ZIP thay vì từng ảnh một."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Mẹo và hạn chế",
+        "items": [
+          {
+            "title": "Chỉ ảnh được nhúng",
+            "text": "Công cụ này trích các ảnh được lưu bên trong PDF. Để biến cả trang thành ảnh, hãy dùng PDF sang JPG hoặc PDF sang PNG."
+          },
+          {
+            "title": "Định dạng gốc",
+            "text": "Ảnh thường ra dưới dạng JPG và đồ họa dưới dạng PNG, tùy theo cách chúng được lưu trong tệp."
           },
           {
             "title": "Kích thước tệp",

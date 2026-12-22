@@ -30,7 +30,8 @@
     "watermarkPdf": "PDF Filigran",
     "addPageNumbers": "Sayfa Numarası Ekle",
     "pdfToJpg": "PDF'ten JPG'ye",
-    "pdfToPng": "PDF'ten PNG'ye"
+    "pdfToPng": "PDF'ten PNG'ye",
+    "extractImages": "Görsel Çıkarma"
   },
   "footer": {
     "rights": "Tüm hakları saklıdır.",
@@ -181,6 +182,12 @@
           "id": "pdfToPng",
           "name": "PDF'ten PNG'ye",
           "description": "Her PDF sayfasını net, kayıpsız bir PNG görseline dönüştürün.",
+          "badge": "New"
+        },
+        {
+          "id": "extractImages",
+          "name": "Görsel Çıkarma",
+          "description": "Bir PDF'e gömülü orijinal fotoğraf ve grafikleri çıkarın.",
           "badge": "New"
         }
       ],
@@ -3481,6 +3488,150 @@
           {
             "title": "Sayfa başına bir görsel",
             "text": "Her sayfa kendi PNG'si olur; tek bir ZIP dosyasında birlikte verilir."
+          },
+          {
+            "title": "Dosya boyutu",
+            "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+          },
+          {
+            "title": "Dosyalarınız silinir",
+            "text": "Yüklenen dosyalar aktarım sırasında şifrelenir ve birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+          }
+        ]
+      }
+    },
+    "extractImages": {
+      "slug": "extract-images",
+      "title": "PDF'ten Görsel Çıkarma — Ücretsiz Görsel Çıkarıcı",
+      "metaDescription": "PDF'ten görselleri çevrimiçi ücretsiz çıkarın. Bir PDF'e gömülü orijinal fotoğraf ve grafikleri saniyeler içinde çıkarın, kurulum ve kayıt olmadan. Hızlı ve güvenli.",
+      "h1": "PDF'ten Görsel Çıkarma ÜCRETSİZ",
+      "subtitle": "Bir PDF'e gömülü orijinal fotoğraf ve grafikleri saniyeler içinde çıkarın: ücretsiz, çevrimiçi ve güvenli.",
+      "uploader": {
+        "dropText": "PDF'i buraya bırakın veya yüklemek için tıklayın",
+        "hint": "Maksimum dosya boyutu: 20 MB · Dosyanız güvenli bir şekilde işlenir",
+        "button": "Görselleri çıkar",
+        "converting": "Görseller çıkarılıyor…",
+        "downloadReady": "Bitti! Çıkarılan görselleriniz (ZIP) hazır.",
+        "download": "ZIP indir",
+        "errorGeneric": "Bir şeyler ters gitti. Lütfen tekrar deneyin.",
+        "errorFileType": "Lütfen bir PDF dosyası seçin.",
+        "errorTooLarge": "Bu dosya çok büyük. Maksimum boyut 20 MB'dir."
+      },
+      "howTo": {
+        "heading": "PDF'ten görseller ücretsiz nasıl çıkarılır",
+        "steps": [
+          {
+            "title": "Yükle",
+            "text": "Görsellerini çıkarmak istediğiniz PDF'i seçin. Yukarıdaki kutuya sürükleyin veya cihazınızdan göz atın."
+          },
+          {
+            "title": "Çıkar",
+            "text": "“Görselleri çıkar”a tıklayın; ücretsiz aracımız gömülü görselleri bulur ve saniyeler içinde çıkarır."
+          },
+          {
+            "title": "İndir",
+            "text": "Çıkarılan görselleri orijinal biçiminde içeren bir ZIP indirin, yeniden kullanmaya hazır."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Sıkça Sorulan Sorular",
+        "items": [
+          {
+            "q": "PDF'ten görselleri nasıl çıkarırım?",
+            "a": "PDF'inizi yukarıya yükleyin, “Görselleri çıkar”a tıklayın ve ZIP'i indirin: dosyaya gömülü olan görselleri içerir. Tüm işlem yalnızca birkaç saniye sürer."
+          },
+          {
+            "q": "PDF'ten JPG'ye göre farkı ne?",
+            "a": "PDF'ten JPG'ye her sayfanın tamamını görsel olarak işler. Görsel çıkarma, PDF'e gömülü tek tek fotoğraf ve grafikleri orijinal çözünürlüğünde çıkarır."
+          },
+          {
+            "q": "Görseller hangi biçimde çıkar?",
+            "a": "Saklandıkları biçimi korurlar — fotoğraflar genellikle JPG, grafikler PNG — bir ZIP'te toplanır."
+          },
+          {
+            "q": "PDF'te görsel yoksa ne olur?",
+            "a": "Belge tamamen metinse veya “görselleri” aslında vektör çizimlerse çıkarılacak bir şey olmayabilir ve araç bunu size bildirir."
+          },
+          {
+            "q": "Kalite düşer mi?",
+            "a": "Hayır. Gömülü görseller olduğu gibi, orijinal çözünürlük ve kalitede, mümkün olduğunca yeniden sıkıştırılmadan kopyalanır."
+          },
+          {
+            "q": "Taranmış bir PDF'ten görsel çıkarabilir miyim?",
+            "a": "Evet. Taranmış bir sayfa genellikle tek büyük bir gömülü görseldir, bu yüzden sayfa başına bir görsel olarak çıkarılır."
+          },
+          {
+            "q": "Taranmış bir PDF'i dönüştürebilir miyim?",
+            "a": "Dönüştürücü dijital, metin tabanlı PDF'ler ile en iyi şekilde çalışır. Taranmış veya yalnızca görüntü içeren PDF'lerin metin katmanı yoktur, bu nedenle henüz dönüştürülemeyebilirler — OCR desteği planlanıyor."
+          },
+          {
+            "q": "Dönüştürebileceğim PDF sayısında bir sınır var mı?",
+            "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Neden PDFConvertMe",
+        "intro": "Ücretsiz görsel çıkarıcımız PDF'inize gömülü orijinal fotoğraf ve grafikleri — sayfa ekran görüntülerini değil, gerçek görselleri — çıkarır ve ZIP olarak geri verir, saniyeler içinde, doğrudan tarayıcınızda, hiçbir şey kurmadan ve dosyanızı asla paylaşmadan.",
+        "items": [
+          {
+            "title": "Gizli ve güvenli",
+            "text": "Her yükleme şifreli (SSL) bir bağlantı üzerinden geçer ve birkaç saat içinde otomatik olarak silinir. Dosyalarınızı kimse incelemez."
+          },
+          {
+            "title": "Hızlı ve doğru",
+            "text": "Dönüştürmeler saniyeler içinde biter ve tablolarınızı, düzeninizi ve biçimlendirmenizi mümkün olduğunca sadık biçimde korur."
+          },
+          {
+            "title": "Tamamen ücretsiz",
+            "text": "Her araç ücretsizdir — kayıt yok, abonelik yok, filigran yok ve gizli sınır yok."
+          },
+          {
+            "title": "Her cihazda çalışır",
+            "text": "PDFConvertMe tarayıcınızda çalışır, bu yüzden Windows, Mac, Linux, Android ve iOS'ta çalışır — hiçbir şey kurmadan."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Yaygın kullanım alanları",
+        "items": [
+          {
+            "title": "Fotoğrafları kurtar",
+            "text": "Yeniden kullanmak veya kaydetmek için bir PDF'ten orijinal fotoğrafları geri alın."
+          },
+          {
+            "title": "Logo veya grafik çıkar",
+            "text": "Bir broşür veya rapordan logo, simge ya da illüstrasyon çıkarın."
+          },
+          {
+            "title": "Şekilleri yeniden kullan",
+            "text": "Bir makale veya sunumdan grafikleri, şekilleri veya diyagramları çıkarın."
+          },
+          {
+            "title": "Orijinal çözünürlük",
+            "text": "Gömülü görseli; sayfanın düzleştirilmiş bir ekran görüntüsü değil, gerçek çözünürlüğünde alın."
+          },
+          {
+            "title": "Bir tasarımı yeniden oluştur",
+            "text": "Bir düzeni yeniden oluşturmak veya düzenlemek için PDF'ten kaynak görselleri geri alın."
+          },
+          {
+            "title": "Tüm görselleri tek seferde kaydet",
+            "text": "Uzun bir belgedeki tüm görselleri tek tek değil, tek bir ZIP'te çıkarın."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "İpuçları ve sınırlamalar",
+        "items": [
+          {
+            "title": "Yalnızca gömülü görseller",
+            "text": "Bu, PDF içinde saklanan görselleri çıkarır. Sayfaların tamamını görsele dönüştürmek için PDF'ten JPG'ye veya PDF'ten PNG'ye kullanın."
+          },
+          {
+            "title": "Orijinal biçim",
+            "text": "Fotoğraflar genellikle JPG, grafikler ise PNG olarak çıkar; dosyada nasıl saklandıklarına göre."
           },
           {
             "title": "Dosya boyutu",

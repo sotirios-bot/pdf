@@ -30,7 +30,8 @@
     "watermarkPdf": "PDF suv belgisi",
     "addPageNumbers": "Sahifa raqamlari qo‘shish",
     "pdfToJpg": "PDF'dan JPG'ga",
-    "pdfToPng": "PDF'dan PNG'ga"
+    "pdfToPng": "PDF'dan PNG'ga",
+    "extractImages": "Rasmlarni chiqarish"
   },
   "footer": {
     "rights": "Barcha huquqlar himoyalangan.",
@@ -181,6 +182,12 @@
           "id": "pdfToPng",
           "name": "PDF'dan PNG'ga",
           "description": "PDF'ning har bir sahifasini aniq, yo'qotishsiz PNG rasmiga aylantiring.",
+          "badge": "New"
+        },
+        {
+          "id": "extractImages",
+          "name": "Rasmlarni chiqarish",
+          "description": "PDF'ga joylangan asl foto va grafikani chiqaring.",
           "badge": "New"
         }
       ],
@@ -3319,6 +3326,150 @@
           {
             "title": "Har sahifaga bitta rasm",
             "text": "Har bir sahifa o'zining PNG'siga aylanadi, bitta ZIP faylida birga beriladi."
+          },
+          {
+            "title": "Fayl hajmi",
+            "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+          },
+          {
+            "title": "Fayllaringiz o'chiriladi",
+            "text": "Yuklangan fayllar uzatish vaqtida shifrlanadi va bir necha soat ichida serverlarimizdan avtomatik o'chiriladi."
+          }
+        ]
+      }
+    },
+    "extractImages": {
+      "slug": "extract-images",
+      "title": "PDF'dan rasmlarni chiqarish — Bepul rasm chiqargich",
+      "metaDescription": "PDF'dan rasmlarni onlayn bepul chiqaring. PDF'ga joylangan asl foto va grafikani bir necha soniyada chiqaring, o'rnatishsiz va ro'yxatdan o'tishsiz. Tez va xavfsiz.",
+      "h1": "PDF'dan rasmlarni chiqarish BEPUL",
+      "subtitle": "PDF'ga joylangan asl foto va grafikani bir necha soniyada chiqaring: bepul, onlayn va xavfsiz.",
+      "uploader": {
+        "dropText": "PDF faylni shu yerga tashlang yoki yuklash uchun bosing",
+        "hint": "Maksimal fayl hajmi: 20 MB · Faylingiz xavfsiz qayta ishlanadi",
+        "button": "Rasmlarni chiqarish",
+        "converting": "Rasmlar chiqarilmoqda…",
+        "downloadReady": "Tayyor! Chiqarilgan rasmlaringiz (ZIP) tayyor.",
+        "download": "ZIP yuklab olish",
+        "errorGeneric": "Xatolik yuz berdi. Qayta urinib ko'ring.",
+        "errorFileType": "PDF faylni tanlang.",
+        "errorTooLarge": "Bu fayl juda katta. Maksimal hajmi 20 MB."
+      },
+      "howTo": {
+        "heading": "PDF'dan rasmlarni bepul qanday chiqarish mumkin",
+        "steps": [
+          {
+            "title": "Yuklash",
+            "text": "Rasmlarini chiqarmoqchi bo'lgan PDF'ni tanlang. Uni yuqoridagi katakka torting yoki qurilmangizdan ko'rib chiqing."
+          },
+          {
+            "title": "Chiqarish",
+            "text": "“Rasmlarni chiqarish” tugmasini bosing, bepul vositamiz joylangan rasmlarni topadi va bir necha soniyada chiqaradi."
+          },
+          {
+            "title": "Yuklab olish",
+            "text": "Chiqarilgan rasmlarni asl formatida o'z ichiga olgan ZIP'ni yuklab oling, qayta ishlatishga tayyor."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Savol-javob",
+        "items": [
+          {
+            "q": "PDF'dan rasmlarni qanday chiqaraman?",
+            "a": "PDF'ingizni yuqoriga yuklang, “Rasmlarni chiqarish” tugmasini bosing va ZIP'ni yuklab oling: unda faylga joylangan rasmlar bor. Butun jarayon bir necha soniya oladi."
+          },
+          {
+            "q": "PDF'dan JPG'dan farqi nima?",
+            "a": "PDF'dan JPG'ga har bir butun sahifani rasm sifatida render qiladi. Rasmlarni chiqarish PDF'ga joylangan alohida foto va grafikani asl o'lchamida chiqaradi."
+          },
+          {
+            "q": "Rasmlar qaysi formatda chiqadi?",
+            "a": "Ular saqlangan formatini saqlaydi — fotolar odatda JPG, grafika PNG — ZIP'ga jamlanadi."
+          },
+          {
+            "q": "PDF'da rasmlar bo'lmasa-chi?",
+            "a": "Agar hujjat butunlay matn bo'lsa yoki uning “rasmlari” aslida vektor chizmalar bo'lsa, chiqaradigan narsa bo'lmasligi mumkin va vosita sizga buni bildiradi."
+          },
+          {
+            "q": "Sifat pasayadi mi?",
+            "a": "Yo'q. Joylangan rasmlar o'z holicha, asl o'lcham va sifatda, imkon qadar qayta siqishsiz nusxalanadi."
+          },
+          {
+            "q": "Skanerlangan PDF'dan rasmlarni chiqara olamanmi?",
+            "a": "Ha. Skanerlangan sahifa odatda bitta katta joylangan rasm bo'ladi, shuning uchun sahifaga bitta rasm sifatida chiqariladi."
+          },
+          {
+            "q": "Biror narsa o'rnatishim yoki ro'yxatdan o'tishim kerakmi?",
+            "a": "Yo'q. PDFConvertMe to'liq brauzeringizda ishlaydi — yuklab olish yoki o'rnatish uchun hech narsa yo'q, hisob yoki ro'yxatdan o'tish talab qilinmaydi."
+          },
+          {
+            "q": "Fayl hajmi chegarasi bormi?",
+            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Nega PDFConvertMe",
+        "intro": "Bizning bepul rasm chiqargichimiz PDF'ingizga joylangan asl foto va grafikani — sahifa skrinshotlarini emas, haqiqiy rasmlarni — chiqaradi va ularni ZIP sifatida qaytaradi, bir necha soniyada, to'g'ridan-to'g'ri brauzerda, hech narsa o'rnatmasdan va faylingizni hech qachon ulashmasdan.",
+        "items": [
+          {
+            "title": "Maxfiy va xavfsiz",
+            "text": "Har bir yuklash shifrlangan (SSL) ulanish orqali o'tadi va bir necha soat ichida avtomatik o'chiriladi. Fayllaringizni hech kim ko'rib chiqmaydi."
+          },
+          {
+            "title": "Tez va aniq",
+            "text": "O'tkazishlar bir necha soniyada tugaydi va jadvallaringiz, tartibingiz va formatlashni imkon qadar aniq saqlaydi."
+          },
+          {
+            "title": "To'liq bepul",
+            "text": "Har bir vosita bepul — ro'yxatdan o'tishsiz, obunasiz, suv belgisisiz va yashirin cheklovlarsiz."
+          },
+          {
+            "title": "Har qanday qurilmada ishlaydi",
+            "text": "PDFConvertMe brauzeringizda ishlaydi, shuning uchun Windows, Mac, Linux, Android va iOS'da ishlaydi — hech narsa o'rnatmasdan."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Keng tarqalgan foydalanish holatlari",
+        "items": [
+          {
+            "title": "Fotolarni tiklash",
+            "text": "Qayta ishlatish yoki saqlash uchun PDF'dan asl fotolarni qaytaring."
+          },
+          {
+            "title": "Logotip yoki grafika chiqarish",
+            "text": "Buklet yoki hisobotdan logotip, belgi yoki illyustratsiyani chiqaring."
+          },
+          {
+            "title": "Rasmlarni qayta ishlatish",
+            "text": "Maqola yoki taqdimotdan diagrammalar, rasmlar yoki sxemalarni chiqaring."
+          },
+          {
+            "title": "Asl o'lcham",
+            "text": "Joylangan rasmni sahifaning tekislangan skrinshoti emas, haqiqiy o'lchamida oling."
+          },
+          {
+            "title": "Dizaynni qayta qurish",
+            "text": "Maketni qayta qurish yoki tahrirlash uchun PDF'dan manba rasmlarni qaytaring."
+          },
+          {
+            "title": "Barcha rasmlarni birdan saqlash",
+            "text": "Uzun hujjatdagi barcha rasmlarni bittadan emas, bitta ZIP'da chiqaring."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Maslahatlar va cheklovlar",
+        "items": [
+          {
+            "title": "Faqat joylangan rasmlar",
+            "text": "Bu PDF ichida saqlangan rasmlarni chiqaradi. Butun sahifalarni rasmga aylantirish uchun PDF'dan JPG'ga yoki PDF'dan PNG'ga foydalaning."
+          },
+          {
+            "title": "Asl format",
+            "text": "Fotolar odatda JPG, grafika esa PNG sifatida chiqadi — ular faylda qanday saqlanganiga qarab."
           },
           {
             "title": "Fayl hajmi",

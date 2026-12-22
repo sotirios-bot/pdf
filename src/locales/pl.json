@@ -30,7 +30,8 @@
     "watermarkPdf": "Znak wodny PDF",
     "addPageNumbers": "Dodaj numery stron",
     "pdfToJpg": "PDF na JPG",
-    "pdfToPng": "PDF na PNG"
+    "pdfToPng": "PDF na PNG",
+    "extractImages": "Wyodrębnij obrazy"
   },
   "footer": {
     "rights": "Wszelkie prawa zastrzeżone.",
@@ -181,6 +182,12 @@
           "id": "pdfToPng",
           "name": "PDF na PNG",
           "description": "Zamień każdą stronę PDF w ostry, bezstratny obraz PNG.",
+          "badge": "New"
+        },
+        {
+          "id": "extractImages",
+          "name": "Wyodrębnij obrazy",
+          "description": "Wyciągnij oryginalne zdjęcia i grafiki osadzone w PDF.",
           "badge": "New"
         }
       ],
@@ -3319,6 +3326,150 @@
           {
             "title": "Jeden obraz na stronę",
             "text": "Każda strona staje się własnym PNG, dostarczanym razem w jednym pliku ZIP."
+          },
+          {
+            "title": "Rozmiar pliku",
+            "text": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+          },
+          {
+            "title": "Twoje pliki są usuwane",
+            "text": "Przesłane pliki są szyfrowane podczas przesyłania i automatycznie usuwane z naszych serwerów w ciągu kilku godzin."
+          }
+        ]
+      }
+    },
+    "extractImages": {
+      "slug": "extract-images",
+      "title": "Wyodrębnij obrazy z PDF — Darmowy ekstraktor obrazów",
+      "metaDescription": "Wyodrębnij obrazy z PDF online za darmo. Wyciągnij oryginalne zdjęcia i grafiki osadzone w PDF w kilka sekund, bez instalacji i rejestracji. Szybko i bezpiecznie.",
+      "h1": "Wyodrębnij obrazy z PDF ZA DARMO",
+      "subtitle": "Wyciągnij oryginalne zdjęcia i grafiki osadzone w PDF w kilka sekund: za darmo, online i bezpiecznie.",
+      "uploader": {
+        "dropText": "Upuść tutaj plik PDF lub kliknij, aby przesłać",
+        "hint": "Maksymalny rozmiar pliku: 20 MB · Twój plik jest przetwarzany bezpiecznie",
+        "button": "Wyodrębnij obrazy",
+        "converting": "Wyodrębnianie obrazów…",
+        "downloadReady": "Gotowe! Twoje wyodrębnione obrazy (ZIP) są gotowe.",
+        "download": "Pobierz ZIP",
+        "errorGeneric": "Coś poszło nie tak. Spróbuj ponownie.",
+        "errorFileType": "Wybierz plik PDF.",
+        "errorTooLarge": "Ten plik jest za duży. Maksymalny rozmiar to 20 MB."
+      },
+      "howTo": {
+        "heading": "Jak wyodrębnić obrazy z PDF za darmo",
+        "steps": [
+          {
+            "title": "Prześlij",
+            "text": "Wybierz plik PDF, z którego chcesz wyciągnąć obrazy. Przeciągnij go do pola powyżej lub wyszukaj na urządzeniu."
+          },
+          {
+            "title": "Wyodrębnij",
+            "text": "Kliknij „Wyodrębnij obrazy”, a nasze darmowe narzędzie znajdzie osadzone obrazy i wyciągnie je w kilka sekund."
+          },
+          {
+            "title": "Pobierz",
+            "text": "Pobierz plik ZIP z wyodrębnionymi obrazami w ich oryginalnym formacie, gotowymi do ponownego użycia."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Najczęściej zadawane pytania",
+        "items": [
+          {
+            "q": "Jak wyodrębnić obrazy z PDF?",
+            "a": "Prześlij PDF powyżej, kliknij „Wyodrębnij obrazy” i pobierz ZIP: zawiera obrazy, które były osadzone w pliku. Cały proces trwa kilka sekund."
+          },
+          {
+            "q": "Czym to się różni od PDF na JPG?",
+            "a": "PDF na JPG renderuje każdą całą stronę jako obraz. Wyodrębnianie obrazów wyciąga poszczególne zdjęcia i grafiki osadzone w PDF, w ich oryginalnej rozdzielczości."
+          },
+          {
+            "q": "W jakim formacie wychodzą obrazy?",
+            "a": "Zachowują format, w jakim były zapisane — zdjęcia zwykle jako JPG, a grafiki jako PNG — spakowane w ZIP."
+          },
+          {
+            "q": "A jeśli PDF nie ma obrazów?",
+            "a": "Jeśli dokument to sam tekst lub jego „obrazy” to w rzeczywistości rysunki wektorowe, może nie być nic do wyodrębnienia i narzędzie Cię o tym poinformuje."
+          },
+          {
+            "q": "Czy jakość jest obniżana?",
+            "a": "Nie. Osadzone obrazy są kopiowane w stanie, w jakim są, w oryginalnej rozdzielczości i jakości, bez ponownej kompresji tam, gdzie to możliwe."
+          },
+          {
+            "q": "Czy mogę wyodrębnić obrazy z zeskanowanego PDF?",
+            "a": "Tak. Zeskanowana strona to zwykle jeden duży osadzony obraz, więc zostanie wyodrębniona jako jeden obraz na stronę."
+          },
+          {
+            "q": "Czy muszę coś instalować lub się rejestrować?",
+            "a": "Nie. PDFConvertMe działa w całości w Twojej przeglądarce – nie ma nic do pobrania ani instalowania, a konto ani rejestracja nie są wymagane."
+          },
+          {
+            "q": "Czy jest limit rozmiaru pliku?",
+            "a": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Dlaczego warto wybrać PDFConvertMe",
+        "intro": "Nasz darmowy ekstraktor obrazów wyciąga oryginalne zdjęcia i grafiki osadzone w Twoim PDF — nie zrzuty stron, lecz prawdziwe obrazy — i zwraca je w pliku ZIP, w kilka sekund, prosto w przeglądarce, bez instalowania czegokolwiek i bez udostępniania pliku.",
+        "items": [
+          {
+            "title": "Prywatnie i bezpiecznie",
+            "text": "Każdy plik jest przesyłany szyfrowanym połączeniem (SSL) i automatycznie usuwany w ciągu kilku godzin. Nikt nie przegląda Twoich plików."
+          },
+          {
+            "title": "Szybko i dokładnie",
+            "text": "Konwersje kończą się w kilka sekund i zachowują tabele, układ i formatowanie tak wiernie, jak to możliwe."
+          },
+          {
+            "title": "Całkowicie za darmo",
+            "text": "Każde narzędzie jest darmowe – bez rejestracji, bez subskrypcji, bez znaków wodnych i bez ukrytych limitów."
+          },
+          {
+            "title": "Działa na każdym urządzeniu",
+            "text": "PDFConvertMe działa w przeglądarce, więc działa w systemach Windows, Mac, Linux, Android i iOS – bez instalowania czegokolwiek."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Typowe zastosowania",
+        "items": [
+          {
+            "title": "Odzyskaj zdjęcia",
+            "text": "Odzyskaj oryginalne zdjęcia z PDF, aby je ponownie wykorzystać lub zapisać."
+          },
+          {
+            "title": "Wyciągnij logo lub grafikę",
+            "text": "Wyodrębnij logo, ikonę lub ilustrację z broszury lub raportu."
+          },
+          {
+            "title": "Wykorzystaj ponownie ryciny",
+            "text": "Wyodrębnij wykresy, ryciny lub diagramy z artykułu lub prezentacji."
+          },
+          {
+            "title": "Oryginalna rozdzielczość",
+            "text": "Uzyskaj osadzony obraz w jego rzeczywistej rozdzielczości, a nie spłaszczony zrzut strony."
+          },
+          {
+            "title": "Odtwórz projekt",
+            "text": "Odzyskaj źródłowe obrazy z PDF, aby odtworzyć lub edytować układ."
+          },
+          {
+            "title": "Zapisz wszystkie obrazy naraz",
+            "text": "Wyciągnij wszystkie obrazy z długiego dokumentu w jednym ZIP zamiast pojedynczo."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Wskazówki i ograniczenia",
+        "items": [
+          {
+            "title": "Tylko osadzone obrazy",
+            "text": "To wyodrębnia obrazy zapisane w PDF. Aby zamienić całe strony w obrazy, użyj PDF na JPG lub PDF na PNG."
+          },
+          {
+            "title": "Oryginalny format",
+            "text": "Zdjęcia zwykle wychodzą jako JPG, a grafiki jako PNG, zależnie od tego, jak były zapisane w pliku."
           },
           {
             "title": "Rozmiar pliku",

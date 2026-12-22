@@ -30,7 +30,8 @@
     "watermarkPdf": "Filigran PDF",
     "addPageNumbers": "Adaugă numere de pagină",
     "pdfToJpg": "PDF în JPG",
-    "pdfToPng": "PDF în PNG"
+    "pdfToPng": "PDF în PNG",
+    "extractImages": "Extrage imagini"
   },
   "footer": {
     "rights": "Toate drepturile rezervate.",
@@ -181,6 +182,12 @@
           "id": "pdfToPng",
           "name": "PDF în PNG",
           "description": "Transformă fiecare pagină PDF într-o imagine PNG clară și fără pierderi.",
+          "badge": "New"
+        },
+        {
+          "id": "extractImages",
+          "name": "Extrage imagini",
+          "description": "Scoate fotografiile și graficele originale încorporate într-un PDF.",
           "badge": "New"
         }
       ],
@@ -3319,6 +3326,150 @@
           {
             "title": "O imagine pe pagină",
             "text": "Fiecare pagină devine propriul PNG, livrate împreună într-un singur fișier ZIP."
+          },
+          {
+            "title": "Dimensiunea fișierului",
+            "text": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+          },
+          {
+            "title": "Fișierele tale sunt șterse",
+            "text": "Fișierele încărcate sunt criptate în tranzit și șterse automat de pe serverele noastre în câteva ore."
+          }
+        ]
+      }
+    },
+    "extractImages": {
+      "slug": "extract-images",
+      "title": "Extrage imagini din PDF — Extractor de imagini gratuit",
+      "metaDescription": "Extrage imagini dintr-un PDF online gratuit. Scoate fotografiile și graficele originale încorporate într-un PDF în câteva secunde, fără instalare și fără înregistrare. Rapid și sigur.",
+      "h1": "Extrage imagini din PDF GRATUIT",
+      "subtitle": "Scoate fotografiile și graficele originale încorporate într-un PDF în câteva secunde: gratuit, online și sigur.",
+      "uploader": {
+        "dropText": "Trage PDF-ul aici sau fă clic pentru a încărca",
+        "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
+        "button": "Extrage imagini",
+        "converting": "Se extrag imaginile…",
+        "downloadReady": "Gata! Imaginile tale extrase (ZIP) sunt pregatite.",
+        "download": "Descarcă ZIP",
+        "errorGeneric": "Ceva nu a mers bine. Încearcă din nou.",
+        "errorFileType": "Alege un fișier PDF.",
+        "errorTooLarge": "Acest fișier este prea mare. Dimensiunea maximă este 20 MB."
+      },
+      "howTo": {
+        "heading": "Cum extragi imagini dintr-un PDF gratuit",
+        "steps": [
+          {
+            "title": "Încarcă",
+            "text": "Selectează PDF-ul din care vrei să scoți imaginile. Trage-l în caseta de mai sus sau răsfoiește de pe dispozitiv."
+          },
+          {
+            "title": "Extrage",
+            "text": "Apasă „Extrage imagini” și instrumentul nostru gratuit găsește imaginile încorporate și le scoate în câteva secunde."
+          },
+          {
+            "title": "Descarcă",
+            "text": "Descarcă un ZIP cu imaginile extrase în formatul lor original, gata de reutilizat."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Întrebări frecvente",
+        "items": [
+          {
+            "q": "Cum extrag imagini dintr-un PDF?",
+            "a": "Încarcă PDF-ul mai sus, apasă „Extrage imagini” și descarcă ZIP-ul: conține imaginile care erau încorporate în fișier. Tot procesul durează câteva secunde."
+          },
+          {
+            "q": "Prin ce diferă de PDF în JPG?",
+            "a": "PDF în JPG redă fiecare pagină întreagă ca imagine. Extrage imagini scoate fotografiile și graficele individuale încorporate în PDF, la rezoluția lor originală."
+          },
+          {
+            "q": "În ce format ies imaginile?",
+            "a": "Își păstrează formatul în care au fost salvate — fotografiile de obicei ca JPG, iar graficele ca PNG — grupate într-un ZIP."
+          },
+          {
+            "q": "Dacă PDF-ul nu are imagini?",
+            "a": "Dacă documentul e numai text, sau „imaginile” lui sunt de fapt desene vectoriale, s-ar putea să nu fie nimic de extras și instrumentul îți va spune."
+          },
+          {
+            "q": "Se reduce calitatea?",
+            "a": "Nu. Imaginile încorporate sunt copiate așa cum sunt, la rezoluția și calitatea originale, fără recomprimare acolo unde e posibil."
+          },
+          {
+            "q": "Pot extrage imagini dintr-un PDF scanat?",
+            "a": "Da. O pagină scanată este de obicei o singură imagine încorporată mare, așa că va fi extrasă ca o imagine pe pagină."
+          },
+          {
+            "q": "Trebuie să instalez ceva sau să mă înregistrez?",
+            "a": "Nu. PDFConvertMe rulează în întregime în browserul tău — nu ai nimic de descărcat sau de instalat și nu este nevoie de cont sau înregistrare."
+          },
+          {
+            "q": "Există o limită de dimensiune a fișierului?",
+            "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "De ce să folosești PDFConvertMe",
+        "intro": "Extractorul nostru gratuit de imagini scoate fotografiile și graficele originale încorporate în PDF-ul tău — nu capturi de pagină, ci imaginile reale — și ți le returnează ca ZIP, în câteva secunde, direct în browser, fără a instala nimic și fără a-ți partaja fișierul.",
+        "items": [
+          {
+            "title": "Privat și sigur",
+            "text": "Fiecare încărcare trece printr-o conexiune criptată (SSL) și este ștearsă automat în câteva ore. Nimeni nu îți examinează fișierele."
+          },
+          {
+            "title": "Rapid și precis",
+            "text": "Conversiile se termină în câteva secunde și păstrează tabelele, aspectul și formatarea cât mai fidel posibil."
+          },
+          {
+            "title": "Complet gratuit",
+            "text": "Fiecare instrument este gratuit, fără înregistrare, fără abonament, fără filigrane și fără limite ascunse."
+          },
+          {
+            "title": "Funcționează pe orice dispozitiv",
+            "text": "PDFConvertMe rulează în browserul tău, așa că funcționează pe Windows, Mac, Linux, Android și iOS — fără a instala nimic."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Cazuri de utilizare frecvente",
+        "items": [
+          {
+            "title": "Recuperează fotografii",
+            "text": "Recuperează fotografiile originale dintr-un PDF pentru a le reutiliza sau salva."
+          },
+          {
+            "title": "Scoate un logo sau un grafic",
+            "text": "Extrage un logo, o pictogramă sau o ilustrație dintr-o broșură sau un raport."
+          },
+          {
+            "title": "Reutilizează figuri",
+            "text": "Extrage grafice, figuri sau diagrame dintr-un articol sau o prezentare."
+          },
+          {
+            "title": "Rezoluție originală",
+            "text": "Obține imaginea încorporată la rezoluția ei reală, nu o captură aplatizată a paginii."
+          },
+          {
+            "title": "Reconstruiește un design",
+            "text": "Recuperează imaginile sursă dintr-un PDF pentru a reconstrui sau edita un aspect."
+          },
+          {
+            "title": "Salvează toate imaginile deodată",
+            "text": "Scoate toate imaginile dintr-un document lung într-un singur ZIP, nu una câte una."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Sfaturi și limitări",
+        "items": [
+          {
+            "title": "Doar imagini încorporate",
+            "text": "Aceasta extrage imaginile salvate în interiorul PDF-ului. Pentru a transforma pagini întregi în imagini, folosește PDF în JPG sau PDF în PNG."
+          },
+          {
+            "title": "Format original",
+            "text": "Fotografiile ies de obicei ca JPG, iar graficele ca PNG, în funcție de cum au fost salvate în fișier."
           },
           {
             "title": "Dimensiunea fișierului",

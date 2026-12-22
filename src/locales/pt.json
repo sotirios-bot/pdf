@@ -30,7 +30,8 @@
     "watermarkPdf": "Marca d'água PDF",
     "addPageNumbers": "Adicionar números de página",
     "pdfToJpg": "PDF para JPG",
-    "pdfToPng": "PDF para PNG"
+    "pdfToPng": "PDF para PNG",
+    "extractImages": "Extrair imagens"
   },
   "footer": {
     "rights": "Todos os direitos reservados.",
@@ -181,6 +182,12 @@
           "id": "pdfToPng",
           "name": "PDF para PNG",
           "description": "Transforme cada página de PDF em uma imagem PNG nítida e sem perdas.",
+          "badge": "New"
+        },
+        {
+          "id": "extractImages",
+          "name": "Extrair imagens",
+          "description": "Tire as fotos e gráficos originais embutidos em um PDF.",
           "badge": "New"
         }
       ],
@@ -3319,6 +3326,150 @@
           {
             "title": "Uma imagem por página",
             "text": "Cada página vira seu próprio PNG, entregues juntos em um único arquivo ZIP."
+          },
+          {
+            "title": "Tamanho do arquivo",
+            "text": "Cada arquivo pode ter até 20 MB. Ao juntar vários PDFs, o total combinado pode chegar a 40 MB."
+          },
+          {
+            "title": "Seus arquivos são excluídos",
+            "text": "Os arquivos enviados são criptografados em trânsito e removidos automaticamente dos nossos servidores em algumas horas."
+          }
+        ]
+      }
+    },
+    "extractImages": {
+      "slug": "extract-images",
+      "title": "Extrair imagens de PDF — Extrator de imagens grátis",
+      "metaDescription": "Extraia imagens de um PDF online grátis. Tire as fotos e gráficos originais embutidos em um PDF em segundos, sem instalar nada nem se cadastrar. Rápido e seguro.",
+      "h1": "Extrair imagens de PDF GRÁTIS",
+      "subtitle": "Tire as fotos e gráficos originais embutidos em um PDF em segundos: grátis, online e seguro.",
+      "uploader": {
+        "dropText": "Solte seu PDF aqui ou clique para enviar",
+        "hint": "Tamanho máximo do arquivo: 20 MB · Seu arquivo é processado com segurança",
+        "button": "Extrair imagens",
+        "converting": "Extraindo imagens…",
+        "downloadReady": "Pronto! Suas imagens extraídas (ZIP) estão prontas.",
+        "download": "Baixar ZIP",
+        "errorGeneric": "Algo deu errado. Tente novamente.",
+        "errorFileType": "Escolha um arquivo PDF.",
+        "errorTooLarge": "Esse arquivo é muito grande. O tamanho máximo é 20 MB."
+      },
+      "howTo": {
+        "heading": "Como extrair imagens de um PDF grátis",
+        "steps": [
+          {
+            "title": "Enviar",
+            "text": "Selecione o PDF do qual deseja tirar imagens. Arraste-o para a caixa acima ou procure no seu dispositivo."
+          },
+          {
+            "title": "Extrair",
+            "text": "Clique em “Extrair imagens” e nossa ferramenta gratuita encontra as imagens embutidas e as tira em segundos."
+          },
+          {
+            "title": "Baixar",
+            "text": "Baixe um ZIP com as imagens extraídas em seu formato original, prontas para reutilizar."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Perguntas frequentes",
+        "items": [
+          {
+            "q": "Como extraio imagens de um PDF?",
+            "a": "Envie seu PDF acima, clique em “Extrair imagens” e baixe o ZIP: ele contém as imagens que estavam embutidas no arquivo. Todo o processo leva alguns segundos."
+          },
+          {
+            "q": "Qual a diferença para PDF para JPG?",
+            "a": "PDF para JPG renderiza cada página inteira como imagem. Extrair imagens tira as fotos e gráficos individuais que estavam embutidos no PDF, em sua resolução original."
+          },
+          {
+            "q": "Em que formato saem as imagens?",
+            "a": "Elas mantêm o formato em que estavam guardadas —fotos geralmente como JPG e gráficos como PNG— agrupadas em um ZIP."
+          },
+          {
+            "q": "E se o PDF não tiver imagens?",
+            "a": "Se o documento for todo texto, ou suas “imagens” forem na verdade desenhos vetoriais, pode não haver nada a extrair e a ferramenta avisará."
+          },
+          {
+            "q": "A qualidade é reduzida?",
+            "a": "Não. As imagens embutidas são copiadas como estão, em sua resolução e qualidade originais, sem recompressão quando possível."
+          },
+          {
+            "q": "Posso extrair imagens de um PDF digitalizado?",
+            "a": "Sim. Uma página digitalizada costuma ser uma única imagem embutida grande, então será extraída como uma imagem por página."
+          },
+          {
+            "q": "Preciso instalar algo ou me cadastrar?",
+            "a": "Não. O PDFConvertMe roda inteiramente no seu navegador: não há nada para baixar ou instalar, e nenhuma conta ou cadastro é necessário."
+          },
+          {
+            "q": "Há um limite de tamanho de arquivo?",
+            "a": "Cada arquivo pode ter até 20 MB. Ao juntar vários PDFs, o total combinado pode chegar a 40 MB."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Por que usar o PDFConvertMe",
+        "intro": "Nosso extrator de imagens gratuito tira as fotos e gráficos originais embutidos no seu PDF —não capturas de página, mas as imagens reais— e os devolve em um ZIP, em segundos, no navegador, sem instalar nada e sem compartilhar seu arquivo.",
+        "items": [
+          {
+            "title": "Privado e seguro",
+            "text": "Cada envio trafega por uma conexão criptografada (SSL) e é removido automaticamente em algumas horas. Ninguém revisa seus arquivos."
+          },
+          {
+            "title": "Rápido e preciso",
+            "text": "As conversões terminam em segundos e preservam suas tabelas, layout e formatação com a maior fidelidade possível."
+          },
+          {
+            "title": "Totalmente grátis",
+            "text": "Todas as ferramentas são grátis, sem cadastro, sem assinatura, sem marcas d'água e sem limites ocultos."
+          },
+          {
+            "title": "Funciona em todos os dispositivos",
+            "text": "O PDFConvertMe roda no seu navegador, então funciona no Windows, Mac, Linux, Android e iOS, sem instalar nada."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Casos de uso comuns",
+        "items": [
+          {
+            "title": "Recuperar fotos",
+            "text": "Recupere as fotos originais de um PDF para reutilizar ou salvar."
+          },
+          {
+            "title": "Tirar um logotipo ou gráfico",
+            "text": "Extraia um logotipo, ícone ou ilustração de um folheto ou relatório."
+          },
+          {
+            "title": "Reutilizar figuras",
+            "text": "Extraia gráficos, figuras ou diagramas de um artigo ou apresentação."
+          },
+          {
+            "title": "Resolução original",
+            "text": "Obtenha a imagem embutida em sua resolução real, não uma captura achatada da página."
+          },
+          {
+            "title": "Reconstruir um design",
+            "text": "Recupere as imagens de origem de um PDF para reconstruir ou editar um layout."
+          },
+          {
+            "title": "Salvar todas as imagens de uma vez",
+            "text": "Tire todas as imagens de um documento longo em um único ZIP em vez de uma a uma."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Dicas e limitações",
+        "items": [
+          {
+            "title": "Apenas imagens embutidas",
+            "text": "Isso extrai as imagens guardadas dentro do PDF. Para converter páginas inteiras em imagens, use PDF para JPG ou PDF para PNG."
+          },
+          {
+            "title": "Formato original",
+            "text": "As fotos geralmente saem como JPG e os gráficos como PNG, conforme estavam guardados no arquivo."
           },
           {
             "title": "Tamanho do arquivo",
