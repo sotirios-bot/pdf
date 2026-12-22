@@ -2,9 +2,28 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="google-adsense-account" content="ca-pub-5220550180754289" />
-  <!-- Google AdSense -->
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5220550180754289"
-     crossorigin="anonymous"></script>
+  <!-- Google AdSense — lazy-loaded off the critical render path for Core Web Vitals.
+       Loads on first interaction, or when the browser is idle (3.5s fallback), so
+       ads still appear for passive visitors without blocking initial render. -->
+  <script>
+  (function () {
+    var loaded = false;
+    var evs = ["scroll", "pointerdown", "keydown", "touchstart"];
+    function load() {
+      if (loaded) return;
+      loaded = true;
+      evs.forEach(function (e) { window.removeEventListener(e, load); });
+      var s = document.createElement("script");
+      s.async = true;
+      s.src = "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5220550180754289";
+      s.crossOrigin = "anonymous";
+      document.head.appendChild(s);
+    }
+    evs.forEach(function (e) { window.addEventListener(e, load, { passive: true }); });
+    if ("requestIdleCallback" in window) { requestIdleCallback(load, { timeout: 3500 }); }
+    else { setTimeout(load, 3000); }
+  })();
+  </script>
   <!-- Google Tag Manager -->
   <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
   new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
