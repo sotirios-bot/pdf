@@ -1710,6 +1710,98 @@
           {
             "q": "Apakah berfungsi di Windows, Mac, dan ponsel?",
             "a": "Ya. PDFConvertMe berjalan sepenuhnya di browser Anda, jadi berfungsi di sistem operasi atau perangkat apa pun – Windows, Mac, Linux, Android, dan iOS."
+          },
+          {
+            "q": "Apakah saya perlu memasang sesuatu atau mendaftar?",
+            "a": "Tidak. PDFConvertMe berjalan sepenuhnya di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
+          },
+          {
+            "q": "Apakah ada batas ukuran berkas?",
+            "a": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+          },
+          {
+            "q": "Apakah mendukung blok kode?",
+            "a": "Ya. Baik kode sebaris maupun blok kode dirender dengan font monospace agar tetap terbaca di PDF."
+          },
+          {
+            "q": "Bagaimana dengan gambar dan tabel?",
+            "a": "Gambar dan tabel tertanam disederhanakan agar tata letak rapi dan terbaca. Untuk tabel padat data, alat spreadsheet mungkin lebih cocok."
+          },
+          {
+            "q": "Jenis berkas apa yang diterima?",
+            "a": "Unggah berkas .md atau .markdown. Teks dirender menjadi PDF standar yang bisa Anda buka di mana saja."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Mengapa memakai PDFConvertMe",
+        "intro": "Konverter Markdown ke PDF gratis kami merender berkas .md Anda —judul, daftar, blok kode, dan lainnya— menjadi PDF rapi dan terformat dalam hitungan detik, langsung di peramban, tanpa memasang apa pun dan tanpa membagikan berkas Anda.",
+        "items": [
+          {
+            "title": "Privat dan aman",
+            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau berkas Anda."
+          },
+          {
+            "title": "Cepat dan akurat",
+            "text": "Konversi selesai dalam hitungan detik dan mempertahankan tabel, tata letak, dan format Anda sesetia mungkin."
+          },
+          {
+            "title": "Sepenuhnya gratis",
+            "text": "Setiap alat gratis tanpa pendaftaran, tanpa langganan, tanpa tanda air, dan tanpa batas tersembunyi."
+          },
+          {
+            "title": "Berfungsi di semua perangkat",
+            "text": "PDFConvertMe berjalan di peramban Anda, jadi berfungsi di Windows, Mac, Linux, Android, dan iOS — tanpa memasang apa pun."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Kasus penggunaan umum",
+        "items": [
+          {
+            "title": "README dan dokumentasi",
+            "text": "Ubah README atau berkas dokumentasi menjadi PDF rapi untuk dibagikan atau dilampirkan."
+          },
+          {
+            "title": "Catatan dan tulisan",
+            "text": "Ekspor catatan, draf, atau artikel Markdown sebagai PDF yang terformat rapi."
+          },
+          {
+            "title": "Berbagi teknis",
+            "text": "Kirim spesifikasi, runbook, atau catatan API sebagai PDF ke orang yang tidak memakai Markdown."
+          },
+          {
+            "title": "Keluaran siap cetak",
+            "text": "Dapatkan PDF siap cetak dari dokumen Markdown tanpa membuka editor."
+          },
+          {
+            "title": "Pengarsipan",
+            "text": "Simpan snapshot tetap yang bisa dibagikan dari berkas Markdown sebagai PDF."
+          },
+          {
+            "title": "Handout",
+            "text": "Ubah catatan atau panduan Markdown menjadi handout untuk kelas atau tim."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips dan batasan",
+        "items": [
+          {
+            "title": "Terbaik dengan PDF digital",
+            "text": "Alat ini bekerja paling baik dengan PDF digital berbasis teks. PDF hasil pindaian atau hanya gambar tidak memiliki lapisan teks, jadi mungkin belum bisa dikonversi — dukungan OCR sedang direncanakan."
+          },
+          {
+            "title": "Ukuran berkas",
+            "text": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+          },
+          {
+            "title": "Berkas Anda dihapus",
+            "text": "Berkas yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+          },
+          {
+            "title": "Yang dirender",
+            "text": "Judul, tebal dan miring, kode sebaris dan blok kode, daftar, kutipan, garis, dan tautan semuanya dirender. Gambar dan tabel tertanam disederhanakan agar tata letak tetap rapi."
           }
         ]
       }
@@ -1770,6 +1862,98 @@
           {
             "q": "Apakah berfungsi di Windows, Mac, dan ponsel?",
             "a": "Ya. PDFConvertMe berjalan sepenuhnya di browser Anda, jadi berfungsi di sistem operasi atau perangkat apa pun – Windows, Mac, Linux, Android, dan iOS."
+          },
+          {
+            "q": "Apakah saya perlu memasang sesuatu atau mendaftar?",
+            "a": "Tidak. PDFConvertMe berjalan sepenuhnya di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
+          },
+          {
+            "q": "Apakah ada batas ukuran berkas?",
+            "a": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+          },
+          {
+            "q": "Apakah baris panjang dibungkus?",
+            "a": "Ya. Baris panjang disesuaikan dengan lebar halaman, dan pemutus baris serta baris kosong antarparagraf dipertahankan."
+          },
+          {
+            "q": "Font dan ukuran halaman apa yang dipakai?",
+            "a": "PDF memakai satu font bersih yang mudah dibaca di halaman A4, jadi tampak rapi dan tercetak konsisten."
+          },
+          {
+            "q": "Jenis berkas apa yang diterima?",
+            "a": "Unggah berkas .txt polos. Teks ditata di halaman PDF yang bisa Anda buka dan cetak di mana saja."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Mengapa memakai PDFConvertMe",
+        "intro": "Konverter TXT ke PDF gratis kami mengubah berkas teks polos menjadi PDF rapi yang terbagi halaman — dalam hitungan detik, langsung di peramban, tanpa memasang apa pun dan tanpa membagikan berkas Anda.",
+        "items": [
+          {
+            "title": "Privat dan aman",
+            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau berkas Anda."
+          },
+          {
+            "title": "Cepat dan akurat",
+            "text": "Konversi selesai dalam hitungan detik dan mempertahankan tabel, tata letak, dan format Anda sesetia mungkin."
+          },
+          {
+            "title": "Sepenuhnya gratis",
+            "text": "Setiap alat gratis tanpa pendaftaran, tanpa langganan, tanpa tanda air, dan tanpa batas tersembunyi."
+          },
+          {
+            "title": "Berfungsi di semua perangkat",
+            "text": "PDFConvertMe berjalan di peramban Anda, jadi berfungsi di Windows, Mac, Linux, Android, dan iOS — tanpa memasang apa pun."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Kasus penggunaan umum",
+        "items": [
+          {
+            "title": "Bagikan teks polos",
+            "text": "Ubah catatan, daftar, atau ekspor .txt menjadi PDF rapi yang bisa dibuka dan dicetak siapa pun."
+          },
+          {
+            "title": "Log dan ekspor",
+            "text": "Buat PDF terbaca yang terbagi halaman dari berkas log, ekspor data, atau transkrip."
+          },
+          {
+            "title": "Menulis dan draf",
+            "text": "Simpan draf, kerangka, atau naskah teks polos sebagai PDF untuk ditinjau atau dikirim."
+          },
+          {
+            "title": "Keluaran siap cetak",
+            "text": "Dapatkan PDF siap cetak dari berkas teks tanpa repot dengan pengolah kata."
+          },
+          {
+            "title": "Pengarsipan",
+            "text": "Simpan salinan PDF tetap dari berkas teks untuk catatan atau lampiran."
+          },
+          {
+            "title": "Kode dan konfigurasi",
+            "text": "Ubah cuplikan, config, atau readme.txt menjadi PDF rapi untuk dibagikan."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips dan batasan",
+        "items": [
+          {
+            "title": "Terbaik dengan PDF digital",
+            "text": "Alat ini bekerja paling baik dengan PDF digital berbasis teks. PDF hasil pindaian atau hanya gambar tidak memiliki lapisan teks, jadi mungkin belum bisa dikonversi — dukungan OCR sedang direncanakan."
+          },
+          {
+            "title": "Ukuran berkas",
+            "text": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+          },
+          {
+            "title": "Berkas Anda dihapus",
+            "text": "Berkas yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+          },
+          {
+            "title": "Tata letak teks polos",
+            "text": "Pemutus baris dan paragraf dipertahankan, dan baris panjang dibungkus agar pas di halaman. Teks polos tidak punya font atau gaya, jadi PDF memakai satu font bersih yang mudah dibaca."
           }
         ]
       }

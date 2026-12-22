@@ -1710,6 +1710,98 @@
           {
             "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?",
             "a": "Ha. PDFConvertMe butunlay brauzeringizda ishlaydi, shuning uchun u har qanday operatsion tizim yoki qurilmada - Windows, Mac, Linux, Android va iOS tizimlarida ishlaydi."
+          },
+          {
+            "q": "Biror narsa o'rnatishim yoki ro'yxatdan o'tishim kerakmi?",
+            "a": "Yo'q. PDFConvertMe to'liq brauzeringizda ishlaydi — yuklab olish yoki o'rnatish uchun hech narsa yo'q, hisob yoki ro'yxatdan o'tish talab qilinmaydi."
+          },
+          {
+            "q": "Fayl hajmi chegarasi bormi?",
+            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+          },
+          {
+            "q": "Kod bloklarini qo'llab-quvvatlaydimi?",
+            "a": "Ha. Ham satr ichidagi kod, ham kod bloklari PDF'da o'qilishi uchun monoshrift bilan render qilinadi."
+          },
+          {
+            "q": "Rasm va jadvallar-chi?",
+            "a": "O'rnatilgan rasmlar va jadvallar joylashuv toza va o'qilishi uchun soddalashtiriladi. Ma'lumotga boy jadvallar uchun elektron jadval vositasi mosroq bo'lishi mumkin."
+          },
+          {
+            "q": "Qaysi fayl turlarini qabul qiladi?",
+            "a": ".md yoki .markdown faylini yuklang. Matn istalgan joyda ochiladigan standart PDF'ga render qilinadi."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Nega PDFConvertMe",
+        "intro": "Bizning bepul Markdown'dan PDF'ga o'tkazgichimiz .md faylingizni —sarlavhalar, ro'yxatlar, kod bloklari va boshqalar— bir necha soniyada toza, formatlangan PDF'ga aylantiradi, to'g'ridan-to'g'ri brauzerda, hech narsa o'rnatmasdan va faylingizni hech qachon ulashmasdan.",
+        "items": [
+          {
+            "title": "Maxfiy va xavfsiz",
+            "text": "Har bir yuklash shifrlangan (SSL) ulanish orqali o'tadi va bir necha soat ichida avtomatik o'chiriladi. Fayllaringizni hech kim ko'rib chiqmaydi."
+          },
+          {
+            "title": "Tez va aniq",
+            "text": "O'tkazishlar bir necha soniyada tugaydi va jadvallaringiz, tartibingiz va formatlashni imkon qadar aniq saqlaydi."
+          },
+          {
+            "title": "To'liq bepul",
+            "text": "Har bir vosita bepul — ro'yxatdan o'tishsiz, obunasiz, suv belgisisiz va yashirin cheklovlarsiz."
+          },
+          {
+            "title": "Har qanday qurilmada ishlaydi",
+            "text": "PDFConvertMe brauzeringizda ishlaydi, shuning uchun Windows, Mac, Linux, Android va iOS'da ishlaydi — hech narsa o'rnatmasdan."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Keng tarqalgan foydalanish holatlari",
+        "items": [
+          {
+            "title": "README va hujjatlar",
+            "text": "README yoki hujjat faylini ulashish yoki biriktirish uchun ozoda PDF'ga aylantiring."
+          },
+          {
+            "title": "Qaydlar va matn",
+            "text": "Markdown qaydlari, qoralamalar yoki maqolalarni chiroyli formatlangan PDF sifatida eksport qiling."
+          },
+          {
+            "title": "Texnik ulashish",
+            "text": "Spetsifikatsiyalar, runbook'lar yoki API qaydlarini Markdown ishlatmaydiganlarga PDF sifatida yuboring."
+          },
+          {
+            "title": "Bosishga tayyor natija",
+            "text": "Muharrir ochmasdan Markdown hujjatining bosishga tayyor PDF'ini oling."
+          },
+          {
+            "title": "Arxivlash",
+            "text": "Markdown faylining qat'iy, ulashsa bo'ladigan nusxasini PDF sifatida saqlang."
+          },
+          {
+            "title": "Tarqatmalar",
+            "text": "Markdown dars qaydlari yoki qo'llanmalarni dars yoki jamoa uchun tarqatmalarga aylantiring."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Maslahatlar va cheklovlar",
+        "items": [
+          {
+            "title": "Raqamli PDF'lar bilan eng yaxshi ishlaydi",
+            "text": "Vosita matnga asoslangan raqamli PDF'lar bilan eng yaxshi ishlaydi. Skanerlangan yoki faqat rasmli PDF'larda matn qatlami yo'q, shuning uchun ular hali o'tkazilmasligi mumkin — OCR qo'llab-quvvatlashi rejalashtirilgan."
+          },
+          {
+            "title": "Fayl hajmi",
+            "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+          },
+          {
+            "title": "Fayllaringiz o'chiriladi",
+            "text": "Yuklangan fayllar uzatish vaqtida shifrlanadi va bir necha soat ichida serverlarimizdan avtomatik o'chiriladi."
+          },
+          {
+            "title": "Nima render qilinadi",
+            "text": "Sarlavhalar, qalin va kursiv, satr ichidagi va blok kod, ro'yxatlar, iqtiboslar, chiziqlar va havolalar render qilinadi. O'rnatilgan rasmlar va jadvallar joylashuv toza qolishi uchun soddalashtiriladi."
           }
         ]
       }
@@ -1770,6 +1862,98 @@
           {
             "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?",
             "a": "Ha. PDFConvertMe butunlay brauzeringizda ishlaydi, shuning uchun u har qanday operatsion tizim yoki qurilmada - Windows, Mac, Linux, Android va iOS tizimlarida ishlaydi."
+          },
+          {
+            "q": "Biror narsa o'rnatishim yoki ro'yxatdan o'tishim kerakmi?",
+            "a": "Yo'q. PDFConvertMe to'liq brauzeringizda ishlaydi — yuklab olish yoki o'rnatish uchun hech narsa yo'q, hisob yoki ro'yxatdan o'tish talab qilinmaydi."
+          },
+          {
+            "q": "Fayl hajmi chegarasi bormi?",
+            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+          },
+          {
+            "q": "Uzun satrlar o'raladimi?",
+            "a": "Ha. Uzun satrlar sahifa kengligiga moslanadi, satr uzilishlari va paragraflar orasidagi bo'sh satrlar saqlanadi."
+          },
+          {
+            "q": "Qaysi shrift va sahifa o'lchami ishlatiladi?",
+            "a": "PDF A4 sahifalarda bitta toza, o'qiladigan shrift ishlatadi, shuning uchun ozoda ko'rinadi va bir xil chop etiladi."
+          },
+          {
+            "q": "Qaysi fayl turlarini qabul qiladi?",
+            "a": "Oddiy .txt faylini yuklang. Matn istalgan joyda ochib, chop etsa bo'ladigan PDF sahifalariga joylashtiriladi."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Nega PDFConvertMe",
+        "intro": "Bizning bepul TXT'dan PDF'ga o'tkazgichimiz oddiy matn faylini toza, sahifalarga bo'lingan PDF'ga aylantiradi — bir necha soniyada, to'g'ridan-to'g'ri brauzerda, hech narsa o'rnatmasdan va faylingizni hech qachon ulashmasdan.",
+        "items": [
+          {
+            "title": "Maxfiy va xavfsiz",
+            "text": "Har bir yuklash shifrlangan (SSL) ulanish orqali o'tadi va bir necha soat ichida avtomatik o'chiriladi. Fayllaringizni hech kim ko'rib chiqmaydi."
+          },
+          {
+            "title": "Tez va aniq",
+            "text": "O'tkazishlar bir necha soniyada tugaydi va jadvallaringiz, tartibingiz va formatlashni imkon qadar aniq saqlaydi."
+          },
+          {
+            "title": "To'liq bepul",
+            "text": "Har bir vosita bepul — ro'yxatdan o'tishsiz, obunasiz, suv belgisisiz va yashirin cheklovlarsiz."
+          },
+          {
+            "title": "Har qanday qurilmada ishlaydi",
+            "text": "PDFConvertMe brauzeringizda ishlaydi, shuning uchun Windows, Mac, Linux, Android va iOS'da ishlaydi — hech narsa o'rnatmasdan."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Keng tarqalgan foydalanish holatlari",
+        "items": [
+          {
+            "title": "Oddiy matnni ulashish",
+            "text": "Har kim ochib, chop eta oladigan ozoda PDF'ga .txt qayd, ro'yxat yoki eksportni aylantiring."
+          },
+          {
+            "title": "Loglar va eksportlar",
+            "text": "Log fayli, ma'lumot eksporti yoki transkriptdan o'qiladigan, sahifalangan PDF yarating."
+          },
+          {
+            "title": "Yozish va qoralamalar",
+            "text": "Oddiy matndagi qoralama, reja yoki stsenariyni ko'rib chiqish yoki yuborish uchun PDF sifatida saqlang."
+          },
+          {
+            "title": "Bosishga tayyor natija",
+            "text": "Matn muharriri bilan ovora bo'lmasdan matn faylining bosishga tayyor PDF'ini oling."
+          },
+          {
+            "title": "Arxivlash",
+            "text": "Matn faylining qat'iy PDF nusxasini hujjatlar yoki ilovalar uchun saqlang."
+          },
+          {
+            "title": "Kod va konfiguratsiya",
+            "text": "Parcha, config yoki readme.txt'ni ulashish uchun toza PDF'ga aylantiring."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Maslahatlar va cheklovlar",
+        "items": [
+          {
+            "title": "Raqamli PDF'lar bilan eng yaxshi ishlaydi",
+            "text": "Vosita matnga asoslangan raqamli PDF'lar bilan eng yaxshi ishlaydi. Skanerlangan yoki faqat rasmli PDF'larda matn qatlami yo'q, shuning uchun ular hali o'tkazilmasligi mumkin — OCR qo'llab-quvvatlashi rejalashtirilgan."
+          },
+          {
+            "title": "Fayl hajmi",
+            "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+          },
+          {
+            "title": "Fayllaringiz o'chiriladi",
+            "text": "Yuklangan fayllar uzatish vaqtida shifrlanadi va bir necha soat ichida serverlarimizdan avtomatik o'chiriladi."
+          },
+          {
+            "title": "Oddiy matn joylashuvi",
+            "text": "Satr uzilishlari va paragraflar saqlanadi, uzun satrlar esa sahifaga sig'adigan qilib o'raladi. Oddiy matnda shrift yoki uslub yo'q, shuning uchun PDF bitta toza, o'qiladigan shrift ishlatadi."
           }
         ]
       }

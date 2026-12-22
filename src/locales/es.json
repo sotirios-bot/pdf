@@ -1710,6 +1710,98 @@
           {
             "q": "¿Funciona en Windows, Mac y móviles?",
             "a": "Sí. PDFConvertMe funciona totalmente en tu navegador, así que funciona en cualquier sistema operativo o dispositivo: Windows, Mac, Linux, Android e iOS."
+          },
+          {
+            "q": "¿Necesito instalar algo o registrarme?",
+            "a": "No. PDFConvertMe se ejecuta por completo en tu navegador: no hay nada que descargar ni instalar, y no se necesita ninguna cuenta ni registro."
+          },
+          {
+            "q": "¿Hay un límite de tamaño de archivo?",
+            "a": "Cada archivo puede tener hasta 20 MB. Al combinar varios PDF, el total combinado puede ser de hasta 40 MB."
+          },
+          {
+            "q": "¿Admite bloques de código?",
+            "a": "Sí. Tanto el código en línea como los bloques de código se renderizan en fuente monoespaciada para que sigan siendo legibles en el PDF."
+          },
+          {
+            "q": "¿Y las imágenes y tablas?",
+            "a": "Las imágenes y tablas incrustadas se simplifican para mantener un diseño limpio y legible. Para tablas con muchos datos, puede convenir una herramienta de hojas de cálculo."
+          },
+          {
+            "q": "¿Qué tipos de archivo admite?",
+            "a": "Sube un archivo .md o .markdown. El texto se renderiza en un PDF estándar que puedes abrir en cualquier lugar."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Por qué usar PDFConvertMe",
+        "intro": "Nuestro convertidor gratuito de Markdown a PDF renderiza tu archivo .md —títulos, listas, bloques de código y más— en un PDF limpio y con formato en segundos, en tu navegador, sin instalar nada y sin compartir tu archivo.",
+        "items": [
+          {
+            "title": "Privado y seguro",
+            "text": "Cada subida viaja por una conexión cifrada (SSL) y se elimina automáticamente en unas horas. Nadie revisa tus archivos."
+          },
+          {
+            "title": "Rápido y preciso",
+            "text": "Las conversiones terminan en segundos y conservan tus tablas, diseño y formato con la mayor fidelidad posible."
+          },
+          {
+            "title": "Totalmente gratis",
+            "text": "Todas las herramientas son gratis, sin registro, sin suscripción, sin marcas de agua y sin límites ocultos."
+          },
+          {
+            "title": "Funciona en todos los dispositivos",
+            "text": "PDFConvertMe se ejecuta en tu navegador, así que funciona en Windows, Mac, Linux, Android e iOS, sin instalar nada."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Casos de uso habituales",
+        "items": [
+          {
+            "title": "README y documentación",
+            "text": "Convierte un README o un archivo de documentación en un PDF pulido para compartir o adjuntar."
+          },
+          {
+            "title": "Notas y escritura",
+            "text": "Exporta notas, borradores o artículos en Markdown como un PDF bien formateado."
+          },
+          {
+            "title": "Compartir técnico",
+            "text": "Envía especificaciones, runbooks o notas de API como PDF a quienes no usan Markdown."
+          },
+          {
+            "title": "Salida lista para imprimir",
+            "text": "Obtén un PDF listo para imprimir de un documento Markdown sin abrir un editor."
+          },
+          {
+            "title": "Archivo",
+            "text": "Guarda una instantánea fija y compartible de un archivo Markdown como PDF."
+          },
+          {
+            "title": "Materiales",
+            "text": "Convierte apuntes o guías en Markdown en materiales para una clase o equipo."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Consejos y limitaciones",
+        "items": [
+          {
+            "title": "Mejor con PDF digitales",
+            "text": "La herramienta funciona mejor con PDF digitales basados en texto. Los PDF escaneados o solo de imagen no tienen capa de texto, por lo que puede que aún no se conviertan; el soporte de OCR está previsto."
+          },
+          {
+            "title": "Tamaño de archivo",
+            "text": "Cada archivo puede tener hasta 20 MB. Al combinar varios PDF, el total combinado puede ser de hasta 40 MB."
+          },
+          {
+            "title": "Tus archivos se eliminan",
+            "text": "Los archivos subidos se cifran en tránsito y se eliminan automáticamente de nuestros servidores en unas horas."
+          },
+          {
+            "title": "Qué se renderiza",
+            "text": "Se renderizan títulos, negrita y cursiva, código en línea y en bloque, listas, citas, líneas y enlaces. Las imágenes y tablas incrustadas se simplifican para mantener el diseño limpio."
           }
         ]
       }
@@ -1770,6 +1862,98 @@
           {
             "q": "¿Funciona en Windows, Mac y móviles?",
             "a": "Sí. PDFConvertMe funciona totalmente en tu navegador, así que funciona en cualquier sistema operativo o dispositivo: Windows, Mac, Linux, Android e iOS."
+          },
+          {
+            "q": "¿Necesito instalar algo o registrarme?",
+            "a": "No. PDFConvertMe se ejecuta por completo en tu navegador: no hay nada que descargar ni instalar, y no se necesita ninguna cuenta ni registro."
+          },
+          {
+            "q": "¿Hay un límite de tamaño de archivo?",
+            "a": "Cada archivo puede tener hasta 20 MB. Al combinar varios PDF, el total combinado puede ser de hasta 40 MB."
+          },
+          {
+            "q": "¿Se ajustan las líneas largas?",
+            "a": "Sí. Las líneas largas se ajustan al ancho de la página, y se conservan los saltos de línea y las líneas en blanco entre párrafos."
+          },
+          {
+            "q": "¿Qué fuente y tamaño de página se usa?",
+            "a": "El PDF usa una sola fuente limpia y legible en páginas A4, así que se ve ordenado e imprime de forma consistente."
+          },
+          {
+            "q": "¿Qué tipos de archivo admite?",
+            "a": "Sube un archivo .txt sin formato. El texto se maqueta en páginas PDF que puedes abrir e imprimir en cualquier lugar."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Por qué usar PDFConvertMe",
+        "intro": "Nuestro convertidor gratuito de TXT a PDF transforma un archivo de texto sin formato en un PDF limpio y paginado —en segundos, en tu navegador, sin instalar nada y sin compartir tu archivo.",
+        "items": [
+          {
+            "title": "Privado y seguro",
+            "text": "Cada subida viaja por una conexión cifrada (SSL) y se elimina automáticamente en unas horas. Nadie revisa tus archivos."
+          },
+          {
+            "title": "Rápido y preciso",
+            "text": "Las conversiones terminan en segundos y conservan tus tablas, diseño y formato con la mayor fidelidad posible."
+          },
+          {
+            "title": "Totalmente gratis",
+            "text": "Todas las herramientas son gratis, sin registro, sin suscripción, sin marcas de agua y sin límites ocultos."
+          },
+          {
+            "title": "Funciona en todos los dispositivos",
+            "text": "PDFConvertMe se ejecuta en tu navegador, así que funciona en Windows, Mac, Linux, Android e iOS, sin instalar nada."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Casos de uso habituales",
+        "items": [
+          {
+            "title": "Compartir texto plano",
+            "text": "Convierte una nota, lista o exportación .txt en un PDF ordenado que cualquiera pueda abrir e imprimir."
+          },
+          {
+            "title": "Registros y exportaciones",
+            "text": "Crea un PDF legible y paginado a partir de un archivo de registro, exportación de datos o transcripción."
+          },
+          {
+            "title": "Escritura y borradores",
+            "text": "Guarda un borrador, esquema o guion en texto plano como PDF para revisar o enviar."
+          },
+          {
+            "title": "Salida lista para imprimir",
+            "text": "Obtén un PDF listo para imprimir de un archivo de texto sin pelearte con un procesador de textos."
+          },
+          {
+            "title": "Archivo",
+            "text": "Guarda una copia PDF fija de un archivo de texto para registros o adjuntos."
+          },
+          {
+            "title": "Código y configuración",
+            "text": "Convierte un fragmento, una config o un readme.txt en un PDF limpio para compartir."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Consejos y limitaciones",
+        "items": [
+          {
+            "title": "Mejor con PDF digitales",
+            "text": "La herramienta funciona mejor con PDF digitales basados en texto. Los PDF escaneados o solo de imagen no tienen capa de texto, por lo que puede que aún no se conviertan; el soporte de OCR está previsto."
+          },
+          {
+            "title": "Tamaño de archivo",
+            "text": "Cada archivo puede tener hasta 20 MB. Al combinar varios PDF, el total combinado puede ser de hasta 40 MB."
+          },
+          {
+            "title": "Tus archivos se eliminan",
+            "text": "Los archivos subidos se cifran en tránsito y se eliminan automáticamente de nuestros servidores en unas horas."
+          },
+          {
+            "title": "Diseño de texto plano",
+            "text": "Se conservan los saltos de línea y los párrafos, y las líneas largas se ajustan a la página. El texto plano no tiene fuentes ni estilos, así que el PDF usa una sola fuente limpia y legible."
           }
         ]
       }

@@ -1710,6 +1710,98 @@
           {
             "q": "Fonctionne-t-il sur Windows, Mac et mobile ?",
             "a": "Oui. PDFConvertMe fonctionne entièrement dans votre navigateur, il fonctionne donc sur n’importe quel système d’exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
+          },
+          {
+            "q": "Dois-je installer quelque chose ou m'inscrire ?",
+            "a": "Non. PDFConvertMe s'exécute entièrement dans votre navigateur : il n'y a rien à télécharger ni à installer, et aucun compte ni inscription n'est requis."
+          },
+          {
+            "q": "Y a-t-il une limite de taille de fichier ?",
+            "a": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+          },
+          {
+            "q": "Prend-il en charge les blocs de code ?",
+            "a": "Oui. Le code en ligne comme les blocs de code sont rendus en police à chasse fixe pour rester lisibles dans le PDF."
+          },
+          {
+            "q": "Et les images et tableaux ?",
+            "a": "Les images et tableaux intégrés sont simplifiés pour garder une mise en page propre et lisible. Pour des tableaux denses, un outil de tableur peut mieux convenir."
+          },
+          {
+            "q": "Quels types de fichiers accepte-t-il ?",
+            "a": "Importez un fichier .md ou .markdown. Le texte est rendu dans un PDF standard que vous ouvrez partout."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Pourquoi utiliser PDFConvertMe",
+        "intro": "Notre convertisseur gratuit Markdown vers PDF rend votre fichier .md —titres, listes, blocs de code et plus— en un PDF propre et mis en forme en quelques secondes, dans votre navigateur, sans rien installer et sans partager votre fichier.",
+        "items": [
+          {
+            "title": "Privé et sécurisé",
+            "text": "Chaque import transite par une connexion chiffrée (SSL) et est supprimé automatiquement en quelques heures. Personne ne consulte vos fichiers."
+          },
+          {
+            "title": "Rapide et précis",
+            "text": "Les conversions se terminent en quelques secondes et préservent vos tableaux, votre mise en page et votre mise en forme aussi fidèlement que possible."
+          },
+          {
+            "title": "Entièrement gratuit",
+            "text": "Tous les outils sont gratuits, sans inscription, sans abonnement, sans filigrane et sans limites cachées."
+          },
+          {
+            "title": "Fonctionne sur tous les appareils",
+            "text": "PDFConvertMe s'exécute dans votre navigateur : il fonctionne sur Windows, Mac, Linux, Android et iOS, sans rien installer."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Cas d'usage courants",
+        "items": [
+          {
+            "title": "READMEs et docs",
+            "text": "Transformez un README ou un fichier de documentation en un PDF soigné à partager ou joindre."
+          },
+          {
+            "title": "Notes et rédaction",
+            "text": "Exportez des notes, brouillons ou articles en Markdown en un PDF bien mis en forme."
+          },
+          {
+            "title": "Partage technique",
+            "text": "Envoyez specs, runbooks ou notes d'API en PDF à ceux qui n'utilisent pas Markdown."
+          },
+          {
+            "title": "Sortie prête à imprimer",
+            "text": "Obtenez un PDF prêt à imprimer d'un document Markdown sans ouvrir d'éditeur."
+          },
+          {
+            "title": "Archivage",
+            "text": "Conservez un instantané figé et partageable d'un fichier Markdown en PDF."
+          },
+          {
+            "title": "Supports de cours",
+            "text": "Convertissez des notes ou guides en Markdown en supports pour un cours ou une équipe."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Conseils et limites",
+        "items": [
+          {
+            "title": "Idéal avec les PDF numériques",
+            "text": "L'outil fonctionne mieux avec des PDF numériques basés sur du texte. Les PDF scannés ou uniquement composés d'images n'ont pas de couche de texte et peuvent ne pas se convertir encore ; la prise en charge de l'OCR est prévue."
+          },
+          {
+            "title": "Taille du fichier",
+            "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+          },
+          {
+            "title": "Vos fichiers sont supprimés",
+            "text": "Les fichiers importés sont chiffrés pendant le transfert et automatiquement supprimés de nos serveurs en quelques heures."
+          },
+          {
+            "title": "Ce qui est rendu",
+            "text": "Titres, gras et italique, code en ligne et en bloc, listes, citations, filets et liens sont tous rendus. Les images et tableaux intégrés sont simplifiés pour garder une mise en page propre."
           }
         ]
       }
@@ -1770,6 +1862,98 @@
           {
             "q": "Fonctionne-t-il sur Windows, Mac et mobile ?",
             "a": "Oui. PDFConvertMe fonctionne entièrement dans votre navigateur, il fonctionne donc sur n’importe quel système d’exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
+          },
+          {
+            "q": "Dois-je installer quelque chose ou m'inscrire ?",
+            "a": "Non. PDFConvertMe s'exécute entièrement dans votre navigateur : il n'y a rien à télécharger ni à installer, et aucun compte ni inscription n'est requis."
+          },
+          {
+            "q": "Y a-t-il une limite de taille de fichier ?",
+            "a": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+          },
+          {
+            "q": "Les longues lignes sont-elles renvoyées à la ligne ?",
+            "a": "Oui. Les longues lignes s'ajustent à la largeur de la page, et les sauts de ligne et lignes vides entre paragraphes sont conservés."
+          },
+          {
+            "q": "Quelle police et quelle taille de page ?",
+            "a": "Le PDF utilise une seule police propre et lisible sur des pages A4, donc il est net et s'imprime de façon cohérente."
+          },
+          {
+            "q": "Quels types de fichiers accepte-t-il ?",
+            "a": "Importez un fichier .txt brut. Le texte est mis en page sur des pages PDF que vous ouvrez et imprimez partout."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Pourquoi utiliser PDFConvertMe",
+        "intro": "Notre convertisseur gratuit TXT vers PDF transforme un fichier texte brut en un PDF propre et paginé —en quelques secondes, dans votre navigateur, sans rien installer et sans partager votre fichier.",
+        "items": [
+          {
+            "title": "Privé et sécurisé",
+            "text": "Chaque import transite par une connexion chiffrée (SSL) et est supprimé automatiquement en quelques heures. Personne ne consulte vos fichiers."
+          },
+          {
+            "title": "Rapide et précis",
+            "text": "Les conversions se terminent en quelques secondes et préservent vos tableaux, votre mise en page et votre mise en forme aussi fidèlement que possible."
+          },
+          {
+            "title": "Entièrement gratuit",
+            "text": "Tous les outils sont gratuits, sans inscription, sans abonnement, sans filigrane et sans limites cachées."
+          },
+          {
+            "title": "Fonctionne sur tous les appareils",
+            "text": "PDFConvertMe s'exécute dans votre navigateur : il fonctionne sur Windows, Mac, Linux, Android et iOS, sans rien installer."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Cas d'usage courants",
+        "items": [
+          {
+            "title": "Partager du texte brut",
+            "text": "Transformez une note, une liste ou un export .txt en un PDF net que tout le monde peut ouvrir et imprimer."
+          },
+          {
+            "title": "Journaux et exports",
+            "text": "Créez un PDF lisible et paginé à partir d'un fichier journal, d'un export de données ou d'une transcription."
+          },
+          {
+            "title": "Rédaction et brouillons",
+            "text": "Enregistrez un brouillon, un plan ou un script en texte brut en PDF à relire ou envoyer."
+          },
+          {
+            "title": "Sortie prête à imprimer",
+            "text": "Obtenez un PDF prêt à imprimer d'un fichier texte sans toucher à un traitement de texte."
+          },
+          {
+            "title": "Archivage",
+            "text": "Conservez une copie PDF figée d'un fichier texte pour les archives ou les pièces jointes."
+          },
+          {
+            "title": "Code et config",
+            "text": "Transformez un extrait, une config ou un readme.txt en un PDF propre à partager."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Conseils et limites",
+        "items": [
+          {
+            "title": "Idéal avec les PDF numériques",
+            "text": "L'outil fonctionne mieux avec des PDF numériques basés sur du texte. Les PDF scannés ou uniquement composés d'images n'ont pas de couche de texte et peuvent ne pas se convertir encore ; la prise en charge de l'OCR est prévue."
+          },
+          {
+            "title": "Taille du fichier",
+            "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+          },
+          {
+            "title": "Vos fichiers sont supprimés",
+            "text": "Les fichiers importés sont chiffrés pendant le transfert et automatiquement supprimés de nos serveurs en quelques heures."
+          },
+          {
+            "title": "Mise en page du texte brut",
+            "text": "Les sauts de ligne et paragraphes sont conservés et les longues lignes sont renvoyées à la ligne. Le texte brut n'a ni police ni style, le PDF utilise donc une seule police propre et lisible."
           }
         ]
       }

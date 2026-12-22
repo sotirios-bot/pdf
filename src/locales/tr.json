@@ -1710,6 +1710,98 @@
           {
             "q": "Windows, Mac ve mobil cihazlarda çalışır mı?",
             "a": "Evet. PDFConvertMe tamamen tarayıcınızda çalışır, bu nedenle herhangi bir işletim sistemi veya cihazda — Windows, Mac, Linux, Android ve iOS — çalışır."
+          },
+          {
+            "q": "Taranmış bir PDF'i dönüştürebilir miyim?",
+            "a": "Dönüştürücü dijital, metin tabanlı PDF'ler ile en iyi şekilde çalışır. Taranmış veya yalnızca görüntü içeren PDF'lerin metin katmanı yoktur, bu nedenle henüz dönüştürülemeyebilirler — OCR desteği planlanıyor."
+          },
+          {
+            "q": "Dönüştürebileceğim PDF sayısında bir sınır var mı?",
+            "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+          },
+          {
+            "q": "Kod bloklarını destekler mi?",
+            "a": "Evet. Hem satır içi kod hem de kod blokları, PDF'te okunabilir kalması için eşaralıklı yazı tipiyle işlenir."
+          },
+          {
+            "q": "Peki görseller ve tablolar?",
+            "a": "Gömülü görseller ve tablolar, düzen temiz ve okunabilir kalsın diye sadeleştirilir. Veri yoğun tablolar için bir hesap tablosu aracı daha uygun olabilir."
+          },
+          {
+            "q": "Hangi dosya türlerini kabul eder?",
+            "a": "Bir .md veya .markdown dosyası yükleyin. Metin, her yerde açabileceğiniz standart bir PDF'e işlenir."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Neden PDFConvertMe",
+        "intro": "Ücretsiz Markdown'dan PDF'e dönüştürücümüz .md dosyanızı —başlıklar, listeler, kod blokları ve daha fazlası— saniyeler içinde temiz, biçimlendirilmiş bir PDF'e dönüştürür, doğrudan tarayıcınızda, hiçbir şey kurmadan ve dosyanızı asla paylaşmadan.",
+        "items": [
+          {
+            "title": "Gizli ve güvenli",
+            "text": "Her yükleme şifreli (SSL) bir bağlantı üzerinden geçer ve birkaç saat içinde otomatik olarak silinir. Dosyalarınızı kimse incelemez."
+          },
+          {
+            "title": "Hızlı ve doğru",
+            "text": "Dönüştürmeler saniyeler içinde biter ve tablolarınızı, düzeninizi ve biçimlendirmenizi mümkün olduğunca sadık biçimde korur."
+          },
+          {
+            "title": "Tamamen ücretsiz",
+            "text": "Her araç ücretsizdir — kayıt yok, abonelik yok, filigran yok ve gizli sınır yok."
+          },
+          {
+            "title": "Her cihazda çalışır",
+            "text": "PDFConvertMe tarayıcınızda çalışır, bu yüzden Windows, Mac, Linux, Android ve iOS'ta çalışır — hiçbir şey kurmadan."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Yaygın kullanım alanları",
+        "items": [
+          {
+            "title": "README ve dokümanlar",
+            "text": "Bir README veya doküman dosyasını; paylaşmak ya da eklemek için düzgün bir PDF'e dönüştürün."
+          },
+          {
+            "title": "Notlar ve yazı",
+            "text": "Markdown notlarını, taslakları veya makaleleri güzel biçimlendirilmiş bir PDF olarak dışa aktarın."
+          },
+          {
+            "title": "Teknik paylaşım",
+            "text": "Spesifikasyonları, runbook'ları veya API notlarını; Markdown kullanmayanlara PDF olarak gönderin."
+          },
+          {
+            "title": "Baskıya hazır çıktı",
+            "text": "Bir editör açmadan bir Markdown belgesinin baskıya hazır PDF'ini alın."
+          },
+          {
+            "title": "Arşivleme",
+            "text": "Bir Markdown dosyasının sabit, paylaşılabilir bir anlık görüntüsünü PDF olarak saklayın."
+          },
+          {
+            "title": "Ders notları",
+            "text": "Markdown ders notlarını veya kılavuzları bir ders ya da ekip için belgelere dönüştürün."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "İpuçları ve sınırlamalar",
+        "items": [
+          {
+            "title": "Dijital PDF'lerle en iyi sonucu verir",
+            "text": "Araç, metin tabanlı dijital PDF'lerle en iyi şekilde çalışır. Taranmış veya yalnızca görüntü içeren PDF'lerin metin katmanı yoktur, bu yüzden henüz dönüştürülemeyebilir — OCR desteği planlanıyor."
+          },
+          {
+            "title": "Dosya boyutu",
+            "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+          },
+          {
+            "title": "Dosyalarınız silinir",
+            "text": "Yüklenen dosyalar aktarım sırasında şifrelenir ve birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+          },
+          {
+            "title": "Neler işlenir",
+            "text": "Başlıklar, kalın ve italik, satır içi ve blok kod, listeler, alıntılar, çizgiler ve bağlantılar işlenir. Gömülü görseller ve tablolar, düzen temiz kalsın diye sadeleştirilir."
           }
         ]
       }
@@ -1770,6 +1862,98 @@
           {
             "q": "Windows, Mac ve mobil cihazlarda çalışır mı?",
             "a": "Evet. PDFConvertMe tamamen tarayıcınızda çalışır, bu nedenle herhangi bir işletim sistemi veya cihazda — Windows, Mac, Linux, Android ve iOS — çalışır."
+          },
+          {
+            "q": "Taranmış bir PDF'i dönüştürebilir miyim?",
+            "a": "Dönüştürücü dijital, metin tabanlı PDF'ler ile en iyi şekilde çalışır. Taranmış veya yalnızca görüntü içeren PDF'lerin metin katmanı yoktur, bu nedenle henüz dönüştürülemeyebilirler — OCR desteği planlanıyor."
+          },
+          {
+            "q": "Dönüştürebileceğim PDF sayısında bir sınır var mı?",
+            "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+          },
+          {
+            "q": "Uzun satırlar kaydırılır mı?",
+            "a": "Evet. Uzun satırlar sayfa genişliğine sığacak şekilde kaydırılır; satır sonları ve paragraflar arasındaki boş satırlar korunur."
+          },
+          {
+            "q": "Hangi yazı tipi ve sayfa boyutu kullanılır?",
+            "a": "PDF, A4 sayfalarda tek bir temiz, okunabilir yazı tipi kullanır; böylece derli toplu görünür ve tutarlı basılır."
+          },
+          {
+            "q": "Hangi dosya türlerini kabul eder?",
+            "a": "Düz bir .txt dosyası yükleyin. Metin, her yerde açıp yazdırabileceğiniz PDF sayfalarına yerleştirilir."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Neden PDFConvertMe",
+        "intro": "Ücretsiz TXT'den PDF'e dönüştürücümüz düz bir metin dosyasını temiz, sayfalara bölünmüş bir PDF'e dönüştürür — saniyeler içinde, doğrudan tarayıcınızda, hiçbir şey kurmadan ve dosyanızı asla paylaşmadan.",
+        "items": [
+          {
+            "title": "Gizli ve güvenli",
+            "text": "Her yükleme şifreli (SSL) bir bağlantı üzerinden geçer ve birkaç saat içinde otomatik olarak silinir. Dosyalarınızı kimse incelemez."
+          },
+          {
+            "title": "Hızlı ve doğru",
+            "text": "Dönüştürmeler saniyeler içinde biter ve tablolarınızı, düzeninizi ve biçimlendirmenizi mümkün olduğunca sadık biçimde korur."
+          },
+          {
+            "title": "Tamamen ücretsiz",
+            "text": "Her araç ücretsizdir — kayıt yok, abonelik yok, filigran yok ve gizli sınır yok."
+          },
+          {
+            "title": "Her cihazda çalışır",
+            "text": "PDFConvertMe tarayıcınızda çalışır, bu yüzden Windows, Mac, Linux, Android ve iOS'ta çalışır — hiçbir şey kurmadan."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Yaygın kullanım alanları",
+        "items": [
+          {
+            "title": "Düz metni paylaş",
+            "text": "Bir .txt notunu, listesini veya dışa aktarımını; herkesin açıp yazdırabileceği derli toplu bir PDF'e dönüştürün."
+          },
+          {
+            "title": "Günlükler ve dışa aktarımlar",
+            "text": "Bir günlük dosyasından, veri dışa aktarımından veya döküm metninden okunabilir, sayfalanmış bir PDF oluşturun."
+          },
+          {
+            "title": "Yazı ve taslaklar",
+            "text": "Düz metin bir taslağı, planı veya senaryoyu; incelemek ya da göndermek için PDF olarak kaydedin."
+          },
+          {
+            "title": "Baskıya hazır çıktı",
+            "text": "Bir kelime işlemciyle uğraşmadan bir metin dosyasının baskıya hazır PDF'ini alın."
+          },
+          {
+            "title": "Arşivleme",
+            "text": "Bir metin dosyasının sabit bir PDF kopyasını kayıt veya ek için saklayın."
+          },
+          {
+            "title": "Kod ve yapılandırma",
+            "text": "Bir parçacığı, yapılandırmayı veya readme.txt'yi paylaşmak için temiz bir PDF'e dönüştürün."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "İpuçları ve sınırlamalar",
+        "items": [
+          {
+            "title": "Dijital PDF'lerle en iyi sonucu verir",
+            "text": "Araç, metin tabanlı dijital PDF'lerle en iyi şekilde çalışır. Taranmış veya yalnızca görüntü içeren PDF'lerin metin katmanı yoktur, bu yüzden henüz dönüştürülemeyebilir — OCR desteği planlanıyor."
+          },
+          {
+            "title": "Dosya boyutu",
+            "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+          },
+          {
+            "title": "Dosyalarınız silinir",
+            "text": "Yüklenen dosyalar aktarım sırasında şifrelenir ve birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+          },
+          {
+            "title": "Düz metin düzeni",
+            "text": "Satır sonları ve paragraflar korunur ve uzun satırlar sayfaya sığacak şekilde kaydırılır. Düz metnin yazı tipi veya stili yoktur, bu yüzden PDF tek bir temiz, okunabilir yazı tipi kullanır."
           }
         ]
       }

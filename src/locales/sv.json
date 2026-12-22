@@ -1710,6 +1710,98 @@
           {
             "q": "Fungerar det på Windows, Mac och mobil?",
             "a": "Ja. PDFConvertMe körs helt i din webbläsare, så det fungerar på vilket operativsystem eller enhet som helst — Windows, Mac, Linux, Android och iOS."
+          },
+          {
+            "q": "Behöver jag installera något eller registrera mig?",
+            "a": "Nej. PDFConvertMe körs helt i din webbläsare — det finns inget att ladda ner eller installera, och inget konto eller någon registrering krävs."
+          },
+          {
+            "q": "Finns det en gräns för filstorleken?",
+            "a": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
+          },
+          {
+            "q": "Stöder den kodblock?",
+            "a": "Ja. Både inline-kod och kodblock renderas i ett teckensnitt med fast bredd så att de förblir läsbara i PDF:en."
+          },
+          {
+            "q": "Och bilder och tabeller?",
+            "a": "Inbäddade bilder och tabeller förenklas för att hålla layouten ren och läsbar. För datatunga tabeller kan ett kalkylverktyg passa bättre."
+          },
+          {
+            "q": "Vilka filtyper tar den emot?",
+            "a": "Ladda upp en .md- eller .markdown-fil. Texten renderas till en standard-PDF som du öppnar var som helst."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Varför PDFConvertMe",
+        "intro": "Vår gratis Markdown-till-PDF-konverterare renderar din .md-fil —rubriker, listor, kodblock och mer— till en ren, formaterad PDF på några sekunder, direkt i webbläsaren, utan att installera något och utan att dela din fil.",
+        "items": [
+          {
+            "title": "Privat och säkert",
+            "text": "Varje uppladdning går via en krypterad (SSL) anslutning och raderas automatiskt inom några timmar. Ingen granskar dina filer."
+          },
+          {
+            "title": "Snabbt och exakt",
+            "text": "Konverteringar är klara på några sekunder och bevarar dina tabeller, din layout och formatering så troget som möjligt."
+          },
+          {
+            "title": "Helt gratis",
+            "text": "Varje verktyg är gratis, utan registrering, utan prenumeration, utan vattenstämplar och utan dolda gränser."
+          },
+          {
+            "title": "Fungerar på alla enheter",
+            "text": "PDFConvertMe körs i din webbläsare, så det fungerar på Windows, Mac, Linux, Android och iOS — utan att installera något."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Vanliga användningsområden",
+        "items": [
+          {
+            "title": "README-filer och dokumentation",
+            "text": "Gör en README eller dokumentationsfil till en prydlig PDF att dela eller bifoga."
+          },
+          {
+            "title": "Anteckningar och skrivande",
+            "text": "Exportera Markdown-anteckningar, utkast eller artiklar som en snyggt formaterad PDF."
+          },
+          {
+            "title": "Teknisk delning",
+            "text": "Skicka specifikationer, runbooks eller API-anteckningar som PDF till folk som inte använder Markdown."
+          },
+          {
+            "title": "Utskriftsfärdig utdata",
+            "text": "Få en utskriftsfärdig PDF av ett Markdown-dokument utan att öppna en redigerare."
+          },
+          {
+            "title": "Arkivering",
+            "text": "Spara en fast, delbar ögonblicksbild av en Markdown-fil som PDF."
+          },
+          {
+            "title": "Utdelat material",
+            "text": "Gör om Markdown-anteckningar eller guider till utdelat material för en lektion eller ett team."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips och begränsningar",
+        "items": [
+          {
+            "title": "Bäst med digitala PDF-filer",
+            "text": "Verktyget fungerar bäst med digitala, textbaserade PDF-filer. Skannade eller bildbaserade PDF-filer har inget textlager, så de kanske inte kan konverteras ännu — OCR-stöd är planerat."
+          },
+          {
+            "title": "Filstorlek",
+            "text": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
+          },
+          {
+            "title": "Dina filer raderas",
+            "text": "Uppladdade filer krypteras under överföringen och raderas automatiskt från våra servrar inom några timmar."
+          },
+          {
+            "title": "Vad som renderas",
+            "text": "Rubriker, fetstil och kursiv, inline- och kodblock, listor, citat, linjer och länkar renderas allt. Inbäddade bilder och tabeller förenklas för att hålla layouten ren."
           }
         ]
       }
@@ -1770,6 +1862,98 @@
           {
             "q": "Fungerar det på Windows, Mac och mobil?",
             "a": "Ja. PDFConvertMe körs helt i din webbläsare, så det fungerar på vilket operativsystem eller enhet som helst — Windows, Mac, Linux, Android och iOS."
+          },
+          {
+            "q": "Behöver jag installera något eller registrera mig?",
+            "a": "Nej. PDFConvertMe körs helt i din webbläsare — det finns inget att ladda ner eller installera, och inget konto eller någon registrering krävs."
+          },
+          {
+            "q": "Finns det en gräns för filstorleken?",
+            "a": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
+          },
+          {
+            "q": "Radbryts långa rader?",
+            "a": "Ja. Långa rader anpassas till sidbredden, och radbrytningar och tomma rader mellan stycken bevaras."
+          },
+          {
+            "q": "Vilket teckensnitt och sidstorlek används?",
+            "a": "PDF:en använder ett rent, läsbart teckensnitt på A4-sidor, så den ser prydlig ut och skrivs ut konsekvent."
+          },
+          {
+            "q": "Vilka filtyper tar den emot?",
+            "a": "Ladda upp en vanlig .txt-fil. Texten placeras på PDF-sidor som du öppnar och skriver ut var som helst."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Varför PDFConvertMe",
+        "intro": "Vår gratis TXT-till-PDF-konverterare gör en vanlig textfil till en ren, paginerad PDF — på några sekunder, direkt i webbläsaren, utan att installera något och utan att dela din fil.",
+        "items": [
+          {
+            "title": "Privat och säkert",
+            "text": "Varje uppladdning går via en krypterad (SSL) anslutning och raderas automatiskt inom några timmar. Ingen granskar dina filer."
+          },
+          {
+            "title": "Snabbt och exakt",
+            "text": "Konverteringar är klara på några sekunder och bevarar dina tabeller, din layout och formatering så troget som möjligt."
+          },
+          {
+            "title": "Helt gratis",
+            "text": "Varje verktyg är gratis, utan registrering, utan prenumeration, utan vattenstämplar och utan dolda gränser."
+          },
+          {
+            "title": "Fungerar på alla enheter",
+            "text": "PDFConvertMe körs i din webbläsare, så det fungerar på Windows, Mac, Linux, Android och iOS — utan att installera något."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Vanliga användningsområden",
+        "items": [
+          {
+            "title": "Dela ren text",
+            "text": "Gör en .txt-anteckning, lista eller export till en prydlig PDF som vem som helst kan öppna och skriva ut."
+          },
+          {
+            "title": "Loggar och exporter",
+            "text": "Gör en läsbar, paginerad PDF av en loggfil, dataexport eller transkription."
+          },
+          {
+            "title": "Skrivande och utkast",
+            "text": "Spara ett utkast, en disposition eller ett manus i ren text som PDF att granska eller skicka."
+          },
+          {
+            "title": "Utskriftsfärdig utdata",
+            "text": "Få en utskriftsfärdig PDF av en textfil utan att pilla med ett ordbehandlingsprogram."
+          },
+          {
+            "title": "Arkivering",
+            "text": "Behåll en fast PDF-kopia av en textfil för arkiv eller bilagor."
+          },
+          {
+            "title": "Kod och konfiguration",
+            "text": "Gör ett kodavsnitt, en config eller en readme.txt till en ren PDF att dela."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips och begränsningar",
+        "items": [
+          {
+            "title": "Bäst med digitala PDF-filer",
+            "text": "Verktyget fungerar bäst med digitala, textbaserade PDF-filer. Skannade eller bildbaserade PDF-filer har inget textlager, så de kanske inte kan konverteras ännu — OCR-stöd är planerat."
+          },
+          {
+            "title": "Filstorlek",
+            "text": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
+          },
+          {
+            "title": "Dina filer raderas",
+            "text": "Uppladdade filer krypteras under överföringen och raderas automatiskt från våra servrar inom några timmar."
+          },
+          {
+            "title": "Layout för ren text",
+            "text": "Radbrytningar och stycken behålls och långa rader radbryts för att passa sidan. Ren text har inga teckensnitt eller stilar, så PDF:en använder ett rent, läsbart teckensnitt."
           }
         ]
       }

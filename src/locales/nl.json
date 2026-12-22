@@ -1710,6 +1710,98 @@
           {
             "q": "Werkt het op Windows, Mac en mobiel?",
             "a": "Ja. PDFConvertMe draait volledig in je browser en werkt dus op elk besturingssysteem of apparaat — Windows, Mac, Linux, Android en iOS."
+          },
+          {
+            "q": "Moet ik iets installeren of me aanmelden?",
+            "a": "Nee. PDFConvertMe draait volledig in je browser — er is niets te downloaden of te installeren, en er is geen account of aanmelding nodig."
+          },
+          {
+            "q": "Is er een limiet voor de bestandsgrootte?",
+            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+          },
+          {
+            "q": "Ondersteunt het codeblokken?",
+            "a": "Ja. Zowel inline-code als codeblokken worden in een monospace-lettertype gerenderd zodat ze leesbaar blijven in de PDF."
+          },
+          {
+            "q": "En afbeeldingen en tabellen?",
+            "a": "Ingesloten afbeeldingen en tabellen worden vereenvoudigd om de lay-out netjes en leesbaar te houden. Voor datarijke tabellen past een spreadsheet-tool wellicht beter."
+          },
+          {
+            "q": "Welke bestandstypen accepteert het?",
+            "a": "Upload een .md- of .markdown-bestand. De tekst wordt gerenderd tot een standaard-PDF die je overal opent."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Waarom PDFConvertMe",
+        "intro": "Onze gratis Markdown-naar-PDF-converter rendert je .md-bestand —koppen, lijsten, codeblokken en meer— in enkele seconden tot een nette, opgemaakte PDF, direct in je browser, zonder iets te installeren en zonder je bestand te delen.",
+        "items": [
+          {
+            "title": "Privé en veilig",
+            "text": "Elke upload gaat over een versleutelde (SSL) verbinding en wordt binnen enkele uren automatisch verwijderd. Niemand bekijkt je bestanden."
+          },
+          {
+            "title": "Snel en nauwkeurig",
+            "text": "Conversies zijn in enkele seconden klaar en behouden je tabellen, lay-out en opmaak zo getrouw mogelijk."
+          },
+          {
+            "title": "Helemaal gratis",
+            "text": "Elke tool is gratis, zonder aanmelden, zonder abonnement, zonder watermerken en zonder verborgen limieten."
+          },
+          {
+            "title": "Werkt op elk apparaat",
+            "text": "PDFConvertMe draait in je browser, dus het werkt op Windows, Mac, Linux, Android en iOS — zonder iets te installeren."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Veelvoorkomende toepassingen",
+        "items": [
+          {
+            "title": "READMEs en docs",
+            "text": "Maak van een README of documentatiebestand een verzorgde PDF om te delen of bij te voegen."
+          },
+          {
+            "title": "Notities en schrijven",
+            "text": "Exporteer Markdown-notities, concepten of artikelen als een netjes opgemaakte PDF."
+          },
+          {
+            "title": "Technisch delen",
+            "text": "Stuur specs, runbooks of API-notities als PDF naar mensen die geen Markdown gebruiken."
+          },
+          {
+            "title": "Printklare uitvoer",
+            "text": "Krijg een printklare PDF van een Markdown-document zonder een editor te openen."
+          },
+          {
+            "title": "Archiveren",
+            "text": "Bewaar een vaste, deelbare momentopname van een Markdown-bestand als PDF."
+          },
+          {
+            "title": "Hand-outs",
+            "text": "Zet Markdown-lesnotities of handleidingen om in hand-outs voor een les of team."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips en beperkingen",
+        "items": [
+          {
+            "title": "Het beste met digitale PDF's",
+            "text": "De tool werkt het best met digitale, op tekst gebaseerde PDF's. Gescande of alleen-afbeelding-PDF's hebben geen tekstlaag, dus die kunnen nog niet altijd worden geconverteerd — OCR-ondersteuning is gepland."
+          },
+          {
+            "title": "Bestandsgrootte",
+            "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+          },
+          {
+            "title": "Je bestanden worden verwijderd",
+            "text": "Geüploade bestanden worden tijdens het versturen versleuteld en binnen enkele uren automatisch van onze servers verwijderd."
+          },
+          {
+            "title": "Wat wordt gerenderd",
+            "text": "Koppen, vet en cursief, inline- en codeblokken, lijsten, citaten, lijnen en links worden allemaal gerenderd. Ingesloten afbeeldingen en tabellen worden vereenvoudigd om de lay-out netjes te houden."
           }
         ]
       }
@@ -1770,6 +1862,98 @@
           {
             "q": "Werkt het op Windows, Mac en mobiel?",
             "a": "Ja. PDFConvertMe draait volledig in je browser en werkt dus op elk besturingssysteem of apparaat — Windows, Mac, Linux, Android en iOS."
+          },
+          {
+            "q": "Moet ik iets installeren of me aanmelden?",
+            "a": "Nee. PDFConvertMe draait volledig in je browser — er is niets te downloaden of te installeren, en er is geen account of aanmelding nodig."
+          },
+          {
+            "q": "Is er een limiet voor de bestandsgrootte?",
+            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+          },
+          {
+            "q": "Lopen lange regels door?",
+            "a": "Ja. Lange regels worden aan de paginabreedte aangepast, en regeleinden en lege regels tussen alinea's blijven behouden."
+          },
+          {
+            "q": "Welk lettertype en paginaformaat worden gebruikt?",
+            "a": "De PDF gebruikt één schoon, leesbaar lettertype op A4-pagina's, dus het oogt netjes en print consistent."
+          },
+          {
+            "q": "Welke bestandstypen accepteert het?",
+            "a": "Upload een kaal .txt-bestand. De tekst wordt op PDF-pagina's gezet die je overal opent en print."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Waarom PDFConvertMe",
+        "intro": "Onze gratis TXT-naar-PDF-converter maakt van een kaal tekstbestand een nette, gepagineerde PDF — in enkele seconden, direct in je browser, zonder iets te installeren en zonder je bestand te delen.",
+        "items": [
+          {
+            "title": "Privé en veilig",
+            "text": "Elke upload gaat over een versleutelde (SSL) verbinding en wordt binnen enkele uren automatisch verwijderd. Niemand bekijkt je bestanden."
+          },
+          {
+            "title": "Snel en nauwkeurig",
+            "text": "Conversies zijn in enkele seconden klaar en behouden je tabellen, lay-out en opmaak zo getrouw mogelijk."
+          },
+          {
+            "title": "Helemaal gratis",
+            "text": "Elke tool is gratis, zonder aanmelden, zonder abonnement, zonder watermerken en zonder verborgen limieten."
+          },
+          {
+            "title": "Werkt op elk apparaat",
+            "text": "PDFConvertMe draait in je browser, dus het werkt op Windows, Mac, Linux, Android en iOS — zonder iets te installeren."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Veelvoorkomende toepassingen",
+        "items": [
+          {
+            "title": "Platte tekst delen",
+            "text": "Maak van een .txt-notitie, lijst of export een nette PDF die iedereen kan openen en printen."
+          },
+          {
+            "title": "Logs en exports",
+            "text": "Maak een leesbare, gepagineerde PDF van een logbestand, data-export of transcript."
+          },
+          {
+            "title": "Schrijven en concepten",
+            "text": "Bewaar een platte-tekstconcept, opzet of script als PDF om te reviewen of te sturen."
+          },
+          {
+            "title": "Printklare uitvoer",
+            "text": "Krijg een printklare PDF van een tekstbestand zonder te hoeven rommelen met een tekstverwerker."
+          },
+          {
+            "title": "Archiveren",
+            "text": "Bewaar een vaste PDF-kopie van een tekstbestand voor dossiers of bijlagen."
+          },
+          {
+            "title": "Code en configuratie",
+            "text": "Maak van een snippet, config of readme.txt een nette PDF om te delen."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips en beperkingen",
+        "items": [
+          {
+            "title": "Het beste met digitale PDF's",
+            "text": "De tool werkt het best met digitale, op tekst gebaseerde PDF's. Gescande of alleen-afbeelding-PDF's hebben geen tekstlaag, dus die kunnen nog niet altijd worden geconverteerd — OCR-ondersteuning is gepland."
+          },
+          {
+            "title": "Bestandsgrootte",
+            "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+          },
+          {
+            "title": "Je bestanden worden verwijderd",
+            "text": "Geüploade bestanden worden tijdens het versturen versleuteld en binnen enkele uren automatisch van onze servers verwijderd."
+          },
+          {
+            "title": "Platte-tekst lay-out",
+            "text": "Regeleinden en alinea's blijven behouden en lange regels lopen door om op de pagina te passen. Platte tekst heeft geen lettertypen of stijlen, dus de PDF gebruikt één schoon, leesbaar lettertype."
           }
         ]
       }

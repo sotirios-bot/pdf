@@ -1710,6 +1710,98 @@
           {
             "q": "Nó có hoạt động trên Windows, Mac và di động không?",
             "a": "Có. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn, vì vậy nó hoạt động trên mọi hệ điều hành hoặc thiết bị – Windows, Mac, Linux, Android và iOS."
+          },
+          {
+            "q": "Tôi có cần cài đặt gì hoặc đăng ký không?",
+            "a": "Không. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn — không có gì để tải xuống hay cài đặt, và không cần tài khoản hay đăng ký."
+          },
+          {
+            "q": "Có giới hạn kích thước tệp không?",
+            "a": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
+          },
+          {
+            "q": "Nó có hỗ trợ khối mã không?",
+            "a": "Có. Cả mã nội tuyến và khối mã đều được kết xuất bằng phông chữ đơn cách để vẫn dễ đọc trong PDF."
+          },
+          {
+            "q": "Còn hình ảnh và bảng thì sao?",
+            "a": "Hình ảnh và bảng nhúng được đơn giản hóa để giữ bố cục gọn gàng và dễ đọc. Với bảng nhiều dữ liệu, công cụ bảng tính có thể phù hợp hơn."
+          },
+          {
+            "q": "Nó nhận những loại tệp nào?",
+            "a": "Hãy tải lên tệp .md hoặc .markdown. Văn bản được kết xuất thành một PDF tiêu chuẩn bạn mở được ở mọi nơi."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Vì sao chọn PDFConvertMe",
+        "intro": "Trình chuyển đổi Markdown sang PDF miễn phí của chúng tôi kết xuất tệp .md của bạn —tiêu đề, danh sách, khối mã và hơn thế— thành một PDF gọn gàng, có định dạng trong vài giây, ngay trong trình duyệt, không cần cài đặt gì và không bao giờ chia sẻ tệp của bạn.",
+        "items": [
+          {
+            "title": "Riêng tư và an toàn",
+            "text": "Mỗi lần tải lên đều đi qua kết nối được mã hóa (SSL) và tự động bị xóa trong vài giờ. Không ai xem tệp của bạn."
+          },
+          {
+            "title": "Nhanh và chính xác",
+            "text": "Các lần chuyển đổi hoàn tất trong vài giây và giữ nguyên bảng, bố cục và định dạng của bạn trung thực nhất có thể."
+          },
+          {
+            "title": "Hoàn toàn miễn phí",
+            "text": "Mọi công cụ đều miễn phí, không cần đăng ký, không đăng ký thuê bao, không hình mờ và không giới hạn ẩn."
+          },
+          {
+            "title": "Hoạt động trên mọi thiết bị",
+            "text": "PDFConvertMe chạy trong trình duyệt của bạn, nên hoạt động trên Windows, Mac, Linux, Android và iOS — không cần cài đặt gì."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Các trường hợp sử dụng phổ biến",
+        "items": [
+          {
+            "title": "README và tài liệu",
+            "text": "Biến một README hoặc tệp tài liệu thành PDF chỉn chu để chia sẻ hoặc đính kèm."
+          },
+          {
+            "title": "Ghi chú và viết",
+            "text": "Xuất ghi chú, bản nháp hoặc bài viết Markdown thành PDF định dạng đẹp."
+          },
+          {
+            "title": "Chia sẻ kỹ thuật",
+            "text": "Gửi đặc tả, runbook hoặc ghi chú API dưới dạng PDF cho người không dùng Markdown."
+          },
+          {
+            "title": "Đầu ra sẵn sàng in",
+            "text": "Có một PDF sẵn sàng in của tài liệu Markdown mà không cần mở trình soạn thảo."
+          },
+          {
+            "title": "Lưu trữ",
+            "text": "Giữ một bản chụp cố định, dễ chia sẻ của tệp Markdown dưới dạng PDF."
+          },
+          {
+            "title": "Tài liệu phát tay",
+            "text": "Chuyển ghi chú bài học hoặc hướng dẫn Markdown thành tài liệu phát tay cho lớp hoặc nhóm."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Mẹo và hạn chế",
+        "items": [
+          {
+            "title": "Tốt nhất với PDF kỹ thuật số",
+            "text": "Công cụ hoạt động tốt nhất với PDF kỹ thuật số dựa trên văn bản. PDF được quét hoặc chỉ có ảnh không có lớp văn bản, nên có thể chưa chuyển đổi được — tính năng OCR đang được lên kế hoạch."
+          },
+          {
+            "title": "Kích thước tệp",
+            "text": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
+          },
+          {
+            "title": "Tệp của bạn được xóa",
+            "text": "Các tệp đã tải lên được mã hóa khi truyền và tự động xóa khỏi máy chủ của chúng tôi trong vài giờ."
+          },
+          {
+            "title": "Những gì được kết xuất",
+            "text": "Tiêu đề, in đậm và in nghiêng, mã nội tuyến và khối mã, danh sách, trích dẫn, đường kẻ và liên kết đều được kết xuất. Hình ảnh và bảng nhúng được đơn giản hóa để giữ bố cục gọn gàng."
           }
         ]
       }
@@ -1770,6 +1862,98 @@
           {
             "q": "Nó có hoạt động trên Windows, Mac và di động không?",
             "a": "Có. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn, vì vậy nó hoạt động trên mọi hệ điều hành hoặc thiết bị – Windows, Mac, Linux, Android và iOS."
+          },
+          {
+            "q": "Tôi có cần cài đặt gì hoặc đăng ký không?",
+            "a": "Không. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn — không có gì để tải xuống hay cài đặt, và không cần tài khoản hay đăng ký."
+          },
+          {
+            "q": "Có giới hạn kích thước tệp không?",
+            "a": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
+          },
+          {
+            "q": "Dòng dài có tự xuống hàng không?",
+            "a": "Có. Dòng dài được điều chỉnh vừa chiều rộng trang, và ngắt dòng cùng các dòng trống giữa đoạn được giữ lại."
+          },
+          {
+            "q": "Dùng phông chữ và cỡ trang nào?",
+            "a": "PDF dùng một phông chữ sạch, dễ đọc trên trang A4, nên trông gọn và in nhất quán."
+          },
+          {
+            "q": "Nó nhận những loại tệp nào?",
+            "a": "Hãy tải lên một tệp .txt thuần. Văn bản được dàn lên các trang PDF bạn mở và in được ở mọi nơi."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Vì sao chọn PDFConvertMe",
+        "intro": "Trình chuyển đổi TXT sang PDF miễn phí của chúng tôi biến một tệp văn bản thuần thành một PDF gọn gàng, được phân trang — trong vài giây, ngay trong trình duyệt, không cần cài đặt gì và không bao giờ chia sẻ tệp của bạn.",
+        "items": [
+          {
+            "title": "Riêng tư và an toàn",
+            "text": "Mỗi lần tải lên đều đi qua kết nối được mã hóa (SSL) và tự động bị xóa trong vài giờ. Không ai xem tệp của bạn."
+          },
+          {
+            "title": "Nhanh và chính xác",
+            "text": "Các lần chuyển đổi hoàn tất trong vài giây và giữ nguyên bảng, bố cục và định dạng của bạn trung thực nhất có thể."
+          },
+          {
+            "title": "Hoàn toàn miễn phí",
+            "text": "Mọi công cụ đều miễn phí, không cần đăng ký, không đăng ký thuê bao, không hình mờ và không giới hạn ẩn."
+          },
+          {
+            "title": "Hoạt động trên mọi thiết bị",
+            "text": "PDFConvertMe chạy trong trình duyệt của bạn, nên hoạt động trên Windows, Mac, Linux, Android và iOS — không cần cài đặt gì."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Các trường hợp sử dụng phổ biến",
+        "items": [
+          {
+            "title": "Chia sẻ văn bản thuần",
+            "text": "Biến một ghi chú, danh sách hoặc bản xuất .txt thành một PDF gọn mà ai cũng mở và in được."
+          },
+          {
+            "title": "Nhật ký và bản xuất",
+            "text": "Tạo một PDF dễ đọc, có phân trang từ tệp nhật ký, bản xuất dữ liệu hoặc bản ghi."
+          },
+          {
+            "title": "Viết và bản nháp",
+            "text": "Lưu một bản nháp, dàn ý hoặc kịch bản văn bản thuần thành PDF để xem lại hoặc gửi."
+          },
+          {
+            "title": "Đầu ra sẵn sàng in",
+            "text": "Có một PDF sẵn sàng in của tệp văn bản mà không phải loay hoay với trình xử lý văn bản."
+          },
+          {
+            "title": "Lưu trữ",
+            "text": "Giữ một bản sao PDF cố định của tệp văn bản để lưu hồ sơ hoặc đính kèm."
+          },
+          {
+            "title": "Mã và cấu hình",
+            "text": "Biến một đoạn mã, tệp cấu hình hoặc readme.txt thành một PDF gọn để chia sẻ."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Mẹo và hạn chế",
+        "items": [
+          {
+            "title": "Tốt nhất với PDF kỹ thuật số",
+            "text": "Công cụ hoạt động tốt nhất với PDF kỹ thuật số dựa trên văn bản. PDF được quét hoặc chỉ có ảnh không có lớp văn bản, nên có thể chưa chuyển đổi được — tính năng OCR đang được lên kế hoạch."
+          },
+          {
+            "title": "Kích thước tệp",
+            "text": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
+          },
+          {
+            "title": "Tệp của bạn được xóa",
+            "text": "Các tệp đã tải lên được mã hóa khi truyền và tự động xóa khỏi máy chủ của chúng tôi trong vài giờ."
+          },
+          {
+            "title": "Bố cục văn bản thuần",
+            "text": "Ngắt dòng và đoạn được giữ lại, và dòng dài tự xuống hàng vừa trang. Văn bản thuần không có phông hay kiểu, nên PDF dùng một phông chữ sạch, dễ đọc."
           }
         ]
       }

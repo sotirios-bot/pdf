@@ -1710,6 +1710,98 @@
           {
             "q": "Funcționează pe Windows, Mac și mobil?",
             "a": "Da. PDFConvertMe rulează în întregime în browserul tău, așa că funcționează pe orice sistem de operare sau dispozitiv — Windows, Mac, Linux, Android și iOS."
+          },
+          {
+            "q": "Trebuie să instalez ceva sau să mă înregistrez?",
+            "a": "Nu. PDFConvertMe rulează în întregime în browserul tău — nu ai nimic de descărcat sau de instalat și nu este nevoie de cont sau înregistrare."
+          },
+          {
+            "q": "Există o limită de dimensiune a fișierului?",
+            "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+          },
+          {
+            "q": "Acceptă blocuri de cod?",
+            "a": "Da. Atât codul inline, cât și blocurile de cod sunt redate cu un font monospațiat ca să rămână lizibile în PDF."
+          },
+          {
+            "q": "Dar imaginile și tabelele?",
+            "a": "Imaginile și tabelele încorporate sunt simplificate ca să păstreze un aspect curat și lizibil. Pentru tabele cu multe date, un instrument de calcul tabelar poate fi mai potrivit."
+          },
+          {
+            "q": "Ce tipuri de fișiere acceptă?",
+            "a": "Încarcă un fișier .md sau .markdown. Textul este redat într-un PDF standard pe care îl deschizi oriunde."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "De ce să folosești PDFConvertMe",
+        "intro": "Convertorul nostru gratuit Markdown în PDF redă fișierul tău .md —titluri, liste, blocuri de cod și altele— într-un PDF curat și formatat în câteva secunde, direct în browser, fără a instala nimic și fără a-ți partaja fișierul.",
+        "items": [
+          {
+            "title": "Privat și sigur",
+            "text": "Fiecare încărcare trece printr-o conexiune criptată (SSL) și este ștearsă automat în câteva ore. Nimeni nu îți examinează fișierele."
+          },
+          {
+            "title": "Rapid și precis",
+            "text": "Conversiile se termină în câteva secunde și păstrează tabelele, aspectul și formatarea cât mai fidel posibil."
+          },
+          {
+            "title": "Complet gratuit",
+            "text": "Fiecare instrument este gratuit, fără înregistrare, fără abonament, fără filigrane și fără limite ascunse."
+          },
+          {
+            "title": "Funcționează pe orice dispozitiv",
+            "text": "PDFConvertMe rulează în browserul tău, așa că funcționează pe Windows, Mac, Linux, Android și iOS — fără a instala nimic."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Cazuri de utilizare frecvente",
+        "items": [
+          {
+            "title": "README și documentație",
+            "text": "Transformă un README sau un fișier de documentație într-un PDF îngrijit de partajat sau atașat."
+          },
+          {
+            "title": "Notițe și scris",
+            "text": "Exportă notițe, ciorne sau articole în Markdown ca un PDF frumos formatat."
+          },
+          {
+            "title": "Partajare tehnică",
+            "text": "Trimite specificații, runbook-uri sau note API ca PDF celor care nu folosesc Markdown."
+          },
+          {
+            "title": "Ieșire gata de tipărit",
+            "text": "Obține un PDF gata de tipărit al unui document Markdown fără a deschide un editor."
+          },
+          {
+            "title": "Arhivare",
+            "text": "Păstrează un instantaneu fix, partajabil al unui fișier Markdown ca PDF."
+          },
+          {
+            "title": "Materiale",
+            "text": "Transformă notițe de curs sau ghiduri în Markdown în materiale pentru o clasă sau o echipă."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Sfaturi și limitări",
+        "items": [
+          {
+            "title": "Cel mai bine cu PDF-uri digitale",
+            "text": "Instrumentul funcționează cel mai bine cu PDF-uri digitale bazate pe text. PDF-urile scanate sau care conțin doar imagini nu au un strat de text, așa că este posibil să nu se convertească încă — suportul OCR este planificat."
+          },
+          {
+            "title": "Dimensiunea fișierului",
+            "text": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+          },
+          {
+            "title": "Fișierele tale sunt șterse",
+            "text": "Fișierele încărcate sunt criptate în tranzit și șterse automat de pe serverele noastre în câteva ore."
+          },
+          {
+            "title": "Ce se redă",
+            "text": "Titlurile, aldinele și cursivele, codul inline și pe blocuri, listele, citatele, liniile și linkurile sunt toate redate. Imaginile și tabelele încorporate sunt simplificate ca să păstreze aspectul curat."
           }
         ]
       }
@@ -1770,6 +1862,98 @@
           {
             "q": "Funcționează pe Windows, Mac și mobil?",
             "a": "Da. PDFConvertMe rulează în întregime în browserul tău, așa că funcționează pe orice sistem de operare sau dispozitiv — Windows, Mac, Linux, Android și iOS."
+          },
+          {
+            "q": "Trebuie să instalez ceva sau să mă înregistrez?",
+            "a": "Nu. PDFConvertMe rulează în întregime în browserul tău — nu ai nimic de descărcat sau de instalat și nu este nevoie de cont sau înregistrare."
+          },
+          {
+            "q": "Există o limită de dimensiune a fișierului?",
+            "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+          },
+          {
+            "q": "Rândurile lungi se încadrează?",
+            "a": "Da. Rândurile lungi sunt încadrate în lățimea paginii, iar întreruperile de rând și rândurile goale dintre paragrafe se păstrează."
+          },
+          {
+            "q": "Ce font și dimensiune de pagină se folosesc?",
+            "a": "PDF-ul folosește un singur font curat și lizibil pe pagini A4, așa că arată îngrijit și se tipărește consecvent."
+          },
+          {
+            "q": "Ce tipuri de fișiere acceptă?",
+            "a": "Încarcă un fișier .txt simplu. Textul este așezat pe pagini PDF pe care le deschizi și le tipărești oriunde."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "De ce să folosești PDFConvertMe",
+        "intro": "Convertorul nostru gratuit TXT în PDF transformă un fișier text simplu într-un PDF curat, paginat — în câteva secunde, direct în browser, fără a instala nimic și fără a-ți partaja fișierul.",
+        "items": [
+          {
+            "title": "Privat și sigur",
+            "text": "Fiecare încărcare trece printr-o conexiune criptată (SSL) și este ștearsă automat în câteva ore. Nimeni nu îți examinează fișierele."
+          },
+          {
+            "title": "Rapid și precis",
+            "text": "Conversiile se termină în câteva secunde și păstrează tabelele, aspectul și formatarea cât mai fidel posibil."
+          },
+          {
+            "title": "Complet gratuit",
+            "text": "Fiecare instrument este gratuit, fără înregistrare, fără abonament, fără filigrane și fără limite ascunse."
+          },
+          {
+            "title": "Funcționează pe orice dispozitiv",
+            "text": "PDFConvertMe rulează în browserul tău, așa că funcționează pe Windows, Mac, Linux, Android și iOS — fără a instala nimic."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Cazuri de utilizare frecvente",
+        "items": [
+          {
+            "title": "Partajează text simplu",
+            "text": "Transformă o notiță, o listă sau un export .txt într-un PDF îngrijit pe care oricine îl poate deschide și tipări."
+          },
+          {
+            "title": "Jurnale și exporturi",
+            "text": "Creează un PDF lizibil, paginat dintr-un fișier jurnal, un export de date sau o transcriere."
+          },
+          {
+            "title": "Scris și ciorne",
+            "text": "Salvează o ciornă, o schiță sau un scenariu în text simplu ca PDF de revizuit sau de trimis."
+          },
+          {
+            "title": "Ieșire gata de tipărit",
+            "text": "Obține un PDF gata de tipărit al unui fișier text fără să te chinui cu un procesor de text."
+          },
+          {
+            "title": "Arhivare",
+            "text": "Păstrează o copie PDF fixă a unui fișier text pentru evidențe sau atașamente."
+          },
+          {
+            "title": "Cod și configurare",
+            "text": "Transformă un fragment, o configurație sau un readme.txt într-un PDF curat de partajat."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Sfaturi și limitări",
+        "items": [
+          {
+            "title": "Cel mai bine cu PDF-uri digitale",
+            "text": "Instrumentul funcționează cel mai bine cu PDF-uri digitale bazate pe text. PDF-urile scanate sau care conțin doar imagini nu au un strat de text, așa că este posibil să nu se convertească încă — suportul OCR este planificat."
+          },
+          {
+            "title": "Dimensiunea fișierului",
+            "text": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+          },
+          {
+            "title": "Fișierele tale sunt șterse",
+            "text": "Fișierele încărcate sunt criptate în tranzit și șterse automat de pe serverele noastre în câteva ore."
+          },
+          {
+            "title": "Aspectul textului simplu",
+            "text": "Întreruperile de rând și paragrafele se păstrează, iar rândurile lungi se încadrează în pagină. Textul simplu nu are fonturi sau stiluri, așa că PDF-ul folosește un singur font curat și lizibil."
           }
         ]
       }
