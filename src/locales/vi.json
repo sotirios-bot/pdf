@@ -2475,6 +2475,98 @@
           {
             "q": "Nó có hoạt động trên Windows, Mac và di động không?",
             "a": "Có. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn, vì vậy nó hoạt động trên mọi hệ điều hành hoặc thiết bị – Windows, Mac, Linux, Android và iOS."
+          },
+          {
+            "q": "Tôi có cần cài đặt gì hoặc đăng ký không?",
+            "a": "Không. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn — không có gì để tải xuống hay cài đặt, và không cần tài khoản hay đăng ký."
+          },
+          {
+            "q": "Có giới hạn kích thước tệp không?",
+            "a": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
+          },
+          {
+            "q": "Làm phẳng thực sự làm gì?",
+            "a": "Nó hợp nhất các trường biểu mẫu tương tác vào chính trang, nên nội dung trông giống hệt nhau ở mọi nơi và không còn chỉnh sửa hay điền được nữa."
+          },
+          {
+            "q": "Sau đó tôi còn chỉnh sửa biểu mẫu được không?",
+            "a": "Không — đó chính là mục đích. Sau khi làm phẳng, các trường trở thành một phần của trang. Hãy giữ bản gốc phòng khi cần chỉnh sửa lại."
+          },
+          {
+            "q": "Các giá trị hiển thị có được giữ không?",
+            "a": "Có. Bất cứ thứ gì hiện đang hiển thị trong các trường biểu mẫu đều được nung vào trang, nên vẫn hiển thị — chỉ là không thể thay đổi nữa."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Vì sao chọn PDFConvertMe",
+        "intro": "Công cụ Làm phẳng PDF miễn phí của chúng tôi nung các trường biểu mẫu tương tác vào trang để PDF của bạn trông giống nhau ở mọi nơi và không còn chỉnh sửa hay điền được nữa — trong vài giây, ngay trong trình duyệt, không cần cài đặt gì và không bao giờ chia sẻ tệp của bạn.",
+        "items": [
+          {
+            "title": "Riêng tư và an toàn",
+            "text": "Mỗi lần tải lên đều đi qua kết nối được mã hóa (SSL) và tự động bị xóa trong vài giờ. Không ai xem tệp của bạn."
+          },
+          {
+            "title": "Nhanh và chính xác",
+            "text": "Các lần chuyển đổi hoàn tất trong vài giây và giữ nguyên bảng, bố cục và định dạng của bạn trung thực nhất có thể."
+          },
+          {
+            "title": "Hoàn toàn miễn phí",
+            "text": "Mọi công cụ đều miễn phí, không cần đăng ký, không đăng ký thuê bao, không hình mờ và không giới hạn ẩn."
+          },
+          {
+            "title": "Hoạt động trên mọi thiết bị",
+            "text": "PDFConvertMe chạy trong trình duyệt của bạn, nên hoạt động trên Windows, Mac, Linux, Android và iOS — không cần cài đặt gì."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Các trường hợp sử dụng phổ biến",
+        "items": [
+          {
+            "title": "Khóa biểu mẫu đã điền",
+            "text": "Làm phẳng một biểu mẫu đã hoàn thành để các câu trả lời cố định và không thể thay đổi."
+          },
+          {
+            "title": "Hiển thị nhất quán",
+            "text": "Đảm bảo biểu mẫu trông giống hệt nhau trong mọi trình đọc PDF, không chỉ cái bạn đã dùng."
+          },
+          {
+            "title": "Trước khi chia sẻ hoặc in",
+            "text": "Làm phẳng biểu mẫu trước khi gửi hoặc in để các trường không bị xê dịch hay bị đặt lại."
+          },
+          {
+            "title": "Chữ ký và phê duyệt",
+            "text": "Giữ một biểu mẫu đã duyệt đúng như lúc được phê duyệt, không còn gì chỉnh sửa được."
+          },
+          {
+            "title": "Lưu trữ",
+            "text": "Lưu một bản sao cuối cùng, không chỉnh sửa được của biểu mẫu cho hồ sơ của bạn."
+          },
+          {
+            "title": "Nộp bài",
+            "text": "Nộp một biểu mẫu không thể bị thay đổi do sơ ý sau khi bạn điền."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Mẹo và hạn chế",
+        "items": [
+          {
+            "title": "Tốt nhất với PDF kỹ thuật số",
+            "text": "Công cụ hoạt động tốt nhất với PDF kỹ thuật số dựa trên văn bản. PDF được quét hoặc chỉ có ảnh không có lớp văn bản, nên có thể chưa chuyển đổi được — tính năng OCR đang được lên kế hoạch."
+          },
+          {
+            "title": "Kích thước tệp",
+            "text": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
+          },
+          {
+            "title": "Tệp của bạn được xóa",
+            "text": "Các tệp đã tải lên được mã hóa khi truyền và tự động xóa khỏi máy chủ của chúng tôi trong vài giờ."
+          },
+          {
+            "title": "Làm phẳng làm gì",
+            "text": "Các trường biểu mẫu tương tác được nung vào nội dung trang, nên các giá trị bạn thấy vẫn hiển thị nhưng không còn thay đổi hay điền được nữa."
           }
         ]
       }
@@ -2841,6 +2933,98 @@
           {
             "q": "Nó có hoạt động trên Windows, Mac và di động không?",
             "a": "Có. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn, vì vậy nó hoạt động trên mọi hệ điều hành hoặc thiết bị – Windows, Mac, Linux, Android và iOS."
+          },
+          {
+            "q": "Tôi có cần cài đặt gì hoặc đăng ký không?",
+            "a": "Không. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn — không có gì để tải xuống hay cài đặt, và không cần tài khoản hay đăng ký."
+          },
+          {
+            "q": "Có giới hạn kích thước tệp không?",
+            "a": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
+          },
+          {
+            "q": "Số trang trông như thế nào?",
+            "a": "Mỗi trang nhận một số căn giữa ở cuối, hiển thị dưới dạng vị trí của nó trên tổng số, như 3 / 12, theo kiểu gọn gàng và dễ đọc."
+          },
+          {
+            "q": "Nó có đánh số mọi trang không?",
+            "a": "Có. Mọi trang trong tài liệu được đánh số theo thứ tự, bắt đầu từ trang đầu tiên."
+          },
+          {
+            "q": "Số có che nội dung của tôi không?",
+            "a": "Không. Số nằm ở lề dưới bằng chữ xám nhỏ, nên không chồng lên nội dung các trang của bạn."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Vì sao chọn PDFConvertMe",
+        "intro": "Công cụ Thêm số trang miễn phí của chúng tôi đặt một số trang gọn gàng ở cuối mỗi trang PDF của bạn — trong vài giây, ngay trong trình duyệt, không cần cài đặt gì và không bao giờ chia sẻ tệp của bạn.",
+        "items": [
+          {
+            "title": "Riêng tư và an toàn",
+            "text": "Mỗi lần tải lên đều đi qua kết nối được mã hóa (SSL) và tự động bị xóa trong vài giờ. Không ai xem tệp của bạn."
+          },
+          {
+            "title": "Nhanh và chính xác",
+            "text": "Các lần chuyển đổi hoàn tất trong vài giây và giữ nguyên bảng, bố cục và định dạng của bạn trung thực nhất có thể."
+          },
+          {
+            "title": "Hoàn toàn miễn phí",
+            "text": "Mọi công cụ đều miễn phí, không cần đăng ký, không đăng ký thuê bao, không hình mờ và không giới hạn ẩn."
+          },
+          {
+            "title": "Hoạt động trên mọi thiết bị",
+            "text": "PDFConvertMe chạy trong trình duyệt của bạn, nên hoạt động trên Windows, Mac, Linux, Android và iOS — không cần cài đặt gì."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Các trường hợp sử dụng phổ biến",
+        "items": [
+          {
+            "title": "Báo cáo và luận văn",
+            "text": "Đánh số một báo cáo, luận văn hoặc luận án để các tham chiếu và mục lục khớp nhau."
+          },
+          {
+            "title": "Hợp đồng và pháp lý",
+            "text": "Thêm số trang vào hợp đồng và thỏa thuận để mọi trang đều có thể trích dẫn và kiểm tra."
+          },
+          {
+            "title": "In và đóng gáy",
+            "text": "Đánh số trang trước khi in hoặc đóng gáy để không có gì bị lộn thứ tự."
+          },
+          {
+            "title": "Tài liệu đã gộp",
+            "text": "Thêm cách đánh số nhất quán sau khi gộp nhiều PDF thành một."
+          },
+          {
+            "title": "Tài liệu phát tay và sổ tay",
+            "text": "Đánh số tài liệu phát tay, sổ tay hoặc hướng dẫn để mọi người theo dõi được."
+          },
+          {
+            "title": "Nộp bài",
+            "text": "Đáp ứng yêu cầu đánh số mọi trang trước khi nộp một tài liệu."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Mẹo và hạn chế",
+        "items": [
+          {
+            "title": "Tốt nhất với PDF kỹ thuật số",
+            "text": "Công cụ hoạt động tốt nhất với PDF kỹ thuật số dựa trên văn bản. PDF được quét hoặc chỉ có ảnh không có lớp văn bản, nên có thể chưa chuyển đổi được — tính năng OCR đang được lên kế hoạch."
+          },
+          {
+            "title": "Kích thước tệp",
+            "text": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
+          },
+          {
+            "title": "Tệp của bạn được xóa",
+            "text": "Các tệp đã tải lên được mã hóa khi truyền và tự động xóa khỏi máy chủ của chúng tôi trong vài giờ."
+          },
+          {
+            "title": "Số nằm ở đâu",
+            "text": "Mỗi trang nhận một số căn giữa ở cuối, hiển thị dưới dạng vị trí của trang trên tổng số — ví dụ 3 / 12."
           }
         ]
       }

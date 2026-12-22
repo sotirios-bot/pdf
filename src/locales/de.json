@@ -2475,6 +2475,98 @@
           {
             "q": "Funktioniert es auf Windows, Mac und Mobilgeräten?",
             "a": "Ja. PDFConvertMe läuft vollständig in Ihrem Browser und funktioniert daher auf jedem Betriebssystem und Gerät – Windows, Mac, Linux, Android und iOS."
+          },
+          {
+            "q": "Muss ich etwas installieren oder mich registrieren?",
+            "a": "Nein. PDFConvertMe läuft vollständig in Ihrem Browser – es gibt nichts herunterzuladen oder zu installieren, und es ist kein Konto und keine Registrierung erforderlich."
+          },
+          {
+            "q": "Gibt es eine Dateigrößenbeschränkung?",
+            "a": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
+          },
+          {
+            "q": "Was bewirkt das Reduzieren genau?",
+            "a": "Es verschmilzt interaktive Formularfelder mit der Seite selbst, sodass der Inhalt überall identisch aussieht und nicht mehr bearbeitet oder ausgefüllt werden kann."
+          },
+          {
+            "q": "Kann ich das Formular danach noch bearbeiten?",
+            "a": "Nein — das ist der Sinn. Nach dem Reduzieren werden die Felder Teil der Seite. Bewahren Sie Ihr Original auf, falls Sie es erneut bearbeiten müssen."
+          },
+          {
+            "q": "Bleiben die sichtbaren Werte erhalten?",
+            "a": "Ja. Was aktuell in den Formularfeldern angezeigt wird, wird in die Seite eingebacken und bleibt sichtbar — es lässt sich nur nicht mehr ändern."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Warum PDFConvertMe",
+        "intro": "Unser kostenloses Werkzeug PDF reduzieren bäckt interaktive Formularfelder in die Seite ein, damit Ihr PDF überall gleich aussieht und nicht mehr bearbeitet oder ausgefüllt werden kann — in Sekunden, direkt im Browser, ohne Installation und ohne Ihre Datei je weiterzugeben.",
+        "items": [
+          {
+            "title": "Privat und sicher",
+            "text": "Jeder Upload läuft über eine verschlüsselte (SSL) Verbindung und wird innerhalb weniger Stunden automatisch gelöscht. Niemand sieht Ihre Dateien ein."
+          },
+          {
+            "title": "Schnell und genau",
+            "text": "Konvertierungen sind in Sekunden fertig und erhalten Ihre Tabellen, Ihr Layout und Ihre Formatierung so originalgetreu wie möglich."
+          },
+          {
+            "title": "Völlig kostenlos",
+            "text": "Jedes Werkzeug ist kostenlos – ohne Registrierung, ohne Abonnement, ohne Wasserzeichen und ohne versteckte Grenzen."
+          },
+          {
+            "title": "Funktioniert auf jedem Gerät",
+            "text": "PDFConvertMe läuft in Ihrem Browser und funktioniert daher unter Windows, Mac, Linux, Android und iOS – ganz ohne Installation."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Häufige Anwendungsfälle",
+        "items": [
+          {
+            "title": "Ausgefülltes Formular sperren",
+            "text": "Reduzieren Sie ein ausgefülltes Formular, damit die Antworten festgelegt sind und nicht mehr geändert werden können."
+          },
+          {
+            "title": "Einheitliche Anzeige",
+            "text": "Stellen Sie sicher, dass ein Formular in jedem PDF-Reader identisch aussieht, nicht nur in dem, den Sie verwendet haben."
+          },
+          {
+            "title": "Vor dem Teilen oder Drucken",
+            "text": "Reduzieren Sie ein Formular vor dem Senden oder Drucken, damit Felder nicht verrutschen oder zurückgesetzt werden."
+          },
+          {
+            "title": "Unterschriften und Freigaben",
+            "text": "Bewahren Sie ein freigegebenes Formular genau wie genehmigt auf, ohne dass etwas bearbeitbar bleibt."
+          },
+          {
+            "title": "Archivierung",
+            "text": "Speichern Sie eine endgültige, nicht bearbeitbare Kopie eines Formulars für Ihre Unterlagen."
+          },
+          {
+            "title": "Einreichungen",
+            "text": "Reichen Sie ein Formular ein, das nach dem Ausfüllen nicht versehentlich geändert werden kann."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tipps und Grenzen",
+        "items": [
+          {
+            "title": "Am besten mit digitalen PDFs",
+            "text": "Das Werkzeug funktioniert am besten mit digitalen, textbasierten PDFs. Gescannte oder reine Bild-PDFs haben keine Textebene und lassen sich daher möglicherweise noch nicht konvertieren – OCR-Unterstützung ist geplant."
+          },
+          {
+            "title": "Dateigröße",
+            "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
+          },
+          {
+            "title": "Ihre Dateien werden gelöscht",
+            "text": "Hochgeladene Dateien werden bei der Übertragung verschlüsselt und innerhalb weniger Stunden automatisch von unseren Servern gelöscht."
+          },
+          {
+            "title": "Was das Reduzieren bewirkt",
+            "text": "Interaktive Formularfelder werden in den Seiteninhalt eingebacken, sodass die angezeigten Werte sichtbar bleiben, aber nicht mehr geändert oder ausgefüllt werden können."
           }
         ]
       }
@@ -2841,6 +2933,98 @@
           {
             "q": "Funktioniert es auf Windows, Mac und Mobilgeräten?",
             "a": "Ja. PDFConvertMe läuft vollständig in Ihrem Browser und funktioniert daher auf jedem Betriebssystem und Gerät – Windows, Mac, Linux, Android und iOS."
+          },
+          {
+            "q": "Muss ich etwas installieren oder mich registrieren?",
+            "a": "Nein. PDFConvertMe läuft vollständig in Ihrem Browser – es gibt nichts herunterzuladen oder zu installieren, und es ist kein Konto und keine Registrierung erforderlich."
+          },
+          {
+            "q": "Gibt es eine Dateigrößenbeschränkung?",
+            "a": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
+          },
+          {
+            "q": "Wie sehen die Seitenzahlen aus?",
+            "a": "Jede Seite erhält unten eine zentrierte Zahl, angezeigt als ihre Position von der Gesamtzahl, etwa 3 / 12, in sauberem, lesbarem Stil."
+          },
+          {
+            "q": "Nummeriert es jede Seite?",
+            "a": "Ja. Jede Seite des Dokuments wird der Reihe nach nummeriert, beginnend mit der ersten Seite."
+          },
+          {
+            "q": "Überdecken die Zahlen meinen Inhalt?",
+            "a": "Nein. Die Zahl steht im unteren Rand in kleinem grauem Text und überlappt daher nicht den Inhalt Ihrer Seiten."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Warum PDFConvertMe",
+        "intro": "Unser kostenloses Werkzeug Seitenzahlen hinzufügen setzt eine saubere Seitenzahl unten auf jede Seite Ihres PDFs — in Sekunden, direkt im Browser, ohne Installation und ohne Ihre Datei je weiterzugeben.",
+        "items": [
+          {
+            "title": "Privat und sicher",
+            "text": "Jeder Upload läuft über eine verschlüsselte (SSL) Verbindung und wird innerhalb weniger Stunden automatisch gelöscht. Niemand sieht Ihre Dateien ein."
+          },
+          {
+            "title": "Schnell und genau",
+            "text": "Konvertierungen sind in Sekunden fertig und erhalten Ihre Tabellen, Ihr Layout und Ihre Formatierung so originalgetreu wie möglich."
+          },
+          {
+            "title": "Völlig kostenlos",
+            "text": "Jedes Werkzeug ist kostenlos – ohne Registrierung, ohne Abonnement, ohne Wasserzeichen und ohne versteckte Grenzen."
+          },
+          {
+            "title": "Funktioniert auf jedem Gerät",
+            "text": "PDFConvertMe läuft in Ihrem Browser und funktioniert daher unter Windows, Mac, Linux, Android und iOS – ganz ohne Installation."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Häufige Anwendungsfälle",
+        "items": [
+          {
+            "title": "Berichte und Abschlussarbeiten",
+            "text": "Nummerieren Sie einen Bericht oder eine Abschlussarbeit, damit Verweise und Inhaltsverzeichnis passen."
+          },
+          {
+            "title": "Verträge und Recht",
+            "text": "Fügen Sie Verträgen und Vereinbarungen Seitenzahlen hinzu, damit jede Seite zitiert und geprüft werden kann."
+          },
+          {
+            "title": "Drucken und Binden",
+            "text": "Nummerieren Sie Seiten vor dem Drucken oder Binden, damit nichts durcheinandergerät."
+          },
+          {
+            "title": "Zusammengeführte Dokumente",
+            "text": "Fügen Sie nach dem Zusammenführen mehrerer PDFs eine einheitliche Nummerierung hinzu."
+          },
+          {
+            "title": "Handouts und Handbücher",
+            "text": "Nummerieren Sie Handouts, Handbücher oder Leitfäden, damit alle mitkommen."
+          },
+          {
+            "title": "Einreichungen",
+            "text": "Erfüllen Sie die Vorgabe, jede Seite vor dem Einreichen zu nummerieren."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tipps und Grenzen",
+        "items": [
+          {
+            "title": "Am besten mit digitalen PDFs",
+            "text": "Das Werkzeug funktioniert am besten mit digitalen, textbasierten PDFs. Gescannte oder reine Bild-PDFs haben keine Textebene und lassen sich daher möglicherweise noch nicht konvertieren – OCR-Unterstützung ist geplant."
+          },
+          {
+            "title": "Dateigröße",
+            "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
+          },
+          {
+            "title": "Ihre Dateien werden gelöscht",
+            "text": "Hochgeladene Dateien werden bei der Übertragung verschlüsselt und innerhalb weniger Stunden automatisch von unseren Servern gelöscht."
+          },
+          {
+            "title": "Wo die Zahlen stehen",
+            "text": "Jede Seite erhält unten eine zentrierte Zahl, angezeigt als Position der Seite von der Gesamtzahl — zum Beispiel 3 / 12."
           }
         ]
       }

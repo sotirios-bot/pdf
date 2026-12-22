@@ -2475,6 +2475,98 @@
           {
             "q": "Fungerar det på Windows, Mac och mobil?",
             "a": "Ja. PDFConvertMe körs helt i din webbläsare, så det fungerar på vilket operativsystem eller enhet som helst — Windows, Mac, Linux, Android och iOS."
+          },
+          {
+            "q": "Behöver jag installera något eller registrera mig?",
+            "a": "Nej. PDFConvertMe körs helt i din webbläsare — det finns inget att ladda ner eller installera, och inget konto eller någon registrering krävs."
+          },
+          {
+            "q": "Finns det en gräns för filstorleken?",
+            "a": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
+          },
+          {
+            "q": "Vad gör tillplattning egentligen?",
+            "a": "Den smälter samman interaktiva formulärfält med själva sidan, så innehållet ser identiskt ut överallt och kan inte längre redigeras eller fyllas i."
+          },
+          {
+            "q": "Kan jag fortfarande redigera formuläret efteråt?",
+            "a": "Nej — det är hela poängen. När det väl är tillplattat blir fälten en del av sidan. Behåll originalet ifall du skulle behöva redigera det igen."
+          },
+          {
+            "q": "Behålls de synliga värdena?",
+            "a": "Ja. Det som just nu visas i formulärfälten bakas in i sidan, så det förblir synligt — det kan bara inte ändras längre."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Varför PDFConvertMe",
+        "intro": "Vårt gratis verktyg Platta till PDF bakar in interaktiva formulärfält i sidan så att din PDF ser likadan ut överallt och inte längre kan redigeras eller fyllas i — på några sekunder, direkt i webbläsaren, utan att installera något och utan att dela din fil.",
+        "items": [
+          {
+            "title": "Privat och säkert",
+            "text": "Varje uppladdning går via en krypterad (SSL) anslutning och raderas automatiskt inom några timmar. Ingen granskar dina filer."
+          },
+          {
+            "title": "Snabbt och exakt",
+            "text": "Konverteringar är klara på några sekunder och bevarar dina tabeller, din layout och formatering så troget som möjligt."
+          },
+          {
+            "title": "Helt gratis",
+            "text": "Varje verktyg är gratis, utan registrering, utan prenumeration, utan vattenstämplar och utan dolda gränser."
+          },
+          {
+            "title": "Fungerar på alla enheter",
+            "text": "PDFConvertMe körs i din webbläsare, så det fungerar på Windows, Mac, Linux, Android och iOS — utan att installera något."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Vanliga användningsområden",
+        "items": [
+          {
+            "title": "Lås ett ifyllt formulär",
+            "text": "Platta till ett klart formulär så att svaren är fasta och inte kan ändras."
+          },
+          {
+            "title": "Konsekvent visning",
+            "text": "Se till att ett formulär ser identiskt ut i varje PDF-läsare, inte bara den du använde."
+          },
+          {
+            "title": "Före delning eller utskrift",
+            "text": "Platta till ett formulär före sändning eller utskrift så att fälten inte förskjuts eller nollställs."
+          },
+          {
+            "title": "Signaturer och godkännanden",
+            "text": "Behåll ett godkänt formulär exakt som det godkändes, utan att något är redigerbart."
+          },
+          {
+            "title": "Arkivering",
+            "text": "Spara en slutlig, icke-redigerbar kopia av ett formulär för dina register."
+          },
+          {
+            "title": "Inlämningar",
+            "text": "Lämna in ett formulär som inte kan ändras av misstag efter att du fyllt i det."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips och begränsningar",
+        "items": [
+          {
+            "title": "Bäst med digitala PDF-filer",
+            "text": "Verktyget fungerar bäst med digitala, textbaserade PDF-filer. Skannade eller bildbaserade PDF-filer har inget textlager, så de kanske inte kan konverteras ännu — OCR-stöd är planerat."
+          },
+          {
+            "title": "Filstorlek",
+            "text": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
+          },
+          {
+            "title": "Dina filer raderas",
+            "text": "Uppladdade filer krypteras under överföringen och raderas automatiskt från våra servrar inom några timmar."
+          },
+          {
+            "title": "Vad tillplattning gör",
+            "text": "Interaktiva formulärfält bakas in i sidans innehåll, så värdena du ser förblir synliga men kan inte längre ändras eller fyllas i."
           }
         ]
       }
@@ -2841,6 +2933,98 @@
           {
             "q": "Fungerar det på Windows, Mac och mobil?",
             "a": "Ja. PDFConvertMe körs helt i din webbläsare, så det fungerar på vilket operativsystem eller enhet som helst — Windows, Mac, Linux, Android och iOS."
+          },
+          {
+            "q": "Behöver jag installera något eller registrera mig?",
+            "a": "Nej. PDFConvertMe körs helt i din webbläsare — det finns inget att ladda ner eller installera, och inget konto eller någon registrering krävs."
+          },
+          {
+            "q": "Finns det en gräns för filstorleken?",
+            "a": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
+          },
+          {
+            "q": "Hur ser sidnumren ut?",
+            "a": "Varje sida får ett centrerat nummer längst ner, visat som dess position av totalen, som 3 / 12, i en ren och läsbar stil."
+          },
+          {
+            "q": "Numrerar den varje sida?",
+            "a": "Ja. Varje sida i dokumentet numreras i ordning, med start från första sidan."
+          },
+          {
+            "q": "Täcker numren mitt innehåll?",
+            "a": "Nej. Numret sitter i nedre marginalen i liten grå text, så det överlappar inte innehållet på dina sidor."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Varför PDFConvertMe",
+        "intro": "Vårt gratis verktyg Lägg till sidnummer sätter ett rent sidnummer längst ner på varje sida i din PDF — på några sekunder, direkt i webbläsaren, utan att installera något och utan att dela din fil.",
+        "items": [
+          {
+            "title": "Privat och säkert",
+            "text": "Varje uppladdning går via en krypterad (SSL) anslutning och raderas automatiskt inom några timmar. Ingen granskar dina filer."
+          },
+          {
+            "title": "Snabbt och exakt",
+            "text": "Konverteringar är klara på några sekunder och bevarar dina tabeller, din layout och formatering så troget som möjligt."
+          },
+          {
+            "title": "Helt gratis",
+            "text": "Varje verktyg är gratis, utan registrering, utan prenumeration, utan vattenstämplar och utan dolda gränser."
+          },
+          {
+            "title": "Fungerar på alla enheter",
+            "text": "PDFConvertMe körs i din webbläsare, så det fungerar på Windows, Mac, Linux, Android och iOS — utan att installera något."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Vanliga användningsområden",
+        "items": [
+          {
+            "title": "Rapporter och uppsatser",
+            "text": "Numrera en rapport, uppsats eller avhandling så att referenser och innehållsförteckning stämmer."
+          },
+          {
+            "title": "Avtal och juridik",
+            "text": "Lägg till sidnummer i avtal och överenskommelser så att varje sida kan citeras och kontrolleras."
+          },
+          {
+            "title": "Utskrift och bindning",
+            "text": "Numrera sidor före utskrift eller bindning så att inget hamnar i oordning."
+          },
+          {
+            "title": "Sammanslagna dokument",
+            "text": "Lägg till enhetlig numrering efter att du slagit ihop flera PDF-filer till en."
+          },
+          {
+            "title": "Utdelat material och manualer",
+            "text": "Numrera utdelat material, manualer eller guider så att folk kan följa med."
+          },
+          {
+            "title": "Inlämningar",
+            "text": "Uppfyll kravet att numrera varje sida innan du lämnar in ett dokument."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips och begränsningar",
+        "items": [
+          {
+            "title": "Bäst med digitala PDF-filer",
+            "text": "Verktyget fungerar bäst med digitala, textbaserade PDF-filer. Skannade eller bildbaserade PDF-filer har inget textlager, så de kanske inte kan konverteras ännu — OCR-stöd är planerat."
+          },
+          {
+            "title": "Filstorlek",
+            "text": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
+          },
+          {
+            "title": "Dina filer raderas",
+            "text": "Uppladdade filer krypteras under överföringen och raderas automatiskt från våra servrar inom några timmar."
+          },
+          {
+            "title": "Var numren hamnar",
+            "text": "Varje sida får ett centrerat nummer längst ner, visat som sidans position av totalen — till exempel 3 / 12."
           }
         ]
       }

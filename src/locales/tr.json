@@ -2467,6 +2467,98 @@
           {
             "q": "Windows, Mac ve mobil cihazlarda çalışır mı?",
             "a": "Evet. PDFConvertMe tamamen tarayıcınızda çalışır, bu nedenle herhangi bir işletim sistemi veya cihazda — Windows, Mac, Linux, Android ve iOS — çalışır."
+          },
+          {
+            "q": "Taranmış bir PDF'i dönüştürebilir miyim?",
+            "a": "Dönüştürücü dijital, metin tabanlı PDF'ler ile en iyi şekilde çalışır. Taranmış veya yalnızca görüntü içeren PDF'lerin metin katmanı yoktur, bu nedenle henüz dönüştürülemeyebilirler — OCR desteği planlanıyor."
+          },
+          {
+            "q": "Dönüştürebileceğim PDF sayısında bir sınır var mı?",
+            "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+          },
+          {
+            "q": "Düzleştirme aslında ne yapar?",
+            "a": "Etkileşimli form alanlarını sayfanın kendisiyle birleştirir; böylece içerik her yerde aynı görünür ve artık düzenlenemez veya doldurulamaz."
+          },
+          {
+            "q": "Sonrasında formu yine düzenleyebilir miyim?",
+            "a": "Hayır — amaç bu. Düzleştirildikten sonra alanlar sayfanın parçası olur. Yeniden düzenlemeniz gerekebilir diye orijinalinizi saklayın."
+          },
+          {
+            "q": "Görünen değerler kalır mı?",
+            "a": "Evet. Form alanlarında o an gösterilen her şey sayfaya işlenir, böylece görünür kalır — yalnızca artık değiştirilemez."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Neden PDFConvertMe",
+        "intro": "Ücretsiz PDF Düzleştir aracımız etkileşimli form alanlarını sayfaya işler; böylece PDF'iniz her yerde aynı görünür ve artık düzenlenemez veya doldurulamaz — saniyeler içinde, doğrudan tarayıcınızda, hiçbir şey kurmadan ve dosyanızı asla paylaşmadan.",
+        "items": [
+          {
+            "title": "Gizli ve güvenli",
+            "text": "Her yükleme şifreli (SSL) bir bağlantı üzerinden geçer ve birkaç saat içinde otomatik olarak silinir. Dosyalarınızı kimse incelemez."
+          },
+          {
+            "title": "Hızlı ve doğru",
+            "text": "Dönüştürmeler saniyeler içinde biter ve tablolarınızı, düzeninizi ve biçimlendirmenizi mümkün olduğunca sadık biçimde korur."
+          },
+          {
+            "title": "Tamamen ücretsiz",
+            "text": "Her araç ücretsizdir — kayıt yok, abonelik yok, filigran yok ve gizli sınır yok."
+          },
+          {
+            "title": "Her cihazda çalışır",
+            "text": "PDFConvertMe tarayıcınızda çalışır, bu yüzden Windows, Mac, Linux, Android ve iOS'ta çalışır — hiçbir şey kurmadan."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Yaygın kullanım alanları",
+        "items": [
+          {
+            "title": "Doldurulmuş formu kilitle",
+            "text": "Tamamlanmış bir formu düzleştirin ki yanıtlar sabitlensin ve değiştirilemesin."
+          },
+          {
+            "title": "Tutarlı görünüm",
+            "text": "Bir formun yalnızca kullandığınız okuyucuda değil, her PDF okuyucuda aynı görünmesini sağlayın."
+          },
+          {
+            "title": "Paylaşmadan veya yazdırmadan önce",
+            "text": "Bir formu göndermeden veya yazdırmadan önce düzleştirin ki alanlar kaymasın ya da sıfırlanmasın."
+          },
+          {
+            "title": "İmzalar ve onaylar",
+            "text": "Onaylanmış bir formu tam onaylandığı gibi, hiçbir şey düzenlenebilir kalmadan saklayın."
+          },
+          {
+            "title": "Arşivleme",
+            "text": "Bir formun nihai, düzenlenemez bir kopyasını kayıtlarınız için saklayın."
+          },
+          {
+            "title": "Teslimler",
+            "text": "Doldurduktan sonra yanlışlıkla değiştirilemeyecek bir form teslim edin."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "İpuçları ve sınırlamalar",
+        "items": [
+          {
+            "title": "Dijital PDF'lerle en iyi sonucu verir",
+            "text": "Araç, metin tabanlı dijital PDF'lerle en iyi şekilde çalışır. Taranmış veya yalnızca görüntü içeren PDF'lerin metin katmanı yoktur, bu yüzden henüz dönüştürülemeyebilir — OCR desteği planlanıyor."
+          },
+          {
+            "title": "Dosya boyutu",
+            "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+          },
+          {
+            "title": "Dosyalarınız silinir",
+            "text": "Yüklenen dosyalar aktarım sırasında şifrelenir ve birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+          },
+          {
+            "title": "Düzleştirme ne yapar",
+            "text": "Etkileşimli form alanları sayfa içeriğine işlenir; böylece gördüğünüz değerler görünür kalır ama artık değiştirilemez veya doldurulamaz."
           }
         ]
       }
@@ -2833,6 +2925,98 @@
           {
             "q": "Windows, Mac ve mobil cihazlarda çalışır mı?",
             "a": "Evet. PDFConvertMe tamamen tarayıcınızda çalışır, bu nedenle herhangi bir işletim sistemi veya cihazda — Windows, Mac, Linux, Android ve iOS — çalışır."
+          },
+          {
+            "q": "Taranmış bir PDF'i dönüştürebilir miyim?",
+            "a": "Dönüştürücü dijital, metin tabanlı PDF'ler ile en iyi şekilde çalışır. Taranmış veya yalnızca görüntü içeren PDF'lerin metin katmanı yoktur, bu nedenle henüz dönüştürülemeyebilirler — OCR desteği planlanıyor."
+          },
+          {
+            "q": "Dönüştürebileceğim PDF sayısında bir sınır var mı?",
+            "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+          },
+          {
+            "q": "Sayfa numaraları nasıl görünür?",
+            "a": "Her sayfa, altta ortalanmış bir numara alır; toplam içindeki konumu olarak, 3 / 12 gibi, temiz ve okunabilir bir biçimde gösterilir."
+          },
+          {
+            "q": "Her sayfayı numaralandırır mı?",
+            "a": "Evet. Belgedeki her sayfa, ilk sayfadan başlayarak sırayla numaralandırılır."
+          },
+          {
+            "q": "Numaralar içeriğimi kapatır mı?",
+            "a": "Hayır. Numara, alt kenar boşluğunda küçük gri bir metinle durur, bu yüzden sayfalarınızın içeriğiyle örtüşmez."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Neden PDFConvertMe",
+        "intro": "Ücretsiz Sayfa Numarası Ekle aracımız PDF'inizin her sayfasının altına temiz bir sayfa numarası koyar — saniyeler içinde, doğrudan tarayıcınızda, hiçbir şey kurmadan ve dosyanızı asla paylaşmadan.",
+        "items": [
+          {
+            "title": "Gizli ve güvenli",
+            "text": "Her yükleme şifreli (SSL) bir bağlantı üzerinden geçer ve birkaç saat içinde otomatik olarak silinir. Dosyalarınızı kimse incelemez."
+          },
+          {
+            "title": "Hızlı ve doğru",
+            "text": "Dönüştürmeler saniyeler içinde biter ve tablolarınızı, düzeninizi ve biçimlendirmenizi mümkün olduğunca sadık biçimde korur."
+          },
+          {
+            "title": "Tamamen ücretsiz",
+            "text": "Her araç ücretsizdir — kayıt yok, abonelik yok, filigran yok ve gizli sınır yok."
+          },
+          {
+            "title": "Her cihazda çalışır",
+            "text": "PDFConvertMe tarayıcınızda çalışır, bu yüzden Windows, Mac, Linux, Android ve iOS'ta çalışır — hiçbir şey kurmadan."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Yaygın kullanım alanları",
+        "items": [
+          {
+            "title": "Raporlar ve tezler",
+            "text": "Bir raporu, tezi ya da bitirme çalışmasını numaralandırın ki kaynaklar ve içindekiler uyuşsun."
+          },
+          {
+            "title": "Sözleşmeler ve hukuk",
+            "text": "Sözleşmelere ve anlaşmalara sayfa numarası ekleyin ki her sayfa alıntılanıp kontrol edilebilsin."
+          },
+          {
+            "title": "Baskı ve ciltleme",
+            "text": "Baskı veya ciltlemeden önce sayfaları numaralandırın ki hiçbir şey sırasız kalmasın."
+          },
+          {
+            "title": "Birleştirilmiş belgeler",
+            "text": "Birkaç PDF'i birleştirdikten sonra tutarlı bir numaralandırma ekleyin."
+          },
+          {
+            "title": "Belgeler ve kılavuzlar",
+            "text": "Ders belgelerini, kılavuzları veya rehberleri numaralandırın ki herkes takip edebilsin."
+          },
+          {
+            "title": "Teslimler",
+            "text": "Bir belgeyi teslim etmeden önce her sayfayı numaralandırma koşulunu karşılayın."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "İpuçları ve sınırlamalar",
+        "items": [
+          {
+            "title": "Dijital PDF'lerle en iyi sonucu verir",
+            "text": "Araç, metin tabanlı dijital PDF'lerle en iyi şekilde çalışır. Taranmış veya yalnızca görüntü içeren PDF'lerin metin katmanı yoktur, bu yüzden henüz dönüştürülemeyebilir — OCR desteği planlanıyor."
+          },
+          {
+            "title": "Dosya boyutu",
+            "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+          },
+          {
+            "title": "Dosyalarınız silinir",
+            "text": "Yüklenen dosyalar aktarım sırasında şifrelenir ve birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+          },
+          {
+            "title": "Numaralar nereye gelir",
+            "text": "Her sayfa, altta ortalanmış bir numara alır; sayfanın toplam içindeki konumu olarak gösterilir — örneğin 3 / 12."
           }
         ]
       }

@@ -2475,6 +2475,98 @@
           {
             "q": "¿Funciona en Windows, Mac y móviles?",
             "a": "Sí. PDFConvertMe funciona totalmente en tu navegador, así que funciona en cualquier sistema operativo o dispositivo: Windows, Mac, Linux, Android e iOS."
+          },
+          {
+            "q": "¿Necesito instalar algo o registrarme?",
+            "a": "No. PDFConvertMe se ejecuta por completo en tu navegador: no hay nada que descargar ni instalar, y no se necesita ninguna cuenta ni registro."
+          },
+          {
+            "q": "¿Hay un límite de tamaño de archivo?",
+            "a": "Cada archivo puede tener hasta 20 MB. Al combinar varios PDF, el total combinado puede ser de hasta 40 MB."
+          },
+          {
+            "q": "¿Qué hace realmente el aplanado?",
+            "a": "Fusiona los campos de formulario interactivos con la propia página, de modo que el contenido se ve idéntico en todas partes y ya no se puede editar ni rellenar."
+          },
+          {
+            "q": "¿Puedo seguir editando el formulario después?",
+            "a": "No, esa es la idea. Una vez aplanados, los campos pasan a formar parte de la página. Guarda tu original por si necesitas editarlo de nuevo."
+          },
+          {
+            "q": "¿Se mantienen los valores visibles?",
+            "a": "Sí. Lo que se muestra en los campos del formulario se fija en la página, así que sigue visible; solo que ya no se puede cambiar."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Por qué usar PDFConvertMe",
+        "intro": "Nuestra herramienta gratuita Aplanar PDF fija los campos de formulario interactivos en la página para que tu PDF se vea igual en todas partes y ya no se pueda editar ni rellenar —en segundos, en tu navegador, sin instalar nada y sin compartir tu archivo.",
+        "items": [
+          {
+            "title": "Privado y seguro",
+            "text": "Cada subida viaja por una conexión cifrada (SSL) y se elimina automáticamente en unas horas. Nadie revisa tus archivos."
+          },
+          {
+            "title": "Rápido y preciso",
+            "text": "Las conversiones terminan en segundos y conservan tus tablas, diseño y formato con la mayor fidelidad posible."
+          },
+          {
+            "title": "Totalmente gratis",
+            "text": "Todas las herramientas son gratis, sin registro, sin suscripción, sin marcas de agua y sin límites ocultos."
+          },
+          {
+            "title": "Funciona en todos los dispositivos",
+            "text": "PDFConvertMe se ejecuta en tu navegador, así que funciona en Windows, Mac, Linux, Android e iOS, sin instalar nada."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Casos de uso habituales",
+        "items": [
+          {
+            "title": "Bloquear un formulario rellenado",
+            "text": "Aplana un formulario completado para que las respuestas queden fijas y no se puedan cambiar."
+          },
+          {
+            "title": "Visualización coherente",
+            "text": "Asegúrate de que un formulario se vea idéntico en cualquier lector de PDF, no solo en el que usaste."
+          },
+          {
+            "title": "Antes de compartir o imprimir",
+            "text": "Aplana un formulario antes de enviarlo o imprimirlo para que los campos no se muevan ni se reinicien."
+          },
+          {
+            "title": "Firmas y aprobaciones",
+            "text": "Mantén un formulario aprobado exactamente como se aprobó, sin nada editable."
+          },
+          {
+            "title": "Archivo",
+            "text": "Guarda una copia final y no editable de un formulario para tus registros."
+          },
+          {
+            "title": "Entregas",
+            "text": "Entrega un formulario que no se pueda alterar por accidente después de rellenarlo."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Consejos y limitaciones",
+        "items": [
+          {
+            "title": "Mejor con PDF digitales",
+            "text": "La herramienta funciona mejor con PDF digitales basados en texto. Los PDF escaneados o solo de imagen no tienen capa de texto, por lo que puede que aún no se conviertan; el soporte de OCR está previsto."
+          },
+          {
+            "title": "Tamaño de archivo",
+            "text": "Cada archivo puede tener hasta 20 MB. Al combinar varios PDF, el total combinado puede ser de hasta 40 MB."
+          },
+          {
+            "title": "Tus archivos se eliminan",
+            "text": "Los archivos subidos se cifran en tránsito y se eliminan automáticamente de nuestros servidores en unas horas."
+          },
+          {
+            "title": "Qué hace el aplanado",
+            "text": "Los campos de formulario interactivos se fijan en el contenido de la página, así que los valores que ves siguen visibles pero ya no se pueden cambiar ni rellenar."
           }
         ]
       }
@@ -2841,6 +2933,98 @@
           {
             "q": "¿Funciona en Windows, Mac y móviles?",
             "a": "Sí. PDFConvertMe funciona totalmente en tu navegador, así que funciona en cualquier sistema operativo o dispositivo: Windows, Mac, Linux, Android e iOS."
+          },
+          {
+            "q": "¿Necesito instalar algo o registrarme?",
+            "a": "No. PDFConvertMe se ejecuta por completo en tu navegador: no hay nada que descargar ni instalar, y no se necesita ninguna cuenta ni registro."
+          },
+          {
+            "q": "¿Hay un límite de tamaño de archivo?",
+            "a": "Cada archivo puede tener hasta 20 MB. Al combinar varios PDF, el total combinado puede ser de hasta 40 MB."
+          },
+          {
+            "q": "¿Cómo son los números de página?",
+            "a": "Cada página recibe un número centrado abajo, mostrado como su posición sobre el total, como 3 / 12, con un estilo limpio y legible."
+          },
+          {
+            "q": "¿Numera todas las páginas?",
+            "a": "Sí. Todas las páginas del documento se numeran en orden, empezando por la primera."
+          },
+          {
+            "q": "¿Los números taparán mi contenido?",
+            "a": "No. El número va en el margen inferior en texto gris pequeño, así que no se superpone al contenido de tus páginas."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Por qué usar PDFConvertMe",
+        "intro": "Nuestra herramienta gratuita Añadir números de página coloca un número de página limpio en la parte inferior de cada página de tu PDF —en segundos, en tu navegador, sin instalar nada y sin compartir tu archivo.",
+        "items": [
+          {
+            "title": "Privado y seguro",
+            "text": "Cada subida viaja por una conexión cifrada (SSL) y se elimina automáticamente en unas horas. Nadie revisa tus archivos."
+          },
+          {
+            "title": "Rápido y preciso",
+            "text": "Las conversiones terminan en segundos y conservan tus tablas, diseño y formato con la mayor fidelidad posible."
+          },
+          {
+            "title": "Totalmente gratis",
+            "text": "Todas las herramientas son gratis, sin registro, sin suscripción, sin marcas de agua y sin límites ocultos."
+          },
+          {
+            "title": "Funciona en todos los dispositivos",
+            "text": "PDFConvertMe se ejecuta en tu navegador, así que funciona en Windows, Mac, Linux, Android e iOS, sin instalar nada."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Casos de uso habituales",
+        "items": [
+          {
+            "title": "Informes y tesis",
+            "text": "Numera un informe, una tesis o una disertación para que las referencias y el índice cuadren."
+          },
+          {
+            "title": "Contratos y legal",
+            "text": "Añade números de página a contratos y acuerdos para poder citar y revisar cada página."
+          },
+          {
+            "title": "Impresión y encuadernación",
+            "text": "Numera las páginas antes de imprimir o encuadernar para que nada quede desordenado."
+          },
+          {
+            "title": "Documentos combinados",
+            "text": "Añade una numeración coherente tras combinar varios PDF en uno."
+          },
+          {
+            "title": "Materiales y manuales",
+            "text": "Numera apuntes, manuales o guías para que la gente pueda seguirlos."
+          },
+          {
+            "title": "Entregas",
+            "text": "Cumple el requisito de numerar cada página antes de entregar un documento."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Consejos y limitaciones",
+        "items": [
+          {
+            "title": "Mejor con PDF digitales",
+            "text": "La herramienta funciona mejor con PDF digitales basados en texto. Los PDF escaneados o solo de imagen no tienen capa de texto, por lo que puede que aún no se conviertan; el soporte de OCR está previsto."
+          },
+          {
+            "title": "Tamaño de archivo",
+            "text": "Cada archivo puede tener hasta 20 MB. Al combinar varios PDF, el total combinado puede ser de hasta 40 MB."
+          },
+          {
+            "title": "Tus archivos se eliminan",
+            "text": "Los archivos subidos se cifran en tránsito y se eliminan automáticamente de nuestros servidores en unas horas."
+          },
+          {
+            "title": "Dónde van los números",
+            "text": "Cada página recibe un número centrado en la parte inferior, mostrado como la posición de la página sobre el total, por ejemplo 3 / 12."
           }
         ]
       }

@@ -2475,6 +2475,98 @@
           {
             "q": "Werkt het op Windows, Mac en mobiel?",
             "a": "Ja. PDFConvertMe draait volledig in je browser en werkt dus op elk besturingssysteem of apparaat — Windows, Mac, Linux, Android en iOS."
+          },
+          {
+            "q": "Moet ik iets installeren of me aanmelden?",
+            "a": "Nee. PDFConvertMe draait volledig in je browser — er is niets te downloaden of te installeren, en er is geen account of aanmelding nodig."
+          },
+          {
+            "q": "Is er een limiet voor de bestandsgrootte?",
+            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+          },
+          {
+            "q": "Wat doet platmaken precies?",
+            "a": "Het versmelt interactieve formuliervelden met de pagina zelf, dus de inhoud oogt overal identiek en kan niet meer bewerkt of ingevuld worden."
+          },
+          {
+            "q": "Kan ik het formulier daarna nog bewerken?",
+            "a": "Nee — dat is juist de bedoeling. Eenmaal platgemaakt worden de velden deel van de pagina. Bewaar je origineel voor het geval je het opnieuw moet bewerken."
+          },
+          {
+            "q": "Blijven de zichtbare waarden staan?",
+            "a": "Ja. Wat nu in de formuliervelden staat, wordt in de pagina gebakken, dus het blijft zichtbaar — het kan alleen niet meer gewijzigd worden."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Waarom PDFConvertMe",
+        "intro": "Onze gratis tool PDF platmaken bakt interactieve formuliervelden in de pagina zodat je PDF overal hetzelfde oogt en niet meer bewerkt of ingevuld kan worden — in enkele seconden, direct in je browser, zonder iets te installeren en zonder je bestand te delen.",
+        "items": [
+          {
+            "title": "Privé en veilig",
+            "text": "Elke upload gaat over een versleutelde (SSL) verbinding en wordt binnen enkele uren automatisch verwijderd. Niemand bekijkt je bestanden."
+          },
+          {
+            "title": "Snel en nauwkeurig",
+            "text": "Conversies zijn in enkele seconden klaar en behouden je tabellen, lay-out en opmaak zo getrouw mogelijk."
+          },
+          {
+            "title": "Helemaal gratis",
+            "text": "Elke tool is gratis, zonder aanmelden, zonder abonnement, zonder watermerken en zonder verborgen limieten."
+          },
+          {
+            "title": "Werkt op elk apparaat",
+            "text": "PDFConvertMe draait in je browser, dus het werkt op Windows, Mac, Linux, Android en iOS — zonder iets te installeren."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Veelvoorkomende toepassingen",
+        "items": [
+          {
+            "title": "Een ingevuld formulier vergrendelen",
+            "text": "Maak een ingevuld formulier plat zodat de antwoorden vastliggen en niet meer gewijzigd kunnen worden."
+          },
+          {
+            "title": "Consistente weergave",
+            "text": "Zorg dat een formulier er in elke PDF-lezer identiek uitziet, niet alleen in die van jou."
+          },
+          {
+            "title": "Voor delen of printen",
+            "text": "Maak een formulier plat voor het versturen of printen zodat velden niet verschuiven of resetten."
+          },
+          {
+            "title": "Handtekeningen en goedkeuringen",
+            "text": "Houd een goedgekeurd formulier precies zoals goedgekeurd, zonder dat iets bewerkbaar blijft."
+          },
+          {
+            "title": "Archiveren",
+            "text": "Bewaar een definitieve, niet-bewerkbare kopie van een formulier voor je dossier."
+          },
+          {
+            "title": "Inzendingen",
+            "text": "Dien een formulier in dat na invullen niet per ongeluk gewijzigd kan worden."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips en beperkingen",
+        "items": [
+          {
+            "title": "Het beste met digitale PDF's",
+            "text": "De tool werkt het best met digitale, op tekst gebaseerde PDF's. Gescande of alleen-afbeelding-PDF's hebben geen tekstlaag, dus die kunnen nog niet altijd worden geconverteerd — OCR-ondersteuning is gepland."
+          },
+          {
+            "title": "Bestandsgrootte",
+            "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+          },
+          {
+            "title": "Je bestanden worden verwijderd",
+            "text": "Geüploade bestanden worden tijdens het versturen versleuteld en binnen enkele uren automatisch van onze servers verwijderd."
+          },
+          {
+            "title": "Wat platmaken doet",
+            "text": "Interactieve formuliervelden worden in de pagina-inhoud gebakken, dus de waarden die je ziet blijven zichtbaar maar kunnen niet meer gewijzigd of ingevuld worden."
           }
         ]
       }
@@ -2841,6 +2933,98 @@
           {
             "q": "Werkt het op Windows, Mac en mobiel?",
             "a": "Ja. PDFConvertMe draait volledig in je browser en werkt dus op elk besturingssysteem of apparaat — Windows, Mac, Linux, Android en iOS."
+          },
+          {
+            "q": "Moet ik iets installeren of me aanmelden?",
+            "a": "Nee. PDFConvertMe draait volledig in je browser — er is niets te downloaden of te installeren, en er is geen account of aanmelding nodig."
+          },
+          {
+            "q": "Is er een limiet voor de bestandsgrootte?",
+            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+          },
+          {
+            "q": "Hoe zien de paginanummers eruit?",
+            "a": "Elke pagina krijgt onderaan een gecentreerd nummer, weergegeven als de positie van het totaal, zoals 3 / 12, in een schone, leesbare stijl."
+          },
+          {
+            "q": "Nummert het elke pagina?",
+            "a": "Ja. Elke pagina van het document wordt op volgorde genummerd, vanaf de eerste pagina."
+          },
+          {
+            "q": "Bedekken de nummers mijn inhoud?",
+            "a": "Nee. Het nummer staat in de ondermarge in kleine grijze tekst, dus het overlapt de inhoud van je pagina's niet."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Waarom PDFConvertMe",
+        "intro": "Onze gratis tool Paginanummers toevoegen zet een net paginanummer onderaan elke pagina van je PDF — in enkele seconden, direct in je browser, zonder iets te installeren en zonder je bestand te delen.",
+        "items": [
+          {
+            "title": "Privé en veilig",
+            "text": "Elke upload gaat over een versleutelde (SSL) verbinding en wordt binnen enkele uren automatisch verwijderd. Niemand bekijkt je bestanden."
+          },
+          {
+            "title": "Snel en nauwkeurig",
+            "text": "Conversies zijn in enkele seconden klaar en behouden je tabellen, lay-out en opmaak zo getrouw mogelijk."
+          },
+          {
+            "title": "Helemaal gratis",
+            "text": "Elke tool is gratis, zonder aanmelden, zonder abonnement, zonder watermerken en zonder verborgen limieten."
+          },
+          {
+            "title": "Werkt op elk apparaat",
+            "text": "PDFConvertMe draait in je browser, dus het werkt op Windows, Mac, Linux, Android en iOS — zonder iets te installeren."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Veelvoorkomende toepassingen",
+        "items": [
+          {
+            "title": "Rapporten en scripties",
+            "text": "Nummer een rapport, scriptie of proefschrift zodat verwijzingen en inhoudsopgave kloppen."
+          },
+          {
+            "title": "Contracten en juridisch",
+            "text": "Voeg paginanummers toe aan contracten en overeenkomsten zodat elke pagina geciteerd en gecontroleerd kan worden."
+          },
+          {
+            "title": "Printen en inbinden",
+            "text": "Nummer pagina's voor het printen of inbinden zodat niets in de verkeerde volgorde belandt."
+          },
+          {
+            "title": "Samengevoegde documenten",
+            "text": "Voeg consistente nummering toe na het samenvoegen van meerdere PDF's tot één."
+          },
+          {
+            "title": "Hand-outs en handleidingen",
+            "text": "Nummer lesmateriaal, handleidingen of gidsen zodat mensen kunnen meelezen."
+          },
+          {
+            "title": "Inzendingen",
+            "text": "Voldoe aan de eis om elke pagina te nummeren voordat je een document indient."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips en beperkingen",
+        "items": [
+          {
+            "title": "Het beste met digitale PDF's",
+            "text": "De tool werkt het best met digitale, op tekst gebaseerde PDF's. Gescande of alleen-afbeelding-PDF's hebben geen tekstlaag, dus die kunnen nog niet altijd worden geconverteerd — OCR-ondersteuning is gepland."
+          },
+          {
+            "title": "Bestandsgrootte",
+            "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+          },
+          {
+            "title": "Je bestanden worden verwijderd",
+            "text": "Geüploade bestanden worden tijdens het versturen versleuteld en binnen enkele uren automatisch van onze servers verwijderd."
+          },
+          {
+            "title": "Waar de nummers staan",
+            "text": "Elke pagina krijgt onderaan een gecentreerd nummer, weergegeven als de positie van de pagina van het totaal — bijvoorbeeld 3 / 12."
           }
         ]
       }

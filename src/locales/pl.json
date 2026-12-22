@@ -2475,6 +2475,98 @@
           {
             "q": "Czy działa na Windows, Mac i urządzeniach mobilnych?",
             "a": "Tak. PDFConvertMe działa w całości w Twojej przeglądarce, więc działa w każdym systemie operacyjnym i na każdym urządzeniu – Windows, Mac, Linux, Android i iOS."
+          },
+          {
+            "q": "Czy muszę coś instalować lub się rejestrować?",
+            "a": "Nie. PDFConvertMe działa w całości w Twojej przeglądarce – nie ma nic do pobrania ani instalowania, a konto ani rejestracja nie są wymagane."
+          },
+          {
+            "q": "Czy jest limit rozmiaru pliku?",
+            "a": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+          },
+          {
+            "q": "Co właściwie robi spłaszczanie?",
+            "a": "Scala interaktywne pola formularza z samą stroną, więc treść wygląda identycznie wszędzie i nie da się jej już edytować ani wypełniać."
+          },
+          {
+            "q": "Czy mogę potem nadal edytować formularz?",
+            "a": "Nie — o to właśnie chodzi. Po spłaszczeniu pola stają się częścią strony. Zachowaj oryginał na wypadek, gdybyś musiał edytować go ponownie."
+          },
+          {
+            "q": "Czy widoczne wartości pozostaną?",
+            "a": "Tak. To, co jest obecnie pokazane w polach formularza, zostaje wtopione w stronę, więc pozostaje widoczne — po prostu nie można tego już zmienić."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Dlaczego warto wybrać PDFConvertMe",
+        "intro": "Nasze darmowe narzędzie Spłaszcz PDF wtapia interaktywne pola formularza w stronę, aby Twój PDF wyglądał tak samo wszędzie i nie dało się go już edytować ani wypełniać — w kilka sekund, prosto w przeglądarce, bez instalowania czegokolwiek i bez udostępniania pliku.",
+        "items": [
+          {
+            "title": "Prywatnie i bezpiecznie",
+            "text": "Każdy plik jest przesyłany szyfrowanym połączeniem (SSL) i automatycznie usuwany w ciągu kilku godzin. Nikt nie przegląda Twoich plików."
+          },
+          {
+            "title": "Szybko i dokładnie",
+            "text": "Konwersje kończą się w kilka sekund i zachowują tabele, układ i formatowanie tak wiernie, jak to możliwe."
+          },
+          {
+            "title": "Całkowicie za darmo",
+            "text": "Każde narzędzie jest darmowe – bez rejestracji, bez subskrypcji, bez znaków wodnych i bez ukrytych limitów."
+          },
+          {
+            "title": "Działa na każdym urządzeniu",
+            "text": "PDFConvertMe działa w przeglądarce, więc działa w systemach Windows, Mac, Linux, Android i iOS – bez instalowania czegokolwiek."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Typowe zastosowania",
+        "items": [
+          {
+            "title": "Zablokuj wypełniony formularz",
+            "text": "Spłaszcz wypełniony formularz, aby odpowiedzi były stałe i nie można było ich zmienić."
+          },
+          {
+            "title": "Spójne wyświetlanie",
+            "text": "Upewnij się, że formularz wygląda identycznie w każdym czytniku PDF, nie tylko w tym, którego użyłeś."
+          },
+          {
+            "title": "Przed udostępnieniem lub drukiem",
+            "text": "Spłaszcz formularz przed wysłaniem lub drukiem, aby pola się nie przesuwały ani nie resetowały."
+          },
+          {
+            "title": "Podpisy i akceptacje",
+            "text": "Zachowaj zatwierdzony formularz dokładnie tak, jak go zaakceptowano, bez niczego edytowalnego."
+          },
+          {
+            "title": "Archiwizacja",
+            "text": "Zachowaj ostateczną, nieedytowalną kopię formularza do dokumentacji."
+          },
+          {
+            "title": "Zgłoszenia",
+            "text": "Złóż formularz, którego nie da się przypadkowo zmienić po wypełnieniu."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Wskazówki i ograniczenia",
+        "items": [
+          {
+            "title": "Najlepiej z cyfrowymi plikami PDF",
+            "text": "Narzędzie działa najlepiej z cyfrowymi plikami PDF opartymi na tekście. Zeskanowane lub wyłącznie obrazowe pliki PDF nie mają warstwy tekstowej, więc mogą się jeszcze nie konwertować — obsługa OCR jest planowana."
+          },
+          {
+            "title": "Rozmiar pliku",
+            "text": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+          },
+          {
+            "title": "Twoje pliki są usuwane",
+            "text": "Przesłane pliki są szyfrowane podczas przesyłania i automatycznie usuwane z naszych serwerów w ciągu kilku godzin."
+          },
+          {
+            "title": "Co robi spłaszczanie",
+            "text": "Interaktywne pola formularza są wtapiane w treść strony, więc widoczne wartości pozostają widoczne, ale nie można ich już zmieniać ani wypełniać."
           }
         ]
       }
@@ -2841,6 +2933,98 @@
           {
             "q": "Czy działa na Windows, Mac i urządzeniach mobilnych?",
             "a": "Tak. PDFConvertMe działa w całości w Twojej przeglądarce, więc działa w każdym systemie operacyjnym i na każdym urządzeniu – Windows, Mac, Linux, Android i iOS."
+          },
+          {
+            "q": "Czy muszę coś instalować lub się rejestrować?",
+            "a": "Nie. PDFConvertMe działa w całości w Twojej przeglądarce – nie ma nic do pobrania ani instalowania, a konto ani rejestracja nie są wymagane."
+          },
+          {
+            "q": "Czy jest limit rozmiaru pliku?",
+            "a": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+          },
+          {
+            "q": "Jak wyglądają numery stron?",
+            "a": "Każda strona otrzymuje wyśrodkowany numer na dole, pokazany jako jej pozycja spośród wszystkich, jak 3 / 12, w czystym, czytelnym stylu."
+          },
+          {
+            "q": "Czy numeruje każdą stronę?",
+            "a": "Tak. Każda strona dokumentu jest numerowana po kolei, zaczynając od pierwszej."
+          },
+          {
+            "q": "Czy numery zakryją moją treść?",
+            "a": "Nie. Numer znajduje się na dolnym marginesie małym szarym tekstem, więc nie nachodzi na treść Twoich stron."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Dlaczego warto wybrać PDFConvertMe",
+        "intro": "Nasze darmowe narzędzie Dodaj numery stron umieszcza czysty numer strony na dole każdej strony Twojego PDF — w kilka sekund, prosto w przeglądarce, bez instalowania czegokolwiek i bez udostępniania pliku.",
+        "items": [
+          {
+            "title": "Prywatnie i bezpiecznie",
+            "text": "Każdy plik jest przesyłany szyfrowanym połączeniem (SSL) i automatycznie usuwany w ciągu kilku godzin. Nikt nie przegląda Twoich plików."
+          },
+          {
+            "title": "Szybko i dokładnie",
+            "text": "Konwersje kończą się w kilka sekund i zachowują tabele, układ i formatowanie tak wiernie, jak to możliwe."
+          },
+          {
+            "title": "Całkowicie za darmo",
+            "text": "Każde narzędzie jest darmowe – bez rejestracji, bez subskrypcji, bez znaków wodnych i bez ukrytych limitów."
+          },
+          {
+            "title": "Działa na każdym urządzeniu",
+            "text": "PDFConvertMe działa w przeglądarce, więc działa w systemach Windows, Mac, Linux, Android i iOS – bez instalowania czegokolwiek."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Typowe zastosowania",
+        "items": [
+          {
+            "title": "Raporty i prace dyplomowe",
+            "text": "Ponumeruj raport, pracę licencjacką lub magisterską, aby odniesienia i spis treści się zgadzały."
+          },
+          {
+            "title": "Umowy i prawo",
+            "text": "Dodaj numery stron do umów i porozumień, aby każdą stronę można było przytoczyć i sprawdzić."
+          },
+          {
+            "title": "Druk i oprawa",
+            "text": "Ponumeruj strony przed drukiem lub oprawą, aby nic nie wyszło nie po kolei."
+          },
+          {
+            "title": "Połączone dokumenty",
+            "text": "Dodaj spójną numerację po połączeniu kilku plików PDF w jeden."
+          },
+          {
+            "title": "Materiały i instrukcje",
+            "text": "Ponumeruj materiały, instrukcje lub przewodniki, aby ludzie mogli śledzić treść."
+          },
+          {
+            "title": "Zgłoszenia",
+            "text": "Spełnij wymóg ponumerowania każdej strony przed złożeniem dokumentu."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Wskazówki i ograniczenia",
+        "items": [
+          {
+            "title": "Najlepiej z cyfrowymi plikami PDF",
+            "text": "Narzędzie działa najlepiej z cyfrowymi plikami PDF opartymi na tekście. Zeskanowane lub wyłącznie obrazowe pliki PDF nie mają warstwy tekstowej, więc mogą się jeszcze nie konwertować — obsługa OCR jest planowana."
+          },
+          {
+            "title": "Rozmiar pliku",
+            "text": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+          },
+          {
+            "title": "Twoje pliki są usuwane",
+            "text": "Przesłane pliki są szyfrowane podczas przesyłania i automatycznie usuwane z naszych serwerów w ciągu kilku godzin."
+          },
+          {
+            "title": "Gdzie trafiają numery",
+            "text": "Każda strona otrzymuje numer wyśrodkowany na dole, pokazany jako pozycja strony spośród wszystkich — na przykład 3 / 12."
           }
         ]
       }

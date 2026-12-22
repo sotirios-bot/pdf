@@ -2475,6 +2475,98 @@
           {
             "q": "Does it work on Windows, Mac, and mobile?",
             "a": "Yes. PDFConvertMe runs entirely in your browser, so it works on any operating system or device — Windows, Mac, Linux, Android, and iOS."
+          },
+          {
+            "q": "Do I need to install anything or sign up?",
+            "a": "No. PDFConvertMe runs entirely in your browser — there is nothing to download or install, and no account or sign-up is required."
+          },
+          {
+            "q": "Is there a file size limit?",
+            "a": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
+          },
+          {
+            "q": "What does flattening actually do?",
+            "a": "It merges interactive form fields into the page itself, so the content looks identical everywhere and can no longer be edited or filled in."
+          },
+          {
+            "q": "Can I still edit the form afterwards?",
+            "a": "No — that is the point. Once flattened, the fields become part of the page. Keep your original if you might need to edit it again."
+          },
+          {
+            "q": "Will the visible values stay?",
+            "a": "Yes. Whatever is currently shown in the form fields is baked into the page, so it stays visible — it just cannot be changed."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Why use PDFConvertMe",
+        "intro": "Our free Flatten PDF tool bakes interactive form fields into the page so your PDF looks the same everywhere and can no longer be edited or filled in — in seconds, right in your browser, with nothing to install and your file never shared.",
+        "items": [
+          {
+            "title": "Private and secure",
+            "text": "Every upload travels over an encrypted (SSL) connection and is deleted automatically within a few hours. No one reviews your files."
+          },
+          {
+            "title": "Fast and accurate",
+            "text": "Conversions finish in seconds and preserve your tables, layout and formatting as faithfully as possible."
+          },
+          {
+            "title": "Completely free",
+            "text": "Every tool is free with no sign-up, no subscription, no watermarks and no hidden limits."
+          },
+          {
+            "title": "Works on every device",
+            "text": "PDFConvertMe runs in your browser, so it works on Windows, Mac, Linux, Android and iOS — nothing to install."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Common use cases",
+        "items": [
+          {
+            "title": "Lock a filled form",
+            "text": "Flatten a completed form so the answers are fixed and cannot be changed."
+          },
+          {
+            "title": "Consistent display",
+            "text": "Make sure a form looks identical in every PDF reader, not just the one you used."
+          },
+          {
+            "title": "Before sharing or printing",
+            "text": "Flatten a form before sending or printing so fields do not shift or reset."
+          },
+          {
+            "title": "Signatures and approvals",
+            "text": "Keep a signed-off form exactly as approved, with nothing left editable."
+          },
+          {
+            "title": "Archiving",
+            "text": "Store a final, non-editable copy of a form for your records."
+          },
+          {
+            "title": "Submissions",
+            "text": "Submit a form that cannot be accidentally altered after you fill it in."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips and limitations",
+        "items": [
+          {
+            "title": "What flattening does",
+            "text": "Interactive form fields are baked into the page content, so the values you see stay visible but can no longer be changed or filled in."
+          },
+          {
+            "title": "Keep your original",
+            "text": "Flattening is one-way. If you might need to edit the form again, keep a copy of the original before you flatten it."
+          },
+          {
+            "title": "File size",
+            "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
+          },
+          {
+            "title": "Your files are deleted",
+            "text": "Uploaded files are encrypted in transit and automatically removed from our servers within a few hours."
           }
         ]
       }
@@ -2841,6 +2933,98 @@
           {
             "q": "Does it work on Windows, Mac, and mobile?",
             "a": "Yes. PDFConvertMe runs entirely in your browser, so it works on any operating system or device — Windows, Mac, Linux, Android, and iOS."
+          },
+          {
+            "q": "Do I need to install anything or sign up?",
+            "a": "No. PDFConvertMe runs entirely in your browser — there is nothing to download or install, and no account or sign-up is required."
+          },
+          {
+            "q": "Is there a file size limit?",
+            "a": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
+          },
+          {
+            "q": "What do the page numbers look like?",
+            "a": "Each page gets a centred number at the bottom, shown as its position out of the total, like 3 / 12, in a clean, readable style."
+          },
+          {
+            "q": "Does it number every page?",
+            "a": "Yes. Every page in the document is numbered in order, starting from the first page."
+          },
+          {
+            "q": "Will the numbers cover my content?",
+            "a": "No. The number sits in the bottom margin in small grey text, so it does not overlap the content of your pages."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Why use PDFConvertMe",
+        "intro": "Our free Add Page Numbers tool puts a clean page number at the bottom of every page of your PDF — in seconds, right in your browser, with nothing to install and your file never shared.",
+        "items": [
+          {
+            "title": "Private and secure",
+            "text": "Every upload travels over an encrypted (SSL) connection and is deleted automatically within a few hours. No one reviews your files."
+          },
+          {
+            "title": "Fast and accurate",
+            "text": "Conversions finish in seconds and preserve your tables, layout and formatting as faithfully as possible."
+          },
+          {
+            "title": "Completely free",
+            "text": "Every tool is free with no sign-up, no subscription, no watermarks and no hidden limits."
+          },
+          {
+            "title": "Works on every device",
+            "text": "PDFConvertMe runs in your browser, so it works on Windows, Mac, Linux, Android and iOS — nothing to install."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Common use cases",
+        "items": [
+          {
+            "title": "Reports and theses",
+            "text": "Number a report, thesis or dissertation so references and a table of contents line up."
+          },
+          {
+            "title": "Contracts and legal",
+            "text": "Add page numbers to contracts and agreements so every page can be cited and checked."
+          },
+          {
+            "title": "Printing and binding",
+            "text": "Number pages before printing or binding so nothing ends up out of order."
+          },
+          {
+            "title": "Merged documents",
+            "text": "Add consistent numbering after combining several PDFs into one."
+          },
+          {
+            "title": "Handouts and manuals",
+            "text": "Number lesson handouts, manuals or guides so people can follow along."
+          },
+          {
+            "title": "Submissions",
+            "text": "Meet a requirement to number every page before submitting a document."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips and limitations",
+        "items": [
+          {
+            "title": "Where numbers go",
+            "text": "Each page gets a number centred at the bottom, shown as the page's position out of the total — for example 3 / 12."
+          },
+          {
+            "title": "File size",
+            "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
+          },
+          {
+            "title": "Your files are deleted",
+            "text": "Uploaded files are encrypted in transit and automatically removed from our servers within a few hours."
+          },
+          {
+            "title": "It won't cover your content",
+            "text": "The number sits in the bottom margin in small grey text, so it does not overlap the content of your pages."
           }
         ]
       }

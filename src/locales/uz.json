@@ -2475,6 +2475,98 @@
           {
             "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?",
             "a": "Ha. PDFConvertMe butunlay brauzeringizda ishlaydi, shuning uchun u har qanday operatsion tizim yoki qurilmada - Windows, Mac, Linux, Android va iOS tizimlarida ishlaydi."
+          },
+          {
+            "q": "Biror narsa o'rnatishim yoki ro'yxatdan o'tishim kerakmi?",
+            "a": "Yo'q. PDFConvertMe to'liq brauzeringizda ishlaydi — yuklab olish yoki o'rnatish uchun hech narsa yo'q, hisob yoki ro'yxatdan o'tish talab qilinmaydi."
+          },
+          {
+            "q": "Fayl hajmi chegarasi bormi?",
+            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+          },
+          {
+            "q": "Tekislash aslida nima qiladi?",
+            "a": "U interaktiv forma maydonlarini sahifaning o'zi bilan birlashtiradi, shuning uchun tarkib hamma joyda bir xil ko'rinadi va endi tahrirlab yoki to'ldirib bo'lmaydi."
+          },
+          {
+            "q": "Keyin formani yana tahrirlay olamanmi?",
+            "a": "Yo'q — maqsad shu. Tekislangandan so'ng maydonlar sahifaning qismiga aylanadi. Yana tahrirlash kerak bo'lsa, aslini saqlang."
+          },
+          {
+            "q": "Ko'rinadigan qiymatlar qoladimi?",
+            "a": "Ha. Forma maydonlarida hozir ko'rsatilgan hamma narsa sahifaga singdiriladi, shuning uchun ko'rinib turadi — faqat endi o'zgartirib bo'lmaydi."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Nega PDFConvertMe",
+        "intro": "Bizning bepul «PDF tekislash» vositamiz interaktiv forma maydonlarini sahifaga singdiradi, shuning uchun PDF'ingiz hamma joyda bir xil ko'rinadi va endi tahrirlab yoki to'ldirib bo'lmaydi — bir necha soniyada, to'g'ridan-to'g'ri brauzerda, hech narsa o'rnatmasdan va faylingizni hech qachon ulashmasdan.",
+        "items": [
+          {
+            "title": "Maxfiy va xavfsiz",
+            "text": "Har bir yuklash shifrlangan (SSL) ulanish orqali o'tadi va bir necha soat ichida avtomatik o'chiriladi. Fayllaringizni hech kim ko'rib chiqmaydi."
+          },
+          {
+            "title": "Tez va aniq",
+            "text": "O'tkazishlar bir necha soniyada tugaydi va jadvallaringiz, tartibingiz va formatlashni imkon qadar aniq saqlaydi."
+          },
+          {
+            "title": "To'liq bepul",
+            "text": "Har bir vosita bepul — ro'yxatdan o'tishsiz, obunasiz, suv belgisisiz va yashirin cheklovlarsiz."
+          },
+          {
+            "title": "Har qanday qurilmada ishlaydi",
+            "text": "PDFConvertMe brauzeringizda ishlaydi, shuning uchun Windows, Mac, Linux, Android va iOS'da ishlaydi — hech narsa o'rnatmasdan."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Keng tarqalgan foydalanish holatlari",
+        "items": [
+          {
+            "title": "To'ldirilgan formani qulflash",
+            "text": "Javoblar qat'iy bo'lib, o'zgarmasligi uchun tugallangan formani tekislang."
+          },
+          {
+            "title": "Izchil ko'rsatish",
+            "text": "Forma siz ishlatgan o'quvchida emas, har qanday PDF o'quvchisida bir xil ko'rinishiga ishonch hosil qiling."
+          },
+          {
+            "title": "Ulashish yoki chop etishdan oldin",
+            "text": "Maydonlar siljimasligi yoki qayta tiklanmasligi uchun formani yuborish yoki chop etishdan oldin tekislang."
+          },
+          {
+            "title": "Imzolar va tasdiqlar",
+            "text": "Tasdiqlangan formani aynan tasdiqlangandek, hech narsa tahrirlanmaydigan holda saqlang."
+          },
+          {
+            "title": "Arxivlash",
+            "text": "Formaning yakuniy, tahrirlab bo'lmaydigan nusxasini yozuvlaringiz uchun saqlang."
+          },
+          {
+            "title": "Topshirishlar",
+            "text": "To'ldirgandan keyin tasodifan o'zgartirib bo'lmaydigan formani topshiring."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Maslahatlar va cheklovlar",
+        "items": [
+          {
+            "title": "Raqamli PDF'lar bilan eng yaxshi ishlaydi",
+            "text": "Vosita matnga asoslangan raqamli PDF'lar bilan eng yaxshi ishlaydi. Skanerlangan yoki faqat rasmli PDF'larda matn qatlami yo'q, shuning uchun ular hali o'tkazilmasligi mumkin — OCR qo'llab-quvvatlashi rejalashtirilgan."
+          },
+          {
+            "title": "Fayl hajmi",
+            "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+          },
+          {
+            "title": "Fayllaringiz o'chiriladi",
+            "text": "Yuklangan fayllar uzatish vaqtida shifrlanadi va bir necha soat ichida serverlarimizdan avtomatik o'chiriladi."
+          },
+          {
+            "title": "Tekislash nima qiladi",
+            "text": "Interaktiv forma maydonlari sahifa tarkibiga singdiriladi, shuning uchun siz ko'rgan qiymatlar ko'rinib turadi, lekin endi o'zgartirib yoki to'ldirib bo'lmaydi."
           }
         ]
       }
@@ -2841,6 +2933,98 @@
           {
             "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?",
             "a": "Ha. PDFConvertMe butunlay brauzeringizda ishlaydi, shuning uchun u har qanday operatsion tizim yoki qurilmada - Windows, Mac, Linux, Android va iOS tizimlarida ishlaydi."
+          },
+          {
+            "q": "Biror narsa o'rnatishim yoki ro'yxatdan o'tishim kerakmi?",
+            "a": "Yo'q. PDFConvertMe to'liq brauzeringizda ishlaydi — yuklab olish yoki o'rnatish uchun hech narsa yo'q, hisob yoki ro'yxatdan o'tish talab qilinmaydi."
+          },
+          {
+            "q": "Fayl hajmi chegarasi bormi?",
+            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+          },
+          {
+            "q": "Sahifa raqamlari qanday ko'rinadi?",
+            "a": "Har bir sahifa pastki qismida markazlashtirilgan raqam oladi, u umumiy sondan o'rni sifatida, 3 / 12 kabi, toza va o'qiladigan uslubda ko'rsatiladi."
+          },
+          {
+            "q": "U har bir sahifani raqamlaydimi?",
+            "a": "Ha. Hujjatdagi har bir sahifa birinchi sahifadan boshlab tartib bilan raqamlanadi."
+          },
+          {
+            "q": "Raqamlar tarkibimni yopadimi?",
+            "a": "Yo'q. Raqam pastki chetda mayda kulrang matn bilan turadi, shuning uchun sahifalaringiz tarkibi bilan ustma-ust tushmaydi."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Nega PDFConvertMe",
+        "intro": "Bizning bepul «Sahifa raqamlari qo'shish» vositamiz PDF'ingizning har bir sahifasi pastki qismiga ozoda sahifa raqamini qo'yadi — bir necha soniyada, to'g'ridan-to'g'ri brauzerda, hech narsa o'rnatmasdan va faylingizni hech qachon ulashmasdan.",
+        "items": [
+          {
+            "title": "Maxfiy va xavfsiz",
+            "text": "Har bir yuklash shifrlangan (SSL) ulanish orqali o'tadi va bir necha soat ichida avtomatik o'chiriladi. Fayllaringizni hech kim ko'rib chiqmaydi."
+          },
+          {
+            "title": "Tez va aniq",
+            "text": "O'tkazishlar bir necha soniyada tugaydi va jadvallaringiz, tartibingiz va formatlashni imkon qadar aniq saqlaydi."
+          },
+          {
+            "title": "To'liq bepul",
+            "text": "Har bir vosita bepul — ro'yxatdan o'tishsiz, obunasiz, suv belgisisiz va yashirin cheklovlarsiz."
+          },
+          {
+            "title": "Har qanday qurilmada ishlaydi",
+            "text": "PDFConvertMe brauzeringizda ishlaydi, shuning uchun Windows, Mac, Linux, Android va iOS'da ishlaydi — hech narsa o'rnatmasdan."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Keng tarqalgan foydalanish holatlari",
+        "items": [
+          {
+            "title": "Hisobotlar va dissertatsiyalar",
+            "text": "Havolalar va mundarija mos kelishi uchun hisobot, diplom yoki dissertatsiyani raqamlang."
+          },
+          {
+            "title": "Shartnomalar va yuridik",
+            "text": "Har bir sahifaga havola qilish va tekshirish mumkin bo'lishi uchun shartnoma va bitimlarga sahifa raqamlarini qo'shing."
+          },
+          {
+            "title": "Chop etish va muqovalash",
+            "text": "Hech narsa tartibsiz qolmasligi uchun chop etish yoki muqovalashdan oldin sahifalarni raqamlang."
+          },
+          {
+            "title": "Birlashtirilgan hujjatlar",
+            "text": "Bir nechta PDF'ni birlashtirgandan so'ng izchil raqamlashni qo'shing."
+          },
+          {
+            "title": "Tarqatmalar va qo'llanmalar",
+            "text": "Odamlar kuzatib borishi uchun tarqatmalar, qo'llanmalar yoki yo'riqnomalarni raqamlang."
+          },
+          {
+            "title": "Topshirishlar",
+            "text": "Hujjatni topshirishdan oldin har bir sahifani raqamlash talabini bajaring."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Maslahatlar va cheklovlar",
+        "items": [
+          {
+            "title": "Raqamli PDF'lar bilan eng yaxshi ishlaydi",
+            "text": "Vosita matnga asoslangan raqamli PDF'lar bilan eng yaxshi ishlaydi. Skanerlangan yoki faqat rasmli PDF'larda matn qatlami yo'q, shuning uchun ular hali o'tkazilmasligi mumkin — OCR qo'llab-quvvatlashi rejalashtirilgan."
+          },
+          {
+            "title": "Fayl hajmi",
+            "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+          },
+          {
+            "title": "Fayllaringiz o'chiriladi",
+            "text": "Yuklangan fayllar uzatish vaqtida shifrlanadi va bir necha soat ichida serverlarimizdan avtomatik o'chiriladi."
+          },
+          {
+            "title": "Raqamlar qayerda bo'ladi",
+            "text": "Har bir sahifa pastki qismida markazlashtirilgan raqam oladi, u sahifaning umumiy sondan o'rni sifatida ko'rsatiladi — masalan 3 / 12."
           }
         ]
       }

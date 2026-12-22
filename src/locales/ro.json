@@ -2475,6 +2475,98 @@
           {
             "q": "Funcționează pe Windows, Mac și mobil?",
             "a": "Da. PDFConvertMe rulează în întregime în browserul tău, așa că funcționează pe orice sistem de operare sau dispozitiv — Windows, Mac, Linux, Android și iOS."
+          },
+          {
+            "q": "Trebuie să instalez ceva sau să mă înregistrez?",
+            "a": "Nu. PDFConvertMe rulează în întregime în browserul tău — nu ai nimic de descărcat sau de instalat și nu este nevoie de cont sau înregistrare."
+          },
+          {
+            "q": "Există o limită de dimensiune a fișierului?",
+            "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+          },
+          {
+            "q": "Ce face de fapt aplatizarea?",
+            "a": "Îmbină câmpurile de formular interactive cu pagina însăși, așa că conținutul arată identic peste tot și nu mai poate fi editat sau completat."
+          },
+          {
+            "q": "Mai pot edita formularul după aceea?",
+            "a": "Nu — tocmai acesta e scopul. Odată aplatizate, câmpurile devin parte a paginii. Păstrează originalul în caz că trebuie să-l editezi din nou."
+          },
+          {
+            "q": "Valorile vizibile rămân?",
+            "a": "Da. Ceea ce este afișat acum în câmpurile formularului este încorporat în pagină, deci rămâne vizibil — doar că nu mai poate fi schimbat."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "De ce să folosești PDFConvertMe",
+        "intro": "Instrumentul nostru gratuit Aplatizează PDF încorporează câmpurile de formular interactive în pagină astfel încât PDF-ul tău să arate la fel peste tot și să nu mai poată fi editat sau completat — în câteva secunde, direct în browser, fără a instala nimic și fără a-ți partaja fișierul.",
+        "items": [
+          {
+            "title": "Privat și sigur",
+            "text": "Fiecare încărcare trece printr-o conexiune criptată (SSL) și este ștearsă automat în câteva ore. Nimeni nu îți examinează fișierele."
+          },
+          {
+            "title": "Rapid și precis",
+            "text": "Conversiile se termină în câteva secunde și păstrează tabelele, aspectul și formatarea cât mai fidel posibil."
+          },
+          {
+            "title": "Complet gratuit",
+            "text": "Fiecare instrument este gratuit, fără înregistrare, fără abonament, fără filigrane și fără limite ascunse."
+          },
+          {
+            "title": "Funcționează pe orice dispozitiv",
+            "text": "PDFConvertMe rulează în browserul tău, așa că funcționează pe Windows, Mac, Linux, Android și iOS — fără a instala nimic."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Cazuri de utilizare frecvente",
+        "items": [
+          {
+            "title": "Blochează un formular completat",
+            "text": "Aplatizează un formular finalizat astfel încât răspunsurile să fie fixe și să nu poată fi modificate."
+          },
+          {
+            "title": "Afișare consecventă",
+            "text": "Asigură-te că un formular arată identic în orice cititor PDF, nu doar în cel folosit de tine."
+          },
+          {
+            "title": "Înainte de partajare sau tipărire",
+            "text": "Aplatizează un formular înainte de a-l trimite sau tipări ca să nu se deplaseze sau să se reseteze câmpurile."
+          },
+          {
+            "title": "Semnături și aprobări",
+            "text": "Păstrează un formular aprobat exact cum a fost aprobat, fără nimic editabil."
+          },
+          {
+            "title": "Arhivare",
+            "text": "Păstrează o copie finală, needitabilă a unui formular pentru evidențele tale."
+          },
+          {
+            "title": "Depuneri",
+            "text": "Depune un formular care nu poate fi modificat din greșeală după ce îl completezi."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Sfaturi și limitări",
+        "items": [
+          {
+            "title": "Cel mai bine cu PDF-uri digitale",
+            "text": "Instrumentul funcționează cel mai bine cu PDF-uri digitale bazate pe text. PDF-urile scanate sau care conțin doar imagini nu au un strat de text, așa că este posibil să nu se convertească încă — suportul OCR este planificat."
+          },
+          {
+            "title": "Dimensiunea fișierului",
+            "text": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+          },
+          {
+            "title": "Fișierele tale sunt șterse",
+            "text": "Fișierele încărcate sunt criptate în tranzit și șterse automat de pe serverele noastre în câteva ore."
+          },
+          {
+            "title": "Ce face aplatizarea",
+            "text": "Câmpurile de formular interactive sunt încorporate în conținutul paginii, așa că valorile pe care le vezi rămân vizibile, dar nu mai pot fi modificate sau completate."
           }
         ]
       }
@@ -2841,6 +2933,98 @@
           {
             "q": "Funcționează pe Windows, Mac și mobil?",
             "a": "Da. PDFConvertMe rulează în întregime în browserul tău, așa că funcționează pe orice sistem de operare sau dispozitiv — Windows, Mac, Linux, Android și iOS."
+          },
+          {
+            "q": "Trebuie să instalez ceva sau să mă înregistrez?",
+            "a": "Nu. PDFConvertMe rulează în întregime în browserul tău — nu ai nimic de descărcat sau de instalat și nu este nevoie de cont sau înregistrare."
+          },
+          {
+            "q": "Există o limită de dimensiune a fișierului?",
+            "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+          },
+          {
+            "q": "Cum arată numerele de pagină?",
+            "a": "Fiecare pagină primește un număr centrat în partea de jos, afișat ca poziția ei din total, ca 3 / 12, într-un stil curat și lizibil."
+          },
+          {
+            "q": "Numerotează fiecare pagină?",
+            "a": "Da. Fiecare pagină a documentului este numerotată în ordine, începând cu prima pagină."
+          },
+          {
+            "q": "Numerele îmi vor acoperi conținutul?",
+            "a": "Nu. Numărul stă în marginea de jos cu text gri mic, așa că nu se suprapune peste conținutul paginilor tale."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "De ce să folosești PDFConvertMe",
+        "intro": "Instrumentul nostru gratuit Adaugă numere de pagină pune un număr de pagină curat în partea de jos a fiecărei pagini a PDF-ului tău — în câteva secunde, direct în browser, fără a instala nimic și fără a-ți partaja fișierul.",
+        "items": [
+          {
+            "title": "Privat și sigur",
+            "text": "Fiecare încărcare trece printr-o conexiune criptată (SSL) și este ștearsă automat în câteva ore. Nimeni nu îți examinează fișierele."
+          },
+          {
+            "title": "Rapid și precis",
+            "text": "Conversiile se termină în câteva secunde și păstrează tabelele, aspectul și formatarea cât mai fidel posibil."
+          },
+          {
+            "title": "Complet gratuit",
+            "text": "Fiecare instrument este gratuit, fără înregistrare, fără abonament, fără filigrane și fără limite ascunse."
+          },
+          {
+            "title": "Funcționează pe orice dispozitiv",
+            "text": "PDFConvertMe rulează în browserul tău, așa că funcționează pe Windows, Mac, Linux, Android și iOS — fără a instala nimic."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Cazuri de utilizare frecvente",
+        "items": [
+          {
+            "title": "Rapoarte și teze",
+            "text": "Numerotează un raport, o lucrare de licență sau o disertație ca referințele și cuprinsul să se potrivească."
+          },
+          {
+            "title": "Contracte și juridic",
+            "text": "Adaugă numere de pagină la contracte și acorduri ca fiecare pagină să poată fi citată și verificată."
+          },
+          {
+            "title": "Tipărire și legare",
+            "text": "Numerotează paginile înainte de tipărire sau legare ca nimic să nu ajungă în dezordine."
+          },
+          {
+            "title": "Documente îmbinate",
+            "text": "Adaugă o numerotare consecventă după ce combini mai multe PDF-uri într-unul."
+          },
+          {
+            "title": "Materiale și manuale",
+            "text": "Numerotează materiale, manuale sau ghiduri ca oamenii să poată urmări."
+          },
+          {
+            "title": "Depuneri",
+            "text": "Îndeplinește cerința de a numerota fiecare pagină înainte de a depune un document."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Sfaturi și limitări",
+        "items": [
+          {
+            "title": "Cel mai bine cu PDF-uri digitale",
+            "text": "Instrumentul funcționează cel mai bine cu PDF-uri digitale bazate pe text. PDF-urile scanate sau care conțin doar imagini nu au un strat de text, așa că este posibil să nu se convertească încă — suportul OCR este planificat."
+          },
+          {
+            "title": "Dimensiunea fișierului",
+            "text": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+          },
+          {
+            "title": "Fișierele tale sunt șterse",
+            "text": "Fișierele încărcate sunt criptate în tranzit și șterse automat de pe serverele noastre în câteva ore."
+          },
+          {
+            "title": "Unde ajung numerele",
+            "text": "Fiecare pagină primește un număr centrat în partea de jos, afișat ca poziția paginii din total — de exemplu 3 / 12."
           }
         ]
       }

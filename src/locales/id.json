@@ -2475,6 +2475,98 @@
           {
             "q": "Apakah berfungsi di Windows, Mac, dan ponsel?",
             "a": "Ya. PDFConvertMe berjalan sepenuhnya di browser Anda, jadi berfungsi di sistem operasi atau perangkat apa pun – Windows, Mac, Linux, Android, dan iOS."
+          },
+          {
+            "q": "Apakah saya perlu memasang sesuatu atau mendaftar?",
+            "a": "Tidak. PDFConvertMe berjalan sepenuhnya di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
+          },
+          {
+            "q": "Apakah ada batas ukuran berkas?",
+            "a": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+          },
+          {
+            "q": "Apa sebenarnya yang dilakukan perataan?",
+            "a": "Ia menggabungkan kolom formulir interaktif ke halaman itu sendiri, jadi konten tampak identik di mana saja dan tidak bisa lagi diedit atau diisi."
+          },
+          {
+            "q": "Apakah saya masih bisa mengedit formulir setelahnya?",
+            "a": "Tidak — itulah tujuannya. Setelah diratakan, kolom menjadi bagian halaman. Simpan aslinya kalau-kalau Anda perlu mengeditnya lagi."
+          },
+          {
+            "q": "Apakah nilai yang terlihat tetap ada?",
+            "a": "Ya. Apa pun yang kini ditampilkan di kolom formulir dipadukan ke halaman, jadi tetap tampak — hanya saja tidak bisa diubah lagi."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Mengapa memakai PDFConvertMe",
+        "intro": "Alat gratis Ratakan PDF kami memadukan kolom formulir interaktif ke dalam halaman agar PDF Anda tampak sama di mana saja dan tidak bisa lagi diedit atau diisi — dalam hitungan detik, langsung di peramban, tanpa memasang apa pun dan tanpa membagikan berkas Anda.",
+        "items": [
+          {
+            "title": "Privat dan aman",
+            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau berkas Anda."
+          },
+          {
+            "title": "Cepat dan akurat",
+            "text": "Konversi selesai dalam hitungan detik dan mempertahankan tabel, tata letak, dan format Anda sesetia mungkin."
+          },
+          {
+            "title": "Sepenuhnya gratis",
+            "text": "Setiap alat gratis tanpa pendaftaran, tanpa langganan, tanpa tanda air, dan tanpa batas tersembunyi."
+          },
+          {
+            "title": "Berfungsi di semua perangkat",
+            "text": "PDFConvertMe berjalan di peramban Anda, jadi berfungsi di Windows, Mac, Linux, Android, dan iOS — tanpa memasang apa pun."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Kasus penggunaan umum",
+        "items": [
+          {
+            "title": "Kunci formulir terisi",
+            "text": "Ratakan formulir yang sudah diisi agar jawabannya tetap dan tidak bisa diubah."
+          },
+          {
+            "title": "Tampilan konsisten",
+            "text": "Pastikan formulir tampak identik di setiap pembaca PDF, bukan hanya yang Anda pakai."
+          },
+          {
+            "title": "Sebelum dibagikan atau dicetak",
+            "text": "Ratakan formulir sebelum dikirim atau dicetak agar kolom tidak bergeser atau tereset."
+          },
+          {
+            "title": "Tanda tangan dan persetujuan",
+            "text": "Pertahankan formulir yang telah disetujui persis seperti saat disetujui, tanpa ada yang bisa diedit."
+          },
+          {
+            "title": "Pengarsipan",
+            "text": "Simpan salinan final yang tidak bisa diedit dari sebuah formulir untuk catatan Anda."
+          },
+          {
+            "title": "Pengumpulan",
+            "text": "Kirim formulir yang tidak bisa diubah secara tak sengaja setelah Anda isi."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips dan batasan",
+        "items": [
+          {
+            "title": "Terbaik dengan PDF digital",
+            "text": "Alat ini bekerja paling baik dengan PDF digital berbasis teks. PDF hasil pindaian atau hanya gambar tidak memiliki lapisan teks, jadi mungkin belum bisa dikonversi — dukungan OCR sedang direncanakan."
+          },
+          {
+            "title": "Ukuran berkas",
+            "text": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+          },
+          {
+            "title": "Berkas Anda dihapus",
+            "text": "Berkas yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+          },
+          {
+            "title": "Yang dilakukan perataan",
+            "text": "Kolom formulir interaktif dipadukan ke dalam konten halaman, jadi nilai yang Anda lihat tetap tampak tapi tidak bisa lagi diubah atau diisi."
           }
         ]
       }
@@ -2841,6 +2933,98 @@
           {
             "q": "Apakah berfungsi di Windows, Mac, dan ponsel?",
             "a": "Ya. PDFConvertMe berjalan sepenuhnya di browser Anda, jadi berfungsi di sistem operasi atau perangkat apa pun – Windows, Mac, Linux, Android, dan iOS."
+          },
+          {
+            "q": "Apakah saya perlu memasang sesuatu atau mendaftar?",
+            "a": "Tidak. PDFConvertMe berjalan sepenuhnya di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
+          },
+          {
+            "q": "Apakah ada batas ukuran berkas?",
+            "a": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+          },
+          {
+            "q": "Seperti apa nomor halamannya?",
+            "a": "Tiap halaman mendapat nomor di tengah bagian bawah, ditampilkan sebagai posisinya dari total, seperti 3 / 12, dengan gaya bersih dan mudah dibaca."
+          },
+          {
+            "q": "Apakah menomori tiap halaman?",
+            "a": "Ya. Setiap halaman dokumen dinomori berurutan, mulai dari halaman pertama."
+          },
+          {
+            "q": "Apakah nomornya menutupi konten saya?",
+            "a": "Tidak. Nomor berada di margin bawah dengan teks abu-abu kecil, jadi tidak menimpa konten halaman Anda."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Mengapa memakai PDFConvertMe",
+        "intro": "Alat gratis Tambah Nomor Halaman kami menaruh nomor halaman rapi di bagian bawah setiap halaman PDF Anda — dalam hitungan detik, langsung di peramban, tanpa memasang apa pun dan tanpa membagikan berkas Anda.",
+        "items": [
+          {
+            "title": "Privat dan aman",
+            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau berkas Anda."
+          },
+          {
+            "title": "Cepat dan akurat",
+            "text": "Konversi selesai dalam hitungan detik dan mempertahankan tabel, tata letak, dan format Anda sesetia mungkin."
+          },
+          {
+            "title": "Sepenuhnya gratis",
+            "text": "Setiap alat gratis tanpa pendaftaran, tanpa langganan, tanpa tanda air, dan tanpa batas tersembunyi."
+          },
+          {
+            "title": "Berfungsi di semua perangkat",
+            "text": "PDFConvertMe berjalan di peramban Anda, jadi berfungsi di Windows, Mac, Linux, Android, dan iOS — tanpa memasang apa pun."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Kasus penggunaan umum",
+        "items": [
+          {
+            "title": "Laporan dan skripsi",
+            "text": "Beri nomor pada laporan, skripsi, atau tesis agar referensi dan daftar isi cocok."
+          },
+          {
+            "title": "Kontrak dan hukum",
+            "text": "Tambahkan nomor halaman ke kontrak dan perjanjian agar tiap halaman bisa dikutip dan diperiksa."
+          },
+          {
+            "title": "Cetak dan jilid",
+            "text": "Beri nomor halaman sebelum dicetak atau dijilid agar tidak ada yang tertukar urutannya."
+          },
+          {
+            "title": "Dokumen gabungan",
+            "text": "Tambahkan penomoran konsisten setelah menggabungkan beberapa PDF menjadi satu."
+          },
+          {
+            "title": "Handout dan manual",
+            "text": "Beri nomor handout, manual, atau panduan agar orang bisa mengikutinya."
+          },
+          {
+            "title": "Pengumpulan",
+            "text": "Penuhi syarat memberi nomor pada tiap halaman sebelum mengumpulkan dokumen."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips dan batasan",
+        "items": [
+          {
+            "title": "Terbaik dengan PDF digital",
+            "text": "Alat ini bekerja paling baik dengan PDF digital berbasis teks. PDF hasil pindaian atau hanya gambar tidak memiliki lapisan teks, jadi mungkin belum bisa dikonversi — dukungan OCR sedang direncanakan."
+          },
+          {
+            "title": "Ukuran berkas",
+            "text": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+          },
+          {
+            "title": "Berkas Anda dihapus",
+            "text": "Berkas yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+          },
+          {
+            "title": "Letak nomor",
+            "text": "Tiap halaman mendapat nomor di tengah bagian bawah, ditampilkan sebagai posisi halaman dari total — misalnya 3 / 12."
           }
         ]
       }

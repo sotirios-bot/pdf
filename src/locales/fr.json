@@ -2475,6 +2475,98 @@
           {
             "q": "Fonctionne-t-il sur Windows, Mac et mobile ?",
             "a": "Oui. PDFConvertMe fonctionne entièrement dans votre navigateur, il fonctionne donc sur n’importe quel système d’exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
+          },
+          {
+            "q": "Dois-je installer quelque chose ou m'inscrire ?",
+            "a": "Non. PDFConvertMe s'exécute entièrement dans votre navigateur : il n'y a rien à télécharger ni à installer, et aucun compte ni inscription n'est requis."
+          },
+          {
+            "q": "Y a-t-il une limite de taille de fichier ?",
+            "a": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+          },
+          {
+            "q": "Que fait réellement l'aplatissement ?",
+            "a": "Il fusionne les champs de formulaire interactifs à la page elle-même, de sorte que le contenu est identique partout et ne peut plus être modifié ni rempli."
+          },
+          {
+            "q": "Puis-je encore modifier le formulaire ensuite ?",
+            "a": "Non, c'est le but. Une fois aplatis, les champs font partie de la page. Gardez votre original au cas où vous devriez le modifier à nouveau."
+          },
+          {
+            "q": "Les valeurs visibles restent-elles ?",
+            "a": "Oui. Ce qui est affiché dans les champs du formulaire est intégré à la page, donc cela reste visible ; cela ne peut simplement plus être changé."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Pourquoi utiliser PDFConvertMe",
+        "intro": "Notre outil gratuit Aplatir le PDF intègre les champs de formulaire interactifs dans la page pour que votre PDF soit identique partout et ne puisse plus être modifié ni rempli —en quelques secondes, dans votre navigateur, sans rien installer et sans partager votre fichier.",
+        "items": [
+          {
+            "title": "Privé et sécurisé",
+            "text": "Chaque import transite par une connexion chiffrée (SSL) et est supprimé automatiquement en quelques heures. Personne ne consulte vos fichiers."
+          },
+          {
+            "title": "Rapide et précis",
+            "text": "Les conversions se terminent en quelques secondes et préservent vos tableaux, votre mise en page et votre mise en forme aussi fidèlement que possible."
+          },
+          {
+            "title": "Entièrement gratuit",
+            "text": "Tous les outils sont gratuits, sans inscription, sans abonnement, sans filigrane et sans limites cachées."
+          },
+          {
+            "title": "Fonctionne sur tous les appareils",
+            "text": "PDFConvertMe s'exécute dans votre navigateur : il fonctionne sur Windows, Mac, Linux, Android et iOS, sans rien installer."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Cas d'usage courants",
+        "items": [
+          {
+            "title": "Verrouiller un formulaire rempli",
+            "text": "Aplatissez un formulaire terminé pour que les réponses soient figées et ne puissent plus être changées."
+          },
+          {
+            "title": "Affichage cohérent",
+            "text": "Assurez-vous qu'un formulaire s'affiche à l'identique dans n'importe quel lecteur PDF, pas seulement le vôtre."
+          },
+          {
+            "title": "Avant de partager ou imprimer",
+            "text": "Aplatissez un formulaire avant de l'envoyer ou de l'imprimer pour que les champs ne se décalent pas et ne se réinitialisent pas."
+          },
+          {
+            "title": "Signatures et validations",
+            "text": "Conservez un formulaire validé exactement tel qu'approuvé, sans rien de modifiable."
+          },
+          {
+            "title": "Archivage",
+            "text": "Conservez une copie finale et non modifiable d'un formulaire pour vos archives."
+          },
+          {
+            "title": "Dépôts",
+            "text": "Déposez un formulaire qui ne peut pas être modifié par accident après l'avoir rempli."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Conseils et limites",
+        "items": [
+          {
+            "title": "Idéal avec les PDF numériques",
+            "text": "L'outil fonctionne mieux avec des PDF numériques basés sur du texte. Les PDF scannés ou uniquement composés d'images n'ont pas de couche de texte et peuvent ne pas se convertir encore ; la prise en charge de l'OCR est prévue."
+          },
+          {
+            "title": "Taille du fichier",
+            "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+          },
+          {
+            "title": "Vos fichiers sont supprimés",
+            "text": "Les fichiers importés sont chiffrés pendant le transfert et automatiquement supprimés de nos serveurs en quelques heures."
+          },
+          {
+            "title": "Ce que fait l'aplatissement",
+            "text": "Les champs de formulaire interactifs sont intégrés au contenu de la page, de sorte que les valeurs que vous voyez restent visibles mais ne peuvent plus être changées ni remplies."
           }
         ]
       }
@@ -2841,6 +2933,98 @@
           {
             "q": "Fonctionne-t-il sur Windows, Mac et mobile ?",
             "a": "Oui. PDFConvertMe fonctionne entièrement dans votre navigateur, il fonctionne donc sur n’importe quel système d’exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
+          },
+          {
+            "q": "Dois-je installer quelque chose ou m'inscrire ?",
+            "a": "Non. PDFConvertMe s'exécute entièrement dans votre navigateur : il n'y a rien à télécharger ni à installer, et aucun compte ni inscription n'est requis."
+          },
+          {
+            "q": "Y a-t-il une limite de taille de fichier ?",
+            "a": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+          },
+          {
+            "q": "À quoi ressemblent les numéros de page ?",
+            "a": "Chaque page reçoit un numéro centré en bas, affiché comme sa position sur le total, comme 3 / 12, dans un style propre et lisible."
+          },
+          {
+            "q": "Numérote-t-il chaque page ?",
+            "a": "Oui. Chaque page du document est numérotée dans l'ordre, à partir de la première."
+          },
+          {
+            "q": "Les numéros vont-ils masquer mon contenu ?",
+            "a": "Non. Le numéro se place dans la marge inférieure en petit texte gris, il ne chevauche donc pas le contenu de vos pages."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Pourquoi utiliser PDFConvertMe",
+        "intro": "Notre outil gratuit Ajouter des numéros de page place un numéro de page propre en bas de chaque page de votre PDF —en quelques secondes, dans votre navigateur, sans rien installer et sans partager votre fichier.",
+        "items": [
+          {
+            "title": "Privé et sécurisé",
+            "text": "Chaque import transite par une connexion chiffrée (SSL) et est supprimé automatiquement en quelques heures. Personne ne consulte vos fichiers."
+          },
+          {
+            "title": "Rapide et précis",
+            "text": "Les conversions se terminent en quelques secondes et préservent vos tableaux, votre mise en page et votre mise en forme aussi fidèlement que possible."
+          },
+          {
+            "title": "Entièrement gratuit",
+            "text": "Tous les outils sont gratuits, sans inscription, sans abonnement, sans filigrane et sans limites cachées."
+          },
+          {
+            "title": "Fonctionne sur tous les appareils",
+            "text": "PDFConvertMe s'exécute dans votre navigateur : il fonctionne sur Windows, Mac, Linux, Android et iOS, sans rien installer."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Cas d'usage courants",
+        "items": [
+          {
+            "title": "Rapports et thèses",
+            "text": "Numérotez un rapport, une thèse ou un mémoire pour que les références et le sommaire concordent."
+          },
+          {
+            "title": "Contrats et juridique",
+            "text": "Ajoutez des numéros de page aux contrats et accords pour pouvoir citer et vérifier chaque page."
+          },
+          {
+            "title": "Impression et reliure",
+            "text": "Numérotez les pages avant l'impression ou la reliure pour que rien ne soit dans le désordre."
+          },
+          {
+            "title": "Documents fusionnés",
+            "text": "Ajoutez une numérotation cohérente après avoir combiné plusieurs PDF en un."
+          },
+          {
+            "title": "Supports et manuels",
+            "text": "Numérotez des polycopiés, manuels ou guides pour que chacun puisse suivre."
+          },
+          {
+            "title": "Dépôts",
+            "text": "Respectez l'exigence de numéroter chaque page avant de déposer un document."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Conseils et limites",
+        "items": [
+          {
+            "title": "Idéal avec les PDF numériques",
+            "text": "L'outil fonctionne mieux avec des PDF numériques basés sur du texte. Les PDF scannés ou uniquement composés d'images n'ont pas de couche de texte et peuvent ne pas se convertir encore ; la prise en charge de l'OCR est prévue."
+          },
+          {
+            "title": "Taille du fichier",
+            "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+          },
+          {
+            "title": "Vos fichiers sont supprimés",
+            "text": "Les fichiers importés sont chiffrés pendant le transfert et automatiquement supprimés de nos serveurs en quelques heures."
+          },
+          {
+            "title": "Où vont les numéros",
+            "text": "Chaque page reçoit un numéro centré en bas, affiché comme la position de la page sur le total, par exemple 3 / 12."
           }
         ]
       }
