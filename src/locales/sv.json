@@ -28,7 +28,8 @@
     "flattenPdf": "Platta till PDF",
     "extractPages": "Extrahera sidor",
     "watermarkPdf": "PDF-vattenstämpel",
-    "addPageNumbers": "Lägg till sidnummer"
+    "addPageNumbers": "Lägg till sidnummer",
+    "pdfToJpg": "PDF till JPG"
   },
   "footer": {
     "rights": "Med ensamrätt.",
@@ -167,6 +168,12 @@
           "id": "addPageNumbers",
           "name": "Lägg till sidnummer",
           "description": "Numrerar varje sida längst ner i din PDF.",
+          "badge": "New"
+        },
+        {
+          "id": "pdfToJpg",
+          "name": "PDF till JPG",
+          "description": "Gör varje PDF-sida till en högkvalitativ JPG-bild.",
           "badge": "New"
         }
       ],
@@ -3025,6 +3032,150 @@
           {
             "title": "Var numren hamnar",
             "text": "Varje sida får ett centrerat nummer längst ner, visat som sidans position av totalen — till exempel 3 / 12."
+          }
+        ]
+      }
+    },
+    "pdfToJpg": {
+      "slug": "pdf-to-jpg",
+      "title": "PDF till JPG — Gratis PDF-till-bild-konverterare",
+      "metaDescription": "Konvertera PDF till JPG online gratis. Gör varje sida i en PDF till en högkvalitativ JPG-bild på några sekunder, utan installation och utan registrering. Snabbt och säkert.",
+      "h1": "PDF till JPG GRATIS",
+      "subtitle": "Gör varje sida i din PDF till en högkvalitativ JPG-bild på några sekunder: gratis, online och säkert.",
+      "uploader": {
+        "dropText": "Släpp din PDF här eller klicka för att ladda upp",
+        "hint": "Maximal filstorlek: 20 MB · Din fil behandlas säkert",
+        "button": "Konvertera till JPG",
+        "converting": "Konverterar din PDF till JPG…",
+        "downloadReady": "Klart! Dina JPG-bilder (ZIP) är redo.",
+        "download": "Ladda ner ZIP",
+        "errorGeneric": "Något gick fel. Försök igen.",
+        "errorFileType": "Välj en PDF-fil.",
+        "errorTooLarge": "Den filen är för stor. Maxstorleken är 20 MB."
+      },
+      "howTo": {
+        "heading": "Så konverterar du en PDF till JPG gratis",
+        "steps": [
+          {
+            "title": "Ladda upp",
+            "text": "Välj den PDF du vill konvertera. Dra den till rutan ovan eller bläddra från din enhet."
+          },
+          {
+            "title": "Konvertera",
+            "text": "Klicka på ”Konvertera till JPG” så renderar vårt gratisverktyg varje sida till en högkvalitativ JPG-bild på några sekunder."
+          },
+          {
+            "title": "Ladda ner",
+            "text": "Ladda ner en ZIP med en JPG per sida, redo att använda, dela eller ladda upp var som helst."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Vanliga frågor",
+        "items": [
+          {
+            "q": "Hur konverterar jag en PDF till JPG?",
+            "a": "Ladda upp din PDF ovan, klicka på ”Konvertera till JPG” och ladda ner ZIP:en: den innehåller en JPG-bild per sida. Hela processen tar bara några sekunder."
+          },
+          {
+            "q": "Vilket format och vilken struktur får jag?",
+            "a": "Du får en ZIP-fil med en JPG per sida, namngivna i sidordning (page-1.jpg, page-2.jpg och så vidare)."
+          },
+          {
+            "q": "Är det en bild per sida?",
+            "a": "Ja. Varje sida i PDF:en renderas till en egen JPG, i samma ordning som originaldokumentet."
+          },
+          {
+            "q": "Vilken upplösning har bilderna?",
+            "a": "Sidor renderas vid ungefär 144 DPI, vilket är skarpt på skärmen och passar för webb, förhandsvisningar och inbäddning."
+          },
+          {
+            "q": "Ska jag använda JPG eller PNG?",
+            "a": "JPG är mindre och idealisk för sidor med foton eller toningar. För skarp text, streck, logotyper eller transparens använder du vårt PDF-till-PNG-verktyg."
+          },
+          {
+            "q": "Kan jag konvertera en skannad PDF?",
+            "a": "Ja. Eftersom vi renderar varje sida till en bild konverteras skannade eller bildbaserade PDF:er lika bra som digitala."
+          },
+          {
+            "q": "Behöver jag installera något eller registrera mig?",
+            "a": "Nej. PDFConvertMe körs helt i din webbläsare — det finns inget att ladda ner eller installera, och inget konto eller någon registrering krävs."
+          },
+          {
+            "q": "Finns det en gräns för filstorleken?",
+            "a": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Varför PDFConvertMe",
+        "intro": "Vår gratis PDF-till-JPG-konverterare renderar varje sida i din PDF till en skarp JPG-bild och ger dig dem som en ZIP, på några sekunder, direkt i webbläsaren, utan att installera något och utan att dela din fil.",
+        "items": [
+          {
+            "title": "Privat och säkert",
+            "text": "Varje uppladdning går via en krypterad (SSL) anslutning och raderas automatiskt inom några timmar. Ingen granskar dina filer."
+          },
+          {
+            "title": "Snabbt och exakt",
+            "text": "Konverteringar är klara på några sekunder och bevarar dina tabeller, din layout och formatering så troget som möjligt."
+          },
+          {
+            "title": "Helt gratis",
+            "text": "Varje verktyg är gratis, utan registrering, utan prenumeration, utan vattenstämplar och utan dolda gränser."
+          },
+          {
+            "title": "Fungerar på alla enheter",
+            "text": "PDFConvertMe körs i din webbläsare, så det fungerar på Windows, Mac, Linux, Android och iOS — utan att installera något."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Vanliga användningsområden",
+        "items": [
+          {
+            "title": "Bilder för webben",
+            "text": "Gör en PDF-sida till en JPG som du kan lägga upp på en webbplats, blogg eller sociala medier."
+          },
+          {
+            "title": "Förhandsvisningar och miniatyrer",
+            "text": "Skapa en snabb förhandsvisning eller miniatyr av ett dokument utan att skicka hela PDF:en."
+          },
+          {
+            "title": "Bädda in i dokument",
+            "text": "Lägg in en PDF-sida i ett Word-dokument, en bild eller ett mejl som en enkel bild."
+          },
+          {
+            "title": "Dela var som helst",
+            "text": "Skicka en sida som en bild som vem som helst kan öppna, utan en PDF-läsare."
+          },
+          {
+            "title": "Ladda upp där bara bilder tillåts",
+            "text": "Skicka in en sida till ett formulär eller en plattform som tar emot JPG men inte PDF."
+          },
+          {
+            "title": "Visuellt arkiv",
+            "text": "Behåll en platt ögonblicksbild av hur varje sida ser ut."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips och begränsningar",
+        "items": [
+          {
+            "title": "Kvalitet",
+            "text": "Sidor renderas vid ungefär 144 DPI: skarpa på skärmen och bra för de flesta ändamål. För skarpast text och transparens, prova PDF till PNG."
+          },
+          {
+            "title": "En bild per sida",
+            "text": "Varje sida blir en egen JPG, levererade tillsammans i en enda ZIP-fil."
+          },
+          {
+            "title": "Filstorlek",
+            "text": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
+          },
+          {
+            "title": "Dina filer raderas",
+            "text": "Uppladdade filer krypteras under överföringen och raderas automatiskt från våra servrar inom några timmar."
           }
         ]
       }

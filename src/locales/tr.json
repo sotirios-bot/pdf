@@ -28,7 +28,8 @@
     "flattenPdf": "PDF Düzleştir",
     "extractPages": "Sayfaları Çıkar",
     "watermarkPdf": "PDF Filigran",
-    "addPageNumbers": "Sayfa Numarası Ekle"
+    "addPageNumbers": "Sayfa Numarası Ekle",
+    "pdfToJpg": "PDF'ten JPG'ye"
   },
   "footer": {
     "rights": "Tüm hakları saklıdır.",
@@ -167,6 +168,12 @@
           "id": "addPageNumbers",
           "name": "Sayfa Numarası Ekle",
           "description": "PDF'inizin alt kısmında her sayfayı numaralandırır.",
+          "badge": "New"
+        },
+        {
+          "id": "pdfToJpg",
+          "name": "PDF'ten JPG'ye",
+          "description": "Her PDF sayfasını yüksek kaliteli bir JPG görseline dönüştürün.",
           "badge": "New"
         }
       ],
@@ -3190,6 +3197,150 @@
           ]
         }
       ]
+    },
+    "pdfToJpg": {
+      "slug": "pdf-to-jpg",
+      "title": "PDF'ten JPG'ye — Ücretsiz PDF Görsel Dönüştürücü",
+      "metaDescription": "PDF'i çevrimiçi ücretsiz JPG'ye dönüştürün. Bir PDF'in her sayfasını saniyeler içinde yüksek kaliteli bir JPG görseline dönüştürün, kurulum ve kayıt olmadan. Hızlı ve güvenli.",
+      "h1": "PDF'ten JPG'ye ÜCRETSİZ",
+      "subtitle": "PDF'inizin her sayfasını saniyeler içinde yüksek kaliteli bir JPG görseline dönüştürün: ücretsiz, çevrimiçi ve güvenli.",
+      "uploader": {
+        "dropText": "PDF'i buraya bırakın veya yüklemek için tıklayın",
+        "hint": "Maksimum dosya boyutu: 20 MB · Dosyanız güvenli bir şekilde işlenir",
+        "button": "JPG'ye dönüştür",
+        "converting": "PDF'iniz JPG'ye dönüştürülüyor…",
+        "downloadReady": "Bitti! JPG görselleriniz (ZIP) hazır.",
+        "download": "ZIP indir",
+        "errorGeneric": "Bir şeyler ters gitti. Lütfen tekrar deneyin.",
+        "errorFileType": "Lütfen bir PDF dosyası seçin.",
+        "errorTooLarge": "Bu dosya çok büyük. Maksimum boyut 20 MB'dir."
+      },
+      "howTo": {
+        "heading": "PDF'i ücretsiz JPG'ye nasıl dönüştürürsünüz",
+        "steps": [
+          {
+            "title": "Yükle",
+            "text": "Dönüştürmek istediğiniz PDF'i seçin. Yukarıdaki kutuya sürükleyin veya cihazınızdan göz atın."
+          },
+          {
+            "title": "Dönüştür",
+            "text": "“JPG'ye dönüştür”e tıklayın; ücretsiz aracımız her sayfayı saniyeler içinde yüksek kaliteli bir JPG görseline işler."
+          },
+          {
+            "title": "İndir",
+            "text": "Sayfa başına bir JPG içeren bir ZIP indirin; kullanmaya, paylaşmaya veya her yere yüklemeye hazır."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Sıkça Sorulan Sorular",
+        "items": [
+          {
+            "q": "PDF'i JPG'ye nasıl dönüştürürüm?",
+            "a": "PDF'inizi yukarıya yükleyin, “JPG'ye dönüştür”e tıklayın ve ZIP'i indirin: sayfa başına bir JPG görseli içerir. Tüm işlem yalnızca birkaç saniye sürer."
+          },
+          {
+            "q": "Hangi biçim ve yapıyı alırım?",
+            "a": "Sayfa sırasına göre adlandırılmış (page-1.jpg, page-2.jpg vb.), sayfa başına bir JPG içeren bir ZIP dosyası alırsınız."
+          },
+          {
+            "q": "Sayfa başına bir görsel mi?",
+            "a": "Evet. PDF'in her sayfası, orijinal belgeyle aynı sırada kendi JPG'sine işlenir."
+          },
+          {
+            "q": "Görsellerin çözünürlüğü nedir?",
+            "a": "Sayfalar yaklaşık 144 DPI'da işlenir; ekranda net görünür ve web, önizleme ve gömme için uygundur."
+          },
+          {
+            "q": "JPG mi PNG mi kullanmalıyım?",
+            "a": "JPG daha küçüktür ve fotoğraf veya gölgelendirme içeren sayfalar için idealdir. Net metin, çizgi, logo veya saydamlık için PDF'ten PNG'ye aracımızı kullanın."
+          },
+          {
+            "q": "Taranmış bir PDF'i dönüştürebilir miyim?",
+            "a": "Evet. Her sayfayı bir görsele işlediğimiz için taranmış veya yalnızca görüntü içeren PDF'ler, dijital olanlar kadar iyi dönüşür."
+          },
+          {
+            "q": "Taranmış bir PDF'i dönüştürebilir miyim?",
+            "a": "Dönüştürücü dijital, metin tabanlı PDF'ler ile en iyi şekilde çalışır. Taranmış veya yalnızca görüntü içeren PDF'lerin metin katmanı yoktur, bu nedenle henüz dönüştürülemeyebilirler — OCR desteği planlanıyor."
+          },
+          {
+            "q": "Dönüştürebileceğim PDF sayısında bir sınır var mı?",
+            "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Neden PDFConvertMe",
+        "intro": "Ücretsiz PDF'ten JPG'ye dönüştürücümüz PDF'inizin her sayfasını net bir JPG görseline işler ve bunları ZIP olarak geri verir, saniyeler içinde, doğrudan tarayıcınızda, hiçbir şey kurmadan ve dosyanızı asla paylaşmadan.",
+        "items": [
+          {
+            "title": "Gizli ve güvenli",
+            "text": "Her yükleme şifreli (SSL) bir bağlantı üzerinden geçer ve birkaç saat içinde otomatik olarak silinir. Dosyalarınızı kimse incelemez."
+          },
+          {
+            "title": "Hızlı ve doğru",
+            "text": "Dönüştürmeler saniyeler içinde biter ve tablolarınızı, düzeninizi ve biçimlendirmenizi mümkün olduğunca sadık biçimde korur."
+          },
+          {
+            "title": "Tamamen ücretsiz",
+            "text": "Her araç ücretsizdir — kayıt yok, abonelik yok, filigran yok ve gizli sınır yok."
+          },
+          {
+            "title": "Her cihazda çalışır",
+            "text": "PDFConvertMe tarayıcınızda çalışır, bu yüzden Windows, Mac, Linux, Android ve iOS'ta çalışır — hiçbir şey kurmadan."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Yaygın kullanım alanları",
+        "items": [
+          {
+            "title": "Web için görseller",
+            "text": "Bir PDF sayfasını web sitesinde, blogda veya sosyal medyada paylaşabileceğiniz bir JPG'ye dönüştürün."
+          },
+          {
+            "title": "Önizleme ve küçük resimler",
+            "text": "Tüm PDF'i göndermeden bir belgenin hızlı önizlemesini veya küçük resmini oluşturun."
+          },
+          {
+            "title": "Belgelere gömme",
+            "text": "Bir PDF sayfasını bir Word belgesine, slayta veya e-postaya basit bir görsel olarak yerleştirin."
+          },
+          {
+            "title": "Her yerde paylaşın",
+            "text": "Bir sayfayı, herkesin PDF okuyucu olmadan açabileceği bir görsel olarak gönderin."
+          },
+          {
+            "title": "Yalnızca görselin kabul edildiği yere yükleyin",
+            "text": "Bir sayfayı; JPG kabul eden ama PDF kabul etmeyen bir forma veya platforma gönderin."
+          },
+          {
+            "title": "Görsel arşiv",
+            "text": "Her sayfanın nasıl göründüğüne dair düz bir anlık görüntü saklayın."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "İpuçları ve sınırlamalar",
+        "items": [
+          {
+            "title": "Kalite",
+            "text": "Sayfalar yaklaşık 144 DPI'da işlenir: ekranda net ve çoğu kullanım için iyi. En net metin ve saydamlık için PDF'ten PNG'ye deneyin."
+          },
+          {
+            "title": "Sayfa başına bir görsel",
+            "text": "Her sayfa kendi JPG'si olur; tek bir ZIP dosyasında birlikte verilir."
+          },
+          {
+            "title": "Dosya boyutu",
+            "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+          },
+          {
+            "title": "Dosyalarınız silinir",
+            "text": "Yüklenen dosyalar aktarım sırasında şifrelenir ve birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+          }
+        ]
+      }
     }
   }
 }

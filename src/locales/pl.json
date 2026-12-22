@@ -28,7 +28,8 @@
     "flattenPdf": "Spłaszcz PDF",
     "extractPages": "Wyodrębnij strony",
     "watermarkPdf": "Znak wodny PDF",
-    "addPageNumbers": "Dodaj numery stron"
+    "addPageNumbers": "Dodaj numery stron",
+    "pdfToJpg": "PDF na JPG"
   },
   "footer": {
     "rights": "Wszelkie prawa zastrzeżone.",
@@ -167,6 +168,12 @@
           "id": "addPageNumbers",
           "name": "Dodaj numery stron",
           "description": "Numeruje każdą stronę na dole pliku PDF.",
+          "badge": "New"
+        },
+        {
+          "id": "pdfToJpg",
+          "name": "PDF na JPG",
+          "description": "Zamień każdą stronę PDF w wysokiej jakości obraz JPG.",
           "badge": "New"
         }
       ],
@@ -3025,6 +3032,150 @@
           {
             "title": "Gdzie trafiają numery",
             "text": "Każda strona otrzymuje numer wyśrodkowany na dole, pokazany jako pozycja strony spośród wszystkich — na przykład 3 / 12."
+          }
+        ]
+      }
+    },
+    "pdfToJpg": {
+      "slug": "pdf-to-jpg",
+      "title": "PDF na JPG — Darmowy konwerter PDF na obraz",
+      "metaDescription": "Konwertuj PDF na JPG online za darmo. Zamień każdą stronę PDF w wysokiej jakości obraz JPG w kilka sekund, bez instalacji i rejestracji. Szybko i bezpiecznie.",
+      "h1": "PDF na JPG ZA DARMO",
+      "subtitle": "Zamień każdą stronę PDF w wysokiej jakości obraz JPG w kilka sekund: za darmo, online i bezpiecznie.",
+      "uploader": {
+        "dropText": "Upuść tutaj plik PDF lub kliknij, aby przesłać",
+        "hint": "Maksymalny rozmiar pliku: 20 MB · Twój plik jest przetwarzany bezpiecznie",
+        "button": "Konwertuj na JPG",
+        "converting": "Konwertowanie PDF na JPG…",
+        "downloadReady": "Gotowe! Twoje obrazy JPG (ZIP) są gotowe.",
+        "download": "Pobierz ZIP",
+        "errorGeneric": "Coś poszło nie tak. Spróbuj ponownie.",
+        "errorFileType": "Wybierz plik PDF.",
+        "errorTooLarge": "Ten plik jest za duży. Maksymalny rozmiar to 20 MB."
+      },
+      "howTo": {
+        "heading": "Jak przekonwertować PDF na JPG za darmo",
+        "steps": [
+          {
+            "title": "Prześlij",
+            "text": "Wybierz plik PDF do konwersji. Przeciągnij go do pola powyżej lub wyszukaj na urządzeniu."
+          },
+          {
+            "title": "Konwertuj",
+            "text": "Kliknij „Konwertuj na JPG”, a nasze darmowe narzędzie wyrenderuje każdą stronę do wysokiej jakości obrazu JPG w kilka sekund."
+          },
+          {
+            "title": "Pobierz",
+            "text": "Pobierz plik ZIP z jednym JPG na stronę, gotowy do użycia, udostępnienia lub przesłania gdziekolwiek."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Najczęściej zadawane pytania",
+        "items": [
+          {
+            "q": "Jak przekonwertować PDF na JPG?",
+            "a": "Prześlij PDF powyżej, kliknij „Konwertuj na JPG” i pobierz ZIP: zawiera jeden obraz JPG na stronę. Cały proces trwa kilka sekund."
+          },
+          {
+            "q": "Jaki format i strukturę otrzymam?",
+            "a": "Otrzymasz plik ZIP z jednym JPG na stronę, nazwanym w kolejności stron (page-1.jpg, page-2.jpg itd.)."
+          },
+          {
+            "q": "Czy jest jeden obraz na stronę?",
+            "a": "Tak. Każda strona PDF jest renderowana do własnego JPG, w tej samej kolejności co oryginalny dokument."
+          },
+          {
+            "q": "Jaka jest rozdzielczość obrazów?",
+            "a": "Strony są renderowane w około 144 DPI, co jest ostre na ekranie i idealne do sieci, podglądów i osadzania."
+          },
+          {
+            "q": "Czy używać JPG czy PNG?",
+            "a": "JPG jest mniejszy i idealny do stron ze zdjęciami lub cieniowaniem. Dla ostrego tekstu, grafiki liniowej, logo lub przezroczystości użyj narzędzia PDF na PNG."
+          },
+          {
+            "q": "Czy mogę przekonwertować zeskanowany PDF?",
+            "a": "Tak. Ponieważ renderujemy każdą stronę do obrazu, zeskanowane lub wyłącznie obrazowe pliki PDF konwertują się tak samo dobrze jak cyfrowe."
+          },
+          {
+            "q": "Czy muszę coś instalować lub się rejestrować?",
+            "a": "Nie. PDFConvertMe działa w całości w Twojej przeglądarce – nie ma nic do pobrania ani instalowania, a konto ani rejestracja nie są wymagane."
+          },
+          {
+            "q": "Czy jest limit rozmiaru pliku?",
+            "a": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Dlaczego warto wybrać PDFConvertMe",
+        "intro": "Nasz darmowy konwerter PDF na JPG renderuje każdą stronę Twojego PDF do ostrego obrazu JPG i zwraca je w pliku ZIP, w kilka sekund, prosto w przeglądarce, bez instalowania czegokolwiek i bez udostępniania pliku.",
+        "items": [
+          {
+            "title": "Prywatnie i bezpiecznie",
+            "text": "Każdy plik jest przesyłany szyfrowanym połączeniem (SSL) i automatycznie usuwany w ciągu kilku godzin. Nikt nie przegląda Twoich plików."
+          },
+          {
+            "title": "Szybko i dokładnie",
+            "text": "Konwersje kończą się w kilka sekund i zachowują tabele, układ i formatowanie tak wiernie, jak to możliwe."
+          },
+          {
+            "title": "Całkowicie za darmo",
+            "text": "Każde narzędzie jest darmowe – bez rejestracji, bez subskrypcji, bez znaków wodnych i bez ukrytych limitów."
+          },
+          {
+            "title": "Działa na każdym urządzeniu",
+            "text": "PDFConvertMe działa w przeglądarce, więc działa w systemach Windows, Mac, Linux, Android i iOS – bez instalowania czegokolwiek."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Typowe zastosowania",
+        "items": [
+          {
+            "title": "Obrazy do sieci",
+            "text": "Zamień stronę PDF w JPG, który możesz opublikować na stronie, blogu lub w mediach społecznościowych."
+          },
+          {
+            "title": "Podglądy i miniatury",
+            "text": "Utwórz szybki podgląd lub miniaturę dokumentu bez wysyłania całego PDF."
+          },
+          {
+            "title": "Osadzanie w dokumentach",
+            "text": "Wstaw stronę PDF do dokumentu Word, slajdu lub e-maila jako zwykły obraz."
+          },
+          {
+            "title": "Udostępniaj wszędzie",
+            "text": "Wyślij stronę jako obraz, który każdy otworzy, bez czytnika PDF."
+          },
+          {
+            "title": "Przesyłaj tam, gdzie dozwolone są tylko obrazy",
+            "text": "Prześlij stronę do formularza lub platformy, która przyjmuje JPG, ale nie PDF."
+          },
+          {
+            "title": "Archiwum wizualne",
+            "text": "Zachowaj płaską migawkę tego, jak wygląda każda strona."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Wskazówki i ograniczenia",
+        "items": [
+          {
+            "title": "Jakość",
+            "text": "Strony są renderowane w około 144 DPI: ostre na ekranie i dobre do większości zastosowań. Dla najostrzejszego tekstu i przezroczystości wypróbuj PDF na PNG."
+          },
+          {
+            "title": "Jeden obraz na stronę",
+            "text": "Każda strona staje się własnym JPG, dostarczanym razem w jednym pliku ZIP."
+          },
+          {
+            "title": "Rozmiar pliku",
+            "text": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+          },
+          {
+            "title": "Twoje pliki są usuwane",
+            "text": "Przesłane pliki są szyfrowane podczas przesyłania i automatycznie usuwane z naszych serwerów w ciągu kilku godzin."
           }
         ]
       }

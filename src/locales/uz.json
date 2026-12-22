@@ -28,7 +28,8 @@
     "flattenPdf": "PDF tekislash",
     "extractPages": "Sahifalarni ajratish",
     "watermarkPdf": "PDF suv belgisi",
-    "addPageNumbers": "Sahifa raqamlari qo‘shish"
+    "addPageNumbers": "Sahifa raqamlari qo‘shish",
+    "pdfToJpg": "PDF'dan JPG'ga"
   },
   "footer": {
     "rights": "Barcha huquqlar himoyalangan.",
@@ -167,6 +168,12 @@
           "id": "addPageNumbers",
           "name": "Sahifa raqamlari qo‘shish",
           "description": "PDF'ingizning pastki qismida har bir sahifani raqamlaydi.",
+          "badge": "New"
+        },
+        {
+          "id": "pdfToJpg",
+          "name": "PDF'dan JPG'ga",
+          "description": "PDF'ning har bir sahifasini yuqori sifatli JPG rasmiga aylantiring.",
           "badge": "New"
         }
       ],
@@ -3025,6 +3032,150 @@
           {
             "title": "Raqamlar qayerda bo'ladi",
             "text": "Har bir sahifa pastki qismida markazlashtirilgan raqam oladi, u sahifaning umumiy sondan o'rni sifatida ko'rsatiladi — masalan 3 / 12."
+          }
+        ]
+      }
+    },
+    "pdfToJpg": {
+      "slug": "pdf-to-jpg",
+      "title": "PDF'dan JPG'ga — Bepul PDF'dan rasmga o'tkazgich",
+      "metaDescription": "PDF'ni onlayn bepul JPG'ga aylantiring. PDF'ning har bir sahifasini bir necha soniyada yuqori sifatli JPG rasmiga aylantiring, o'rnatishsiz va ro'yxatdan o'tishsiz. Tez va xavfsiz.",
+      "h1": "PDF'dan JPG'ga BEPUL",
+      "subtitle": "PDF'ingizning har bir sahifasini bir necha soniyada yuqori sifatli JPG rasmiga aylantiring: bepul, onlayn va xavfsiz.",
+      "uploader": {
+        "dropText": "PDF faylni shu yerga tashlang yoki yuklash uchun bosing",
+        "hint": "Maksimal fayl hajmi: 20 MB · Faylingiz xavfsiz qayta ishlanadi",
+        "button": "JPG'ga aylantirish",
+        "converting": "PDF'ingiz JPG'ga aylantirilmoqda…",
+        "downloadReady": "Tayyor! JPG rasmlaringiz (ZIP) tayyor.",
+        "download": "ZIP yuklab olish",
+        "errorGeneric": "Xatolik yuz berdi. Qayta urinib ko'ring.",
+        "errorFileType": "PDF faylni tanlang.",
+        "errorTooLarge": "Bu fayl juda katta. Maksimal hajmi 20 MB."
+      },
+      "howTo": {
+        "heading": "PDF'ni JPG'ga bepul qanday aylantirish mumkin",
+        "steps": [
+          {
+            "title": "Yuklash",
+            "text": "Aylantirmoqchi bo'lgan PDF'ni tanlang. Uni yuqoridagi katakka torting yoki qurilmangizdan ko'rib chiqing."
+          },
+          {
+            "title": "Aylantirish",
+            "text": "“JPG'ga aylantirish” tugmasini bosing, bepul vositamiz har bir sahifani bir necha soniyada yuqori sifatli JPG rasmiga render qiladi."
+          },
+          {
+            "title": "Yuklab olish",
+            "text": "Har sahifaga bitta JPG bo'lgan ZIP'ni yuklab oling, ishlatishga, ulashishga yoki istalgan joyga yuklashga tayyor."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Savol-javob",
+        "items": [
+          {
+            "q": "PDF'ni JPG'ga qanday aylantiraman?",
+            "a": "PDF'ingizni yuqoriga yuklang, “JPG'ga aylantirish” tugmasini bosing va ZIP'ni yuklab oling: unda har sahifaga bitta JPG rasmi bor. Butun jarayon bir necha soniya oladi."
+          },
+          {
+            "q": "Qanday format va tuzilma olaman?",
+            "a": "Har sahifaga bitta JPG bo'lgan, sahifa tartibida nomlangan (page-1.jpg, page-2.jpg va hokazo) ZIP faylini olasiz."
+          },
+          {
+            "q": "Har sahifaga bitta rasmmi?",
+            "a": "Ha. PDF'ning har bir sahifasi asl hujjatdagi tartibda o'z JPG'siga render qilinadi."
+          },
+          {
+            "q": "Rasmlar qanday o'lchamda?",
+            "a": "Sahifalar taxminan 144 DPI'da render qilinadi, bu ekranda aniq va veb, oldindan ko'rish hamda joylashtirish uchun mos."
+          },
+          {
+            "q": "JPG yoki PNG ishlataymi?",
+            "a": "JPG kichikroq va foto yoki soyali sahifalar uchun ideal. Aniq matn, chiziqlar, logotiplar yoki shaffoflik uchun PDF'dan PNG'ga vositamizdan foydalaning."
+          },
+          {
+            "q": "Skanerlangan PDF'ni aylantira olamanmi?",
+            "a": "Ha. Biz har bir sahifani rasmga render qilganimiz uchun skanerlangan yoki faqat rasmli PDF'lar raqamli PDF'lar kabi yaxshi aylanadi."
+          },
+          {
+            "q": "Biror narsa o'rnatishim yoki ro'yxatdan o'tishim kerakmi?",
+            "a": "Yo'q. PDFConvertMe to'liq brauzeringizda ishlaydi — yuklab olish yoki o'rnatish uchun hech narsa yo'q, hisob yoki ro'yxatdan o'tish talab qilinmaydi."
+          },
+          {
+            "q": "Fayl hajmi chegarasi bormi?",
+            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Nega PDFConvertMe",
+        "intro": "Bizning bepul PDF'dan JPG'ga o'tkazgichimiz PDF'ingizning har bir sahifasini aniq JPG rasmiga render qiladi va ularni ZIP sifatida qaytaradi, bir necha soniyada, to'g'ridan-to'g'ri brauzerda, hech narsa o'rnatmasdan va faylingizni hech qachon ulashmasdan.",
+        "items": [
+          {
+            "title": "Maxfiy va xavfsiz",
+            "text": "Har bir yuklash shifrlangan (SSL) ulanish orqali o'tadi va bir necha soat ichida avtomatik o'chiriladi. Fayllaringizni hech kim ko'rib chiqmaydi."
+          },
+          {
+            "title": "Tez va aniq",
+            "text": "O'tkazishlar bir necha soniyada tugaydi va jadvallaringiz, tartibingiz va formatlashni imkon qadar aniq saqlaydi."
+          },
+          {
+            "title": "To'liq bepul",
+            "text": "Har bir vosita bepul — ro'yxatdan o'tishsiz, obunasiz, suv belgisisiz va yashirin cheklovlarsiz."
+          },
+          {
+            "title": "Har qanday qurilmada ishlaydi",
+            "text": "PDFConvertMe brauzeringizda ishlaydi, shuning uchun Windows, Mac, Linux, Android va iOS'da ishlaydi — hech narsa o'rnatmasdan."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Keng tarqalgan foydalanish holatlari",
+        "items": [
+          {
+            "title": "Veb uchun rasmlar",
+            "text": "PDF sahifasini veb-sayt, blog yoki ijtimoiy tarmoqqa joylashingiz mumkin bo'lgan JPG'ga aylantiring."
+          },
+          {
+            "title": "Oldindan ko'rish va eskizlar",
+            "text": "Butun PDF'ni yubormasdan hujjatning tezkor oldindan ko'rinishini yoki eskizini yarating."
+          },
+          {
+            "title": "Hujjatlarga joylashtirish",
+            "text": "PDF sahifasini Word hujjati, slayd yoki e-pochtaga oddiy rasm sifatida joylashtiring."
+          },
+          {
+            "title": "Istalgan joyda ulashing",
+            "text": "Sahifani PDF o'quvchisiz har kim ocha oladigan rasm sifatida yuboring."
+          },
+          {
+            "title": "Faqat rasm ruxsat etilgan joyga yuklang",
+            "text": "Sahifani JPG qabul qiladigan, lekin PDF qabul qilmaydigan forma yoki platformaga yuboring."
+          },
+          {
+            "title": "Vizual arxiv",
+            "text": "Har bir sahifa qanday ko'rinishining tekis nusxasini saqlang."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Maslahatlar va cheklovlar",
+        "items": [
+          {
+            "title": "Sifat",
+            "text": "Sahifalar taxminan 144 DPI'da render qilinadi: ekranda aniq va ko'p maqsadlar uchun yaxshi. Eng aniq matn va shaffoflik uchun PDF'dan PNG'ga sinab ko'ring."
+          },
+          {
+            "title": "Har sahifaga bitta rasm",
+            "text": "Har bir sahifa o'zining JPG'siga aylanadi, bitta ZIP faylida birga beriladi."
+          },
+          {
+            "title": "Fayl hajmi",
+            "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+          },
+          {
+            "title": "Fayllaringiz o'chiriladi",
+            "text": "Yuklangan fayllar uzatish vaqtida shifrlanadi va bir necha soat ichida serverlarimizdan avtomatik o'chiriladi."
           }
         ]
       }

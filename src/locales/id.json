@@ -28,7 +28,8 @@
     "flattenPdf": "Ratakan PDF",
     "extractPages": "Ekstrak Halaman",
     "watermarkPdf": "Tanda Air PDF",
-    "addPageNumbers": "Tambah Nomor Halaman"
+    "addPageNumbers": "Tambah Nomor Halaman",
+    "pdfToJpg": "PDF ke JPG"
   },
   "footer": {
     "rights": "Semua hak dilindungi.",
@@ -167,6 +168,12 @@
           "id": "addPageNumbers",
           "name": "Tambah Nomor Halaman",
           "description": "Memberi nomor pada setiap halaman di bagian bawah PDF Anda.",
+          "badge": "New"
+        },
+        {
+          "id": "pdfToJpg",
+          "name": "PDF ke JPG",
+          "description": "Ubah setiap halaman PDF menjadi gambar JPG berkualitas tinggi.",
           "badge": "New"
         }
       ],
@@ -3025,6 +3032,150 @@
           {
             "title": "Letak nomor",
             "text": "Tiap halaman mendapat nomor di tengah bagian bawah, ditampilkan sebagai posisi halaman dari total — misalnya 3 / 12."
+          }
+        ]
+      }
+    },
+    "pdfToJpg": {
+      "slug": "pdf-to-jpg",
+      "title": "PDF ke JPG — Konverter PDF ke Gambar Gratis",
+      "metaDescription": "Konversi PDF ke JPG online gratis. Ubah setiap halaman PDF menjadi gambar JPG berkualitas tinggi dalam hitungan detik, tanpa pemasangan atau pendaftaran. Cepat dan aman.",
+      "h1": "PDF ke JPG GRATIS",
+      "subtitle": "Ubah setiap halaman PDF Anda menjadi gambar JPG berkualitas tinggi dalam hitungan detik: gratis, online, dan aman.",
+      "uploader": {
+        "dropText": "Letakkan PDF Anda di sini atau klik untuk mengunggah",
+        "hint": "Ukuran file maksimum: 20 MB · File Anda diproses dengan aman",
+        "button": "Konversi ke JPG",
+        "converting": "Mengonversi PDF Anda ke JPG…",
+        "downloadReady": "Selesai! Gambar JPG Anda (ZIP) sudah siap.",
+        "download": "Unduh ZIP",
+        "errorGeneric": "Terjadi kesalahan. Silakan coba lagi.",
+        "errorFileType": "Silakan pilih file PDF.",
+        "errorTooLarge": "File itu terlalu besar. Ukuran maksimum adalah 20 MB."
+      },
+      "howTo": {
+        "heading": "Cara Mengonversi PDF ke JPG Gratis",
+        "steps": [
+          {
+            "title": "Unggah",
+            "text": "Pilih PDF yang ingin Anda konversi. Seret ke kotak di atas atau telusuri dari perangkat Anda."
+          },
+          {
+            "title": "Konversi",
+            "text": "Klik “Konversi ke JPG” dan alat gratis kami merender setiap halaman menjadi gambar JPG berkualitas tinggi dalam hitungan detik."
+          },
+          {
+            "title": "Unduh",
+            "text": "Unduh ZIP berisi satu JPG per halaman, siap digunakan, dibagikan, atau diunggah di mana saja."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Pertanyaan yang Sering Diajukan",
+        "items": [
+          {
+            "q": "Bagaimana cara mengonversi PDF ke JPG?",
+            "a": "Unggah PDF Anda di atas, klik “Konversi ke JPG”, dan unduh ZIP: berisi satu gambar JPG per halaman. Seluruh proses hanya beberapa detik."
+          },
+          {
+            "q": "Format dan struktur apa yang saya dapat?",
+            "a": "Anda mendapat berkas ZIP dengan satu JPG per halaman, dinamai dalam urutan halaman (page-1.jpg, page-2.jpg, dan seterusnya)."
+          },
+          {
+            "q": "Apakah satu gambar per halaman?",
+            "a": "Ya. Setiap halaman PDF dirender menjadi JPG tersendiri, dalam urutan yang sama dengan dokumen asli."
+          },
+          {
+            "q": "Berapa resolusi gambarnya?",
+            "a": "Halaman dirender pada sekitar 144 DPI, yang tampak tajam di layar dan cocok untuk web, pratinjau, dan penyematan."
+          },
+          {
+            "q": "Sebaiknya pakai JPG atau PNG?",
+            "a": "JPG lebih kecil dan ideal untuk halaman berisi foto atau gradasi. Untuk teks tajam, garis, logo, atau transparansi, gunakan alat PDF ke PNG kami."
+          },
+          {
+            "q": "Bisakah saya mengonversi PDF hasil pindaian?",
+            "a": "Ya. Karena kami merender setiap halaman menjadi gambar, PDF hasil pindaian atau hanya gambar terkonversi sama baiknya dengan yang digital."
+          },
+          {
+            "q": "Apakah saya perlu memasang sesuatu atau mendaftar?",
+            "a": "Tidak. PDFConvertMe berjalan sepenuhnya di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
+          },
+          {
+            "q": "Apakah ada batas ukuran berkas?",
+            "a": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Mengapa memakai PDFConvertMe",
+        "intro": "Konverter PDF ke JPG gratis kami merender setiap halaman PDF Anda menjadi gambar JPG yang tajam dan mengembalikannya sebagai ZIP, dalam hitungan detik, langsung di peramban, tanpa memasang apa pun dan tanpa membagikan berkas Anda.",
+        "items": [
+          {
+            "title": "Privat dan aman",
+            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau berkas Anda."
+          },
+          {
+            "title": "Cepat dan akurat",
+            "text": "Konversi selesai dalam hitungan detik dan mempertahankan tabel, tata letak, dan format Anda sesetia mungkin."
+          },
+          {
+            "title": "Sepenuhnya gratis",
+            "text": "Setiap alat gratis tanpa pendaftaran, tanpa langganan, tanpa tanda air, dan tanpa batas tersembunyi."
+          },
+          {
+            "title": "Berfungsi di semua perangkat",
+            "text": "PDFConvertMe berjalan di peramban Anda, jadi berfungsi di Windows, Mac, Linux, Android, dan iOS — tanpa memasang apa pun."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Kasus penggunaan umum",
+        "items": [
+          {
+            "title": "Gambar untuk web",
+            "text": "Ubah halaman PDF menjadi JPG yang bisa Anda posting di situs web, blog, atau media sosial."
+          },
+          {
+            "title": "Pratinjau dan thumbnail",
+            "text": "Buat pratinjau atau thumbnail cepat dari dokumen tanpa mengirim seluruh PDF."
+          },
+          {
+            "title": "Sematkan di dokumen",
+            "text": "Taruh halaman PDF ke dokumen Word, slide, atau email sebagai gambar biasa."
+          },
+          {
+            "title": "Bagikan di mana saja",
+            "text": "Kirim halaman sebagai gambar yang bisa dibuka siapa saja, tanpa pembaca PDF."
+          },
+          {
+            "title": "Unggah di tempat yang hanya menerima gambar",
+            "text": "Kirim halaman ke formulir atau platform yang menerima JPG tapi bukan PDF."
+          },
+          {
+            "title": "Arsip visual",
+            "text": "Simpan snapshot datar tentang tampilan setiap halaman."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips dan batasan",
+        "items": [
+          {
+            "title": "Kualitas",
+            "text": "Halaman dirender pada sekitar 144 DPI: tajam di layar dan baik untuk sebagian besar kebutuhan. Untuk teks paling tajam dan transparansi, coba PDF ke PNG."
+          },
+          {
+            "title": "Satu gambar per halaman",
+            "text": "Setiap halaman menjadi JPG tersendiri, dikirim bersama dalam satu berkas ZIP."
+          },
+          {
+            "title": "Ukuran berkas",
+            "text": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+          },
+          {
+            "title": "Berkas Anda dihapus",
+            "text": "Berkas yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
           }
         ]
       }

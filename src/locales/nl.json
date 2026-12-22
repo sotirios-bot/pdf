@@ -28,7 +28,8 @@
     "flattenPdf": "PDF afvlakken",
     "extractPages": "Pagina's extraheren",
     "watermarkPdf": "PDF-watermerk",
-    "addPageNumbers": "Paginanummers toevoegen"
+    "addPageNumbers": "Paginanummers toevoegen",
+    "pdfToJpg": "PDF naar JPG"
   },
   "footer": {
     "rights": "Alle rechten voorbehouden.",
@@ -167,6 +168,12 @@
           "id": "addPageNumbers",
           "name": "Paginanummers toevoegen",
           "description": "Nummert elke pagina onderaan je PDF.",
+          "badge": "New"
+        },
+        {
+          "id": "pdfToJpg",
+          "name": "PDF naar JPG",
+          "description": "Maak van elke PDF-pagina een JPG-afbeelding van hoge kwaliteit.",
           "badge": "New"
         }
       ],
@@ -3025,6 +3032,150 @@
           {
             "title": "Waar de nummers staan",
             "text": "Elke pagina krijgt onderaan een gecentreerd nummer, weergegeven als de positie van de pagina van het totaal — bijvoorbeeld 3 / 12."
+          }
+        ]
+      }
+    },
+    "pdfToJpg": {
+      "slug": "pdf-to-jpg",
+      "title": "PDF naar JPG — Gratis PDF-naar-afbeelding-converter",
+      "metaDescription": "Zet PDF gratis online om naar JPG. Maak van elke pagina van een PDF in enkele seconden een JPG-afbeelding van hoge kwaliteit, zonder installatie of registratie. Snel en veilig.",
+      "h1": "PDF naar JPG GRATIS",
+      "subtitle": "Maak van elke pagina van je PDF in enkele seconden een JPG-afbeelding van hoge kwaliteit: gratis, online en veilig.",
+      "uploader": {
+        "dropText": "Sleep je PDF hierheen of klik om te uploaden",
+        "hint": "Maximale bestandsgrootte: 20 MB · Je bestand wordt veilig verwerkt",
+        "button": "Omzetten naar JPG",
+        "converting": "Je PDF wordt omgezet naar JPG…",
+        "downloadReady": "Klaar! Je JPG-afbeeldingen (ZIP) staan klaar.",
+        "download": "ZIP downloaden",
+        "errorGeneric": "Er ging iets mis. Probeer het opnieuw.",
+        "errorFileType": "Kies een PDF-bestand.",
+        "errorTooLarge": "Dat bestand is te groot. De maximale grootte is 20 MB."
+      },
+      "howTo": {
+        "heading": "Hoe zet je een PDF gratis om naar JPG",
+        "steps": [
+          {
+            "title": "Uploaden",
+            "text": "Kies de PDF die je wilt omzetten. Sleep hem naar het vak hierboven of blader op je apparaat."
+          },
+          {
+            "title": "Omzetten",
+            "text": "Klik op “Omzetten naar JPG” en onze gratis tool rendert elke pagina in enkele seconden tot een JPG-afbeelding van hoge kwaliteit."
+          },
+          {
+            "title": "Downloaden",
+            "text": "Download een ZIP met één JPG per pagina, klaar om te gebruiken, te delen of overal te uploaden."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Veelgestelde vragen",
+        "items": [
+          {
+            "q": "Hoe zet ik een PDF om naar JPG?",
+            "a": "Upload je PDF hierboven, klik op “Omzetten naar JPG” en download de ZIP: die bevat één JPG-afbeelding per pagina. Het hele proces duurt enkele seconden."
+          },
+          {
+            "q": "Welk formaat en welke structuur krijg ik?",
+            "a": "Je krijgt een ZIP-bestand met één JPG per pagina, benoemd op paginavolgorde (page-1.jpg, page-2.jpg, enzovoort)."
+          },
+          {
+            "q": "Is het één afbeelding per pagina?",
+            "a": "Ja. Elke pagina van de PDF wordt gerenderd tot een eigen JPG, in dezelfde volgorde als het originele document."
+          },
+          {
+            "q": "Welke resolutie hebben de afbeeldingen?",
+            "a": "Pagina's worden gerenderd op ongeveer 144 DPI, wat scherp is op het scherm en geschikt voor web, previews en insluiten."
+          },
+          {
+            "q": "Moet ik JPG of PNG gebruiken?",
+            "a": "JPG is kleiner en ideaal voor pagina's met foto's of verlopen. Voor scherpe tekst, lijnen, logo's of transparantie gebruik je onze PDF-naar-PNG-tool."
+          },
+          {
+            "q": "Kan ik een gescande PDF omzetten?",
+            "a": "Ja. Omdat we elke pagina tot een afbeelding renderen, worden gescande of alleen-afbeelding-PDF's net zo goed omgezet als digitale."
+          },
+          {
+            "q": "Moet ik iets installeren of me aanmelden?",
+            "a": "Nee. PDFConvertMe draait volledig in je browser — er is niets te downloaden of te installeren, en er is geen account of aanmelding nodig."
+          },
+          {
+            "q": "Is er een limiet voor de bestandsgrootte?",
+            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Waarom PDFConvertMe",
+        "intro": "Onze gratis PDF-naar-JPG-converter rendert elke pagina van je PDF tot een scherpe JPG-afbeelding en geeft ze terug als ZIP, in enkele seconden, direct in je browser, zonder iets te installeren en zonder je bestand te delen.",
+        "items": [
+          {
+            "title": "Privé en veilig",
+            "text": "Elke upload gaat over een versleutelde (SSL) verbinding en wordt binnen enkele uren automatisch verwijderd. Niemand bekijkt je bestanden."
+          },
+          {
+            "title": "Snel en nauwkeurig",
+            "text": "Conversies zijn in enkele seconden klaar en behouden je tabellen, lay-out en opmaak zo getrouw mogelijk."
+          },
+          {
+            "title": "Helemaal gratis",
+            "text": "Elke tool is gratis, zonder aanmelden, zonder abonnement, zonder watermerken en zonder verborgen limieten."
+          },
+          {
+            "title": "Werkt op elk apparaat",
+            "text": "PDFConvertMe draait in je browser, dus het werkt op Windows, Mac, Linux, Android en iOS — zonder iets te installeren."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Veelvoorkomende toepassingen",
+        "items": [
+          {
+            "title": "Afbeeldingen voor het web",
+            "text": "Maak van een PDF-pagina een JPG die je op een website, blog of social media kunt plaatsen."
+          },
+          {
+            "title": "Voorbeelden en thumbnails",
+            "text": "Maak een snelle preview of thumbnail van een document zonder de hele PDF te sturen."
+          },
+          {
+            "title": "Insluiten in documenten",
+            "text": "Plaats een PDF-pagina als eenvoudige afbeelding in een Word-document, dia of e-mail."
+          },
+          {
+            "title": "Overal delen",
+            "text": "Stuur een pagina als afbeelding die iedereen kan openen, zonder PDF-lezer."
+          },
+          {
+            "title": "Uploaden waar alleen afbeeldingen mogen",
+            "text": "Dien een pagina in bij een formulier of platform dat JPG maar geen PDF accepteert."
+          },
+          {
+            "title": "Visueel archief",
+            "text": "Bewaar een platte momentopname van hoe elke pagina eruitziet."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips en beperkingen",
+        "items": [
+          {
+            "title": "Kwaliteit",
+            "text": "Pagina's worden gerenderd op ongeveer 144 DPI: scherp op het scherm en goed voor de meeste doeleinden. Voor de scherpste tekst en transparantie gebruik je PDF naar PNG."
+          },
+          {
+            "title": "Eén afbeelding per pagina",
+            "text": "Elke pagina wordt een eigen JPG, samen geleverd in één ZIP-bestand."
+          },
+          {
+            "title": "Bestandsgrootte",
+            "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+          },
+          {
+            "title": "Je bestanden worden verwijderd",
+            "text": "Geüploade bestanden worden tijdens het versturen versleuteld en binnen enkele uren automatisch van onze servers verwijderd."
           }
         ]
       }

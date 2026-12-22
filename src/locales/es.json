@@ -28,7 +28,8 @@
     "flattenPdf": "Aplanar PDF",
     "extractPages": "Extraer páginas",
     "watermarkPdf": "Marca de agua PDF",
-    "addPageNumbers": "Añadir números de página"
+    "addPageNumbers": "Añadir números de página",
+    "pdfToJpg": "PDF a JPG"
   },
   "footer": {
     "rights": "Todos los derechos reservados.",
@@ -167,6 +168,12 @@
           "id": "addPageNumbers",
           "name": "Añadir números de página",
           "description": "Numera todas las páginas en la parte inferior de tu PDF.",
+          "badge": "New"
+        },
+        {
+          "id": "pdfToJpg",
+          "name": "PDF a JPG",
+          "description": "Convierte cada página de PDF en una imagen JPG de alta calidad.",
           "badge": "New"
         }
       ],
@@ -3025,6 +3032,150 @@
           {
             "title": "Dónde van los números",
             "text": "Cada página recibe un número centrado en la parte inferior, mostrado como la posición de la página sobre el total, por ejemplo 3 / 12."
+          }
+        ]
+      }
+    },
+    "pdfToJpg": {
+      "slug": "pdf-to-jpg",
+      "title": "PDF a JPG — Convertidor de PDF a imagen gratis",
+      "metaDescription": "Convierte PDF a JPG online gratis. Convierte cada página de un PDF en una imagen JPG de alta calidad en segundos, sin instalar nada ni registrarte. Rápido y seguro.",
+      "h1": "PDF a JPG GRATIS",
+      "subtitle": "Convierte cada página de tu PDF en una imagen JPG de alta calidad en segundos: gratis, online y seguro.",
+      "uploader": {
+        "dropText": "Suelta tu PDF aquí o haz clic para subirlo",
+        "hint": "Tamaño máximo de archivo: 20 MB · Tu archivo se procesa de forma segura",
+        "button": "Convertir a JPG",
+        "converting": "Convirtiendo tu PDF a JPG…",
+        "downloadReady": "¡Listo! Tus imágenes JPG (ZIP) están preparadas.",
+        "download": "Descargar ZIP",
+        "errorGeneric": "Algo salió mal. Inténtalo de nuevo.",
+        "errorFileType": "Elige un archivo PDF.",
+        "errorTooLarge": "Ese archivo es demasiado grande. El tamaño máximo es 20 MB."
+      },
+      "howTo": {
+        "heading": "Cómo convertir PDF a JPG gratis",
+        "steps": [
+          {
+            "title": "Subir",
+            "text": "Selecciona el PDF que quieras convertir. Arrástralo al recuadro de arriba o búscalo en tu dispositivo."
+          },
+          {
+            "title": "Convertir",
+            "text": "Haz clic en «Convertir a JPG» y nuestra herramienta gratuita renderiza cada página a una imagen JPG de alta calidad en segundos."
+          },
+          {
+            "title": "Descargar",
+            "text": "Descarga un ZIP con un JPG por página, listo para usar, compartir o subir donde quieras."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Preguntas frecuentes",
+        "items": [
+          {
+            "q": "¿Cómo convierto un PDF a JPG?",
+            "a": "Sube tu PDF arriba, haz clic en «Convertir a JPG» y descarga el ZIP: contiene una imagen JPG por página. Todo el proceso tarda unos segundos."
+          },
+          {
+            "q": "¿Qué formato y estructura obtengo?",
+            "a": "Obtienes un archivo ZIP con un JPG por página, nombrados en orden de página (page-1.jpg, page-2.jpg, etc.)."
+          },
+          {
+            "q": "¿Hay una imagen por página?",
+            "a": "Sí. Cada página del PDF se renderiza a su propio JPG, en el mismo orden que el documento original."
+          },
+          {
+            "q": "¿Qué resolución tienen las imágenes?",
+            "a": "Las páginas se renderizan a unos 144 PPP, que se ve nítido en pantalla y es ideal para la web, vistas previas e inserciones."
+          },
+          {
+            "q": "¿Debo usar JPG o PNG?",
+            "a": "El JPG es más pequeño e ideal para páginas con fotos o sombreados. Para texto nítido, líneas, logotipos o transparencia, usa nuestra herramienta PDF a PNG."
+          },
+          {
+            "q": "¿Puedo convertir un PDF escaneado?",
+            "a": "Sí. Como renderizamos cada página a una imagen, los PDF escaneados o solo de imagen se convierten igual de bien que los digitales."
+          },
+          {
+            "q": "¿Necesito instalar algo o registrarme?",
+            "a": "No. PDFConvertMe se ejecuta por completo en tu navegador: no hay nada que descargar ni instalar, y no se necesita ninguna cuenta ni registro."
+          },
+          {
+            "q": "¿Hay un límite de tamaño de archivo?",
+            "a": "Cada archivo puede tener hasta 20 MB. Al combinar varios PDF, el total combinado puede ser de hasta 40 MB."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Por qué usar PDFConvertMe",
+        "intro": "Nuestro convertidor gratuito de PDF a JPG renderiza cada página de tu PDF en una imagen JPG nítida y te las devuelve en un ZIP, en segundos, en tu navegador, sin instalar nada y sin compartir tu archivo.",
+        "items": [
+          {
+            "title": "Privado y seguro",
+            "text": "Cada subida viaja por una conexión cifrada (SSL) y se elimina automáticamente en unas horas. Nadie revisa tus archivos."
+          },
+          {
+            "title": "Rápido y preciso",
+            "text": "Las conversiones terminan en segundos y conservan tus tablas, diseño y formato con la mayor fidelidad posible."
+          },
+          {
+            "title": "Totalmente gratis",
+            "text": "Todas las herramientas son gratis, sin registro, sin suscripción, sin marcas de agua y sin límites ocultos."
+          },
+          {
+            "title": "Funciona en todos los dispositivos",
+            "text": "PDFConvertMe se ejecuta en tu navegador, así que funciona en Windows, Mac, Linux, Android e iOS, sin instalar nada."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Casos de uso habituales",
+        "items": [
+          {
+            "title": "Imágenes para la web",
+            "text": "Convierte una página de PDF en un JPG que puedas publicar en una web, un blog o redes sociales."
+          },
+          {
+            "title": "Vistas previas y miniaturas",
+            "text": "Crea una vista previa o miniatura rápida de un documento sin enviar todo el PDF."
+          },
+          {
+            "title": "Insertar en documentos",
+            "text": "Coloca una página de PDF en un documento de Word, una diapositiva o un correo como una simple imagen."
+          },
+          {
+            "title": "Compartir en cualquier parte",
+            "text": "Envía una página como imagen que cualquiera pueda abrir, sin necesidad de un lector de PDF."
+          },
+          {
+            "title": "Subir donde solo se permiten imágenes",
+            "text": "Envía una página a un formulario o plataforma que acepte JPG pero no PDF."
+          },
+          {
+            "title": "Archivo visual",
+            "text": "Guarda una instantánea plana del aspecto de cada página."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Consejos y limitaciones",
+        "items": [
+          {
+            "title": "Calidad",
+            "text": "Las páginas se renderizan a unos 144 PPP: nítidas en pantalla y válidas para la mayoría de usos. Para el texto más nítido y la transparencia, prueba PDF a PNG."
+          },
+          {
+            "title": "Una imagen por página",
+            "text": "Cada página se convierte en su propio JPG, entregados juntos en un único archivo ZIP."
+          },
+          {
+            "title": "Tamaño de archivo",
+            "text": "Cada archivo puede tener hasta 20 MB. Al combinar varios PDF, el total combinado puede ser de hasta 40 MB."
+          },
+          {
+            "title": "Tus archivos se eliminan",
+            "text": "Los archivos subidos se cifran en tránsito y se eliminan automáticamente de nuestros servidores en unas horas."
           }
         ]
       }

@@ -28,7 +28,8 @@
     "flattenPdf": "Làm phẳng PDF",
     "extractPages": "Trích xuất trang",
     "watermarkPdf": "Hình mờ PDF",
-    "addPageNumbers": "Thêm số trang"
+    "addPageNumbers": "Thêm số trang",
+    "pdfToJpg": "PDF sang JPG"
   },
   "footer": {
     "rights": "Bảo lưu mọi quyền.",
@@ -167,6 +168,12 @@
           "id": "addPageNumbers",
           "name": "Thêm số trang",
           "description": "Đánh số mọi trang ở cuối PDF của bạn.",
+          "badge": "New"
+        },
+        {
+          "id": "pdfToJpg",
+          "name": "PDF sang JPG",
+          "description": "Biến mỗi trang PDF thành ảnh JPG chất lượng cao.",
           "badge": "New"
         }
       ],
@@ -3025,6 +3032,150 @@
           {
             "title": "Số nằm ở đâu",
             "text": "Mỗi trang nhận một số căn giữa ở cuối, hiển thị dưới dạng vị trí của trang trên tổng số — ví dụ 3 / 12."
+          }
+        ]
+      }
+    },
+    "pdfToJpg": {
+      "slug": "pdf-to-jpg",
+      "title": "PDF sang JPG — Trình chuyển PDF sang ảnh miễn phí",
+      "metaDescription": "Chuyển PDF sang JPG trực tuyến miễn phí. Biến mỗi trang PDF thành ảnh JPG chất lượng cao trong vài giây, không cần cài đặt hay đăng ký. Nhanh và an toàn.",
+      "h1": "PDF sang JPG MIỄN PHÍ",
+      "subtitle": "Biến mỗi trang PDF của bạn thành ảnh JPG chất lượng cao trong vài giây: miễn phí, trực tuyến và an toàn.",
+      "uploader": {
+        "dropText": "Thả tệp PDF của bạn vào đây hoặc nhấp để tải lên",
+        "hint": "Kích thước tệp tối đa: 20 MB · Tệp của bạn được xử lý an toàn",
+        "button": "Chuyển sang JPG",
+        "converting": "Đang chuyển PDF của bạn sang JPG…",
+        "downloadReady": "Xong! Ảnh JPG của bạn (ZIP) đã sẵn sàng.",
+        "download": "Tải ZIP",
+        "errorGeneric": "Đã xảy ra lỗi. Vui lòng thử lại.",
+        "errorFileType": "Vui lòng chọn một tệp PDF.",
+        "errorTooLarge": "Tệp đó quá lớn. Kích thước tối đa là 20 MB."
+      },
+      "howTo": {
+        "heading": "Cách chuyển PDF sang JPG miễn phí",
+        "steps": [
+          {
+            "title": "Tải lên",
+            "text": "Chọn tệp PDF bạn muốn chuyển. Kéo thả vào ô bên trên hoặc duyệt từ thiết bị của bạn."
+          },
+          {
+            "title": "Chuyển đổi",
+            "text": "Nhấp “Chuyển sang JPG” và công cụ miễn phí của chúng tôi kết xuất mỗi trang thành ảnh JPG chất lượng cao trong vài giây."
+          },
+          {
+            "title": "Tải về",
+            "text": "Tải một tệp ZIP chứa một ảnh JPG mỗi trang, sẵn sàng để dùng, chia sẻ hay tải lên bất cứ đâu."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Câu hỏi thường gặp",
+        "items": [
+          {
+            "q": "Làm sao để chuyển PDF sang JPG?",
+            "a": "Tải PDF lên ở trên, nhấp “Chuyển sang JPG” và tải tệp ZIP: nó chứa một ảnh JPG mỗi trang. Toàn bộ quá trình chỉ mất vài giây."
+          },
+          {
+            "q": "Tôi nhận được định dạng và cấu trúc nào?",
+            "a": "Bạn nhận được một tệp ZIP với một JPG mỗi trang, đặt tên theo thứ tự trang (page-1.jpg, page-2.jpg, v.v.)."
+          },
+          {
+            "q": "Có phải một ảnh mỗi trang không?",
+            "a": "Có. Mỗi trang PDF được kết xuất thành ảnh JPG riêng, theo đúng thứ tự của tài liệu gốc."
+          },
+          {
+            "q": "Ảnh có độ phân giải bao nhiêu?",
+            "a": "Các trang được kết xuất ở khoảng 144 DPI, sắc nét trên màn hình và phù hợp cho web, xem trước và nhúng."
+          },
+          {
+            "q": "Nên dùng JPG hay PNG?",
+            "a": "JPG nhỏ hơn và lý tưởng cho trang có ảnh hoặc chuyển sắc. Với chữ sắc nét, nét vẽ, logo hay độ trong suốt, hãy dùng công cụ PDF sang PNG của chúng tôi."
+          },
+          {
+            "q": "Tôi có thể chuyển PDF đã quét không?",
+            "a": "Có. Vì chúng tôi kết xuất mỗi trang thành ảnh, PDF đã quét hoặc chỉ có ảnh chuyển đổi tốt như PDF kỹ thuật số."
+          },
+          {
+            "q": "Tôi có cần cài đặt gì hoặc đăng ký không?",
+            "a": "Không. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn — không có gì để tải xuống hay cài đặt, và không cần tài khoản hay đăng ký."
+          },
+          {
+            "q": "Có giới hạn kích thước tệp không?",
+            "a": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Vì sao chọn PDFConvertMe",
+        "intro": "Trình chuyển đổi PDF sang JPG miễn phí của chúng tôi kết xuất mỗi trang PDF của bạn thành một ảnh JPG sắc nét và trả lại dưới dạng ZIP, trong vài giây, ngay trong trình duyệt, không cần cài đặt gì và không bao giờ chia sẻ tệp của bạn.",
+        "items": [
+          {
+            "title": "Riêng tư và an toàn",
+            "text": "Mỗi lần tải lên đều đi qua kết nối được mã hóa (SSL) và tự động bị xóa trong vài giờ. Không ai xem tệp của bạn."
+          },
+          {
+            "title": "Nhanh và chính xác",
+            "text": "Các lần chuyển đổi hoàn tất trong vài giây và giữ nguyên bảng, bố cục và định dạng của bạn trung thực nhất có thể."
+          },
+          {
+            "title": "Hoàn toàn miễn phí",
+            "text": "Mọi công cụ đều miễn phí, không cần đăng ký, không đăng ký thuê bao, không hình mờ và không giới hạn ẩn."
+          },
+          {
+            "title": "Hoạt động trên mọi thiết bị",
+            "text": "PDFConvertMe chạy trong trình duyệt của bạn, nên hoạt động trên Windows, Mac, Linux, Android và iOS — không cần cài đặt gì."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Các trường hợp sử dụng phổ biến",
+        "items": [
+          {
+            "title": "Ảnh cho web",
+            "text": "Biến một trang PDF thành ảnh JPG để đăng lên website, blog hoặc mạng xã hội."
+          },
+          {
+            "title": "Xem trước và hình thu nhỏ",
+            "text": "Tạo bản xem trước hoặc hình thu nhỏ nhanh của tài liệu mà không cần gửi cả PDF."
+          },
+          {
+            "title": "Nhúng vào tài liệu",
+            "text": "Đưa một trang PDF vào tài liệu Word, trang chiếu hoặc email dưới dạng một ảnh đơn giản."
+          },
+          {
+            "title": "Chia sẻ mọi nơi",
+            "text": "Gửi một trang dưới dạng ảnh mà ai cũng mở được, không cần trình đọc PDF."
+          },
+          {
+            "title": "Tải lên nơi chỉ nhận ảnh",
+            "text": "Gửi một trang vào biểu mẫu hoặc nền tảng chấp nhận JPG nhưng không nhận PDF."
+          },
+          {
+            "title": "Lưu trữ hình ảnh",
+            "text": "Giữ một bản chụp phẳng về hình thức của mỗi trang."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Mẹo và hạn chế",
+        "items": [
+          {
+            "title": "Chất lượng",
+            "text": "Các trang được kết xuất ở khoảng 144 DPI: sắc nét trên màn hình và tốt cho hầu hết nhu cầu. Để chữ sắc nét nhất và độ trong suốt, hãy thử PDF sang PNG."
+          },
+          {
+            "title": "Một ảnh mỗi trang",
+            "text": "Mỗi trang trở thành một ảnh JPG riêng, được gửi cùng nhau trong một tệp ZIP."
+          },
+          {
+            "title": "Kích thước tệp",
+            "text": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
+          },
+          {
+            "title": "Tệp của bạn được xóa",
+            "text": "Các tệp đã tải lên được mã hóa khi truyền và tự động xóa khỏi máy chủ của chúng tôi trong vài giờ."
           }
         ]
       }
