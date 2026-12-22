@@ -837,6 +837,9 @@ const altLangsWithPrefix = oxford(config.locales
   const editLinks = toolPages
     .filter((p) => p.category === "edit")
     .map((p) => linkFor(p.id));
+  const securityLinks = toolPages
+    .filter((p) => p.category === "security")
+    .map((p) => linkFor(p.id));
 
   const llms = `# ${config.org.name}
 
@@ -849,6 +852,9 @@ ${convertLinks.join("\n")}
 
 ## Edit PDF
 ${editLinks.join("\n")}
+
+## Secure PDF
+${securityLinks.join("\n")}
 
 ## Legal
 - [Privacy Policy](${absUrl(config.defaultLocale, privacySlug)}): How ${config.org.name} handles your files and personal data.
