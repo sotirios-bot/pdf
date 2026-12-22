@@ -28,7 +28,12 @@
     "flattenPdf": "Flatten PDF",
     "extractPages": "Extract Pages",
     "watermarkPdf": "Watermark PDF",
-    "addPageNumbers": "Add Page Numbers"
+    "addPageNumbers": "Add Page Numbers",
+    "pdfToJpg": "PDF to JPG",
+    "pdfToPng": "PDF to PNG",
+    "extractImages": "Extract Images",
+    "protectPdf": "Protect PDF",
+    "unlockPdf": "Unlock PDF"
   },
   "footer": {
     "rights": "All rights reserved.",
@@ -167,6 +172,36 @@
           "id": "addPageNumbers",
           "name": "Add Page Numbers",
           "description": "Number every page at the bottom of your PDF.",
+          "badge": "New"
+        },
+        {
+          "id": "pdfToJpg",
+          "name": "PDF to JPG",
+          "description": "Turn every PDF page into a high-quality JPG image.",
+          "badge": "New"
+        },
+        {
+          "id": "pdfToPng",
+          "name": "PDF to PNG",
+          "description": "Turn every PDF page into a sharp, lossless PNG image.",
+          "badge": "New"
+        },
+        {
+          "id": "extractImages",
+          "name": "Extract Images",
+          "description": "Pull the original embedded images out of a PDF.",
+          "badge": "New"
+        },
+        {
+          "id": "protectPdf",
+          "name": "Protect PDF",
+          "description": "Add a password so only trusted people can open your PDF.",
+          "badge": "New"
+        },
+        {
+          "id": "unlockPdf",
+          "name": "Unlock PDF",
+          "description": "Remove the password from a PDF you can already open.",
           "badge": "New"
         }
       ],
@@ -3198,6 +3233,728 @@
           ]
         }
       ]
+    },
+    "pdfToJpg": {
+      "slug": "pdf-to-jpg",
+      "title": "PDF to JPG — Free Online PDF to Image Converter",
+      "metaDescription": "Convert PDF to JPG online for free. Turn every page of a PDF into a high-quality JPG image in seconds — no installation, no sign-up. Fast and secure.",
+      "h1": "PDF to JPG for FREE",
+      "subtitle": "Turn every page of your PDF into a high-quality JPG image in seconds — free, online, and secure.",
+      "uploader": {
+        "dropText": "Drop your PDF here or click to upload",
+        "hint": "Maximum file size: 20 MB · Your file is processed securely",
+        "button": "Convert to JPG",
+        "converting": "Converting your PDF to JPG…",
+        "downloadReady": "Done! Your JPG images (ZIP) are ready.",
+        "download": "Download ZIP",
+        "errorGeneric": "Something went wrong. Please try again.",
+        "errorFileType": "Please choose a PDF file.",
+        "errorTooLarge": "That file is too large. The maximum size is 20 MB."
+      },
+      "howTo": {
+        "heading": "How to Convert PDF to JPG Free",
+        "steps": [
+          {
+            "title": "Upload",
+            "text": "Select the PDF you want to convert. Drag and drop it into the box above or browse from your device."
+          },
+          {
+            "title": "Convert",
+            "text": "Click “Convert to JPG” and our free online tool renders every page to a high-quality JPG image in seconds."
+          },
+          {
+            "title": "Download",
+            "text": "Download a ZIP containing one JPG per page, ready to use, share or upload anywhere."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Why use PDFConvertMe",
+        "intro": "Our free PDF to JPG converter renders every page of your PDF into a crisp JPG image and hands them back as a ZIP — in seconds, right in your browser, with nothing to install and your file never shared.",
+        "items": [
+          {
+            "title": "Private and secure",
+            "text": "Every upload travels over an encrypted (SSL) connection and is deleted automatically within a few hours. No one reviews your files."
+          },
+          {
+            "title": "Fast and accurate",
+            "text": "Conversions finish in seconds and preserve your tables, layout and formatting as faithfully as possible."
+          },
+          {
+            "title": "Completely free",
+            "text": "Every tool is free with no sign-up, no subscription, no watermarks and no hidden limits."
+          },
+          {
+            "title": "Works on every device",
+            "text": "PDFConvertMe runs in your browser, so it works on Windows, Mac, Linux, Android and iOS — nothing to install."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Common use cases",
+        "items": [
+          {
+            "title": "Images for the web",
+            "text": "Turn a PDF page into a JPG you can post on a website, blog or social media."
+          },
+          {
+            "title": "Previews and thumbnails",
+            "text": "Create a quick visual preview or thumbnail of a document without sending the whole PDF."
+          },
+          {
+            "title": "Embed in documents",
+            "text": "Drop a PDF page into a Word document, slide or email as a simple image."
+          },
+          {
+            "title": "Share anywhere",
+            "text": "Send a page as an image anyone can open — no PDF reader required."
+          },
+          {
+            "title": "Upload where only images are allowed",
+            "text": "Submit a page to a form or platform that accepts JPG but not PDF."
+          },
+          {
+            "title": "Visual archive",
+            "text": "Keep a flat image snapshot of how each page looks."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips and limitations",
+        "items": [
+          {
+            "title": "Quality",
+            "text": "Pages are rendered at roughly 144 DPI — crisp on screen and good for most uses. For the sharpest text and transparency, try PDF to PNG instead."
+          },
+          {
+            "title": "One image per page",
+            "text": "Every page becomes its own JPG, delivered together in a single ZIP file."
+          },
+          {
+            "title": "File size",
+            "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
+          },
+          {
+            "title": "Your files are deleted",
+            "text": "Uploaded files are encrypted in transit and automatically removed from our servers within a few hours."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Frequently Asked Questions",
+        "items": [
+          {
+            "q": "How do I convert a PDF to JPG?",
+            "a": "Upload your PDF above, click “Convert to JPG”, and download the ZIP — it contains one JPG image per page. The whole process takes just a few seconds."
+          },
+          {
+            "q": "What format and structure do I get?",
+            "a": "You get a ZIP file with one JPG per page, named in page order (page-1.jpg, page-2.jpg, and so on)."
+          },
+          {
+            "q": "Is there one image per page?",
+            "a": "Yes. Each page of the PDF is rendered to its own JPG, in the same order as the original document."
+          },
+          {
+            "q": "What resolution are the images?",
+            "a": "Pages are rendered at about 144 DPI, which looks crisp on screen and is well suited to the web, previews and embedding."
+          },
+          {
+            "q": "Should I use JPG or PNG?",
+            "a": "JPG is smaller and ideal for pages with photos or shading. For sharp text, line art, logos or transparency, use our PDF to PNG tool instead."
+          },
+          {
+            "q": "Can I convert a scanned PDF?",
+            "a": "Yes. Because we render each page to an image, scanned and image-only PDFs convert just as well as digital ones."
+          },
+          {
+            "q": "Do I need to install anything or sign up?",
+            "a": "No. PDFConvertMe runs entirely in your browser — there is nothing to download or install, and no account or sign-up is required."
+          },
+          {
+            "q": "Is there a file size limit?",
+            "a": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
+          }
+        ]
+      }
+    },
+    "pdfToPng": {
+      "slug": "pdf-to-png",
+      "title": "PDF to PNG — Free Online PDF to Image Converter",
+      "metaDescription": "Convert PDF to PNG online for free. Turn every page of a PDF into a sharp, lossless PNG image in seconds — no installation, no sign-up. Fast and secure.",
+      "h1": "PDF to PNG for FREE",
+      "subtitle": "Turn every page of your PDF into a sharp, lossless PNG image in seconds — free, online, and secure.",
+      "uploader": {
+        "dropText": "Drop your PDF here or click to upload",
+        "hint": "Maximum file size: 20 MB · Your file is processed securely",
+        "button": "Convert to PNG",
+        "converting": "Converting your PDF to PNG…",
+        "downloadReady": "Done! Your PNG images (ZIP) are ready.",
+        "download": "Download ZIP",
+        "errorGeneric": "Something went wrong. Please try again.",
+        "errorFileType": "Please choose a PDF file.",
+        "errorTooLarge": "That file is too large. The maximum size is 20 MB."
+      },
+      "howTo": {
+        "heading": "How to Convert PDF to PNG Free",
+        "steps": [
+          {
+            "title": "Upload",
+            "text": "Select the PDF you want to convert. Drag and drop it into the box above or browse from your device."
+          },
+          {
+            "title": "Convert",
+            "text": "Click “Convert to PNG” and our free online tool renders every page to a sharp, lossless PNG in seconds."
+          },
+          {
+            "title": "Download",
+            "text": "Download a ZIP containing one PNG per page, ready to use, share or edit anywhere."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Why use PDFConvertMe",
+        "intro": "Our free PDF to PNG converter renders every page of your PDF into a sharp, lossless PNG image and hands them back as a ZIP — in seconds, right in your browser, with nothing to install and your file never shared.",
+        "items": [
+          {
+            "title": "Private and secure",
+            "text": "Every upload travels over an encrypted (SSL) connection and is deleted automatically within a few hours. No one reviews your files."
+          },
+          {
+            "title": "Fast and accurate",
+            "text": "Conversions finish in seconds and preserve your tables, layout and formatting as faithfully as possible."
+          },
+          {
+            "title": "Completely free",
+            "text": "Every tool is free with no sign-up, no subscription, no watermarks and no hidden limits."
+          },
+          {
+            "title": "Works on every device",
+            "text": "PDFConvertMe runs in your browser, so it works on Windows, Mac, Linux, Android and iOS — nothing to install."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Common use cases",
+        "items": [
+          {
+            "title": "Sharp text and line art",
+            "text": "PNG keeps text, tables and diagrams crisp with no compression blur — ideal for documents."
+          },
+          {
+            "title": "Logos and graphics",
+            "text": "Export a page with a logo, chart or illustration without losing detail."
+          },
+          {
+            "title": "Screenshots and docs",
+            "text": "Drop a clean page image into a guide, slide or help article."
+          },
+          {
+            "title": "Editing in an image editor",
+            "text": "Get a high-quality page image to annotate, crop or edit."
+          },
+          {
+            "title": "Upload where only images are allowed",
+            "text": "Submit a page to a form or platform that accepts PNG but not PDF."
+          },
+          {
+            "title": "Visual archive",
+            "text": "Keep a pixel-perfect snapshot of how each page looks."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips and limitations",
+        "items": [
+          {
+            "title": "Lossless quality",
+            "text": "PNG is lossless, so text and lines stay sharp. Files are larger than JPG — for photo-heavy pages, PDF to JPG may be smaller."
+          },
+          {
+            "title": "One image per page",
+            "text": "Every page becomes its own PNG, delivered together in a single ZIP file."
+          },
+          {
+            "title": "File size",
+            "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
+          },
+          {
+            "title": "Your files are deleted",
+            "text": "Uploaded files are encrypted in transit and automatically removed from our servers within a few hours."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Frequently Asked Questions",
+        "items": [
+          {
+            "q": "How do I convert a PDF to PNG?",
+            "a": "Upload your PDF above, click “Convert to PNG”, and download the ZIP — it contains one PNG image per page. The whole process takes just a few seconds."
+          },
+          {
+            "q": "What format and structure do I get?",
+            "a": "You get a ZIP file with one PNG per page, named in page order (page-1.png, page-2.png, and so on)."
+          },
+          {
+            "q": "Is there one image per page?",
+            "a": "Yes. Each page of the PDF is rendered to its own PNG, in the same order as the original document."
+          },
+          {
+            "q": "Should I use PNG or JPG?",
+            "a": "PNG is lossless and best for sharp text, line art, logos and transparency. For photo-heavy pages where a smaller file matters, use our PDF to JPG tool."
+          },
+          {
+            "q": "What resolution are the images?",
+            "a": "Pages are rendered at about 144 DPI, which keeps text and lines crisp on screen and in documents."
+          },
+          {
+            "q": "Can I convert a scanned PDF?",
+            "a": "Yes. Because we render each page to an image, scanned and image-only PDFs convert just as well as digital ones."
+          },
+          {
+            "q": "Do I need to install anything or sign up?",
+            "a": "No. PDFConvertMe runs entirely in your browser — there is nothing to download or install, and no account or sign-up is required."
+          },
+          {
+            "q": "Is there a file size limit?",
+            "a": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
+          }
+        ]
+      }
+    },
+    "extractImages": {
+      "slug": "extract-images",
+      "title": "Extract Images from PDF — Free Online Image Extractor",
+      "metaDescription": "Extract images from a PDF online for free. Pull the original embedded photos and graphics out of a PDF in seconds — no installation, no sign-up. Fast and secure.",
+      "h1": "Extract Images from PDF for FREE",
+      "subtitle": "Pull the original embedded photos and graphics out of a PDF in seconds — free, online, and secure.",
+      "uploader": {
+        "dropText": "Drop your PDF here or click to upload",
+        "hint": "Maximum file size: 20 MB · Your file is processed securely",
+        "button": "Extract images",
+        "converting": "Extracting images…",
+        "downloadReady": "Done! Your extracted images (ZIP) are ready.",
+        "download": "Download ZIP",
+        "errorGeneric": "Something went wrong. Please try again.",
+        "errorFileType": "Please choose a PDF file.",
+        "errorTooLarge": "That file is too large. The maximum size is 20 MB."
+      },
+      "howTo": {
+        "heading": "How to Extract Images from a PDF Free",
+        "steps": [
+          {
+            "title": "Upload",
+            "text": "Select the PDF you want to pull images from. Drag and drop it into the box above or browse from your device."
+          },
+          {
+            "title": "Extract",
+            "text": "Click “Extract images” and our free online tool finds the embedded images and pulls them out in seconds."
+          },
+          {
+            "title": "Download",
+            "text": "Download a ZIP of the extracted images in their original format, ready to reuse."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Why use PDFConvertMe",
+        "intro": "Our free image extractor pulls the original embedded photos and graphics out of your PDF — not page screenshots, the actual images — and hands them back as a ZIP, in seconds, right in your browser, with nothing to install and your file never shared.",
+        "items": [
+          {
+            "title": "Private and secure",
+            "text": "Every upload travels over an encrypted (SSL) connection and is deleted automatically within a few hours. No one reviews your files."
+          },
+          {
+            "title": "Fast and accurate",
+            "text": "Conversions finish in seconds and preserve your tables, layout and formatting as faithfully as possible."
+          },
+          {
+            "title": "Completely free",
+            "text": "Every tool is free with no sign-up, no subscription, no watermarks and no hidden limits."
+          },
+          {
+            "title": "Works on every device",
+            "text": "PDFConvertMe runs in your browser, so it works on Windows, Mac, Linux, Android and iOS — nothing to install."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Common use cases",
+        "items": [
+          {
+            "title": "Recover photos",
+            "text": "Get the original photos back out of a PDF to reuse or save."
+          },
+          {
+            "title": "Grab a logo or graphic",
+            "text": "Pull a logo, icon or illustration out of a brochure or report."
+          },
+          {
+            "title": "Reuse figures",
+            "text": "Extract charts, figures or diagrams from a paper or presentation."
+          },
+          {
+            "title": "Original resolution",
+            "text": "Get the embedded image at its real resolution, not a flattened page render."
+          },
+          {
+            "title": "Rebuild a design",
+            "text": "Recover the source images from a PDF to rebuild or edit a layout."
+          },
+          {
+            "title": "Save every image at once",
+            "text": "Pull all the images from a long document in a single ZIP instead of one by one."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips and limitations",
+        "items": [
+          {
+            "title": "Embedded images only",
+            "text": "This extracts images stored inside the PDF. To turn whole pages into images, use PDF to JPG or PDF to PNG instead."
+          },
+          {
+            "title": "Original format",
+            "text": "Photos usually come out as JPG and graphics as PNG, matching how they were stored in the file."
+          },
+          {
+            "title": "File size",
+            "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
+          },
+          {
+            "title": "Your files are deleted",
+            "text": "Uploaded files are encrypted in transit and automatically removed from our servers within a few hours."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Frequently Asked Questions",
+        "items": [
+          {
+            "q": "How do I extract images from a PDF?",
+            "a": "Upload your PDF above, click “Extract images”, and download the ZIP — it contains the images that were embedded in the file. The whole process takes just a few seconds."
+          },
+          {
+            "q": "How is this different from PDF to JPG?",
+            "a": "PDF to JPG renders each whole page to an image. Extract Images pulls out the individual photos and graphics that were embedded in the PDF, at their original resolution."
+          },
+          {
+            "q": "What format are the extracted images?",
+            "a": "They keep the format they were stored in — photos usually come out as JPG and graphics as PNG — bundled together in a ZIP."
+          },
+          {
+            "q": "What if the PDF has no images?",
+            "a": "If the document is all text, or its “images” are really vector drawings, there may be nothing to extract and the tool will tell you so."
+          },
+          {
+            "q": "Will the quality be reduced?",
+            "a": "No. The embedded images are copied out as they are, at their original resolution and quality, without re-compression where possible."
+          },
+          {
+            "q": "Can I extract images from a scanned PDF?",
+            "a": "Yes. A scanned page is usually one large embedded image, so it will be extracted as a single image per page."
+          },
+          {
+            "q": "Do I need to install anything or sign up?",
+            "a": "No. PDFConvertMe runs entirely in your browser — there is nothing to download or install, and no account or sign-up is required."
+          },
+          {
+            "q": "Is there a file size limit?",
+            "a": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
+          }
+        ]
+      }
+    },
+    "protectPdf": {
+      "slug": "protect-pdf",
+      "title": "Protect PDF — Free Online PDF Password Protection",
+      "metaDescription": "Password-protect a PDF online for free. Add a password so only people you trust can open your PDF — in seconds, no installation, no sign-up. Fast and secure.",
+      "h1": "Protect PDF for FREE",
+      "subtitle": "Add a password so only the people you trust can open your PDF — free, online, and secure.",
+      "paramPlaceholder": "Choose a password",
+      "uploader": {
+        "dropText": "Drop your PDF here or click to upload",
+        "hint": "Maximum file size: 20 MB · Your file is processed securely",
+        "button": "Protect PDF",
+        "converting": "Protecting your PDF…",
+        "downloadReady": "Done! Your password-protected PDF is ready.",
+        "download": "Download PDF",
+        "errorGeneric": "Something went wrong. Please try again.",
+        "errorFileType": "Please choose a PDF file.",
+        "errorTooLarge": "That file is too large. The maximum size is 20 MB."
+      },
+      "howTo": {
+        "heading": "How to Password-Protect a PDF Free",
+        "steps": [
+          {
+            "title": "Upload",
+            "text": "Select the PDF you want to protect. Drag and drop it into the box above or browse from your device."
+          },
+          {
+            "title": "Set a password",
+            "text": "Type the password you want to use, then click “Protect PDF”. Your file is encrypted in seconds."
+          },
+          {
+            "title": "Download",
+            "text": "Download your password-protected PDF. Anyone opening it will now need the password you chose."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Why use PDFConvertMe",
+        "intro": "Our free Protect PDF tool encrypts your document with a password so only the people you share it with can open it — in seconds, right in your browser, with nothing to install and your password sent securely, never stored.",
+        "items": [
+          {
+            "title": "Private and secure",
+            "text": "Every upload travels over an encrypted (SSL) connection and is deleted automatically within a few hours. No one reviews your files."
+          },
+          {
+            "title": "Fast and accurate",
+            "text": "Conversions finish in seconds and preserve your tables, layout and formatting as faithfully as possible."
+          },
+          {
+            "title": "Completely free",
+            "text": "Every tool is free with no sign-up, no subscription, no watermarks and no hidden limits."
+          },
+          {
+            "title": "Works on every device",
+            "text": "PDFConvertMe runs in your browser, so it works on Windows, Mac, Linux, Android and iOS — nothing to install."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Common use cases",
+        "items": [
+          {
+            "title": "Confidential documents",
+            "text": "Lock contracts, reports or internal files so only authorised people can open them."
+          },
+          {
+            "title": "Personal and financial files",
+            "text": "Protect bank statements, payslips, IDs or medical records before storing or sending them."
+          },
+          {
+            "title": "Sharing by email",
+            "text": "Add a password before emailing a sensitive file, then share the password separately."
+          },
+          {
+            "title": "Privacy and compliance",
+            "text": "Meet a requirement to encrypt documents that contain personal data."
+          },
+          {
+            "title": "Client deliverables",
+            "text": "Send a proof or deliverable that only your client can open."
+          },
+          {
+            "title": "Shared devices",
+            "text": "Keep a file private even on a computer other people can access."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips and limitations",
+        "items": [
+          {
+            "title": "Remember your password",
+            "text": "We never store your password, so if you forget it the file cannot be opened or recovered. Keep it somewhere safe."
+          },
+          {
+            "title": "Share the password separately",
+            "text": "For real protection, send the password through a different channel than the file itself."
+          },
+          {
+            "title": "File size",
+            "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
+          },
+          {
+            "title": "Your files are deleted",
+            "text": "Uploaded files are encrypted in transit and automatically removed from our servers within a few hours."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Frequently Asked Questions",
+        "items": [
+          {
+            "q": "How do I password-protect a PDF?",
+            "a": "Upload your PDF above, type the password you want to use, click “Protect PDF”, and download the encrypted file. The whole process takes just a few seconds."
+          },
+          {
+            "q": "What does the password do?",
+            "a": "It encrypts the PDF so that anyone who wants to open it must enter the password first. Without it, the contents cannot be read."
+          },
+          {
+            "q": "What happens if I forget the password?",
+            "a": "We do not store your password, so a forgotten password cannot be recovered and the file cannot be opened. Always keep a copy of the password somewhere safe."
+          },
+          {
+            "q": "Is my password sent securely?",
+            "a": "Yes. The password is sent over an encrypted connection and used only to protect your file — it is never stored or logged."
+          },
+          {
+            "q": "Can I protect a PDF that is already password-protected?",
+            "a": "Unlock it first with our Unlock PDF tool, then protect it again with the new password you want."
+          },
+          {
+            "q": "Does protecting a PDF change its contents?",
+            "a": "No. The pages, text and images stay exactly the same — the only change is that a password is now required to open the file."
+          },
+          {
+            "q": "Do I need to install anything or sign up?",
+            "a": "No. PDFConvertMe runs entirely in your browser — there is nothing to download or install, and no account or sign-up is required."
+          },
+          {
+            "q": "Is there a file size limit?",
+            "a": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
+          }
+        ]
+      }
+    },
+    "unlockPdf": {
+      "slug": "unlock-pdf",
+      "title": "Unlock PDF — Free Online PDF Password Remover",
+      "metaDescription": "Unlock a PDF online for free. Remove the password from a PDF you have the password for, in seconds — no installation, no sign-up. Fast and secure.",
+      "h1": "Unlock PDF for FREE",
+      "subtitle": "Remove the password from a PDF you can already open — free, online, and secure.",
+      "paramPlaceholder": "Enter the PDF's password",
+      "uploader": {
+        "dropText": "Drop your PDF here or click to upload",
+        "hint": "Maximum file size: 20 MB · Your file is processed securely",
+        "button": "Unlock PDF",
+        "converting": "Unlocking your PDF…",
+        "downloadReady": "Done! Your unlocked PDF is ready.",
+        "download": "Download PDF",
+        "errorGeneric": "Something went wrong. Please try again.",
+        "errorFileType": "Please choose a PDF file.",
+        "errorTooLarge": "That file is too large. The maximum size is 20 MB."
+      },
+      "howTo": {
+        "heading": "How to Unlock a PDF Free",
+        "steps": [
+          {
+            "title": "Upload",
+            "text": "Select the password-protected PDF. Drag and drop it into the box above or browse from your device."
+          },
+          {
+            "title": "Enter the password",
+            "text": "Type the PDF's current password, then click “Unlock PDF”. The password is removed in seconds."
+          },
+          {
+            "title": "Download",
+            "text": "Download your unlocked PDF — it opens with no password from now on."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Why use PDFConvertMe",
+        "intro": "Our free Unlock PDF tool removes the password from a document you can already open, so you no longer have to type it every time — in seconds, right in your browser, with nothing to install and your file never shared.",
+        "items": [
+          {
+            "title": "Private and secure",
+            "text": "Every upload travels over an encrypted (SSL) connection and is deleted automatically within a few hours. No one reviews your files."
+          },
+          {
+            "title": "Fast and accurate",
+            "text": "Conversions finish in seconds and preserve your tables, layout and formatting as faithfully as possible."
+          },
+          {
+            "title": "Completely free",
+            "text": "Every tool is free with no sign-up, no subscription, no watermarks and no hidden limits."
+          },
+          {
+            "title": "Works on every device",
+            "text": "PDFConvertMe runs in your browser, so it works on Windows, Mac, Linux, Android and iOS — nothing to install."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Common use cases",
+        "items": [
+          {
+            "title": "Stop re-entering a password",
+            "text": "Remove the password from a file you open often so you do not have to type it each time."
+          },
+          {
+            "title": "Before editing or merging",
+            "text": "Unlock a PDF so other tools — merge, split, convert — can work with it."
+          },
+          {
+            "title": "Printing",
+            "text": "Remove a password so the file prints without a prompt every time."
+          },
+          {
+            "title": "Archiving",
+            "text": "Store a final copy without a password you would otherwise have to remember for years."
+          },
+          {
+            "title": "Sharing with a team",
+            "text": "Take the password off a file everyone on your team is allowed to see anyway."
+          },
+          {
+            "title": "Tidy up downloads",
+            "text": "Clear the password from statements or bills you have already saved securely."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips and limitations",
+        "items": [
+          {
+            "title": "You need the password",
+            "text": "This tool removes a password you already know. It does not crack or bypass passwords on files you cannot open."
+          },
+          {
+            "title": "Only your own files",
+            "text": "Only remove protection from documents you own or have permission to unlock."
+          },
+          {
+            "title": "File size",
+            "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
+          },
+          {
+            "title": "Your files are deleted",
+            "text": "Uploaded files are encrypted in transit and automatically removed from our servers within a few hours."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Frequently Asked Questions",
+        "items": [
+          {
+            "q": "How do I unlock a PDF?",
+            "a": "Upload the protected PDF above, enter its current password, click “Unlock PDF”, and download the unlocked file. The whole process takes just a few seconds."
+          },
+          {
+            "q": "Do I need to know the password?",
+            "a": "Yes. You must enter the PDF's current password. This tool removes a password you already have — it cannot open a file you are locked out of."
+          },
+          {
+            "q": "Can you remove a password I don't know?",
+            "a": "No. We do not crack, guess or bypass passwords. If you cannot open the file yourself, it cannot be unlocked here."
+          },
+          {
+            "q": "What does unlocking actually do?",
+            "a": "It decrypts the PDF with your password and saves a new copy without encryption, so the file opens from then on without any password."
+          },
+          {
+            "q": "Is it safe and legal?",
+            "a": "Unlocking is safe for files you own or are allowed to access. Only remove protection from documents you have the right to."
+          },
+          {
+            "q": "Does unlocking change the contents?",
+            "a": "No. The pages, text and images stay exactly the same — the only change is that the password requirement is removed."
+          },
+          {
+            "q": "Do I need to install anything or sign up?",
+            "a": "No. PDFConvertMe runs entirely in your browser — there is nothing to download or install, and no account or sign-up is required."
+          },
+          {
+            "q": "Is there a file size limit?",
+            "a": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
+          }
+        ]
+      }
     }
   }
 }

@@ -52,6 +52,11 @@ const config = {
     { id: "extractPages", template: "converter.html", type: "converter", category: "edit", endpoint: "/api/edit?op=extract", ext: "pdf", downloadEvent: "extract_pages_download", inputAccept: "application/pdf,.pdf", acceptExt: "pdf", param: "pages", locales: ["en", "ru", "tr", "kk", "uz", "es", "pt", "fr", "de", "pl", "id", "vi", "it", "nl", "ro", "sv", "zh-hans", "zh-hant"] },
     { id: "watermarkPdf", template: "converter.html", type: "converter", category: "edit", endpoint: "/api/edit?op=watermark", ext: "pdf", downloadEvent: "watermark_pdf_download", inputAccept: "application/pdf,.pdf", acceptExt: "pdf", param: "text", locales: ["en", "ru", "tr", "kk", "uz", "es", "pt", "fr", "de", "pl", "id", "vi", "it", "nl", "ro", "sv", "zh-hans", "zh-hant"] },
     { id: "addPageNumbers", template: "converter.html", type: "converter", category: "edit", endpoint: "/api/edit?op=pagenum", ext: "pdf", downloadEvent: "add_page_numbers_download", inputAccept: "application/pdf,.pdf", acceptExt: "pdf", locales: ["en", "ru", "tr", "kk", "uz", "es", "pt", "fr", "de", "pl", "id", "vi", "it", "nl", "ro", "sv", "zh-hans", "zh-hant"] },
+    { id: "pdfToJpg", template: "converter.html", type: "converter", category: "convert", endpoint: "/api/transform?op=pdf-to-jpg", ext: "zip", downloadEvent: "pdf_to_jpg_download", inputAccept: "application/pdf,.pdf", acceptExt: "pdf", locales: ["en"] },
+    { id: "pdfToPng", template: "converter.html", type: "converter", category: "convert", endpoint: "/api/transform?op=pdf-to-png", ext: "zip", downloadEvent: "pdf_to_png_download", inputAccept: "application/pdf,.pdf", acceptExt: "pdf", locales: ["en"] },
+    { id: "extractImages", template: "converter.html", type: "converter", category: "convert", endpoint: "/api/transform?op=extract-images", ext: "zip", downloadEvent: "extract_images_download", inputAccept: "application/pdf,.pdf", acceptExt: "pdf", locales: ["en"] },
+    { id: "protectPdf", template: "converter.html", type: "converter", category: "security", endpoint: "/api/transform?op=protect", ext: "pdf", downloadEvent: "protect_pdf_download", inputAccept: "application/pdf,.pdf", acceptExt: "pdf", param: "password", paramType: "password", paramIn: "header", paramHeader: "x-pdf-password", locales: ["en"] },
+    { id: "unlockPdf", template: "converter.html", type: "converter", category: "security", endpoint: "/api/transform?op=unlock", ext: "pdf", downloadEvent: "unlock_pdf_download", inputAccept: "application/pdf,.pdf", acceptExt: "pdf", param: "password", paramType: "password", paramIn: "header", paramHeader: "x-pdf-password", locales: ["en"] },
     { id: "terms", template: "legal.html", type: "legal", locales: ["en", "ru", "tr"] },
     { id: "privacy", template: "legal.html", type: "legal", locales: ["en", "ru", "tr"] }
   ]
@@ -113,23 +118,23 @@ function toolHref(locale, pageId) {
 
 // All converter pages, in config order.
 const toolPages = config.pages.filter((p) => p.type === "converter");
-const toolIcons = { pdfToExcel: "📊", pdfToWord: "📝", pdfToPpt: "📽️", jpgToPdf: "🖼️", pngToPdf: "🖼️", mdToPdf: "📑", textToPdf: "📄", pdfToText: "🔤", pdfToAutocad: "📐", mergePdf: "🔗", splitPdf: "✂️", deletePdfPages: "🗑️", compressPdf: "🗜️", rotatePdf: "🔄", flattenPdf: "📃", extractPages: "🔖", watermarkPdf: "💧", addPageNumbers: "#️⃣" };
+const toolIcons = { pdfToExcel: "📊", pdfToWord: "📝", pdfToPpt: "📽️", jpgToPdf: "🖼️", pngToPdf: "🖼️", mdToPdf: "📑", textToPdf: "📄", pdfToText: "🔤", pdfToAutocad: "📐", mergePdf: "🔗", splitPdf: "✂️", deletePdfPages: "🗑️", compressPdf: "🗜️", rotatePdf: "🔄", flattenPdf: "📃", extractPages: "🔖", watermarkPdf: "💧", addPageNumbers: "#️⃣", pdfToJpg: "🖼️", pdfToPng: "🖼️", extractImages: "🏞️", protectPdf: "🔒", unlockPdf: "🔓" };
 // Category of a tool id ("convert" | "edit"), used to colour-code icon tiles.
 const categoryOf = (id) => { const c = config.pages.find((p) => p.id === id); return (c && c.category) || "convert"; };
 
 // Homepage tool groups (keyed to home.groups labels). Empty groups are skipped,
 // so "security" stays hidden until protect/unlock ship.
 const toolGroups = [
-  { key: "convertFrom", ids: ["pdfToExcel", "pdfToWord", "pdfToPpt", "pdfToText", "pdfToAutocad"] },
+  { key: "convertFrom", ids: ["pdfToExcel", "pdfToWord", "pdfToPpt", "pdfToText", "pdfToAutocad", "pdfToJpg", "pdfToPng", "extractImages"] },
   { key: "convertTo", ids: ["jpgToPdf", "pngToPdf", "mdToPdf", "textToPdf"] },
   { key: "organize", ids: ["mergePdf", "splitPdf", "deletePdfPages", "extractPages", "addPageNumbers", "rotatePdf"] },
   { key: "optimize", ids: ["compressPdf"] },
   { key: "edit", ids: ["watermarkPdf", "flattenPdf"] },
-  { key: "security", ids: [] }
+  { key: "security", ids: ["protectPdf", "unlockPdf"] }
 ];
 // Hero uploader: which tools to suggest for a dropped file, by extension.
 const suggestByExt = {
-  pdf: ["pdfToWord", "pdfToExcel", "pdfToPpt", "compressPdf", "mergePdf", "splitPdf", "pdfToText"],
+  pdf: ["pdfToWord", "pdfToExcel", "pdfToPpt", "pdfToJpg", "compressPdf", "mergePdf", "protectPdf", "pdfToText"],
   jpg: ["jpgToPdf"], jpeg: ["jpgToPdf"], png: ["pngToPdf"],
   md: ["mdToPdf"], markdown: ["mdToPdf"], txt: ["textToPdf"]
 };
@@ -475,7 +480,7 @@ for (const locale of config.locales) {
       ctx.acceptExt = page.acceptExt;
       ctx.fileMultiple = page.multiple ? " multiple" : "";
       ctx.paramField = page.param
-        ? `<input id="paramInput" class="param-input" type="text" data-param="${page.param}" placeholder="${pdata.paramPlaceholder || ""}" aria-label="${pdata.paramPlaceholder || ""}" />`
+        ? `<input id="paramInput" class="param-input" type="${page.paramType || "text"}" data-param="${page.param}"${page.paramIn === "header" ? ` data-param-in="header" data-param-header="${page.paramHeader || "x-pdf-password"}"` : ""}${page.paramType === "password" ? ' autocomplete="off" spellcheck="false"' : ""} placeholder="${pdata.paramPlaceholder || ""}" aria-label="${pdata.paramPlaceholder || ""}" />`
         : "";
       ctx.subtitle = pdata.subtitle;
       ctx.uploaderDropText = pdata.uploader.dropText;

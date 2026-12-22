@@ -27,6 +27,7 @@
   /* category accents for icon tiles */
   --cat-convert: #2563eb;  --cat-convert-soft: #eef4ff;
   --cat-edit: #7c3aed;     --cat-edit-soft: #f3efff;
+  --cat-security: #0f9d6b; --cat-security-soft: #e7f7f0;
 }
 
 /* The HTML `hidden` attribute only sets display:none at user-agent specificity,
@@ -451,6 +452,7 @@ input:focus-visible, .drop-zone:focus-within {
 }
 .tool-icon--convert { background: var(--cat-convert-soft); }
 .tool-icon--edit { background: var(--cat-edit-soft); }
+.tool-icon--security { background: var(--cat-security-soft); }
 .tool-name {
   display: flex;
   align-items: center;

@@ -233,19 +233,26 @@
       request = fetch(endpoint, { method: "POST", body: fd });
     } else {
       var url = endpoint;
+      var headers = {
+        "Content-Type": selectedFiles[0].type || "application/octet-stream",
+        "X-Filename": encodeURIComponent(selectedFiles[0].name)
+      };
       if (paramVal) {
-        url +=
-          (url.indexOf("?") >= 0 ? "&" : "?") +
-          encodeURIComponent(paramInput.dataset.param) +
-          "=" +
-          encodeURIComponent(paramVal);
+        // Sensitive params (e.g. passwords) go in a header so they never land
+        // in the URL/query string (and therefore not in access logs).
+        if (paramInput.dataset.paramIn === "header") {
+          headers[paramInput.dataset.paramHeader || "x-pdf-password"] = encodeURIComponent(paramVal);
+        } else {
+          url +=
+            (url.indexOf("?") >= 0 ? "&" : "?") +
+            encodeURIComponent(paramInput.dataset.param) +
+            "=" +
+            encodeURIComponent(paramVal);
+        }
       }
       request = fetch(url, {
         method: "POST",
-        headers: {
-          "Content-Type": selectedFiles[0].type || "application/octet-stream",
-          "X-Filename": encodeURIComponent(selectedFiles[0].name)
-        },
+        headers: headers,
         body: selectedFiles[0]
       });
     }
