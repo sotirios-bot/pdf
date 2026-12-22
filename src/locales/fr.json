@@ -1771,6 +1771,98 @@
           {
             "q": "Fonctionne-t-il sur Windows, Mac et mobile ?",
             "a": "Oui. PDFConvertMe fonctionne entièrement dans votre navigateur, il fonctionne donc sur n’importe quel système d’exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
+          },
+          {
+            "q": "Dois-je installer quelque chose ou m'inscrire ?",
+            "a": "Non. PDFConvertMe s'exécute entièrement dans votre navigateur : il n'y a rien à télécharger ni à installer, et aucun compte ni inscription n'est requis."
+          },
+          {
+            "q": "Y a-t-il une limite de taille de fichier ?",
+            "a": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+          },
+          {
+            "q": "Fait-il pivoter toutes les pages ou une seule ?",
+            "a": "L'angle saisi s'applique à toutes les pages du document. Pour n'en faire pivoter que certaines, divisez d'abord le PDF, faites pivoter les pages voulues puis réunissez-les."
+          },
+          {
+            "q": "Puis-je pivoter dans le sens antihoraire ?",
+            "a": "Saisissez 270 degrés pour un quart de tour vers la gauche — les trois options (90, 180 et 270 degrés horaires) couvrent toutes les orientations."
+          },
+          {
+            "q": "La rotation réduit-elle la qualité ?",
+            "a": "Non. La rotation ne change que l'affichage de chaque page ; le contenu n'est pas touché, il n'y a donc aucune perte de qualité."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Pourquoi utiliser PDFConvertMe",
+        "intro": "Notre outil gratuit de rotation de PDF tourne chaque page de votre PDF de 90, 180 ou 270 degrés pour qu'elle soit à l'endroit —en quelques secondes, dans votre navigateur, sans rien installer et sans partager votre fichier.",
+        "items": [
+          {
+            "title": "Privé et sécurisé",
+            "text": "Chaque import transite par une connexion chiffrée (SSL) et est supprimé automatiquement en quelques heures. Personne ne consulte vos fichiers."
+          },
+          {
+            "title": "Rapide et précis",
+            "text": "Les conversions se terminent en quelques secondes et préservent vos tableaux, votre mise en page et votre mise en forme aussi fidèlement que possible."
+          },
+          {
+            "title": "Entièrement gratuit",
+            "text": "Tous les outils sont gratuits, sans inscription, sans abonnement, sans filigrane et sans limites cachées."
+          },
+          {
+            "title": "Fonctionne sur tous les appareils",
+            "text": "PDFConvertMe s'exécute dans votre navigateur : il fonctionne sur Windows, Mac, Linux, Android et iOS, sans rien installer."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Cas d'usage courants",
+        "items": [
+          {
+            "title": "Corriger les scans de travers",
+            "text": "Redressez des pages sorties du scanner ou du téléphone de travers ou à l'envers."
+          },
+          {
+            "title": "Paysage et portrait",
+            "text": "Faites pivoter des pages paysage en portrait (ou l'inverse) pour que le document se lise et s'imprime bien."
+          },
+          {
+            "title": "Avant de partager",
+            "text": "Assurez-vous que le PDF s'ouvre à l'endroit pour celui qui le reçoit."
+          },
+          {
+            "title": "Avant d'imprimer",
+            "text": "Faites pivoter les pages pour qu'elles s'impriment dans le bon sens sans gaspiller de papier."
+          },
+          {
+            "title": "Formulaires scannés",
+            "text": "Remettez un lot de formulaires scannés à l'endroit en une seule fois."
+          },
+          {
+            "title": "Rapports et présentations",
+            "text": "Corrigez la page mal orientée d'un long rapport ou d'un diaporama avant de le rendre."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Conseils et limites",
+        "items": [
+          {
+            "title": "Idéal avec les PDF numériques",
+            "text": "L'outil fonctionne mieux avec des PDF numériques basés sur du texte. Les PDF scannés ou uniquement composés d'images n'ont pas de couche de texte et peuvent ne pas se convertir encore ; la prise en charge de l'OCR est prévue."
+          },
+          {
+            "title": "Taille du fichier",
+            "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+          },
+          {
+            "title": "Vos fichiers sont supprimés",
+            "text": "Les fichiers importés sont chiffrés pendant le transfert et automatiquement supprimés de nos serveurs en quelques heures."
+          },
+          {
+            "title": "S'applique à toutes les pages",
+            "text": "La rotation choisie s'applique à toutes les pages du document. Saisissez 90, 180 ou 270 degrés dans le sens horaire."
           }
         ]
       }

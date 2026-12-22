@@ -1771,6 +1771,98 @@
           {
             "q": "Fungerar det på Windows, Mac och mobil?",
             "a": "Ja. PDFConvertMe körs helt i din webbläsare, så det fungerar på vilket operativsystem eller enhet som helst — Windows, Mac, Linux, Android och iOS."
+          },
+          {
+            "q": "Behöver jag installera något eller registrera mig?",
+            "a": "Nej. PDFConvertMe körs helt i din webbläsare — det finns inget att ladda ner eller installera, och inget konto eller någon registrering krävs."
+          },
+          {
+            "q": "Finns det en gräns för filstorleken?",
+            "a": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
+          },
+          {
+            "q": "Roterar den varje sida eller bara en?",
+            "a": "Vinkeln du anger tillämpas på varje sida i dokumentet. För att bara rotera vissa delar du först PDF:en, roterar de sidor du behöver och slår sedan ihop dem igen."
+          },
+          {
+            "q": "Kan jag rotera moturs?",
+            "a": "Ange 270 grader för ett kvarts varv åt vänster — de tre alternativen (90, 180 och 270 grader medurs) täcker alla orienteringar."
+          },
+          {
+            "q": "Försämrar rotering kvaliteten?",
+            "a": "Nej. Rotering ändrar bara hur varje sida visas; innehållet lämnas orört, så det blir ingen kvalitetsförlust."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Varför PDFConvertMe",
+        "intro": "Vår gratis PDF-roterare vrider varje sida i din PDF 90, 180 eller 270 grader så att den står rätt — på några sekunder, direkt i webbläsaren, utan att installera något och utan att dela din fil.",
+        "items": [
+          {
+            "title": "Privat och säkert",
+            "text": "Varje uppladdning går via en krypterad (SSL) anslutning och raderas automatiskt inom några timmar. Ingen granskar dina filer."
+          },
+          {
+            "title": "Snabbt och exakt",
+            "text": "Konverteringar är klara på några sekunder och bevarar dina tabeller, din layout och formatering så troget som möjligt."
+          },
+          {
+            "title": "Helt gratis",
+            "text": "Varje verktyg är gratis, utan registrering, utan prenumeration, utan vattenstämplar och utan dolda gränser."
+          },
+          {
+            "title": "Fungerar på alla enheter",
+            "text": "PDFConvertMe körs i din webbläsare, så det fungerar på Windows, Mac, Linux, Android och iOS — utan att installera något."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Vanliga användningsområden",
+        "items": [
+          {
+            "title": "Rätta sneda skanningar",
+            "text": "Räta upp sidor som kom ut ur skannern eller telefonkameran i sidled eller upp och ner."
+          },
+          {
+            "title": "Liggande och stående",
+            "text": "Rotera liggande sidor till stående (eller tillbaka) så att ett dokument läses och skrivs ut rätt."
+          },
+          {
+            "title": "Före delning",
+            "text": "Se till att PDF:en öppnas rättvänd för den du skickar den till."
+          },
+          {
+            "title": "Före utskrift",
+            "text": "Rotera sidor så att de skrivs ut i rätt orientering utan att slösa papper."
+          },
+          {
+            "title": "Skannade formulär",
+            "text": "Vänd en hög skannade formulär rätt i ett svep."
+          },
+          {
+            "title": "Rapporter och presentationer",
+            "text": "Rätta den där felvända sidan i en lång rapport eller presentation innan du lämnar in."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips och begränsningar",
+        "items": [
+          {
+            "title": "Bäst med digitala PDF-filer",
+            "text": "Verktyget fungerar bäst med digitala, textbaserade PDF-filer. Skannade eller bildbaserade PDF-filer har inget textlager, så de kanske inte kan konverteras ännu — OCR-stöd är planerat."
+          },
+          {
+            "title": "Filstorlek",
+            "text": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
+          },
+          {
+            "title": "Dina filer raderas",
+            "text": "Uppladdade filer krypteras under överföringen och raderas automatiskt från våra servrar inom några timmar."
+          },
+          {
+            "title": "Gäller varje sida",
+            "text": "Den rotation du väljer tillämpas på alla sidor i dokumentet. Ange 90, 180 eller 270 grader medurs."
           }
         ]
       }

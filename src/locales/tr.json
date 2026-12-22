@@ -1771,6 +1771,98 @@
           {
             "q": "Windows, Mac ve mobil cihazlarda çalışır mı?",
             "a": "Evet. PDFConvertMe tamamen tarayıcınızda çalışır, bu nedenle herhangi bir işletim sistemi veya cihazda — Windows, Mac, Linux, Android ve iOS — çalışır."
+          },
+          {
+            "q": "Taranmış bir PDF'i dönüştürebilir miyim?",
+            "a": "Dönüştürücü dijital, metin tabanlı PDF'ler ile en iyi şekilde çalışır. Taranmış veya yalnızca görüntü içeren PDF'lerin metin katmanı yoktur, bu nedenle henüz dönüştürülemeyebilirler — OCR desteği planlanıyor."
+          },
+          {
+            "q": "Dönüştürebileceğim PDF sayısında bir sınır var mı?",
+            "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+          },
+          {
+            "q": "Her sayfayı mı yoksa yalnızca birini mi döndürür?",
+            "a": "Girdiğiniz açı belgenin her sayfasına uygulanır. Yalnızca bazılarını döndürmek için önce PDF'i bölün, gereken sayfaları döndürün, sonra yeniden birleştirin."
+          },
+          {
+            "q": "Saat yönünün tersine döndürebilir miyim?",
+            "a": "Sola çeyrek tur için 270 derece girin — üç seçenek (saat yönünde 90, 180 ve 270 derece) her yönü kapsar."
+          },
+          {
+            "q": "Döndürmek kaliteyi düşürür mü?",
+            "a": "Hayır. Döndürme yalnızca her sayfanın nasıl görüntülendiğini değiştirir; içerik olduğu gibi kalır, dolayısıyla kalite kaybı olmaz."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Neden PDFConvertMe",
+        "intro": "Ücretsiz PDF döndürücümüz PDF'inizin her sayfasını 90, 180 veya 270 derece döndürerek doğru yöne getirir — saniyeler içinde, doğrudan tarayıcınızda, hiçbir şey kurmadan ve dosyanızı asla paylaşmadan.",
+        "items": [
+          {
+            "title": "Gizli ve güvenli",
+            "text": "Her yükleme şifreli (SSL) bir bağlantı üzerinden geçer ve birkaç saat içinde otomatik olarak silinir. Dosyalarınızı kimse incelemez."
+          },
+          {
+            "title": "Hızlı ve doğru",
+            "text": "Dönüştürmeler saniyeler içinde biter ve tablolarınızı, düzeninizi ve biçimlendirmenizi mümkün olduğunca sadık biçimde korur."
+          },
+          {
+            "title": "Tamamen ücretsiz",
+            "text": "Her araç ücretsizdir — kayıt yok, abonelik yok, filigran yok ve gizli sınır yok."
+          },
+          {
+            "title": "Her cihazda çalışır",
+            "text": "PDFConvertMe tarayıcınızda çalışır, bu yüzden Windows, Mac, Linux, Android ve iOS'ta çalışır — hiçbir şey kurmadan."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Yaygın kullanım alanları",
+        "items": [
+          {
+            "title": "Yan taramaları düzelt",
+            "text": "Tarayıcıdan veya telefon kamerasından yan ya da baş aşağı çıkan sayfaları düzeltin."
+          },
+          {
+            "title": "Yatay ve dikey",
+            "text": "Yatay sayfaları dikeye (ya da tersine) döndürün ki belge doğru okunup bassın."
+          },
+          {
+            "title": "Paylaşmadan önce",
+            "text": "PDF'in, gönderdiğiniz kişide doğru yönde açıldığından emin olun."
+          },
+          {
+            "title": "Yazdırmadan önce",
+            "text": "Sayfaları doğru yönde yazdırmak ve kâğıt israf etmemek için döndürün."
+          },
+          {
+            "title": "Taranmış formlar",
+            "text": "Taranmış bir form yığınını tek seferde doğru yöne getirin."
+          },
+          {
+            "title": "Raporlar ve sunumlar",
+            "text": "Uzun bir rapordaki ya da sunumdaki yanlış dönmüş o sayfayı teslim etmeden önce düzeltin."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "İpuçları ve sınırlamalar",
+        "items": [
+          {
+            "title": "Dijital PDF'lerle en iyi sonucu verir",
+            "text": "Araç, metin tabanlı dijital PDF'lerle en iyi şekilde çalışır. Taranmış veya yalnızca görüntü içeren PDF'lerin metin katmanı yoktur, bu yüzden henüz dönüştürülemeyebilir — OCR desteği planlanıyor."
+          },
+          {
+            "title": "Dosya boyutu",
+            "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+          },
+          {
+            "title": "Dosyalarınız silinir",
+            "text": "Yüklenen dosyalar aktarım sırasında şifrelenir ve birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+          },
+          {
+            "title": "Her sayfaya uygulanır",
+            "text": "Seçtiğiniz döndürme belgenin tüm sayfalarına uygulanır. Saat yönünde 90, 180 veya 270 derece girin."
           }
         ]
       }

@@ -1771,6 +1771,98 @@
           {
             "q": "Apakah berfungsi di Windows, Mac, dan ponsel?",
             "a": "Ya. PDFConvertMe berjalan sepenuhnya di browser Anda, jadi berfungsi di sistem operasi atau perangkat apa pun – Windows, Mac, Linux, Android, dan iOS."
+          },
+          {
+            "q": "Apakah saya perlu memasang sesuatu atau mendaftar?",
+            "a": "Tidak. PDFConvertMe berjalan sepenuhnya di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
+          },
+          {
+            "q": "Apakah ada batas ukuran berkas?",
+            "a": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+          },
+          {
+            "q": "Apakah memutar semua halaman atau cuma satu?",
+            "a": "Sudut yang Anda masukkan diterapkan ke setiap halaman dokumen. Untuk memutar hanya sebagian, pisahkan PDF dulu, putar halaman yang perlu, lalu gabungkan lagi."
+          },
+          {
+            "q": "Bisakah memutar berlawanan jarum jam?",
+            "a": "Masukkan 270 derajat untuk seperempat putaran ke kiri — tiga pilihan (90, 180, dan 270 derajat searah jarum jam) mencakup semua orientasi."
+          },
+          {
+            "q": "Apakah memutar menurunkan kualitas?",
+            "a": "Tidak. Memutar hanya mengubah cara tiap halaman ditampilkan; isinya tidak disentuh, jadi tidak ada penurunan kualitas."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Mengapa memakai PDFConvertMe",
+        "intro": "Pemutar PDF gratis kami memutar setiap halaman PDF Anda 90, 180, atau 270 derajat agar menghadap benar — dalam hitungan detik, langsung di peramban, tanpa memasang apa pun dan tanpa membagikan berkas Anda.",
+        "items": [
+          {
+            "title": "Privat dan aman",
+            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau berkas Anda."
+          },
+          {
+            "title": "Cepat dan akurat",
+            "text": "Konversi selesai dalam hitungan detik dan mempertahankan tabel, tata letak, dan format Anda sesetia mungkin."
+          },
+          {
+            "title": "Sepenuhnya gratis",
+            "text": "Setiap alat gratis tanpa pendaftaran, tanpa langganan, tanpa tanda air, dan tanpa batas tersembunyi."
+          },
+          {
+            "title": "Berfungsi di semua perangkat",
+            "text": "PDFConvertMe berjalan di peramban Anda, jadi berfungsi di Windows, Mac, Linux, Android, dan iOS — tanpa memasang apa pun."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Kasus penggunaan umum",
+        "items": [
+          {
+            "title": "Perbaiki pindaian miring",
+            "text": "Luruskan halaman yang keluar dari pemindai atau kamera ponsel dalam posisi miring atau terbalik."
+          },
+          {
+            "title": "Lanskap dan potret",
+            "text": "Putar halaman lanskap ke potret (atau sebaliknya) agar dokumen terbaca dan tercetak benar."
+          },
+          {
+            "title": "Sebelum dibagikan",
+            "text": "Pastikan PDF terbuka menghadap benar bagi siapa pun yang Anda kirimi."
+          },
+          {
+            "title": "Sebelum dicetak",
+            "text": "Putar halaman agar tercetak dalam orientasi benar tanpa memboroskan kertas."
+          },
+          {
+            "title": "Formulir pindaian",
+            "text": "Luruskan sekumpulan formulir pindaian sekaligus."
+          },
+          {
+            "title": "Laporan dan presentasi",
+            "text": "Perbaiki satu halaman yang salah putar dalam laporan panjang atau slide sebelum dikirim."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips dan batasan",
+        "items": [
+          {
+            "title": "Terbaik dengan PDF digital",
+            "text": "Alat ini bekerja paling baik dengan PDF digital berbasis teks. PDF hasil pindaian atau hanya gambar tidak memiliki lapisan teks, jadi mungkin belum bisa dikonversi — dukungan OCR sedang direncanakan."
+          },
+          {
+            "title": "Ukuran berkas",
+            "text": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+          },
+          {
+            "title": "Berkas Anda dihapus",
+            "text": "Berkas yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+          },
+          {
+            "title": "Berlaku untuk setiap halaman",
+            "text": "Rotasi yang Anda pilih diterapkan ke semua halaman dokumen. Masukkan 90, 180, atau 270 derajat searah jarum jam."
           }
         ]
       }

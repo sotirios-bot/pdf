@@ -1771,6 +1771,98 @@
           {
             "q": "Werkt het op Windows, Mac en mobiel?",
             "a": "Ja. PDFConvertMe draait volledig in je browser en werkt dus op elk besturingssysteem of apparaat — Windows, Mac, Linux, Android en iOS."
+          },
+          {
+            "q": "Moet ik iets installeren of me aanmelden?",
+            "a": "Nee. PDFConvertMe draait volledig in je browser — er is niets te downloaden of te installeren, en er is geen account of aanmelding nodig."
+          },
+          {
+            "q": "Is er een limiet voor de bestandsgrootte?",
+            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+          },
+          {
+            "q": "Draait het elke pagina of maar één?",
+            "a": "De ingevoerde hoek wordt op elke pagina van het document toegepast. Om er maar enkele te draaien, splits je de PDF eerst, draai je de gewenste pagina's en voeg je ze weer samen."
+          },
+          {
+            "q": "Kan ik tegen de klok in draaien?",
+            "a": "Voer 270 graden in voor een kwartslag naar links — de drie opties (90, 180 en 270 graden met de klok mee) dekken elke stand."
+          },
+          {
+            "q": "Vermindert draaien de kwaliteit?",
+            "a": "Nee. Draaien verandert alleen hoe elke pagina wordt weergegeven; de inhoud blijft onaangeroerd, dus er is geen kwaliteitsverlies."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Waarom PDFConvertMe",
+        "intro": "Onze gratis PDF-rotator draait elke pagina van je PDF 90, 180 of 270 graden zodat die goed staat — in enkele seconden, direct in je browser, zonder iets te installeren en zonder je bestand te delen.",
+        "items": [
+          {
+            "title": "Privé en veilig",
+            "text": "Elke upload gaat over een versleutelde (SSL) verbinding en wordt binnen enkele uren automatisch verwijderd. Niemand bekijkt je bestanden."
+          },
+          {
+            "title": "Snel en nauwkeurig",
+            "text": "Conversies zijn in enkele seconden klaar en behouden je tabellen, lay-out en opmaak zo getrouw mogelijk."
+          },
+          {
+            "title": "Helemaal gratis",
+            "text": "Elke tool is gratis, zonder aanmelden, zonder abonnement, zonder watermerken en zonder verborgen limieten."
+          },
+          {
+            "title": "Werkt op elk apparaat",
+            "text": "PDFConvertMe draait in je browser, dus het werkt op Windows, Mac, Linux, Android en iOS — zonder iets te installeren."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Veelvoorkomende toepassingen",
+        "items": [
+          {
+            "title": "Scheve scans rechtzetten",
+            "text": "Zet pagina's recht die scheef of ondersteboven uit de scanner of telefooncamera kwamen."
+          },
+          {
+            "title": "Liggend en staand",
+            "text": "Draai liggende pagina's naar staand (of terug) zodat een document goed leest en afdrukt."
+          },
+          {
+            "title": "Voor het delen",
+            "text": "Zorg dat de PDF goed staat voor wie je hem stuurt."
+          },
+          {
+            "title": "Voor het printen",
+            "text": "Draai pagina's zodat ze in de juiste stand afdrukken zonder papier te verspillen."
+          },
+          {
+            "title": "Gescande formulieren",
+            "text": "Zet een stapel gescande formulieren in één keer goed."
+          },
+          {
+            "title": "Rapporten en decks",
+            "text": "Zet die ene verkeerd gedraaide pagina in een lang rapport of deck recht voordat je het indient."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips en beperkingen",
+        "items": [
+          {
+            "title": "Het beste met digitale PDF's",
+            "text": "De tool werkt het best met digitale, op tekst gebaseerde PDF's. Gescande of alleen-afbeelding-PDF's hebben geen tekstlaag, dus die kunnen nog niet altijd worden geconverteerd — OCR-ondersteuning is gepland."
+          },
+          {
+            "title": "Bestandsgrootte",
+            "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+          },
+          {
+            "title": "Je bestanden worden verwijderd",
+            "text": "Geüploade bestanden worden tijdens het versturen versleuteld en binnen enkele uren automatisch van onze servers verwijderd."
+          },
+          {
+            "title": "Geldt voor elke pagina",
+            "text": "De gekozen rotatie wordt op alle pagina's van het document toegepast. Voer 90, 180 of 270 graden met de klok mee in."
           }
         ]
       }

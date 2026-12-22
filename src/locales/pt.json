@@ -1771,6 +1771,98 @@
           {
             "q": "Funciona no Windows, Mac e celular?",
             "a": "Sim. A PDFConvertMe funciona totalmente no seu navegador, então funciona em qualquer sistema operacional ou dispositivo — Windows, Mac, Linux, Android e iOS."
+          },
+          {
+            "q": "Preciso instalar algo ou me cadastrar?",
+            "a": "Não. O PDFConvertMe roda inteiramente no seu navegador: não há nada para baixar ou instalar, e nenhuma conta ou cadastro é necessário."
+          },
+          {
+            "q": "Há um limite de tamanho de arquivo?",
+            "a": "Cada arquivo pode ter até 20 MB. Ao juntar vários PDFs, o total combinado pode chegar a 40 MB."
+          },
+          {
+            "q": "Gira todas as páginas ou só uma?",
+            "a": "O ângulo informado é aplicado a todas as páginas do documento. Para girar só algumas, divida o PDF primeiro, gire as páginas necessárias e junte-as de novo."
+          },
+          {
+            "q": "Posso girar no sentido anti-horário?",
+            "a": "Informe 270 graus para um quarto de volta à esquerda — as três opções (90, 180 e 270 graus no sentido horário) cobrem todas as orientações."
+          },
+          {
+            "q": "Girar reduz a qualidade?",
+            "a": "Não. Girar só muda como cada página é exibida; o conteúdo não é tocado, então não há perda de qualidade."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Por que usar o PDFConvertMe",
+        "intro": "Nosso rotacionador de PDF gratuito gira cada página do seu PDF em 90, 180 ou 270 graus para que fique na orientação certa —em segundos, no navegador, sem instalar nada e sem compartilhar seu arquivo.",
+        "items": [
+          {
+            "title": "Privado e seguro",
+            "text": "Cada envio trafega por uma conexão criptografada (SSL) e é removido automaticamente em algumas horas. Ninguém revisa seus arquivos."
+          },
+          {
+            "title": "Rápido e preciso",
+            "text": "As conversões terminam em segundos e preservam suas tabelas, layout e formatação com a maior fidelidade possível."
+          },
+          {
+            "title": "Totalmente grátis",
+            "text": "Todas as ferramentas são grátis, sem cadastro, sem assinatura, sem marcas d'água e sem limites ocultos."
+          },
+          {
+            "title": "Funciona em todos os dispositivos",
+            "text": "O PDFConvertMe roda no seu navegador, então funciona no Windows, Mac, Linux, Android e iOS, sem instalar nada."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Casos de uso comuns",
+        "items": [
+          {
+            "title": "Corrigir digitalizações de lado",
+            "text": "Endireite páginas que saíram do scanner ou do celular de lado ou de cabeça para baixo."
+          },
+          {
+            "title": "Paisagem e retrato",
+            "text": "Gire páginas em paisagem para retrato (ou vice-versa) para o documento ler e imprimir certo."
+          },
+          {
+            "title": "Antes de compartilhar",
+            "text": "Garanta que o PDF abra na orientação certa para quem receber."
+          },
+          {
+            "title": "Antes de imprimir",
+            "text": "Gire as páginas para imprimir na orientação correta sem desperdiçar papel."
+          },
+          {
+            "title": "Formulários digitalizados",
+            "text": "Coloque um lote de formulários digitalizados na posição certa de uma vez."
+          },
+          {
+            "title": "Relatórios e apresentações",
+            "text": "Corrija aquela página mal girada em um relatório longo ou slide antes de enviar."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Dicas e limitações",
+        "items": [
+          {
+            "title": "Melhor com PDFs digitais",
+            "text": "A ferramenta funciona melhor com PDFs digitais baseados em texto. PDFs digitalizados ou só de imagem não têm camada de texto, então podem não converter ainda; o suporte a OCR está planejado."
+          },
+          {
+            "title": "Tamanho do arquivo",
+            "text": "Cada arquivo pode ter até 20 MB. Ao juntar vários PDFs, o total combinado pode chegar a 40 MB."
+          },
+          {
+            "title": "Seus arquivos são excluídos",
+            "text": "Os arquivos enviados são criptografados em trânsito e removidos automaticamente dos nossos servidores em algumas horas."
+          },
+          {
+            "title": "Aplica-se a todas as páginas",
+            "text": "A rotação escolhida é aplicada a todas as páginas do documento. Informe 90, 180 ou 270 graus no sentido horário."
           }
         ]
       }

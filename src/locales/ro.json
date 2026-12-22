@@ -1771,6 +1771,98 @@
           {
             "q": "Funcționează pe Windows, Mac și mobil?",
             "a": "Da. PDFConvertMe rulează în întregime în browserul tău, așa că funcționează pe orice sistem de operare sau dispozitiv — Windows, Mac, Linux, Android și iOS."
+          },
+          {
+            "q": "Trebuie să instalez ceva sau să mă înregistrez?",
+            "a": "Nu. PDFConvertMe rulează în întregime în browserul tău — nu ai nimic de descărcat sau de instalat și nu este nevoie de cont sau înregistrare."
+          },
+          {
+            "q": "Există o limită de dimensiune a fișierului?",
+            "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+          },
+          {
+            "q": "Rotește fiecare pagină sau doar una?",
+            "a": "Unghiul introdus se aplică fiecărei pagini din document. Pentru a roti doar unele, împarte mai întâi PDF-ul, rotește paginile necesare și apoi îmbină-le la loc."
+          },
+          {
+            "q": "Pot roti în sens invers acelor de ceasornic?",
+            "a": "Introdu 270 de grade pentru un sfert de rotație la stânga — cele trei opțiuni (90, 180 și 270 de grade în sensul acelor de ceasornic) acoperă orice orientare."
+          },
+          {
+            "q": "Rotirea reduce calitatea?",
+            "a": "Nu. Rotirea schimbă doar modul în care este afișată fiecare pagină; conținutul rămâne neatins, așa că nu există pierdere de calitate."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "De ce să folosești PDFConvertMe",
+        "intro": "Rotitorul nostru gratuit de PDF rotește fiecare pagină a PDF-ului tău cu 90, 180 sau 270 de grade ca să stea corect — în câteva secunde, direct în browser, fără a instala nimic și fără a-ți partaja fișierul.",
+        "items": [
+          {
+            "title": "Privat și sigur",
+            "text": "Fiecare încărcare trece printr-o conexiune criptată (SSL) și este ștearsă automat în câteva ore. Nimeni nu îți examinează fișierele."
+          },
+          {
+            "title": "Rapid și precis",
+            "text": "Conversiile se termină în câteva secunde și păstrează tabelele, aspectul și formatarea cât mai fidel posibil."
+          },
+          {
+            "title": "Complet gratuit",
+            "text": "Fiecare instrument este gratuit, fără înregistrare, fără abonament, fără filigrane și fără limite ascunse."
+          },
+          {
+            "title": "Funcționează pe orice dispozitiv",
+            "text": "PDFConvertMe rulează în browserul tău, așa că funcționează pe Windows, Mac, Linux, Android și iOS — fără a instala nimic."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Cazuri de utilizare frecvente",
+        "items": [
+          {
+            "title": "Corectează scanările pe lateral",
+            "text": "Îndreaptă paginile ieșite din scaner sau din camera telefonului pe lateral sau invers."
+          },
+          {
+            "title": "Peisaj și portret",
+            "text": "Rotește paginile peisaj în portret (sau invers) ca documentul să se citească și să se tipărească corect."
+          },
+          {
+            "title": "Înainte de partajare",
+            "text": "Asigură-te că PDF-ul se deschide în poziția corectă pentru cel căruia i-l trimiți."
+          },
+          {
+            "title": "Înainte de tipărire",
+            "text": "Rotește paginile ca să se tipărească în orientarea corectă fără a irosi hârtie."
+          },
+          {
+            "title": "Formulare scanate",
+            "text": "Pune un lot de formulare scanate în poziția corectă dintr-o singură mișcare."
+          },
+          {
+            "title": "Rapoarte și prezentări",
+            "text": "Corectează pagina rotită greșit dintr-un raport lung sau o prezentare înainte s-o predai."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Sfaturi și limitări",
+        "items": [
+          {
+            "title": "Cel mai bine cu PDF-uri digitale",
+            "text": "Instrumentul funcționează cel mai bine cu PDF-uri digitale bazate pe text. PDF-urile scanate sau care conțin doar imagini nu au un strat de text, așa că este posibil să nu se convertească încă — suportul OCR este planificat."
+          },
+          {
+            "title": "Dimensiunea fișierului",
+            "text": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+          },
+          {
+            "title": "Fișierele tale sunt șterse",
+            "text": "Fișierele încărcate sunt criptate în tranzit și șterse automat de pe serverele noastre în câteva ore."
+          },
+          {
+            "title": "Se aplică fiecărei pagini",
+            "text": "Rotația aleasă se aplică tuturor paginilor documentului. Introdu 90, 180 sau 270 de grade în sensul acelor de ceasornic."
           }
         ]
       }

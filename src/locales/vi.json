@@ -1771,6 +1771,98 @@
           {
             "q": "Nó có hoạt động trên Windows, Mac và di động không?",
             "a": "Có. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn, vì vậy nó hoạt động trên mọi hệ điều hành hoặc thiết bị – Windows, Mac, Linux, Android và iOS."
+          },
+          {
+            "q": "Tôi có cần cài đặt gì hoặc đăng ký không?",
+            "a": "Không. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn — không có gì để tải xuống hay cài đặt, và không cần tài khoản hay đăng ký."
+          },
+          {
+            "q": "Có giới hạn kích thước tệp không?",
+            "a": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
+          },
+          {
+            "q": "Nó xoay mọi trang hay chỉ một trang?",
+            "a": "Góc bạn nhập được áp dụng cho mọi trang trong tài liệu. Để chỉ xoay một số trang, hãy tách PDF trước, xoay các trang cần, rồi gộp lại."
+          },
+          {
+            "q": "Tôi có thể xoay ngược chiều kim đồng hồ không?",
+            "a": "Nhập 270 độ để xoay một phần tư về bên trái — ba lựa chọn (90, 180 và 270 độ theo chiều kim đồng hồ) bao gồm mọi hướng."
+          },
+          {
+            "q": "Xoay có làm giảm chất lượng không?",
+            "a": "Không. Xoay chỉ thay đổi cách hiển thị mỗi trang; nội dung không bị động đến, nên không mất chất lượng."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Vì sao chọn PDFConvertMe",
+        "intro": "Công cụ xoay PDF miễn phí của chúng tôi xoay mỗi trang PDF của bạn 90, 180 hoặc 270 độ để đúng chiều — trong vài giây, ngay trong trình duyệt, không cần cài đặt gì và không bao giờ chia sẻ tệp của bạn.",
+        "items": [
+          {
+            "title": "Riêng tư và an toàn",
+            "text": "Mỗi lần tải lên đều đi qua kết nối được mã hóa (SSL) và tự động bị xóa trong vài giờ. Không ai xem tệp của bạn."
+          },
+          {
+            "title": "Nhanh và chính xác",
+            "text": "Các lần chuyển đổi hoàn tất trong vài giây và giữ nguyên bảng, bố cục và định dạng của bạn trung thực nhất có thể."
+          },
+          {
+            "title": "Hoàn toàn miễn phí",
+            "text": "Mọi công cụ đều miễn phí, không cần đăng ký, không đăng ký thuê bao, không hình mờ và không giới hạn ẩn."
+          },
+          {
+            "title": "Hoạt động trên mọi thiết bị",
+            "text": "PDFConvertMe chạy trong trình duyệt của bạn, nên hoạt động trên Windows, Mac, Linux, Android và iOS — không cần cài đặt gì."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Các trường hợp sử dụng phổ biến",
+        "items": [
+          {
+            "title": "Sửa bản quét bị nghiêng",
+            "text": "Dựng thẳng các trang quét ra từ máy quét hoặc camera điện thoại bị nghiêng hoặc lộn ngược."
+          },
+          {
+            "title": "Ngang và dọc",
+            "text": "Xoay trang ngang sang dọc (hoặc ngược lại) để tài liệu đọc và in đúng."
+          },
+          {
+            "title": "Trước khi chia sẻ",
+            "text": "Đảm bảo PDF mở đúng chiều với người bạn gửi."
+          },
+          {
+            "title": "Trước khi in",
+            "text": "Xoay trang để in ra đúng hướng mà không lãng phí giấy."
+          },
+          {
+            "title": "Biểu mẫu quét",
+            "text": "Dựng thẳng cả loạt biểu mẫu đã quét trong một lần."
+          },
+          {
+            "title": "Báo cáo và slide",
+            "text": "Sửa trang bị xoay sai trong một báo cáo dài hoặc bộ slide trước khi nộp."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Mẹo và hạn chế",
+        "items": [
+          {
+            "title": "Tốt nhất với PDF kỹ thuật số",
+            "text": "Công cụ hoạt động tốt nhất với PDF kỹ thuật số dựa trên văn bản. PDF được quét hoặc chỉ có ảnh không có lớp văn bản, nên có thể chưa chuyển đổi được — tính năng OCR đang được lên kế hoạch."
+          },
+          {
+            "title": "Kích thước tệp",
+            "text": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
+          },
+          {
+            "title": "Tệp của bạn được xóa",
+            "text": "Các tệp đã tải lên được mã hóa khi truyền và tự động xóa khỏi máy chủ của chúng tôi trong vài giờ."
+          },
+          {
+            "title": "Áp dụng cho mọi trang",
+            "text": "Góc xoay bạn chọn được áp dụng cho tất cả các trang của tài liệu. Nhập 90, 180 hoặc 270 độ theo chiều kim đồng hồ."
           }
         ]
       }

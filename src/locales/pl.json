@@ -1771,6 +1771,98 @@
           {
             "q": "Czy działa na Windows, Mac i urządzeniach mobilnych?",
             "a": "Tak. PDFConvertMe działa w całości w Twojej przeglądarce, więc działa w każdym systemie operacyjnym i na każdym urządzeniu – Windows, Mac, Linux, Android i iOS."
+          },
+          {
+            "q": "Czy muszę coś instalować lub się rejestrować?",
+            "a": "Nie. PDFConvertMe działa w całości w Twojej przeglądarce – nie ma nic do pobrania ani instalowania, a konto ani rejestracja nie są wymagane."
+          },
+          {
+            "q": "Czy jest limit rozmiaru pliku?",
+            "a": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+          },
+          {
+            "q": "Czy obraca każdą stronę, czy tylko jedną?",
+            "a": "Wpisany kąt jest stosowany do każdej strony dokumentu. Aby obrócić tylko niektóre, najpierw podziel PDF, obróć potrzebne strony i połącz je ponownie."
+          },
+          {
+            "q": "Czy mogę obrócić w lewo?",
+            "a": "Wpisz 270 stopni, aby obrócić o ćwierć obrotu w lewo — trzy opcje (90, 180 i 270 stopni w prawo) obejmują każdą orientację."
+          },
+          {
+            "q": "Czy obracanie obniża jakość?",
+            "a": "Nie. Obracanie zmienia tylko sposób wyświetlania każdej strony; treść pozostaje nietknięta, więc nie ma utraty jakości."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Dlaczego warto wybrać PDFConvertMe",
+        "intro": "Nasz darmowy obracacz PDF obraca każdą stronę Twojego PDF o 90, 180 lub 270 stopni, aby była ustawiona prawidłowo — w kilka sekund, prosto w przeglądarce, bez instalowania czegokolwiek i bez udostępniania Twojego pliku.",
+        "items": [
+          {
+            "title": "Prywatnie i bezpiecznie",
+            "text": "Każdy plik jest przesyłany szyfrowanym połączeniem (SSL) i automatycznie usuwany w ciągu kilku godzin. Nikt nie przegląda Twoich plików."
+          },
+          {
+            "title": "Szybko i dokładnie",
+            "text": "Konwersje kończą się w kilka sekund i zachowują tabele, układ i formatowanie tak wiernie, jak to możliwe."
+          },
+          {
+            "title": "Całkowicie za darmo",
+            "text": "Każde narzędzie jest darmowe – bez rejestracji, bez subskrypcji, bez znaków wodnych i bez ukrytych limitów."
+          },
+          {
+            "title": "Działa na każdym urządzeniu",
+            "text": "PDFConvertMe działa w przeglądarce, więc działa w systemach Windows, Mac, Linux, Android i iOS – bez instalowania czegokolwiek."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Typowe zastosowania",
+        "items": [
+          {
+            "title": "Poprawianie skanów bokiem",
+            "text": "Wyprostuj strony, które wyszły ze skanera lub telefonu bokiem albo do góry nogami."
+          },
+          {
+            "title": "Pozioma i pionowa",
+            "text": "Obróć strony poziome na pionowe (lub odwrotnie), aby dokument czytał się i drukował poprawnie."
+          },
+          {
+            "title": "Przed udostępnieniem",
+            "text": "Upewnij się, że PDF otworzy się prawidłowo u odbiorcy."
+          },
+          {
+            "title": "Przed drukiem",
+            "text": "Obróć strony, aby wydrukowały się we właściwej orientacji bez marnowania papieru."
+          },
+          {
+            "title": "Zeskanowane formularze",
+            "text": "Ustaw partię zeskanowanych formularzy prawidłowo za jednym razem."
+          },
+          {
+            "title": "Raporty i prezentacje",
+            "text": "Popraw jedną źle obróconą stronę w długim raporcie lub prezentacji przed oddaniem."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Wskazówki i ograniczenia",
+        "items": [
+          {
+            "title": "Najlepiej z cyfrowymi plikami PDF",
+            "text": "Narzędzie działa najlepiej z cyfrowymi plikami PDF opartymi na tekście. Zeskanowane lub wyłącznie obrazowe pliki PDF nie mają warstwy tekstowej, więc mogą się jeszcze nie konwertować — obsługa OCR jest planowana."
+          },
+          {
+            "title": "Rozmiar pliku",
+            "text": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+          },
+          {
+            "title": "Twoje pliki są usuwane",
+            "text": "Przesłane pliki są szyfrowane podczas przesyłania i automatycznie usuwane z naszych serwerów w ciągu kilku godzin."
+          },
+          {
+            "title": "Dotyczy każdej strony",
+            "text": "Wybrany obrót jest stosowany do wszystkich stron dokumentu. Wpisz 90, 180 lub 270 stopni zgodnie z ruchem wskazówek zegara."
           }
         ]
       }

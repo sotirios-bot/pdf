@@ -1771,6 +1771,98 @@
           {
             "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?",
             "a": "Ha. PDFConvertMe butunlay brauzeringizda ishlaydi, shuning uchun u har qanday operatsion tizim yoki qurilmada - Windows, Mac, Linux, Android va iOS tizimlarida ishlaydi."
+          },
+          {
+            "q": "Biror narsa o'rnatishim yoki ro'yxatdan o'tishim kerakmi?",
+            "a": "Yo'q. PDFConvertMe to'liq brauzeringizda ishlaydi — yuklab olish yoki o'rnatish uchun hech narsa yo'q, hisob yoki ro'yxatdan o'tish talab qilinmaydi."
+          },
+          {
+            "q": "Fayl hajmi chegarasi bormi?",
+            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+          },
+          {
+            "q": "Har bir sahifani aylantiradimi yoki faqat bittasini?",
+            "a": "Kiritilgan burchak hujjatning har bir sahifasiga qo'llaniladi. Faqat ba'zilarini aylantirish uchun avval PDF'ni bo'ling, kerakli sahifalarni aylantiring, keyin qayta birlashtiring."
+          },
+          {
+            "q": "Soat strelkasiga teskari aylantira olamanmi?",
+            "a": "Chapga chorak burilish uchun 270 gradus kiriting — uchta variant (soat yo'nalishi bo'yicha 90, 180 va 270 gradus) barcha yo'nalishni qamrab oladi."
+          },
+          {
+            "q": "Aylantirish sifatni pasaytiradimi?",
+            "a": "Yo'q. Aylantirish faqat har bir sahifa qanday ko'rsatilishini o'zgartiradi; tarkibga tegilmaydi, shuning uchun sifat yo'qolmaydi."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Nega PDFConvertMe",
+        "intro": "Bizning bepul PDF aylantirgichimiz PDF'ingizning har bir sahifasini to'g'ri tomonga qaratish uchun 90, 180 yoki 270 gradusga aylantiradi — bir necha soniyada, to'g'ridan-to'g'ri brauzerda, hech narsa o'rnatmasdan va faylingizni hech qachon ulashmasdan.",
+        "items": [
+          {
+            "title": "Maxfiy va xavfsiz",
+            "text": "Har bir yuklash shifrlangan (SSL) ulanish orqali o'tadi va bir necha soat ichida avtomatik o'chiriladi. Fayllaringizni hech kim ko'rib chiqmaydi."
+          },
+          {
+            "title": "Tez va aniq",
+            "text": "O'tkazishlar bir necha soniyada tugaydi va jadvallaringiz, tartibingiz va formatlashni imkon qadar aniq saqlaydi."
+          },
+          {
+            "title": "To'liq bepul",
+            "text": "Har bir vosita bepul — ro'yxatdan o'tishsiz, obunasiz, suv belgisisiz va yashirin cheklovlarsiz."
+          },
+          {
+            "title": "Har qanday qurilmada ishlaydi",
+            "text": "PDFConvertMe brauzeringizda ishlaydi, shuning uchun Windows, Mac, Linux, Android va iOS'da ishlaydi — hech narsa o'rnatmasdan."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Keng tarqalgan foydalanish holatlari",
+        "items": [
+          {
+            "title": "Yon skanerlarni tuzatish",
+            "text": "Skaner yoki telefon kamerasidan yon yoki teskari chiqqan sahifalarni to'g'rilang."
+          },
+          {
+            "title": "Albom va kitob",
+            "text": "Hujjat to'g'ri o'qilishi va chop etilishi uchun albom sahifalarni kitob holatiga (yoki aksincha) aylantiring."
+          },
+          {
+            "title": "Ulashishdan oldin",
+            "text": "PDF qabul qiluvchida to'g'ri tomonga qarab ochilishiga ishonch hosil qiling."
+          },
+          {
+            "title": "Chop etishdan oldin",
+            "text": "Sahifalarni to'g'ri yo'nalishda chop etish va qog'ozni behuda sarflamaslik uchun aylantiring."
+          },
+          {
+            "title": "Skanerlangan formalar",
+            "text": "Skanerlangan formalar to'plamini bir martada to'g'ri tomonga qo'ying."
+          },
+          {
+            "title": "Hisobotlar va taqdimotlar",
+            "text": "Uzun hisobot yoki slaydladagi noto'g'ri aylangan sahifani topshirishdan oldin tuzating."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Maslahatlar va cheklovlar",
+        "items": [
+          {
+            "title": "Raqamli PDF'lar bilan eng yaxshi ishlaydi",
+            "text": "Vosita matnga asoslangan raqamli PDF'lar bilan eng yaxshi ishlaydi. Skanerlangan yoki faqat rasmli PDF'larda matn qatlami yo'q, shuning uchun ular hali o'tkazilmasligi mumkin — OCR qo'llab-quvvatlashi rejalashtirilgan."
+          },
+          {
+            "title": "Fayl hajmi",
+            "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+          },
+          {
+            "title": "Fayllaringiz o'chiriladi",
+            "text": "Yuklangan fayllar uzatish vaqtida shifrlanadi va bir necha soat ichida serverlarimizdan avtomatik o'chiriladi."
+          },
+          {
+            "title": "Har bir sahifaga qo'llaniladi",
+            "text": "Siz tanlagan aylanish hujjatning barcha sahifalariga qo'llaniladi. Soat yo'nalishi bo'yicha 90, 180 yoki 270 gradus kiriting."
           }
         ]
       }
