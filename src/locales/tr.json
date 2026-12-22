@@ -1830,6 +1830,94 @@
           {
             "q": "Windows, Mac ve mobil cihazlarda çalışır mı?",
             "a": "Evet. PDFConvertMe tamamen tarayıcınızda çalışır, bu nedenle herhangi bir işletim sistemi veya cihazda — Windows, Mac, Linux, Android ve iOS — çalışır."
+          },
+          {
+            "q": "Dönüştürebileceğim PDF sayısında bir sınır var mı?",
+            "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+          },
+          {
+            "q": "Hangi biçimi alırım?",
+            "a": "Her cihazda, her metin düzenleyicide açılan UTF-8 düz bir .txt dosyası alırsınız."
+          },
+          {
+            "q": "Tabloları ve sütunları korur mu?",
+            "a": "Hayır. Düz metin tablo veya sütun tutamaz, bu yüzden çok sütunlu ve tablo düzenleri okuma sırasıyla metin satırlarına indirgenir."
+          },
+          {
+            "q": "Kalın, başlık ve diğer biçimlendirme korunur mu?",
+            "a": "Hayır. Bir .txt'de yazı tipi veya stil yoktur, yani yalnızca sözcükleri alırsınız. Biçimlendirme gerekiyorsa PDF'ten Word'e aracımızı kullanın."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Neden PDFConvertMe",
+        "intro": "Ücretsiz PDF'ten metne dönüştürücümüz PDF'inizdeki okunabilir metni düz bir .txt dosyasına çıkarır — saniyeler içinde, doğrudan tarayıcınızda, hiçbir şey kurmadan ve dosyanızı asla paylaşmadan.",
+        "items": [
+          {
+            "title": "Gizli ve güvenli",
+            "text": "Her yükleme şifreli (SSL) bir bağlantı üzerinden geçer ve birkaç saat içinde otomatik olarak silinir. Dosyalarınızı kimse incelemez."
+          },
+          {
+            "title": "Hızlı ve doğru",
+            "text": "Dönüştürmeler saniyeler içinde biter ve tablolarınızı, düzeninizi ve biçimlendirmenizi mümkün olduğunca sadık biçimde korur."
+          },
+          {
+            "title": "Tamamen ücretsiz",
+            "text": "Her araç ücretsizdir — kayıt yok, abonelik yok, filigran yok ve gizli sınır yok."
+          },
+          {
+            "title": "Her cihazda çalışır",
+            "text": "PDFConvertMe tarayıcınızda çalışır, bu yüzden Windows, Mac, Linux, Android ve iOS'ta çalışır — hiçbir şey kurmadan."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Yaygın kullanım alanları",
+        "items": [
+          {
+            "title": "Kopyala ve yeniden kullan",
+            "text": "Bir PDF'in sözcüklerini çıkarın, PDF'in izin vermediği yere kopyalayın, alıntılayın veya yapıştırın."
+          },
+          {
+            "title": "Başka araçlara besle",
+            "text": "Bir çevirmen, özetleyici, yazım denetleyici veya betikten geçirmek için düz metin üretin."
+          },
+          {
+            "title": "Ara ve dizinle",
+            "text": "Bir PDF'i; dizinlenebilir veya bilgi tabanına eklenebilir aranabilir metne dönüştürün."
+          },
+          {
+            "title": "Veri ve işleme",
+            "text": "Rapor veya ekstrelerden ham metni; temizleyip veri olarak işlemek için çıkarın."
+          },
+          {
+            "title": "Erişilebilirlik",
+            "text": "Yeniden boyutlandırması, sesli okunması veya yardımcı teknolojiyle kullanılması kolay düz metin elde edin."
+          },
+          {
+            "title": "Notlar ve alıntılar",
+            "text": "Makale, kitap veya çalışmalardan pasajları yeniden yazmadan notlarınıza alın."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "İpuçları ve sınırlamalar",
+        "items": [
+          {
+            "title": "Dijital PDF'lerle en iyi sonucu verir",
+            "text": "Araç, metin tabanlı dijital PDF'lerle en iyi şekilde çalışır. Taranmış veya yalnızca görüntü içeren PDF'lerin metin katmanı yoktur, bu yüzden henüz dönüştürülemeyebilir — OCR desteği planlanıyor."
+          },
+          {
+            "title": "Dosya boyutu",
+            "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+          },
+          {
+            "title": "Dosyalarınız silinir",
+            "text": "Yüklenen dosyalar aktarım sırasında şifrelenir ve birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+          },
+          {
+            "title": "Yalnızca düz metin",
+            "text": "Okunabilir metni okuma sırasıyla alırsınız. Sütunlar, tablolar ve biçimlendirme bir .txt'de tutulamaz, bu yüzden karmaşık düzenler satırlara indirgenir."
           }
         ]
       }
@@ -1894,6 +1982,94 @@
           {
             "q": "Windows, Mac ve mobil cihazlarda çalışır mı?",
             "a": "Evet. PDFConvertMe tamamen tarayıcınızda çalışır, bu nedenle herhangi bir işletim sistemi veya cihazda — Windows, Mac, Linux, Android ve iOS — çalışır."
+          },
+          {
+            "q": "Dönüştürebileceğim PDF sayısında bir sınır var mı?",
+            "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+          },
+          {
+            "q": "DXF'i hangi CAD uygulamaları açar?",
+            "a": "DXF; AutoCAD'de ve neredeyse her diğer CAD programında (BricsCAD, LibreCAD, DraftSight, FreeCAD ve daha fazlası) doğal olarak açılır. AutoCAD'den DWG olarak kaydedebilirsiniz."
+          },
+          {
+            "q": "Katmanlar ve çizgi kalınlıkları korunur mu?",
+            "a": "Geometri ve metin, orijinal koordinatlarında düzenlenebilir nesneler olarak gelir. Renkler, katmanlar, çizgi kalınlıkları ve taramalar sadeleştirilir, bu yüzden CAD'de yeniden atamak isteyebilirsiniz."
+          },
+          {
+            "q": "Taranmış bir çizimi dönüştürebilir miyim?",
+            "a": "Hayır. Taranmış veya fotoğraflanmış çizimler, vektör katmanı olmayan raster resimlerdir; dolayısıyla çıkarılacak çizgi yoktur. CAD veya tasarım yazılımından dışa aktarılmış bir vektör PDF gerekir."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Neden PDFConvertMe",
+        "intro": "Ücretsiz PDF'ten AutoCAD'e dönüştürücümüz vektör PDF'leri; AutoCAD'de ve neredeyse her CAD uygulamasında açabileceğiniz düzenlenebilir DXF çizimlerine dönüştürür — saniyeler içinde, doğrudan tarayıcınızda, hiçbir şey kurmadan ve dosyanızı asla paylaşmadan.",
+        "items": [
+          {
+            "title": "Gizli ve güvenli",
+            "text": "Her yükleme şifreli (SSL) bir bağlantı üzerinden geçer ve birkaç saat içinde otomatik olarak silinir. Dosyalarınızı kimse incelemez."
+          },
+          {
+            "title": "Hızlı ve doğru",
+            "text": "Dönüştürmeler saniyeler içinde biter ve tablolarınızı, düzeninizi ve biçimlendirmenizi mümkün olduğunca sadık biçimde korur."
+          },
+          {
+            "title": "Tamamen ücretsiz",
+            "text": "Her araç ücretsizdir — kayıt yok, abonelik yok, filigran yok ve gizli sınır yok."
+          },
+          {
+            "title": "Her cihazda çalışır",
+            "text": "PDFConvertMe tarayıcınızda çalışır, bu yüzden Windows, Mac, Linux, Android ve iOS'ta çalışır — hiçbir şey kurmadan."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Yaygın kullanım alanları",
+        "items": [
+          {
+            "title": "Çizimleri yeniden kullan",
+            "text": "Bir PDF çizimden düzenlenebilir bir CAD dosyası geri alın; ölçün, düzenleyin ve üzerine çalışın."
+          },
+          {
+            "title": "İşaretlemeler ve revizyonlar",
+            "text": "Bir planı DXF olarak açın; yeniden çizmek yerine ölçü, katman veya değişiklik ekleyin."
+          },
+          {
+            "title": "Müteahhit ve saha",
+            "text": "Bir müşteri veya mimarın gönderdiği PDF planı, CAD'de üzerinde çalışabileceğiniz bir şeye dönüştürün."
+          },
+          {
+            "title": "Metraj ve keşif",
+            "text": "Tekliflerde uzunluk ve alan ölçmek için bir PDF'ten gerçek geometriyi çekin."
+          },
+          {
+            "title": "Arşiv ve teslim",
+            "text": "As-built PDF'leri; kayıtlar veya proje teslimi için düzenlenebilir çizimlere geri dönüştürün."
+          },
+          {
+            "title": "Uygulamalar arası akış",
+            "text": "Bir çizimi PDF'ten; PDF'i doğrudan içe aktaramayan CAD yazılımına taşıyın."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "İpuçları ve sınırlamalar",
+        "items": [
+          {
+            "title": "Dijital PDF'lerle en iyi sonucu verir",
+            "text": "Araç, metin tabanlı dijital PDF'lerle en iyi şekilde çalışır. Taranmış veya yalnızca görüntü içeren PDF'lerin metin katmanı yoktur, bu yüzden henüz dönüştürülemeyebilir — OCR desteği planlanıyor."
+          },
+          {
+            "title": "Dosya boyutu",
+            "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+          },
+          {
+            "title": "Dosyalarınız silinir",
+            "text": "Yüklenen dosyalar aktarım sırasında şifrelenir ve birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+          },
+          {
+            "title": "Yalnızca vektör PDF'ler",
+            "text": "CAD veya tasarım yazılımından dışa aktarılan vektör PDF'lerle çalışır. Taranmış veya yalnızca görüntü içeren PDF'ler, çıkarılacak çizgisi olmayan raster resimlerdir."
           }
         ]
       }

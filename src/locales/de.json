@@ -1830,6 +1830,98 @@
           {
             "q": "Funktioniert es auf Windows, Mac und Mobilgeräten?",
             "a": "Ja. PDFConvertMe läuft vollständig in Ihrem Browser und funktioniert daher auf jedem Betriebssystem und Gerät – Windows, Mac, Linux, Android und iOS."
+          },
+          {
+            "q": "Muss ich etwas installieren oder mich registrieren?",
+            "a": "Nein. PDFConvertMe läuft vollständig in Ihrem Browser – es gibt nichts herunterzuladen oder zu installieren, und es ist kein Konto und keine Registrierung erforderlich."
+          },
+          {
+            "q": "Gibt es eine Dateigrößenbeschränkung?",
+            "a": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
+          },
+          {
+            "q": "Welches Format erhalte ich?",
+            "a": "Sie erhalten eine reine .txt-Datei in UTF-8, die sich in jedem Texteditor auf jedem Gerät öffnen lässt."
+          },
+          {
+            "q": "Bleiben Tabellen und Spalten erhalten?",
+            "a": "Nein. Reiner Text kann keine Tabellen oder Spalten enthalten, daher werden mehrspaltige und tabellarische Layouts in Textzeilen in Lesereihenfolge abgeflacht."
+          },
+          {
+            "q": "Bleiben Fettdruck, Überschriften und andere Formatierung erhalten?",
+            "a": "Nein. Eine .txt hat keine Schriften oder Stile, Sie erhalten also nur die Wörter. Wenn Sie die Formatierung brauchen, nutzen Sie PDF zu Word."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Warum PDFConvertMe",
+        "intro": "Unser kostenloser PDF-zu-Text-Konverter holt den lesbaren Text aus Ihrem PDF in eine reine .txt-Datei — in Sekunden, direkt im Browser, ohne Installation und ohne Ihre Datei je weiterzugeben.",
+        "items": [
+          {
+            "title": "Privat und sicher",
+            "text": "Jeder Upload läuft über eine verschlüsselte (SSL) Verbindung und wird innerhalb weniger Stunden automatisch gelöscht. Niemand sieht Ihre Dateien ein."
+          },
+          {
+            "title": "Schnell und genau",
+            "text": "Konvertierungen sind in Sekunden fertig und erhalten Ihre Tabellen, Ihr Layout und Ihre Formatierung so originalgetreu wie möglich."
+          },
+          {
+            "title": "Völlig kostenlos",
+            "text": "Jedes Werkzeug ist kostenlos – ohne Registrierung, ohne Abonnement, ohne Wasserzeichen und ohne versteckte Grenzen."
+          },
+          {
+            "title": "Funktioniert auf jedem Gerät",
+            "text": "PDFConvertMe läuft in Ihrem Browser und funktioniert daher unter Windows, Mac, Linux, Android und iOS – ganz ohne Installation."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Häufige Anwendungsfälle",
+        "items": [
+          {
+            "title": "Kopieren und wiederverwenden",
+            "text": "Holen Sie die Wörter aus einem PDF, um sie zu kopieren, zu zitieren oder dort einzufügen, wo das PDF es nicht erlaubt."
+          },
+          {
+            "title": "In andere Tools einspeisen",
+            "text": "Erzeugen Sie reinen Text, um ihn durch Übersetzer, Zusammenfasser, Rechtschreibprüfung oder Skript laufen zu lassen."
+          },
+          {
+            "title": "Suchen und indexieren",
+            "text": "Verwandeln Sie ein PDF in durchsuchbaren Text zum Indexieren oder für eine Wissensdatenbank."
+          },
+          {
+            "title": "Daten und Verarbeitung",
+            "text": "Extrahieren Sie Rohtext aus Berichten oder Auszügen, um ihn zu bereinigen und als Daten zu verarbeiten."
+          },
+          {
+            "title": "Barrierefreiheit",
+            "text": "Erhalten Sie reinen Text, der sich leicht skalieren, vorlesen oder mit Hilfstechnologien nutzen lässt."
+          },
+          {
+            "title": "Notizen und Zitate",
+            "text": "Übernehmen Sie Passagen aus Artikeln, Büchern oder Arbeiten in Ihre Notizen, ohne neu zu tippen."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tipps und Grenzen",
+        "items": [
+          {
+            "title": "Am besten mit digitalen PDFs",
+            "text": "Das Werkzeug funktioniert am besten mit digitalen, textbasierten PDFs. Gescannte oder reine Bild-PDFs haben keine Textebene und lassen sich daher möglicherweise noch nicht konvertieren – OCR-Unterstützung ist geplant."
+          },
+          {
+            "title": "Dateigröße",
+            "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
+          },
+          {
+            "title": "Ihre Dateien werden gelöscht",
+            "text": "Hochgeladene Dateien werden bei der Übertragung verschlüsselt und innerhalb weniger Stunden automatisch von unseren Servern gelöscht."
+          },
+          {
+            "title": "Nur reiner Text",
+            "text": "Sie erhalten den lesbaren Text in Lesereihenfolge. Spalten, Tabellen und Formatierung lassen sich in einer .txt nicht erhalten, komplexe Layouts werden daher in Zeilen abgeflacht."
           }
         ]
       }
@@ -1894,6 +1986,98 @@
           {
             "q": "Funktioniert es auf Windows, Mac und Mobilgeräten?",
             "a": "Ja. PDFConvertMe läuft vollständig in Ihrem Browser und funktioniert daher auf jedem Betriebssystem und Gerät – Windows, Mac, Linux, Android und iOS."
+          },
+          {
+            "q": "Muss ich etwas installieren oder mich registrieren?",
+            "a": "Nein. PDFConvertMe läuft vollständig in Ihrem Browser – es gibt nichts herunterzuladen oder zu installieren, und es ist kein Konto und keine Registrierung erforderlich."
+          },
+          {
+            "q": "Gibt es eine Dateigrößenbeschränkung?",
+            "a": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
+          },
+          {
+            "q": "Welche CAD-Programme öffnen das DXF?",
+            "a": "DXF öffnet nativ in AutoCAD und praktisch jedem anderen CAD-Programm — BricsCAD, LibreCAD, DraftSight, FreeCAD und mehr. Aus AutoCAD können Sie es als DWG speichern."
+          },
+          {
+            "q": "Bleiben Ebenen und Linienstärken erhalten?",
+            "a": "Geometrie und Text kommen als bearbeitbare Elemente an ihren Originalkoordinaten an. Farben, Ebenen, Linienstärken und Schraffuren werden vereinfacht, Sie möchten sie in CAD vielleicht neu zuweisen."
+          },
+          {
+            "q": "Kann ich eine gescannte Zeichnung konvertieren?",
+            "a": "Nein. Gescannte oder fotografierte Zeichnungen sind Rasterbilder ohne Vektorebene, es gibt also keine Linien zum Extrahieren. Sie brauchen ein Vektor-PDF aus CAD- oder Design-Software."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Warum PDFConvertMe",
+        "intro": "Unser kostenloser PDF-zu-AutoCAD-Konverter macht aus Vektor-PDFs bearbeitbare DXF-Zeichnungen, die Sie in AutoCAD und praktisch jedem CAD-Programm öffnen — in Sekunden, direkt im Browser, ohne Installation und ohne Ihre Datei je weiterzugeben.",
+        "items": [
+          {
+            "title": "Privat und sicher",
+            "text": "Jeder Upload läuft über eine verschlüsselte (SSL) Verbindung und wird innerhalb weniger Stunden automatisch gelöscht. Niemand sieht Ihre Dateien ein."
+          },
+          {
+            "title": "Schnell und genau",
+            "text": "Konvertierungen sind in Sekunden fertig und erhalten Ihre Tabellen, Ihr Layout und Ihre Formatierung so originalgetreu wie möglich."
+          },
+          {
+            "title": "Völlig kostenlos",
+            "text": "Jedes Werkzeug ist kostenlos – ohne Registrierung, ohne Abonnement, ohne Wasserzeichen und ohne versteckte Grenzen."
+          },
+          {
+            "title": "Funktioniert auf jedem Gerät",
+            "text": "PDFConvertMe läuft in Ihrem Browser und funktioniert daher unter Windows, Mac, Linux, Android und iOS – ganz ohne Installation."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Häufige Anwendungsfälle",
+        "items": [
+          {
+            "title": "Zeichnungen wiederverwenden",
+            "text": "Holen Sie eine bearbeitbare CAD-Datei aus einer PDF-Zeichnung zurück, um zu messen, zu bearbeiten und weiterzuarbeiten."
+          },
+          {
+            "title": "Markups und Revisionen",
+            "text": "Öffnen Sie einen Plan als DXF, um Maße, Ebenen oder Änderungen hinzuzufügen, statt ihn neu zu zeichnen."
+          },
+          {
+            "title": "Bau und Baustelle",
+            "text": "Machen Sie aus einem PDF-Plan von Kunde oder Architekt etwas, mit dem Sie in CAD arbeiten können."
+          },
+          {
+            "title": "Aufmaße und Kalkulation",
+            "text": "Holen Sie echte Geometrie aus einem PDF, um Längen und Flächen für Angebote zu messen."
+          },
+          {
+            "title": "Archiv und Übergabe",
+            "text": "Wandeln Sie Bestands-PDFs wieder in bearbeitbare Zeichnungen für Unterlagen oder Projektübergabe um."
+          },
+          {
+            "title": "Programmübergreifend",
+            "text": "Bringen Sie eine Zeichnung aus einem PDF in CAD-Software, die PDF nicht direkt importiert."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tipps und Grenzen",
+        "items": [
+          {
+            "title": "Am besten mit digitalen PDFs",
+            "text": "Das Werkzeug funktioniert am besten mit digitalen, textbasierten PDFs. Gescannte oder reine Bild-PDFs haben keine Textebene und lassen sich daher möglicherweise noch nicht konvertieren – OCR-Unterstützung ist geplant."
+          },
+          {
+            "title": "Dateigröße",
+            "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
+          },
+          {
+            "title": "Ihre Dateien werden gelöscht",
+            "text": "Hochgeladene Dateien werden bei der Übertragung verschlüsselt und innerhalb weniger Stunden automatisch von unseren Servern gelöscht."
+          },
+          {
+            "title": "Nur Vektor-PDFs",
+            "text": "Funktioniert mit Vektor-PDFs aus CAD- oder Design-Software. Gescannte oder reine Bild-PDFs sind Rasterbilder ohne Linien zum Extrahieren."
           }
         ]
       }

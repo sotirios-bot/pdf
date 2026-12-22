@@ -1830,6 +1830,98 @@
           {
             "q": "Funziona su Windows, Mac e dispositivi mobili?",
             "a": "Sì. PDFConvertMe funziona interamente nel tuo browser, quindi funziona su qualsiasi sistema operativo o dispositivo: Windows, Mac, Linux, Android e iOS."
+          },
+          {
+            "q": "Devo installare qualcosa o registrarmi?",
+            "a": "No. PDFConvertMe gira interamente nel tuo browser: non c'è nulla da scaricare o installare e non serve alcun account né registrazione."
+          },
+          {
+            "q": "C'è un limite di dimensione del file?",
+            "a": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
+          },
+          {
+            "q": "Che formato ottengo?",
+            "a": "Ottieni un file .txt semplice in UTF-8 che si apre in qualsiasi editor di testo, su qualsiasi dispositivo."
+          },
+          {
+            "q": "Mantiene tabelle e colonne?",
+            "a": "No. Il testo semplice non può contenere tabelle o colonne, quindi i layout a più colonne e tabellari vengono appiattiti in righe di testo in ordine di lettura."
+          },
+          {
+            "q": "Grassetto, titoli e altra formattazione vengono mantenuti?",
+            "a": "No. Un .txt non ha font né stili, quindi ottieni solo le parole. Se ti serve la formattazione, usa il nostro strumento PDF in Word."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Perché usare PDFConvertMe",
+        "intro": "Il nostro convertitore gratuito da PDF a testo estrae il testo leggibile dal tuo PDF in un file .txt semplice — in pochi secondi, direttamente nel browser, senza installare nulla e senza condividere il tuo file.",
+        "items": [
+          {
+            "title": "Privato e sicuro",
+            "text": "Ogni caricamento viaggia su una connessione cifrata (SSL) e viene eliminato automaticamente entro poche ore. Nessuno esamina i tuoi file."
+          },
+          {
+            "title": "Veloce e preciso",
+            "text": "Le conversioni finiscono in pochi secondi e conservano tabelle, impaginazione e formattazione il più fedelmente possibile."
+          },
+          {
+            "title": "Completamente gratis",
+            "text": "Ogni strumento è gratis, senza registrazione, senza abbonamento, senza filigrane e senza limiti nascosti."
+          },
+          {
+            "title": "Funziona su ogni dispositivo",
+            "text": "PDFConvertMe gira nel tuo browser, quindi funziona su Windows, Mac, Linux, Android e iOS, senza installare nulla."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Casi d'uso comuni",
+        "items": [
+          {
+            "title": "Copiare e riusare",
+            "text": "Tira fuori le parole da un PDF per copiarle, citarle o incollarle dove il PDF non lo consente."
+          },
+          {
+            "title": "Dare in pasto ad altri strumenti",
+            "text": "Produci testo semplice da passare a un traduttore, un riassuntore, un correttore o uno script."
+          },
+          {
+            "title": "Cercare e indicizzare",
+            "text": "Trasforma un PDF in testo ricercabile da indicizzare o aggiungere a una base di conoscenza."
+          },
+          {
+            "title": "Dati ed elaborazione",
+            "text": "Estrai testo grezzo da report o estratti conto per ripulirlo ed elaborarlo come dati."
+          },
+          {
+            "title": "Accessibilità",
+            "text": "Ottieni testo semplice facile da ridimensionare, leggere ad alta voce o usare con tecnologie assistive."
+          },
+          {
+            "title": "Note e citazioni",
+            "text": "Porta passaggi da articoli, libri o paper nelle tue note senza riscriverli."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Consigli e limiti",
+        "items": [
+          {
+            "title": "Ideale con i PDF digitali",
+            "text": "Lo strumento funziona meglio con i PDF digitali basati su testo. I PDF scansionati o composti solo da immagini non hanno un livello di testo, quindi potrebbero non convertirsi ancora — il supporto OCR è previsto."
+          },
+          {
+            "title": "Dimensione del file",
+            "text": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
+          },
+          {
+            "title": "I tuoi file vengono eliminati",
+            "text": "I file caricati sono cifrati durante il trasferimento ed eliminati automaticamente dai nostri server entro poche ore."
+          },
+          {
+            "title": "Solo testo semplice",
+            "text": "Ottieni il testo leggibile in ordine di lettura. Colonne, tabelle e stili non si possono mantenere in un .txt, quindi i layout complessi vengono appiattiti in righe."
           }
         ]
       }
@@ -1894,6 +1986,98 @@
           {
             "q": "Funziona su Windows, Mac e dispositivi mobili?",
             "a": "Sì. PDFConvertMe funziona interamente nel tuo browser, quindi funziona su qualsiasi sistema operativo o dispositivo: Windows, Mac, Linux, Android e iOS."
+          },
+          {
+            "q": "Devo installare qualcosa o registrarmi?",
+            "a": "No. PDFConvertMe gira interamente nel tuo browser: non c'è nulla da scaricare o installare e non serve alcun account né registrazione."
+          },
+          {
+            "q": "C'è un limite di dimensione del file?",
+            "a": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
+          },
+          {
+            "q": "Quali app CAD aprono il DXF?",
+            "a": "Il DXF si apre nativamente in AutoCAD e praticamente in ogni altro programma CAD — BricsCAD, LibreCAD, DraftSight, FreeCAD e altri. Da AutoCAD puoi salvarlo come DWG."
+          },
+          {
+            "q": "Layer e spessori di linea vengono mantenuti?",
+            "a": "Geometria e testo arrivano come entità modificabili alle coordinate originali. Colori, layer, spessori e retini vengono semplificati, quindi potresti volerli riassegnare nel CAD."
+          },
+          {
+            "q": "Posso convertire un disegno scansionato?",
+            "a": "No. I disegni scansionati o fotografati sono immagini raster senza livello vettoriale, quindi non ci sono linee da estrarre. Serve un PDF vettoriale esportato da software CAD o di progettazione."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Perché usare PDFConvertMe",
+        "intro": "Il nostro convertitore gratuito da PDF ad AutoCAD trasforma i PDF vettoriali in disegni DXF modificabili che apri in AutoCAD e praticamente in qualsiasi app CAD — in pochi secondi, direttamente nel browser, senza installare nulla e senza condividere il tuo file.",
+        "items": [
+          {
+            "title": "Privato e sicuro",
+            "text": "Ogni caricamento viaggia su una connessione cifrata (SSL) e viene eliminato automaticamente entro poche ore. Nessuno esamina i tuoi file."
+          },
+          {
+            "title": "Veloce e preciso",
+            "text": "Le conversioni finiscono in pochi secondi e conservano tabelle, impaginazione e formattazione il più fedelmente possibile."
+          },
+          {
+            "title": "Completamente gratis",
+            "text": "Ogni strumento è gratis, senza registrazione, senza abbonamento, senza filigrane e senza limiti nascosti."
+          },
+          {
+            "title": "Funziona su ogni dispositivo",
+            "text": "PDFConvertMe gira nel tuo browser, quindi funziona su Windows, Mac, Linux, Android e iOS, senza installare nulla."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Casi d'uso comuni",
+        "items": [
+          {
+            "title": "Riusare i disegni",
+            "text": "Recupera un file CAD modificabile da un disegno PDF per misurare, modificare e andare avanti."
+          },
+          {
+            "title": "Markup e revisioni",
+            "text": "Apri una planimetria come DXF per aggiungere quote, layer o modifiche invece di ridisegnarla."
+          },
+          {
+            "title": "Imprese e cantiere",
+            "text": "Trasforma una planimetria PDF inviata da un cliente o architetto in qualcosa su cui lavorare in CAD."
+          },
+          {
+            "title": "Computi e preventivi",
+            "text": "Estrai la geometria reale da un PDF per misurare lunghezze e aree nei preventivi."
+          },
+          {
+            "title": "Archiviazione e consegna",
+            "text": "Riconverti PDF as-built in disegni modificabili per archivio o consegna del progetto."
+          },
+          {
+            "title": "Flussi tra applicazioni",
+            "text": "Porta un disegno da un PDF in un software CAD che non importa il PDF direttamente."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Consigli e limiti",
+        "items": [
+          {
+            "title": "Ideale con i PDF digitali",
+            "text": "Lo strumento funziona meglio con i PDF digitali basati su testo. I PDF scansionati o composti solo da immagini non hanno un livello di testo, quindi potrebbero non convertirsi ancora — il supporto OCR è previsto."
+          },
+          {
+            "title": "Dimensione del file",
+            "text": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
+          },
+          {
+            "title": "I tuoi file vengono eliminati",
+            "text": "I file caricati sono cifrati durante il trasferimento ed eliminati automaticamente dai nostri server entro poche ore."
+          },
+          {
+            "title": "Solo PDF vettoriali",
+            "text": "Funziona con PDF vettoriali esportati da software CAD o di progettazione. I PDF scansionati o solo immagine sono immagini raster senza linee da estrarre."
           }
         ]
       }

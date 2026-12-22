@@ -1830,6 +1830,98 @@
           {
             "q": "Nó có hoạt động trên Windows, Mac và di động không?",
             "a": "Có. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn, vì vậy nó hoạt động trên mọi hệ điều hành hoặc thiết bị – Windows, Mac, Linux, Android và iOS."
+          },
+          {
+            "q": "Tôi có cần cài đặt gì hoặc đăng ký không?",
+            "a": "Không. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn — không có gì để tải xuống hay cài đặt, và không cần tài khoản hay đăng ký."
+          },
+          {
+            "q": "Có giới hạn kích thước tệp không?",
+            "a": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
+          },
+          {
+            "q": "Tôi nhận được định dạng nào?",
+            "a": "Bạn nhận được tệp .txt thuần ở UTF-8, mở được trong mọi trình soạn thảo văn bản, trên mọi thiết bị."
+          },
+          {
+            "q": "Nó có giữ bảng và cột không?",
+            "a": "Không. Văn bản thuần không chứa được bảng hay cột, nên bố cục nhiều cột và dạng bảng được làm phẳng thành các dòng theo thứ tự đọc."
+          },
+          {
+            "q": "In đậm, tiêu đề và định dạng khác có được giữ không?",
+            "a": "Không. Tệp .txt không có phông hay kiểu, nên bạn chỉ nhận được chữ. Nếu cần định dạng, hãy dùng công cụ PDF sang Word."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Vì sao chọn PDFConvertMe",
+        "intro": "Trình chuyển đổi PDF sang văn bản miễn phí của chúng tôi rút văn bản đọc được từ PDF của bạn ra một tệp .txt thuần — trong vài giây, ngay trong trình duyệt, không cần cài đặt gì và không bao giờ chia sẻ tệp của bạn.",
+        "items": [
+          {
+            "title": "Riêng tư và an toàn",
+            "text": "Mỗi lần tải lên đều đi qua kết nối được mã hóa (SSL) và tự động bị xóa trong vài giờ. Không ai xem tệp của bạn."
+          },
+          {
+            "title": "Nhanh và chính xác",
+            "text": "Các lần chuyển đổi hoàn tất trong vài giây và giữ nguyên bảng, bố cục và định dạng của bạn trung thực nhất có thể."
+          },
+          {
+            "title": "Hoàn toàn miễn phí",
+            "text": "Mọi công cụ đều miễn phí, không cần đăng ký, không đăng ký thuê bao, không hình mờ và không giới hạn ẩn."
+          },
+          {
+            "title": "Hoạt động trên mọi thiết bị",
+            "text": "PDFConvertMe chạy trong trình duyệt của bạn, nên hoạt động trên Windows, Mac, Linux, Android và iOS — không cần cài đặt gì."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Các trường hợp sử dụng phổ biến",
+        "items": [
+          {
+            "title": "Sao chép và tái sử dụng",
+            "text": "Lấy chữ ra khỏi PDF để sao chép, trích dẫn hoặc dán vào nơi mà PDF không cho phép."
+          },
+          {
+            "title": "Đưa vào công cụ khác",
+            "text": "Tạo văn bản thuần để đưa qua trình dịch, tóm tắt, kiểm tra chính tả hoặc script."
+          },
+          {
+            "title": "Tìm kiếm và lập chỉ mục",
+            "text": "Biến PDF thành văn bản tìm kiếm được để lập chỉ mục hoặc đưa vào cơ sở tri thức."
+          },
+          {
+            "title": "Dữ liệu và xử lý",
+            "text": "Trích văn bản thô từ báo cáo hoặc sao kê để làm sạch và xử lý như dữ liệu."
+          },
+          {
+            "title": "Khả năng tiếp cận",
+            "text": "Có văn bản thuần dễ đổi cỡ chữ, đọc to hoặc dùng với công nghệ hỗ trợ."
+          },
+          {
+            "title": "Ghi chú và trích dẫn",
+            "text": "Đưa các đoạn từ bài báo, sách hoặc tài liệu vào ghi chú mà không gõ lại."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Mẹo và hạn chế",
+        "items": [
+          {
+            "title": "Tốt nhất với PDF kỹ thuật số",
+            "text": "Công cụ hoạt động tốt nhất với PDF kỹ thuật số dựa trên văn bản. PDF được quét hoặc chỉ có ảnh không có lớp văn bản, nên có thể chưa chuyển đổi được — tính năng OCR đang được lên kế hoạch."
+          },
+          {
+            "title": "Kích thước tệp",
+            "text": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
+          },
+          {
+            "title": "Tệp của bạn được xóa",
+            "text": "Các tệp đã tải lên được mã hóa khi truyền và tự động xóa khỏi máy chủ của chúng tôi trong vài giờ."
+          },
+          {
+            "title": "Chỉ văn bản thuần",
+            "text": "Bạn nhận được văn bản đọc được theo thứ tự đọc. Cột, bảng và định dạng không thể giữ trong .txt, nên bố cục phức tạp được làm phẳng thành các dòng."
           }
         ]
       }
@@ -1894,6 +1986,98 @@
           {
             "q": "Nó có hoạt động trên Windows, Mac và di động không?",
             "a": "Có. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn, vì vậy nó hoạt động trên mọi hệ điều hành hoặc thiết bị – Windows, Mac, Linux, Android và iOS."
+          },
+          {
+            "q": "Tôi có cần cài đặt gì hoặc đăng ký không?",
+            "a": "Không. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn — không có gì để tải xuống hay cài đặt, và không cần tài khoản hay đăng ký."
+          },
+          {
+            "q": "Có giới hạn kích thước tệp không?",
+            "a": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
+          },
+          {
+            "q": "Ứng dụng CAD nào mở được DXF?",
+            "a": "DXF mở được tự nhiên trong AutoCAD và hầu như mọi chương trình CAD khác — BricsCAD, LibreCAD, DraftSight, FreeCAD và hơn thế. Từ AutoCAD bạn có thể lưu lại dưới dạng DWG."
+          },
+          {
+            "q": "Lớp và độ dày nét có được giữ không?",
+            "a": "Hình học và chữ chuyển sang dưới dạng thực thể có thể chỉnh sửa tại tọa độ gốc. Màu, lớp, độ dày nét và mẫu tô được đơn giản hóa, nên bạn có thể muốn gán lại trong CAD."
+          },
+          {
+            "q": "Tôi có thể chuyển bản vẽ đã quét không?",
+            "a": "Không. Bản vẽ quét hoặc chụp là ảnh raster không có lớp vector, nên không có đường nét để trích. Bạn cần một PDF vector xuất từ phần mềm CAD hoặc thiết kế."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Vì sao chọn PDFConvertMe",
+        "intro": "Trình chuyển đổi PDF sang AutoCAD miễn phí của chúng tôi biến PDF vector thành bản vẽ DXF có thể chỉnh sửa mà bạn mở được trong AutoCAD và hầu hết mọi ứng dụng CAD — trong vài giây, ngay trong trình duyệt, không cần cài đặt gì và không bao giờ chia sẻ tệp của bạn.",
+        "items": [
+          {
+            "title": "Riêng tư và an toàn",
+            "text": "Mỗi lần tải lên đều đi qua kết nối được mã hóa (SSL) và tự động bị xóa trong vài giờ. Không ai xem tệp của bạn."
+          },
+          {
+            "title": "Nhanh và chính xác",
+            "text": "Các lần chuyển đổi hoàn tất trong vài giây và giữ nguyên bảng, bố cục và định dạng của bạn trung thực nhất có thể."
+          },
+          {
+            "title": "Hoàn toàn miễn phí",
+            "text": "Mọi công cụ đều miễn phí, không cần đăng ký, không đăng ký thuê bao, không hình mờ và không giới hạn ẩn."
+          },
+          {
+            "title": "Hoạt động trên mọi thiết bị",
+            "text": "PDFConvertMe chạy trong trình duyệt của bạn, nên hoạt động trên Windows, Mac, Linux, Android và iOS — không cần cài đặt gì."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Các trường hợp sử dụng phổ biến",
+        "items": [
+          {
+            "title": "Dùng lại bản vẽ",
+            "text": "Lấy lại một tệp CAD có thể chỉnh sửa từ bản vẽ PDF để đo, chỉnh và phát triển tiếp."
+          },
+          {
+            "title": "Ghi chú và sửa đổi",
+            "text": "Mở một bản vẽ dưới dạng DXF để thêm kích thước, lớp hoặc thay đổi thay vì vẽ lại."
+          },
+          {
+            "title": "Nhà thầu và công trường",
+            "text": "Biến bản vẽ PDF do khách hàng hay kiến trúc sư gửi thành thứ bạn có thể làm việc trong CAD."
+          },
+          {
+            "title": "Bóc tách và dự toán",
+            "text": "Rút hình học thật từ PDF để đo chiều dài và diện tích cho báo giá."
+          },
+          {
+            "title": "Lưu trữ và bàn giao",
+            "text": "Chuyển các PDF as-built trở lại thành bản vẽ có thể chỉnh sửa để lưu hồ sơ hoặc bàn giao dự án."
+          },
+          {
+            "title": "Quy trình liên phần mềm",
+            "text": "Đưa một bản vẽ từ PDF vào phần mềm CAD không nhập được PDF trực tiếp."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Mẹo và hạn chế",
+        "items": [
+          {
+            "title": "Tốt nhất với PDF kỹ thuật số",
+            "text": "Công cụ hoạt động tốt nhất với PDF kỹ thuật số dựa trên văn bản. PDF được quét hoặc chỉ có ảnh không có lớp văn bản, nên có thể chưa chuyển đổi được — tính năng OCR đang được lên kế hoạch."
+          },
+          {
+            "title": "Kích thước tệp",
+            "text": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
+          },
+          {
+            "title": "Tệp của bạn được xóa",
+            "text": "Các tệp đã tải lên được mã hóa khi truyền và tự động xóa khỏi máy chủ của chúng tôi trong vài giờ."
+          },
+          {
+            "title": "Chỉ PDF vector",
+            "text": "Hoạt động với PDF vector xuất từ phần mềm CAD hoặc thiết kế. PDF được quét hoặc chỉ có ảnh là ảnh raster không có đường nét để trích."
           }
         ]
       }

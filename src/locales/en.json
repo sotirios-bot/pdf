@@ -1830,6 +1830,98 @@
           {
             "q": "Does it work on Windows, Mac, and mobile?",
             "a": "Yes. PDFConvertMe runs entirely in your browser, so it works on any operating system or device — Windows, Mac, Linux, Android, and iOS."
+          },
+          {
+            "q": "Do I need to install anything or sign up?",
+            "a": "No. PDFConvertMe runs entirely in your browser — there is nothing to download or install, and no account or sign-up is required."
+          },
+          {
+            "q": "Is there a file size limit?",
+            "a": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
+          },
+          {
+            "q": "What format do I get?",
+            "a": "You get a plain .txt file in UTF-8 that opens in any text editor, on any device."
+          },
+          {
+            "q": "Does it keep tables and columns?",
+            "a": "No. Plain text cannot hold tables or columns, so multi-column and tabular layouts are flattened into lines of text in reading order."
+          },
+          {
+            "q": "Will bold, headings and other formatting be kept?",
+            "a": "No. A .txt file has no fonts or styles, so you get the words only. If you need the formatting, use our PDF to Word tool instead."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Why use PDFConvertMe",
+        "intro": "Our free PDF to text converter pulls the readable text out of your PDF into a plain .txt file — in seconds, right in your browser, with nothing to install and your file never shared.",
+        "items": [
+          {
+            "title": "Private and secure",
+            "text": "Every upload travels over an encrypted (SSL) connection and is deleted automatically within a few hours. No one reviews your files."
+          },
+          {
+            "title": "Fast and accurate",
+            "text": "Conversions finish in seconds and preserve your tables, layout and formatting as faithfully as possible."
+          },
+          {
+            "title": "Completely free",
+            "text": "Every tool is free with no sign-up, no subscription, no watermarks and no hidden limits."
+          },
+          {
+            "title": "Works on every device",
+            "text": "PDFConvertMe runs in your browser, so it works on Windows, Mac, Linux, Android and iOS — nothing to install."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Common use cases",
+        "items": [
+          {
+            "title": "Copy and reuse",
+            "text": "Get the words out of a PDF so you can copy, quote or paste them somewhere the PDF will not allow."
+          },
+          {
+            "title": "Feed into other tools",
+            "text": "Produce plain text to run through a translator, summarizer, spell-checker or script."
+          },
+          {
+            "title": "Search and index",
+            "text": "Turn a PDF into searchable text you can grep, index or add to a knowledge base."
+          },
+          {
+            "title": "Data and processing",
+            "text": "Extract raw text from reports or statements to clean up and process as data."
+          },
+          {
+            "title": "Accessibility",
+            "text": "Get plain text that is easy to resize, read aloud or use with assistive technology."
+          },
+          {
+            "title": "Notes and quotes",
+            "text": "Lift passages from papers, books or articles into your notes without retyping them."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips and limitations",
+        "items": [
+          {
+            "title": "Best with digital PDFs",
+            "text": "The tool works best with digital, text-based PDFs. Scanned or image-only PDFs have no text layer, so they may not convert yet — OCR support is planned."
+          },
+          {
+            "title": "Plain text only",
+            "text": "You get the readable text in reading order. Columns, tables and styling cannot be kept in a .txt file, so complex layouts are flattened into lines."
+          },
+          {
+            "title": "File size",
+            "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
+          },
+          {
+            "title": "Your files are deleted",
+            "text": "Uploaded files are encrypted in transit and automatically removed from our servers within a few hours."
           }
         ]
       }
@@ -1894,6 +1986,98 @@
           {
             "q": "Does it work on Windows, Mac, and mobile?",
             "a": "Yes. PDFConvertMe runs entirely in your browser, so it works on any operating system or device — Windows, Mac, Linux, Android, and iOS."
+          },
+          {
+            "q": "Do I need to install anything or sign up?",
+            "a": "No. PDFConvertMe runs entirely in your browser — there is nothing to download or install, and no account or sign-up is required."
+          },
+          {
+            "q": "Is there a file size limit?",
+            "a": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
+          },
+          {
+            "q": "Which CAD apps can open the DXF?",
+            "a": "DXF opens natively in AutoCAD and virtually every other CAD program — BricsCAD, LibreCAD, DraftSight, FreeCAD and more. From AutoCAD you can re-save it as DWG."
+          },
+          {
+            "q": "Will layers and line weights be preserved?",
+            "a": "Geometry and text come across as editable entities at their original coordinates. Colors, layers, line weights and hatch fills are simplified, so you may want to reassign them in CAD."
+          },
+          {
+            "q": "Can I convert a scanned drawing?",
+            "a": "No. Scanned or photographed drawings are raster images with no vector layer, so there are no lines to extract. You need a vector PDF exported from CAD or design software."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Why use PDFConvertMe",
+        "intro": "Our free PDF to AutoCAD converter turns vector PDFs into editable DXF drawings you can open in AutoCAD and virtually any CAD app — in seconds, right in your browser, with nothing to install and your file never shared.",
+        "items": [
+          {
+            "title": "Private and secure",
+            "text": "Every upload travels over an encrypted (SSL) connection and is deleted automatically within a few hours. No one reviews your files."
+          },
+          {
+            "title": "Fast and accurate",
+            "text": "Conversions finish in seconds and preserve your tables, layout and formatting as faithfully as possible."
+          },
+          {
+            "title": "Completely free",
+            "text": "Every tool is free with no sign-up, no subscription, no watermarks and no hidden limits."
+          },
+          {
+            "title": "Works on every device",
+            "text": "PDFConvertMe runs in your browser, so it works on Windows, Mac, Linux, Android and iOS — nothing to install."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Common use cases",
+        "items": [
+          {
+            "title": "Reuse drawings",
+            "text": "Get an editable CAD file back from a PDF drawing so you can measure, edit and build on it."
+          },
+          {
+            "title": "Markups and revisions",
+            "text": "Open a plan as DXF to add dimensions, layers or changes instead of redrawing it."
+          },
+          {
+            "title": "Contractors and site",
+            "text": "Turn a PDF plan a client or architect sent into something you can actually work with in CAD."
+          },
+          {
+            "title": "Takeoffs and estimating",
+            "text": "Pull real geometry out of a PDF to measure lengths and areas for quotes."
+          },
+          {
+            "title": "Archiving and handover",
+            "text": "Convert as-built PDFs back into editable drawings for records or project handover."
+          },
+          {
+            "title": "Cross-app workflows",
+            "text": "Move a drawing from a PDF into CAD software that cannot import PDF directly."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips and limitations",
+        "items": [
+          {
+            "title": "Vector PDFs only",
+            "text": "This works with vector PDFs exported from CAD or design software. Scanned or image-only PDFs are raster pictures with no lines to extract."
+          },
+          {
+            "title": "Styling is simplified",
+            "text": "Colors, layers, line weights and hatch fills are simplified, so you may want to reassign them once the drawing is open in CAD."
+          },
+          {
+            "title": "File size",
+            "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
+          },
+          {
+            "title": "Your files are deleted",
+            "text": "Uploaded files are encrypted in transit and automatically removed from our servers within a few hours."
           }
         ]
       }

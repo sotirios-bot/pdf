@@ -1830,6 +1830,98 @@
           {
             "q": "Apakah berfungsi di Windows, Mac, dan ponsel?",
             "a": "Ya. PDFConvertMe berjalan sepenuhnya di browser Anda, jadi berfungsi di sistem operasi atau perangkat apa pun – Windows, Mac, Linux, Android, dan iOS."
+          },
+          {
+            "q": "Apakah saya perlu memasang sesuatu atau mendaftar?",
+            "a": "Tidak. PDFConvertMe berjalan sepenuhnya di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
+          },
+          {
+            "q": "Apakah ada batas ukuran berkas?",
+            "a": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+          },
+          {
+            "q": "Format apa yang saya dapat?",
+            "a": "Anda mendapat berkas .txt polos dalam UTF-8 yang terbuka di editor teks mana pun, di perangkat apa pun."
+          },
+          {
+            "q": "Apakah tabel dan kolom dipertahankan?",
+            "a": "Tidak. Teks polos tidak bisa menampung tabel atau kolom, jadi tata letak multikolom dan tabel diratakan menjadi baris teks dalam urutan baca."
+          },
+          {
+            "q": "Apakah tebal, judul, dan format lain dipertahankan?",
+            "a": "Tidak. Berkas .txt tidak punya font atau gaya, jadi Anda hanya mendapat kata-katanya. Jika butuh format, gunakan alat PDF ke Word kami."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Mengapa memakai PDFConvertMe",
+        "intro": "Konverter PDF ke teks gratis kami menarik teks terbaca dari PDF Anda ke berkas .txt polos — dalam hitungan detik, langsung di peramban, tanpa memasang apa pun dan tanpa membagikan berkas Anda.",
+        "items": [
+          {
+            "title": "Privat dan aman",
+            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau berkas Anda."
+          },
+          {
+            "title": "Cepat dan akurat",
+            "text": "Konversi selesai dalam hitungan detik dan mempertahankan tabel, tata letak, dan format Anda sesetia mungkin."
+          },
+          {
+            "title": "Sepenuhnya gratis",
+            "text": "Setiap alat gratis tanpa pendaftaran, tanpa langganan, tanpa tanda air, dan tanpa batas tersembunyi."
+          },
+          {
+            "title": "Berfungsi di semua perangkat",
+            "text": "PDFConvertMe berjalan di peramban Anda, jadi berfungsi di Windows, Mac, Linux, Android, dan iOS — tanpa memasang apa pun."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Kasus penggunaan umum",
+        "items": [
+          {
+            "title": "Salin dan gunakan ulang",
+            "text": "Keluarkan kata-kata dari PDF agar bisa disalin, dikutip, atau ditempel di tempat yang tidak diizinkan PDF."
+          },
+          {
+            "title": "Suplai ke alat lain",
+            "text": "Hasilkan teks polos untuk diproses lewat penerjemah, peringkas, pemeriksa ejaan, atau skrip."
+          },
+          {
+            "title": "Cari dan indeks",
+            "text": "Ubah PDF menjadi teks yang bisa dicari untuk diindeks atau dimasukkan ke basis pengetahuan."
+          },
+          {
+            "title": "Data dan pemrosesan",
+            "text": "Ekstrak teks mentah dari laporan atau rekening untuk dibersihkan dan diproses sebagai data."
+          },
+          {
+            "title": "Aksesibilitas",
+            "text": "Dapatkan teks polos yang mudah diubah ukuran, dibacakan, atau digunakan dengan teknologi bantu."
+          },
+          {
+            "title": "Catatan dan kutipan",
+            "text": "Ambil bagian dari makalah, buku, atau artikel ke catatan Anda tanpa mengetik ulang."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips dan batasan",
+        "items": [
+          {
+            "title": "Terbaik dengan PDF digital",
+            "text": "Alat ini bekerja paling baik dengan PDF digital berbasis teks. PDF hasil pindaian atau hanya gambar tidak memiliki lapisan teks, jadi mungkin belum bisa dikonversi — dukungan OCR sedang direncanakan."
+          },
+          {
+            "title": "Ukuran berkas",
+            "text": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+          },
+          {
+            "title": "Berkas Anda dihapus",
+            "text": "Berkas yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+          },
+          {
+            "title": "Hanya teks polos",
+            "text": "Anda mendapat teks terbaca dalam urutan baca. Kolom, tabel, dan gaya tidak bisa dipertahankan dalam .txt, jadi tata letak kompleks diratakan menjadi baris."
           }
         ]
       }
@@ -1894,6 +1986,98 @@
           {
             "q": "Apakah berfungsi di Windows, Mac, dan ponsel?",
             "a": "Ya. PDFConvertMe berjalan sepenuhnya di browser Anda, jadi berfungsi di sistem operasi atau perangkat apa pun – Windows, Mac, Linux, Android, dan iOS."
+          },
+          {
+            "q": "Apakah saya perlu memasang sesuatu atau mendaftar?",
+            "a": "Tidak. PDFConvertMe berjalan sepenuhnya di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
+          },
+          {
+            "q": "Apakah ada batas ukuran berkas?",
+            "a": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+          },
+          {
+            "q": "Aplikasi CAD apa yang bisa membuka DXF?",
+            "a": "DXF terbuka secara native di AutoCAD dan hampir semua program CAD lain — BricsCAD, LibreCAD, DraftSight, FreeCAD, dan lainnya. Dari AutoCAD Anda bisa menyimpannya sebagai DWG."
+          },
+          {
+            "q": "Apakah layer dan ketebalan garis dipertahankan?",
+            "a": "Geometri dan teks hadir sebagai entitas yang bisa diedit pada koordinat aslinya. Warna, layer, ketebalan garis, dan arsiran disederhanakan, jadi Anda mungkin ingin menetapkannya ulang di CAD."
+          },
+          {
+            "q": "Bisakah saya mengonversi gambar hasil pindaian?",
+            "a": "Tidak. Gambar hasil pindaian atau foto adalah gambar raster tanpa lapisan vektor, jadi tidak ada garis untuk diekstrak. Anda perlu PDF vektor yang diekspor dari perangkat lunak CAD atau desain."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Mengapa memakai PDFConvertMe",
+        "intro": "Konverter PDF ke AutoCAD gratis kami mengubah PDF vektor menjadi gambar DXF yang bisa diedit dan dibuka di AutoCAD serta hampir semua aplikasi CAD — dalam hitungan detik, langsung di peramban, tanpa memasang apa pun dan tanpa membagikan berkas Anda.",
+        "items": [
+          {
+            "title": "Privat dan aman",
+            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau berkas Anda."
+          },
+          {
+            "title": "Cepat dan akurat",
+            "text": "Konversi selesai dalam hitungan detik dan mempertahankan tabel, tata letak, dan format Anda sesetia mungkin."
+          },
+          {
+            "title": "Sepenuhnya gratis",
+            "text": "Setiap alat gratis tanpa pendaftaran, tanpa langganan, tanpa tanda air, dan tanpa batas tersembunyi."
+          },
+          {
+            "title": "Berfungsi di semua perangkat",
+            "text": "PDFConvertMe berjalan di peramban Anda, jadi berfungsi di Windows, Mac, Linux, Android, dan iOS — tanpa memasang apa pun."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Kasus penggunaan umum",
+        "items": [
+          {
+            "title": "Gunakan ulang gambar",
+            "text": "Dapatkan kembali berkas CAD yang bisa diedit dari gambar PDF untuk mengukur, mengedit, dan mengembangkannya."
+          },
+          {
+            "title": "Markup dan revisi",
+            "text": "Buka denah sebagai DXF untuk menambah dimensi, layer, atau perubahan ketimbang menggambar ulang."
+          },
+          {
+            "title": "Kontraktor dan lapangan",
+            "text": "Ubah denah PDF dari klien atau arsitek menjadi sesuatu yang bisa Anda kerjakan di CAD."
+          },
+          {
+            "title": "Takeoff dan estimasi",
+            "text": "Tarik geometri nyata dari PDF untuk mengukur panjang dan luas pada penawaran."
+          },
+          {
+            "title": "Arsip dan serah terima",
+            "text": "Ubah PDF as-built kembali menjadi gambar yang bisa diedit untuk catatan atau serah terima proyek."
+          },
+          {
+            "title": "Alur antaraplikasi",
+            "text": "Pindahkan gambar dari PDF ke perangkat lunak CAD yang tidak bisa mengimpor PDF langsung."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips dan batasan",
+        "items": [
+          {
+            "title": "Terbaik dengan PDF digital",
+            "text": "Alat ini bekerja paling baik dengan PDF digital berbasis teks. PDF hasil pindaian atau hanya gambar tidak memiliki lapisan teks, jadi mungkin belum bisa dikonversi — dukungan OCR sedang direncanakan."
+          },
+          {
+            "title": "Ukuran berkas",
+            "text": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+          },
+          {
+            "title": "Berkas Anda dihapus",
+            "text": "Berkas yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+          },
+          {
+            "title": "Hanya PDF vektor",
+            "text": "Bekerja dengan PDF vektor yang diekspor dari perangkat lunak CAD atau desain. PDF hasil pindaian atau hanya gambar adalah gambar raster tanpa garis untuk diekstrak."
           }
         ]
       }

@@ -1830,6 +1830,98 @@
           {
             "q": "Fungerar det på Windows, Mac och mobil?",
             "a": "Ja. PDFConvertMe körs helt i din webbläsare, så det fungerar på vilket operativsystem eller enhet som helst — Windows, Mac, Linux, Android och iOS."
+          },
+          {
+            "q": "Behöver jag installera något eller registrera mig?",
+            "a": "Nej. PDFConvertMe körs helt i din webbläsare — det finns inget att ladda ner eller installera, och inget konto eller någon registrering krävs."
+          },
+          {
+            "q": "Finns det en gräns för filstorleken?",
+            "a": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
+          },
+          {
+            "q": "Vilket format får jag?",
+            "a": "Du får en vanlig .txt-fil i UTF-8 som öppnas i valfri textredigerare, på vilken enhet som helst."
+          },
+          {
+            "q": "Behåller den tabeller och kolumner?",
+            "a": "Nej. Ren text kan inte innehålla tabeller eller kolumner, så flerkolumns- och tabellayouter plattas ut till textrader i läsordning."
+          },
+          {
+            "q": "Behålls fetstil, rubriker och annan formatering?",
+            "a": "Nej. En .txt har inga teckensnitt eller stilar, så du får bara orden. Behöver du formateringen använder du vårt verktyg PDF till Word."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Varför PDFConvertMe",
+        "intro": "Vår gratis PDF-till-text-konverterare drar ut den läsbara texten ur din PDF till en vanlig .txt-fil — på några sekunder, direkt i webbläsaren, utan att installera något och utan att dela din fil.",
+        "items": [
+          {
+            "title": "Privat och säkert",
+            "text": "Varje uppladdning går via en krypterad (SSL) anslutning och raderas automatiskt inom några timmar. Ingen granskar dina filer."
+          },
+          {
+            "title": "Snabbt och exakt",
+            "text": "Konverteringar är klara på några sekunder och bevarar dina tabeller, din layout och formatering så troget som möjligt."
+          },
+          {
+            "title": "Helt gratis",
+            "text": "Varje verktyg är gratis, utan registrering, utan prenumeration, utan vattenstämplar och utan dolda gränser."
+          },
+          {
+            "title": "Fungerar på alla enheter",
+            "text": "PDFConvertMe körs i din webbläsare, så det fungerar på Windows, Mac, Linux, Android och iOS — utan att installera något."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Vanliga användningsområden",
+        "items": [
+          {
+            "title": "Kopiera och återanvänd",
+            "text": "Få ut orden ur en PDF så att du kan kopiera, citera eller klistra in dem där PDF:en inte tillåter."
+          },
+          {
+            "title": "Mata in i andra verktyg",
+            "text": "Skapa ren text att köra genom en översättare, sammanfattare, stavningskontroll eller ett skript."
+          },
+          {
+            "title": "Sök och indexera",
+            "text": "Gör en PDF till sökbar text att indexera eller lägga till i en kunskapsbas."
+          },
+          {
+            "title": "Data och bearbetning",
+            "text": "Extrahera rå text ur rapporter eller kontoutdrag för att städa och bearbeta som data."
+          },
+          {
+            "title": "Tillgänglighet",
+            "text": "Få ren text som är lätt att ändra storlek på, läsa upp eller använda med hjälpmedelsteknik."
+          },
+          {
+            "title": "Anteckningar och citat",
+            "text": "Hämta stycken ur artiklar, böcker eller uppsatser till dina anteckningar utan att skriva om."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips och begränsningar",
+        "items": [
+          {
+            "title": "Bäst med digitala PDF-filer",
+            "text": "Verktyget fungerar bäst med digitala, textbaserade PDF-filer. Skannade eller bildbaserade PDF-filer har inget textlager, så de kanske inte kan konverteras ännu — OCR-stöd är planerat."
+          },
+          {
+            "title": "Filstorlek",
+            "text": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
+          },
+          {
+            "title": "Dina filer raderas",
+            "text": "Uppladdade filer krypteras under överföringen och raderas automatiskt från våra servrar inom några timmar."
+          },
+          {
+            "title": "Endast ren text",
+            "text": "Du får den läsbara texten i läsordning. Kolumner, tabeller och formatering kan inte behållas i en .txt, så komplexa layouter plattas ut till rader."
           }
         ]
       }
@@ -1894,6 +1986,98 @@
           {
             "q": "Fungerar det på Windows, Mac och mobil?",
             "a": "Ja. PDFConvertMe körs helt i din webbläsare, så det fungerar på vilket operativsystem eller enhet som helst — Windows, Mac, Linux, Android och iOS."
+          },
+          {
+            "q": "Behöver jag installera något eller registrera mig?",
+            "a": "Nej. PDFConvertMe körs helt i din webbläsare — det finns inget att ladda ner eller installera, och inget konto eller någon registrering krävs."
+          },
+          {
+            "q": "Finns det en gräns för filstorleken?",
+            "a": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
+          },
+          {
+            "q": "Vilka CAD-program öppnar DXF:en?",
+            "a": "DXF öppnas direkt i AutoCAD och i stort sett alla andra CAD-program — BricsCAD, LibreCAD, DraftSight, FreeCAD med flera. Från AutoCAD kan du spara om den som DWG."
+          },
+          {
+            "q": "Behålls lager och linjebredder?",
+            "a": "Geometri och text kommer in som redigerbara objekt på sina ursprungliga koordinater. Färger, lager, linjebredder och skrafferingar förenklas, så du vill kanske tilldela om dem i CAD."
+          },
+          {
+            "q": "Kan jag konvertera en skannad ritning?",
+            "a": "Nej. Skannade eller fotograferade ritningar är rasterbilder utan vektorlager, så det finns inga linjer att extrahera. Du behöver en vektor-PDF exporterad från CAD- eller designprogram."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Varför PDFConvertMe",
+        "intro": "Vår gratis PDF-till-AutoCAD-konverterare gör vektor-PDF:er till redigerbara DXF-ritningar som du öppnar i AutoCAD och i stort sett alla CAD-program — på några sekunder, direkt i webbläsaren, utan att installera något och utan att dela din fil.",
+        "items": [
+          {
+            "title": "Privat och säkert",
+            "text": "Varje uppladdning går via en krypterad (SSL) anslutning och raderas automatiskt inom några timmar. Ingen granskar dina filer."
+          },
+          {
+            "title": "Snabbt och exakt",
+            "text": "Konverteringar är klara på några sekunder och bevarar dina tabeller, din layout och formatering så troget som möjligt."
+          },
+          {
+            "title": "Helt gratis",
+            "text": "Varje verktyg är gratis, utan registrering, utan prenumeration, utan vattenstämplar och utan dolda gränser."
+          },
+          {
+            "title": "Fungerar på alla enheter",
+            "text": "PDFConvertMe körs i din webbläsare, så det fungerar på Windows, Mac, Linux, Android och iOS — utan att installera något."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Vanliga användningsområden",
+        "items": [
+          {
+            "title": "Återanvänd ritningar",
+            "text": "Få tillbaka en redigerbar CAD-fil från en PDF-ritning för att mäta, redigera och bygga vidare."
+          },
+          {
+            "title": "Markeringar och revideringar",
+            "text": "Öppna en ritning som DXF för att lägga till mått, lager eller ändringar i stället för att rita om."
+          },
+          {
+            "title": "Entreprenörer och plats",
+            "text": "Gör om en PDF-ritning från en kund eller arkitekt till något du kan arbeta med i CAD."
+          },
+          {
+            "title": "Mängdning och kalkyl",
+            "text": "Dra ut riktig geometri ur en PDF för att mäta längder och areor till offerter."
+          },
+          {
+            "title": "Arkiv och överlämning",
+            "text": "Konvertera relationshandlingar i PDF tillbaka till redigerbara ritningar för arkiv eller projektöverlämning."
+          },
+          {
+            "title": "Flöden mellan program",
+            "text": "Flytta en ritning från en PDF in i CAD-program som inte kan importera PDF direkt."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips och begränsningar",
+        "items": [
+          {
+            "title": "Bäst med digitala PDF-filer",
+            "text": "Verktyget fungerar bäst med digitala, textbaserade PDF-filer. Skannade eller bildbaserade PDF-filer har inget textlager, så de kanske inte kan konverteras ännu — OCR-stöd är planerat."
+          },
+          {
+            "title": "Filstorlek",
+            "text": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
+          },
+          {
+            "title": "Dina filer raderas",
+            "text": "Uppladdade filer krypteras under överföringen och raderas automatiskt från våra servrar inom några timmar."
+          },
+          {
+            "title": "Endast vektor-PDF:er",
+            "text": "Fungerar med vektor-PDF:er exporterade från CAD- eller designprogram. Skannade eller bildbaserade PDF:er är rasterbilder utan linjer att extrahera."
           }
         ]
       }

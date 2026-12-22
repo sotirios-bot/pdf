@@ -1830,6 +1830,98 @@
           {
             "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?",
             "a": "Ha. PDFConvertMe butunlay brauzeringizda ishlaydi, shuning uchun u har qanday operatsion tizim yoki qurilmada - Windows, Mac, Linux, Android va iOS tizimlarida ishlaydi."
+          },
+          {
+            "q": "Biror narsa o'rnatishim yoki ro'yxatdan o'tishim kerakmi?",
+            "a": "Yo'q. PDFConvertMe to'liq brauzeringizda ishlaydi — yuklab olish yoki o'rnatish uchun hech narsa yo'q, hisob yoki ro'yxatdan o'tish talab qilinmaydi."
+          },
+          {
+            "q": "Fayl hajmi chegarasi bormi?",
+            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+          },
+          {
+            "q": "Qanday format olaman?",
+            "a": "Siz har qanday matn muharririda, har qanday qurilmada ochiladigan UTF-8 oddiy .txt faylini olasiz."
+          },
+          {
+            "q": "Jadvallar va ustunlarni saqlaydimi?",
+            "a": "Yo'q. Oddiy matn jadval yoki ustunlarni saqlay olmaydi, shuning uchun ko'p ustunli va jadvalli joylashuvlar o'qish tartibida matn qatorlariga tekislanadi."
+          },
+          {
+            "q": "Qalin, sarlavhalar va boshqa formatlash saqlanadimi?",
+            "a": "Yo'q. .txt faylida shriftlar yoki uslublar yo'q, shuning uchun faqat so'zlarni olasiz. Formatlash kerak bo'lsa, «PDF'dan Word'ga» vositamizdan foydalaning."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Nega PDFConvertMe",
+        "intro": "Bizning bepul PDF'dan matnga o'tkazgichimiz PDF'ingizdagi o'qiladigan matnni oddiy .txt fayliga chiqaradi — bir necha soniyada, to'g'ridan-to'g'ri brauzerda, hech narsa o'rnatmasdan va faylingizni hech qachon ulashmasdan.",
+        "items": [
+          {
+            "title": "Maxfiy va xavfsiz",
+            "text": "Har bir yuklash shifrlangan (SSL) ulanish orqali o'tadi va bir necha soat ichida avtomatik o'chiriladi. Fayllaringizni hech kim ko'rib chiqmaydi."
+          },
+          {
+            "title": "Tez va aniq",
+            "text": "O'tkazishlar bir necha soniyada tugaydi va jadvallaringiz, tartibingiz va formatlashni imkon qadar aniq saqlaydi."
+          },
+          {
+            "title": "To'liq bepul",
+            "text": "Har bir vosita bepul — ro'yxatdan o'tishsiz, obunasiz, suv belgisisiz va yashirin cheklovlarsiz."
+          },
+          {
+            "title": "Har qanday qurilmada ishlaydi",
+            "text": "PDFConvertMe brauzeringizda ishlaydi, shuning uchun Windows, Mac, Linux, Android va iOS'da ishlaydi — hech narsa o'rnatmasdan."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Keng tarqalgan foydalanish holatlari",
+        "items": [
+          {
+            "title": "Nusxalash va qayta ishlatish",
+            "text": "PDF ruxsat bermaydigan joyga nusxalash, iqtibos keltirish yoki joylash uchun PDF'dan so'zlarni chiqaring."
+          },
+          {
+            "title": "Boshqa vositalarga berish",
+            "text": "Tarjimon, qisqartiruvchi, imlo tekshirgich yoki skript orqali o'tkazish uchun oddiy matn yarating."
+          },
+          {
+            "title": "Qidirish va indekslash",
+            "text": "PDF'ni indekslash yoki bilimlar bazasiga qo'shish mumkin bo'lgan qidiriladigan matnga aylantiring."
+          },
+          {
+            "title": "Ma'lumot va qayta ishlash",
+            "text": "Hisobotlar yoki ko'chirmalardan xom matnni tozalash va ma'lumot sifatida qayta ishlash uchun chiqaring."
+          },
+          {
+            "title": "Qulaylik",
+            "text": "O'lchamini o'zgartirish, ovoz chiqarib o'qish yoki yordamchi texnologiya bilan ishlatish oson bo'lgan oddiy matn oling."
+          },
+          {
+            "title": "Qaydlar va iqtiboslar",
+            "text": "Maqolalar, kitoblar yoki ishlardan parchalarni qayta yozmasdan qaydlaringizga oling."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Maslahatlar va cheklovlar",
+        "items": [
+          {
+            "title": "Raqamli PDF'lar bilan eng yaxshi ishlaydi",
+            "text": "Vosita matnga asoslangan raqamli PDF'lar bilan eng yaxshi ishlaydi. Skanerlangan yoki faqat rasmli PDF'larda matn qatlami yo'q, shuning uchun ular hali o'tkazilmasligi mumkin — OCR qo'llab-quvvatlashi rejalashtirilgan."
+          },
+          {
+            "title": "Fayl hajmi",
+            "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+          },
+          {
+            "title": "Fayllaringiz o'chiriladi",
+            "text": "Yuklangan fayllar uzatish vaqtida shifrlanadi va bir necha soat ichida serverlarimizdan avtomatik o'chiriladi."
+          },
+          {
+            "title": "Faqat oddiy matn",
+            "text": "O'qiladigan matnni o'qish tartibida olasiz. Ustunlar, jadvallar va uslublarni .txt'da saqlab bo'lmaydi, shuning uchun murakkab joylashuvlar qatorlarga tekislanadi."
           }
         ]
       }
@@ -1894,6 +1986,98 @@
           {
             "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?",
             "a": "Ha. PDFConvertMe butunlay brauzeringizda ishlaydi, shuning uchun u har qanday operatsion tizim yoki qurilmada - Windows, Mac, Linux, Android va iOS tizimlarida ishlaydi."
+          },
+          {
+            "q": "Biror narsa o'rnatishim yoki ro'yxatdan o'tishim kerakmi?",
+            "a": "Yo'q. PDFConvertMe to'liq brauzeringizda ishlaydi — yuklab olish yoki o'rnatish uchun hech narsa yo'q, hisob yoki ro'yxatdan o'tish talab qilinmaydi."
+          },
+          {
+            "q": "Fayl hajmi chegarasi bormi?",
+            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+          },
+          {
+            "q": "DXF'ni qaysi CAD ilovalari ochadi?",
+            "a": "DXF AutoCAD'da va deyarli har qanday boshqa CAD dasturida — BricsCAD, LibreCAD, DraftSight, FreeCAD va boshqalarda — tabiiy ravishda ochiladi. AutoCAD'dan uni DWG sifatida saqlashingiz mumkin."
+          },
+          {
+            "q": "Qatlamlar va chiziq qalinliklari saqlanadimi?",
+            "a": "Geometriya va matn asl koordinatalarida tahrirlanadigan obyektlar sifatida keladi. Ranglar, qatlamlar, chiziq qalinliklari va shtrixlar soddalashtiriladi, shuning uchun ularni CAD'da qayta tayinlashni xohlashingiz mumkin."
+          },
+          {
+            "q": "Skanerlangan chizmani o'tkaza olamanmi?",
+            "a": "Yo'q. Skanerlangan yoki suratga olingan chizmalar — vektor qatlami yo'q rastr tasvirlar, shuning uchun chiqariladigan chiziq yo'q. Sizga CAD yoki dizayn dasturidan eksport qilingan vektorli PDF kerak."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Nega PDFConvertMe",
+        "intro": "Bizning bepul PDF'dan AutoCAD'ga o'tkazgichimiz vektorli PDF'larni AutoCAD'da va deyarli har qanday CAD ilovasida ochiladigan tahrirlanadigan DXF chizmalarga aylantiradi — bir necha soniyada, to'g'ridan-to'g'ri brauzerda, hech narsa o'rnatmasdan va faylingizni hech qachon ulashmasdan.",
+        "items": [
+          {
+            "title": "Maxfiy va xavfsiz",
+            "text": "Har bir yuklash shifrlangan (SSL) ulanish orqali o'tadi va bir necha soat ichida avtomatik o'chiriladi. Fayllaringizni hech kim ko'rib chiqmaydi."
+          },
+          {
+            "title": "Tez va aniq",
+            "text": "O'tkazishlar bir necha soniyada tugaydi va jadvallaringiz, tartibingiz va formatlashni imkon qadar aniq saqlaydi."
+          },
+          {
+            "title": "To'liq bepul",
+            "text": "Har bir vosita bepul — ro'yxatdan o'tishsiz, obunasiz, suv belgisisiz va yashirin cheklovlarsiz."
+          },
+          {
+            "title": "Har qanday qurilmada ishlaydi",
+            "text": "PDFConvertMe brauzeringizda ishlaydi, shuning uchun Windows, Mac, Linux, Android va iOS'da ishlaydi — hech narsa o'rnatmasdan."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Keng tarqalgan foydalanish holatlari",
+        "items": [
+          {
+            "title": "Chizmalarni qayta ishlatish",
+            "text": "PDF chizmadan tahrirlanadigan CAD faylini qaytarib oling — o'lchang, tahrirlang va davom ettiring."
+          },
+          {
+            "title": "Belgilashlar va tuzatishlar",
+            "text": "Qayta chizish o'rniga o'lchamlar, qatlamlar yoki o'zgarishlar qo'shish uchun rejani DXF sifatida oching."
+          },
+          {
+            "title": "Pudratchilar va qurilish maydoni",
+            "text": "Mijoz yoki arxitektor yuborgan PDF rejani CAD'da ishlash mumkin bo'lgan narsaga aylantiring."
+          },
+          {
+            "title": "Hisob-kitob va smeta",
+            "text": "Takliflar uchun uzunlik va maydonlarni o'lchash maqsadida PDF'dan haqiqiy geometriyani chiqaring."
+          },
+          {
+            "title": "Arxiv va topshirish",
+            "text": "As-built PDF'larni hujjatlar yoki loyiha topshirish uchun tahrirlanadigan chizmalarga qaytaring."
+          },
+          {
+            "title": "Ilovalararo oqim",
+            "text": "Chizmani PDF'dan PDF'ni to'g'ridan-to'g'ri import qila olmaydigan CAD dasturiga ko'chiring."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Maslahatlar va cheklovlar",
+        "items": [
+          {
+            "title": "Raqamli PDF'lar bilan eng yaxshi ishlaydi",
+            "text": "Vosita matnga asoslangan raqamli PDF'lar bilan eng yaxshi ishlaydi. Skanerlangan yoki faqat rasmli PDF'larda matn qatlami yo'q, shuning uchun ular hali o'tkazilmasligi mumkin — OCR qo'llab-quvvatlashi rejalashtirilgan."
+          },
+          {
+            "title": "Fayl hajmi",
+            "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+          },
+          {
+            "title": "Fayllaringiz o'chiriladi",
+            "text": "Yuklangan fayllar uzatish vaqtida shifrlanadi va bir necha soat ichida serverlarimizdan avtomatik o'chiriladi."
+          },
+          {
+            "title": "Faqat vektorli PDF'lar",
+            "text": "CAD yoki dizayn dasturidan eksport qilingan vektorli PDF'lar bilan ishlaydi. Skanerlangan yoki faqat rasmli PDF'lar — chiqariladigan chiziqlari yo'q rastr tasvirlardir."
           }
         ]
       }

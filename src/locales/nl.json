@@ -1830,6 +1830,98 @@
           {
             "q": "Werkt het op Windows, Mac en mobiel?",
             "a": "Ja. PDFConvertMe draait volledig in je browser en werkt dus op elk besturingssysteem of apparaat — Windows, Mac, Linux, Android en iOS."
+          },
+          {
+            "q": "Moet ik iets installeren of me aanmelden?",
+            "a": "Nee. PDFConvertMe draait volledig in je browser — er is niets te downloaden of te installeren, en er is geen account of aanmelding nodig."
+          },
+          {
+            "q": "Is er een limiet voor de bestandsgrootte?",
+            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+          },
+          {
+            "q": "Welk formaat krijg ik?",
+            "a": "Je krijgt een kaal .txt-bestand in UTF-8 dat in elke teksteditor opent, op elk apparaat."
+          },
+          {
+            "q": "Blijven tabellen en kolommen behouden?",
+            "a": "Nee. Kale tekst kan geen tabellen of kolommen bevatten, dus meerkoloms en tabellay-outs worden afgevlakt tot tekstregels in leesvolgorde."
+          },
+          {
+            "q": "Blijven vet, koppen en andere opmaak behouden?",
+            "a": "Nee. Een .txt heeft geen lettertypen of stijlen, dus je krijgt alleen de woorden. Heb je de opmaak nodig, gebruik dan onze tool PDF naar Word."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Waarom PDFConvertMe",
+        "intro": "Onze gratis PDF-naar-tekst-converter haalt de leesbare tekst uit je PDF naar een kaal .txt-bestand — in enkele seconden, direct in je browser, zonder iets te installeren en zonder je bestand te delen.",
+        "items": [
+          {
+            "title": "Privé en veilig",
+            "text": "Elke upload gaat over een versleutelde (SSL) verbinding en wordt binnen enkele uren automatisch verwijderd. Niemand bekijkt je bestanden."
+          },
+          {
+            "title": "Snel en nauwkeurig",
+            "text": "Conversies zijn in enkele seconden klaar en behouden je tabellen, lay-out en opmaak zo getrouw mogelijk."
+          },
+          {
+            "title": "Helemaal gratis",
+            "text": "Elke tool is gratis, zonder aanmelden, zonder abonnement, zonder watermerken en zonder verborgen limieten."
+          },
+          {
+            "title": "Werkt op elk apparaat",
+            "text": "PDFConvertMe draait in je browser, dus het werkt op Windows, Mac, Linux, Android en iOS — zonder iets te installeren."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Veelvoorkomende toepassingen",
+        "items": [
+          {
+            "title": "Kopiëren en hergebruiken",
+            "text": "Haal de woorden uit een PDF om ze te kopiëren, citeren of plakken waar de PDF dat niet toestaat."
+          },
+          {
+            "title": "Voeden aan andere tools",
+            "text": "Maak kale tekst om door een vertaler, samenvatter, spellingchecker of script te halen."
+          },
+          {
+            "title": "Zoeken en indexeren",
+            "text": "Maak van een PDF doorzoekbare tekst om te indexeren of aan een kennisbank toe te voegen."
+          },
+          {
+            "title": "Data en verwerking",
+            "text": "Haal ruwe tekst uit rapporten of afschriften om op te schonen en als data te verwerken."
+          },
+          {
+            "title": "Toegankelijkheid",
+            "text": "Krijg kale tekst die makkelijk te vergroten, voor te lezen of met hulptechnologie te gebruiken is."
+          },
+          {
+            "title": "Notities en citaten",
+            "text": "Haal passages uit papers, boeken of artikelen naar je notities zonder over te typen."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips en beperkingen",
+        "items": [
+          {
+            "title": "Het beste met digitale PDF's",
+            "text": "De tool werkt het best met digitale, op tekst gebaseerde PDF's. Gescande of alleen-afbeelding-PDF's hebben geen tekstlaag, dus die kunnen nog niet altijd worden geconverteerd — OCR-ondersteuning is gepland."
+          },
+          {
+            "title": "Bestandsgrootte",
+            "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+          },
+          {
+            "title": "Je bestanden worden verwijderd",
+            "text": "Geüploade bestanden worden tijdens het versturen versleuteld en binnen enkele uren automatisch van onze servers verwijderd."
+          },
+          {
+            "title": "Alleen kale tekst",
+            "text": "Je krijgt de leesbare tekst in leesvolgorde. Kolommen, tabellen en opmaak kunnen niet in een .txt bewaard blijven, dus complexe lay-outs worden tot regels afgevlakt."
           }
         ]
       }
@@ -1894,6 +1986,98 @@
           {
             "q": "Werkt het op Windows, Mac en mobiel?",
             "a": "Ja. PDFConvertMe draait volledig in je browser en werkt dus op elk besturingssysteem of apparaat — Windows, Mac, Linux, Android en iOS."
+          },
+          {
+            "q": "Moet ik iets installeren of me aanmelden?",
+            "a": "Nee. PDFConvertMe draait volledig in je browser — er is niets te downloaden of te installeren, en er is geen account of aanmelding nodig."
+          },
+          {
+            "q": "Is er een limiet voor de bestandsgrootte?",
+            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+          },
+          {
+            "q": "Welke CAD-apps openen de DXF?",
+            "a": "DXF opent native in AutoCAD en vrijwel elk ander CAD-programma — BricsCAD, LibreCAD, DraftSight, FreeCAD en meer. Vanuit AutoCAD kun je het als DWG opslaan."
+          },
+          {
+            "q": "Blijven lagen en lijndiktes behouden?",
+            "a": "Geometrie en tekst komen als bewerkbare entiteiten op hun oorspronkelijke coördinaten. Kleuren, lagen, lijndiktes en arceringen worden vereenvoudigd, dus je wilt ze misschien opnieuw toewijzen in CAD."
+          },
+          {
+            "q": "Kan ik een gescande tekening converteren?",
+            "a": "Nee. Gescande of gefotografeerde tekeningen zijn rasterbeelden zonder vectorlaag, dus er zijn geen lijnen om te extraheren. Je hebt een vector-PDF nodig die uit CAD- of ontwerpsoftware is geëxporteerd."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Waarom PDFConvertMe",
+        "intro": "Onze gratis PDF-naar-AutoCAD-converter maakt van vector-PDF's bewerkbare DXF-tekeningen die je opent in AutoCAD en vrijwel elke CAD-app — in enkele seconden, direct in je browser, zonder iets te installeren en zonder je bestand te delen.",
+        "items": [
+          {
+            "title": "Privé en veilig",
+            "text": "Elke upload gaat over een versleutelde (SSL) verbinding en wordt binnen enkele uren automatisch verwijderd. Niemand bekijkt je bestanden."
+          },
+          {
+            "title": "Snel en nauwkeurig",
+            "text": "Conversies zijn in enkele seconden klaar en behouden je tabellen, lay-out en opmaak zo getrouw mogelijk."
+          },
+          {
+            "title": "Helemaal gratis",
+            "text": "Elke tool is gratis, zonder aanmelden, zonder abonnement, zonder watermerken en zonder verborgen limieten."
+          },
+          {
+            "title": "Werkt op elk apparaat",
+            "text": "PDFConvertMe draait in je browser, dus het werkt op Windows, Mac, Linux, Android en iOS — zonder iets te installeren."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Veelvoorkomende toepassingen",
+        "items": [
+          {
+            "title": "Tekeningen hergebruiken",
+            "text": "Haal een bewerkbaar CAD-bestand terug uit een PDF-tekening om te meten, bewerken en verder te bouwen."
+          },
+          {
+            "title": "Markups en revisies",
+            "text": "Open een plan als DXF om maten, lagen of wijzigingen toe te voegen in plaats van het over te tekenen."
+          },
+          {
+            "title": "Aannemers en bouwplaats",
+            "text": "Maak van een PDF-plan dat een klant of architect stuurde iets waarmee je in CAD kunt werken."
+          },
+          {
+            "title": "Hoeveelheden en calculatie",
+            "text": "Haal echte geometrie uit een PDF om lengtes en oppervlakten te meten voor offertes."
+          },
+          {
+            "title": "Archief en oplevering",
+            "text": "Zet as-builtPDF's terug om in bewerkbare tekeningen voor dossiers of projectoplevering."
+          },
+          {
+            "title": "Workflows tussen apps",
+            "text": "Breng een tekening van een PDF naar CAD-software die PDF niet direct kan importeren."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips en beperkingen",
+        "items": [
+          {
+            "title": "Het beste met digitale PDF's",
+            "text": "De tool werkt het best met digitale, op tekst gebaseerde PDF's. Gescande of alleen-afbeelding-PDF's hebben geen tekstlaag, dus die kunnen nog niet altijd worden geconverteerd — OCR-ondersteuning is gepland."
+          },
+          {
+            "title": "Bestandsgrootte",
+            "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+          },
+          {
+            "title": "Je bestanden worden verwijderd",
+            "text": "Geüploade bestanden worden tijdens het versturen versleuteld en binnen enkele uren automatisch van onze servers verwijderd."
+          },
+          {
+            "title": "Alleen vector-PDF's",
+            "text": "Werkt met vector-PDF's geëxporteerd uit CAD- of ontwerpsoftware. Gescande of alleen-afbeelding-PDF's zijn rasterbeelden zonder lijnen om te extraheren."
           }
         ]
       }

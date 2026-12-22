@@ -1830,6 +1830,98 @@
           {
             "q": "Fonctionne-t-il sur Windows, Mac et mobile ?",
             "a": "Oui. PDFConvertMe fonctionne entièrement dans votre navigateur, il fonctionne donc sur n’importe quel système d’exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
+          },
+          {
+            "q": "Dois-je installer quelque chose ou m'inscrire ?",
+            "a": "Non. PDFConvertMe s'exécute entièrement dans votre navigateur : il n'y a rien à télécharger ni à installer, et aucun compte ni inscription n'est requis."
+          },
+          {
+            "q": "Y a-t-il une limite de taille de fichier ?",
+            "a": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+          },
+          {
+            "q": "Quel format vais-je obtenir ?",
+            "a": "Vous obtenez un fichier .txt brut en UTF-8 qui s'ouvre dans n'importe quel éditeur de texte, sur n'importe quel appareil."
+          },
+          {
+            "q": "Conserve-t-il les tableaux et les colonnes ?",
+            "a": "Non. Le texte brut ne peut pas contenir de tableaux ni de colonnes ; les mises en page multicolonnes et tabulaires sont donc aplaties en lignes de texte dans l'ordre de lecture."
+          },
+          {
+            "q": "Le gras, les titres et autres mises en forme sont-ils conservés ?",
+            "a": "Non. Un .txt n'a ni police ni style : vous n'obtenez que les mots. S'il vous faut la mise en forme, utilisez notre outil PDF vers Word."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Pourquoi utiliser PDFConvertMe",
+        "intro": "Notre convertisseur gratuit PDF vers texte extrait le texte lisible de votre PDF dans un fichier .txt brut —en quelques secondes, dans votre navigateur, sans rien installer et sans partager votre fichier.",
+        "items": [
+          {
+            "title": "Privé et sécurisé",
+            "text": "Chaque import transite par une connexion chiffrée (SSL) et est supprimé automatiquement en quelques heures. Personne ne consulte vos fichiers."
+          },
+          {
+            "title": "Rapide et précis",
+            "text": "Les conversions se terminent en quelques secondes et préservent vos tableaux, votre mise en page et votre mise en forme aussi fidèlement que possible."
+          },
+          {
+            "title": "Entièrement gratuit",
+            "text": "Tous les outils sont gratuits, sans inscription, sans abonnement, sans filigrane et sans limites cachées."
+          },
+          {
+            "title": "Fonctionne sur tous les appareils",
+            "text": "PDFConvertMe s'exécute dans votre navigateur : il fonctionne sur Windows, Mac, Linux, Android et iOS, sans rien installer."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Cas d'usage courants",
+        "items": [
+          {
+            "title": "Copier et réutiliser",
+            "text": "Récupérez les mots d'un PDF pour les copier, citer ou coller là où le PDF ne le permet pas."
+          },
+          {
+            "title": "Alimenter d'autres outils",
+            "text": "Produisez du texte brut à passer dans un traducteur, un résumeur, un correcteur ou un script."
+          },
+          {
+            "title": "Rechercher et indexer",
+            "text": "Transformez un PDF en texte interrogeable à indexer ou à ajouter à une base de connaissances."
+          },
+          {
+            "title": "Données et traitement",
+            "text": "Extrayez le texte brut de rapports ou de relevés pour le nettoyer et le traiter comme des données."
+          },
+          {
+            "title": "Accessibilité",
+            "text": "Obtenez un texte brut facile à redimensionner, lire à voix haute ou utiliser avec une technologie d'assistance."
+          },
+          {
+            "title": "Notes et citations",
+            "text": "Reprenez des passages d'articles, de livres ou de publications dans vos notes sans tout retaper."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Conseils et limites",
+        "items": [
+          {
+            "title": "Idéal avec les PDF numériques",
+            "text": "L'outil fonctionne mieux avec des PDF numériques basés sur du texte. Les PDF scannés ou uniquement composés d'images n'ont pas de couche de texte et peuvent ne pas se convertir encore ; la prise en charge de l'OCR est prévue."
+          },
+          {
+            "title": "Taille du fichier",
+            "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+          },
+          {
+            "title": "Vos fichiers sont supprimés",
+            "text": "Les fichiers importés sont chiffrés pendant le transfert et automatiquement supprimés de nos serveurs en quelques heures."
+          },
+          {
+            "title": "Texte brut uniquement",
+            "text": "Vous obtenez le texte lisible dans l'ordre de lecture. Les colonnes, tableaux et styles ne peuvent pas être conservés dans un .txt ; les mises en page complexes sont donc aplaties en lignes."
           }
         ]
       }
@@ -1894,6 +1986,98 @@
           {
             "q": "Fonctionne-t-il sur Windows, Mac et mobile ?",
             "a": "Oui. PDFConvertMe fonctionne entièrement dans votre navigateur, il fonctionne donc sur n’importe quel système d’exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
+          },
+          {
+            "q": "Dois-je installer quelque chose ou m'inscrire ?",
+            "a": "Non. PDFConvertMe s'exécute entièrement dans votre navigateur : il n'y a rien à télécharger ni à installer, et aucun compte ni inscription n'est requis."
+          },
+          {
+            "q": "Y a-t-il une limite de taille de fichier ?",
+            "a": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+          },
+          {
+            "q": "Quels logiciels CAO ouvrent le DXF ?",
+            "a": "Le DXF s'ouvre nativement dans AutoCAD et quasiment tout autre programme CAO : BricsCAD, LibreCAD, DraftSight, FreeCAD et plus. Depuis AutoCAD, vous pouvez l'enregistrer en DWG."
+          },
+          {
+            "q": "Les calques et épaisseurs de trait sont-ils conservés ?",
+            "a": "La géométrie et le texte arrivent en entités modifiables à leurs coordonnées d'origine. Couleurs, calques, épaisseurs et hachures sont simplifiés : vous voudrez peut-être les réaffecter dans votre CAO."
+          },
+          {
+            "q": "Puis-je convertir un dessin scanné ?",
+            "a": "Non. Les dessins scannés ou photographiés sont des images matricielles sans couche vectorielle : il n'y a aucun trait à extraire. Il vous faut un PDF vectoriel exporté depuis un logiciel CAO ou de conception."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Pourquoi utiliser PDFConvertMe",
+        "intro": "Notre convertisseur gratuit PDF vers AutoCAD transforme des PDF vectoriels en dessins DXF modifiables que vous ouvrez dans AutoCAD et quasiment tout logiciel CAO —en quelques secondes, dans votre navigateur, sans rien installer et sans partager votre fichier.",
+        "items": [
+          {
+            "title": "Privé et sécurisé",
+            "text": "Chaque import transite par une connexion chiffrée (SSL) et est supprimé automatiquement en quelques heures. Personne ne consulte vos fichiers."
+          },
+          {
+            "title": "Rapide et précis",
+            "text": "Les conversions se terminent en quelques secondes et préservent vos tableaux, votre mise en page et votre mise en forme aussi fidèlement que possible."
+          },
+          {
+            "title": "Entièrement gratuit",
+            "text": "Tous les outils sont gratuits, sans inscription, sans abonnement, sans filigrane et sans limites cachées."
+          },
+          {
+            "title": "Fonctionne sur tous les appareils",
+            "text": "PDFConvertMe s'exécute dans votre navigateur : il fonctionne sur Windows, Mac, Linux, Android et iOS, sans rien installer."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Cas d'usage courants",
+        "items": [
+          {
+            "title": "Réutiliser des plans",
+            "text": "Récupérez un fichier CAO modifiable à partir d'un dessin PDF pour mesurer, modifier et continuer."
+          },
+          {
+            "title": "Annotations et révisions",
+            "text": "Ouvrez un plan en DXF pour ajouter des cotes, des calques ou des modifications plutôt que de le redessiner."
+          },
+          {
+            "title": "Entreprises et chantier",
+            "text": "Transformez un plan PDF envoyé par un client ou un architecte en quelque chose d'exploitable en CAO."
+          },
+          {
+            "title": "Métrés et chiffrage",
+            "text": "Extrayez la géométrie réelle d'un PDF pour mesurer longueurs et surfaces dans vos devis."
+          },
+          {
+            "title": "Archivage et remise",
+            "text": "Reconvertissez des PDF de récolement en dessins modifiables pour les archives ou la remise du projet."
+          },
+          {
+            "title": "Flux inter-logiciels",
+            "text": "Faites passer un dessin d'un PDF vers un logiciel CAO qui n'importe pas le PDF directement."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Conseils et limites",
+        "items": [
+          {
+            "title": "Idéal avec les PDF numériques",
+            "text": "L'outil fonctionne mieux avec des PDF numériques basés sur du texte. Les PDF scannés ou uniquement composés d'images n'ont pas de couche de texte et peuvent ne pas se convertir encore ; la prise en charge de l'OCR est prévue."
+          },
+          {
+            "title": "Taille du fichier",
+            "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+          },
+          {
+            "title": "Vos fichiers sont supprimés",
+            "text": "Les fichiers importés sont chiffrés pendant le transfert et automatiquement supprimés de nos serveurs en quelques heures."
+          },
+          {
+            "title": "PDF vectoriels uniquement",
+            "text": "Fonctionne avec des PDF vectoriels exportés depuis un logiciel CAO ou de conception. Les PDF scannés ou uniquement composés d'images sont des images matricielles sans traits à extraire."
           }
         ]
       }

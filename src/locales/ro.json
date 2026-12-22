@@ -1830,6 +1830,98 @@
           {
             "q": "Funcționează pe Windows, Mac și mobil?",
             "a": "Da. PDFConvertMe rulează în întregime în browserul tău, așa că funcționează pe orice sistem de operare sau dispozitiv — Windows, Mac, Linux, Android și iOS."
+          },
+          {
+            "q": "Trebuie să instalez ceva sau să mă înregistrez?",
+            "a": "Nu. PDFConvertMe rulează în întregime în browserul tău — nu ai nimic de descărcat sau de instalat și nu este nevoie de cont sau înregistrare."
+          },
+          {
+            "q": "Există o limită de dimensiune a fișierului?",
+            "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+          },
+          {
+            "q": "Ce format primesc?",
+            "a": "Primești un fișier .txt simplu în UTF-8 care se deschide în orice editor de text, pe orice dispozitiv."
+          },
+          {
+            "q": "Păstrează tabele și coloane?",
+            "a": "Nu. Textul simplu nu poate conține tabele sau coloane, așa că aspectele pe mai multe coloane și tabelare sunt aplatizate în rânduri de text în ordinea citirii."
+          },
+          {
+            "q": "Se păstrează aldinele, titlurile și alte formatări?",
+            "a": "Nu. Un .txt nu are fonturi sau stiluri, deci primești doar cuvintele. Dacă ai nevoie de formatare, folosește instrumentul PDF în Word."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "De ce să folosești PDFConvertMe",
+        "intro": "Convertorul nostru gratuit PDF în text extrage textul lizibil din PDF-ul tău într-un fișier .txt simplu — în câteva secunde, direct în browser, fără a instala nimic și fără a-ți partaja fișierul.",
+        "items": [
+          {
+            "title": "Privat și sigur",
+            "text": "Fiecare încărcare trece printr-o conexiune criptată (SSL) și este ștearsă automat în câteva ore. Nimeni nu îți examinează fișierele."
+          },
+          {
+            "title": "Rapid și precis",
+            "text": "Conversiile se termină în câteva secunde și păstrează tabelele, aspectul și formatarea cât mai fidel posibil."
+          },
+          {
+            "title": "Complet gratuit",
+            "text": "Fiecare instrument este gratuit, fără înregistrare, fără abonament, fără filigrane și fără limite ascunse."
+          },
+          {
+            "title": "Funcționează pe orice dispozitiv",
+            "text": "PDFConvertMe rulează în browserul tău, așa că funcționează pe Windows, Mac, Linux, Android și iOS — fără a instala nimic."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Cazuri de utilizare frecvente",
+        "items": [
+          {
+            "title": "Copiere și reutilizare",
+            "text": "Scoate cuvintele dintr-un PDF ca să le copiezi, citezi sau lipești unde PDF-ul nu permite."
+          },
+          {
+            "title": "Alimentează alte instrumente",
+            "text": "Produ text simplu de trecut printr-un traducător, rezumator, corector ortografic sau script."
+          },
+          {
+            "title": "Căutare și indexare",
+            "text": "Transformă un PDF în text căutabil de indexat sau de adăugat într-o bază de cunoștințe."
+          },
+          {
+            "title": "Date și procesare",
+            "text": "Extrage text brut din rapoarte sau extrase ca să-l cureți și să-l procesezi ca date."
+          },
+          {
+            "title": "Accesibilitate",
+            "text": "Obține text simplu, ușor de redimensionat, de citit cu voce tare sau de folosit cu tehnologie asistivă."
+          },
+          {
+            "title": "Notițe și citate",
+            "text": "Mută pasaje din articole, cărți sau lucrări în notițe fără a le rescrie."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Sfaturi și limitări",
+        "items": [
+          {
+            "title": "Cel mai bine cu PDF-uri digitale",
+            "text": "Instrumentul funcționează cel mai bine cu PDF-uri digitale bazate pe text. PDF-urile scanate sau care conțin doar imagini nu au un strat de text, așa că este posibil să nu se convertească încă — suportul OCR este planificat."
+          },
+          {
+            "title": "Dimensiunea fișierului",
+            "text": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+          },
+          {
+            "title": "Fișierele tale sunt șterse",
+            "text": "Fișierele încărcate sunt criptate în tranzit și șterse automat de pe serverele noastre în câteva ore."
+          },
+          {
+            "title": "Doar text simplu",
+            "text": "Primești textul lizibil în ordinea citirii. Coloanele, tabelele și stilizarea nu pot fi păstrate într-un .txt, așa că aspectele complexe sunt aplatizate în rânduri."
           }
         ]
       }
@@ -1894,6 +1986,98 @@
           {
             "q": "Funcționează pe Windows, Mac și mobil?",
             "a": "Da. PDFConvertMe rulează în întregime în browserul tău, așa că funcționează pe orice sistem de operare sau dispozitiv — Windows, Mac, Linux, Android și iOS."
+          },
+          {
+            "q": "Trebuie să instalez ceva sau să mă înregistrez?",
+            "a": "Nu. PDFConvertMe rulează în întregime în browserul tău — nu ai nimic de descărcat sau de instalat și nu este nevoie de cont sau înregistrare."
+          },
+          {
+            "q": "Există o limită de dimensiune a fișierului?",
+            "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+          },
+          {
+            "q": "Ce aplicații CAD deschid DXF-ul?",
+            "a": "DXF se deschide nativ în AutoCAD și practic în orice alt program CAD — BricsCAD, LibreCAD, DraftSight, FreeCAD și altele. Din AutoCAD îl poți salva ca DWG."
+          },
+          {
+            "q": "Se păstrează straturile și grosimile de linie?",
+            "a": "Geometria și textul vin ca entități editabile la coordonatele originale. Culorile, straturile, grosimile de linie și hașurile sunt simplificate, așa că poate vei dori să le reatribui în CAD."
+          },
+          {
+            "q": "Pot converti un desen scanat?",
+            "a": "Nu. Desenele scanate sau fotografiate sunt imagini raster fără strat vectorial, așa că nu există linii de extras. Ai nevoie de un PDF vectorial exportat din software CAD sau de proiectare."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "De ce să folosești PDFConvertMe",
+        "intro": "Convertorul nostru gratuit PDF în AutoCAD transformă PDF-urile vectoriale în desene DXF editabile pe care le deschizi în AutoCAD și practic în orice aplicație CAD — în câteva secunde, direct în browser, fără a instala nimic și fără a-ți partaja fișierul.",
+        "items": [
+          {
+            "title": "Privat și sigur",
+            "text": "Fiecare încărcare trece printr-o conexiune criptată (SSL) și este ștearsă automat în câteva ore. Nimeni nu îți examinează fișierele."
+          },
+          {
+            "title": "Rapid și precis",
+            "text": "Conversiile se termină în câteva secunde și păstrează tabelele, aspectul și formatarea cât mai fidel posibil."
+          },
+          {
+            "title": "Complet gratuit",
+            "text": "Fiecare instrument este gratuit, fără înregistrare, fără abonament, fără filigrane și fără limite ascunse."
+          },
+          {
+            "title": "Funcționează pe orice dispozitiv",
+            "text": "PDFConvertMe rulează în browserul tău, așa că funcționează pe Windows, Mac, Linux, Android și iOS — fără a instala nimic."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Cazuri de utilizare frecvente",
+        "items": [
+          {
+            "title": "Reutilizează desene",
+            "text": "Recuperează un fișier CAD editabil dintr-un desen PDF ca să măsori, editezi și continui."
+          },
+          {
+            "title": "Adnotări și revizuiri",
+            "text": "Deschide un plan ca DXF ca să adaugi cote, straturi sau modificări în loc să-l redesenezi."
+          },
+          {
+            "title": "Antreprenori și șantier",
+            "text": "Transformă un plan PDF trimis de un client sau arhitect în ceva cu care poți lucra în CAD."
+          },
+          {
+            "title": "Măsurători și estimări",
+            "text": "Extrage geometrie reală dintr-un PDF ca să măsori lungimi și arii pentru oferte."
+          },
+          {
+            "title": "Arhivare și predare",
+            "text": "Reconvertește PDF-uri as-built în desene editabile pentru evidențe sau predarea proiectului."
+          },
+          {
+            "title": "Fluxuri între aplicații",
+            "text": "Mută un desen dintr-un PDF într-un software CAD care nu importă PDF direct."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Sfaturi și limitări",
+        "items": [
+          {
+            "title": "Cel mai bine cu PDF-uri digitale",
+            "text": "Instrumentul funcționează cel mai bine cu PDF-uri digitale bazate pe text. PDF-urile scanate sau care conțin doar imagini nu au un strat de text, așa că este posibil să nu se convertească încă — suportul OCR este planificat."
+          },
+          {
+            "title": "Dimensiunea fișierului",
+            "text": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+          },
+          {
+            "title": "Fișierele tale sunt șterse",
+            "text": "Fișierele încărcate sunt criptate în tranzit și șterse automat de pe serverele noastre în câteva ore."
+          },
+          {
+            "title": "Doar PDF-uri vectoriale",
+            "text": "Funcționează cu PDF-uri vectoriale exportate din software CAD sau de proiectare. PDF-urile scanate sau care conțin doar imagini sunt imagini raster fără linii de extras."
           }
         ]
       }
