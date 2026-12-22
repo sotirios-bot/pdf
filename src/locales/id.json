@@ -48,7 +48,20 @@
     "languageLabel": "Bahasa",
     "relatedTools": "Alat terkait",
     "trustNote": "🔒 File {type} diproses melalui SSL dan dihapus dalam beberapa jam — tanpa pendaftaran",
-    "convertAnother": "Konversi lagi"
+    "convertAnother": "Konversi lagi",
+    "errors": {
+      "locked": "PDF ini dilindungi kata sandi. Hapus dulu kata sandinya dengan Buka Kunci PDF.",
+      "wrongPassword": "Kata sandi salah. Periksa lalu coba lagi.",
+      "notEncrypted": "PDF ini tidak memiliki kata sandi, jadi tidak ada yang perlu dibuka.",
+      "passwordChars": "Gunakan hanya huruf Latin, angka, dan simbol untuk kata sandi (maks. 32).",
+      "notPdf": "Berkas ini bukan PDF yang valid atau rusak.",
+      "noText": "Tidak ada teks yang ditemukan. PDF ini tampaknya hasil pindaian atau hanya gambar, yang belum didukung.",
+      "noImages": "Tidak ada gambar yang ditemukan di PDF ini.",
+      "noContent": "Tidak ada gambar vektor yang ditemukan. PDF ini tampaknya hasil pindaian atau hanya gambar.",
+      "badPages": "Halaman itu tidak ada di PDF ini. Periksa nomornya.",
+      "allPages": "Itu akan menghapus semua halaman. Sisakan setidaknya satu.",
+      "tooLarge": "Berkas ini terlalu besar untuk server kami. Coba berkas yang lebih kecil."
+    }
   },
   "meta": {
     "manifestDescription": "Konversi PDF ke Excel secara gratis – cepat, online, dan aman.",
@@ -100,109 +113,109 @@
           "id": "mdToPdf",
           "name": "Markdown ke PDF",
           "description": "Konversi file Markdown (.md) menjadi PDF yang terformat.",
-          "badge": "Baru"
+          "badge": ""
         },
         {
           "id": "textToPdf",
           "name": "TXT ke PDF",
           "description": "Ubah file teks biasa (.txt) menjadi dokumen PDF.",
-          "badge": "Baru"
+          "badge": ""
         },
         {
           "id": "pdfToText",
           "name": "PDF ke TXT",
           "description": "Ekstrak teks dari PDF ke file .txt biasa.",
-          "badge": "Baru"
+          "badge": ""
         },
         {
           "id": "pdfToAutocad",
           "name": "PDF ke AutoCAD",
           "description": "Konversi PDF vektor menjadi gambar DXF AutoCAD yang dapat diedit.",
-          "badge": "Baru"
+          "badge": ""
         },
         {
           "id": "mergePdf",
           "name": "Gabungkan PDF",
           "description": "Gabungkan beberapa file PDF menjadi satu dokumen.",
-          "badge": "Baru"
+          "badge": ""
         },
         {
           "id": "splitPdf",
           "name": "Pisahkan PDF",
           "description": "Pisahkan PDF menjadi file satu halaman terpisah (ZIP).",
-          "badge": "Baru"
+          "badge": ""
         },
         {
           "id": "deletePdfPages",
           "name": "Hapus Halaman PDF",
           "description": "Hapus halaman tertentu dari dokumen PDF.",
-          "badge": "Baru"
+          "badge": ""
         },
         {
           "id": "compressPdf",
           "name": "Kompres PDF",
           "description": "Kurangi ukuran file dokumen PDF.",
-          "badge": "Baru"
+          "badge": ""
         },
         {
           "id": "rotatePdf",
           "name": "Putar PDF",
           "description": "Putar semua halaman PDF sebesar 90, 180, atau 270 derajat.",
-          "badge": "Baru"
+          "badge": ""
         },
         {
           "id": "flattenPdf",
           "name": "Ratakan PDF",
           "description": "Gabungkan bidang formulir ke dalam halaman sehingga PDF tidak dapat diedit lagi.",
-          "badge": "Baru"
+          "badge": ""
         },
         {
           "id": "extractPages",
           "name": "Ekstrak Halaman",
           "description": "Simpan hanya halaman yang Anda pilih dari PDF.",
-          "badge": "New"
+          "badge": ""
         },
         {
           "id": "watermarkPdf",
           "name": "Tanda Air PDF",
           "description": "Membubuhkan tanda air teks diagonal di setiap halaman.",
-          "badge": "New"
+          "badge": ""
         },
         {
           "id": "addPageNumbers",
           "name": "Tambah Nomor Halaman",
           "description": "Memberi nomor pada setiap halaman di bagian bawah PDF Anda.",
-          "badge": "New"
+          "badge": ""
         },
         {
           "id": "pdfToJpg",
           "name": "PDF ke JPG",
           "description": "Ubah setiap halaman PDF menjadi gambar JPG berkualitas tinggi.",
-          "badge": "New"
+          "badge": "Baru"
         },
         {
           "id": "pdfToPng",
           "name": "PDF ke PNG",
           "description": "Ubah setiap halaman PDF menjadi gambar PNG tajam tanpa kehilangan kualitas.",
-          "badge": "New"
+          "badge": "Baru"
         },
         {
           "id": "extractImages",
           "name": "Ekstrak Gambar",
           "description": "Tarik foto dan grafik asli yang tertanam di PDF.",
-          "badge": "New"
+          "badge": "Baru"
         },
         {
           "id": "protectPdf",
           "name": "Lindungi PDF",
           "description": "Tambahkan kata sandi agar hanya orang tepercaya yang membuka PDF Anda.",
-          "badge": "New"
+          "badge": "Baru"
         },
         {
           "id": "unlockPdf",
           "name": "Buka Kunci PDF",
           "description": "Hapus kata sandi dari PDF yang sudah bisa Anda buka.",
-          "badge": "New"
+          "badge": "Baru"
         }
       ],
       "heroUploader": {
@@ -282,7 +295,7 @@
           },
           {
             "q": "Apakah saya perlu memasang sesuatu atau mendaftar?",
-            "a": "Tidak. PDFConvertMe berjalan sepenuhnya di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
+            "a": "Tidak. PDFConvertMe berjalan di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
           },
           {
             "q": "Jenis berkas apa yang bisa saya konversi?",
@@ -294,7 +307,7 @@
           },
           {
             "q": "Apakah berfungsi di Windows, Mac, dan ponsel?",
-            "a": "Ya. PDFConvertMe berjalan sepenuhnya di browser Anda, jadi berfungsi di sistem operasi atau perangkat apa pun – Windows, Mac, Linux, Android, dan iOS."
+            "a": "Ya. PDFConvertMe berjalan di browser Anda, jadi berfungsi di sistem operasi atau perangkat apa pun – Windows, Mac, Linux, Android, dan iOS."
           },
           {
             "q": "Dapatkah saya mengonversi PDF hasil pindaian?",
@@ -362,11 +375,11 @@
           },
           {
             "q": "Apakah berfungsi di Windows, Mac, dan ponsel?",
-            "a": "Ya. PDFConvertMe berjalan sepenuhnya di browser Anda, jadi berfungsi di sistem operasi atau perangkat apa pun – Windows, Mac, Linux, Android, dan iOS."
+            "a": "Ya. PDFConvertMe berjalan di browser Anda, jadi berfungsi di sistem operasi atau perangkat apa pun – Windows, Mac, Linux, Android, dan iOS."
           },
           {
             "q": "Apakah saya perlu memasang sesuatu atau mendaftar?",
-            "a": "Tidak. PDFConvertMe berjalan sepenuhnya di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
+            "a": "Tidak. PDFConvertMe berjalan di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
           },
           {
             "q": "Apakah angka saya tetap menjadi angka?",
@@ -518,11 +531,11 @@
           },
           {
             "q": "Apakah berfungsi di Windows, Mac, dan ponsel?",
-            "a": "Ya. PDFConvertMe berjalan sepenuhnya di browser Anda, jadi berfungsi di sistem operasi atau perangkat apa pun – Windows, Mac, Linux, Android, dan iOS."
+            "a": "Ya. PDFConvertMe berjalan di browser Anda, jadi berfungsi di sistem operasi atau perangkat apa pun – Windows, Mac, Linux, Android, dan iOS."
           },
           {
             "q": "Apakah saya perlu memasang sesuatu atau mendaftar?",
-            "a": "Tidak. PDFConvertMe berjalan sepenuhnya di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
+            "a": "Tidak. PDFConvertMe berjalan di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
           },
           {
             "q": "Apakah ada batas ukuran berkas?",
@@ -674,11 +687,11 @@
           },
           {
             "q": "Apakah berfungsi di Windows, Mac, dan ponsel?",
-            "a": "Ya. PDFConvertMe berjalan sepenuhnya di browser Anda, jadi berfungsi di sistem operasi atau perangkat apa pun – Windows, Mac, Linux, Android, dan iOS."
+            "a": "Ya. PDFConvertMe berjalan di browser Anda, jadi berfungsi di sistem operasi atau perangkat apa pun – Windows, Mac, Linux, Android, dan iOS."
           },
           {
             "q": "Apakah saya perlu memasang sesuatu atau mendaftar?",
-            "a": "Tidak. PDFConvertMe berjalan sepenuhnya di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
+            "a": "Tidak. PDFConvertMe berjalan di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
           },
           {
             "q": "Apakah ada batas ukuran berkas?",
@@ -826,11 +839,11 @@
           },
           {
             "q": "Apakah berfungsi di Windows, Mac, dan ponsel?",
-            "a": "Ya. PDFConvertMe berjalan sepenuhnya di browser Anda, jadi berfungsi di sistem operasi atau perangkat apa pun – Windows, Mac, Linux, Android, dan iOS."
+            "a": "Ya. PDFConvertMe berjalan di browser Anda, jadi berfungsi di sistem operasi atau perangkat apa pun – Windows, Mac, Linux, Android, dan iOS."
           },
           {
             "q": "Apakah saya perlu memasang sesuatu atau mendaftar?",
-            "a": "Tidak. PDFConvertMe berjalan sepenuhnya di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
+            "a": "Tidak. PDFConvertMe berjalan di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
           },
           {
             "q": "Apakah ada batas ukuran berkas?",
@@ -978,11 +991,11 @@
           },
           {
             "q": "Apakah berfungsi di Windows, Mac, dan ponsel?",
-            "a": "Ya. PDFConvertMe berjalan sepenuhnya di browser Anda, jadi berfungsi di sistem operasi atau perangkat apa pun – Windows, Mac, Linux, Android, dan iOS."
+            "a": "Ya. PDFConvertMe berjalan di browser Anda, jadi berfungsi di sistem operasi atau perangkat apa pun – Windows, Mac, Linux, Android, dan iOS."
           },
           {
             "q": "Apakah saya perlu memasang sesuatu atau mendaftar?",
-            "a": "Tidak. PDFConvertMe berjalan sepenuhnya di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
+            "a": "Tidak. PDFConvertMe berjalan di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
           },
           {
             "q": "Apakah ada batas ukuran berkas?",
@@ -1131,11 +1144,11 @@
           },
           {
             "q": "Apakah berfungsi di Windows, Mac, dan ponsel?",
-            "a": "Ya. PDFConvertMe berjalan sepenuhnya di browser Anda, jadi berfungsi di sistem operasi atau perangkat apa pun – Windows, Mac, Linux, Android, dan iOS."
+            "a": "Ya. PDFConvertMe berjalan di browser Anda, jadi berfungsi di sistem operasi atau perangkat apa pun – Windows, Mac, Linux, Android, dan iOS."
           },
           {
             "q": "Apakah saya perlu memasang sesuatu atau mendaftar?",
-            "a": "Tidak. PDFConvertMe berjalan sepenuhnya di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
+            "a": "Tidak. PDFConvertMe berjalan di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
           },
           {
             "q": "Apakah ada batas ukuran berkas?",
@@ -1283,11 +1296,11 @@
           },
           {
             "q": "Apakah berfungsi di Windows, Mac, dan ponsel?",
-            "a": "Ya. PDFConvertMe berjalan sepenuhnya di browser Anda, jadi berfungsi di sistem operasi atau perangkat apa pun – Windows, Mac, Linux, Android, dan iOS."
+            "a": "Ya. PDFConvertMe berjalan di browser Anda, jadi berfungsi di sistem operasi atau perangkat apa pun – Windows, Mac, Linux, Android, dan iOS."
           },
           {
             "q": "Apakah saya perlu memasang sesuatu atau mendaftar?",
-            "a": "Tidak. PDFConvertMe berjalan sepenuhnya di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
+            "a": "Tidak. PDFConvertMe berjalan di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
           },
           {
             "q": "Apakah ada batas ukuran berkas?",
@@ -1436,11 +1449,11 @@
           },
           {
             "q": "Apakah berfungsi di Windows, Mac, dan ponsel?",
-            "a": "Ya. PDFConvertMe berjalan sepenuhnya di browser Anda, jadi berfungsi di sistem operasi atau perangkat apa pun – Windows, Mac, Linux, Android, dan iOS."
+            "a": "Ya. PDFConvertMe berjalan di browser Anda, jadi berfungsi di sistem operasi atau perangkat apa pun – Windows, Mac, Linux, Android, dan iOS."
           },
           {
             "q": "Apakah saya perlu memasang sesuatu atau mendaftar?",
-            "a": "Tidak. PDFConvertMe berjalan sepenuhnya di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
+            "a": "Tidak. PDFConvertMe berjalan di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
           },
           {
             "q": "Apakah ada batas ukuran berkas?",
@@ -1588,11 +1601,11 @@
           },
           {
             "q": "Apakah berfungsi di Windows, Mac, dan ponsel?",
-            "a": "Ya. PDFConvertMe berjalan sepenuhnya di browser Anda, jadi berfungsi di sistem operasi atau perangkat apa pun – Windows, Mac, Linux, Android, dan iOS."
+            "a": "Ya. PDFConvertMe berjalan di browser Anda, jadi berfungsi di sistem operasi atau perangkat apa pun – Windows, Mac, Linux, Android, dan iOS."
           },
           {
             "q": "Apakah saya perlu memasang sesuatu atau mendaftar?",
-            "a": "Tidak. PDFConvertMe berjalan sepenuhnya di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
+            "a": "Tidak. PDFConvertMe berjalan di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
           },
           {
             "q": "Apakah ada batas ukuran berkas?",
@@ -1744,11 +1757,11 @@
           },
           {
             "q": "Apakah berfungsi di Windows, Mac, dan ponsel?",
-            "a": "Ya. PDFConvertMe berjalan sepenuhnya di browser Anda, jadi berfungsi di sistem operasi atau perangkat apa pun – Windows, Mac, Linux, Android, dan iOS."
+            "a": "Ya. PDFConvertMe berjalan di browser Anda, jadi berfungsi di sistem operasi atau perangkat apa pun – Windows, Mac, Linux, Android, dan iOS."
           },
           {
             "q": "Apakah saya perlu memasang sesuatu atau mendaftar?",
-            "a": "Tidak. PDFConvertMe berjalan sepenuhnya di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
+            "a": "Tidak. PDFConvertMe berjalan di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
           },
           {
             "q": "Apakah ada batas ukuran berkas?",
@@ -1896,11 +1909,11 @@
           },
           {
             "q": "Apakah berfungsi di Windows, Mac, dan ponsel?",
-            "a": "Ya. PDFConvertMe berjalan sepenuhnya di browser Anda, jadi berfungsi di sistem operasi atau perangkat apa pun – Windows, Mac, Linux, Android, dan iOS."
+            "a": "Ya. PDFConvertMe berjalan di browser Anda, jadi berfungsi di sistem operasi atau perangkat apa pun – Windows, Mac, Linux, Android, dan iOS."
           },
           {
             "q": "Apakah saya perlu memasang sesuatu atau mendaftar?",
-            "a": "Tidak. PDFConvertMe berjalan sepenuhnya di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
+            "a": "Tidak. PDFConvertMe berjalan di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
           },
           {
             "q": "Apakah ada batas ukuran berkas?",
@@ -2048,11 +2061,11 @@
           },
           {
             "q": "Apakah berfungsi di Windows, Mac, dan ponsel?",
-            "a": "Ya. PDFConvertMe berjalan sepenuhnya di browser Anda, jadi berfungsi di sistem operasi atau perangkat apa pun – Windows, Mac, Linux, Android, dan iOS."
+            "a": "Ya. PDFConvertMe berjalan di browser Anda, jadi berfungsi di sistem operasi atau perangkat apa pun – Windows, Mac, Linux, Android, dan iOS."
           },
           {
             "q": "Apakah saya perlu memasang sesuatu atau mendaftar?",
-            "a": "Tidak. PDFConvertMe berjalan sepenuhnya di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
+            "a": "Tidak. PDFConvertMe berjalan di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
           },
           {
             "q": "Apakah ada batas ukuran berkas?",
@@ -2204,11 +2217,11 @@
           },
           {
             "q": "Apakah berfungsi di Windows, Mac, dan ponsel?",
-            "a": "Ya. PDFConvertMe berjalan sepenuhnya di browser Anda, jadi berfungsi di sistem operasi atau perangkat apa pun – Windows, Mac, Linux, Android, dan iOS."
+            "a": "Ya. PDFConvertMe berjalan di browser Anda, jadi berfungsi di sistem operasi atau perangkat apa pun – Windows, Mac, Linux, Android, dan iOS."
           },
           {
             "q": "Apakah saya perlu memasang sesuatu atau mendaftar?",
-            "a": "Tidak. PDFConvertMe berjalan sepenuhnya di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
+            "a": "Tidak. PDFConvertMe berjalan di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
           },
           {
             "q": "Apakah ada batas ukuran berkas?",
@@ -2221,10 +2234,6 @@
           {
             "q": "Apakah layer dan ketebalan garis dipertahankan?",
             "a": "Geometri dan teks hadir sebagai entitas yang bisa diedit pada koordinat aslinya. Warna, layer, ketebalan garis, dan arsiran disederhanakan, jadi Anda mungkin ingin menetapkannya ulang di CAD."
-          },
-          {
-            "q": "Bisakah saya mengonversi gambar hasil pindaian?",
-            "a": "Tidak. Gambar hasil pindaian atau foto adalah gambar raster tanpa lapisan vektor, jadi tidak ada garis untuk diekstrak. Anda perlu PDF vektor yang diekspor dari perangkat lunak CAD atau desain."
           }
         ]
       },
@@ -2357,11 +2366,11 @@
           },
           {
             "q": "Apakah berfungsi di Windows, Mac, dan ponsel?",
-            "a": "Ya. PDFConvertMe berjalan sepenuhnya di browser Anda, jadi berfungsi di sistem operasi atau perangkat apa pun – Windows, Mac, Linux, Android, dan iOS."
+            "a": "Ya. PDFConvertMe berjalan di browser Anda, jadi berfungsi di sistem operasi atau perangkat apa pun – Windows, Mac, Linux, Android, dan iOS."
           },
           {
             "q": "Apakah saya perlu memasang sesuatu atau mendaftar?",
-            "a": "Tidak. PDFConvertMe berjalan sepenuhnya di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
+            "a": "Tidak. PDFConvertMe berjalan di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
           },
           {
             "q": "Apakah ada batas ukuran berkas?",
@@ -2509,19 +2518,15 @@
           },
           {
             "q": "Apakah berfungsi di Windows, Mac, dan ponsel?",
-            "a": "Ya. PDFConvertMe berjalan sepenuhnya di browser Anda, jadi berfungsi di sistem operasi atau perangkat apa pun – Windows, Mac, Linux, Android, dan iOS."
+            "a": "Ya. PDFConvertMe berjalan di browser Anda, jadi berfungsi di sistem operasi atau perangkat apa pun – Windows, Mac, Linux, Android, dan iOS."
           },
           {
             "q": "Apakah saya perlu memasang sesuatu atau mendaftar?",
-            "a": "Tidak. PDFConvertMe berjalan sepenuhnya di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
+            "a": "Tidak. PDFConvertMe berjalan di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
           },
           {
             "q": "Apakah ada batas ukuran berkas?",
             "a": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
-          },
-          {
-            "q": "Apa sebenarnya yang dilakukan perataan?",
-            "a": "Ia menggabungkan kolom formulir interaktif ke halaman itu sendiri, jadi konten tampak identik di mana saja dan tidak bisa lagi diedit atau diisi."
           },
           {
             "q": "Apakah saya masih bisa mengedit formulir setelahnya?",
@@ -2662,19 +2667,15 @@
           },
           {
             "q": "Apakah berfungsi di Windows, Mac, dan ponsel?",
-            "a": "Ya. PDFConvertMe berjalan sepenuhnya di browser Anda, jadi berfungsi di sistem operasi atau perangkat apa pun – Windows, Mac, Linux, Android, dan iOS."
+            "a": "Ya. PDFConvertMe berjalan di browser Anda, jadi berfungsi di sistem operasi atau perangkat apa pun – Windows, Mac, Linux, Android, dan iOS."
           },
           {
             "q": "Apakah saya perlu memasang sesuatu atau mendaftar?",
-            "a": "Tidak. PDFConvertMe berjalan sepenuhnya di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
+            "a": "Tidak. PDFConvertMe berjalan di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
           },
           {
             "q": "Apakah ada batas ukuran berkas?",
             "a": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
-          },
-          {
-            "q": "Bagaimana memilih halaman yang disimpan?",
-            "a": "Masukkan nomor halaman mulai dari 1, dipisah koma, dan campur rentang seperti 8-10. Hanya halaman yang Anda sebut yang disimpan; sisanya dibuang."
           },
           {
             "q": "Bagaimana jika saya ingin menghapus halaman?",
@@ -2815,11 +2816,11 @@
           },
           {
             "q": "Apakah berfungsi di Windows, Mac, dan ponsel?",
-            "a": "Ya. PDFConvertMe berjalan sepenuhnya di browser Anda, jadi berfungsi di sistem operasi atau perangkat apa pun – Windows, Mac, Linux, Android, dan iOS."
+            "a": "Ya. PDFConvertMe berjalan di browser Anda, jadi berfungsi di sistem operasi atau perangkat apa pun – Windows, Mac, Linux, Android, dan iOS."
           },
           {
             "q": "Apakah saya perlu memasang sesuatu atau mendaftar?",
-            "a": "Tidak. PDFConvertMe berjalan sepenuhnya di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
+            "a": "Tidak. PDFConvertMe berjalan di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
           },
           {
             "q": "Apakah ada batas ukuran berkas?",
@@ -2835,7 +2836,7 @@
           },
           {
             "q": "Apakah mendukung bahasa lain?",
-            "a": "Ya. Tanda air berfungsi dengan aksara apa pun, termasuk Mandarin dan teks non-Latin lainnya."
+            "a": "Ya. Tanda air mendukung karakter Latin, Kiril, Yunani, Vietnam, dan Tionghoa."
           }
         ]
       },
@@ -2967,11 +2968,11 @@
           },
           {
             "q": "Apakah berfungsi di Windows, Mac, dan ponsel?",
-            "a": "Ya. PDFConvertMe berjalan sepenuhnya di browser Anda, jadi berfungsi di sistem operasi atau perangkat apa pun – Windows, Mac, Linux, Android, dan iOS."
+            "a": "Ya. PDFConvertMe berjalan di browser Anda, jadi berfungsi di sistem operasi atau perangkat apa pun – Windows, Mac, Linux, Android, dan iOS."
           },
           {
             "q": "Apakah saya perlu memasang sesuatu atau mendaftar?",
-            "a": "Tidak. PDFConvertMe berjalan sepenuhnya di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
+            "a": "Tidak. PDFConvertMe berjalan di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
           },
           {
             "q": "Apakah ada batas ukuran berkas?",
@@ -3127,7 +3128,7 @@
           },
           {
             "q": "Apakah saya perlu memasang sesuatu atau mendaftar?",
-            "a": "Tidak. PDFConvertMe berjalan sepenuhnya di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
+            "a": "Tidak. PDFConvertMe berjalan di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
           },
           {
             "q": "Apakah ada batas ukuran berkas?",
@@ -3271,7 +3272,7 @@
           },
           {
             "q": "Apakah saya perlu memasang sesuatu atau mendaftar?",
-            "a": "Tidak. PDFConvertMe berjalan sepenuhnya di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
+            "a": "Tidak. PDFConvertMe berjalan di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
           },
           {
             "q": "Apakah ada batas ukuran berkas?",
@@ -3415,7 +3416,7 @@
           },
           {
             "q": "Apakah saya perlu memasang sesuatu atau mendaftar?",
-            "a": "Tidak. PDFConvertMe berjalan sepenuhnya di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
+            "a": "Tidak. PDFConvertMe berjalan di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
           },
           {
             "q": "Apakah ada batas ukuran berkas?",
@@ -3560,7 +3561,7 @@
           },
           {
             "q": "Apakah saya perlu memasang sesuatu atau mendaftar?",
-            "a": "Tidak. PDFConvertMe berjalan sepenuhnya di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
+            "a": "Tidak. PDFConvertMe berjalan di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
           },
           {
             "q": "Apakah ada batas ukuran berkas?",
@@ -3705,7 +3706,7 @@
           },
           {
             "q": "Apakah saya perlu memasang sesuatu atau mendaftar?",
-            "a": "Tidak. PDFConvertMe berjalan sepenuhnya di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
+            "a": "Tidak. PDFConvertMe berjalan di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
           },
           {
             "q": "Apakah ada batas ukuran berkas?",

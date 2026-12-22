@@ -48,7 +48,20 @@
     "languageLabel": "Språk",
     "relatedTools": "Relaterade verktyg",
     "trustNote": "🔒 {type}-filer behandlas via SSL och raderas inom några timmar — ingen registrering",
-    "convertAnother": "Konvertera en till"
+    "convertAnother": "Konvertera en till",
+    "errors": {
+      "locked": "Den här PDF:en är lösenordsskyddad. Ta först bort lösenordet med Lås upp PDF.",
+      "wrongPassword": "Lösenordet är fel. Kontrollera det och försök igen.",
+      "notEncrypted": "Den här PDF:en har inget lösenord, så det finns inget att låsa upp.",
+      "passwordChars": "Använd bara latinska bokstäver (inte å, ä, ö), siffror och symboler i lösenordet (högst 32).",
+      "notPdf": "Filen är inte en giltig PDF eller är skadad.",
+      "noText": "Ingen text hittades. PDF:en verkar vara skannad eller bara innehålla bilder, vilket inte stöds ännu.",
+      "noImages": "Inga bilder hittades i den här PDF:en.",
+      "noContent": "Ingen vektorritning hittades. PDF:en verkar vara skannad eller bara innehålla bilder.",
+      "badPages": "De sidorna finns inte i den här PDF:en. Kontrollera sidnumren.",
+      "allPages": "Då skulle alla sidor tas bort. Behåll minst en.",
+      "tooLarge": "Filen är för stor för vår server. Prova en mindre fil."
+    }
   },
   "meta": {
     "manifestDescription": "Konvertera PDF till Excel gratis – snabbt, online och säkert.",
@@ -100,109 +113,109 @@
           "id": "mdToPdf",
           "name": "Markdown till PDF",
           "description": "Konvertera en Markdown-fil (.md) till en formaterad PDF.",
-          "badge": "Ny"
+          "badge": ""
         },
         {
           "id": "textToPdf",
           "name": "TXT till PDF",
           "description": "Förvandla en vanlig textfil (.txt) till ett PDF-dokument.",
-          "badge": "Ny"
+          "badge": ""
         },
         {
           "id": "pdfToText",
           "name": "PDF till TXT",
           "description": "Extrahera texten från en PDF till en vanlig .txt-fil.",
-          "badge": "Ny"
+          "badge": ""
         },
         {
           "id": "pdfToAutocad",
           "name": "PDF till AutoCAD",
           "description": "Konvertera en vektor-PDF till en redigerbar AutoCAD DXF-ritning.",
-          "badge": "Ny"
+          "badge": ""
         },
         {
           "id": "mergePdf",
           "name": "Slå ihop PDF",
           "description": "Kombinera flera PDF-filer till ett dokument.",
-          "badge": "Ny"
+          "badge": ""
         },
         {
           "id": "splitPdf",
           "name": "Dela PDF",
           "description": "Dela en PDF i separata ensidiga filer (ZIP).",
-          "badge": "Ny"
+          "badge": ""
         },
         {
           "id": "deletePdfPages",
           "name": "Ta bort PDF-sidor",
           "description": "Ta bort specifika sidor från ett PDF-dokument.",
-          "badge": "Ny"
+          "badge": ""
         },
         {
           "id": "compressPdf",
           "name": "Komprimera PDF",
           "description": "Minska filstorleken på ett PDF-dokument.",
-          "badge": "Ny"
+          "badge": ""
         },
         {
           "id": "rotatePdf",
           "name": "Rotera PDF",
           "description": "Rotera alla sidor i en PDF med 90, 180 eller 270 grader.",
-          "badge": "Ny"
+          "badge": ""
         },
         {
           "id": "flattenPdf",
           "name": "Platta till PDF",
           "description": "Slå samman formulärfält i sidan så att en PDF inte längre kan redigeras.",
-          "badge": "Ny"
+          "badge": ""
         },
         {
           "id": "extractPages",
           "name": "Extrahera sidor",
           "description": "Behåll bara de sidor du väljer från en PDF.",
-          "badge": "New"
+          "badge": ""
         },
         {
           "id": "watermarkPdf",
           "name": "PDF-vattenstämpel",
           "description": "Stämplar en diagonal textvattenstämpel på varje sida.",
-          "badge": "New"
+          "badge": ""
         },
         {
           "id": "addPageNumbers",
           "name": "Lägg till sidnummer",
           "description": "Numrerar varje sida längst ner i din PDF.",
-          "badge": "New"
+          "badge": ""
         },
         {
           "id": "pdfToJpg",
           "name": "PDF till JPG",
           "description": "Gör varje PDF-sida till en högkvalitativ JPG-bild.",
-          "badge": "New"
+          "badge": "Ny"
         },
         {
           "id": "pdfToPng",
           "name": "PDF till PNG",
           "description": "Gör varje PDF-sida till en skarp, förlustfri PNG-bild.",
-          "badge": "New"
+          "badge": "Ny"
         },
         {
           "id": "extractImages",
           "name": "Extrahera bilder",
           "description": "Plocka ut de ursprungliga inbäddade foton och grafiken ur en PDF.",
-          "badge": "New"
+          "badge": "Ny"
         },
         {
           "id": "protectPdf",
           "name": "Skydda PDF",
           "description": "Lägg till ett lösenord så att bara de du väljer öppnar din PDF.",
-          "badge": "New"
+          "badge": "Ny"
         },
         {
           "id": "unlockPdf",
           "name": "Lås upp PDF",
           "description": "Ta bort lösenordet från en PDF som du redan kan öppna.",
-          "badge": "New"
+          "badge": "Ny"
         }
       ],
       "heroUploader": {
@@ -282,7 +295,7 @@
           },
           {
             "q": "Behöver jag installera något eller registrera mig?",
-            "a": "Nej. PDFConvertMe körs helt i din webbläsare — det finns inget att ladda ner eller installera, och inget konto eller någon registrering krävs."
+            "a": "Nej. PDFConvertMe körs i din webbläsare — det finns inget att ladda ner eller installera, och inget konto eller någon registrering krävs."
           },
           {
             "q": "Vilka filtyper kan jag konvertera?",
@@ -294,7 +307,7 @@
           },
           {
             "q": "Fungerar det på Windows, Mac och mobil?",
-            "a": "Ja. PDFConvertMe körs helt i din webbläsare, så det fungerar på vilket operativsystem eller enhet som helst — Windows, Mac, Linux, Android och iOS."
+            "a": "Ja. PDFConvertMe körs i din webbläsare, så det fungerar på vilket operativsystem eller enhet som helst — Windows, Mac, Linux, Android och iOS."
           },
           {
             "q": "Kan jag konvertera en skannad PDF?",
@@ -362,11 +375,11 @@
           },
           {
             "q": "Fungerar det på Windows, Mac och mobil?",
-            "a": "Ja. PDFConvertMe körs helt i din webbläsare, så det fungerar på vilket operativsystem eller enhet som helst — Windows, Mac, Linux, Android och iOS."
+            "a": "Ja. PDFConvertMe körs i din webbläsare, så det fungerar på vilket operativsystem eller enhet som helst — Windows, Mac, Linux, Android och iOS."
           },
           {
             "q": "Behöver jag installera något eller registrera mig?",
-            "a": "Nej. PDFConvertMe körs helt i din webbläsare — det finns inget att ladda ner eller installera, och inget konto eller någon registrering krävs."
+            "a": "Nej. PDFConvertMe körs i din webbläsare — det finns inget att ladda ner eller installera, och inget konto eller någon registrering krävs."
           },
           {
             "q": "Förblir mina siffror siffror?",
@@ -518,11 +531,11 @@
           },
           {
             "q": "Fungerar det på Windows, Mac och mobil?",
-            "a": "Ja. PDFConvertMe körs helt i din webbläsare, så det fungerar på vilket operativsystem eller enhet som helst — Windows, Mac, Linux, Android och iOS."
+            "a": "Ja. PDFConvertMe körs i din webbläsare, så det fungerar på vilket operativsystem eller enhet som helst — Windows, Mac, Linux, Android och iOS."
           },
           {
             "q": "Behöver jag installera något eller registrera mig?",
-            "a": "Nej. PDFConvertMe körs helt i din webbläsare — det finns inget att ladda ner eller installera, och inget konto eller någon registrering krävs."
+            "a": "Nej. PDFConvertMe körs i din webbläsare — det finns inget att ladda ner eller installera, och inget konto eller någon registrering krävs."
           },
           {
             "q": "Finns det en gräns för filstorleken?",
@@ -674,11 +687,11 @@
           },
           {
             "q": "Fungerar det på Windows, Mac och mobil?",
-            "a": "Ja. PDFConvertMe körs helt i din webbläsare, så det fungerar på vilket operativsystem eller enhet som helst — Windows, Mac, Linux, Android och iOS."
+            "a": "Ja. PDFConvertMe körs i din webbläsare, så det fungerar på vilket operativsystem eller enhet som helst — Windows, Mac, Linux, Android och iOS."
           },
           {
             "q": "Behöver jag installera något eller registrera mig?",
-            "a": "Nej. PDFConvertMe körs helt i din webbläsare — det finns inget att ladda ner eller installera, och inget konto eller någon registrering krävs."
+            "a": "Nej. PDFConvertMe körs i din webbläsare — det finns inget att ladda ner eller installera, och inget konto eller någon registrering krävs."
           },
           {
             "q": "Finns det en gräns för filstorleken?",
@@ -826,11 +839,11 @@
           },
           {
             "q": "Fungerar det på Windows, Mac och mobil?",
-            "a": "Ja. PDFConvertMe körs helt i din webbläsare, så det fungerar på vilket operativsystem eller enhet som helst — Windows, Mac, Linux, Android och iOS."
+            "a": "Ja. PDFConvertMe körs i din webbläsare, så det fungerar på vilket operativsystem eller enhet som helst — Windows, Mac, Linux, Android och iOS."
           },
           {
             "q": "Behöver jag installera något eller registrera mig?",
-            "a": "Nej. PDFConvertMe körs helt i din webbläsare — det finns inget att ladda ner eller installera, och inget konto eller någon registrering krävs."
+            "a": "Nej. PDFConvertMe körs i din webbläsare — det finns inget att ladda ner eller installera, och inget konto eller någon registrering krävs."
           },
           {
             "q": "Finns det en gräns för filstorleken?",
@@ -978,11 +991,11 @@
           },
           {
             "q": "Fungerar det på Windows, Mac och mobil?",
-            "a": "Ja. PDFConvertMe körs helt i din webbläsare, så det fungerar på vilket operativsystem eller enhet som helst — Windows, Mac, Linux, Android och iOS."
+            "a": "Ja. PDFConvertMe körs i din webbläsare, så det fungerar på vilket operativsystem eller enhet som helst — Windows, Mac, Linux, Android och iOS."
           },
           {
             "q": "Behöver jag installera något eller registrera mig?",
-            "a": "Nej. PDFConvertMe körs helt i din webbläsare — det finns inget att ladda ner eller installera, och inget konto eller någon registrering krävs."
+            "a": "Nej. PDFConvertMe körs i din webbläsare — det finns inget att ladda ner eller installera, och inget konto eller någon registrering krävs."
           },
           {
             "q": "Finns det en gräns för filstorleken?",
@@ -1131,11 +1144,11 @@
           },
           {
             "q": "Fungerar det på Windows, Mac och mobil?",
-            "a": "Ja. PDFConvertMe körs helt i din webbläsare, så det fungerar på vilket operativsystem eller enhet som helst — Windows, Mac, Linux, Android och iOS."
+            "a": "Ja. PDFConvertMe körs i din webbläsare, så det fungerar på vilket operativsystem eller enhet som helst — Windows, Mac, Linux, Android och iOS."
           },
           {
             "q": "Behöver jag installera något eller registrera mig?",
-            "a": "Nej. PDFConvertMe körs helt i din webbläsare — det finns inget att ladda ner eller installera, och inget konto eller någon registrering krävs."
+            "a": "Nej. PDFConvertMe körs i din webbläsare — det finns inget att ladda ner eller installera, och inget konto eller någon registrering krävs."
           },
           {
             "q": "Finns det en gräns för filstorleken?",
@@ -1283,11 +1296,11 @@
           },
           {
             "q": "Fungerar det på Windows, Mac och mobil?",
-            "a": "Ja. PDFConvertMe körs helt i din webbläsare, så det fungerar på vilket operativsystem eller enhet som helst — Windows, Mac, Linux, Android och iOS."
+            "a": "Ja. PDFConvertMe körs i din webbläsare, så det fungerar på vilket operativsystem eller enhet som helst — Windows, Mac, Linux, Android och iOS."
           },
           {
             "q": "Behöver jag installera något eller registrera mig?",
-            "a": "Nej. PDFConvertMe körs helt i din webbläsare — det finns inget att ladda ner eller installera, och inget konto eller någon registrering krävs."
+            "a": "Nej. PDFConvertMe körs i din webbläsare — det finns inget att ladda ner eller installera, och inget konto eller någon registrering krävs."
           },
           {
             "q": "Finns det en gräns för filstorleken?",
@@ -1436,11 +1449,11 @@
           },
           {
             "q": "Fungerar det på Windows, Mac och mobil?",
-            "a": "Ja. PDFConvertMe körs helt i din webbläsare, så det fungerar på vilket operativsystem eller enhet som helst — Windows, Mac, Linux, Android och iOS."
+            "a": "Ja. PDFConvertMe körs i din webbläsare, så det fungerar på vilket operativsystem eller enhet som helst — Windows, Mac, Linux, Android och iOS."
           },
           {
             "q": "Behöver jag installera något eller registrera mig?",
-            "a": "Nej. PDFConvertMe körs helt i din webbläsare — det finns inget att ladda ner eller installera, och inget konto eller någon registrering krävs."
+            "a": "Nej. PDFConvertMe körs i din webbläsare — det finns inget att ladda ner eller installera, och inget konto eller någon registrering krävs."
           },
           {
             "q": "Finns det en gräns för filstorleken?",
@@ -1588,11 +1601,11 @@
           },
           {
             "q": "Fungerar det på Windows, Mac och mobil?",
-            "a": "Ja. PDFConvertMe körs helt i din webbläsare, så det fungerar på vilket operativsystem eller enhet som helst — Windows, Mac, Linux, Android och iOS."
+            "a": "Ja. PDFConvertMe körs i din webbläsare, så det fungerar på vilket operativsystem eller enhet som helst — Windows, Mac, Linux, Android och iOS."
           },
           {
             "q": "Behöver jag installera något eller registrera mig?",
-            "a": "Nej. PDFConvertMe körs helt i din webbläsare — det finns inget att ladda ner eller installera, och inget konto eller någon registrering krävs."
+            "a": "Nej. PDFConvertMe körs i din webbläsare — det finns inget att ladda ner eller installera, och inget konto eller någon registrering krävs."
           },
           {
             "q": "Finns det en gräns för filstorleken?",
@@ -1744,11 +1757,11 @@
           },
           {
             "q": "Fungerar det på Windows, Mac och mobil?",
-            "a": "Ja. PDFConvertMe körs helt i din webbläsare, så det fungerar på vilket operativsystem eller enhet som helst — Windows, Mac, Linux, Android och iOS."
+            "a": "Ja. PDFConvertMe körs i din webbläsare, så det fungerar på vilket operativsystem eller enhet som helst — Windows, Mac, Linux, Android och iOS."
           },
           {
             "q": "Behöver jag installera något eller registrera mig?",
-            "a": "Nej. PDFConvertMe körs helt i din webbläsare — det finns inget att ladda ner eller installera, och inget konto eller någon registrering krävs."
+            "a": "Nej. PDFConvertMe körs i din webbläsare — det finns inget att ladda ner eller installera, och inget konto eller någon registrering krävs."
           },
           {
             "q": "Finns det en gräns för filstorleken?",
@@ -1896,11 +1909,11 @@
           },
           {
             "q": "Fungerar det på Windows, Mac och mobil?",
-            "a": "Ja. PDFConvertMe körs helt i din webbläsare, så det fungerar på vilket operativsystem eller enhet som helst — Windows, Mac, Linux, Android och iOS."
+            "a": "Ja. PDFConvertMe körs i din webbläsare, så det fungerar på vilket operativsystem eller enhet som helst — Windows, Mac, Linux, Android och iOS."
           },
           {
             "q": "Behöver jag installera något eller registrera mig?",
-            "a": "Nej. PDFConvertMe körs helt i din webbläsare — det finns inget att ladda ner eller installera, och inget konto eller någon registrering krävs."
+            "a": "Nej. PDFConvertMe körs i din webbläsare — det finns inget att ladda ner eller installera, och inget konto eller någon registrering krävs."
           },
           {
             "q": "Finns det en gräns för filstorleken?",
@@ -2048,11 +2061,11 @@
           },
           {
             "q": "Fungerar det på Windows, Mac och mobil?",
-            "a": "Ja. PDFConvertMe körs helt i din webbläsare, så det fungerar på vilket operativsystem eller enhet som helst — Windows, Mac, Linux, Android och iOS."
+            "a": "Ja. PDFConvertMe körs i din webbläsare, så det fungerar på vilket operativsystem eller enhet som helst — Windows, Mac, Linux, Android och iOS."
           },
           {
             "q": "Behöver jag installera något eller registrera mig?",
-            "a": "Nej. PDFConvertMe körs helt i din webbläsare — det finns inget att ladda ner eller installera, och inget konto eller någon registrering krävs."
+            "a": "Nej. PDFConvertMe körs i din webbläsare — det finns inget att ladda ner eller installera, och inget konto eller någon registrering krävs."
           },
           {
             "q": "Finns det en gräns för filstorleken?",
@@ -2204,11 +2217,11 @@
           },
           {
             "q": "Fungerar det på Windows, Mac och mobil?",
-            "a": "Ja. PDFConvertMe körs helt i din webbläsare, så det fungerar på vilket operativsystem eller enhet som helst — Windows, Mac, Linux, Android och iOS."
+            "a": "Ja. PDFConvertMe körs i din webbläsare, så det fungerar på vilket operativsystem eller enhet som helst — Windows, Mac, Linux, Android och iOS."
           },
           {
             "q": "Behöver jag installera något eller registrera mig?",
-            "a": "Nej. PDFConvertMe körs helt i din webbläsare — det finns inget att ladda ner eller installera, och inget konto eller någon registrering krävs."
+            "a": "Nej. PDFConvertMe körs i din webbläsare — det finns inget att ladda ner eller installera, och inget konto eller någon registrering krävs."
           },
           {
             "q": "Finns det en gräns för filstorleken?",
@@ -2221,10 +2234,6 @@
           {
             "q": "Behålls lager och linjebredder?",
             "a": "Geometri och text kommer in som redigerbara objekt på sina ursprungliga koordinater. Färger, lager, linjebredder och skrafferingar förenklas, så du vill kanske tilldela om dem i CAD."
-          },
-          {
-            "q": "Kan jag konvertera en skannad ritning?",
-            "a": "Nej. Skannade eller fotograferade ritningar är rasterbilder utan vektorlager, så det finns inga linjer att extrahera. Du behöver en vektor-PDF exporterad från CAD- eller designprogram."
           }
         ]
       },
@@ -2357,11 +2366,11 @@
           },
           {
             "q": "Fungerar det på Windows, Mac och mobil?",
-            "a": "Ja. PDFConvertMe körs helt i din webbläsare, så det fungerar på vilket operativsystem eller enhet som helst — Windows, Mac, Linux, Android och iOS."
+            "a": "Ja. PDFConvertMe körs i din webbläsare, så det fungerar på vilket operativsystem eller enhet som helst — Windows, Mac, Linux, Android och iOS."
           },
           {
             "q": "Behöver jag installera något eller registrera mig?",
-            "a": "Nej. PDFConvertMe körs helt i din webbläsare — det finns inget att ladda ner eller installera, och inget konto eller någon registrering krävs."
+            "a": "Nej. PDFConvertMe körs i din webbläsare — det finns inget att ladda ner eller installera, och inget konto eller någon registrering krävs."
           },
           {
             "q": "Finns det en gräns för filstorleken?",
@@ -2509,19 +2518,15 @@
           },
           {
             "q": "Fungerar det på Windows, Mac och mobil?",
-            "a": "Ja. PDFConvertMe körs helt i din webbläsare, så det fungerar på vilket operativsystem eller enhet som helst — Windows, Mac, Linux, Android och iOS."
+            "a": "Ja. PDFConvertMe körs i din webbläsare, så det fungerar på vilket operativsystem eller enhet som helst — Windows, Mac, Linux, Android och iOS."
           },
           {
             "q": "Behöver jag installera något eller registrera mig?",
-            "a": "Nej. PDFConvertMe körs helt i din webbläsare — det finns inget att ladda ner eller installera, och inget konto eller någon registrering krävs."
+            "a": "Nej. PDFConvertMe körs i din webbläsare — det finns inget att ladda ner eller installera, och inget konto eller någon registrering krävs."
           },
           {
             "q": "Finns det en gräns för filstorleken?",
             "a": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
-          },
-          {
-            "q": "Vad gör tillplattning egentligen?",
-            "a": "Den smälter samman interaktiva formulärfält med själva sidan, så innehållet ser identiskt ut överallt och kan inte längre redigeras eller fyllas i."
           },
           {
             "q": "Kan jag fortfarande redigera formuläret efteråt?",
@@ -2662,19 +2667,15 @@
           },
           {
             "q": "Fungerar det på Windows, Mac och mobil?",
-            "a": "Ja. PDFConvertMe körs helt i din webbläsare, så det fungerar på vilket operativsystem eller enhet som helst — Windows, Mac, Linux, Android och iOS."
+            "a": "Ja. PDFConvertMe körs i din webbläsare, så det fungerar på vilket operativsystem eller enhet som helst — Windows, Mac, Linux, Android och iOS."
           },
           {
             "q": "Behöver jag installera något eller registrera mig?",
-            "a": "Nej. PDFConvertMe körs helt i din webbläsare — det finns inget att ladda ner eller installera, och inget konto eller någon registrering krävs."
+            "a": "Nej. PDFConvertMe körs i din webbläsare — det finns inget att ladda ner eller installera, och inget konto eller någon registrering krävs."
           },
           {
             "q": "Finns det en gräns för filstorleken?",
             "a": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
-          },
-          {
-            "q": "Hur väljer jag vilka sidor jag behåller?",
-            "a": "Ange sidnummer från 1, åtskilda med kommatecken, och blanda in intervall som 8-10. Bara de sidor du listar behålls; resten tas bort."
           },
           {
             "q": "Tänk om jag vill ta bort sidor i stället?",
@@ -2815,11 +2816,11 @@
           },
           {
             "q": "Fungerar det på Windows, Mac och mobil?",
-            "a": "Ja. PDFConvertMe körs helt i din webbläsare, så det fungerar på vilket operativsystem eller enhet som helst — Windows, Mac, Linux, Android och iOS."
+            "a": "Ja. PDFConvertMe körs i din webbläsare, så det fungerar på vilket operativsystem eller enhet som helst — Windows, Mac, Linux, Android och iOS."
           },
           {
             "q": "Behöver jag installera något eller registrera mig?",
-            "a": "Nej. PDFConvertMe körs helt i din webbläsare — det finns inget att ladda ner eller installera, och inget konto eller någon registrering krävs."
+            "a": "Nej. PDFConvertMe körs i din webbläsare — det finns inget att ladda ner eller installera, och inget konto eller någon registrering krävs."
           },
           {
             "q": "Finns det en gräns för filstorleken?",
@@ -2835,7 +2836,7 @@
           },
           {
             "q": "Stöder den andra språk?",
-            "a": "Ja. Vattenstämpeln fungerar med vilken skrift som helst, inklusive kinesiska och annan icke-latinsk text."
+            "a": "Ja. Vattenstämpeln stöder latinska, kyrilliska, grekiska, vietnamesiska och kinesiska tecken."
           }
         ]
       },
@@ -2967,11 +2968,11 @@
           },
           {
             "q": "Fungerar det på Windows, Mac och mobil?",
-            "a": "Ja. PDFConvertMe körs helt i din webbläsare, så det fungerar på vilket operativsystem eller enhet som helst — Windows, Mac, Linux, Android och iOS."
+            "a": "Ja. PDFConvertMe körs i din webbläsare, så det fungerar på vilket operativsystem eller enhet som helst — Windows, Mac, Linux, Android och iOS."
           },
           {
             "q": "Behöver jag installera något eller registrera mig?",
-            "a": "Nej. PDFConvertMe körs helt i din webbläsare — det finns inget att ladda ner eller installera, och inget konto eller någon registrering krävs."
+            "a": "Nej. PDFConvertMe körs i din webbläsare — det finns inget att ladda ner eller installera, och inget konto eller någon registrering krävs."
           },
           {
             "q": "Finns det en gräns för filstorleken?",
@@ -3127,7 +3128,7 @@
           },
           {
             "q": "Behöver jag installera något eller registrera mig?",
-            "a": "Nej. PDFConvertMe körs helt i din webbläsare — det finns inget att ladda ner eller installera, och inget konto eller någon registrering krävs."
+            "a": "Nej. PDFConvertMe körs i din webbläsare — det finns inget att ladda ner eller installera, och inget konto eller någon registrering krävs."
           },
           {
             "q": "Finns det en gräns för filstorleken?",
@@ -3271,7 +3272,7 @@
           },
           {
             "q": "Behöver jag installera något eller registrera mig?",
-            "a": "Nej. PDFConvertMe körs helt i din webbläsare — det finns inget att ladda ner eller installera, och inget konto eller någon registrering krävs."
+            "a": "Nej. PDFConvertMe körs i din webbläsare — det finns inget att ladda ner eller installera, och inget konto eller någon registrering krävs."
           },
           {
             "q": "Finns det en gräns för filstorleken?",
@@ -3415,7 +3416,7 @@
           },
           {
             "q": "Behöver jag installera något eller registrera mig?",
-            "a": "Nej. PDFConvertMe körs helt i din webbläsare — det finns inget att ladda ner eller installera, och inget konto eller någon registrering krävs."
+            "a": "Nej. PDFConvertMe körs i din webbläsare — det finns inget att ladda ner eller installera, och inget konto eller någon registrering krävs."
           },
           {
             "q": "Finns det en gräns för filstorleken?",
@@ -3560,7 +3561,7 @@
           },
           {
             "q": "Behöver jag installera något eller registrera mig?",
-            "a": "Nej. PDFConvertMe körs helt i din webbläsare — det finns inget att ladda ner eller installera, och inget konto eller någon registrering krävs."
+            "a": "Nej. PDFConvertMe körs i din webbläsare — det finns inget att ladda ner eller installera, och inget konto eller någon registrering krävs."
           },
           {
             "q": "Finns det en gräns för filstorleken?",
@@ -3705,7 +3706,7 @@
           },
           {
             "q": "Behöver jag installera något eller registrera mig?",
-            "a": "Nej. PDFConvertMe körs helt i din webbläsare — det finns inget att ladda ner eller installera, och inget konto eller någon registrering krävs."
+            "a": "Nej. PDFConvertMe körs i din webbläsare — det finns inget att ladda ner eller installera, och inget konto eller någon registrering krävs."
           },
           {
             "q": "Finns det en gräns för filstorleken?",

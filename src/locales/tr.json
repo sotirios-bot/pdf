@@ -48,7 +48,20 @@
     "languageLabel": "Dil",
     "relatedTools": "İlgili Araçlar",
     "trustNote": "🔒 {type} dosyaları SSL üzerinden işlenir ve saat içinde silinir - kayıt yaptırmak gerekmez",
-    "convertAnother": "Başka birini dönüştür"
+    "convertAnother": "Başka birini dönüştür",
+    "errors": {
+      "locked": "Bu PDF parola korumalı. Önce PDF Kilidini Aç aracıyla parolayı kaldırın.",
+      "wrongPassword": "Parola yanlış. Kontrol edip tekrar deneyin.",
+      "notEncrypted": "Bu PDF'te parola yok, bu yüzden açılacak bir kilit de yok.",
+      "passwordChars": "Parolada yalnızca İngilizce harfler, rakamlar ve semboller kullanın (en fazla 32).",
+      "notPdf": "Bu dosya geçerli bir PDF değil veya bozuk.",
+      "noText": "Metin bulunamadı. Bu PDF taranmış ya da yalnızca görsel içeriyor gibi görünüyor; bu henüz desteklenmiyor.",
+      "noImages": "Bu PDF'te görsel bulunamadı.",
+      "noContent": "Vektör çizim bulunamadı. Bu PDF taranmış ya da yalnızca görsel içeriyor gibi görünüyor.",
+      "badPages": "Bu sayfalar PDF'te yok. Lütfen numaraları kontrol edin.",
+      "allPages": "Bu işlem tüm sayfaları silerdi. En az bir sayfa bırakın.",
+      "tooLarge": "Bu dosya sunucumuz için çok büyük. Daha küçük bir dosya deneyin."
+    }
   },
   "meta": {
     "manifestDescription": "PDF'yi ücretsiz Excel'e dönüştürün — hızlı, çevrimiçi ve güvenli.",
@@ -82,127 +95,127 @@
           "id": "pdfToPpt",
           "name": "PDF'ten PowerPoint'e",
           "description": "PDF sayfalarını düzenlenebilir PowerPoint (PPTX) slaytlarına dönüştürün.",
-          "badge": "Yeni"
+          "badge": ""
         },
         {
           "id": "jpgToPdf",
           "name": "JPG'den PDF'e",
           "description": "JPG resmini PDF belgesine dönüştürün.",
-          "badge": "Yeni"
+          "badge": ""
         },
         {
           "id": "pngToPdf",
           "name": "PNG'den PDF'e",
           "description": "PNG resmini PDF belgesine dönüştürün.",
-          "badge": "Yeni"
+          "badge": ""
         },
         {
           "id": "mdToPdf",
           "name": "Markdown'dan PDF'e",
           "description": "Bir Markdown (.md) dosyasını formatlı bir PDF'e dönüştürün.",
-          "badge": "Yeni"
+          "badge": ""
         },
         {
           "id": "textToPdf",
           "name": "TXT'den PDF'e",
           "description": "Düz bir metin (.txt) dosyasını PDF belgesine dönüştürün.",
-          "badge": "Yeni"
+          "badge": ""
         },
         {
           "id": "pdfToText",
           "name": "PDF'ten TXT'ye",
           "description": "PDF'teki metni basit bir .txt dosyasına çıkarın.",
-          "badge": "Yeni"
+          "badge": ""
         },
         {
           "id": "pdfToAutocad",
           "name": "PDF'ten AutoCAD'a",
           "description": "Bir vektör PDF'i düzenlenebilir bir AutoCAD DXF çizimine dönüştürün.",
-          "badge": "Yeni"
+          "badge": ""
         },
         {
           "id": "mergePdf",
           "name": "PDF Birleştir",
           "description": "Birkaç PDF dosyasını tek bir belgede birleştirin.",
-          "badge": "Yeni"
+          "badge": ""
         },
         {
           "id": "splitPdf",
           "name": "PDF Böl",
           "description": "Bir PDF'yi ayrı tek sayfalık dosyalara bölün (ZIP).",
-          "badge": "Yeni"
+          "badge": ""
         },
         {
           "id": "deletePdfPages",
           "name": "PDF Sayfalarını Sil",
           "description": "Bir PDF belgesinden belirli sayfaları kaldırın.",
-          "badge": "Yeni"
+          "badge": ""
         },
         {
           "id": "compressPdf",
           "name": "PDF Sıkıştır",
           "description": "Bir PDF belgesinin dosya boyutunu küçültün.",
-          "badge": "Yeni"
+          "badge": ""
         },
         {
           "id": "rotatePdf",
           "name": "PDF Döndür",
           "description": "Bir PDF'nin tüm sayfalarını 90, 180 veya 270 derece döndürün.",
-          "badge": "Yeni"
+          "badge": ""
         },
         {
           "id": "flattenPdf",
           "name": "PDF Düzleştir",
           "description": "Form alanlarını sayfayla birleştirin, böylece PDF artık düzenlenemez.",
-          "badge": "Yeni"
+          "badge": ""
         },
         {
           "id": "extractPages",
           "name": "Sayfaları Çıkar",
           "description": "Bir PDF'ten yalnızca seçtiğiniz sayfaları tutun.",
-          "badge": "New"
+          "badge": ""
         },
         {
           "id": "watermarkPdf",
           "name": "PDF Filigran",
           "description": "Her sayfaya çapraz bir metin filigranı ekler.",
-          "badge": "New"
+          "badge": ""
         },
         {
           "id": "addPageNumbers",
           "name": "Sayfa Numarası Ekle",
           "description": "PDF'inizin alt kısmında her sayfayı numaralandırır.",
-          "badge": "New"
+          "badge": ""
         },
         {
           "id": "pdfToJpg",
           "name": "PDF'ten JPG'ye",
           "description": "Her PDF sayfasını yüksek kaliteli bir JPG görseline dönüştürün.",
-          "badge": "New"
+          "badge": "Yeni"
         },
         {
           "id": "pdfToPng",
           "name": "PDF'ten PNG'ye",
           "description": "Her PDF sayfasını net, kayıpsız bir PNG görseline dönüştürün.",
-          "badge": "New"
+          "badge": "Yeni"
         },
         {
           "id": "extractImages",
           "name": "Görsel Çıkarma",
           "description": "Bir PDF'e gömülü orijinal fotoğraf ve grafikleri çıkarın.",
-          "badge": "New"
+          "badge": "Yeni"
         },
         {
           "id": "protectPdf",
           "name": "PDF Koru",
           "description": "Yalnızca güvendiğiniz kişiler açsın diye PDF'inize parola ekleyin.",
-          "badge": "New"
+          "badge": "Yeni"
         },
         {
           "id": "unlockPdf",
           "name": "PDF Kilidini Aç",
           "description": "Zaten açabildiğiniz bir PDF'ten parolayı kaldırın.",
-          "badge": "New"
+          "badge": "Yeni"
         }
       ],
       "heroUploader": {
@@ -282,7 +295,7 @@
           },
           {
             "q": "Bir şey kurmam veya kaydolmam gerekiyor mu?",
-            "a": "Hayır. PDFConvertMe tamamen tarayıcınızda çalışır — indirilecek veya kurulacak bir şey yoktur ve herhangi bir hesap ya da kayıt gerekmez."
+            "a": "Hayır. PDFConvertMe tarayıcınızda çalışır — indirilecek veya kurulacak bir şey yoktur ve herhangi bir hesap ya da kayıt gerekmez."
           },
           {
             "q": "Hangi dosya türlerini dönüştürebilirim?",
@@ -294,7 +307,7 @@
           },
           {
             "q": "Windows, Mac ve mobil cihazlarda çalışır mı?",
-            "a": "Evet. PDFConvertMe tamamen tarayıcınızda çalışır, bu nedenle herhangi bir işletim sistemi veya cihazda — Windows, Mac, Linux, Android ve iOS — çalışır."
+            "a": "Evet. PDFConvertMe tarayıcınızda çalışır, bu nedenle herhangi bir işletim sistemi veya cihazda — Windows, Mac, Linux, Android ve iOS — çalışır."
           },
           {
             "q": "Taranmış bir PDF'i dönüştürebilir miyim?",
@@ -362,15 +375,11 @@
           },
           {
             "q": "Windows, Mac ve mobil cihazlarda çalışır mı?",
-            "a": "Evet. PDFConvertMe tamamen tarayıcınızda çalışır, bu nedenle her işletim sistemi ve cihazda çalışır — Windows, Mac, Linux, Android ve iOS."
-          },
-          {
-            "q": "Taranmış bir PDF'i dönüştürebilir miyim?",
-            "a": "Dönüştürücü dijital, metin tabanlı PDF'ler ile en iyi şekilde çalışır. Taranmış veya yalnızca görüntü içeren PDF'lerin metin katmanı yoktur, bu nedenle henüz dönüştürülemeyebilirler — OCR desteği planlanıyor."
+            "a": "Evet. PDFConvertMe tarayıcınızda çalışır, bu nedenle her işletim sistemi ve cihazda çalışır — Windows, Mac, Linux, Android ve iOS."
           },
           {
             "q": "Bir şey kurmam veya kaydolmam gerekiyor mu?",
-            "a": "Hayır. PDFConvertMe tamamen tarayıcınızda çalışır — indirilecek veya kurulacak bir şey yoktur ve herhangi bir hesap ya da kayıt gerekmez."
+            "a": "Hayır. PDFConvertMe tarayıcınızda çalışır — indirilecek veya kurulacak bir şey yoktur ve herhangi bir hesap ya da kayıt gerekmez."
           },
           {
             "q": "Sayılarım sayı olarak kalır mı?",
@@ -383,6 +392,10 @@
           {
             "q": "Hangi elektronik tablo biçimini alırım?",
             "a": "Microsoft Excel, Google E-Tablolar, LibreOffice Calc, Apple Numbers ve diğer tüm modern elektronik tablo uygulamalarında açılan standart bir .xlsx dosyası alırsınız."
+          },
+          {
+            "q": "Dosya boyutu sınırı var mı?",
+            "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
             "q": "Dönüştürebileceğim PDF sayısında bir sınır var mı?",
@@ -518,14 +531,14 @@
           },
           {
             "q": "Windows, Mac ve mobil cihazlarda çalışır mı?",
-            "a": "Evet. PDFConvertMe tamamen tarayıcınızda çalışır, bu nedenle her işletim sisteminde ve cihazda çalışır — Windows, Mac, Linux, Android ve iOS."
+            "a": "Evet. PDFConvertMe tarayıcınızda çalışır, bu nedenle her işletim sisteminde ve cihazda çalışır — Windows, Mac, Linux, Android ve iOS."
           },
           {
-            "q": "Taranmış bir PDF'i dönüştürebilir miyim?",
-            "a": "Dönüştürücü dijital, metin tabanlı PDF'ler ile en iyi şekilde çalışır. Taranmış veya yalnızca görüntü içeren PDF'lerin metin katmanı yoktur, bu nedenle henüz dönüştürülemeyebilirler — OCR desteği planlanıyor."
+            "q": "Bir şey kurmam veya kaydolmam gerekiyor mu?",
+            "a": "Hayır. PDFConvertMe tarayıcınızda çalışır — indirilecek veya kurulacak bir şey yoktur ve herhangi bir hesap ya da kayıt gerekmez."
           },
           {
-            "q": "Dönüştürebileceğim PDF sayısında bir sınır var mı?",
+            "q": "Dosya boyutu sınırı var mı?",
             "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
@@ -674,14 +687,14 @@
           },
           {
             "q": "Windows, Mac ve mobil cihazlarda çalışır mı?",
-            "a": "Evet. PDFConvertMe tamamen tarayıcınızda çalışır, bu nedenle herhangi bir işletim sistemi veya cihazda — Windows, Mac, Linux, Android ve iOS — çalışır."
+            "a": "Evet. PDFConvertMe tarayıcınızda çalışır, bu nedenle herhangi bir işletim sistemi veya cihazda — Windows, Mac, Linux, Android ve iOS — çalışır."
           },
           {
-            "q": "Taranmış bir PDF'i dönüştürebilir miyim?",
-            "a": "Dönüştürücü dijital, metin tabanlı PDF'ler ile en iyi şekilde çalışır. Taranmış veya yalnızca görüntü içeren PDF'lerin metin katmanı yoktur, bu nedenle henüz dönüştürülemeyebilirler — OCR desteği planlanıyor."
+            "q": "Bir şey kurmam veya kaydolmam gerekiyor mu?",
+            "a": "Hayır. PDFConvertMe tarayıcınızda çalışır — indirilecek veya kurulacak bir şey yoktur ve herhangi bir hesap ya da kayıt gerekmez."
           },
           {
-            "q": "Dönüştürebileceğim PDF sayısında bir sınır var mı?",
+            "q": "Dosya boyutu sınırı var mı?",
             "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
@@ -826,14 +839,14 @@
           },
           {
             "q": "Windows, Mac ve mobil cihazlarda çalışır mı?",
-            "a": "Evet. PDFConvertMe tamamen tarayıcınızda çalışır, bu nedenle herhangi bir işletim sistemi veya cihazda — Windows, Mac, Linux, Android ve iOS — çalışır."
+            "a": "Evet. PDFConvertMe tarayıcınızda çalışır, bu nedenle herhangi bir işletim sistemi veya cihazda — Windows, Mac, Linux, Android ve iOS — çalışır."
           },
           {
-            "q": "Taranmış bir PDF'i dönüştürebilir miyim?",
-            "a": "Dönüştürücü dijital, metin tabanlı PDF'ler ile en iyi şekilde çalışır. Taranmış veya yalnızca görüntü içeren PDF'lerin metin katmanı yoktur, bu nedenle henüz dönüştürülemeyebilirler — OCR desteği planlanıyor."
+            "q": "Bir şey kurmam veya kaydolmam gerekiyor mu?",
+            "a": "Hayır. PDFConvertMe tarayıcınızda çalışır — indirilecek veya kurulacak bir şey yoktur ve herhangi bir hesap ya da kayıt gerekmez."
           },
           {
-            "q": "Dönüştürebileceğim PDF sayısında bir sınır var mı?",
+            "q": "Dosya boyutu sınırı var mı?",
             "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
@@ -978,14 +991,14 @@
           },
           {
             "q": "Windows, Mac ve mobil cihazlarda çalışır mı?",
-            "a": "Evet. PDFConvertMe tamamen tarayıcınızda çalışır, bu nedenle herhangi bir işletim sistemi veya cihazda — Windows, Mac, Linux, Android ve iOS — çalışır."
+            "a": "Evet. PDFConvertMe tarayıcınızda çalışır, bu nedenle herhangi bir işletim sistemi veya cihazda — Windows, Mac, Linux, Android ve iOS — çalışır."
           },
           {
-            "q": "Taranmış bir PDF'i dönüştürebilir miyim?",
-            "a": "Dönüştürücü dijital, metin tabanlı PDF'ler ile en iyi şekilde çalışır. Taranmış veya yalnızca görüntü içeren PDF'lerin metin katmanı yoktur, bu nedenle henüz dönüştürülemeyebilirler — OCR desteği planlanıyor."
+            "q": "Bir şey kurmam veya kaydolmam gerekiyor mu?",
+            "a": "Hayır. PDFConvertMe tarayıcınızda çalışır — indirilecek veya kurulacak bir şey yoktur ve herhangi bir hesap ya da kayıt gerekmez."
           },
           {
-            "q": "Dönüştürebileceğim PDF sayısında bir sınır var mı?",
+            "q": "Dosya boyutu sınırı var mı?",
             "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
@@ -1131,14 +1144,14 @@
           },
           {
             "q": "Windows, Mac ve mobil cihazlarda çalışır mı?",
-            "a": "Evet. PDFConvertMe tamamen tarayıcınızda çalışır, bu nedenle herhangi bir işletim sistemi veya cihazda — Windows, Mac, Linux, Android ve iOS — çalışır."
+            "a": "Evet. PDFConvertMe tarayıcınızda çalışır, bu nedenle herhangi bir işletim sistemi veya cihazda — Windows, Mac, Linux, Android ve iOS — çalışır."
           },
           {
-            "q": "Taranmış bir PDF'i dönüştürebilir miyim?",
-            "a": "Dönüştürücü dijital, metin tabanlı PDF'ler ile en iyi şekilde çalışır. Taranmış veya yalnızca görüntü içeren PDF'lerin metin katmanı yoktur, bu nedenle henüz dönüştürülemeyebilirler — OCR desteği planlanıyor."
+            "q": "Bir şey kurmam veya kaydolmam gerekiyor mu?",
+            "a": "Hayır. PDFConvertMe tarayıcınızda çalışır — indirilecek veya kurulacak bir şey yoktur ve herhangi bir hesap ya da kayıt gerekmez."
           },
           {
-            "q": "Dönüştürebileceğim PDF sayısında bir sınır var mı?",
+            "q": "Dosya boyutu sınırı var mı?",
             "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
@@ -1283,14 +1296,14 @@
           },
           {
             "q": "Windows, Mac ve mobil cihazlarda çalışır mı?",
-            "a": "Evet. PDFConvertMe tamamen tarayıcınızda çalışır, bu nedenle herhangi bir işletim sistemi veya cihazda — Windows, Mac, Linux, Android ve iOS — çalışır."
+            "a": "Evet. PDFConvertMe tarayıcınızda çalışır, bu nedenle herhangi bir işletim sistemi veya cihazda — Windows, Mac, Linux, Android ve iOS — çalışır."
           },
           {
-            "q": "Taranmış bir PDF'i dönüştürebilir miyim?",
-            "a": "Dönüştürücü dijital, metin tabanlı PDF'ler ile en iyi şekilde çalışır. Taranmış veya yalnızca görüntü içeren PDF'lerin metin katmanı yoktur, bu nedenle henüz dönüştürülemeyebilirler — OCR desteği planlanıyor."
+            "q": "Bir şey kurmam veya kaydolmam gerekiyor mu?",
+            "a": "Hayır. PDFConvertMe tarayıcınızda çalışır — indirilecek veya kurulacak bir şey yoktur ve herhangi bir hesap ya da kayıt gerekmez."
           },
           {
-            "q": "Dönüştürebileceğim PDF sayısında bir sınır var mı?",
+            "q": "Dosya boyutu sınırı var mı?",
             "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
@@ -1436,14 +1449,14 @@
           },
           {
             "q": "Windows, Mac ve mobil cihazlarda çalışıyor mu?",
-            "a": "Evet. PDFConvertMe tamamen tarayıcınızda çalışır, bu nedenle herhangi bir işletim sistemi veya cihazda — Windows, Mac, Linux, Android ve iOS — çalışır."
+            "a": "Evet. PDFConvertMe tarayıcınızda çalışır, bu nedenle herhangi bir işletim sistemi veya cihazda — Windows, Mac, Linux, Android ve iOS — çalışır."
           },
           {
-            "q": "Taranmış bir PDF'i dönüştürebilir miyim?",
-            "a": "Dönüştürücü dijital, metin tabanlı PDF'ler ile en iyi şekilde çalışır. Taranmış veya yalnızca görüntü içeren PDF'lerin metin katmanı yoktur, bu nedenle henüz dönüştürülemeyebilirler — OCR desteği planlanıyor."
+            "q": "Bir şey kurmam veya kaydolmam gerekiyor mu?",
+            "a": "Hayır. PDFConvertMe tarayıcınızda çalışır — indirilecek veya kurulacak bir şey yoktur ve herhangi bir hesap ya da kayıt gerekmez."
           },
           {
-            "q": "Dönüştürebileceğim PDF sayısında bir sınır var mı?",
+            "q": "Dosya boyutu sınırı var mı?",
             "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
@@ -1588,14 +1601,14 @@
           },
           {
             "q": "Windows, Mac ve mobil cihazlarda çalışıyor mu?",
-            "a": "Evet. PDFConvertMe tamamen tarayıcınızda çalışır, bu nedenle herhangi bir işletim sistemi veya cihazda — Windows, Mac, Linux, Android ve iOS — çalışır."
+            "a": "Evet. PDFConvertMe tarayıcınızda çalışır, bu nedenle herhangi bir işletim sistemi veya cihazda — Windows, Mac, Linux, Android ve iOS — çalışır."
           },
           {
-            "q": "Taranmış bir PDF'i dönüştürebilir miyim?",
-            "a": "Dönüştürücü dijital, metin tabanlı PDF'ler ile en iyi şekilde çalışır. Taranmış veya yalnızca görüntü içeren PDF'lerin metin katmanı yoktur, bu nedenle henüz dönüştürülemeyebilirler — OCR desteği planlanıyor."
+            "q": "Bir şey kurmam veya kaydolmam gerekiyor mu?",
+            "a": "Hayır. PDFConvertMe tarayıcınızda çalışır — indirilecek veya kurulacak bir şey yoktur ve herhangi bir hesap ya da kayıt gerekmez."
           },
           {
-            "q": "Dönüştürebileceğim PDF sayısında bir sınır var mı?",
+            "q": "Dosya boyutu sınırı var mı?",
             "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
@@ -1744,14 +1757,14 @@
           },
           {
             "q": "Windows, Mac ve mobil cihazlarda çalışır mı?",
-            "a": "Evet. PDFConvertMe tamamen tarayıcınızda çalışır, bu nedenle herhangi bir işletim sistemi veya cihazda — Windows, Mac, Linux, Android ve iOS — çalışır."
+            "a": "Evet. PDFConvertMe tarayıcınızda çalışır, bu nedenle herhangi bir işletim sistemi veya cihazda — Windows, Mac, Linux, Android ve iOS — çalışır."
           },
           {
-            "q": "Taranmış bir PDF'i dönüştürebilir miyim?",
-            "a": "Dönüştürücü dijital, metin tabanlı PDF'ler ile en iyi şekilde çalışır. Taranmış veya yalnızca görüntü içeren PDF'lerin metin katmanı yoktur, bu nedenle henüz dönüştürülemeyebilirler — OCR desteği planlanıyor."
+            "q": "Bir şey kurmam veya kaydolmam gerekiyor mu?",
+            "a": "Hayır. PDFConvertMe tarayıcınızda çalışır — indirilecek veya kurulacak bir şey yoktur ve herhangi bir hesap ya da kayıt gerekmez."
           },
           {
-            "q": "Dönüştürebileceğim PDF sayısında bir sınır var mı?",
+            "q": "Dosya boyutu sınırı var mı?",
             "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
@@ -1896,14 +1909,14 @@
           },
           {
             "q": "Windows, Mac ve mobil cihazlarda çalışır mı?",
-            "a": "Evet. PDFConvertMe tamamen tarayıcınızda çalışır, bu nedenle herhangi bir işletim sistemi veya cihazda — Windows, Mac, Linux, Android ve iOS — çalışır."
+            "a": "Evet. PDFConvertMe tarayıcınızda çalışır, bu nedenle herhangi bir işletim sistemi veya cihazda — Windows, Mac, Linux, Android ve iOS — çalışır."
           },
           {
-            "q": "Taranmış bir PDF'i dönüştürebilir miyim?",
-            "a": "Dönüştürücü dijital, metin tabanlı PDF'ler ile en iyi şekilde çalışır. Taranmış veya yalnızca görüntü içeren PDF'lerin metin katmanı yoktur, bu nedenle henüz dönüştürülemeyebilirler — OCR desteği planlanıyor."
+            "q": "Bir şey kurmam veya kaydolmam gerekiyor mu?",
+            "a": "Hayır. PDFConvertMe tarayıcınızda çalışır — indirilecek veya kurulacak bir şey yoktur ve herhangi bir hesap ya da kayıt gerekmez."
           },
           {
-            "q": "Dönüştürebileceğim PDF sayısında bir sınır var mı?",
+            "q": "Dosya boyutu sınırı var mı?",
             "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
@@ -2048,10 +2061,14 @@
           },
           {
             "q": "Windows, Mac ve mobil cihazlarda çalışır mı?",
-            "a": "Evet. PDFConvertMe tamamen tarayıcınızda çalışır, bu nedenle herhangi bir işletim sistemi veya cihazda — Windows, Mac, Linux, Android ve iOS — çalışır."
+            "a": "Evet. PDFConvertMe tarayıcınızda çalışır, bu nedenle herhangi bir işletim sistemi veya cihazda — Windows, Mac, Linux, Android ve iOS — çalışır."
           },
           {
-            "q": "Dönüştürebileceğim PDF sayısında bir sınır var mı?",
+            "q": "Bir şey kurmam veya kaydolmam gerekiyor mu?",
+            "a": "Hayır. PDFConvertMe tarayıcınızda çalışır — indirilecek veya kurulacak bir şey yoktur ve herhangi bir hesap ya da kayıt gerekmez."
+          },
+          {
+            "q": "Dosya boyutu sınırı var mı?",
             "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
@@ -2200,10 +2217,14 @@
           },
           {
             "q": "Windows, Mac ve mobil cihazlarda çalışır mı?",
-            "a": "Evet. PDFConvertMe tamamen tarayıcınızda çalışır, bu nedenle herhangi bir işletim sistemi veya cihazda — Windows, Mac, Linux, Android ve iOS — çalışır."
+            "a": "Evet. PDFConvertMe tarayıcınızda çalışır, bu nedenle herhangi bir işletim sistemi veya cihazda — Windows, Mac, Linux, Android ve iOS — çalışır."
           },
           {
-            "q": "Dönüştürebileceğim PDF sayısında bir sınır var mı?",
+            "q": "Bir şey kurmam veya kaydolmam gerekiyor mu?",
+            "a": "Hayır. PDFConvertMe tarayıcınızda çalışır — indirilecek veya kurulacak bir şey yoktur ve herhangi bir hesap ya da kayıt gerekmez."
+          },
+          {
+            "q": "Dosya boyutu sınırı var mı?",
             "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
@@ -2213,10 +2234,6 @@
           {
             "q": "Katmanlar ve çizgi kalınlıkları korunur mu?",
             "a": "Geometri ve metin, orijinal koordinatlarında düzenlenebilir nesneler olarak gelir. Renkler, katmanlar, çizgi kalınlıkları ve taramalar sadeleştirilir, bu yüzden CAD'de yeniden atamak isteyebilirsiniz."
-          },
-          {
-            "q": "Taranmış bir çizimi dönüştürebilir miyim?",
-            "a": "Hayır. Taranmış veya fotoğraflanmış çizimler, vektör katmanı olmayan raster resimlerdir; dolayısıyla çıkarılacak çizgi yoktur. CAD veya tasarım yazılımından dışa aktarılmış bir vektör PDF gerekir."
           }
         ]
       },
@@ -2349,14 +2366,14 @@
           },
           {
             "q": "Windows, Mac ve mobil cihazlarda çalışır mı?",
-            "a": "Evet. PDFConvertMe tamamen tarayıcınızda çalışır, bu nedenle herhangi bir işletim sistemi veya cihazda — Windows, Mac, Linux, Android ve iOS — çalışır."
+            "a": "Evet. PDFConvertMe tarayıcınızda çalışır, bu nedenle herhangi bir işletim sistemi veya cihazda — Windows, Mac, Linux, Android ve iOS — çalışır."
           },
           {
-            "q": "Taranmış bir PDF'i dönüştürebilir miyim?",
-            "a": "Dönüştürücü dijital, metin tabanlı PDF'ler ile en iyi şekilde çalışır. Taranmış veya yalnızca görüntü içeren PDF'lerin metin katmanı yoktur, bu nedenle henüz dönüştürülemeyebilirler — OCR desteği planlanıyor."
+            "q": "Bir şey kurmam veya kaydolmam gerekiyor mu?",
+            "a": "Hayır. PDFConvertMe tarayıcınızda çalışır — indirilecek veya kurulacak bir şey yoktur ve herhangi bir hesap ya da kayıt gerekmez."
           },
           {
-            "q": "Dönüştürebileceğim PDF sayısında bir sınır var mı?",
+            "q": "Dosya boyutu sınırı var mı?",
             "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
@@ -2501,19 +2518,15 @@
           },
           {
             "q": "Windows, Mac ve mobil cihazlarda çalışır mı?",
-            "a": "Evet. PDFConvertMe tamamen tarayıcınızda çalışır, bu nedenle herhangi bir işletim sistemi veya cihazda — Windows, Mac, Linux, Android ve iOS — çalışır."
+            "a": "Evet. PDFConvertMe tarayıcınızda çalışır, bu nedenle herhangi bir işletim sistemi veya cihazda — Windows, Mac, Linux, Android ve iOS — çalışır."
           },
           {
-            "q": "Taranmış bir PDF'i dönüştürebilir miyim?",
-            "a": "Dönüştürücü dijital, metin tabanlı PDF'ler ile en iyi şekilde çalışır. Taranmış veya yalnızca görüntü içeren PDF'lerin metin katmanı yoktur, bu nedenle henüz dönüştürülemeyebilirler — OCR desteği planlanıyor."
+            "q": "Bir şey kurmam veya kaydolmam gerekiyor mu?",
+            "a": "Hayır. PDFConvertMe tarayıcınızda çalışır — indirilecek veya kurulacak bir şey yoktur ve herhangi bir hesap ya da kayıt gerekmez."
           },
           {
-            "q": "Dönüştürebileceğim PDF sayısında bir sınır var mı?",
+            "q": "Dosya boyutu sınırı var mı?",
             "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
-          },
-          {
-            "q": "Düzleştirme aslında ne yapar?",
-            "a": "Etkileşimli form alanlarını sayfanın kendisiyle birleştirir; böylece içerik her yerde aynı görünür ve artık düzenlenemez veya doldurulamaz."
           },
           {
             "q": "Sonrasında formu yine düzenleyebilir miyim?",
@@ -2654,19 +2667,15 @@
           },
           {
             "q": "Windows, Mac ve mobil cihazlarda çalışır mı?",
-            "a": "Evet. PDFConvertMe tamamen tarayıcınızda çalışır, bu nedenle herhangi bir işletim sistemi veya cihazda — Windows, Mac, Linux, Android ve iOS — çalışır."
+            "a": "Evet. PDFConvertMe tarayıcınızda çalışır, bu nedenle herhangi bir işletim sistemi veya cihazda — Windows, Mac, Linux, Android ve iOS — çalışır."
           },
           {
-            "q": "Taranmış bir PDF'i dönüştürebilir miyim?",
-            "a": "Dönüştürücü dijital, metin tabanlı PDF'ler ile en iyi şekilde çalışır. Taranmış veya yalnızca görüntü içeren PDF'lerin metin katmanı yoktur, bu nedenle henüz dönüştürülemeyebilirler — OCR desteği planlanıyor."
+            "q": "Bir şey kurmam veya kaydolmam gerekiyor mu?",
+            "a": "Hayır. PDFConvertMe tarayıcınızda çalışır — indirilecek veya kurulacak bir şey yoktur ve herhangi bir hesap ya da kayıt gerekmez."
           },
           {
-            "q": "Dönüştürebileceğim PDF sayısında bir sınır var mı?",
+            "q": "Dosya boyutu sınırı var mı?",
             "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
-          },
-          {
-            "q": "Hangi sayfaların tutulacağını nasıl seçerim?",
-            "a": "Sayfa numaralarını 1'den başlayarak virgülle ayırarak girin ve 8-10 gibi aralıkları ekleyin. Yalnızca listelediğiniz sayfalar tutulur; geri kalanı atılır."
           },
           {
             "q": "Ya bunun yerine sayfa kaldırmak istersem?",
@@ -2807,14 +2816,14 @@
           },
           {
             "q": "Windows, Mac ve mobil cihazlarda çalışır mı?",
-            "a": "Evet. PDFConvertMe tamamen tarayıcınızda çalışır, bu nedenle herhangi bir işletim sistemi veya cihazda — Windows, Mac, Linux, Android ve iOS — çalışır."
+            "a": "Evet. PDFConvertMe tarayıcınızda çalışır, bu nedenle herhangi bir işletim sistemi veya cihazda — Windows, Mac, Linux, Android ve iOS — çalışır."
           },
           {
-            "q": "Taranmış bir PDF'i dönüştürebilir miyim?",
-            "a": "Dönüştürücü dijital, metin tabanlı PDF'ler ile en iyi şekilde çalışır. Taranmış veya yalnızca görüntü içeren PDF'lerin metin katmanı yoktur, bu nedenle henüz dönüştürülemeyebilirler — OCR desteği planlanıyor."
+            "q": "Bir şey kurmam veya kaydolmam gerekiyor mu?",
+            "a": "Hayır. PDFConvertMe tarayıcınızda çalışır — indirilecek veya kurulacak bir şey yoktur ve herhangi bir hesap ya da kayıt gerekmez."
           },
           {
-            "q": "Dönüştürebileceğim PDF sayısında bir sınır var mı?",
+            "q": "Dosya boyutu sınırı var mı?",
             "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
@@ -2827,7 +2836,7 @@
           },
           {
             "q": "Başka dilleri destekler mi?",
-            "a": "Evet. Filigran, Çince ve diğer Latin olmayan metinler dahil her yazıyla çalışır."
+            "a": "Evet. Filigran; Latin, Kiril, Yunan, Vietnam ve Çin karakterlerini destekler."
           }
         ]
       },
@@ -2959,14 +2968,14 @@
           },
           {
             "q": "Windows, Mac ve mobil cihazlarda çalışır mı?",
-            "a": "Evet. PDFConvertMe tamamen tarayıcınızda çalışır, bu nedenle herhangi bir işletim sistemi veya cihazda — Windows, Mac, Linux, Android ve iOS — çalışır."
+            "a": "Evet. PDFConvertMe tarayıcınızda çalışır, bu nedenle herhangi bir işletim sistemi veya cihazda — Windows, Mac, Linux, Android ve iOS — çalışır."
           },
           {
-            "q": "Taranmış bir PDF'i dönüştürebilir miyim?",
-            "a": "Dönüştürücü dijital, metin tabanlı PDF'ler ile en iyi şekilde çalışır. Taranmış veya yalnızca görüntü içeren PDF'lerin metin katmanı yoktur, bu nedenle henüz dönüştürülemeyebilirler — OCR desteği planlanıyor."
+            "q": "Bir şey kurmam veya kaydolmam gerekiyor mu?",
+            "a": "Hayır. PDFConvertMe tarayıcınızda çalışır — indirilecek veya kurulacak bir şey yoktur ve herhangi bir hesap ya da kayıt gerekmez."
           },
           {
-            "q": "Dönüştürebileceğim PDF sayısında bir sınır var mı?",
+            "q": "Dosya boyutu sınırı var mı?",
             "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
@@ -3288,11 +3297,11 @@
             "a": "Evet. Her sayfayı bir görsele işlediğimiz için taranmış veya yalnızca görüntü içeren PDF'ler, dijital olanlar kadar iyi dönüşür."
           },
           {
-            "q": "Taranmış bir PDF'i dönüştürebilir miyim?",
-            "a": "Dönüştürücü dijital, metin tabanlı PDF'ler ile en iyi şekilde çalışır. Taranmış veya yalnızca görüntü içeren PDF'lerin metin katmanı yoktur, bu nedenle henüz dönüştürülemeyebilirler — OCR desteği planlanıyor."
+            "q": "Bir şey kurmam veya kaydolmam gerekiyor mu?",
+            "a": "Hayır. PDFConvertMe tarayıcınızda çalışır — indirilecek veya kurulacak bir şey yoktur ve herhangi bir hesap ya da kayıt gerekmez."
           },
           {
-            "q": "Dönüştürebileceğim PDF sayısında bir sınır var mı?",
+            "q": "Dosya boyutu sınırı var mı?",
             "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           }
         ]
@@ -3432,11 +3441,11 @@
             "a": "Evet. Her sayfayı bir görsele işlediğimiz için taranmış veya yalnızca görüntü içeren PDF'ler, dijital olanlar kadar iyi dönüşür."
           },
           {
-            "q": "Taranmış bir PDF'i dönüştürebilir miyim?",
-            "a": "Dönüştürücü dijital, metin tabanlı PDF'ler ile en iyi şekilde çalışır. Taranmış veya yalnızca görüntü içeren PDF'lerin metin katmanı yoktur, bu nedenle henüz dönüştürülemeyebilirler — OCR desteği planlanıyor."
+            "q": "Bir şey kurmam veya kaydolmam gerekiyor mu?",
+            "a": "Hayır. PDFConvertMe tarayıcınızda çalışır — indirilecek veya kurulacak bir şey yoktur ve herhangi bir hesap ya da kayıt gerekmez."
           },
           {
-            "q": "Dönüştürebileceğim PDF sayısında bir sınır var mı?",
+            "q": "Dosya boyutu sınırı var mı?",
             "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           }
         ]
@@ -3576,11 +3585,11 @@
             "a": "Evet. Taranmış bir sayfa genellikle tek büyük bir gömülü görseldir, bu yüzden sayfa başına bir görsel olarak çıkarılır."
           },
           {
-            "q": "Taranmış bir PDF'i dönüştürebilir miyim?",
-            "a": "Dönüştürücü dijital, metin tabanlı PDF'ler ile en iyi şekilde çalışır. Taranmış veya yalnızca görüntü içeren PDF'lerin metin katmanı yoktur, bu nedenle henüz dönüştürülemeyebilirler — OCR desteği planlanıyor."
+            "q": "Bir şey kurmam veya kaydolmam gerekiyor mu?",
+            "a": "Hayır. PDFConvertMe tarayıcınızda çalışır — indirilecek veya kurulacak bir şey yoktur ve herhangi bir hesap ya da kayıt gerekmez."
           },
           {
-            "q": "Dönüştürebileceğim PDF sayısında bir sınır var mı?",
+            "q": "Dosya boyutu sınırı var mı?",
             "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           }
         ]
@@ -3721,11 +3730,11 @@
             "a": "Hayır. Sayfalar, metin ve görseller tam olarak aynı kalır; tek değişiklik, dosyayı açmak için artık bir parola gerekmesidir."
           },
           {
-            "q": "Taranmış bir PDF'i dönüştürebilir miyim?",
-            "a": "Dönüştürücü dijital, metin tabanlı PDF'ler ile en iyi şekilde çalışır. Taranmış veya yalnızca görüntü içeren PDF'lerin metin katmanı yoktur, bu nedenle henüz dönüştürülemeyebilirler — OCR desteği planlanıyor."
+            "q": "Bir şey kurmam veya kaydolmam gerekiyor mu?",
+            "a": "Hayır. PDFConvertMe tarayıcınızda çalışır — indirilecek veya kurulacak bir şey yoktur ve herhangi bir hesap ya da kayıt gerekmez."
           },
           {
-            "q": "Dönüştürebileceğim PDF sayısında bir sınır var mı?",
+            "q": "Dosya boyutu sınırı var mı?",
             "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           }
         ]
@@ -3866,11 +3875,11 @@
             "a": "Hayır. Sayfalar, metin ve görseller tam olarak aynı kalır; tek değişiklik parola gerekliliğinin kaldırılmasıdır."
           },
           {
-            "q": "Taranmış bir PDF'i dönüştürebilir miyim?",
-            "a": "Dönüştürücü dijital, metin tabanlı PDF'ler ile en iyi şekilde çalışır. Taranmış veya yalnızca görüntü içeren PDF'lerin metin katmanı yoktur, bu nedenle henüz dönüştürülemeyebilirler — OCR desteği planlanıyor."
+            "q": "Bir şey kurmam veya kaydolmam gerekiyor mu?",
+            "a": "Hayır. PDFConvertMe tarayıcınızda çalışır — indirilecek veya kurulacak bir şey yoktur ve herhangi bir hesap ya da kayıt gerekmez."
           },
           {
-            "q": "Dönüştürebileceğim PDF sayısında bir sınır var mı?",
+            "q": "Dosya boyutu sınırı var mı?",
             "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           }
         ]

@@ -48,7 +48,20 @@
     "languageLabel": "Langue",
     "relatedTools": "Outils associés",
     "trustNote": "🔒 Les fichiers {type} sont traités via SSL et supprimés en quelques heures — sans inscription",
-    "convertAnother": "Convertir un autre"
+    "convertAnother": "Convertir un autre",
+    "errors": {
+      "locked": "Ce PDF est protégé par mot de passe. Retirez-le d'abord avec Déverrouiller un PDF.",
+      "wrongPassword": "Le mot de passe est incorrect. Vérifiez-le et réessayez.",
+      "notEncrypted": "Ce PDF n'a pas de mot de passe : il n'y a rien à déverrouiller.",
+      "passwordChars": "Utilisez uniquement des lettres latines sans accent, des chiffres et des symboles (32 maximum).",
+      "notPdf": "Ce fichier n'est pas un PDF valide ou il est endommagé.",
+      "noText": "Aucun texte trouvé. Ce PDF semble scanné ou ne contient que des images, ce qui n'est pas encore pris en charge.",
+      "noImages": "Aucune image trouvée dans ce PDF.",
+      "noContent": "Aucun dessin vectoriel trouvé. Ce PDF semble scanné ou ne contient que des images.",
+      "badPages": "Ces pages n'existent pas dans ce PDF. Vérifiez les numéros.",
+      "allPages": "Cela supprimerait toutes les pages. Gardez-en au moins une.",
+      "tooLarge": "Ce fichier est trop volumineux pour notre serveur. Essayez un fichier plus petit."
+    }
   },
   "meta": {
     "manifestDescription": "Convertissez un PDF en Excel gratuitement : rapide, en ligne et sécurisé.",
@@ -100,109 +113,109 @@
           "id": "mdToPdf",
           "name": "Markdown en PDF",
           "description": "Convertissez un fichier Markdown (.md) en PDF mis en forme.",
-          "badge": "Nouveau"
+          "badge": ""
         },
         {
           "id": "textToPdf",
           "name": "TXT en PDF",
           "description": "Transformez un fichier texte (.txt) en document PDF.",
-          "badge": "Nouveau"
+          "badge": ""
         },
         {
           "id": "pdfToText",
           "name": "PDF en TXT",
           "description": "Extrayez le texte d’un PDF vers un fichier .txt.",
-          "badge": "Nouveau"
+          "badge": ""
         },
         {
           "id": "pdfToAutocad",
           "name": "PDF en AutoCAD",
           "description": "Convertissez un PDF vectoriel en dessin DXF AutoCAD modifiable.",
-          "badge": "Nouveau"
+          "badge": ""
         },
         {
           "id": "mergePdf",
           "name": "Fusionner PDF",
           "description": "Combinez plusieurs fichiers PDF en un seul document.",
-          "badge": "Nouveau"
+          "badge": ""
         },
         {
           "id": "splitPdf",
           "name": "Diviser PDF",
           "description": "Divisez un PDF en fichiers d’une page distincts (ZIP).",
-          "badge": "Nouveau"
+          "badge": ""
         },
         {
           "id": "deletePdfPages",
           "name": "Supprimer des pages PDF",
           "description": "Supprimez des pages précises d’un document PDF.",
-          "badge": "Nouveau"
+          "badge": ""
         },
         {
           "id": "compressPdf",
           "name": "Compresser PDF",
           "description": "Réduisez la taille d’un document PDF.",
-          "badge": "Nouveau"
+          "badge": ""
         },
         {
           "id": "rotatePdf",
           "name": "Pivoter PDF",
           "description": "Faites pivoter toutes les pages d’un PDF de 90, 180 ou 270 degrés.",
-          "badge": "Nouveau"
+          "badge": ""
         },
         {
           "id": "flattenPdf",
           "name": "Aplatir PDF",
           "description": "Fusionnez les champs de formulaire dans la page afin qu’un PDF ne puisse plus être modifié.",
-          "badge": "Nouveau"
+          "badge": ""
         },
         {
           "id": "extractPages",
           "name": "Extraire les pages",
           "description": "Ne gardez que les pages que vous choisissez dans un PDF.",
-          "badge": "New"
+          "badge": ""
         },
         {
           "id": "watermarkPdf",
           "name": "Filigrane PDF",
           "description": "Appose un filigrane de texte en diagonale sur chaque page.",
-          "badge": "New"
+          "badge": ""
         },
         {
           "id": "addPageNumbers",
           "name": "Ajouter des numéros de page",
           "description": "Numérote chaque page en bas de votre PDF.",
-          "badge": "New"
+          "badge": ""
         },
         {
           "id": "pdfToJpg",
           "name": "PDF en JPG",
           "description": "Transformez chaque page PDF en image JPG de haute qualité.",
-          "badge": "New"
+          "badge": "Nouveau"
         },
         {
           "id": "pdfToPng",
           "name": "PDF en PNG",
           "description": "Transformez chaque page PDF en image PNG nette et sans perte.",
-          "badge": "New"
+          "badge": "Nouveau"
         },
         {
           "id": "extractImages",
           "name": "Extraire les images",
           "description": "Récupérez les photos et graphiques d'origine intégrés dans un PDF.",
-          "badge": "New"
+          "badge": "Nouveau"
         },
         {
           "id": "protectPdf",
           "name": "Protéger un PDF",
           "description": "Ajoutez un mot de passe pour que seules les personnes choisies ouvrent votre PDF.",
-          "badge": "New"
+          "badge": "Nouveau"
         },
         {
           "id": "unlockPdf",
           "name": "Déverrouiller un PDF",
           "description": "Retirez le mot de passe d'un PDF que vous pouvez déjà ouvrir.",
-          "badge": "New"
+          "badge": "Nouveau"
         }
       ],
       "heroUploader": {
@@ -282,7 +295,7 @@
           },
           {
             "q": "Dois-je installer quelque chose ou m'inscrire ?",
-            "a": "Non. PDFConvertMe s'exécute entièrement dans votre navigateur : il n'y a rien à télécharger ni à installer, et aucun compte ni inscription n'est requis."
+            "a": "Non. PDFConvertMe s'utilise dans votre navigateur : il n'y a rien à télécharger ni à installer, et aucun compte ni inscription n'est requis."
           },
           {
             "q": "Quels types de fichiers puis-je convertir ?",
@@ -294,7 +307,7 @@
           },
           {
             "q": "Fonctionne-t-il sur Windows, Mac et mobile ?",
-            "a": "Oui. PDFConvertMe fonctionne entièrement dans votre navigateur, il fonctionne donc sur n’importe quel système d’exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
+            "a": "Oui. PDFConvertMe fonctionne dans votre navigateur, il fonctionne donc sur n’importe quel système d’exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
           },
           {
             "q": "Puis-je convertir un PDF numérisé ?",
@@ -362,11 +375,11 @@
           },
           {
             "q": "Fonctionne-t-il sur Windows, Mac et mobile ?",
-            "a": "Oui. PDFConvertMe fonctionne entièrement dans votre navigateur, il fonctionne donc sur n’importe quel système d’exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
+            "a": "Oui. PDFConvertMe fonctionne dans votre navigateur, il fonctionne donc sur n’importe quel système d’exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
           },
           {
             "q": "Dois-je installer quelque chose ou m'inscrire ?",
-            "a": "Non. PDFConvertMe s'exécute entièrement dans votre navigateur : il n'y a rien à télécharger ni à installer, et aucun compte ni inscription n'est requis."
+            "a": "Non. PDFConvertMe s'utilise dans votre navigateur : il n'y a rien à télécharger ni à installer, et aucun compte ni inscription n'est requis."
           },
           {
             "q": "Mes nombres resteront-ils des nombres ?",
@@ -518,11 +531,11 @@
           },
           {
             "q": "Fonctionne-t-il sur Windows, Mac et mobile ?",
-            "a": "Oui. PDFConvertMe fonctionne entièrement dans votre navigateur, il fonctionne donc sur n’importe quel système d’exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
+            "a": "Oui. PDFConvertMe fonctionne dans votre navigateur, il fonctionne donc sur n’importe quel système d’exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
           },
           {
             "q": "Dois-je installer quelque chose ou m'inscrire ?",
-            "a": "Non. PDFConvertMe s'exécute entièrement dans votre navigateur : il n'y a rien à télécharger ni à installer, et aucun compte ni inscription n'est requis."
+            "a": "Non. PDFConvertMe s'utilise dans votre navigateur : il n'y a rien à télécharger ni à installer, et aucun compte ni inscription n'est requis."
           },
           {
             "q": "Y a-t-il une limite de taille de fichier ?",
@@ -674,11 +687,11 @@
           },
           {
             "q": "Fonctionne-t-il sur Windows, Mac et mobile ?",
-            "a": "Oui. PDFConvertMe fonctionne entièrement dans votre navigateur, il fonctionne donc sur n’importe quel système d’exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
+            "a": "Oui. PDFConvertMe fonctionne dans votre navigateur, il fonctionne donc sur n’importe quel système d’exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
           },
           {
             "q": "Dois-je installer quelque chose ou m'inscrire ?",
-            "a": "Non. PDFConvertMe s'exécute entièrement dans votre navigateur : il n'y a rien à télécharger ni à installer, et aucun compte ni inscription n'est requis."
+            "a": "Non. PDFConvertMe s'utilise dans votre navigateur : il n'y a rien à télécharger ni à installer, et aucun compte ni inscription n'est requis."
           },
           {
             "q": "Y a-t-il une limite de taille de fichier ?",
@@ -826,11 +839,11 @@
           },
           {
             "q": "Fonctionne-t-il sur Windows, Mac et mobile ?",
-            "a": "Oui. PDFConvertMe fonctionne entièrement dans votre navigateur, il fonctionne donc sur n’importe quel système d’exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
+            "a": "Oui. PDFConvertMe fonctionne dans votre navigateur, il fonctionne donc sur n’importe quel système d’exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
           },
           {
             "q": "Dois-je installer quelque chose ou m'inscrire ?",
-            "a": "Non. PDFConvertMe s'exécute entièrement dans votre navigateur : il n'y a rien à télécharger ni à installer, et aucun compte ni inscription n'est requis."
+            "a": "Non. PDFConvertMe s'utilise dans votre navigateur : il n'y a rien à télécharger ni à installer, et aucun compte ni inscription n'est requis."
           },
           {
             "q": "Y a-t-il une limite de taille de fichier ?",
@@ -978,11 +991,11 @@
           },
           {
             "q": "Fonctionne-t-il sur Windows, Mac et mobile ?",
-            "a": "Oui. PDFConvertMe fonctionne entièrement dans votre navigateur, il fonctionne donc sur n’importe quel système d’exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
+            "a": "Oui. PDFConvertMe fonctionne dans votre navigateur, il fonctionne donc sur n’importe quel système d’exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
           },
           {
             "q": "Dois-je installer quelque chose ou m'inscrire ?",
-            "a": "Non. PDFConvertMe s'exécute entièrement dans votre navigateur : il n'y a rien à télécharger ni à installer, et aucun compte ni inscription n'est requis."
+            "a": "Non. PDFConvertMe s'utilise dans votre navigateur : il n'y a rien à télécharger ni à installer, et aucun compte ni inscription n'est requis."
           },
           {
             "q": "Y a-t-il une limite de taille de fichier ?",
@@ -1131,11 +1144,11 @@
           },
           {
             "q": "Fonctionne-t-il sur Windows, Mac et mobile ?",
-            "a": "Oui. PDFConvertMe fonctionne entièrement dans votre navigateur, il fonctionne donc sur n’importe quel système d’exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
+            "a": "Oui. PDFConvertMe fonctionne dans votre navigateur, il fonctionne donc sur n’importe quel système d’exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
           },
           {
             "q": "Dois-je installer quelque chose ou m'inscrire ?",
-            "a": "Non. PDFConvertMe s'exécute entièrement dans votre navigateur : il n'y a rien à télécharger ni à installer, et aucun compte ni inscription n'est requis."
+            "a": "Non. PDFConvertMe s'utilise dans votre navigateur : il n'y a rien à télécharger ni à installer, et aucun compte ni inscription n'est requis."
           },
           {
             "q": "Y a-t-il une limite de taille de fichier ?",
@@ -1283,11 +1296,11 @@
           },
           {
             "q": "Fonctionne-t-il sur Windows, Mac et mobile ?",
-            "a": "Oui. PDFConvertMe fonctionne entièrement dans votre navigateur, il fonctionne donc sur n’importe quel système d’exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
+            "a": "Oui. PDFConvertMe fonctionne dans votre navigateur, il fonctionne donc sur n’importe quel système d’exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
           },
           {
             "q": "Dois-je installer quelque chose ou m'inscrire ?",
-            "a": "Non. PDFConvertMe s'exécute entièrement dans votre navigateur : il n'y a rien à télécharger ni à installer, et aucun compte ni inscription n'est requis."
+            "a": "Non. PDFConvertMe s'utilise dans votre navigateur : il n'y a rien à télécharger ni à installer, et aucun compte ni inscription n'est requis."
           },
           {
             "q": "Y a-t-il une limite de taille de fichier ?",
@@ -1436,11 +1449,11 @@
           },
           {
             "q": "Fonctionne-t-il sur Windows, Mac et mobile ?",
-            "a": "Oui. PDFConvertMe fonctionne entièrement dans votre navigateur, il fonctionne donc sur n’importe quel système d’exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
+            "a": "Oui. PDFConvertMe fonctionne dans votre navigateur, il fonctionne donc sur n’importe quel système d’exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
           },
           {
             "q": "Dois-je installer quelque chose ou m'inscrire ?",
-            "a": "Non. PDFConvertMe s'exécute entièrement dans votre navigateur : il n'y a rien à télécharger ni à installer, et aucun compte ni inscription n'est requis."
+            "a": "Non. PDFConvertMe s'utilise dans votre navigateur : il n'y a rien à télécharger ni à installer, et aucun compte ni inscription n'est requis."
           },
           {
             "q": "Y a-t-il une limite de taille de fichier ?",
@@ -1588,11 +1601,11 @@
           },
           {
             "q": "Fonctionne-t-il sur Windows, Mac et mobile ?",
-            "a": "Oui. PDFConvertMe fonctionne entièrement dans votre navigateur, il fonctionne donc sur n’importe quel système d’exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
+            "a": "Oui. PDFConvertMe fonctionne dans votre navigateur, il fonctionne donc sur n’importe quel système d’exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
           },
           {
             "q": "Dois-je installer quelque chose ou m'inscrire ?",
-            "a": "Non. PDFConvertMe s'exécute entièrement dans votre navigateur : il n'y a rien à télécharger ni à installer, et aucun compte ni inscription n'est requis."
+            "a": "Non. PDFConvertMe s'utilise dans votre navigateur : il n'y a rien à télécharger ni à installer, et aucun compte ni inscription n'est requis."
           },
           {
             "q": "Y a-t-il une limite de taille de fichier ?",
@@ -1744,11 +1757,11 @@
           },
           {
             "q": "Fonctionne-t-il sur Windows, Mac et mobile ?",
-            "a": "Oui. PDFConvertMe fonctionne entièrement dans votre navigateur, il fonctionne donc sur n’importe quel système d’exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
+            "a": "Oui. PDFConvertMe fonctionne dans votre navigateur, il fonctionne donc sur n’importe quel système d’exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
           },
           {
             "q": "Dois-je installer quelque chose ou m'inscrire ?",
-            "a": "Non. PDFConvertMe s'exécute entièrement dans votre navigateur : il n'y a rien à télécharger ni à installer, et aucun compte ni inscription n'est requis."
+            "a": "Non. PDFConvertMe s'utilise dans votre navigateur : il n'y a rien à télécharger ni à installer, et aucun compte ni inscription n'est requis."
           },
           {
             "q": "Y a-t-il une limite de taille de fichier ?",
@@ -1896,11 +1909,11 @@
           },
           {
             "q": "Fonctionne-t-il sur Windows, Mac et mobile ?",
-            "a": "Oui. PDFConvertMe fonctionne entièrement dans votre navigateur, il fonctionne donc sur n’importe quel système d’exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
+            "a": "Oui. PDFConvertMe fonctionne dans votre navigateur, il fonctionne donc sur n’importe quel système d’exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
           },
           {
             "q": "Dois-je installer quelque chose ou m'inscrire ?",
-            "a": "Non. PDFConvertMe s'exécute entièrement dans votre navigateur : il n'y a rien à télécharger ni à installer, et aucun compte ni inscription n'est requis."
+            "a": "Non. PDFConvertMe s'utilise dans votre navigateur : il n'y a rien à télécharger ni à installer, et aucun compte ni inscription n'est requis."
           },
           {
             "q": "Y a-t-il une limite de taille de fichier ?",
@@ -2048,11 +2061,11 @@
           },
           {
             "q": "Fonctionne-t-il sur Windows, Mac et mobile ?",
-            "a": "Oui. PDFConvertMe fonctionne entièrement dans votre navigateur, il fonctionne donc sur n’importe quel système d’exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
+            "a": "Oui. PDFConvertMe fonctionne dans votre navigateur, il fonctionne donc sur n’importe quel système d’exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
           },
           {
             "q": "Dois-je installer quelque chose ou m'inscrire ?",
-            "a": "Non. PDFConvertMe s'exécute entièrement dans votre navigateur : il n'y a rien à télécharger ni à installer, et aucun compte ni inscription n'est requis."
+            "a": "Non. PDFConvertMe s'utilise dans votre navigateur : il n'y a rien à télécharger ni à installer, et aucun compte ni inscription n'est requis."
           },
           {
             "q": "Y a-t-il une limite de taille de fichier ?",
@@ -2204,11 +2217,11 @@
           },
           {
             "q": "Fonctionne-t-il sur Windows, Mac et mobile ?",
-            "a": "Oui. PDFConvertMe fonctionne entièrement dans votre navigateur, il fonctionne donc sur n’importe quel système d’exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
+            "a": "Oui. PDFConvertMe fonctionne dans votre navigateur, il fonctionne donc sur n’importe quel système d’exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
           },
           {
             "q": "Dois-je installer quelque chose ou m'inscrire ?",
-            "a": "Non. PDFConvertMe s'exécute entièrement dans votre navigateur : il n'y a rien à télécharger ni à installer, et aucun compte ni inscription n'est requis."
+            "a": "Non. PDFConvertMe s'utilise dans votre navigateur : il n'y a rien à télécharger ni à installer, et aucun compte ni inscription n'est requis."
           },
           {
             "q": "Y a-t-il une limite de taille de fichier ?",
@@ -2221,10 +2234,6 @@
           {
             "q": "Les calques et épaisseurs de trait sont-ils conservés ?",
             "a": "La géométrie et le texte arrivent en entités modifiables à leurs coordonnées d'origine. Couleurs, calques, épaisseurs et hachures sont simplifiés : vous voudrez peut-être les réaffecter dans votre CAO."
-          },
-          {
-            "q": "Puis-je convertir un dessin scanné ?",
-            "a": "Non. Les dessins scannés ou photographiés sont des images matricielles sans couche vectorielle : il n'y a aucun trait à extraire. Il vous faut un PDF vectoriel exporté depuis un logiciel CAO ou de conception."
           }
         ]
       },
@@ -2357,11 +2366,11 @@
           },
           {
             "q": "Fonctionne-t-il sur Windows, Mac et mobile ?",
-            "a": "Oui. PDFConvertMe fonctionne entièrement dans votre navigateur, il fonctionne donc sur n’importe quel système d’exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
+            "a": "Oui. PDFConvertMe fonctionne dans votre navigateur, il fonctionne donc sur n’importe quel système d’exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
           },
           {
             "q": "Dois-je installer quelque chose ou m'inscrire ?",
-            "a": "Non. PDFConvertMe s'exécute entièrement dans votre navigateur : il n'y a rien à télécharger ni à installer, et aucun compte ni inscription n'est requis."
+            "a": "Non. PDFConvertMe s'utilise dans votre navigateur : il n'y a rien à télécharger ni à installer, et aucun compte ni inscription n'est requis."
           },
           {
             "q": "Y a-t-il une limite de taille de fichier ?",
@@ -2509,19 +2518,15 @@
           },
           {
             "q": "Fonctionne-t-il sur Windows, Mac et mobile ?",
-            "a": "Oui. PDFConvertMe fonctionne entièrement dans votre navigateur, il fonctionne donc sur n’importe quel système d’exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
+            "a": "Oui. PDFConvertMe fonctionne dans votre navigateur, il fonctionne donc sur n’importe quel système d’exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
           },
           {
             "q": "Dois-je installer quelque chose ou m'inscrire ?",
-            "a": "Non. PDFConvertMe s'exécute entièrement dans votre navigateur : il n'y a rien à télécharger ni à installer, et aucun compte ni inscription n'est requis."
+            "a": "Non. PDFConvertMe s'utilise dans votre navigateur : il n'y a rien à télécharger ni à installer, et aucun compte ni inscription n'est requis."
           },
           {
             "q": "Y a-t-il une limite de taille de fichier ?",
             "a": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
-          },
-          {
-            "q": "Que fait réellement l'aplatissement ?",
-            "a": "Il fusionne les champs de formulaire interactifs à la page elle-même, de sorte que le contenu est identique partout et ne peut plus être modifié ni rempli."
           },
           {
             "q": "Puis-je encore modifier le formulaire ensuite ?",
@@ -2662,19 +2667,15 @@
           },
           {
             "q": "Fonctionne-t-il sur Windows, Mac et mobile ?",
-            "a": "Oui. PDFConvertMe fonctionne entièrement dans votre navigateur, il fonctionne donc sur n’importe quel système d’exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
+            "a": "Oui. PDFConvertMe fonctionne dans votre navigateur, il fonctionne donc sur n’importe quel système d’exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
           },
           {
             "q": "Dois-je installer quelque chose ou m'inscrire ?",
-            "a": "Non. PDFConvertMe s'exécute entièrement dans votre navigateur : il n'y a rien à télécharger ni à installer, et aucun compte ni inscription n'est requis."
+            "a": "Non. PDFConvertMe s'utilise dans votre navigateur : il n'y a rien à télécharger ni à installer, et aucun compte ni inscription n'est requis."
           },
           {
             "q": "Y a-t-il une limite de taille de fichier ?",
             "a": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
-          },
-          {
-            "q": "Comment choisir les pages à garder ?",
-            "a": "Saisissez des numéros de page à partir de 1, séparés par des virgules, et ajoutez des plages comme 8-10. Seules les pages indiquées sont gardées ; le reste est écarté."
           },
           {
             "q": "Et si je veux plutôt supprimer des pages ?",
@@ -2815,11 +2816,11 @@
           },
           {
             "q": "Fonctionne-t-il sur Windows, Mac et mobile ?",
-            "a": "Oui. PDFConvertMe fonctionne entièrement dans votre navigateur, il fonctionne donc sur n’importe quel système d’exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
+            "a": "Oui. PDFConvertMe fonctionne dans votre navigateur, il fonctionne donc sur n’importe quel système d’exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
           },
           {
             "q": "Dois-je installer quelque chose ou m'inscrire ?",
-            "a": "Non. PDFConvertMe s'exécute entièrement dans votre navigateur : il n'y a rien à télécharger ni à installer, et aucun compte ni inscription n'est requis."
+            "a": "Non. PDFConvertMe s'utilise dans votre navigateur : il n'y a rien à télécharger ni à installer, et aucun compte ni inscription n'est requis."
           },
           {
             "q": "Y a-t-il une limite de taille de fichier ?",
@@ -2835,7 +2836,7 @@
           },
           {
             "q": "Prend-il en charge d'autres langues ?",
-            "a": "Oui. Le filigrane fonctionne avec n'importe quelle écriture, y compris le chinois et d'autres textes non latins."
+            "a": "Oui. Le filigrane accepte les caractères latins, cyrilliques, grecs, vietnamiens et chinois."
           }
         ]
       },
@@ -2967,11 +2968,11 @@
           },
           {
             "q": "Fonctionne-t-il sur Windows, Mac et mobile ?",
-            "a": "Oui. PDFConvertMe fonctionne entièrement dans votre navigateur, il fonctionne donc sur n’importe quel système d’exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
+            "a": "Oui. PDFConvertMe fonctionne dans votre navigateur, il fonctionne donc sur n’importe quel système d’exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
           },
           {
             "q": "Dois-je installer quelque chose ou m'inscrire ?",
-            "a": "Non. PDFConvertMe s'exécute entièrement dans votre navigateur : il n'y a rien à télécharger ni à installer, et aucun compte ni inscription n'est requis."
+            "a": "Non. PDFConvertMe s'utilise dans votre navigateur : il n'y a rien à télécharger ni à installer, et aucun compte ni inscription n'est requis."
           },
           {
             "q": "Y a-t-il une limite de taille de fichier ?",
@@ -3127,7 +3128,7 @@
           },
           {
             "q": "Dois-je installer quelque chose ou m'inscrire ?",
-            "a": "Non. PDFConvertMe s'exécute entièrement dans votre navigateur : il n'y a rien à télécharger ni à installer, et aucun compte ni inscription n'est requis."
+            "a": "Non. PDFConvertMe s'utilise dans votre navigateur : il n'y a rien à télécharger ni à installer, et aucun compte ni inscription n'est requis."
           },
           {
             "q": "Y a-t-il une limite de taille de fichier ?",
@@ -3271,7 +3272,7 @@
           },
           {
             "q": "Dois-je installer quelque chose ou m'inscrire ?",
-            "a": "Non. PDFConvertMe s'exécute entièrement dans votre navigateur : il n'y a rien à télécharger ni à installer, et aucun compte ni inscription n'est requis."
+            "a": "Non. PDFConvertMe s'utilise dans votre navigateur : il n'y a rien à télécharger ni à installer, et aucun compte ni inscription n'est requis."
           },
           {
             "q": "Y a-t-il une limite de taille de fichier ?",
@@ -3415,7 +3416,7 @@
           },
           {
             "q": "Dois-je installer quelque chose ou m'inscrire ?",
-            "a": "Non. PDFConvertMe s'exécute entièrement dans votre navigateur : il n'y a rien à télécharger ni à installer, et aucun compte ni inscription n'est requis."
+            "a": "Non. PDFConvertMe s'utilise dans votre navigateur : il n'y a rien à télécharger ni à installer, et aucun compte ni inscription n'est requis."
           },
           {
             "q": "Y a-t-il une limite de taille de fichier ?",
@@ -3560,7 +3561,7 @@
           },
           {
             "q": "Dois-je installer quelque chose ou m'inscrire ?",
-            "a": "Non. PDFConvertMe s'exécute entièrement dans votre navigateur : il n'y a rien à télécharger ni à installer, et aucun compte ni inscription n'est requis."
+            "a": "Non. PDFConvertMe s'utilise dans votre navigateur : il n'y a rien à télécharger ni à installer, et aucun compte ni inscription n'est requis."
           },
           {
             "q": "Y a-t-il une limite de taille de fichier ?",
@@ -3705,7 +3706,7 @@
           },
           {
             "q": "Dois-je installer quelque chose ou m'inscrire ?",
-            "a": "Non. PDFConvertMe s'exécute entièrement dans votre navigateur : il n'y a rien à télécharger ni à installer, et aucun compte ni inscription n'est requis."
+            "a": "Non. PDFConvertMe s'utilise dans votre navigateur : il n'y a rien à télécharger ni à installer, et aucun compte ni inscription n'est requis."
           },
           {
             "q": "Y a-t-il une limite de taille de fichier ?",

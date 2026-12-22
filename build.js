@@ -22,6 +22,9 @@ const config = {
   legalFallbackLocale: "en",
   ogImage: "/assets/og-image.png",
   ogLocaleMap: { en: "en_US", ru: "ru_RU", tr: "tr_TR", kk: "kk_KZ", uz: "uz_UZ", es: "es_ES", pt: "pt_BR", fr: "fr_FR", de: "de_DE", pl: "pl_PL", id: "id_ID", vi: "vi_VN", it: "it_IT", nl: "nl_NL", ro: "ro_RO", sv: "sv_SE", "zh-hans": "zh_CN", "zh-hant": "zh_TW" },
+  // "Import from URL" box on the homepage. Off: nothing behind it downloads the
+  // file yet, it only looked at the address. Needs a server-side fetch first.
+  heroUrlImport: false,
   org: {
     name: "PDFConvertMe",
     legalName: "Mytheon Technologies",
@@ -119,11 +122,10 @@ function toolHref(locale, pageId) {
 // All converter pages, in config order.
 const toolPages = config.pages.filter((p) => p.type === "converter");
 const toolIcons = { pdfToExcel: "📊", pdfToWord: "📝", pdfToPpt: "📽️", jpgToPdf: "🖼️", pngToPdf: "🖼️", mdToPdf: "📑", textToPdf: "📄", pdfToText: "🔤", pdfToAutocad: "📐", mergePdf: "🔗", splitPdf: "✂️", deletePdfPages: "🗑️", compressPdf: "🗜️", rotatePdf: "🔄", flattenPdf: "📃", extractPages: "🔖", watermarkPdf: "💧", addPageNumbers: "#️⃣", pdfToJpg: "🖼️", pdfToPng: "🖼️", extractImages: "🏞️", protectPdf: "🔒", unlockPdf: "🔓" };
-// Category of a tool id ("convert" | "edit"), used to colour-code icon tiles.
+// Category of a tool id ("convert" | "edit" | "security"), used to colour-code icon tiles.
 const categoryOf = (id) => { const c = config.pages.find((p) => p.id === id); return (c && c.category) || "convert"; };
 
-// Homepage tool groups (keyed to home.groups labels). Empty groups are skipped,
-// so "security" stays hidden until protect/unlock ship.
+// Homepage tool groups (keyed to home.groups labels). Empty groups are skipped.
 const toolGroups = [
   { key: "convertFrom", ids: ["pdfToExcel", "pdfToWord", "pdfToPpt", "pdfToText", "pdfToAutocad", "pdfToJpg", "pdfToPng", "extractImages"] },
   { key: "convertTo", ids: ["jpgToPdf", "pngToPdf", "mdToPdf", "textToPdf"] },
@@ -162,22 +164,25 @@ const flags = { en: "🇬🇧", ru: "🇷🇺", tr: "🇹🇷", kk: "🇰🇿", 
 // "All Tools" mega menu: a wide dropdown with one column per tool category,
 // each listing its tools (with icons) that exist in this locale.
 function allToolsMenu(locale, t) {
-  const cats = [["convert", t.nav.convertPdf], ["edit", t.nav.editPdf]];
-  const cols = cats
-    .map(([cat, label]) => {
-      const items = toolPages
-        .filter((p) => (p.category || "convert") === cat && pageLocales(p).includes(locale))
-        .map(
-          (p) =>
-            `<a href="${urlPath(locale, getLocale(locale).pages[p.id].slug || "")}"><span class="mega-ico" aria-hidden="true">${toolIcons[p.id] || "📄"}</span>${t.nav[p.id]}</a>`
-        );
-      if (!items.length) return "";
-      return `<div class="mega-col">
-              <h4>${label}</h4>
-              ${items.join("\n              ")}
-            </div>`;
-    })
-    .filter(Boolean)
+  const section = ([cat, label]) => {
+    const items = toolPages
+      .filter((p) => (p.category || "convert") === cat && pageLocales(p).includes(locale))
+      .map(
+        (p) =>
+          `<a href="${urlPath(locale, getLocale(locale).pages[p.id].slug || "")}"><span class="mega-ico" aria-hidden="true">${toolIcons[p.id] || "📄"}</span>${t.nav[p.id]}</a>`
+      );
+    if (!items.length) return "";
+    return `<h4>${label}</h4>
+              ${items.join("\n              ")}`;
+  };
+  // Two columns: three don't fit beside the logo in the longer languages.
+  const cols = [
+    [["convert", t.nav.convertPdf]],
+    [["edit", t.nav.editPdf], ["security", t.pages.home.groups.security]]
+  ]
+    .map((cats) => `<div class="mega-col">
+              ${cats.map(section).filter(Boolean).join("\n              ")}
+            </div>`)
     .join("\n            ");
   return `<div class="nav-dropdown nav-dropdown--mega">
         <button type="button" class="nav-dropbtn" aria-haspopup="true">${t.nav.allTools}<span class="caret" aria-hidden="true">▾</span></button>
@@ -200,7 +205,7 @@ function langMenu(locale, label, items) {
     )
     .join("\n        ");
   return `<div class="lang-dropdown">
-      <button type="button" class="lang-btn" aria-haspopup="true" aria-label="${label}">
+      <button type="button" class="lang-btn" aria-haspopup="true" aria-label="${label}: ${cur.localeName}">
         <span class="flag" aria-hidden="true">${flags[locale]}</span><span class="lang-cur">${cur.localeName}</span><span class="caret" aria-hidden="true">▾</span>
       </button>
       <div class="nav-menu lang-mega">
@@ -223,7 +228,7 @@ function navGroup(locale, t, category, label) {
         </div>
       </div>`,
     footerCol: `<div class="footer-col">
-      <h4>${label}</h4>
+      <h2>${label}</h2>
       ${plain.join("\n      ")}
     </div>`
   };
@@ -449,7 +454,9 @@ for (const locale of config.locales) {
       navConvertLinks: navLinksFor(locale, t, "convert").join("\n          "),
       footerConvertLinks: toolLinksFor(locale, t, "convert").join("\n      "),
       editDropdown: navGroup(locale, t, "edit", t.nav.editPdf).dropdown,
-      footerEditCol: navGroup(locale, t, "edit", t.nav.editPdf).footerCol,
+      footerEditCol:
+        navGroup(locale, t, "edit", t.nav.editPdf).footerCol +
+        navGroup(locale, t, "security", t.pages.home.groups.security).footerCol,
       allToolsMenu: allToolsMenu(locale, t),
       langMenu: langMenu(locale, t.common.languageLabel, langItems),
       languageLabel: t.common.languageLabel,
@@ -459,7 +466,6 @@ for (const locale of config.locales) {
       footerLegalHeading: t.footer.legalHeading,
       footerPrivacy: t.footer.privacy,
       footerTerms: t.footer.terms,
-    footerSitemap: t.footer.sitemap,
       footerSitemap: t.footer.sitemap,
       title: pdata.title,
       metaDescription: pdata.metaDescription,
@@ -480,8 +486,10 @@ for (const locale of config.locales) {
       ctx.acceptExt = page.acceptExt;
       ctx.fileMultiple = page.multiple ? " multiple" : "";
       ctx.paramField = page.param
-        ? `<input id="paramInput" class="param-input" type="${page.paramType || "text"}" data-param="${page.param}"${page.paramIn === "header" ? ` data-param-in="header" data-param-header="${page.paramHeader || "x-pdf-password"}"` : ""}${page.paramType === "password" ? ' autocomplete="off" spellcheck="false"' : ""} placeholder="${pdata.paramPlaceholder || ""}" aria-label="${pdata.paramPlaceholder || ""}" />`
+        ? `<label class="param-label" for="paramInput">${pdata.paramPlaceholder || ""}</label>
+        <input id="paramInput" class="param-input" type="${page.paramType || "text"}" data-param="${page.param}"${page.paramIn === "header" ? ` data-param-in="header" data-param-header="${page.paramHeader || "x-pdf-password"}"` : ""}${page.paramType === "password" ? ' autocomplete="off" spellcheck="false"' : ""} />`
         : "";
+      ctx.errorCopy = JSON.stringify(t.common.errors).replace(/</g, "\\u003c");
       ctx.subtitle = pdata.subtitle;
       ctx.uploaderDropText = pdata.uploader.dropText;
       ctx.uploaderHint = pdata.uploader.hint;
@@ -610,13 +618,13 @@ for (const locale of config.locales) {
         <span class="drop-hint">${hu.hint}</span>
         <input id="heroFile" type="file" accept=".pdf,.jpg,.jpeg,.png,.md,.markdown,.txt" hidden />
       </label>
-      <div class="hero-url">
+      ${config.heroUrlImport ? `<div class="hero-url">
         <span class="hero-url-label">${hu.urlLabel}</span>
         <div class="hero-url-row">
           <input id="heroUrl" type="url" class="param-input" placeholder="${hu.urlPlaceholder}" aria-label="${hu.urlPlaceholder}" />
           <button type="button" id="heroUrlBtn" class="btn-primary btn-inline">${hu.urlButton}</button>
         </div>
-      </div>
+      </div>` : ""}
       <div id="heroSuggest" class="hero-suggest" hidden aria-live="polite">
         <p class="hero-suggest-heading" id="heroSuggestHeading"></p>
         <div class="hero-suggest-list"></div>
@@ -714,7 +722,9 @@ for (const locale of config.locales) {
     navConvertLinks: navLinksFor(t.lang, t, "convert").join("\n          "),
     footerConvertLinks: toolLinksFor(t.lang, t, "convert").join("\n      "),
     editDropdown: navGroup(t.lang, t, "edit", t.nav.editPdf).dropdown,
-    footerEditCol: navGroup(t.lang, t, "edit", t.nav.editPdf).footerCol,
+    footerEditCol:
+      navGroup(t.lang, t, "edit", t.nav.editPdf).footerCol +
+      navGroup(t.lang, t, "security", t.pages.home.groups.security).footerCol,
     allToolsMenu: allToolsMenu(t.lang, t),
     langMenu: langMenu(t.lang, t.common.languageLabel, langItems),
     languageLabel: t.common.languageLabel,
@@ -724,6 +734,7 @@ for (const locale of config.locales) {
     footerLegalHeading: t.footer.legalHeading,
     footerPrivacy: t.footer.privacy,
     footerTerms: t.footer.terms,
+    footerSitemap: t.footer.sitemap,
     title: t.meta.notFoundTitle,
     metaDescription: t.meta.notFoundDescription,
     notFoundText: t.meta.notFoundText,

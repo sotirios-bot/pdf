@@ -48,7 +48,20 @@
     "languageLabel": "Limbă",
     "relatedTools": "Instrumente conexe",
     "trustNote": "🔒 Fișierele {type} sunt procesate prin SSL și șterse în câteva ore — fără înregistrare",
-    "convertAnother": "Convertește altul"
+    "convertAnother": "Convertește altul",
+    "errors": {
+      "locked": "Acest PDF este protejat cu parolă. Elimină mai întâi parola cu Deblochează PDF.",
+      "wrongPassword": "Parola este greșită. Verific-o și încearcă din nou.",
+      "notEncrypted": "Acest PDF nu are parolă, deci nu e nimic de deblocat.",
+      "passwordChars": "Folosește în parolă doar litere latine fără diacritice, cifre și simboluri (maximum 32).",
+      "notPdf": "Acest fișier nu este un PDF valid sau este deteriorat.",
+      "noText": "Nu s-a găsit text. Acest PDF pare scanat sau conține doar imagini, ceea ce nu este încă acceptat.",
+      "noImages": "Nu s-au găsit imagini în acest PDF.",
+      "noContent": "Nu s-a găsit niciun desen vectorial. Acest PDF pare scanat sau conține doar imagini.",
+      "badPages": "Aceste pagini nu există în PDF. Verifică numerele.",
+      "allPages": "Așa ai șterge toate paginile. Păstrează cel puțin una.",
+      "tooLarge": "Acest fișier este prea mare pentru serverul nostru. Încearcă un fișier mai mic."
+    }
   },
   "meta": {
     "manifestDescription": "Convertește PDF în Excel gratuit – rapid, online și sigur.",
@@ -100,109 +113,109 @@
           "id": "mdToPdf",
           "name": "Markdown în PDF",
           "description": "Convertește un fișier Markdown (.md) într-un PDF formatat.",
-          "badge": "Nou"
+          "badge": ""
         },
         {
           "id": "textToPdf",
           "name": "TXT în PDF",
           "description": "Transformă un fișier text (.txt) într-un document PDF.",
-          "badge": "Nou"
+          "badge": ""
         },
         {
           "id": "pdfToText",
           "name": "PDF în TXT",
           "description": "Extrage textul dintr-un PDF într-un fișier .txt.",
-          "badge": "Nou"
+          "badge": ""
         },
         {
           "id": "pdfToAutocad",
           "name": "PDF în AutoCAD",
           "description": "Convertește un PDF vectorial într-un desen DXF AutoCAD editabil.",
-          "badge": "Nou"
+          "badge": ""
         },
         {
           "id": "mergePdf",
           "name": "Îmbină PDF",
           "description": "Combină mai multe fișiere PDF într-un singur document.",
-          "badge": "Nou"
+          "badge": ""
         },
         {
           "id": "splitPdf",
           "name": "Împarte PDF",
           "description": "Împarte un PDF în fișiere separate de o pagină (ZIP).",
-          "badge": "Nou"
+          "badge": ""
         },
         {
           "id": "deletePdfPages",
           "name": "Șterge pagini PDF",
           "description": "Elimină anumite pagini dintr-un document PDF.",
-          "badge": "Nou"
+          "badge": ""
         },
         {
           "id": "compressPdf",
           "name": "Comprimă PDF",
           "description": "Reduce dimensiunea unui document PDF.",
-          "badge": "Nou"
+          "badge": ""
         },
         {
           "id": "rotatePdf",
           "name": "Rotește PDF",
           "description": "Rotește toate paginile unui PDF cu 90, 180 sau 270 de grade.",
-          "badge": "Nou"
+          "badge": ""
         },
         {
           "id": "flattenPdf",
           "name": "Aplatizează PDF",
           "description": "Îmbină câmpurile de formular în pagină astfel încât un PDF să nu mai poată fi editat.",
-          "badge": "Nou"
+          "badge": ""
         },
         {
           "id": "extractPages",
           "name": "Extrage pagini",
           "description": "Păstrează doar paginile pe care le alegi dintr-un PDF.",
-          "badge": "New"
+          "badge": ""
         },
         {
           "id": "watermarkPdf",
           "name": "Filigran PDF",
           "description": "Aplică un filigran text pe diagonală pe fiecare pagină.",
-          "badge": "New"
+          "badge": ""
         },
         {
           "id": "addPageNumbers",
           "name": "Adaugă numere de pagină",
           "description": "Numerotează fiecare pagină în partea de jos a PDF-ului tău.",
-          "badge": "New"
+          "badge": ""
         },
         {
           "id": "pdfToJpg",
           "name": "PDF în JPG",
           "description": "Transformă fiecare pagină PDF într-o imagine JPG de înaltă calitate.",
-          "badge": "New"
+          "badge": "Nou"
         },
         {
           "id": "pdfToPng",
           "name": "PDF în PNG",
           "description": "Transformă fiecare pagină PDF într-o imagine PNG clară și fără pierderi.",
-          "badge": "New"
+          "badge": "Nou"
         },
         {
           "id": "extractImages",
           "name": "Extrage imagini",
           "description": "Scoate fotografiile și graficele originale încorporate într-un PDF.",
-          "badge": "New"
+          "badge": "Nou"
         },
         {
           "id": "protectPdf",
           "name": "Protejează PDF",
           "description": "Adaugă o parolă ca doar cine decizi tu să-ți deschidă PDF-ul.",
-          "badge": "New"
+          "badge": "Nou"
         },
         {
           "id": "unlockPdf",
           "name": "Deblochează PDF",
           "description": "Elimină parola dintr-un PDF pe care îl poți deschide deja.",
-          "badge": "New"
+          "badge": "Nou"
         }
       ],
       "heroUploader": {
@@ -282,7 +295,7 @@
           },
           {
             "q": "Trebuie să instalez ceva sau să mă înregistrez?",
-            "a": "Nu. PDFConvertMe rulează în întregime în browserul tău — nu ai nimic de descărcat sau de instalat și nu este nevoie de cont sau înregistrare."
+            "a": "Nu. PDFConvertMe rulează în browserul tău — nu ai nimic de descărcat sau de instalat și nu este nevoie de cont sau înregistrare."
           },
           {
             "q": "Ce tipuri de fișiere pot converti?",
@@ -294,7 +307,7 @@
           },
           {
             "q": "Funcționează pe Windows, Mac și mobil?",
-            "a": "Da. PDFConvertMe rulează în întregime în browserul tău, așa că funcționează pe orice sistem de operare sau dispozitiv — Windows, Mac, Linux, Android și iOS."
+            "a": "Da. PDFConvertMe rulează în browserul tău, așa că funcționează pe orice sistem de operare sau dispozitiv — Windows, Mac, Linux, Android și iOS."
           },
           {
             "q": "Pot converti un PDF scanat?",
@@ -362,11 +375,11 @@
           },
           {
             "q": "Funcționează pe Windows, Mac și mobil?",
-            "a": "Da. PDFConvertMe rulează în întregime în browserul tău, așa că funcționează pe orice sistem de operare sau dispozitiv — Windows, Mac, Linux, Android și iOS."
+            "a": "Da. PDFConvertMe rulează în browserul tău, așa că funcționează pe orice sistem de operare sau dispozitiv — Windows, Mac, Linux, Android și iOS."
           },
           {
             "q": "Trebuie să instalez ceva sau să mă înregistrez?",
-            "a": "Nu. PDFConvertMe rulează în întregime în browserul tău — nu ai nimic de descărcat sau de instalat și nu este nevoie de cont sau înregistrare."
+            "a": "Nu. PDFConvertMe rulează în browserul tău — nu ai nimic de descărcat sau de instalat și nu este nevoie de cont sau înregistrare."
           },
           {
             "q": "Numerele mele vor rămâne numere?",
@@ -518,11 +531,11 @@
           },
           {
             "q": "Funcționează pe Windows, Mac și mobil?",
-            "a": "Da. PDFConvertMe rulează în întregime în browserul tău, așa că funcționează pe orice sistem de operare sau dispozitiv — Windows, Mac, Linux, Android și iOS."
+            "a": "Da. PDFConvertMe rulează în browserul tău, așa că funcționează pe orice sistem de operare sau dispozitiv — Windows, Mac, Linux, Android și iOS."
           },
           {
             "q": "Trebuie să instalez ceva sau să mă înregistrez?",
-            "a": "Nu. PDFConvertMe rulează în întregime în browserul tău — nu ai nimic de descărcat sau de instalat și nu este nevoie de cont sau înregistrare."
+            "a": "Nu. PDFConvertMe rulează în browserul tău — nu ai nimic de descărcat sau de instalat și nu este nevoie de cont sau înregistrare."
           },
           {
             "q": "Există o limită de dimensiune a fișierului?",
@@ -674,11 +687,11 @@
           },
           {
             "q": "Funcționează pe Windows, Mac și mobil?",
-            "a": "Da. PDFConvertMe rulează în întregime în browserul tău, așa că funcționează pe orice sistem de operare sau dispozitiv — Windows, Mac, Linux, Android și iOS."
+            "a": "Da. PDFConvertMe rulează în browserul tău, așa că funcționează pe orice sistem de operare sau dispozitiv — Windows, Mac, Linux, Android și iOS."
           },
           {
             "q": "Trebuie să instalez ceva sau să mă înregistrez?",
-            "a": "Nu. PDFConvertMe rulează în întregime în browserul tău — nu ai nimic de descărcat sau de instalat și nu este nevoie de cont sau înregistrare."
+            "a": "Nu. PDFConvertMe rulează în browserul tău — nu ai nimic de descărcat sau de instalat și nu este nevoie de cont sau înregistrare."
           },
           {
             "q": "Există o limită de dimensiune a fișierului?",
@@ -826,11 +839,11 @@
           },
           {
             "q": "Funcționează pe Windows, Mac și mobil?",
-            "a": "Da. PDFConvertMe rulează în întregime în browserul tău, așa că funcționează pe orice sistem de operare sau dispozitiv — Windows, Mac, Linux, Android și iOS."
+            "a": "Da. PDFConvertMe rulează în browserul tău, așa că funcționează pe orice sistem de operare sau dispozitiv — Windows, Mac, Linux, Android și iOS."
           },
           {
             "q": "Trebuie să instalez ceva sau să mă înregistrez?",
-            "a": "Nu. PDFConvertMe rulează în întregime în browserul tău — nu ai nimic de descărcat sau de instalat și nu este nevoie de cont sau înregistrare."
+            "a": "Nu. PDFConvertMe rulează în browserul tău — nu ai nimic de descărcat sau de instalat și nu este nevoie de cont sau înregistrare."
           },
           {
             "q": "Există o limită de dimensiune a fișierului?",
@@ -978,11 +991,11 @@
           },
           {
             "q": "Funcționează pe Windows, Mac și mobil?",
-            "a": "Da. PDFConvertMe rulează în întregime în browserul tău, așa că funcționează pe orice sistem de operare sau dispozitiv — Windows, Mac, Linux, Android și iOS."
+            "a": "Da. PDFConvertMe rulează în browserul tău, așa că funcționează pe orice sistem de operare sau dispozitiv — Windows, Mac, Linux, Android și iOS."
           },
           {
             "q": "Trebuie să instalez ceva sau să mă înregistrez?",
-            "a": "Nu. PDFConvertMe rulează în întregime în browserul tău — nu ai nimic de descărcat sau de instalat și nu este nevoie de cont sau înregistrare."
+            "a": "Nu. PDFConvertMe rulează în browserul tău — nu ai nimic de descărcat sau de instalat și nu este nevoie de cont sau înregistrare."
           },
           {
             "q": "Există o limită de dimensiune a fișierului?",
@@ -1131,11 +1144,11 @@
           },
           {
             "q": "Funcționează pe Windows, Mac și mobil?",
-            "a": "Da. PDFConvertMe rulează în întregime în browserul tău, așa că funcționează pe orice sistem de operare sau dispozitiv — Windows, Mac, Linux, Android și iOS."
+            "a": "Da. PDFConvertMe rulează în browserul tău, așa că funcționează pe orice sistem de operare sau dispozitiv — Windows, Mac, Linux, Android și iOS."
           },
           {
             "q": "Trebuie să instalez ceva sau să mă înregistrez?",
-            "a": "Nu. PDFConvertMe rulează în întregime în browserul tău — nu ai nimic de descărcat sau de instalat și nu este nevoie de cont sau înregistrare."
+            "a": "Nu. PDFConvertMe rulează în browserul tău — nu ai nimic de descărcat sau de instalat și nu este nevoie de cont sau înregistrare."
           },
           {
             "q": "Există o limită de dimensiune a fișierului?",
@@ -1283,11 +1296,11 @@
           },
           {
             "q": "Funcționează pe Windows, Mac și mobil?",
-            "a": "Da. PDFConvertMe rulează în întregime în browserul tău, așa că funcționează pe orice sistem de operare sau dispozitiv — Windows, Mac, Linux, Android și iOS."
+            "a": "Da. PDFConvertMe rulează în browserul tău, așa că funcționează pe orice sistem de operare sau dispozitiv — Windows, Mac, Linux, Android și iOS."
           },
           {
             "q": "Trebuie să instalez ceva sau să mă înregistrez?",
-            "a": "Nu. PDFConvertMe rulează în întregime în browserul tău — nu ai nimic de descărcat sau de instalat și nu este nevoie de cont sau înregistrare."
+            "a": "Nu. PDFConvertMe rulează în browserul tău — nu ai nimic de descărcat sau de instalat și nu este nevoie de cont sau înregistrare."
           },
           {
             "q": "Există o limită de dimensiune a fișierului?",
@@ -1436,11 +1449,11 @@
           },
           {
             "q": "Funcționează pe Windows, Mac și mobil?",
-            "a": "Da. PDFConvertMe rulează în întregime în browserul tău, așa că funcționează pe orice sistem de operare sau dispozitiv — Windows, Mac, Linux, Android și iOS."
+            "a": "Da. PDFConvertMe rulează în browserul tău, așa că funcționează pe orice sistem de operare sau dispozitiv — Windows, Mac, Linux, Android și iOS."
           },
           {
             "q": "Trebuie să instalez ceva sau să mă înregistrez?",
-            "a": "Nu. PDFConvertMe rulează în întregime în browserul tău — nu ai nimic de descărcat sau de instalat și nu este nevoie de cont sau înregistrare."
+            "a": "Nu. PDFConvertMe rulează în browserul tău — nu ai nimic de descărcat sau de instalat și nu este nevoie de cont sau înregistrare."
           },
           {
             "q": "Există o limită de dimensiune a fișierului?",
@@ -1588,11 +1601,11 @@
           },
           {
             "q": "Funcționează pe Windows, Mac și mobil?",
-            "a": "Da. PDFConvertMe rulează în întregime în browserul tău, așa că funcționează pe orice sistem de operare sau dispozitiv — Windows, Mac, Linux, Android și iOS."
+            "a": "Da. PDFConvertMe rulează în browserul tău, așa că funcționează pe orice sistem de operare sau dispozitiv — Windows, Mac, Linux, Android și iOS."
           },
           {
             "q": "Trebuie să instalez ceva sau să mă înregistrez?",
-            "a": "Nu. PDFConvertMe rulează în întregime în browserul tău — nu ai nimic de descărcat sau de instalat și nu este nevoie de cont sau înregistrare."
+            "a": "Nu. PDFConvertMe rulează în browserul tău — nu ai nimic de descărcat sau de instalat și nu este nevoie de cont sau înregistrare."
           },
           {
             "q": "Există o limită de dimensiune a fișierului?",
@@ -1744,11 +1757,11 @@
           },
           {
             "q": "Funcționează pe Windows, Mac și mobil?",
-            "a": "Da. PDFConvertMe rulează în întregime în browserul tău, așa că funcționează pe orice sistem de operare sau dispozitiv — Windows, Mac, Linux, Android și iOS."
+            "a": "Da. PDFConvertMe rulează în browserul tău, așa că funcționează pe orice sistem de operare sau dispozitiv — Windows, Mac, Linux, Android și iOS."
           },
           {
             "q": "Trebuie să instalez ceva sau să mă înregistrez?",
-            "a": "Nu. PDFConvertMe rulează în întregime în browserul tău — nu ai nimic de descărcat sau de instalat și nu este nevoie de cont sau înregistrare."
+            "a": "Nu. PDFConvertMe rulează în browserul tău — nu ai nimic de descărcat sau de instalat și nu este nevoie de cont sau înregistrare."
           },
           {
             "q": "Există o limită de dimensiune a fișierului?",
@@ -1896,11 +1909,11 @@
           },
           {
             "q": "Funcționează pe Windows, Mac și mobil?",
-            "a": "Da. PDFConvertMe rulează în întregime în browserul tău, așa că funcționează pe orice sistem de operare sau dispozitiv — Windows, Mac, Linux, Android și iOS."
+            "a": "Da. PDFConvertMe rulează în browserul tău, așa că funcționează pe orice sistem de operare sau dispozitiv — Windows, Mac, Linux, Android și iOS."
           },
           {
             "q": "Trebuie să instalez ceva sau să mă înregistrez?",
-            "a": "Nu. PDFConvertMe rulează în întregime în browserul tău — nu ai nimic de descărcat sau de instalat și nu este nevoie de cont sau înregistrare."
+            "a": "Nu. PDFConvertMe rulează în browserul tău — nu ai nimic de descărcat sau de instalat și nu este nevoie de cont sau înregistrare."
           },
           {
             "q": "Există o limită de dimensiune a fișierului?",
@@ -2048,11 +2061,11 @@
           },
           {
             "q": "Funcționează pe Windows, Mac și mobil?",
-            "a": "Da. PDFConvertMe rulează în întregime în browserul tău, așa că funcționează pe orice sistem de operare sau dispozitiv — Windows, Mac, Linux, Android și iOS."
+            "a": "Da. PDFConvertMe rulează în browserul tău, așa că funcționează pe orice sistem de operare sau dispozitiv — Windows, Mac, Linux, Android și iOS."
           },
           {
             "q": "Trebuie să instalez ceva sau să mă înregistrez?",
-            "a": "Nu. PDFConvertMe rulează în întregime în browserul tău — nu ai nimic de descărcat sau de instalat și nu este nevoie de cont sau înregistrare."
+            "a": "Nu. PDFConvertMe rulează în browserul tău — nu ai nimic de descărcat sau de instalat și nu este nevoie de cont sau înregistrare."
           },
           {
             "q": "Există o limită de dimensiune a fișierului?",
@@ -2204,11 +2217,11 @@
           },
           {
             "q": "Funcționează pe Windows, Mac și mobil?",
-            "a": "Da. PDFConvertMe rulează în întregime în browserul tău, așa că funcționează pe orice sistem de operare sau dispozitiv — Windows, Mac, Linux, Android și iOS."
+            "a": "Da. PDFConvertMe rulează în browserul tău, așa că funcționează pe orice sistem de operare sau dispozitiv — Windows, Mac, Linux, Android și iOS."
           },
           {
             "q": "Trebuie să instalez ceva sau să mă înregistrez?",
-            "a": "Nu. PDFConvertMe rulează în întregime în browserul tău — nu ai nimic de descărcat sau de instalat și nu este nevoie de cont sau înregistrare."
+            "a": "Nu. PDFConvertMe rulează în browserul tău — nu ai nimic de descărcat sau de instalat și nu este nevoie de cont sau înregistrare."
           },
           {
             "q": "Există o limită de dimensiune a fișierului?",
@@ -2221,10 +2234,6 @@
           {
             "q": "Se păstrează straturile și grosimile de linie?",
             "a": "Geometria și textul vin ca entități editabile la coordonatele originale. Culorile, straturile, grosimile de linie și hașurile sunt simplificate, așa că poate vei dori să le reatribui în CAD."
-          },
-          {
-            "q": "Pot converti un desen scanat?",
-            "a": "Nu. Desenele scanate sau fotografiate sunt imagini raster fără strat vectorial, așa că nu există linii de extras. Ai nevoie de un PDF vectorial exportat din software CAD sau de proiectare."
           }
         ]
       },
@@ -2357,11 +2366,11 @@
           },
           {
             "q": "Funcționează pe Windows, Mac și mobil?",
-            "a": "Da. PDFConvertMe rulează în întregime în browserul tău, așa că funcționează pe orice sistem de operare sau dispozitiv — Windows, Mac, Linux, Android și iOS."
+            "a": "Da. PDFConvertMe rulează în browserul tău, așa că funcționează pe orice sistem de operare sau dispozitiv — Windows, Mac, Linux, Android și iOS."
           },
           {
             "q": "Trebuie să instalez ceva sau să mă înregistrez?",
-            "a": "Nu. PDFConvertMe rulează în întregime în browserul tău — nu ai nimic de descărcat sau de instalat și nu este nevoie de cont sau înregistrare."
+            "a": "Nu. PDFConvertMe rulează în browserul tău — nu ai nimic de descărcat sau de instalat și nu este nevoie de cont sau înregistrare."
           },
           {
             "q": "Există o limită de dimensiune a fișierului?",
@@ -2509,19 +2518,15 @@
           },
           {
             "q": "Funcționează pe Windows, Mac și mobil?",
-            "a": "Da. PDFConvertMe rulează în întregime în browserul tău, așa că funcționează pe orice sistem de operare sau dispozitiv — Windows, Mac, Linux, Android și iOS."
+            "a": "Da. PDFConvertMe rulează în browserul tău, așa că funcționează pe orice sistem de operare sau dispozitiv — Windows, Mac, Linux, Android și iOS."
           },
           {
             "q": "Trebuie să instalez ceva sau să mă înregistrez?",
-            "a": "Nu. PDFConvertMe rulează în întregime în browserul tău — nu ai nimic de descărcat sau de instalat și nu este nevoie de cont sau înregistrare."
+            "a": "Nu. PDFConvertMe rulează în browserul tău — nu ai nimic de descărcat sau de instalat și nu este nevoie de cont sau înregistrare."
           },
           {
             "q": "Există o limită de dimensiune a fișierului?",
             "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
-          },
-          {
-            "q": "Ce face de fapt aplatizarea?",
-            "a": "Îmbină câmpurile de formular interactive cu pagina însăși, așa că conținutul arată identic peste tot și nu mai poate fi editat sau completat."
           },
           {
             "q": "Mai pot edita formularul după aceea?",
@@ -2662,19 +2667,15 @@
           },
           {
             "q": "Funcționează pe Windows, Mac și mobil?",
-            "a": "Da. PDFConvertMe rulează în întregime în browserul tău, așa că funcționează pe orice sistem de operare sau dispozitiv — Windows, Mac, Linux, Android și iOS."
+            "a": "Da. PDFConvertMe rulează în browserul tău, așa că funcționează pe orice sistem de operare sau dispozitiv — Windows, Mac, Linux, Android și iOS."
           },
           {
             "q": "Trebuie să instalez ceva sau să mă înregistrez?",
-            "a": "Nu. PDFConvertMe rulează în întregime în browserul tău — nu ai nimic de descărcat sau de instalat și nu este nevoie de cont sau înregistrare."
+            "a": "Nu. PDFConvertMe rulează în browserul tău — nu ai nimic de descărcat sau de instalat și nu este nevoie de cont sau înregistrare."
           },
           {
             "q": "Există o limită de dimensiune a fișierului?",
             "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
-          },
-          {
-            "q": "Cum aleg ce pagini păstrez?",
-            "a": "Introdu numere de pagină de la 1, separate prin virgule, și adaugă intervale ca 8-10. Se păstrează doar paginile listate; restul este eliminat."
           },
           {
             "q": "Dacă vreau să elimin pagini?",
@@ -2815,11 +2816,11 @@
           },
           {
             "q": "Funcționează pe Windows, Mac și mobil?",
-            "a": "Da. PDFConvertMe rulează în întregime în browserul tău, așa că funcționează pe orice sistem de operare sau dispozitiv — Windows, Mac, Linux, Android și iOS."
+            "a": "Da. PDFConvertMe rulează în browserul tău, așa că funcționează pe orice sistem de operare sau dispozitiv — Windows, Mac, Linux, Android și iOS."
           },
           {
             "q": "Trebuie să instalez ceva sau să mă înregistrez?",
-            "a": "Nu. PDFConvertMe rulează în întregime în browserul tău — nu ai nimic de descărcat sau de instalat și nu este nevoie de cont sau înregistrare."
+            "a": "Nu. PDFConvertMe rulează în browserul tău — nu ai nimic de descărcat sau de instalat și nu este nevoie de cont sau înregistrare."
           },
           {
             "q": "Există o limită de dimensiune a fișierului?",
@@ -2835,7 +2836,7 @@
           },
           {
             "q": "Acceptă alte limbi?",
-            "a": "Da. Filigranul funcționează cu orice scriere, inclusiv chineză și alte texte nelatine."
+            "a": "Da. Filigranul acceptă caractere latine, chirilice, grecești, vietnameze și chinezești."
           }
         ]
       },
@@ -2967,11 +2968,11 @@
           },
           {
             "q": "Funcționează pe Windows, Mac și mobil?",
-            "a": "Da. PDFConvertMe rulează în întregime în browserul tău, așa că funcționează pe orice sistem de operare sau dispozitiv — Windows, Mac, Linux, Android și iOS."
+            "a": "Da. PDFConvertMe rulează în browserul tău, așa că funcționează pe orice sistem de operare sau dispozitiv — Windows, Mac, Linux, Android și iOS."
           },
           {
             "q": "Trebuie să instalez ceva sau să mă înregistrez?",
-            "a": "Nu. PDFConvertMe rulează în întregime în browserul tău — nu ai nimic de descărcat sau de instalat și nu este nevoie de cont sau înregistrare."
+            "a": "Nu. PDFConvertMe rulează în browserul tău — nu ai nimic de descărcat sau de instalat și nu este nevoie de cont sau înregistrare."
           },
           {
             "q": "Există o limită de dimensiune a fișierului?",
@@ -3075,7 +3076,7 @@
         "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
         "button": "Convertește în JPG",
         "converting": "Se convertește PDF-ul în JPG…",
-        "downloadReady": "Gata! Imaginile tale JPG (ZIP) sunt pregatite.",
+        "downloadReady": "Gata! Imaginile tale JPG (ZIP) sunt pregătite.",
         "download": "Descarcă ZIP",
         "errorGeneric": "Ceva nu a mers bine. Încearcă din nou.",
         "errorFileType": "Alege un fișier PDF.",
@@ -3127,7 +3128,7 @@
           },
           {
             "q": "Trebuie să instalez ceva sau să mă înregistrez?",
-            "a": "Nu. PDFConvertMe rulează în întregime în browserul tău — nu ai nimic de descărcat sau de instalat și nu este nevoie de cont sau înregistrare."
+            "a": "Nu. PDFConvertMe rulează în browserul tău — nu ai nimic de descărcat sau de instalat și nu este nevoie de cont sau înregistrare."
           },
           {
             "q": "Există o limită de dimensiune a fișierului?",
@@ -3219,7 +3220,7 @@
         "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
         "button": "Convertește în PNG",
         "converting": "Se convertește PDF-ul în PNG…",
-        "downloadReady": "Gata! Imaginile tale PNG (ZIP) sunt pregatite.",
+        "downloadReady": "Gata! Imaginile tale PNG (ZIP) sunt pregătite.",
         "download": "Descarcă ZIP",
         "errorGeneric": "Ceva nu a mers bine. Încearcă din nou.",
         "errorFileType": "Alege un fișier PDF.",
@@ -3271,7 +3272,7 @@
           },
           {
             "q": "Trebuie să instalez ceva sau să mă înregistrez?",
-            "a": "Nu. PDFConvertMe rulează în întregime în browserul tău — nu ai nimic de descărcat sau de instalat și nu este nevoie de cont sau înregistrare."
+            "a": "Nu. PDFConvertMe rulează în browserul tău — nu ai nimic de descărcat sau de instalat și nu este nevoie de cont sau înregistrare."
           },
           {
             "q": "Există o limită de dimensiune a fișierului?",
@@ -3363,7 +3364,7 @@
         "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
         "button": "Extrage imagini",
         "converting": "Se extrag imaginile…",
-        "downloadReady": "Gata! Imaginile tale extrase (ZIP) sunt pregatite.",
+        "downloadReady": "Gata! Imaginile tale extrase (ZIP) sunt pregătite.",
         "download": "Descarcă ZIP",
         "errorGeneric": "Ceva nu a mers bine. Încearcă din nou.",
         "errorFileType": "Alege un fișier PDF.",
@@ -3415,7 +3416,7 @@
           },
           {
             "q": "Trebuie să instalez ceva sau să mă înregistrez?",
-            "a": "Nu. PDFConvertMe rulează în întregime în browserul tău — nu ai nimic de descărcat sau de instalat și nu este nevoie de cont sau înregistrare."
+            "a": "Nu. PDFConvertMe rulează în browserul tău — nu ai nimic de descărcat sau de instalat și nu este nevoie de cont sau înregistrare."
           },
           {
             "q": "Există o limită de dimensiune a fișierului?",
@@ -3508,7 +3509,7 @@
         "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
         "button": "Protejează PDF",
         "converting": "Se protejează PDF-ul…",
-        "downloadReady": "Gata! PDF-ul tău protejat cu parolă este pregatit.",
+        "downloadReady": "Gata! PDF-ul tău protejat cu parolă este pregătit.",
         "download": "Descarcă PDF",
         "errorGeneric": "Ceva nu a mers bine. Încearcă din nou.",
         "errorFileType": "Alege un fișier PDF.",
@@ -3560,7 +3561,7 @@
           },
           {
             "q": "Trebuie să instalez ceva sau să mă înregistrez?",
-            "a": "Nu. PDFConvertMe rulează în întregime în browserul tău — nu ai nimic de descărcat sau de instalat și nu este nevoie de cont sau înregistrare."
+            "a": "Nu. PDFConvertMe rulează în browserul tău — nu ai nimic de descărcat sau de instalat și nu este nevoie de cont sau înregistrare."
           },
           {
             "q": "Există o limită de dimensiune a fișierului?",
@@ -3653,7 +3654,7 @@
         "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
         "button": "Deblochează PDF",
         "converting": "Se deblochează PDF-ul…",
-        "downloadReady": "Gata! PDF-ul tău deblocat este pregatit.",
+        "downloadReady": "Gata! PDF-ul tău deblocat este pregătit.",
         "download": "Descarcă PDF",
         "errorGeneric": "Ceva nu a mers bine. Încearcă din nou.",
         "errorFileType": "Alege un fișier PDF.",
@@ -3705,7 +3706,7 @@
           },
           {
             "q": "Trebuie să instalez ceva sau să mă înregistrez?",
-            "a": "Nu. PDFConvertMe rulează în întregime în browserul tău — nu ai nimic de descărcat sau de instalat și nu este nevoie de cont sau înregistrare."
+            "a": "Nu. PDFConvertMe rulează în browserul tău — nu ai nimic de descărcat sau de instalat și nu este nevoie de cont sau înregistrare."
           },
           {
             "q": "Există o limită de dimensiune a fișierului?",

@@ -48,7 +48,20 @@
     "languageLabel": "Taal",
     "relatedTools": "Gerelateerde tools",
     "trustNote": "🔒 {type}-bestanden worden via SSL verwerkt en binnen enkele uren verwijderd — geen registratie",
-    "convertAnother": "Nog een converteren"
+    "convertAnother": "Nog een converteren",
+    "errors": {
+      "locked": "Deze PDF is beveiligd met een wachtwoord. Verwijder het eerst met PDF ontgrendelen.",
+      "wrongPassword": "Het wachtwoord is onjuist. Controleer het en probeer het opnieuw.",
+      "notEncrypted": "Deze PDF heeft geen wachtwoord, dus er valt niets te ontgrendelen.",
+      "passwordChars": "Gebruik alleen Latijnse letters zonder accenten, cijfers en symbolen in het wachtwoord (max. 32).",
+      "notPdf": "Dit bestand is geen geldige PDF of is beschadigd.",
+      "noText": "Geen tekst gevonden. Deze PDF lijkt gescand of bevat alleen afbeeldingen, en dat wordt nog niet ondersteund.",
+      "noImages": "Er zijn geen afbeeldingen gevonden in deze PDF.",
+      "noContent": "Geen vectortekening gevonden. Deze PDF lijkt gescand of bevat alleen afbeeldingen.",
+      "badPages": "Die pagina's bestaan niet in deze PDF. Controleer de nummers.",
+      "allPages": "Daarmee verwijder je alle pagina's. Houd er minstens één over.",
+      "tooLarge": "Dit bestand is te groot voor onze server. Probeer een kleiner bestand."
+    }
   },
   "meta": {
     "manifestDescription": "Converteer PDF gratis naar Excel – snel, online en veilig.",
@@ -100,109 +113,109 @@
           "id": "mdToPdf",
           "name": "Markdown naar PDF",
           "description": "Converteer een Markdown-bestand (.md) naar een opgemaakte PDF.",
-          "badge": "Nieuw"
+          "badge": ""
         },
         {
           "id": "textToPdf",
           "name": "TXT naar PDF",
           "description": "Zet een tekstbestand (.txt) om in een PDF-document.",
-          "badge": "Nieuw"
+          "badge": ""
         },
         {
           "id": "pdfToText",
           "name": "PDF naar TXT",
           "description": "Haal de tekst uit een PDF naar een .txt-bestand.",
-          "badge": "Nieuw"
+          "badge": ""
         },
         {
           "id": "pdfToAutocad",
           "name": "PDF naar AutoCAD",
           "description": "Converteer een vector-PDF naar een bewerkbare AutoCAD DXF-tekening.",
-          "badge": "Nieuw"
+          "badge": ""
         },
         {
           "id": "mergePdf",
           "name": "PDF samenvoegen",
           "description": "Combineer meerdere PDF-bestanden tot één document.",
-          "badge": "Nieuw"
+          "badge": ""
         },
         {
           "id": "splitPdf",
           "name": "PDF splitsen",
           "description": "Splits een PDF in afzonderlijke bestanden van één pagina (ZIP).",
-          "badge": "Nieuw"
+          "badge": ""
         },
         {
           "id": "deletePdfPages",
           "name": "PDF-pagina's verwijderen",
           "description": "Verwijder specifieke pagina's uit een PDF-document.",
-          "badge": "Nieuw"
+          "badge": ""
         },
         {
           "id": "compressPdf",
           "name": "PDF comprimeren",
           "description": "Verklein de bestandsgrootte van een PDF-document.",
-          "badge": "Nieuw"
+          "badge": ""
         },
         {
           "id": "rotatePdf",
           "name": "PDF roteren",
           "description": "Roteer alle pagina's van een PDF met 90, 180 of 270 graden.",
-          "badge": "Nieuw"
+          "badge": ""
         },
         {
           "id": "flattenPdf",
           "name": "PDF afvlakken",
           "description": "Voeg formuliervelden samen met de pagina zodat een PDF niet meer kan worden bewerkt.",
-          "badge": "Nieuw"
+          "badge": ""
         },
         {
           "id": "extractPages",
           "name": "Pagina's extraheren",
           "description": "Behoud alleen de pagina's die je kiest uit een PDF.",
-          "badge": "New"
+          "badge": ""
         },
         {
           "id": "watermarkPdf",
           "name": "PDF-watermerk",
           "description": "Zet een diagonaal tekstwatermerk op elke pagina.",
-          "badge": "New"
+          "badge": ""
         },
         {
           "id": "addPageNumbers",
           "name": "Paginanummers toevoegen",
           "description": "Nummert elke pagina onderaan je PDF.",
-          "badge": "New"
+          "badge": ""
         },
         {
           "id": "pdfToJpg",
           "name": "PDF naar JPG",
           "description": "Maak van elke PDF-pagina een JPG-afbeelding van hoge kwaliteit.",
-          "badge": "New"
+          "badge": "Nieuw"
         },
         {
           "id": "pdfToPng",
           "name": "PDF naar PNG",
           "description": "Maak van elke PDF-pagina een scherpe, verliesvrije PNG-afbeelding.",
-          "badge": "New"
+          "badge": "Nieuw"
         },
         {
           "id": "extractImages",
           "name": "Afbeeldingen halen",
           "description": "Haal de originele ingesloten foto's en graphics uit een PDF.",
-          "badge": "New"
+          "badge": "Nieuw"
         },
         {
           "id": "protectPdf",
           "name": "PDF beveiligen",
           "description": "Voeg een wachtwoord toe zodat alleen wie jij kiest je PDF opent.",
-          "badge": "New"
+          "badge": "Nieuw"
         },
         {
           "id": "unlockPdf",
           "name": "PDF ontgrendelen",
           "description": "Verwijder het wachtwoord uit een PDF die je al kunt openen.",
-          "badge": "New"
+          "badge": "Nieuw"
         }
       ],
       "heroUploader": {
@@ -282,7 +295,7 @@
           },
           {
             "q": "Moet ik iets installeren of me aanmelden?",
-            "a": "Nee. PDFConvertMe draait volledig in je browser — er is niets te downloaden of te installeren, en er is geen account of aanmelding nodig."
+            "a": "Nee. PDFConvertMe draait in je browser — er is niets te downloaden of te installeren, en er is geen account of aanmelding nodig."
           },
           {
             "q": "Welke bestandstypen kan ik converteren?",
@@ -294,7 +307,7 @@
           },
           {
             "q": "Werkt het op Windows, Mac en mobiel?",
-            "a": "Ja. PDFConvertMe draait volledig in je browser en werkt dus op elk besturingssysteem of apparaat — Windows, Mac, Linux, Android en iOS."
+            "a": "Ja. PDFConvertMe draait in je browser en werkt dus op elk besturingssysteem of apparaat — Windows, Mac, Linux, Android en iOS."
           },
           {
             "q": "Kan ik een gescande PDF converteren?",
@@ -362,11 +375,11 @@
           },
           {
             "q": "Werkt het op Windows, Mac en mobiel?",
-            "a": "Ja. PDFConvertMe draait volledig in je browser en werkt dus op elk besturingssysteem of apparaat — Windows, Mac, Linux, Android en iOS."
+            "a": "Ja. PDFConvertMe draait in je browser en werkt dus op elk besturingssysteem of apparaat — Windows, Mac, Linux, Android en iOS."
           },
           {
             "q": "Moet ik iets installeren of me aanmelden?",
-            "a": "Nee. PDFConvertMe draait volledig in je browser — er is niets te downloaden of te installeren, en er is geen account of aanmelding nodig."
+            "a": "Nee. PDFConvertMe draait in je browser — er is niets te downloaden of te installeren, en er is geen account of aanmelding nodig."
           },
           {
             "q": "Blijven mijn getallen getallen?",
@@ -518,11 +531,11 @@
           },
           {
             "q": "Werkt het op Windows, Mac en mobiel?",
-            "a": "Ja. PDFConvertMe draait volledig in je browser en werkt dus op elk besturingssysteem of apparaat — Windows, Mac, Linux, Android en iOS."
+            "a": "Ja. PDFConvertMe draait in je browser en werkt dus op elk besturingssysteem of apparaat — Windows, Mac, Linux, Android en iOS."
           },
           {
             "q": "Moet ik iets installeren of me aanmelden?",
-            "a": "Nee. PDFConvertMe draait volledig in je browser — er is niets te downloaden of te installeren, en er is geen account of aanmelding nodig."
+            "a": "Nee. PDFConvertMe draait in je browser — er is niets te downloaden of te installeren, en er is geen account of aanmelding nodig."
           },
           {
             "q": "Is er een limiet voor de bestandsgrootte?",
@@ -674,11 +687,11 @@
           },
           {
             "q": "Werkt het op Windows, Mac en mobiel?",
-            "a": "Ja. PDFConvertMe draait volledig in je browser en werkt dus op elk besturingssysteem of apparaat — Windows, Mac, Linux, Android en iOS."
+            "a": "Ja. PDFConvertMe draait in je browser en werkt dus op elk besturingssysteem of apparaat — Windows, Mac, Linux, Android en iOS."
           },
           {
             "q": "Moet ik iets installeren of me aanmelden?",
-            "a": "Nee. PDFConvertMe draait volledig in je browser — er is niets te downloaden of te installeren, en er is geen account of aanmelding nodig."
+            "a": "Nee. PDFConvertMe draait in je browser — er is niets te downloaden of te installeren, en er is geen account of aanmelding nodig."
           },
           {
             "q": "Is er een limiet voor de bestandsgrootte?",
@@ -826,11 +839,11 @@
           },
           {
             "q": "Werkt het op Windows, Mac en mobiel?",
-            "a": "Ja. PDFConvertMe draait volledig in je browser en werkt dus op elk besturingssysteem of apparaat — Windows, Mac, Linux, Android en iOS."
+            "a": "Ja. PDFConvertMe draait in je browser en werkt dus op elk besturingssysteem of apparaat — Windows, Mac, Linux, Android en iOS."
           },
           {
             "q": "Moet ik iets installeren of me aanmelden?",
-            "a": "Nee. PDFConvertMe draait volledig in je browser — er is niets te downloaden of te installeren, en er is geen account of aanmelding nodig."
+            "a": "Nee. PDFConvertMe draait in je browser — er is niets te downloaden of te installeren, en er is geen account of aanmelding nodig."
           },
           {
             "q": "Is er een limiet voor de bestandsgrootte?",
@@ -978,11 +991,11 @@
           },
           {
             "q": "Werkt het op Windows, Mac en mobiel?",
-            "a": "Ja. PDFConvertMe draait volledig in je browser en werkt dus op elk besturingssysteem of apparaat — Windows, Mac, Linux, Android en iOS."
+            "a": "Ja. PDFConvertMe draait in je browser en werkt dus op elk besturingssysteem of apparaat — Windows, Mac, Linux, Android en iOS."
           },
           {
             "q": "Moet ik iets installeren of me aanmelden?",
-            "a": "Nee. PDFConvertMe draait volledig in je browser — er is niets te downloaden of te installeren, en er is geen account of aanmelding nodig."
+            "a": "Nee. PDFConvertMe draait in je browser — er is niets te downloaden of te installeren, en er is geen account of aanmelding nodig."
           },
           {
             "q": "Is er een limiet voor de bestandsgrootte?",
@@ -1131,11 +1144,11 @@
           },
           {
             "q": "Werkt het op Windows, Mac en mobiel?",
-            "a": "Ja. PDFConvertMe draait volledig in je browser en werkt dus op elk besturingssysteem of apparaat — Windows, Mac, Linux, Android en iOS."
+            "a": "Ja. PDFConvertMe draait in je browser en werkt dus op elk besturingssysteem of apparaat — Windows, Mac, Linux, Android en iOS."
           },
           {
             "q": "Moet ik iets installeren of me aanmelden?",
-            "a": "Nee. PDFConvertMe draait volledig in je browser — er is niets te downloaden of te installeren, en er is geen account of aanmelding nodig."
+            "a": "Nee. PDFConvertMe draait in je browser — er is niets te downloaden of te installeren, en er is geen account of aanmelding nodig."
           },
           {
             "q": "Is er een limiet voor de bestandsgrootte?",
@@ -1283,11 +1296,11 @@
           },
           {
             "q": "Werkt het op Windows, Mac en mobiel?",
-            "a": "Ja. PDFConvertMe draait volledig in je browser en werkt dus op elk besturingssysteem of apparaat — Windows, Mac, Linux, Android en iOS."
+            "a": "Ja. PDFConvertMe draait in je browser en werkt dus op elk besturingssysteem of apparaat — Windows, Mac, Linux, Android en iOS."
           },
           {
             "q": "Moet ik iets installeren of me aanmelden?",
-            "a": "Nee. PDFConvertMe draait volledig in je browser — er is niets te downloaden of te installeren, en er is geen account of aanmelding nodig."
+            "a": "Nee. PDFConvertMe draait in je browser — er is niets te downloaden of te installeren, en er is geen account of aanmelding nodig."
           },
           {
             "q": "Is er een limiet voor de bestandsgrootte?",
@@ -1436,11 +1449,11 @@
           },
           {
             "q": "Werkt het op Windows, Mac en mobiel?",
-            "a": "Ja. PDFConvertMe draait volledig in je browser en werkt dus op elk besturingssysteem of apparaat — Windows, Mac, Linux, Android en iOS."
+            "a": "Ja. PDFConvertMe draait in je browser en werkt dus op elk besturingssysteem of apparaat — Windows, Mac, Linux, Android en iOS."
           },
           {
             "q": "Moet ik iets installeren of me aanmelden?",
-            "a": "Nee. PDFConvertMe draait volledig in je browser — er is niets te downloaden of te installeren, en er is geen account of aanmelding nodig."
+            "a": "Nee. PDFConvertMe draait in je browser — er is niets te downloaden of te installeren, en er is geen account of aanmelding nodig."
           },
           {
             "q": "Is er een limiet voor de bestandsgrootte?",
@@ -1588,11 +1601,11 @@
           },
           {
             "q": "Werkt het op Windows, Mac en mobiel?",
-            "a": "Ja. PDFConvertMe draait volledig in je browser en werkt dus op elk besturingssysteem of apparaat — Windows, Mac, Linux, Android en iOS."
+            "a": "Ja. PDFConvertMe draait in je browser en werkt dus op elk besturingssysteem of apparaat — Windows, Mac, Linux, Android en iOS."
           },
           {
             "q": "Moet ik iets installeren of me aanmelden?",
-            "a": "Nee. PDFConvertMe draait volledig in je browser — er is niets te downloaden of te installeren, en er is geen account of aanmelding nodig."
+            "a": "Nee. PDFConvertMe draait in je browser — er is niets te downloaden of te installeren, en er is geen account of aanmelding nodig."
           },
           {
             "q": "Is er een limiet voor de bestandsgrootte?",
@@ -1744,11 +1757,11 @@
           },
           {
             "q": "Werkt het op Windows, Mac en mobiel?",
-            "a": "Ja. PDFConvertMe draait volledig in je browser en werkt dus op elk besturingssysteem of apparaat — Windows, Mac, Linux, Android en iOS."
+            "a": "Ja. PDFConvertMe draait in je browser en werkt dus op elk besturingssysteem of apparaat — Windows, Mac, Linux, Android en iOS."
           },
           {
             "q": "Moet ik iets installeren of me aanmelden?",
-            "a": "Nee. PDFConvertMe draait volledig in je browser — er is niets te downloaden of te installeren, en er is geen account of aanmelding nodig."
+            "a": "Nee. PDFConvertMe draait in je browser — er is niets te downloaden of te installeren, en er is geen account of aanmelding nodig."
           },
           {
             "q": "Is er een limiet voor de bestandsgrootte?",
@@ -1896,11 +1909,11 @@
           },
           {
             "q": "Werkt het op Windows, Mac en mobiel?",
-            "a": "Ja. PDFConvertMe draait volledig in je browser en werkt dus op elk besturingssysteem of apparaat — Windows, Mac, Linux, Android en iOS."
+            "a": "Ja. PDFConvertMe draait in je browser en werkt dus op elk besturingssysteem of apparaat — Windows, Mac, Linux, Android en iOS."
           },
           {
             "q": "Moet ik iets installeren of me aanmelden?",
-            "a": "Nee. PDFConvertMe draait volledig in je browser — er is niets te downloaden of te installeren, en er is geen account of aanmelding nodig."
+            "a": "Nee. PDFConvertMe draait in je browser — er is niets te downloaden of te installeren, en er is geen account of aanmelding nodig."
           },
           {
             "q": "Is er een limiet voor de bestandsgrootte?",
@@ -2048,11 +2061,11 @@
           },
           {
             "q": "Werkt het op Windows, Mac en mobiel?",
-            "a": "Ja. PDFConvertMe draait volledig in je browser en werkt dus op elk besturingssysteem of apparaat — Windows, Mac, Linux, Android en iOS."
+            "a": "Ja. PDFConvertMe draait in je browser en werkt dus op elk besturingssysteem of apparaat — Windows, Mac, Linux, Android en iOS."
           },
           {
             "q": "Moet ik iets installeren of me aanmelden?",
-            "a": "Nee. PDFConvertMe draait volledig in je browser — er is niets te downloaden of te installeren, en er is geen account of aanmelding nodig."
+            "a": "Nee. PDFConvertMe draait in je browser — er is niets te downloaden of te installeren, en er is geen account of aanmelding nodig."
           },
           {
             "q": "Is er een limiet voor de bestandsgrootte?",
@@ -2204,11 +2217,11 @@
           },
           {
             "q": "Werkt het op Windows, Mac en mobiel?",
-            "a": "Ja. PDFConvertMe draait volledig in je browser en werkt dus op elk besturingssysteem of apparaat — Windows, Mac, Linux, Android en iOS."
+            "a": "Ja. PDFConvertMe draait in je browser en werkt dus op elk besturingssysteem of apparaat — Windows, Mac, Linux, Android en iOS."
           },
           {
             "q": "Moet ik iets installeren of me aanmelden?",
-            "a": "Nee. PDFConvertMe draait volledig in je browser — er is niets te downloaden of te installeren, en er is geen account of aanmelding nodig."
+            "a": "Nee. PDFConvertMe draait in je browser — er is niets te downloaden of te installeren, en er is geen account of aanmelding nodig."
           },
           {
             "q": "Is er een limiet voor de bestandsgrootte?",
@@ -2221,10 +2234,6 @@
           {
             "q": "Blijven lagen en lijndiktes behouden?",
             "a": "Geometrie en tekst komen als bewerkbare entiteiten op hun oorspronkelijke coördinaten. Kleuren, lagen, lijndiktes en arceringen worden vereenvoudigd, dus je wilt ze misschien opnieuw toewijzen in CAD."
-          },
-          {
-            "q": "Kan ik een gescande tekening converteren?",
-            "a": "Nee. Gescande of gefotografeerde tekeningen zijn rasterbeelden zonder vectorlaag, dus er zijn geen lijnen om te extraheren. Je hebt een vector-PDF nodig die uit CAD- of ontwerpsoftware is geëxporteerd."
           }
         ]
       },
@@ -2357,11 +2366,11 @@
           },
           {
             "q": "Werkt het op Windows, Mac en mobiel?",
-            "a": "Ja. PDFConvertMe draait volledig in je browser en werkt dus op elk besturingssysteem of apparaat — Windows, Mac, Linux, Android en iOS."
+            "a": "Ja. PDFConvertMe draait in je browser en werkt dus op elk besturingssysteem of apparaat — Windows, Mac, Linux, Android en iOS."
           },
           {
             "q": "Moet ik iets installeren of me aanmelden?",
-            "a": "Nee. PDFConvertMe draait volledig in je browser — er is niets te downloaden of te installeren, en er is geen account of aanmelding nodig."
+            "a": "Nee. PDFConvertMe draait in je browser — er is niets te downloaden of te installeren, en er is geen account of aanmelding nodig."
           },
           {
             "q": "Is er een limiet voor de bestandsgrootte?",
@@ -2509,19 +2518,15 @@
           },
           {
             "q": "Werkt het op Windows, Mac en mobiel?",
-            "a": "Ja. PDFConvertMe draait volledig in je browser en werkt dus op elk besturingssysteem of apparaat — Windows, Mac, Linux, Android en iOS."
+            "a": "Ja. PDFConvertMe draait in je browser en werkt dus op elk besturingssysteem of apparaat — Windows, Mac, Linux, Android en iOS."
           },
           {
             "q": "Moet ik iets installeren of me aanmelden?",
-            "a": "Nee. PDFConvertMe draait volledig in je browser — er is niets te downloaden of te installeren, en er is geen account of aanmelding nodig."
+            "a": "Nee. PDFConvertMe draait in je browser — er is niets te downloaden of te installeren, en er is geen account of aanmelding nodig."
           },
           {
             "q": "Is er een limiet voor de bestandsgrootte?",
             "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
-          },
-          {
-            "q": "Wat doet platmaken precies?",
-            "a": "Het versmelt interactieve formuliervelden met de pagina zelf, dus de inhoud oogt overal identiek en kan niet meer bewerkt of ingevuld worden."
           },
           {
             "q": "Kan ik het formulier daarna nog bewerken?",
@@ -2662,19 +2667,15 @@
           },
           {
             "q": "Werkt het op Windows, Mac en mobiel?",
-            "a": "Ja. PDFConvertMe draait volledig in je browser en werkt dus op elk besturingssysteem of apparaat — Windows, Mac, Linux, Android en iOS."
+            "a": "Ja. PDFConvertMe draait in je browser en werkt dus op elk besturingssysteem of apparaat — Windows, Mac, Linux, Android en iOS."
           },
           {
             "q": "Moet ik iets installeren of me aanmelden?",
-            "a": "Nee. PDFConvertMe draait volledig in je browser — er is niets te downloaden of te installeren, en er is geen account of aanmelding nodig."
+            "a": "Nee. PDFConvertMe draait in je browser — er is niets te downloaden of te installeren, en er is geen account of aanmelding nodig."
           },
           {
             "q": "Is er een limiet voor de bestandsgrootte?",
             "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
-          },
-          {
-            "q": "Hoe kies ik welke pagina's ik houd?",
-            "a": "Voer paginanummers in vanaf 1, gescheiden door komma's, en meng reeksen zoals 8-10. Alleen de genoemde pagina's blijven; de rest vervalt."
           },
           {
             "q": "En als ik juist pagina's wil verwijderen?",
@@ -2815,11 +2816,11 @@
           },
           {
             "q": "Werkt het op Windows, Mac en mobiel?",
-            "a": "Ja. PDFConvertMe draait volledig in je browser en werkt dus op elk besturingssysteem of apparaat — Windows, Mac, Linux, Android en iOS."
+            "a": "Ja. PDFConvertMe draait in je browser en werkt dus op elk besturingssysteem of apparaat — Windows, Mac, Linux, Android en iOS."
           },
           {
             "q": "Moet ik iets installeren of me aanmelden?",
-            "a": "Nee. PDFConvertMe draait volledig in je browser — er is niets te downloaden of te installeren, en er is geen account of aanmelding nodig."
+            "a": "Nee. PDFConvertMe draait in je browser — er is niets te downloaden of te installeren, en er is geen account of aanmelding nodig."
           },
           {
             "q": "Is er een limiet voor de bestandsgrootte?",
@@ -2835,7 +2836,7 @@
           },
           {
             "q": "Ondersteunt het andere talen?",
-            "a": "Ja. Het watermerk werkt met elk schrift, waaronder Chinees en andere niet-Latijnse tekst."
+            "a": "Ja. Het watermerk ondersteunt Latijnse, Cyrillische, Griekse, Vietnamese en Chinese tekens."
           }
         ]
       },
@@ -2967,11 +2968,11 @@
           },
           {
             "q": "Werkt het op Windows, Mac en mobiel?",
-            "a": "Ja. PDFConvertMe draait volledig in je browser en werkt dus op elk besturingssysteem of apparaat — Windows, Mac, Linux, Android en iOS."
+            "a": "Ja. PDFConvertMe draait in je browser en werkt dus op elk besturingssysteem of apparaat — Windows, Mac, Linux, Android en iOS."
           },
           {
             "q": "Moet ik iets installeren of me aanmelden?",
-            "a": "Nee. PDFConvertMe draait volledig in je browser — er is niets te downloaden of te installeren, en er is geen account of aanmelding nodig."
+            "a": "Nee. PDFConvertMe draait in je browser — er is niets te downloaden of te installeren, en er is geen account of aanmelding nodig."
           },
           {
             "q": "Is er een limiet voor de bestandsgrootte?",
@@ -3127,7 +3128,7 @@
           },
           {
             "q": "Moet ik iets installeren of me aanmelden?",
-            "a": "Nee. PDFConvertMe draait volledig in je browser — er is niets te downloaden of te installeren, en er is geen account of aanmelding nodig."
+            "a": "Nee. PDFConvertMe draait in je browser — er is niets te downloaden of te installeren, en er is geen account of aanmelding nodig."
           },
           {
             "q": "Is er een limiet voor de bestandsgrootte?",
@@ -3271,7 +3272,7 @@
           },
           {
             "q": "Moet ik iets installeren of me aanmelden?",
-            "a": "Nee. PDFConvertMe draait volledig in je browser — er is niets te downloaden of te installeren, en er is geen account of aanmelding nodig."
+            "a": "Nee. PDFConvertMe draait in je browser — er is niets te downloaden of te installeren, en er is geen account of aanmelding nodig."
           },
           {
             "q": "Is er een limiet voor de bestandsgrootte?",
@@ -3415,7 +3416,7 @@
           },
           {
             "q": "Moet ik iets installeren of me aanmelden?",
-            "a": "Nee. PDFConvertMe draait volledig in je browser — er is niets te downloaden of te installeren, en er is geen account of aanmelding nodig."
+            "a": "Nee. PDFConvertMe draait in je browser — er is niets te downloaden of te installeren, en er is geen account of aanmelding nodig."
           },
           {
             "q": "Is er een limiet voor de bestandsgrootte?",
@@ -3560,7 +3561,7 @@
           },
           {
             "q": "Moet ik iets installeren of me aanmelden?",
-            "a": "Nee. PDFConvertMe draait volledig in je browser — er is niets te downloaden of te installeren, en er is geen account of aanmelding nodig."
+            "a": "Nee. PDFConvertMe draait in je browser — er is niets te downloaden of te installeren, en er is geen account of aanmelding nodig."
           },
           {
             "q": "Is er een limiet voor de bestandsgrootte?",
@@ -3705,7 +3706,7 @@
           },
           {
             "q": "Moet ik iets installeren of me aanmelden?",
-            "a": "Nee. PDFConvertMe draait volledig in je browser — er is niets te downloaden of te installeren, en er is geen account of aanmelding nodig."
+            "a": "Nee. PDFConvertMe draait in je browser — er is niets te downloaden of te installeren, en er is geen account of aanmelding nodig."
           },
           {
             "q": "Is er een limiet voor de bestandsgrootte?",

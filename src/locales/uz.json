@@ -48,7 +48,20 @@
     "languageLabel": "Til",
     "relatedTools": "Aloqador vositalar",
     "trustNote": "🔒 {type} fayllar SSL orqali qayta ishlanadi va soat ichida o‘chirib tashlanadi — ro‘yxatdan o‘tish shart emas",
-    "convertAnother": "Boshqasini o‘tkazish"
+    "convertAnother": "Boshqasini o‘tkazish",
+    "errors": {
+      "locked": "Bu PDF parol bilan himoyalangan. Avval «PDF qulfini ochish» vositasi bilan parolni olib tashlang.",
+      "wrongPassword": "Parol noto'g'ri. Tekshirib, qayta urinib ko'ring.",
+      "notEncrypted": "Bu PDF'da parol yo'q, shuning uchun ochadigan qulf ham yo'q.",
+      "passwordChars": "Parolda faqat lotin harflari, raqamlar va belgilardan foydalaning (32 tagacha).",
+      "notPdf": "Bu fayl yaroqli PDF emas yoki shikastlangan.",
+      "noText": "Matn topilmadi. Bu PDF skanerlangan yoki faqat rasmlardan iborat ko'rinadi, bu hozircha qo'llab-quvvatlanmaydi.",
+      "noImages": "Bu PDF'da rasmlar topilmadi.",
+      "noContent": "Vektor chizma topilmadi. Bu PDF skanerlangan yoki faqat rasmlardan iborat ko'rinadi.",
+      "badPages": "Bunday sahifalar bu PDF'da yo'q. Raqamlarni tekshiring.",
+      "allPages": "Bu barcha sahifalarni o'chirib yuboradi. Kamida bittasini qoldiring.",
+      "tooLarge": "Bu fayl serverimiz uchun juda katta. Kichikroq fayl bilan urinib ko'ring."
+    }
   },
   "meta": {
     "manifestDescription": "PDFni bepul Excelga aylantiring - tez, onlayn va xavfsiz.",
@@ -82,127 +95,127 @@
           "id": "pdfToPpt",
           "name": "PDFdan PowerPointga",
           "description": "PDF sahifalarini tahrirlanadigan PowerPoint (PPTX) slaydlariga aylantiring.",
-          "badge": "Yangi"
+          "badge": ""
         },
         {
           "id": "jpgToPdf",
           "name": "JPGdan PDFga",
           "description": "JPG rasmini PDF hujjatiga aylantiring.",
-          "badge": "Yangi"
+          "badge": ""
         },
         {
           "id": "pngToPdf",
           "name": "PNGdan PDFga",
           "description": "PNG rasmini PDF hujjatiga aylantiring.",
-          "badge": "Yangi"
+          "badge": ""
         },
         {
           "id": "mdToPdf",
           "name": "Markdown'dan PDFga",
           "description": "Markdown (.md) faylini formatlangan PDFga aylantiring.",
-          "badge": "Yangi"
+          "badge": ""
         },
         {
           "id": "textToPdf",
           "name": "TXTdan PDFga",
           "description": "Oddiy matn (.txt) faylini PDF hujjatiga aylantiring.",
-          "badge": "Yangi"
+          "badge": ""
         },
         {
           "id": "pdfToText",
           "name": "PDFdan TXTga",
           "description": "PDF fayldan matnni oddiy .txt fayliga ajratib oling.",
-          "badge": "Yangi"
+          "badge": ""
         },
         {
           "id": "pdfToAutocad",
           "name": "PDFdan AutoCADga",
           "description": "Vektorli PDFni AutoCAD DXF tahrirlanadigan chizmasiga aylantiring.",
-          "badge": "Yangi"
+          "badge": ""
         },
         {
           "id": "mergePdf",
           "name": "PDF birlashtirish",
           "description": "Bir nechta PDF faylni bitta hujjatga birlashtiring.",
-          "badge": "Yangi"
+          "badge": ""
         },
         {
           "id": "splitPdf",
           "name": "PDF ajratish",
           "description": "PDFni alohida bir sahifali fayllarga ajrating (ZIP).",
-          "badge": "Yangi"
+          "badge": ""
         },
         {
           "id": "deletePdfPages",
           "name": "PDF sahifalarni o‘chirish",
           "description": "PDF hujjatdan muayyan sahifalarni olib tashlang.",
-          "badge": "Yangi"
+          "badge": ""
         },
         {
           "id": "compressPdf",
           "name": "PDF siqish",
           "description": "PDF hujjatning fayl hajmini kichraytiring.",
-          "badge": "Yangi"
+          "badge": ""
         },
         {
           "id": "rotatePdf",
           "name": "PDF aylantirish",
           "description": "PDF ning barcha sahifalarini 90, 180 yoki 270 gradusga aylantiring.",
-          "badge": "Yangi"
+          "badge": ""
         },
         {
           "id": "flattenPdf",
           "name": "PDF tekislash",
           "description": "Shakl maydonlarini sahifa bilan birlashtiring, shunda PDF endi tahrir qilib bo‘lmaydi.",
-          "badge": "Yangi"
+          "badge": ""
         },
         {
           "id": "extractPages",
           "name": "Sahifalarni ajratish",
           "description": "PDF'dan faqat siz tanlagan sahifalarni qoldiring.",
-          "badge": "New"
+          "badge": ""
         },
         {
           "id": "watermarkPdf",
           "name": "PDF suv belgisi",
           "description": "Har bir sahifaga diagonal matnli suv belgisini qo‘yadi.",
-          "badge": "New"
+          "badge": ""
         },
         {
           "id": "addPageNumbers",
           "name": "Sahifa raqamlari qo‘shish",
           "description": "PDF'ingizning pastki qismida har bir sahifani raqamlaydi.",
-          "badge": "New"
+          "badge": ""
         },
         {
           "id": "pdfToJpg",
           "name": "PDF'dan JPG'ga",
           "description": "PDF'ning har bir sahifasini yuqori sifatli JPG rasmiga aylantiring.",
-          "badge": "New"
+          "badge": "Yangi"
         },
         {
           "id": "pdfToPng",
           "name": "PDF'dan PNG'ga",
           "description": "PDF'ning har bir sahifasini aniq, yo'qotishsiz PNG rasmiga aylantiring.",
-          "badge": "New"
+          "badge": "Yangi"
         },
         {
           "id": "extractImages",
           "name": "Rasmlarni chiqarish",
           "description": "PDF'ga joylangan asl foto va grafikani chiqaring.",
-          "badge": "New"
+          "badge": "Yangi"
         },
         {
           "id": "protectPdf",
           "name": "PDF'ni himoyalash",
           "description": "PDF'ingizni faqat ishonchli odamlar ochishi uchun parol qo'shing.",
-          "badge": "New"
+          "badge": "Yangi"
         },
         {
           "id": "unlockPdf",
           "name": "PDF qulfini ochish",
           "description": "O'zingiz ocha oladigan PDF'dan parolni olib tashlang.",
-          "badge": "New"
+          "badge": "Yangi"
         }
       ],
       "heroUploader": {
@@ -282,7 +295,7 @@
           },
           {
             "q": "Biror narsa o'rnatishim yoki ro'yxatdan o'tishim kerakmi?",
-            "a": "Yo'q. PDFConvertMe to'liq brauzeringizda ishlaydi — yuklab olish yoki o'rnatish uchun hech narsa yo'q, hisob yoki ro'yxatdan o'tish talab qilinmaydi."
+            "a": "Yo'q. PDFConvertMe brauzeringizda ishlaydi — yuklab olish yoki o'rnatish uchun hech narsa yo'q, hisob yoki ro'yxatdan o'tish talab qilinmaydi."
           },
           {
             "q": "Qanday fayl turlarini o'tkaza olaman?",
@@ -294,7 +307,7 @@
           },
           {
             "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?",
-            "a": "Ha. PDFConvertMe butunlay brauzeringizda ishlaydi, shuning uchun u har qanday operatsion tizim yoki qurilmada - Windows, Mac, Linux, Android va iOS tizimlarida ishlaydi."
+            "a": "Ha. PDFConvertMe brauzeringizda ishlaydi, shuning uchun u har qanday operatsion tizim yoki qurilmada - Windows, Mac, Linux, Android va iOS tizimlarida ishlaydi."
           },
           {
             "q": "Skanerlangan PDF faylni o‘girish mumkinmi?",
@@ -366,7 +379,7 @@
           },
           {
             "q": "Biror narsa o'rnatishim yoki ro'yxatdan o'tishim kerakmi?",
-            "a": "Yo'q. PDFConvertMe to'liq brauzeringizda ishlaydi — yuklab olish yoki o'rnatish uchun hech narsa yo'q, hisob yoki ro'yxatdan o'tish talab qilinmaydi."
+            "a": "Yo'q. PDFConvertMe brauzeringizda ishlaydi — yuklab olish yoki o'rnatish uchun hech narsa yo'q, hisob yoki ro'yxatdan o'tish talab qilinmaydi."
           },
           {
             "q": "Raqamlarim raqam bo'lib qoladimi?",
@@ -374,7 +387,7 @@
           },
           {
             "q": "O'tkazish qanchalik aniq?",
-            "a": "Aniqlik PDF qanday yaratilganiga bog'liq. Yaxshi tuzilgan, matnga asoslangan jadvallar juda aniq o'tkaziladi, zич yoki notekis joylashuvlar esa keyin ozgina tuzatishni talab qilishi mumkin. Biz hech narsani taxmin qilmaymiz — matnni faqat u sahifada haqiqatan ko'ringan joyga qo'yamiz."
+            "a": "Aniqlik PDF qanday yaratilganiga bog'liq. Yaxshi tuzilgan, matnga asoslangan jadvallar juda aniq o'tkaziladi, zich yoki notekis joylashuvlar esa keyin ozgina tuzatishni talab qilishi mumkin. Biz hech narsani taxmin qilmaymiz — matnni faqat u sahifada haqiqatan ko'ringan joyga qo'yamiz."
           },
           {
             "q": "Qanday elektron jadval formatini olaman?",
@@ -518,11 +531,11 @@
           },
           {
             "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?",
-            "a": "Ha. PDFConvertMe butunlay brauzeringizda ishlaydi, shuning uchun u har qanday operatsion tizim yoki qurilmada - Windows, Mac, Linux, Android va iOS tizimlarida ishlaydi."
+            "a": "Ha. PDFConvertMe brauzeringizda ishlaydi, shuning uchun u har qanday operatsion tizim yoki qurilmada - Windows, Mac, Linux, Android va iOS tizimlarida ishlaydi."
           },
           {
             "q": "Biror narsa o'rnatishim yoki ro'yxatdan o'tishim kerakmi?",
-            "a": "Yo'q. PDFConvertMe to'liq brauzeringizda ishlaydi — yuklab olish yoki o'rnatish uchun hech narsa yo'q, hisob yoki ro'yxatdan o'tish talab qilinmaydi."
+            "a": "Yo'q. PDFConvertMe brauzeringizda ishlaydi — yuklab olish yoki o'rnatish uchun hech narsa yo'q, hisob yoki ro'yxatdan o'tish talab qilinmaydi."
           },
           {
             "q": "Fayl hajmi chegarasi bormi?",
@@ -674,11 +687,11 @@
           },
           {
             "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?",
-            "a": "Ha. PDFConvertMe butunlay brauzeringizda ishlaydi, shuning uchun u har qanday operatsion tizim yoki qurilmada - Windows, Mac, Linux, Android va iOS tizimlarida ishlaydi."
+            "a": "Ha. PDFConvertMe brauzeringizda ishlaydi, shuning uchun u har qanday operatsion tizim yoki qurilmada - Windows, Mac, Linux, Android va iOS tizimlarida ishlaydi."
           },
           {
             "q": "Biror narsa o'rnatishim yoki ro'yxatdan o'tishim kerakmi?",
-            "a": "Yo'q. PDFConvertMe to'liq brauzeringizda ishlaydi — yuklab olish yoki o'rnatish uchun hech narsa yo'q, hisob yoki ro'yxatdan o'tish talab qilinmaydi."
+            "a": "Yo'q. PDFConvertMe brauzeringizda ishlaydi — yuklab olish yoki o'rnatish uchun hech narsa yo'q, hisob yoki ro'yxatdan o'tish talab qilinmaydi."
           },
           {
             "q": "Fayl hajmi chegarasi bormi?",
@@ -826,11 +839,11 @@
           },
           {
             "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?",
-            "a": "Ha. PDFConvertMe butunlay brauzeringizda ishlaydi, shuning uchun u har qanday operatsion tizim yoki qurilmada - Windows, Mac, Linux, Android va iOS tizimlarida ishlaydi."
+            "a": "Ha. PDFConvertMe brauzeringizda ishlaydi, shuning uchun u har qanday operatsion tizim yoki qurilmada - Windows, Mac, Linux, Android va iOS tizimlarida ishlaydi."
           },
           {
             "q": "Biror narsa o'rnatishim yoki ro'yxatdan o'tishim kerakmi?",
-            "a": "Yo'q. PDFConvertMe to'liq brauzeringizda ishlaydi — yuklab olish yoki o'rnatish uchun hech narsa yo'q, hisob yoki ro'yxatdan o'tish talab qilinmaydi."
+            "a": "Yo'q. PDFConvertMe brauzeringizda ishlaydi — yuklab olish yoki o'rnatish uchun hech narsa yo'q, hisob yoki ro'yxatdan o'tish talab qilinmaydi."
           },
           {
             "q": "Fayl hajmi chegarasi bormi?",
@@ -978,11 +991,11 @@
           },
           {
             "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?",
-            "a": "Ha. PDFConvertMe butunlay brauzeringizda ishlaydi, shuning uchun u har qanday operatsion tizim yoki qurilmada - Windows, Mac, Linux, Android va iOS tizimlarida ishlaydi."
+            "a": "Ha. PDFConvertMe brauzeringizda ishlaydi, shuning uchun u har qanday operatsion tizim yoki qurilmada - Windows, Mac, Linux, Android va iOS tizimlarida ishlaydi."
           },
           {
             "q": "Biror narsa o'rnatishim yoki ro'yxatdan o'tishim kerakmi?",
-            "a": "Yo'q. PDFConvertMe to'liq brauzeringizda ishlaydi — yuklab olish yoki o'rnatish uchun hech narsa yo'q, hisob yoki ro'yxatdan o'tish talab qilinmaydi."
+            "a": "Yo'q. PDFConvertMe brauzeringizda ishlaydi — yuklab olish yoki o'rnatish uchun hech narsa yo'q, hisob yoki ro'yxatdan o'tish talab qilinmaydi."
           },
           {
             "q": "Fayl hajmi chegarasi bormi?",
@@ -1131,11 +1144,11 @@
           },
           {
             "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?",
-            "a": "Ha. PDFConvertMe butunlay brauzeringizda ishlaydi, shuning uchun u har qanday operatsion tizim yoki qurilmada - Windows, Mac, Linux, Android va iOS tizimlarida ishlaydi."
+            "a": "Ha. PDFConvertMe brauzeringizda ishlaydi, shuning uchun u har qanday operatsion tizim yoki qurilmada - Windows, Mac, Linux, Android va iOS tizimlarida ishlaydi."
           },
           {
             "q": "Biror narsa o'rnatishim yoki ro'yxatdan o'tishim kerakmi?",
-            "a": "Yo'q. PDFConvertMe to'liq brauzeringizda ishlaydi — yuklab olish yoki o'rnatish uchun hech narsa yo'q, hisob yoki ro'yxatdan o'tish talab qilinmaydi."
+            "a": "Yo'q. PDFConvertMe brauzeringizda ishlaydi — yuklab olish yoki o'rnatish uchun hech narsa yo'q, hisob yoki ro'yxatdan o'tish talab qilinmaydi."
           },
           {
             "q": "Fayl hajmi chegarasi bormi?",
@@ -1283,11 +1296,11 @@
           },
           {
             "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?",
-            "a": "Ha. PDFConvertMe butunlay brauzeringizda ishlaydi, shuning uchun u har qanday operatsion tizim yoki qurilmada - Windows, Mac, Linux, Android va iOS tizimlarida ishlaydi."
+            "a": "Ha. PDFConvertMe brauzeringizda ishlaydi, shuning uchun u har qanday operatsion tizim yoki qurilmada - Windows, Mac, Linux, Android va iOS tizimlarida ishlaydi."
           },
           {
             "q": "Biror narsa o'rnatishim yoki ro'yxatdan o'tishim kerakmi?",
-            "a": "Yo'q. PDFConvertMe to'liq brauzeringizda ishlaydi — yuklab olish yoki o'rnatish uchun hech narsa yo'q, hisob yoki ro'yxatdan o'tish talab qilinmaydi."
+            "a": "Yo'q. PDFConvertMe brauzeringizda ishlaydi — yuklab olish yoki o'rnatish uchun hech narsa yo'q, hisob yoki ro'yxatdan o'tish talab qilinmaydi."
           },
           {
             "q": "Fayl hajmi chegarasi bormi?",
@@ -1436,11 +1449,11 @@
           },
           {
             "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?",
-            "a": "Ha. PDFConvertMe butunlay brauzeringizda ishlaydi, shuning uchun u har qanday operatsion tizim yoki qurilmada - Windows, Mac, Linux, Android va iOS tizimlarida ishlaydi."
+            "a": "Ha. PDFConvertMe brauzeringizda ishlaydi, shuning uchun u har qanday operatsion tizim yoki qurilmada - Windows, Mac, Linux, Android va iOS tizimlarida ishlaydi."
           },
           {
             "q": "Biror narsa o'rnatishim yoki ro'yxatdan o'tishim kerakmi?",
-            "a": "Yo'q. PDFConvertMe to'liq brauzeringizda ishlaydi — yuklab olish yoki o'rnatish uchun hech narsa yo'q, hisob yoki ro'yxatdan o'tish talab qilinmaydi."
+            "a": "Yo'q. PDFConvertMe brauzeringizda ishlaydi — yuklab olish yoki o'rnatish uchun hech narsa yo'q, hisob yoki ro'yxatdan o'tish talab qilinmaydi."
           },
           {
             "q": "Fayl hajmi chegarasi bormi?",
@@ -1588,11 +1601,11 @@
           },
           {
             "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?",
-            "a": "Ha. PDFConvertMe butunlay brauzeringizda ishlaydi, shuning uchun u har qanday operatsion tizim yoki qurilmada - Windows, Mac, Linux, Android va iOS tizimlarida ishlaydi."
+            "a": "Ha. PDFConvertMe brauzeringizda ishlaydi, shuning uchun u har qanday operatsion tizim yoki qurilmada - Windows, Mac, Linux, Android va iOS tizimlarida ishlaydi."
           },
           {
             "q": "Biror narsa o'rnatishim yoki ro'yxatdan o'tishim kerakmi?",
-            "a": "Yo'q. PDFConvertMe to'liq brauzeringizda ishlaydi — yuklab olish yoki o'rnatish uchun hech narsa yo'q, hisob yoki ro'yxatdan o'tish talab qilinmaydi."
+            "a": "Yo'q. PDFConvertMe brauzeringizda ishlaydi — yuklab olish yoki o'rnatish uchun hech narsa yo'q, hisob yoki ro'yxatdan o'tish talab qilinmaydi."
           },
           {
             "q": "Fayl hajmi chegarasi bormi?",
@@ -1744,11 +1757,11 @@
           },
           {
             "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?",
-            "a": "Ha. PDFConvertMe butunlay brauzeringizda ishlaydi, shuning uchun u har qanday operatsion tizim yoki qurilmada - Windows, Mac, Linux, Android va iOS tizimlarida ishlaydi."
+            "a": "Ha. PDFConvertMe brauzeringizda ishlaydi, shuning uchun u har qanday operatsion tizim yoki qurilmada - Windows, Mac, Linux, Android va iOS tizimlarida ishlaydi."
           },
           {
             "q": "Biror narsa o'rnatishim yoki ro'yxatdan o'tishim kerakmi?",
-            "a": "Yo'q. PDFConvertMe to'liq brauzeringizda ishlaydi — yuklab olish yoki o'rnatish uchun hech narsa yo'q, hisob yoki ro'yxatdan o'tish talab qilinmaydi."
+            "a": "Yo'q. PDFConvertMe brauzeringizda ishlaydi — yuklab olish yoki o'rnatish uchun hech narsa yo'q, hisob yoki ro'yxatdan o'tish talab qilinmaydi."
           },
           {
             "q": "Fayl hajmi chegarasi bormi?",
@@ -1896,11 +1909,11 @@
           },
           {
             "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?",
-            "a": "Ha. PDFConvertMe butunlay brauzeringizda ishlaydi, shuning uchun u har qanday operatsion tizim yoki qurilmada - Windows, Mac, Linux, Android va iOS tizimlarida ishlaydi."
+            "a": "Ha. PDFConvertMe brauzeringizda ishlaydi, shuning uchun u har qanday operatsion tizim yoki qurilmada - Windows, Mac, Linux, Android va iOS tizimlarida ishlaydi."
           },
           {
             "q": "Biror narsa o'rnatishim yoki ro'yxatdan o'tishim kerakmi?",
-            "a": "Yo'q. PDFConvertMe to'liq brauzeringizda ishlaydi — yuklab olish yoki o'rnatish uchun hech narsa yo'q, hisob yoki ro'yxatdan o'tish talab qilinmaydi."
+            "a": "Yo'q. PDFConvertMe brauzeringizda ishlaydi — yuklab olish yoki o'rnatish uchun hech narsa yo'q, hisob yoki ro'yxatdan o'tish talab qilinmaydi."
           },
           {
             "q": "Fayl hajmi chegarasi bormi?",
@@ -2048,11 +2061,11 @@
           },
           {
             "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?",
-            "a": "Ha. PDFConvertMe butunlay brauzeringizda ishlaydi, shuning uchun u har qanday operatsion tizim yoki qurilmada - Windows, Mac, Linux, Android va iOS tizimlarida ishlaydi."
+            "a": "Ha. PDFConvertMe brauzeringizda ishlaydi, shuning uchun u har qanday operatsion tizim yoki qurilmada - Windows, Mac, Linux, Android va iOS tizimlarida ishlaydi."
           },
           {
             "q": "Biror narsa o'rnatishim yoki ro'yxatdan o'tishim kerakmi?",
-            "a": "Yo'q. PDFConvertMe to'liq brauzeringizda ishlaydi — yuklab olish yoki o'rnatish uchun hech narsa yo'q, hisob yoki ro'yxatdan o'tish talab qilinmaydi."
+            "a": "Yo'q. PDFConvertMe brauzeringizda ishlaydi — yuklab olish yoki o'rnatish uchun hech narsa yo'q, hisob yoki ro'yxatdan o'tish talab qilinmaydi."
           },
           {
             "q": "Fayl hajmi chegarasi bormi?",
@@ -2204,11 +2217,11 @@
           },
           {
             "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?",
-            "a": "Ha. PDFConvertMe butunlay brauzeringizda ishlaydi, shuning uchun u har qanday operatsion tizim yoki qurilmada - Windows, Mac, Linux, Android va iOS tizimlarida ishlaydi."
+            "a": "Ha. PDFConvertMe brauzeringizda ishlaydi, shuning uchun u har qanday operatsion tizim yoki qurilmada - Windows, Mac, Linux, Android va iOS tizimlarida ishlaydi."
           },
           {
             "q": "Biror narsa o'rnatishim yoki ro'yxatdan o'tishim kerakmi?",
-            "a": "Yo'q. PDFConvertMe to'liq brauzeringizda ishlaydi — yuklab olish yoki o'rnatish uchun hech narsa yo'q, hisob yoki ro'yxatdan o'tish talab qilinmaydi."
+            "a": "Yo'q. PDFConvertMe brauzeringizda ishlaydi — yuklab olish yoki o'rnatish uchun hech narsa yo'q, hisob yoki ro'yxatdan o'tish talab qilinmaydi."
           },
           {
             "q": "Fayl hajmi chegarasi bormi?",
@@ -2221,10 +2234,6 @@
           {
             "q": "Qatlamlar va chiziq qalinliklari saqlanadimi?",
             "a": "Geometriya va matn asl koordinatalarida tahrirlanadigan obyektlar sifatida keladi. Ranglar, qatlamlar, chiziq qalinliklari va shtrixlar soddalashtiriladi, shuning uchun ularni CAD'da qayta tayinlashni xohlashingiz mumkin."
-          },
-          {
-            "q": "Skanerlangan chizmani o'tkaza olamanmi?",
-            "a": "Yo'q. Skanerlangan yoki suratga olingan chizmalar — vektor qatlami yo'q rastr tasvirlar, shuning uchun chiqariladigan chiziq yo'q. Sizga CAD yoki dizayn dasturidan eksport qilingan vektorli PDF kerak."
           }
         ]
       },
@@ -2357,11 +2366,11 @@
           },
           {
             "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?",
-            "a": "Ha. PDFConvertMe butunlay brauzeringizda ishlaydi, shuning uchun u har qanday operatsion tizim yoki qurilmada - Windows, Mac, Linux, Android va iOS tizimlarida ishlaydi."
+            "a": "Ha. PDFConvertMe brauzeringizda ishlaydi, shuning uchun u har qanday operatsion tizim yoki qurilmada - Windows, Mac, Linux, Android va iOS tizimlarida ishlaydi."
           },
           {
             "q": "Biror narsa o'rnatishim yoki ro'yxatdan o'tishim kerakmi?",
-            "a": "Yo'q. PDFConvertMe to'liq brauzeringizda ishlaydi — yuklab olish yoki o'rnatish uchun hech narsa yo'q, hisob yoki ro'yxatdan o'tish talab qilinmaydi."
+            "a": "Yo'q. PDFConvertMe brauzeringizda ishlaydi — yuklab olish yoki o'rnatish uchun hech narsa yo'q, hisob yoki ro'yxatdan o'tish talab qilinmaydi."
           },
           {
             "q": "Fayl hajmi chegarasi bormi?",
@@ -2509,19 +2518,15 @@
           },
           {
             "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?",
-            "a": "Ha. PDFConvertMe butunlay brauzeringizda ishlaydi, shuning uchun u har qanday operatsion tizim yoki qurilmada - Windows, Mac, Linux, Android va iOS tizimlarida ishlaydi."
+            "a": "Ha. PDFConvertMe brauzeringizda ishlaydi, shuning uchun u har qanday operatsion tizim yoki qurilmada - Windows, Mac, Linux, Android va iOS tizimlarida ishlaydi."
           },
           {
             "q": "Biror narsa o'rnatishim yoki ro'yxatdan o'tishim kerakmi?",
-            "a": "Yo'q. PDFConvertMe to'liq brauzeringizda ishlaydi — yuklab olish yoki o'rnatish uchun hech narsa yo'q, hisob yoki ro'yxatdan o'tish talab qilinmaydi."
+            "a": "Yo'q. PDFConvertMe brauzeringizda ishlaydi — yuklab olish yoki o'rnatish uchun hech narsa yo'q, hisob yoki ro'yxatdan o'tish talab qilinmaydi."
           },
           {
             "q": "Fayl hajmi chegarasi bormi?",
             "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
-          },
-          {
-            "q": "Tekislash aslida nima qiladi?",
-            "a": "U interaktiv forma maydonlarini sahifaning o'zi bilan birlashtiradi, shuning uchun tarkib hamma joyda bir xil ko'rinadi va endi tahrirlab yoki to'ldirib bo'lmaydi."
           },
           {
             "q": "Keyin formani yana tahrirlay olamanmi?",
@@ -2662,19 +2667,15 @@
           },
           {
             "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?",
-            "a": "Ha. PDFConvertMe butunlay brauzeringizda ishlaydi, shuning uchun u har qanday operatsion tizim yoki qurilmada - Windows, Mac, Linux, Android va iOS tizimlarida ishlaydi."
+            "a": "Ha. PDFConvertMe brauzeringizda ishlaydi, shuning uchun u har qanday operatsion tizim yoki qurilmada - Windows, Mac, Linux, Android va iOS tizimlarida ishlaydi."
           },
           {
             "q": "Biror narsa o'rnatishim yoki ro'yxatdan o'tishim kerakmi?",
-            "a": "Yo'q. PDFConvertMe to'liq brauzeringizda ishlaydi — yuklab olish yoki o'rnatish uchun hech narsa yo'q, hisob yoki ro'yxatdan o'tish talab qilinmaydi."
+            "a": "Yo'q. PDFConvertMe brauzeringizda ishlaydi — yuklab olish yoki o'rnatish uchun hech narsa yo'q, hisob yoki ro'yxatdan o'tish talab qilinmaydi."
           },
           {
             "q": "Fayl hajmi chegarasi bormi?",
             "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
-          },
-          {
-            "q": "Saqlanadigan sahifalarni qanday tanlayman?",
-            "a": "Sahifa raqamlarini 1 dan boshlab vergul bilan ajratib kiriting va 8-10 kabi oraliqlarni qo'shing. Faqat siz ko'rsatgan sahifalar saqlanadi; qolgani tashlab yuboriladi."
           },
           {
             "q": "Agar sahifalarni o'chirmoqchi bo'lsam-chi?",
@@ -2815,11 +2816,11 @@
           },
           {
             "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?",
-            "a": "Ha. PDFConvertMe butunlay brauzeringizda ishlaydi, shuning uchun u har qanday operatsion tizim yoki qurilmada - Windows, Mac, Linux, Android va iOS tizimlarida ishlaydi."
+            "a": "Ha. PDFConvertMe brauzeringizda ishlaydi, shuning uchun u har qanday operatsion tizim yoki qurilmada - Windows, Mac, Linux, Android va iOS tizimlarida ishlaydi."
           },
           {
             "q": "Biror narsa o'rnatishim yoki ro'yxatdan o'tishim kerakmi?",
-            "a": "Yo'q. PDFConvertMe to'liq brauzeringizda ishlaydi — yuklab olish yoki o'rnatish uchun hech narsa yo'q, hisob yoki ro'yxatdan o'tish talab qilinmaydi."
+            "a": "Yo'q. PDFConvertMe brauzeringizda ishlaydi — yuklab olish yoki o'rnatish uchun hech narsa yo'q, hisob yoki ro'yxatdan o'tish talab qilinmaydi."
           },
           {
             "q": "Fayl hajmi chegarasi bormi?",
@@ -2835,7 +2836,7 @@
           },
           {
             "q": "Boshqa tillarni qo'llab-quvvatlaydimi?",
-            "a": "Ha. Suv belgisi har qanday yozuv, jumladan xitoy va boshqa lotin bo'lmagan matn bilan ishlaydi."
+            "a": "Ha. Suv belgisi lotin, kirill, yunon, vyetnam va xitoy belgilarini qo'llab-quvvatlaydi."
           }
         ]
       },
@@ -2967,11 +2968,11 @@
           },
           {
             "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?",
-            "a": "Ha. PDFConvertMe butunlay brauzeringizda ishlaydi, shuning uchun u har qanday operatsion tizim yoki qurilmada - Windows, Mac, Linux, Android va iOS tizimlarida ishlaydi."
+            "a": "Ha. PDFConvertMe brauzeringizda ishlaydi, shuning uchun u har qanday operatsion tizim yoki qurilmada - Windows, Mac, Linux, Android va iOS tizimlarida ishlaydi."
           },
           {
             "q": "Biror narsa o'rnatishim yoki ro'yxatdan o'tishim kerakmi?",
-            "a": "Yo'q. PDFConvertMe to'liq brauzeringizda ishlaydi — yuklab olish yoki o'rnatish uchun hech narsa yo'q, hisob yoki ro'yxatdan o'tish talab qilinmaydi."
+            "a": "Yo'q. PDFConvertMe brauzeringizda ishlaydi — yuklab olish yoki o'rnatish uchun hech narsa yo'q, hisob yoki ro'yxatdan o'tish talab qilinmaydi."
           },
           {
             "q": "Fayl hajmi chegarasi bormi?",
@@ -3127,7 +3128,7 @@
           },
           {
             "q": "Biror narsa o'rnatishim yoki ro'yxatdan o'tishim kerakmi?",
-            "a": "Yo'q. PDFConvertMe to'liq brauzeringizda ishlaydi — yuklab olish yoki o'rnatish uchun hech narsa yo'q, hisob yoki ro'yxatdan o'tish talab qilinmaydi."
+            "a": "Yo'q. PDFConvertMe brauzeringizda ishlaydi — yuklab olish yoki o'rnatish uchun hech narsa yo'q, hisob yoki ro'yxatdan o'tish talab qilinmaydi."
           },
           {
             "q": "Fayl hajmi chegarasi bormi?",
@@ -3271,7 +3272,7 @@
           },
           {
             "q": "Biror narsa o'rnatishim yoki ro'yxatdan o'tishim kerakmi?",
-            "a": "Yo'q. PDFConvertMe to'liq brauzeringizda ishlaydi — yuklab olish yoki o'rnatish uchun hech narsa yo'q, hisob yoki ro'yxatdan o'tish talab qilinmaydi."
+            "a": "Yo'q. PDFConvertMe brauzeringizda ishlaydi — yuklab olish yoki o'rnatish uchun hech narsa yo'q, hisob yoki ro'yxatdan o'tish talab qilinmaydi."
           },
           {
             "q": "Fayl hajmi chegarasi bormi?",
@@ -3415,7 +3416,7 @@
           },
           {
             "q": "Biror narsa o'rnatishim yoki ro'yxatdan o'tishim kerakmi?",
-            "a": "Yo'q. PDFConvertMe to'liq brauzeringizda ishlaydi — yuklab olish yoki o'rnatish uchun hech narsa yo'q, hisob yoki ro'yxatdan o'tish talab qilinmaydi."
+            "a": "Yo'q. PDFConvertMe brauzeringizda ishlaydi — yuklab olish yoki o'rnatish uchun hech narsa yo'q, hisob yoki ro'yxatdan o'tish talab qilinmaydi."
           },
           {
             "q": "Fayl hajmi chegarasi bormi?",
@@ -3560,7 +3561,7 @@
           },
           {
             "q": "Biror narsa o'rnatishim yoki ro'yxatdan o'tishim kerakmi?",
-            "a": "Yo'q. PDFConvertMe to'liq brauzeringizda ishlaydi — yuklab olish yoki o'rnatish uchun hech narsa yo'q, hisob yoki ro'yxatdan o'tish talab qilinmaydi."
+            "a": "Yo'q. PDFConvertMe brauzeringizda ishlaydi — yuklab olish yoki o'rnatish uchun hech narsa yo'q, hisob yoki ro'yxatdan o'tish talab qilinmaydi."
           },
           {
             "q": "Fayl hajmi chegarasi bormi?",
@@ -3705,7 +3706,7 @@
           },
           {
             "q": "Biror narsa o'rnatishim yoki ro'yxatdan o'tishim kerakmi?",
-            "a": "Yo'q. PDFConvertMe to'liq brauzeringizda ishlaydi — yuklab olish yoki o'rnatish uchun hech narsa yo'q, hisob yoki ro'yxatdan o'tish talab qilinmaydi."
+            "a": "Yo'q. PDFConvertMe brauzeringizda ishlaydi — yuklab olish yoki o'rnatish uchun hech narsa yo'q, hisob yoki ro'yxatdan o'tish talab qilinmaydi."
           },
           {
             "q": "Fayl hajmi chegarasi bormi?",

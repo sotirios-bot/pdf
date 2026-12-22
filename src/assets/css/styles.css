@@ -16,7 +16,7 @@
   --primary: #2563eb;
   --primary-dark: #1d4ed8;
   --primary-soft: #eef4ff;
-  --success: #16a34a;
+  --success: #15803d;
   --border: #e6e9ef;
   --radius: 14px;
   --max: 1080px;
@@ -118,13 +118,17 @@ input:focus-visible, .drop-zone:focus-within {
 .main-nav > a:hover,
 .nav-dropbtn:hover { color: var(--text); }
 .caret { font-size: 0.7rem; }
-.nav-dropdown { position: relative; }
+/* The box reaches down to the menu, so the menu stays open while the cursor
+   travels to it. */
+.nav-dropdown, .lang-dropdown { position: relative; padding: 0.6rem 0; margin-block: -0.6rem; }
 .nav-menu {
   position: absolute;
   top: 100%;
   left: 0;
   min-width: 210px;
-  margin-top: 0.5rem;
+  max-height: calc(100vh - 5rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
   padding: 0.4rem;
   background: var(--card);
   border: 1px solid var(--border);
@@ -135,16 +139,6 @@ input:focus-visible, .drop-zone:focus-within {
 }
 .nav-dropdown:hover .nav-menu,
 .nav-dropdown:focus-within .nav-menu { display: block; }
-/* Invisible bridge spanning the gap between the button and the menu, so the
-   dropdown stays open while the cursor travels from one to the other. */
-.nav-menu::before {
-  content: "";
-  position: absolute;
-  left: 0;
-  right: 0;
-  top: -0.65rem;
-  height: 0.65rem;
-}
 .nav-menu a {
   display: flex;
   align-items: center;
@@ -169,11 +163,12 @@ input:focus-visible, .drop-zone:focus-within {
   text-transform: uppercase;
   color: var(--muted);
 }
+.mega-col a + h4 { margin-top: 0.9rem; }
 .nav-mega a { display: flex; align-items: center; gap: 0.55rem; }
 .mega-ico { font-size: 1.05rem; width: 1.3rem; text-align: center; }
 
 /* Language mega menu with flags */
-.lang-dropdown { position: relative; margin-left: 1rem; }
+.lang-dropdown { margin-left: 1rem; }
 .lang-btn {
   display: inline-flex;
   align-items: center;
@@ -243,6 +238,7 @@ input:focus-visible, .drop-zone:focus-within {
   text-align: center;
 }
 .drop-zone {
+  text-align: center;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -260,7 +256,9 @@ input:focus-visible, .drop-zone:focus-within {
 .drop-icon { font-size: 2rem; }
 .drop-text { font-weight: 600; }
 .drop-hint { color: var(--muted); font-size: 0.9rem; }
-.file-name { font-weight: 600; margin: 1rem 0 0; }
+.file-name { font-weight: 600; margin: 1rem 0 0; overflow-wrap: anywhere; }
+.param-label { display: block; margin: 1rem 0 0; text-align: left; font-size: 0.92rem; font-weight: 600; }
+.param-label + .param-input { margin-top: 0.4rem; }
 .param-input {
   display: block;
   width: 100%;
@@ -467,7 +465,7 @@ input:focus-visible, .drop-zone:focus-within {
   font-size: 0.7rem;
   font-weight: 700;
   color: #fff;
-  background: #16a34a;
+  background: #15803d; /* 5:1 against white text */
   border-radius: 999px;
 }
 @media (max-width: 560px) { .tools-grid { grid-template-columns: 1fr; } }
@@ -546,7 +544,7 @@ input:focus-visible, .drop-zone:focus-within {
 .footer-col { flex: 1 1 150px; }
 .footer-brand .brand-name { font-weight: 700; }
 .footer-tagline { color: var(--muted); font-size: 0.9rem; margin: 0.75rem 0 0; max-width: 320px; }
-.footer-col h4 { margin: 0 0 0.75rem; font-size: 0.95rem; }
+.footer-col h2 { margin: 0 0 0.75rem; font-size: 0.95rem; }
 .footer-col a {
   display: block;
   color: var(--muted);
@@ -607,34 +605,46 @@ input:focus-visible, .drop-zone:focus-within {
 
 /* Legal pages (terms / privacy) */
 .legal { max-width: 760px; padding-top: 2.5rem; padding-bottom: 2rem; }
-.legal h1 { margin-bottom: 0.25rem; }
+.legal h1 { margin-bottom: 0.25rem; font-size: clamp(1.6rem, 1.1rem + 2.4vw, 2rem); overflow-wrap: break-word; }
 .legal .last-updated { color: var(--muted); margin: 0 0 2rem; font-size: 0.9rem; }
 .legal-section { margin: 0 0 1.75rem; }
 .legal-section h2 { font-size: 1.25rem; margin: 0 0 0.6rem; }
 .legal-section p { margin: 0 0 0.75rem; color: #374151; }
 
+/* Tablets: hang the wide menus off the header's right edge instead of their
+   button, so they can't run off the left of the screen. */
+@media (max-width: 1100px) {
+  .nav-dropdown, .lang-dropdown { position: static; }
+  /* The closing delay gives the cursor time to reach a menu that isn't directly
+     under its button. */
+  .nav-menu { left: auto; right: 1rem; transition: display 0.3s allow-discrete; }
+  .nav-dropdown:hover .nav-menu, .lang-dropdown:hover .nav-menu { z-index: 31; }
+}
+
 @media (max-width: 720px) {
   .footer-brand { flex-basis: 100%; }
   .footer-col { flex-basis: 40%; }
   .hero h1 { font-size: 1.75rem; }
+  /* The header takes two or three rows here, so let it scroll away. */
+  .site-header { position: relative; }
   /* Header: brand + language on the first row, nav centered on the second */
+  .header-inner { gap: 0 1rem; padding-block: 0.4rem 0.2rem; }
+  .main-nav { order: 3; width: 100%; margin-left: 0; justify-content: center; flex-wrap: wrap; gap: 0 1.25rem; }
+  .nav-dropbtn { font-size: 0.9rem; line-height: 1.25; }
+  /* Menus span the screen below the header and scroll on their own; opened
+     inline they made the sticky header taller than the screen, leaving the last
+     tools out of reach. */
+  .nav-dropdown, .lang-dropdown { padding: 0; margin-block: 0; }
   .lang-dropdown { margin-left: auto; }
-  .main-nav { order: 3; width: 100%; margin-left: 0; justify-content: center; gap: 1.75rem; }
-  /* On small screens, open the menus inline (full width) instead of as an
-     absolute panel, so nothing overflows the viewport. */
-  .nav-dropdown--mega, .lang-dropdown { position: static; }
-  .nav-mega, .lang-mega {
-    position: static;
-    width: 100%;
+  .nav-menu, .nav-mega, .lang-mega {
+    left: 1rem;
+    right: 1rem;
     min-width: 0;
-    margin-top: 0.4rem;
-    box-shadow: none;
-    transform: none;
+    max-height: calc(100vh - 10rem);
+    max-height: calc(100dvh - 10rem);
   }
-  .mega-grid { flex-direction: column; gap: 0.75rem; }
-  .lang-dropdown { width: 100%; text-align: center; }
-  .lang-btn { margin: 0 auto; }
+  .nav-mega .mega-grid { flex-direction: column; gap: 0.75rem; }
   /* Tap targets ≥ 44px (WCAG 2.5.5). */
   .nav-dropbtn, .main-nav > a, .lang-btn { min-height: 44px; }
-  .nav-menu a, .lang-mega a, .nav-mega a { min-height: 44px; align-items: center; }
+  .nav-menu a, .lang-mega a, .nav-mega a { min-height: 44px; align-items: center; white-space: normal; }
 }

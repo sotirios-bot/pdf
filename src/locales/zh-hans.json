@@ -48,7 +48,20 @@
     "languageLabel": "语言",
     "relatedTools": "相关工具",
     "trustNote": "🔒 {type} 文件通过 SSL 处理，并在数小时内删除 — 无需注册",
-    "convertAnother": "转换另一个"
+    "convertAnother": "转换另一个",
+    "errors": {
+      "locked": "此 PDF 受密码保护。请先使用“解锁 PDF”移除密码。",
+      "wrongPassword": "密码不正确。请检查后重试。",
+      "notEncrypted": "此 PDF 没有密码，无需解锁。",
+      "passwordChars": "密码只能使用英文字母、数字和符号（最多 32 个字符）。",
+      "notPdf": "此文件不是有效的 PDF，或已损坏。",
+      "noText": "未找到文字。此 PDF 似乎是扫描件或仅含图片，目前尚不支持。",
+      "noImages": "在此 PDF 中未找到图片。",
+      "noContent": "未找到矢量图形。此 PDF 似乎是扫描件或仅含图片。",
+      "badPages": "此 PDF 中没有这些页码。请检查。",
+      "allPages": "这样会删除所有页面。请至少保留一页。",
+      "tooLarge": "此文件对我们的服务器来说太大。请尝试较小的文件。"
+    }
   },
   "meta": {
     "manifestDescription": "免费将 PDF 转换为 Excel — 快速、在线、安全。",
@@ -100,109 +113,109 @@
           "id": "mdToPdf",
           "name": "Markdown 转 PDF",
           "description": "将 Markdown (.md) 文件转换为格式化的 PDF。",
-          "badge": "新"
+          "badge": ""
         },
         {
           "id": "textToPdf",
           "name": "TXT 转 PDF",
           "description": "将纯文本 (.txt) 文件转换为 PDF 文档。",
-          "badge": "新"
+          "badge": ""
         },
         {
           "id": "pdfToText",
           "name": "PDF 转 TXT",
           "description": "将 PDF 中的文本提取为纯 .txt 文件。",
-          "badge": "新"
+          "badge": ""
         },
         {
           "id": "pdfToAutocad",
           "name": "PDF 转 AutoCAD",
           "description": "将矢量 PDF 转换为可编辑的 AutoCAD DXF 图纸。",
-          "badge": "新"
+          "badge": ""
         },
         {
           "id": "mergePdf",
           "name": "合并 PDF",
           "description": "将多个 PDF 文件合并为一个文档。",
-          "badge": "新"
+          "badge": ""
         },
         {
           "id": "splitPdf",
           "name": "拆分 PDF",
           "description": "将 PDF 拆分为单独的单页文件 (ZIP)。",
-          "badge": "新"
+          "badge": ""
         },
         {
           "id": "deletePdfPages",
           "name": "删除 PDF 页面",
           "description": "从 PDF 文档中删除特定页面。",
-          "badge": "新"
+          "badge": ""
         },
         {
           "id": "compressPdf",
           "name": "压缩 PDF",
           "description": "减小 PDF 文档的文件大小。",
-          "badge": "新"
+          "badge": ""
         },
         {
           "id": "rotatePdf",
           "name": "旋转 PDF",
           "description": "将 PDF 的所有页面旋转 90、180 或 270 度。",
-          "badge": "新"
+          "badge": ""
         },
         {
           "id": "flattenPdf",
           "name": "展平 PDF",
           "description": "将表单字段合并到页面中，使 PDF 无法再被编辑。",
-          "badge": "新"
+          "badge": ""
         },
         {
           "id": "extractPages",
           "name": "提取页面",
           "description": "仅保留您从 PDF 中选择的页面。",
-          "badge": "New"
+          "badge": ""
         },
         {
           "id": "watermarkPdf",
           "name": "PDF 水印",
           "description": "在每一页上加盖对角文字水印。",
-          "badge": "New"
+          "badge": ""
         },
         {
           "id": "addPageNumbers",
           "name": "添加页码",
           "description": "在 PDF 底部为每一页编号。",
-          "badge": "New"
+          "badge": ""
         },
         {
           "id": "pdfToJpg",
           "name": "PDF 转 JPG",
           "description": "把 PDF 的每一页转换为高质量 JPG 图片。",
-          "badge": "New"
+          "badge": "新"
         },
         {
           "id": "pdfToPng",
           "name": "PDF 转 PNG",
           "description": "把 PDF 的每一页转换为清晰、无损的 PNG 图片。",
-          "badge": "New"
+          "badge": "新"
         },
         {
           "id": "extractImages",
           "name": "提取图片",
           "description": "取出 PDF 中嵌入的原始照片和图形。",
-          "badge": "New"
+          "badge": "新"
         },
         {
           "id": "protectPdf",
           "name": "保护 PDF",
           "description": "添加密码，使只有您信任的人才能打开您的 PDF。",
-          "badge": "New"
+          "badge": "新"
         },
         {
           "id": "unlockPdf",
           "name": "解锁 PDF",
           "description": "从您已能打开的 PDF 中移除密码。",
-          "badge": "New"
+          "badge": "新"
         }
       ],
       "heroUploader": {
@@ -282,7 +295,7 @@
           },
           {
             "q": "我需要安装任何东西或注册吗？",
-            "a": "不需要。PDFConvertMe 完全在您的浏览器中运行——无需下载或安装任何东西，也不需要任何账户或注册。"
+            "a": "不需要。PDFConvertMe 在您的浏览器中运行——无需下载或安装任何东西，也不需要任何账户或注册。"
           },
           {
             "q": "我可以转换哪些文件类型？",
@@ -294,7 +307,7 @@
           },
           {
             "q": "它能在 Windows、Mac 和移动设备上使用吗？",
-            "a": "是的。PDFConvertMe 完全在您的浏览器中运行，因此可在任何操作系统或设备上使用 — Windows、Mac、Linux、Android 和 iOS。"
+            "a": "是的。PDFConvertMe 在您的浏览器中运行，因此可在任何操作系统或设备上使用 — Windows、Mac、Linux、Android 和 iOS。"
           },
           {
             "q": "我可以转换扫描的 PDF 吗？",
@@ -362,11 +375,11 @@
           },
           {
             "q": "它能在 Windows、Mac 和移动设备上使用吗？",
-            "a": "是的。PDFConvertMe 完全在您的浏览器中运行，因此可在任何操作系统或设备上使用 — Windows、Mac、Linux、Android 和 iOS。"
+            "a": "是的。PDFConvertMe 在您的浏览器中运行，因此可在任何操作系统或设备上使用 — Windows、Mac、Linux、Android 和 iOS。"
           },
           {
             "q": "我需要安装任何东西或注册吗？",
-            "a": "不需要。PDFConvertMe 完全在您的浏览器中运行——无需下载或安装任何东西，也不需要任何账户或注册。"
+            "a": "不需要。PDFConvertMe 在您的浏览器中运行——无需下载或安装任何东西，也不需要任何账户或注册。"
           },
           {
             "q": "我的数字还会是数字吗？",
@@ -518,11 +531,11 @@
           },
           {
             "q": "它能在 Windows、Mac 和移动设备上使用吗？",
-            "a": "是的。PDFConvertMe 完全在您的浏览器中运行，因此可在任何操作系统或设备上使用 — Windows、Mac、Linux、Android 和 iOS。"
+            "a": "是的。PDFConvertMe 在您的浏览器中运行，因此可在任何操作系统或设备上使用 — Windows、Mac、Linux、Android 和 iOS。"
           },
           {
             "q": "我需要安装任何东西或注册吗？",
-            "a": "不需要。PDFConvertMe 完全在您的浏览器中运行——无需下载或安装任何东西，也不需要任何账户或注册。"
+            "a": "不需要。PDFConvertMe 在您的浏览器中运行——无需下载或安装任何东西，也不需要任何账户或注册。"
           },
           {
             "q": "有文件大小限制吗？",
@@ -674,11 +687,11 @@
           },
           {
             "q": "它能在 Windows、Mac 和移动设备上使用吗？",
-            "a": "是的。PDFConvertMe 完全在您的浏览器中运行，因此可在任何操作系统或设备上使用 — Windows、Mac、Linux、Android 和 iOS。"
+            "a": "是的。PDFConvertMe 在您的浏览器中运行，因此可在任何操作系统或设备上使用 — Windows、Mac、Linux、Android 和 iOS。"
           },
           {
             "q": "我需要安装任何东西或注册吗？",
-            "a": "不需要。PDFConvertMe 完全在您的浏览器中运行——无需下载或安装任何东西，也不需要任何账户或注册。"
+            "a": "不需要。PDFConvertMe 在您的浏览器中运行——无需下载或安装任何东西，也不需要任何账户或注册。"
           },
           {
             "q": "有文件大小限制吗？",
@@ -826,11 +839,11 @@
           },
           {
             "q": "它能在 Windows、Mac 和移动设备上使用吗？",
-            "a": "是的。PDFConvertMe 完全在您的浏览器中运行，因此可在任何操作系统或设备上使用 — Windows、Mac、Linux、Android 和 iOS。"
+            "a": "是的。PDFConvertMe 在您的浏览器中运行，因此可在任何操作系统或设备上使用 — Windows、Mac、Linux、Android 和 iOS。"
           },
           {
             "q": "我需要安装任何东西或注册吗？",
-            "a": "不需要。PDFConvertMe 完全在您的浏览器中运行——无需下载或安装任何东西，也不需要任何账户或注册。"
+            "a": "不需要。PDFConvertMe 在您的浏览器中运行——无需下载或安装任何东西，也不需要任何账户或注册。"
           },
           {
             "q": "有文件大小限制吗？",
@@ -978,11 +991,11 @@
           },
           {
             "q": "它能在 Windows、Mac 和移动设备上使用吗？",
-            "a": "是的。PDFConvertMe 完全在您的浏览器中运行，因此可在任何操作系统或设备上使用 — Windows、Mac、Linux、Android 和 iOS。"
+            "a": "是的。PDFConvertMe 在您的浏览器中运行，因此可在任何操作系统或设备上使用 — Windows、Mac、Linux、Android 和 iOS。"
           },
           {
             "q": "我需要安装任何东西或注册吗？",
-            "a": "不需要。PDFConvertMe 完全在您的浏览器中运行——无需下载或安装任何东西，也不需要任何账户或注册。"
+            "a": "不需要。PDFConvertMe 在您的浏览器中运行——无需下载或安装任何东西，也不需要任何账户或注册。"
           },
           {
             "q": "有文件大小限制吗？",
@@ -1131,11 +1144,11 @@
           },
           {
             "q": "它能在 Windows、Mac 和移动设备上使用吗？",
-            "a": "是的。PDFConvertMe 完全在您的浏览器中运行，因此可在任何操作系统或设备上使用 — Windows、Mac、Linux、Android 和 iOS。"
+            "a": "是的。PDFConvertMe 在您的浏览器中运行，因此可在任何操作系统或设备上使用 — Windows、Mac、Linux、Android 和 iOS。"
           },
           {
             "q": "我需要安装任何东西或注册吗？",
-            "a": "不需要。PDFConvertMe 完全在您的浏览器中运行——无需下载或安装任何东西，也不需要任何账户或注册。"
+            "a": "不需要。PDFConvertMe 在您的浏览器中运行——无需下载或安装任何东西，也不需要任何账户或注册。"
           },
           {
             "q": "有文件大小限制吗？",
@@ -1283,11 +1296,11 @@
           },
           {
             "q": "它能在 Windows、Mac 和移动设备上使用吗？",
-            "a": "是的。PDFConvertMe 完全在您的浏览器中运行，因此可在任何操作系统或设备上使用 — Windows、Mac、Linux、Android 和 iOS。"
+            "a": "是的。PDFConvertMe 在您的浏览器中运行，因此可在任何操作系统或设备上使用 — Windows、Mac、Linux、Android 和 iOS。"
           },
           {
             "q": "我需要安装任何东西或注册吗？",
-            "a": "不需要。PDFConvertMe 完全在您的浏览器中运行——无需下载或安装任何东西，也不需要任何账户或注册。"
+            "a": "不需要。PDFConvertMe 在您的浏览器中运行——无需下载或安装任何东西，也不需要任何账户或注册。"
           },
           {
             "q": "有文件大小限制吗？",
@@ -1436,11 +1449,11 @@
           },
           {
             "q": "它能在 Windows、Mac 和移动设备上使用吗？",
-            "a": "是的。PDFConvertMe 完全在您的浏览器中运行，因此可在任何操作系统或设备上使用 — Windows、Mac、Linux、Android 和 iOS。"
+            "a": "是的。PDFConvertMe 在您的浏览器中运行，因此可在任何操作系统或设备上使用 — Windows、Mac、Linux、Android 和 iOS。"
           },
           {
             "q": "我需要安装任何东西或注册吗？",
-            "a": "不需要。PDFConvertMe 完全在您的浏览器中运行——无需下载或安装任何东西，也不需要任何账户或注册。"
+            "a": "不需要。PDFConvertMe 在您的浏览器中运行——无需下载或安装任何东西，也不需要任何账户或注册。"
           },
           {
             "q": "有文件大小限制吗？",
@@ -1588,11 +1601,11 @@
           },
           {
             "q": "它能在 Windows、Mac 和移动设备上使用吗？",
-            "a": "是的。PDFConvertMe 完全在您的浏览器中运行，因此可在任何操作系统或设备上使用 — Windows、Mac、Linux、Android 和 iOS。"
+            "a": "是的。PDFConvertMe 在您的浏览器中运行，因此可在任何操作系统或设备上使用 — Windows、Mac、Linux、Android 和 iOS。"
           },
           {
             "q": "我需要安装任何东西或注册吗？",
-            "a": "不需要。PDFConvertMe 完全在您的浏览器中运行——无需下载或安装任何东西，也不需要任何账户或注册。"
+            "a": "不需要。PDFConvertMe 在您的浏览器中运行——无需下载或安装任何东西，也不需要任何账户或注册。"
           },
           {
             "q": "有文件大小限制吗？",
@@ -1744,11 +1757,11 @@
           },
           {
             "q": "它能在 Windows、Mac 和移动设备上使用吗？",
-            "a": "是的。PDFConvertMe 完全在您的浏览器中运行，因此可在任何操作系统或设备上使用 — Windows、Mac、Linux、Android 和 iOS。"
+            "a": "是的。PDFConvertMe 在您的浏览器中运行，因此可在任何操作系统或设备上使用 — Windows、Mac、Linux、Android 和 iOS。"
           },
           {
             "q": "我需要安装任何东西或注册吗？",
-            "a": "不需要。PDFConvertMe 完全在您的浏览器中运行——无需下载或安装任何东西，也不需要任何账户或注册。"
+            "a": "不需要。PDFConvertMe 在您的浏览器中运行——无需下载或安装任何东西，也不需要任何账户或注册。"
           },
           {
             "q": "有文件大小限制吗？",
@@ -1896,11 +1909,11 @@
           },
           {
             "q": "它能在 Windows、Mac 和移动设备上使用吗？",
-            "a": "是的。PDFConvertMe 完全在您的浏览器中运行，因此可在任何操作系统或设备上使用 — Windows、Mac、Linux、Android 和 iOS。"
+            "a": "是的。PDFConvertMe 在您的浏览器中运行，因此可在任何操作系统或设备上使用 — Windows、Mac、Linux、Android 和 iOS。"
           },
           {
             "q": "我需要安装任何东西或注册吗？",
-            "a": "不需要。PDFConvertMe 完全在您的浏览器中运行——无需下载或安装任何东西，也不需要任何账户或注册。"
+            "a": "不需要。PDFConvertMe 在您的浏览器中运行——无需下载或安装任何东西，也不需要任何账户或注册。"
           },
           {
             "q": "有文件大小限制吗？",
@@ -2048,11 +2061,11 @@
           },
           {
             "q": "它能在 Windows、Mac 和移动设备上使用吗？",
-            "a": "是的。PDFConvertMe 完全在您的浏览器中运行，因此可在任何操作系统或设备上使用 — Windows、Mac、Linux、Android 和 iOS。"
+            "a": "是的。PDFConvertMe 在您的浏览器中运行，因此可在任何操作系统或设备上使用 — Windows、Mac、Linux、Android 和 iOS。"
           },
           {
             "q": "我需要安装任何东西或注册吗？",
-            "a": "不需要。PDFConvertMe 完全在您的浏览器中运行——无需下载或安装任何东西，也不需要任何账户或注册。"
+            "a": "不需要。PDFConvertMe 在您的浏览器中运行——无需下载或安装任何东西，也不需要任何账户或注册。"
           },
           {
             "q": "有文件大小限制吗？",
@@ -2204,11 +2217,11 @@
           },
           {
             "q": "它能在 Windows、Mac 和移动设备上使用吗？",
-            "a": "是的。PDFConvertMe 完全在您的浏览器中运行，因此可在任何操作系统或设备上使用 — Windows、Mac、Linux、Android 和 iOS。"
+            "a": "是的。PDFConvertMe 在您的浏览器中运行，因此可在任何操作系统或设备上使用 — Windows、Mac、Linux、Android 和 iOS。"
           },
           {
             "q": "我需要安装任何东西或注册吗？",
-            "a": "不需要。PDFConvertMe 完全在您的浏览器中运行——无需下载或安装任何东西，也不需要任何账户或注册。"
+            "a": "不需要。PDFConvertMe 在您的浏览器中运行——无需下载或安装任何东西，也不需要任何账户或注册。"
           },
           {
             "q": "有文件大小限制吗？",
@@ -2221,10 +2234,6 @@
           {
             "q": "图层和线宽会保留吗？",
             "a": "几何图形和文字会作为可编辑实体保留在其原始坐标上。颜色、图层、线宽和填充会被简化，您可能需要在 CAD 中重新指定。"
-          },
-          {
-            "q": "我可以转换扫描的图纸吗？",
-            "a": "不能。扫描或拍摄的图纸是没有矢量层的光栅图像，因此没有可提取的线条。您需要一个从 CAD 或设计软件导出的矢量 PDF。"
           }
         ]
       },
@@ -2357,11 +2366,11 @@
           },
           {
             "q": "它能在 Windows、Mac 和移动设备上使用吗？",
-            "a": "是的。PDFConvertMe 完全在您的浏览器中运行，因此可在任何操作系统或设备上使用 — Windows、Mac、Linux、Android 和 iOS。"
+            "a": "是的。PDFConvertMe 在您的浏览器中运行，因此可在任何操作系统或设备上使用 — Windows、Mac、Linux、Android 和 iOS。"
           },
           {
             "q": "我需要安装任何东西或注册吗？",
-            "a": "不需要。PDFConvertMe 完全在您的浏览器中运行——无需下载或安装任何东西，也不需要任何账户或注册。"
+            "a": "不需要。PDFConvertMe 在您的浏览器中运行——无需下载或安装任何东西，也不需要任何账户或注册。"
           },
           {
             "q": "有文件大小限制吗？",
@@ -2509,19 +2518,15 @@
           },
           {
             "q": "它能在 Windows、Mac 和移动设备上使用吗？",
-            "a": "是的。PDFConvertMe 完全在您的浏览器中运行，因此可在任何操作系统或设备上使用 — Windows、Mac、Linux、Android 和 iOS。"
+            "a": "是的。PDFConvertMe 在您的浏览器中运行，因此可在任何操作系统或设备上使用 — Windows、Mac、Linux、Android 和 iOS。"
           },
           {
             "q": "我需要安装任何东西或注册吗？",
-            "a": "不需要。PDFConvertMe 完全在您的浏览器中运行——无需下载或安装任何东西，也不需要任何账户或注册。"
+            "a": "不需要。PDFConvertMe 在您的浏览器中运行——无需下载或安装任何东西，也不需要任何账户或注册。"
           },
           {
             "q": "有文件大小限制吗？",
             "a": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
-          },
-          {
-            "q": "展平到底做了什么？",
-            "a": "它会把交互式表单字段合并进页面本身，因此内容在任何地方看起来都一致，并且无法再被编辑或填写。"
           },
           {
             "q": "之后我还能编辑表单吗？",
@@ -2662,19 +2667,15 @@
           },
           {
             "q": "它能在 Windows、Mac 和移动设备上使用吗？",
-            "a": "是的。PDFConvertMe 完全在您的浏览器中运行，因此可在任何操作系统或设备上使用 — Windows、Mac、Linux、Android 和 iOS。"
+            "a": "是的。PDFConvertMe 在您的浏览器中运行，因此可在任何操作系统或设备上使用 — Windows、Mac、Linux、Android 和 iOS。"
           },
           {
             "q": "我需要安装任何东西或注册吗？",
-            "a": "不需要。PDFConvertMe 完全在您的浏览器中运行——无需下载或安装任何东西，也不需要任何账户或注册。"
+            "a": "不需要。PDFConvertMe 在您的浏览器中运行——无需下载或安装任何东西，也不需要任何账户或注册。"
           },
           {
             "q": "有文件大小限制吗？",
             "a": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
-          },
-          {
-            "q": "我如何选择要保留的页面？",
-            "a": "输入从 1 开始的页码，用逗号分隔，并混合 8-10 这样的范围。只有您列出的页面会被保留，其余都会被舍弃。"
           },
           {
             "q": "如果我想删除页面怎么办？",
@@ -2815,11 +2816,11 @@
           },
           {
             "q": "它能在 Windows、Mac 和移动设备上使用吗？",
-            "a": "是的。PDFConvertMe 完全在您的浏览器中运行，因此可在任何操作系统或设备上使用 — Windows、Mac、Linux、Android 和 iOS。"
+            "a": "是的。PDFConvertMe 在您的浏览器中运行，因此可在任何操作系统或设备上使用 — Windows、Mac、Linux、Android 和 iOS。"
           },
           {
             "q": "我需要安装任何东西或注册吗？",
-            "a": "不需要。PDFConvertMe 完全在您的浏览器中运行——无需下载或安装任何东西，也不需要任何账户或注册。"
+            "a": "不需要。PDFConvertMe 在您的浏览器中运行——无需下载或安装任何东西，也不需要任何账户或注册。"
           },
           {
             "q": "有文件大小限制吗？",
@@ -2835,7 +2836,7 @@
           },
           {
             "q": "它支持其他语言吗？",
-            "a": "支持。水印适用于任何文字，包括中文和其他非拉丁文本。"
+            "a": "支持。水印可使用拉丁、西里尔、希腊、越南文和中文字符。"
           }
         ]
       },
@@ -2967,11 +2968,11 @@
           },
           {
             "q": "它能在 Windows、Mac 和移动设备上使用吗？",
-            "a": "是的。PDFConvertMe 完全在您的浏览器中运行，因此可在任何操作系统或设备上使用 — Windows、Mac、Linux、Android 和 iOS。"
+            "a": "是的。PDFConvertMe 在您的浏览器中运行，因此可在任何操作系统或设备上使用 — Windows、Mac、Linux、Android 和 iOS。"
           },
           {
             "q": "我需要安装任何东西或注册吗？",
-            "a": "不需要。PDFConvertMe 完全在您的浏览器中运行——无需下载或安装任何东西，也不需要任何账户或注册。"
+            "a": "不需要。PDFConvertMe 在您的浏览器中运行——无需下载或安装任何东西，也不需要任何账户或注册。"
           },
           {
             "q": "有文件大小限制吗？",
@@ -3127,7 +3128,7 @@
           },
           {
             "q": "我需要安装任何东西或注册吗？",
-            "a": "不需要。PDFConvertMe 完全在您的浏览器中运行——无需下载或安装任何东西，也不需要任何账户或注册。"
+            "a": "不需要。PDFConvertMe 在您的浏览器中运行——无需下载或安装任何东西，也不需要任何账户或注册。"
           },
           {
             "q": "有文件大小限制吗？",
@@ -3271,7 +3272,7 @@
           },
           {
             "q": "我需要安装任何东西或注册吗？",
-            "a": "不需要。PDFConvertMe 完全在您的浏览器中运行——无需下载或安装任何东西，也不需要任何账户或注册。"
+            "a": "不需要。PDFConvertMe 在您的浏览器中运行——无需下载或安装任何东西，也不需要任何账户或注册。"
           },
           {
             "q": "有文件大小限制吗？",
@@ -3415,7 +3416,7 @@
           },
           {
             "q": "我需要安装任何东西或注册吗？",
-            "a": "不需要。PDFConvertMe 完全在您的浏览器中运行——无需下载或安装任何东西，也不需要任何账户或注册。"
+            "a": "不需要。PDFConvertMe 在您的浏览器中运行——无需下载或安装任何东西，也不需要任何账户或注册。"
           },
           {
             "q": "有文件大小限制吗？",
@@ -3560,7 +3561,7 @@
           },
           {
             "q": "我需要安装任何东西或注册吗？",
-            "a": "不需要。PDFConvertMe 完全在您的浏览器中运行——无需下载或安装任何东西，也不需要任何账户或注册。"
+            "a": "不需要。PDFConvertMe 在您的浏览器中运行——无需下载或安装任何东西，也不需要任何账户或注册。"
           },
           {
             "q": "有文件大小限制吗？",
@@ -3705,7 +3706,7 @@
           },
           {
             "q": "我需要安装任何东西或注册吗？",
-            "a": "不需要。PDFConvertMe 完全在您的浏览器中运行——无需下载或安装任何东西，也不需要任何账户或注册。"
+            "a": "不需要。PDFConvertMe 在您的浏览器中运行——无需下载或安装任何东西，也不需要任何账户或注册。"
           },
           {
             "q": "有文件大小限制吗？",

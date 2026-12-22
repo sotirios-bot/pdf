@@ -1,4 +1,4 @@
-// Frontend logic for the PDF → Excel converter.
+// Frontend logic: homepage file picker and the upload/convert form on tool pages.
 (function () {
   "use strict";
 
@@ -12,11 +12,20 @@
     window.dataLayer.push(payload);
   }
 
-  // Language switcher: navigate to the selected locale route.
-  var langSelect = document.getElementById("langSelect");
-  if (langSelect) {
-    langSelect.addEventListener("change", function () {
-      if (this.value) window.location.href = this.value;
+  // ----- Hand a file picked on the homepage over to the tool page, through the
+  // browser's own storage (IndexedDB), so nobody has to pick it twice. -----
+  function handoffStore(mode, use) {
+    return new Promise(function (resolve, reject) {
+      var open = indexedDB.open("pdfconvertme", 1);
+      open.onupgradeneeded = function () { open.result.createObjectStore("handoff"); };
+      open.onerror = function () { reject(open.error); };
+      open.onsuccess = function () {
+        var db = open.result;
+        var tx = db.transaction("handoff", mode);
+        var req = use(tx.objectStore("handoff"));
+        tx.oncomplete = function () { db.close(); resolve(req && req.result); };
+        tx.onerror = tx.onabort = function () { db.close(); reject(tx.error); };
+      };
     });
   }
 
@@ -39,6 +48,26 @@
       var m = /\.([a-z0-9]+)$/i.exec(name || "");
       return m ? m[1].toLowerCase() : "";
     };
+    var saved = Promise.reject(); // resolves once the chosen file is stored
+    saved.catch(function () {});
+    var pick = function (file) {
+      if ("indexedDB" in window) {
+        saved = handoffStore("readwrite", function (store) { return store.put(file, "file"); });
+        saved.catch(function () {});
+      }
+      showSuggestions(extOf(file.name));
+    };
+    // Open the tool with the file already loaded; if storing it failed, the link
+    // simply opens the tool.
+    heroList.addEventListener("click", function (e) {
+      var a = e.target.closest("a");
+      if (!a || e.ctrlKey || e.metaKey || e.shiftKey) return;
+      e.preventDefault();
+      saved.then(
+        function () { window.location.href = a.href + "#file"; },
+        function () { window.location.href = a.href; }
+      );
+    });
     var showSuggestions = function (ext) {
       var tools = suggestData[ext] || [];
       heroList.innerHTML = "";
@@ -58,7 +87,7 @@
       track("home_file_detected", { language: lang, file_type: ext || "unknown" });
     };
     heroFile.addEventListener("change", function () {
-      if (this.files && this.files[0]) showSuggestions(extOf(this.files[0].name));
+      if (this.files && this.files[0]) pick(this.files[0]);
     });
     ["dragenter", "dragover"].forEach(function (ev) {
       heroDrop.addEventListener(ev, function (e) { e.preventDefault(); heroDrop.classList.add("dragover"); });
@@ -67,7 +96,7 @@
       heroDrop.addEventListener(ev, function (e) { e.preventDefault(); heroDrop.classList.remove("dragover"); });
     });
     heroDrop.addEventListener("drop", function (e) {
-      if (e.dataTransfer.files.length) showSuggestions(extOf(e.dataTransfer.files[0].name));
+      if (e.dataTransfer.files.length) pick(e.dataTransfer.files[0]);
     });
     if (heroUrlBtn) {
       heroUrlBtn.addEventListener("click", function () {
@@ -119,6 +148,14 @@
     fileType: form.dataset.msgFiletype,
     tooLarge: form.dataset.msgToolarge
   };
+  var errorCopy = {};
+  try { errorCopy = JSON.parse(document.getElementById("errorCopy").textContent); } catch (e) {}
+  // Server error code -> key in the translated error messages.
+  var ERROR_KEYS = {
+    LOCKED: "locked", WRONG_PASSWORD: "wrongPassword", NOT_ENCRYPTED: "notEncrypted",
+    PASSWORD_CHARS: "passwordChars", NOT_PDF: "notPdf", NO_TEXT: "noText", NO_IMAGES: "noImages",
+    NO_CONTENT: "noContent", BAD_PAGES: "badPages", ALL_PAGES: "allPages"
+  };
   var endpoint = form.dataset.endpoint || "/api/convert";
   var outputExt = form.dataset.ext || "pdf";
   var acceptRe = new RegExp("\\.(" + (form.dataset.acceptExt || "pdf") + ")$", "i");
@@ -163,7 +200,7 @@
     if (!multiple) arr = arr.slice(0, 1);
     selectedFiles = arr;
     originalSize = arr.reduce(function (s, f) { return s + f.size; }, 0);
-    fileNameEl.textContent = arr.length === 1 ? arr[0].name : arr.length + " files";
+    fileNameEl.textContent = arr.map(function (f) { return f.name; }).join(", ");
     fileNameEl.hidden = false;
     convertBtn.disabled = false;
     setStatus("");
@@ -204,9 +241,11 @@
     }
     var paramVal = "";
     if (paramInput) {
-      paramVal = paramInput.value.trim();
+      // Spaces can be part of a password; elsewhere they're typing noise.
+      paramVal = paramInput.type === "password" ? paramInput.value : paramInput.value.trim();
       if (!paramVal) {
-        setStatus(paramInput.placeholder, true);
+        setStatus(paramInput.labels[0].textContent, true);
+        paramInput.focus();
         return;
       }
     }
@@ -259,8 +298,11 @@
 
     request
       .then(function (res) {
-        if (!res.ok) throw new Error("HTTP " + res.status);
-        return res.blob();
+        if (res.ok) return res.blob();
+        if (res.status === 413) throw { userMessage: errorCopy.tooLarge };
+        return res.json().catch(function () { return {}; }).then(function (body) {
+          throw { userMessage: errorCopy[ERROR_KEYS[body.code]] };
+        });
       })
       .then(function (blob) {
         var url2 = URL.createObjectURL(blob);
@@ -277,12 +319,23 @@
         showProgress(false);
         convertBtn.disabled = false;
       })
-      .catch(function () {
-        setStatus(msg.error, true);
+      .catch(function (err) {
+        setStatus((err && err.userMessage) || msg.error, true);
         showProgress(false);
         convertBtn.disabled = false;
       });
   });
+
+  // Arriving from the homepage with a file already chosen.
+  if (location.hash === "#file" && "indexedDB" in window) {
+    history.replaceState(null, "", location.pathname + location.search);
+    handoffStore("readonly", function (store) { return store.get("file"); })
+      .then(function (file) {
+        if (file) chooseFiles([file]);
+        return handoffStore("readwrite", function (store) { return store.delete("file"); });
+      })
+      .catch(function () {});
+  }
 
   // GA4: the user clicked to download the converted file. The event name is
   // per-tool (e.g. excel_download, download_word) via data-download-event.

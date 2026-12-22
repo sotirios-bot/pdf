@@ -48,7 +48,20 @@
     "languageLabel": "Ngôn ngữ",
     "relatedTools": "Công cụ liên quan",
     "trustNote": "🔒 Tệp {type} được xử lý qua SSL và xóa trong vài giờ — không cần đăng ký",
-    "convertAnother": "Chuyển đổi tệp khác"
+    "convertAnother": "Chuyển đổi tệp khác",
+    "errors": {
+      "locked": "PDF này được bảo vệ bằng mật khẩu. Hãy gỡ mật khẩu bằng công cụ Mở khóa PDF trước.",
+      "wrongPassword": "Mật khẩu không đúng. Vui lòng kiểm tra và thử lại.",
+      "notEncrypted": "PDF này không có mật khẩu nên không cần mở khóa.",
+      "passwordChars": "Mật khẩu chỉ nên gồm chữ cái Latinh không dấu, chữ số và ký hiệu (tối đa 32).",
+      "notPdf": "Tệp này không phải PDF hợp lệ hoặc đã bị hỏng.",
+      "noText": "Không tìm thấy văn bản. PDF này có vẻ là bản quét hoặc chỉ có ảnh, hiện chưa được hỗ trợ.",
+      "noImages": "Không tìm thấy ảnh nào trong PDF này.",
+      "noContent": "Không tìm thấy bản vẽ vector. PDF này có vẻ là bản quét hoặc chỉ có ảnh.",
+      "badPages": "Các trang đó không có trong PDF này. Vui lòng kiểm tra số trang.",
+      "allPages": "Như vậy sẽ xóa hết các trang. Hãy giữ lại ít nhất một trang.",
+      "tooLarge": "Tệp này quá lớn đối với máy chủ của chúng tôi. Vui lòng thử tệp nhỏ hơn."
+    }
   },
   "meta": {
     "manifestDescription": "Chuyển đổi PDF sang Excel miễn phí – nhanh chóng, trực tuyến và an toàn.",
@@ -100,109 +113,109 @@
           "id": "mdToPdf",
           "name": "Markdown sang PDF",
           "description": "Chuyển đổi tệp Markdown (.md) thành PDF có định dạng.",
-          "badge": "Mới"
+          "badge": ""
         },
         {
           "id": "textToPdf",
           "name": "TXT sang PDF",
           "description": "Biến tệp văn bản thuần (.txt) thành tài liệu PDF.",
-          "badge": "Mới"
+          "badge": ""
         },
         {
           "id": "pdfToText",
           "name": "PDF sang TXT",
           "description": "Trích xuất văn bản từ PDF thành tệp .txt thuần túy.",
-          "badge": "Mới"
+          "badge": ""
         },
         {
           "id": "pdfToAutocad",
           "name": "PDF sang AutoCAD",
           "description": "Chuyển đổi PDF vector thành bản vẽ DXF AutoCAD có thể chỉnh sửa.",
-          "badge": "Mới"
+          "badge": ""
         },
         {
           "id": "mergePdf",
           "name": "Gộp PDF",
           "description": "Kết hợp nhiều tệp PDF thành một tài liệu.",
-          "badge": "Mới"
+          "badge": ""
         },
         {
           "id": "splitPdf",
           "name": "Tách PDF",
           "description": "Tách một tệp PDF thành các tệp một trang riêng biệt (ZIP).",
-          "badge": "Mới"
+          "badge": ""
         },
         {
           "id": "deletePdfPages",
           "name": "Xóa trang PDF",
           "description": "Xóa các trang cụ thể khỏi tài liệu PDF.",
-          "badge": "Mới"
+          "badge": ""
         },
         {
           "id": "compressPdf",
           "name": "Nén PDF",
           "description": "Giảm kích thước tệp của tài liệu PDF.",
-          "badge": "Mới"
+          "badge": ""
         },
         {
           "id": "rotatePdf",
           "name": "Xoay PDF",
           "description": "Xoay tất cả các trang của PDF 90, 180 hoặc 270 độ.",
-          "badge": "Mới"
+          "badge": ""
         },
         {
           "id": "flattenPdf",
           "name": "Làm phẳng PDF",
           "description": "Hợp nhất các trường biểu mẫu vào trang để PDF không thể chỉnh sửa được nữa.",
-          "badge": "Mới"
+          "badge": ""
         },
         {
           "id": "extractPages",
           "name": "Trích xuất trang",
           "description": "Chỉ giữ lại những trang bạn chọn từ một PDF.",
-          "badge": "New"
+          "badge": ""
         },
         {
           "id": "watermarkPdf",
           "name": "Hình mờ PDF",
           "description": "Đóng hình mờ văn bản theo đường chéo lên mọi trang.",
-          "badge": "New"
+          "badge": ""
         },
         {
           "id": "addPageNumbers",
           "name": "Thêm số trang",
           "description": "Đánh số mọi trang ở cuối PDF của bạn.",
-          "badge": "New"
+          "badge": ""
         },
         {
           "id": "pdfToJpg",
           "name": "PDF sang JPG",
           "description": "Biến mỗi trang PDF thành ảnh JPG chất lượng cao.",
-          "badge": "New"
+          "badge": "Mới"
         },
         {
           "id": "pdfToPng",
           "name": "PDF sang PNG",
           "description": "Biến mỗi trang PDF thành ảnh PNG sắc nét, không mất chất lượng.",
-          "badge": "New"
+          "badge": "Mới"
         },
         {
           "id": "extractImages",
           "name": "Trích xuất ảnh",
           "description": "Lấy các ảnh và đồ họa gốc được nhúng trong PDF.",
-          "badge": "New"
+          "badge": "Mới"
         },
         {
           "id": "protectPdf",
           "name": "Bảo vệ PDF",
           "description": "Thêm mật khẩu để chỉ người bạn tin tưởng mở được PDF.",
-          "badge": "New"
+          "badge": "Mới"
         },
         {
           "id": "unlockPdf",
           "name": "Mở khóa PDF",
           "description": "Gỡ mật khẩu khỏi một PDF mà bạn đã mở được.",
-          "badge": "New"
+          "badge": "Mới"
         }
       ],
       "heroUploader": {
@@ -282,7 +295,7 @@
           },
           {
             "q": "Tôi có cần cài đặt gì hoặc đăng ký không?",
-            "a": "Không. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn — không có gì để tải xuống hay cài đặt, và không cần tài khoản hay đăng ký."
+            "a": "Không. PDFConvertMe chạy trong trình duyệt của bạn — không có gì để tải xuống hay cài đặt, và không cần tài khoản hay đăng ký."
           },
           {
             "q": "Tôi có thể chuyển đổi những loại tệp nào?",
@@ -294,7 +307,7 @@
           },
           {
             "q": "Nó có hoạt động trên Windows, Mac và di động không?",
-            "a": "Có. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn, vì vậy nó hoạt động trên mọi hệ điều hành hoặc thiết bị – Windows, Mac, Linux, Android và iOS."
+            "a": "Có. PDFConvertMe chạy trong trình duyệt của bạn, vì vậy nó hoạt động trên mọi hệ điều hành hoặc thiết bị – Windows, Mac, Linux, Android và iOS."
           },
           {
             "q": "Tôi có thể chuyển đổi PDF được quét không?",
@@ -362,11 +375,11 @@
           },
           {
             "q": "Nó có hoạt động trên Windows, Mac và di động không?",
-            "a": "Có. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn, vì vậy nó hoạt động trên mọi hệ điều hành hoặc thiết bị – Windows, Mac, Linux, Android và iOS."
+            "a": "Có. PDFConvertMe chạy trong trình duyệt của bạn, vì vậy nó hoạt động trên mọi hệ điều hành hoặc thiết bị – Windows, Mac, Linux, Android và iOS."
           },
           {
             "q": "Tôi có cần cài đặt gì hoặc đăng ký không?",
-            "a": "Không. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn — không có gì để tải xuống hay cài đặt, và không cần tài khoản hay đăng ký."
+            "a": "Không. PDFConvertMe chạy trong trình duyệt của bạn — không có gì để tải xuống hay cài đặt, và không cần tài khoản hay đăng ký."
           },
           {
             "q": "Số của tôi có còn là số không?",
@@ -518,11 +531,11 @@
           },
           {
             "q": "Nó có hoạt động trên Windows, Mac và di động không?",
-            "a": "Có. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn, vì vậy nó hoạt động trên mọi hệ điều hành hoặc thiết bị – Windows, Mac, Linux, Android và iOS."
+            "a": "Có. PDFConvertMe chạy trong trình duyệt của bạn, vì vậy nó hoạt động trên mọi hệ điều hành hoặc thiết bị – Windows, Mac, Linux, Android và iOS."
           },
           {
             "q": "Tôi có cần cài đặt gì hoặc đăng ký không?",
-            "a": "Không. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn — không có gì để tải xuống hay cài đặt, và không cần tài khoản hay đăng ký."
+            "a": "Không. PDFConvertMe chạy trong trình duyệt của bạn — không có gì để tải xuống hay cài đặt, và không cần tài khoản hay đăng ký."
           },
           {
             "q": "Có giới hạn kích thước tệp không?",
@@ -674,11 +687,11 @@
           },
           {
             "q": "Nó có hoạt động trên Windows, Mac và di động không?",
-            "a": "Có. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn, vì vậy nó hoạt động trên mọi hệ điều hành hoặc thiết bị – Windows, Mac, Linux, Android và iOS."
+            "a": "Có. PDFConvertMe chạy trong trình duyệt của bạn, vì vậy nó hoạt động trên mọi hệ điều hành hoặc thiết bị – Windows, Mac, Linux, Android và iOS."
           },
           {
             "q": "Tôi có cần cài đặt gì hoặc đăng ký không?",
-            "a": "Không. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn — không có gì để tải xuống hay cài đặt, và không cần tài khoản hay đăng ký."
+            "a": "Không. PDFConvertMe chạy trong trình duyệt của bạn — không có gì để tải xuống hay cài đặt, và không cần tài khoản hay đăng ký."
           },
           {
             "q": "Có giới hạn kích thước tệp không?",
@@ -826,11 +839,11 @@
           },
           {
             "q": "Nó có hoạt động trên Windows, Mac và di động không?",
-            "a": "Có. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn, vì vậy nó hoạt động trên mọi hệ điều hành hoặc thiết bị – Windows, Mac, Linux, Android và iOS."
+            "a": "Có. PDFConvertMe chạy trong trình duyệt của bạn, vì vậy nó hoạt động trên mọi hệ điều hành hoặc thiết bị – Windows, Mac, Linux, Android và iOS."
           },
           {
             "q": "Tôi có cần cài đặt gì hoặc đăng ký không?",
-            "a": "Không. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn — không có gì để tải xuống hay cài đặt, và không cần tài khoản hay đăng ký."
+            "a": "Không. PDFConvertMe chạy trong trình duyệt của bạn — không có gì để tải xuống hay cài đặt, và không cần tài khoản hay đăng ký."
           },
           {
             "q": "Có giới hạn kích thước tệp không?",
@@ -978,11 +991,11 @@
           },
           {
             "q": "Nó có hoạt động trên Windows, Mac và di động không?",
-            "a": "Có. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn, vì vậy nó hoạt động trên mọi hệ điều hành hoặc thiết bị – Windows, Mac, Linux, Android và iOS."
+            "a": "Có. PDFConvertMe chạy trong trình duyệt của bạn, vì vậy nó hoạt động trên mọi hệ điều hành hoặc thiết bị – Windows, Mac, Linux, Android và iOS."
           },
           {
             "q": "Tôi có cần cài đặt gì hoặc đăng ký không?",
-            "a": "Không. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn — không có gì để tải xuống hay cài đặt, và không cần tài khoản hay đăng ký."
+            "a": "Không. PDFConvertMe chạy trong trình duyệt của bạn — không có gì để tải xuống hay cài đặt, và không cần tài khoản hay đăng ký."
           },
           {
             "q": "Có giới hạn kích thước tệp không?",
@@ -1131,11 +1144,11 @@
           },
           {
             "q": "Nó có hoạt động trên Windows, Mac và di động không?",
-            "a": "Có. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn, vì vậy nó hoạt động trên mọi hệ điều hành hoặc thiết bị – Windows, Mac, Linux, Android và iOS."
+            "a": "Có. PDFConvertMe chạy trong trình duyệt của bạn, vì vậy nó hoạt động trên mọi hệ điều hành hoặc thiết bị – Windows, Mac, Linux, Android và iOS."
           },
           {
             "q": "Tôi có cần cài đặt gì hoặc đăng ký không?",
-            "a": "Không. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn — không có gì để tải xuống hay cài đặt, và không cần tài khoản hay đăng ký."
+            "a": "Không. PDFConvertMe chạy trong trình duyệt của bạn — không có gì để tải xuống hay cài đặt, và không cần tài khoản hay đăng ký."
           },
           {
             "q": "Có giới hạn kích thước tệp không?",
@@ -1283,11 +1296,11 @@
           },
           {
             "q": "Nó có hoạt động trên Windows, Mac và di động không?",
-            "a": "Có. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn, vì vậy nó hoạt động trên mọi hệ điều hành hoặc thiết bị – Windows, Mac, Linux, Android và iOS."
+            "a": "Có. PDFConvertMe chạy trong trình duyệt của bạn, vì vậy nó hoạt động trên mọi hệ điều hành hoặc thiết bị – Windows, Mac, Linux, Android và iOS."
           },
           {
             "q": "Tôi có cần cài đặt gì hoặc đăng ký không?",
-            "a": "Không. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn — không có gì để tải xuống hay cài đặt, và không cần tài khoản hay đăng ký."
+            "a": "Không. PDFConvertMe chạy trong trình duyệt của bạn — không có gì để tải xuống hay cài đặt, và không cần tài khoản hay đăng ký."
           },
           {
             "q": "Có giới hạn kích thước tệp không?",
@@ -1436,11 +1449,11 @@
           },
           {
             "q": "Nó có hoạt động trên Windows, Mac và di động không?",
-            "a": "Có. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn, vì vậy nó hoạt động trên mọi hệ điều hành hoặc thiết bị – Windows, Mac, Linux, Android và iOS."
+            "a": "Có. PDFConvertMe chạy trong trình duyệt của bạn, vì vậy nó hoạt động trên mọi hệ điều hành hoặc thiết bị – Windows, Mac, Linux, Android và iOS."
           },
           {
             "q": "Tôi có cần cài đặt gì hoặc đăng ký không?",
-            "a": "Không. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn — không có gì để tải xuống hay cài đặt, và không cần tài khoản hay đăng ký."
+            "a": "Không. PDFConvertMe chạy trong trình duyệt của bạn — không có gì để tải xuống hay cài đặt, và không cần tài khoản hay đăng ký."
           },
           {
             "q": "Có giới hạn kích thước tệp không?",
@@ -1588,11 +1601,11 @@
           },
           {
             "q": "Nó có hoạt động trên Windows, Mac và di động không?",
-            "a": "Có. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn, vì vậy nó hoạt động trên mọi hệ điều hành hoặc thiết bị – Windows, Mac, Linux, Android và iOS."
+            "a": "Có. PDFConvertMe chạy trong trình duyệt của bạn, vì vậy nó hoạt động trên mọi hệ điều hành hoặc thiết bị – Windows, Mac, Linux, Android và iOS."
           },
           {
             "q": "Tôi có cần cài đặt gì hoặc đăng ký không?",
-            "a": "Không. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn — không có gì để tải xuống hay cài đặt, và không cần tài khoản hay đăng ký."
+            "a": "Không. PDFConvertMe chạy trong trình duyệt của bạn — không có gì để tải xuống hay cài đặt, và không cần tài khoản hay đăng ký."
           },
           {
             "q": "Có giới hạn kích thước tệp không?",
@@ -1744,11 +1757,11 @@
           },
           {
             "q": "Nó có hoạt động trên Windows, Mac và di động không?",
-            "a": "Có. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn, vì vậy nó hoạt động trên mọi hệ điều hành hoặc thiết bị – Windows, Mac, Linux, Android và iOS."
+            "a": "Có. PDFConvertMe chạy trong trình duyệt của bạn, vì vậy nó hoạt động trên mọi hệ điều hành hoặc thiết bị – Windows, Mac, Linux, Android và iOS."
           },
           {
             "q": "Tôi có cần cài đặt gì hoặc đăng ký không?",
-            "a": "Không. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn — không có gì để tải xuống hay cài đặt, và không cần tài khoản hay đăng ký."
+            "a": "Không. PDFConvertMe chạy trong trình duyệt của bạn — không có gì để tải xuống hay cài đặt, và không cần tài khoản hay đăng ký."
           },
           {
             "q": "Có giới hạn kích thước tệp không?",
@@ -1896,11 +1909,11 @@
           },
           {
             "q": "Nó có hoạt động trên Windows, Mac và di động không?",
-            "a": "Có. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn, vì vậy nó hoạt động trên mọi hệ điều hành hoặc thiết bị – Windows, Mac, Linux, Android và iOS."
+            "a": "Có. PDFConvertMe chạy trong trình duyệt của bạn, vì vậy nó hoạt động trên mọi hệ điều hành hoặc thiết bị – Windows, Mac, Linux, Android và iOS."
           },
           {
             "q": "Tôi có cần cài đặt gì hoặc đăng ký không?",
-            "a": "Không. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn — không có gì để tải xuống hay cài đặt, và không cần tài khoản hay đăng ký."
+            "a": "Không. PDFConvertMe chạy trong trình duyệt của bạn — không có gì để tải xuống hay cài đặt, và không cần tài khoản hay đăng ký."
           },
           {
             "q": "Có giới hạn kích thước tệp không?",
@@ -2048,11 +2061,11 @@
           },
           {
             "q": "Nó có hoạt động trên Windows, Mac và di động không?",
-            "a": "Có. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn, vì vậy nó hoạt động trên mọi hệ điều hành hoặc thiết bị – Windows, Mac, Linux, Android và iOS."
+            "a": "Có. PDFConvertMe chạy trong trình duyệt của bạn, vì vậy nó hoạt động trên mọi hệ điều hành hoặc thiết bị – Windows, Mac, Linux, Android và iOS."
           },
           {
             "q": "Tôi có cần cài đặt gì hoặc đăng ký không?",
-            "a": "Không. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn — không có gì để tải xuống hay cài đặt, và không cần tài khoản hay đăng ký."
+            "a": "Không. PDFConvertMe chạy trong trình duyệt của bạn — không có gì để tải xuống hay cài đặt, và không cần tài khoản hay đăng ký."
           },
           {
             "q": "Có giới hạn kích thước tệp không?",
@@ -2204,11 +2217,11 @@
           },
           {
             "q": "Nó có hoạt động trên Windows, Mac và di động không?",
-            "a": "Có. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn, vì vậy nó hoạt động trên mọi hệ điều hành hoặc thiết bị – Windows, Mac, Linux, Android và iOS."
+            "a": "Có. PDFConvertMe chạy trong trình duyệt của bạn, vì vậy nó hoạt động trên mọi hệ điều hành hoặc thiết bị – Windows, Mac, Linux, Android và iOS."
           },
           {
             "q": "Tôi có cần cài đặt gì hoặc đăng ký không?",
-            "a": "Không. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn — không có gì để tải xuống hay cài đặt, và không cần tài khoản hay đăng ký."
+            "a": "Không. PDFConvertMe chạy trong trình duyệt của bạn — không có gì để tải xuống hay cài đặt, và không cần tài khoản hay đăng ký."
           },
           {
             "q": "Có giới hạn kích thước tệp không?",
@@ -2221,10 +2234,6 @@
           {
             "q": "Lớp và độ dày nét có được giữ không?",
             "a": "Hình học và chữ chuyển sang dưới dạng thực thể có thể chỉnh sửa tại tọa độ gốc. Màu, lớp, độ dày nét và mẫu tô được đơn giản hóa, nên bạn có thể muốn gán lại trong CAD."
-          },
-          {
-            "q": "Tôi có thể chuyển bản vẽ đã quét không?",
-            "a": "Không. Bản vẽ quét hoặc chụp là ảnh raster không có lớp vector, nên không có đường nét để trích. Bạn cần một PDF vector xuất từ phần mềm CAD hoặc thiết kế."
           }
         ]
       },
@@ -2357,11 +2366,11 @@
           },
           {
             "q": "Nó có hoạt động trên Windows, Mac và di động không?",
-            "a": "Có. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn, vì vậy nó hoạt động trên mọi hệ điều hành hoặc thiết bị – Windows, Mac, Linux, Android và iOS."
+            "a": "Có. PDFConvertMe chạy trong trình duyệt của bạn, vì vậy nó hoạt động trên mọi hệ điều hành hoặc thiết bị – Windows, Mac, Linux, Android và iOS."
           },
           {
             "q": "Tôi có cần cài đặt gì hoặc đăng ký không?",
-            "a": "Không. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn — không có gì để tải xuống hay cài đặt, và không cần tài khoản hay đăng ký."
+            "a": "Không. PDFConvertMe chạy trong trình duyệt của bạn — không có gì để tải xuống hay cài đặt, và không cần tài khoản hay đăng ký."
           },
           {
             "q": "Có giới hạn kích thước tệp không?",
@@ -2509,19 +2518,15 @@
           },
           {
             "q": "Nó có hoạt động trên Windows, Mac và di động không?",
-            "a": "Có. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn, vì vậy nó hoạt động trên mọi hệ điều hành hoặc thiết bị – Windows, Mac, Linux, Android và iOS."
+            "a": "Có. PDFConvertMe chạy trong trình duyệt của bạn, vì vậy nó hoạt động trên mọi hệ điều hành hoặc thiết bị – Windows, Mac, Linux, Android và iOS."
           },
           {
             "q": "Tôi có cần cài đặt gì hoặc đăng ký không?",
-            "a": "Không. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn — không có gì để tải xuống hay cài đặt, và không cần tài khoản hay đăng ký."
+            "a": "Không. PDFConvertMe chạy trong trình duyệt của bạn — không có gì để tải xuống hay cài đặt, và không cần tài khoản hay đăng ký."
           },
           {
             "q": "Có giới hạn kích thước tệp không?",
             "a": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
-          },
-          {
-            "q": "Làm phẳng thực sự làm gì?",
-            "a": "Nó hợp nhất các trường biểu mẫu tương tác vào chính trang, nên nội dung trông giống hệt nhau ở mọi nơi và không còn chỉnh sửa hay điền được nữa."
           },
           {
             "q": "Sau đó tôi còn chỉnh sửa biểu mẫu được không?",
@@ -2662,19 +2667,15 @@
           },
           {
             "q": "Nó có hoạt động trên Windows, Mac và di động không?",
-            "a": "Có. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn, vì vậy nó hoạt động trên mọi hệ điều hành hoặc thiết bị – Windows, Mac, Linux, Android và iOS."
+            "a": "Có. PDFConvertMe chạy trong trình duyệt của bạn, vì vậy nó hoạt động trên mọi hệ điều hành hoặc thiết bị – Windows, Mac, Linux, Android và iOS."
           },
           {
             "q": "Tôi có cần cài đặt gì hoặc đăng ký không?",
-            "a": "Không. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn — không có gì để tải xuống hay cài đặt, và không cần tài khoản hay đăng ký."
+            "a": "Không. PDFConvertMe chạy trong trình duyệt của bạn — không có gì để tải xuống hay cài đặt, và không cần tài khoản hay đăng ký."
           },
           {
             "q": "Có giới hạn kích thước tệp không?",
             "a": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
-          },
-          {
-            "q": "Làm sao để chọn trang cần giữ?",
-            "a": "Nhập số trang bắt đầu từ 1, cách nhau bằng dấu phẩy, và trộn dải như 8-10. Chỉ những trang bạn liệt kê được giữ; phần còn lại bị loại."
           },
           {
             "q": "Nếu tôi muốn xóa trang thì sao?",
@@ -2815,11 +2816,11 @@
           },
           {
             "q": "Nó có hoạt động trên Windows, Mac và di động không?",
-            "a": "Có. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn, vì vậy nó hoạt động trên mọi hệ điều hành hoặc thiết bị – Windows, Mac, Linux, Android và iOS."
+            "a": "Có. PDFConvertMe chạy trong trình duyệt của bạn, vì vậy nó hoạt động trên mọi hệ điều hành hoặc thiết bị – Windows, Mac, Linux, Android và iOS."
           },
           {
             "q": "Tôi có cần cài đặt gì hoặc đăng ký không?",
-            "a": "Không. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn — không có gì để tải xuống hay cài đặt, và không cần tài khoản hay đăng ký."
+            "a": "Không. PDFConvertMe chạy trong trình duyệt của bạn — không có gì để tải xuống hay cài đặt, và không cần tài khoản hay đăng ký."
           },
           {
             "q": "Có giới hạn kích thước tệp không?",
@@ -2835,7 +2836,7 @@
           },
           {
             "q": "Nó có hỗ trợ ngôn ngữ khác không?",
-            "a": "Có. Hình mờ hoạt động với mọi hệ chữ, kể cả tiếng Trung và các văn bản không phải Latinh khác."
+            "a": "Có. Hình mờ hỗ trợ ký tự Latinh, Kirin, Hy Lạp, tiếng Việt và tiếng Trung."
           }
         ]
       },
@@ -2967,11 +2968,11 @@
           },
           {
             "q": "Nó có hoạt động trên Windows, Mac và di động không?",
-            "a": "Có. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn, vì vậy nó hoạt động trên mọi hệ điều hành hoặc thiết bị – Windows, Mac, Linux, Android và iOS."
+            "a": "Có. PDFConvertMe chạy trong trình duyệt của bạn, vì vậy nó hoạt động trên mọi hệ điều hành hoặc thiết bị – Windows, Mac, Linux, Android và iOS."
           },
           {
             "q": "Tôi có cần cài đặt gì hoặc đăng ký không?",
-            "a": "Không. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn — không có gì để tải xuống hay cài đặt, và không cần tài khoản hay đăng ký."
+            "a": "Không. PDFConvertMe chạy trong trình duyệt của bạn — không có gì để tải xuống hay cài đặt, và không cần tài khoản hay đăng ký."
           },
           {
             "q": "Có giới hạn kích thước tệp không?",
@@ -3127,7 +3128,7 @@
           },
           {
             "q": "Tôi có cần cài đặt gì hoặc đăng ký không?",
-            "a": "Không. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn — không có gì để tải xuống hay cài đặt, và không cần tài khoản hay đăng ký."
+            "a": "Không. PDFConvertMe chạy trong trình duyệt của bạn — không có gì để tải xuống hay cài đặt, và không cần tài khoản hay đăng ký."
           },
           {
             "q": "Có giới hạn kích thước tệp không?",
@@ -3271,7 +3272,7 @@
           },
           {
             "q": "Tôi có cần cài đặt gì hoặc đăng ký không?",
-            "a": "Không. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn — không có gì để tải xuống hay cài đặt, và không cần tài khoản hay đăng ký."
+            "a": "Không. PDFConvertMe chạy trong trình duyệt của bạn — không có gì để tải xuống hay cài đặt, và không cần tài khoản hay đăng ký."
           },
           {
             "q": "Có giới hạn kích thước tệp không?",
@@ -3415,7 +3416,7 @@
           },
           {
             "q": "Tôi có cần cài đặt gì hoặc đăng ký không?",
-            "a": "Không. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn — không có gì để tải xuống hay cài đặt, và không cần tài khoản hay đăng ký."
+            "a": "Không. PDFConvertMe chạy trong trình duyệt của bạn — không có gì để tải xuống hay cài đặt, và không cần tài khoản hay đăng ký."
           },
           {
             "q": "Có giới hạn kích thước tệp không?",
@@ -3560,7 +3561,7 @@
           },
           {
             "q": "Tôi có cần cài đặt gì hoặc đăng ký không?",
-            "a": "Không. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn — không có gì để tải xuống hay cài đặt, và không cần tài khoản hay đăng ký."
+            "a": "Không. PDFConvertMe chạy trong trình duyệt của bạn — không có gì để tải xuống hay cài đặt, và không cần tài khoản hay đăng ký."
           },
           {
             "q": "Có giới hạn kích thước tệp không?",
@@ -3705,7 +3706,7 @@
           },
           {
             "q": "Tôi có cần cài đặt gì hoặc đăng ký không?",
-            "a": "Không. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn — không có gì để tải xuống hay cài đặt, và không cần tài khoản hay đăng ký."
+            "a": "Không. PDFConvertMe chạy trong trình duyệt của bạn — không có gì để tải xuống hay cài đặt, và không cần tài khoản hay đăng ký."
           },
           {
             "q": "Có giới hạn kích thước tệp không?",
