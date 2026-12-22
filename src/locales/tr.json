@@ -640,6 +640,98 @@
           {
             "q": "Windows, Mac ve mobil cihazlarda çalışır mı?",
             "a": "Evet. PDFConvertMe tamamen tarayıcınızda çalışır, bu nedenle herhangi bir işletim sistemi veya cihazda — Windows, Mac, Linux, Android ve iOS — çalışır."
+          },
+          {
+            "q": "Taranmış bir PDF'i dönüştürebilir miyim?",
+            "a": "Dönüştürücü dijital, metin tabanlı PDF'ler ile en iyi şekilde çalışır. Taranmış veya yalnızca görüntü içeren PDF'lerin metin katmanı yoktur, bu nedenle henüz dönüştürülemeyebilirler — OCR desteği planlanıyor."
+          },
+          {
+            "q": "Dönüştürebileceğim PDF sayısında bir sınır var mı?",
+            "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+          },
+          {
+            "q": "Hangi biçimi alırım?",
+            "a": "Microsoft PowerPoint, Google Slaytlar, Apple Keynote ve LibreOffice Impress'te açılan standart bir .pptx dosyası alırsınız."
+          },
+          {
+            "q": "Görseller ve düzen aktarılır mı?",
+            "a": "Metin, düzenlenebilir slaytlara temiz aktarılır. Karmaşık grafikler ve tam konumlandırma biraz kayabilir ve PowerPoint'te düzeltilebilir."
+          },
+          {
+            "q": "Sayfa başına bir slayt mı?",
+            "a": "Evet. PDF'in her sayfası, orijinal belgeyle aynı sırada kendi slaytı olur."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Neden PDFConvertMe",
+        "intro": "Ücretsiz PDF'ten PowerPoint'e dönüştürücümüz PDF'inizin her sayfasını düzenlenebilir bir slayta dönüştürür — saniyeler içinde, doğrudan tarayıcınızda, hiçbir şey kurmadan ve dosyanızı asla paylaşmadan.",
+        "items": [
+          {
+            "title": "Gizli ve güvenli",
+            "text": "Her yükleme şifreli (SSL) bir bağlantı üzerinden geçer ve birkaç saat içinde otomatik olarak silinir. Dosyalarınızı kimse incelemez."
+          },
+          {
+            "title": "Hızlı ve doğru",
+            "text": "Dönüştürmeler saniyeler içinde biter ve tablolarınızı, düzeninizi ve biçimlendirmenizi mümkün olduğunca sadık biçimde korur."
+          },
+          {
+            "title": "Tamamen ücretsiz",
+            "text": "Her araç ücretsizdir — kayıt yok, abonelik yok, filigran yok ve gizli sınır yok."
+          },
+          {
+            "title": "Her cihazda çalışır",
+            "text": "PDFConvertMe tarayıcınızda çalışır, bu yüzden Windows, Mac, Linux, Android ve iOS'ta çalışır — hiçbir şey kurmadan."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Yaygın kullanım alanları",
+        "items": [
+          {
+            "title": "Eski sunuları yeniden kullan",
+            "text": "Yalnızca PDF olarak duran bir sunuyu kurtarın ve metni, düzeni ve notları PowerPoint'te yeniden düzenleyin."
+          },
+          {
+            "title": "Raporlardan oluştur",
+            "text": "Bir raporu, tek sayfayı veya özeti; sunmak ya da uyarlamak için düzenlenebilir slaytlara dönüştürün."
+          },
+          {
+            "title": "Öğretim ve eğitim",
+            "text": "Belgeleri veya basılı slaytları; bir sonraki ders ya da atölye için düzenlenebilir bir sunuya geri dönüştürün."
+          },
+          {
+            "title": "Sunumlar ve teklifler",
+            "text": "PDF olarak paylaşılan bir sunumu veya teklifi sıfırdan yeniden kurmadan düzenleyin."
+          },
+          {
+            "title": "Hızlı düzenlemeler",
+            "text": "Yalnızca PDF olarak duran bir slayttaki yazım hatasını, tarihi veya rakamı düzeltin."
+          },
+          {
+            "title": "Çeviri",
+            "text": "Slayt metnini PowerPoint'e aktarın ki çevrilebilsin veya yerelleştirilebilsin."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "İpuçları ve sınırlamalar",
+        "items": [
+          {
+            "title": "Dijital PDF'lerle en iyi sonucu verir",
+            "text": "Araç, metin tabanlı dijital PDF'lerle en iyi şekilde çalışır. Taranmış veya yalnızca görüntü içeren PDF'lerin metin katmanı yoktur, bu yüzden henüz dönüştürülemeyebilir — OCR desteği planlanıyor."
+          },
+          {
+            "title": "Dosya boyutu",
+            "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+          },
+          {
+            "title": "Dosyalarınız silinir",
+            "text": "Yüklenen dosyalar aktarım sırasında şifrelenir ve birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+          },
+          {
+            "title": "Ne aktarılır",
+            "text": "Her sayfanın metni kendi düzenlenebilir slaytına yerleştirilir. Karmaşık grafikler ve kesin konumlandırma sonrasında biraz ayar gerektirebilir."
           }
         ]
       }

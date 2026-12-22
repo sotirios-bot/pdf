@@ -640,6 +640,98 @@
           {
             "q": "Funziona su Windows, Mac e dispositivi mobili?",
             "a": "Sì. PDFConvertMe funziona interamente nel tuo browser, quindi funziona su qualsiasi sistema operativo o dispositivo: Windows, Mac, Linux, Android e iOS."
+          },
+          {
+            "q": "Devo installare qualcosa o registrarmi?",
+            "a": "No. PDFConvertMe gira interamente nel tuo browser: non c'è nulla da scaricare o installare e non serve alcun account né registrazione."
+          },
+          {
+            "q": "C'è un limite di dimensione del file?",
+            "a": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
+          },
+          {
+            "q": "Che formato ottengo?",
+            "a": "Ottieni un file .pptx standard che si apre in Microsoft PowerPoint, Google Presentazioni, Apple Keynote e LibreOffice Impress."
+          },
+          {
+            "q": "Immagini e layout vengono riportati?",
+            "a": "Il testo arriva pulito su slide modificabili. Grafiche complesse e posizionamento esatto possono spostarsi un po' e si sistemano in PowerPoint."
+          },
+          {
+            "q": "Una slide per pagina?",
+            "a": "Sì. Ogni pagina del PDF diventa la sua slide, nello stesso ordine del documento originale."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Perché usare PDFConvertMe",
+        "intro": "Il nostro convertitore gratuito da PDF a PowerPoint trasforma ogni pagina del tuo PDF in una slide modificabile — in pochi secondi, direttamente nel browser, senza installare nulla e senza condividere il tuo file.",
+        "items": [
+          {
+            "title": "Privato e sicuro",
+            "text": "Ogni caricamento viaggia su una connessione cifrata (SSL) e viene eliminato automaticamente entro poche ore. Nessuno esamina i tuoi file."
+          },
+          {
+            "title": "Veloce e preciso",
+            "text": "Le conversioni finiscono in pochi secondi e conservano tabelle, impaginazione e formattazione il più fedelmente possibile."
+          },
+          {
+            "title": "Completamente gratis",
+            "text": "Ogni strumento è gratis, senza registrazione, senza abbonamento, senza filigrane e senza limiti nascosti."
+          },
+          {
+            "title": "Funziona su ogni dispositivo",
+            "text": "PDFConvertMe gira nel tuo browser, quindi funziona su Windows, Mac, Linux, Android e iOS, senza installare nulla."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Casi d'uso comuni",
+        "items": [
+          {
+            "title": "Riusare vecchie presentazioni",
+            "text": "Recupera una presentazione che hai solo in PDF e modifica di nuovo testo, layout e note in PowerPoint."
+          },
+          {
+            "title": "Creare dai report",
+            "text": "Trasforma un report, una pagina singola o un brief in slide modificabili da presentare o adattare."
+          },
+          {
+            "title": "Didattica e formazione",
+            "text": "Riconverti dispense o slide stampate in una presentazione modificabile per la tua prossima lezione o workshop."
+          },
+          {
+            "title": "Pitch e proposte",
+            "text": "Modifica un pitch o una proposta condivisa in PDF senza ricostruirla da zero."
+          },
+          {
+            "title": "Modifiche rapide",
+            "text": "Correggi un refuso, una data o un numero su una slide che hai solo in PDF."
+          },
+          {
+            "title": "Traduzione",
+            "text": "Porta il testo delle slide in PowerPoint così da tradurlo o localizzarlo."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Consigli e limiti",
+        "items": [
+          {
+            "title": "Ideale con i PDF digitali",
+            "text": "Lo strumento funziona meglio con i PDF digitali basati su testo. I PDF scansionati o composti solo da immagini non hanno un livello di testo, quindi potrebbero non convertirsi ancora — il supporto OCR è previsto."
+          },
+          {
+            "title": "Dimensione del file",
+            "text": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
+          },
+          {
+            "title": "I tuoi file vengono eliminati",
+            "text": "I file caricati sono cifrati durante il trasferimento ed eliminati automaticamente dai nostri server entro poche ore."
+          },
+          {
+            "title": "Cosa viene trasferito",
+            "text": "Il testo di ogni pagina viene messo sulla sua slide modificabile. Grafiche complesse e posizionamento preciso potrebbero richiedere un piccolo aggiustamento dopo."
           }
         ]
       }

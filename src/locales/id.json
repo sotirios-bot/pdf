@@ -640,6 +640,98 @@
           {
             "q": "Apakah berfungsi di Windows, Mac, dan ponsel?",
             "a": "Ya. PDFConvertMe berjalan sepenuhnya di browser Anda, jadi berfungsi di sistem operasi atau perangkat apa pun – Windows, Mac, Linux, Android, dan iOS."
+          },
+          {
+            "q": "Apakah saya perlu memasang sesuatu atau mendaftar?",
+            "a": "Tidak. PDFConvertMe berjalan sepenuhnya di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
+          },
+          {
+            "q": "Apakah ada batas ukuran berkas?",
+            "a": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+          },
+          {
+            "q": "Format apa yang saya dapat?",
+            "a": "Anda mendapat berkas .pptx standar yang bisa dibuka di Microsoft PowerPoint, Google Slides, Apple Keynote, dan LibreOffice Impress."
+          },
+          {
+            "q": "Apakah gambar dan tata letak ikut terbawa?",
+            "a": "Teks terbawa rapi di slide yang bisa diedit. Grafik kompleks dan posisi persis mungkin sedikit bergeser dan bisa dirapikan di PowerPoint."
+          },
+          {
+            "q": "Satu slide per halaman?",
+            "a": "Ya. Setiap halaman PDF menjadi slide-nya sendiri, dalam urutan yang sama dengan dokumen asli."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Mengapa memakai PDFConvertMe",
+        "intro": "Konverter PDF ke PowerPoint gratis kami mengubah setiap halaman PDF Anda menjadi slide yang bisa diedit — dalam hitungan detik, langsung di peramban, tanpa memasang apa pun dan tanpa membagikan berkas Anda.",
+        "items": [
+          {
+            "title": "Privat dan aman",
+            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau berkas Anda."
+          },
+          {
+            "title": "Cepat dan akurat",
+            "text": "Konversi selesai dalam hitungan detik dan mempertahankan tabel, tata letak, dan format Anda sesetia mungkin."
+          },
+          {
+            "title": "Sepenuhnya gratis",
+            "text": "Setiap alat gratis tanpa pendaftaran, tanpa langganan, tanpa tanda air, dan tanpa batas tersembunyi."
+          },
+          {
+            "title": "Berfungsi di semua perangkat",
+            "text": "PDFConvertMe berjalan di peramban Anda, jadi berfungsi di Windows, Mac, Linux, Android, dan iOS — tanpa memasang apa pun."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Kasus penggunaan umum",
+        "items": [
+          {
+            "title": "Gunakan ulang deck lama",
+            "text": "Pulihkan presentasi yang hanya Anda miliki sebagai PDF dan edit lagi teks, tata letak, dan catatannya di PowerPoint."
+          },
+          {
+            "title": "Bangun dari laporan",
+            "text": "Ubah laporan, satu halaman, atau ringkasan menjadi slide yang bisa diedit untuk dipresentasikan atau diadaptasi."
+          },
+          {
+            "title": "Mengajar dan pelatihan",
+            "text": "Ubah handout atau slide cetak kembali menjadi deck yang bisa diedit untuk kelas atau workshop berikutnya."
+          },
+          {
+            "title": "Pitch dan proposal",
+            "text": "Edit pitch atau proposal yang dibagikan sebagai PDF tanpa membangunnya dari awal."
+          },
+          {
+            "title": "Edit cepat",
+            "text": "Perbaiki salah ketik, tanggal, atau angka pada slide yang hanya Anda miliki sebagai PDF."
+          },
+          {
+            "title": "Penerjemahan",
+            "text": "Masukkan teks slide ke PowerPoint agar bisa diterjemahkan atau dilokalkan."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips dan batasan",
+        "items": [
+          {
+            "title": "Terbaik dengan PDF digital",
+            "text": "Alat ini bekerja paling baik dengan PDF digital berbasis teks. PDF hasil pindaian atau hanya gambar tidak memiliki lapisan teks, jadi mungkin belum bisa dikonversi — dukungan OCR sedang direncanakan."
+          },
+          {
+            "title": "Ukuran berkas",
+            "text": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+          },
+          {
+            "title": "Berkas Anda dihapus",
+            "text": "Berkas yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+          },
+          {
+            "title": "Yang ditransfer",
+            "text": "Teks dari tiap halaman ditempatkan di slide-nya sendiri yang bisa diedit. Grafik kompleks dan posisi presisi mungkin perlu sedikit disesuaikan setelahnya."
           }
         ]
       }

@@ -640,6 +640,98 @@
           {
             "q": "Czy działa na Windows, Mac i urządzeniach mobilnych?",
             "a": "Tak. PDFConvertMe działa w całości w Twojej przeglądarce, więc działa w każdym systemie operacyjnym i na każdym urządzeniu – Windows, Mac, Linux, Android i iOS."
+          },
+          {
+            "q": "Czy muszę coś instalować lub się rejestrować?",
+            "a": "Nie. PDFConvertMe działa w całości w Twojej przeglądarce – nie ma nic do pobrania ani instalowania, a konto ani rejestracja nie są wymagane."
+          },
+          {
+            "q": "Czy jest limit rozmiaru pliku?",
+            "a": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+          },
+          {
+            "q": "Jaki format otrzymam?",
+            "a": "Otrzymasz standardowy plik .pptx, który otwiera się w Microsoft PowerPoint, Prezentacjach Google, Apple Keynote i LibreOffice Impress."
+          },
+          {
+            "q": "Czy obrazy i układ zostaną przeniesione?",
+            "a": "Tekst trafia czysto na edytowalne slajdy. Złożona grafika i dokładne pozycjonowanie mogą się nieco przesunąć i można je poprawić w PowerPoincie."
+          },
+          {
+            "q": "Czy jeden slajd na stronę?",
+            "a": "Tak. Każda strona PDF staje się własnym slajdem, w tej samej kolejności co oryginalny dokument."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Dlaczego warto wybrać PDFConvertMe",
+        "intro": "Nasz darmowy konwerter PDF na PowerPoint zamienia każdą stronę Twojego PDF w edytowalny slajd — w kilka sekund, prosto w przeglądarce, bez instalowania czegokolwiek i bez udostępniania Twojego pliku.",
+        "items": [
+          {
+            "title": "Prywatnie i bezpiecznie",
+            "text": "Każdy plik jest przesyłany szyfrowanym połączeniem (SSL) i automatycznie usuwany w ciągu kilku godzin. Nikt nie przegląda Twoich plików."
+          },
+          {
+            "title": "Szybko i dokładnie",
+            "text": "Konwersje kończą się w kilka sekund i zachowują tabele, układ i formatowanie tak wiernie, jak to możliwe."
+          },
+          {
+            "title": "Całkowicie za darmo",
+            "text": "Każde narzędzie jest darmowe – bez rejestracji, bez subskrypcji, bez znaków wodnych i bez ukrytych limitów."
+          },
+          {
+            "title": "Działa na każdym urządzeniu",
+            "text": "PDFConvertMe działa w przeglądarce, więc działa w systemach Windows, Mac, Linux, Android i iOS – bez instalowania czegokolwiek."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Typowe zastosowania",
+        "items": [
+          {
+            "title": "Ponowne użycie prezentacji",
+            "text": "Odzyskaj prezentację, którą masz tylko w PDF, i ponownie edytuj tekst, układ i notatki w PowerPoincie."
+          },
+          {
+            "title": "Tworzenie z raportów",
+            "text": "Zamień raport, jednostronicówkę lub brief w edytowalne slajdy do prezentacji lub adaptacji."
+          },
+          {
+            "title": "Nauczanie i szkolenia",
+            "text": "Przekształć materiały lub wydrukowane slajdy z powrotem w edytowalną prezentację na kolejne zajęcia lub warsztaty."
+          },
+          {
+            "title": "Oferty i pitche",
+            "text": "Edytuj pitch lub ofertę udostępnioną w PDF bez budowania jej od nowa."
+          },
+          {
+            "title": "Szybkie poprawki",
+            "text": "Popraw literówkę, datę lub liczbę na slajdzie, który masz tylko w PDF."
+          },
+          {
+            "title": "Tłumaczenie",
+            "text": "Przenieś tekst slajdów do PowerPointa, aby go przetłumaczyć lub zlokalizować."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Wskazówki i ograniczenia",
+        "items": [
+          {
+            "title": "Najlepiej z cyfrowymi plikami PDF",
+            "text": "Narzędzie działa najlepiej z cyfrowymi plikami PDF opartymi na tekście. Zeskanowane lub wyłącznie obrazowe pliki PDF nie mają warstwy tekstowej, więc mogą się jeszcze nie konwertować — obsługa OCR jest planowana."
+          },
+          {
+            "title": "Rozmiar pliku",
+            "text": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+          },
+          {
+            "title": "Twoje pliki są usuwane",
+            "text": "Przesłane pliki są szyfrowane podczas przesyłania i automatycznie usuwane z naszych serwerów w ciągu kilku godzin."
+          },
+          {
+            "title": "Co jest przenoszone",
+            "text": "Tekst z każdej strony trafia na własny edytowalny slajd. Złożona grafika i dokładne pozycjonowanie mogą wymagać drobnej korekty później."
           }
         ]
       }

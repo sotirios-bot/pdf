@@ -640,6 +640,98 @@
           {
             "q": "Funktioniert es auf Windows, Mac und Mobilgeräten?",
             "a": "Ja. PDFConvertMe läuft vollständig in Ihrem Browser und funktioniert daher auf jedem Betriebssystem und Gerät – Windows, Mac, Linux, Android und iOS."
+          },
+          {
+            "q": "Muss ich etwas installieren oder mich registrieren?",
+            "a": "Nein. PDFConvertMe läuft vollständig in Ihrem Browser – es gibt nichts herunterzuladen oder zu installieren, und es ist kein Konto und keine Registrierung erforderlich."
+          },
+          {
+            "q": "Gibt es eine Dateigrößenbeschränkung?",
+            "a": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
+          },
+          {
+            "q": "Welches Format erhalte ich?",
+            "a": "Sie erhalten eine Standard-.pptx-Datei, die sich in Microsoft PowerPoint, Google Präsentationen, Apple Keynote und LibreOffice Impress öffnen lässt."
+          },
+          {
+            "q": "Werden Bilder und Layout übernommen?",
+            "a": "Text wird sauber auf bearbeitbare Folien übernommen. Komplexe Grafiken und die exakte Positionierung können sich etwas verschieben und lassen sich in PowerPoint nacharbeiten."
+          },
+          {
+            "q": "Eine Folie pro Seite?",
+            "a": "Ja. Jede Seite des PDFs wird zu einer eigenen Folie, in derselben Reihenfolge wie das Originaldokument."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Warum PDFConvertMe",
+        "intro": "Unser kostenloser PDF-zu-PowerPoint-Konverter macht aus jeder Seite Ihres PDFs eine bearbeitbare Folie — in Sekunden, direkt im Browser, ohne Installation und ohne Ihre Datei je weiterzugeben.",
+        "items": [
+          {
+            "title": "Privat und sicher",
+            "text": "Jeder Upload läuft über eine verschlüsselte (SSL) Verbindung und wird innerhalb weniger Stunden automatisch gelöscht. Niemand sieht Ihre Dateien ein."
+          },
+          {
+            "title": "Schnell und genau",
+            "text": "Konvertierungen sind in Sekunden fertig und erhalten Ihre Tabellen, Ihr Layout und Ihre Formatierung so originalgetreu wie möglich."
+          },
+          {
+            "title": "Völlig kostenlos",
+            "text": "Jedes Werkzeug ist kostenlos – ohne Registrierung, ohne Abonnement, ohne Wasserzeichen und ohne versteckte Grenzen."
+          },
+          {
+            "title": "Funktioniert auf jedem Gerät",
+            "text": "PDFConvertMe läuft in Ihrem Browser und funktioniert daher unter Windows, Mac, Linux, Android und iOS – ganz ohne Installation."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Häufige Anwendungsfälle",
+        "items": [
+          {
+            "title": "Alte Präsentationen wiederverwenden",
+            "text": "Holen Sie eine nur als PDF vorhandene Präsentation zurück und bearbeiten Sie Text, Layout und Notizen wieder in PowerPoint."
+          },
+          {
+            "title": "Aus Berichten erstellen",
+            "text": "Machen Sie aus einem Bericht, Einseiter oder Kurzpapier bearbeitbare Folien zum Präsentieren oder Anpassen."
+          },
+          {
+            "title": "Lehre und Training",
+            "text": "Wandeln Sie Handouts oder gedruckte Folien wieder in ein bearbeitbares Deck für Ihren nächsten Kurs oder Workshop um."
+          },
+          {
+            "title": "Pitches und Angebote",
+            "text": "Bearbeiten Sie einen als PDF geteilten Pitch oder ein Angebot, ohne es neu aufzubauen."
+          },
+          {
+            "title": "Schnelle Korrekturen",
+            "text": "Beheben Sie einen Tippfehler, ein Datum oder eine Zahl auf einer Folie, die Sie nur als PDF haben."
+          },
+          {
+            "title": "Übersetzung",
+            "text": "Bringen Sie den Folientext in PowerPoint, damit er übersetzt oder lokalisiert werden kann."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tipps und Grenzen",
+        "items": [
+          {
+            "title": "Am besten mit digitalen PDFs",
+            "text": "Das Werkzeug funktioniert am besten mit digitalen, textbasierten PDFs. Gescannte oder reine Bild-PDFs haben keine Textebene und lassen sich daher möglicherweise noch nicht konvertieren – OCR-Unterstützung ist geplant."
+          },
+          {
+            "title": "Dateigröße",
+            "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
+          },
+          {
+            "title": "Ihre Dateien werden gelöscht",
+            "text": "Hochgeladene Dateien werden bei der Übertragung verschlüsselt und innerhalb weniger Stunden automatisch von unseren Servern gelöscht."
+          },
+          {
+            "title": "Was übertragen wird",
+            "text": "Der Text jeder Seite wird auf eine eigene bearbeitbare Folie gesetzt. Komplexe Grafiken und die genaue Positionierung erfordern danach eventuell eine kleine Anpassung."
           }
         ]
       }

@@ -640,6 +640,98 @@
           {
             "q": "Nó có hoạt động trên Windows, Mac và di động không?",
             "a": "Có. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn, vì vậy nó hoạt động trên mọi hệ điều hành hoặc thiết bị – Windows, Mac, Linux, Android và iOS."
+          },
+          {
+            "q": "Tôi có cần cài đặt gì hoặc đăng ký không?",
+            "a": "Không. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn — không có gì để tải xuống hay cài đặt, và không cần tài khoản hay đăng ký."
+          },
+          {
+            "q": "Có giới hạn kích thước tệp không?",
+            "a": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
+          },
+          {
+            "q": "Tôi nhận được định dạng nào?",
+            "a": "Bạn nhận được tệp .pptx tiêu chuẩn, mở được trong Microsoft PowerPoint, Google Trang trình bày, Apple Keynote và LibreOffice Impress."
+          },
+          {
+            "q": "Hình ảnh và bố cục có được chuyển không?",
+            "a": "Văn bản chuyển sang gọn gàng trên các slide có thể chỉnh sửa. Đồ họa phức tạp và vị trí chính xác có thể xê dịch chút ít và có thể chỉnh trong PowerPoint."
+          },
+          {
+            "q": "Một slide cho mỗi trang?",
+            "a": "Có. Mỗi trang của PDF trở thành một slide riêng, theo đúng thứ tự của tài liệu gốc."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Vì sao chọn PDFConvertMe",
+        "intro": "Trình chuyển đổi PDF sang PowerPoint miễn phí của chúng tôi biến mỗi trang PDF của bạn thành một trang chiếu có thể chỉnh sửa — trong vài giây, ngay trong trình duyệt, không cần cài đặt gì và không bao giờ chia sẻ tệp của bạn.",
+        "items": [
+          {
+            "title": "Riêng tư và an toàn",
+            "text": "Mỗi lần tải lên đều đi qua kết nối được mã hóa (SSL) và tự động bị xóa trong vài giờ. Không ai xem tệp của bạn."
+          },
+          {
+            "title": "Nhanh và chính xác",
+            "text": "Các lần chuyển đổi hoàn tất trong vài giây và giữ nguyên bảng, bố cục và định dạng của bạn trung thực nhất có thể."
+          },
+          {
+            "title": "Hoàn toàn miễn phí",
+            "text": "Mọi công cụ đều miễn phí, không cần đăng ký, không đăng ký thuê bao, không hình mờ và không giới hạn ẩn."
+          },
+          {
+            "title": "Hoạt động trên mọi thiết bị",
+            "text": "PDFConvertMe chạy trong trình duyệt của bạn, nên hoạt động trên Windows, Mac, Linux, Android và iOS — không cần cài đặt gì."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Các trường hợp sử dụng phổ biến",
+        "items": [
+          {
+            "title": "Dùng lại bản trình chiếu cũ",
+            "text": "Khôi phục một bài trình bày bạn chỉ còn dưới dạng PDF và chỉnh lại văn bản, bố cục và ghi chú trong PowerPoint."
+          },
+          {
+            "title": "Dựng từ báo cáo",
+            "text": "Biến một báo cáo, trang tóm tắt hoặc bản tóm lược thành các trang chiếu có thể chỉnh sửa để trình bày hoặc chỉnh."
+          },
+          {
+            "title": "Giảng dạy và đào tạo",
+            "text": "Chuyển tài liệu phát tay hoặc slide in thành một bộ slide có thể chỉnh sửa cho buổi học hoặc workshop tới."
+          },
+          {
+            "title": "Bài chào và đề xuất",
+            "text": "Chỉnh một bài chào hoặc đề xuất được chia sẻ dưới dạng PDF mà không phải dựng lại từ đầu."
+          },
+          {
+            "title": "Chỉnh sửa nhanh",
+            "text": "Sửa lỗi chính tả, ngày tháng hoặc con số trên một slide bạn chỉ có dưới dạng PDF."
+          },
+          {
+            "title": "Dịch thuật",
+            "text": "Đưa văn bản của slide vào PowerPoint để dịch hoặc bản địa hóa."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Mẹo và hạn chế",
+        "items": [
+          {
+            "title": "Tốt nhất với PDF kỹ thuật số",
+            "text": "Công cụ hoạt động tốt nhất với PDF kỹ thuật số dựa trên văn bản. PDF được quét hoặc chỉ có ảnh không có lớp văn bản, nên có thể chưa chuyển đổi được — tính năng OCR đang được lên kế hoạch."
+          },
+          {
+            "title": "Kích thước tệp",
+            "text": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
+          },
+          {
+            "title": "Tệp của bạn được xóa",
+            "text": "Các tệp đã tải lên được mã hóa khi truyền và tự động xóa khỏi máy chủ của chúng tôi trong vài giờ."
+          },
+          {
+            "title": "Những gì được chuyển sang",
+            "text": "Văn bản của mỗi trang được đặt trên trang chiếu riêng có thể chỉnh sửa. Đồ họa phức tạp và vị trí chính xác có thể cần chỉnh nhẹ sau đó."
           }
         ]
       }

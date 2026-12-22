@@ -640,6 +640,98 @@
           {
             "q": "Funcționează pe Windows, Mac și mobil?",
             "a": "Da. PDFConvertMe rulează în întregime în browserul tău, așa că funcționează pe orice sistem de operare sau dispozitiv — Windows, Mac, Linux, Android și iOS."
+          },
+          {
+            "q": "Trebuie să instalez ceva sau să mă înregistrez?",
+            "a": "Nu. PDFConvertMe rulează în întregime în browserul tău — nu ai nimic de descărcat sau de instalat și nu este nevoie de cont sau înregistrare."
+          },
+          {
+            "q": "Există o limită de dimensiune a fișierului?",
+            "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+          },
+          {
+            "q": "Ce format primesc?",
+            "a": "Primești un fișier .pptx standard care se deschide în Microsoft PowerPoint, Google Prezentări, Apple Keynote și LibreOffice Impress."
+          },
+          {
+            "q": "Imaginile și aspectul se transferă?",
+            "a": "Textul ajunge curat pe slide-uri editabile. Graficele complexe și poziționarea exactă se pot deplasa puțin și pot fi ajustate în PowerPoint."
+          },
+          {
+            "q": "Un slide pe pagină?",
+            "a": "Da. Fiecare pagină a PDF-ului devine propriul slide, în aceeași ordine ca documentul original."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "De ce să folosești PDFConvertMe",
+        "intro": "Convertorul nostru gratuit PDF în PowerPoint transformă fiecare pagină a PDF-ului tău într-un slide editabil — în câteva secunde, direct în browser, fără a instala nimic și fără a-ți partaja fișierul.",
+        "items": [
+          {
+            "title": "Privat și sigur",
+            "text": "Fiecare încărcare trece printr-o conexiune criptată (SSL) și este ștearsă automat în câteva ore. Nimeni nu îți examinează fișierele."
+          },
+          {
+            "title": "Rapid și precis",
+            "text": "Conversiile se termină în câteva secunde și păstrează tabelele, aspectul și formatarea cât mai fidel posibil."
+          },
+          {
+            "title": "Complet gratuit",
+            "text": "Fiecare instrument este gratuit, fără înregistrare, fără abonament, fără filigrane și fără limite ascunse."
+          },
+          {
+            "title": "Funcționează pe orice dispozitiv",
+            "text": "PDFConvertMe rulează în browserul tău, așa că funcționează pe Windows, Mac, Linux, Android și iOS — fără a instala nimic."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Cazuri de utilizare frecvente",
+        "items": [
+          {
+            "title": "Reutilizează prezentări vechi",
+            "text": "Recuperează o prezentare pe care o ai doar ca PDF și editează din nou textul, aspectul și notele în PowerPoint."
+          },
+          {
+            "title": "Creează din rapoarte",
+            "text": "Transformă un raport, o pagină sau un rezumat în slide-uri editabile de prezentat sau adaptat."
+          },
+          {
+            "title": "Predare și instruire",
+            "text": "Reconvertește materiale sau slide-uri tipărite într-o prezentare editabilă pentru următorul curs sau atelier."
+          },
+          {
+            "title": "Pitch-uri și propuneri",
+            "text": "Editează un pitch sau o propunere partajată ca PDF fără a o reconstrui de la zero."
+          },
+          {
+            "title": "Editări rapide",
+            "text": "Corectează o greșeală, o dată sau o cifră pe un slide pe care îl ai doar ca PDF."
+          },
+          {
+            "title": "Traducere",
+            "text": "Adu textul slide-urilor în PowerPoint ca să poată fi tradus sau localizat."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Sfaturi și limitări",
+        "items": [
+          {
+            "title": "Cel mai bine cu PDF-uri digitale",
+            "text": "Instrumentul funcționează cel mai bine cu PDF-uri digitale bazate pe text. PDF-urile scanate sau care conțin doar imagini nu au un strat de text, așa că este posibil să nu se convertească încă — suportul OCR este planificat."
+          },
+          {
+            "title": "Dimensiunea fișierului",
+            "text": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+          },
+          {
+            "title": "Fișierele tale sunt șterse",
+            "text": "Fișierele încărcate sunt criptate în tranzit și șterse automat de pe serverele noastre în câteva ore."
+          },
+          {
+            "title": "Ce se transferă",
+            "text": "Textul fiecărei pagini este pus pe propriul slide editabil. Graficele complexe și poziționarea exactă pot necesita o mică ajustare ulterioară."
           }
         ]
       }

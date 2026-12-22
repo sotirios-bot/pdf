@@ -640,6 +640,98 @@
           {
             "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?",
             "a": "Ha. PDFConvertMe butunlay brauzeringizda ishlaydi, shuning uchun u har qanday operatsion tizim yoki qurilmada - Windows, Mac, Linux, Android va iOS tizimlarida ishlaydi."
+          },
+          {
+            "q": "Biror narsa o'rnatishim yoki ro'yxatdan o'tishim kerakmi?",
+            "a": "Yo'q. PDFConvertMe to'liq brauzeringizda ishlaydi — yuklab olish yoki o'rnatish uchun hech narsa yo'q, hisob yoki ro'yxatdan o'tish talab qilinmaydi."
+          },
+          {
+            "q": "Fayl hajmi chegarasi bormi?",
+            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+          },
+          {
+            "q": "Qanday format olaman?",
+            "a": "Siz Microsoft PowerPoint, Google Slides, Apple Keynote va LibreOffice Impress'da ochiladigan standart .pptx faylini olasiz."
+          },
+          {
+            "q": "Rasmlar va joylashuv o'tadimi?",
+            "a": "Matn tahrirlanadigan slaydlarga toza o'tadi. Murakkab grafika va aniq joylashuv biroz siljishi va PowerPoint'da tartibga solinishi mumkin."
+          },
+          {
+            "q": "Har sahifaga bitta slaydmi?",
+            "a": "Ha. PDF'ning har bir sahifasi asl hujjatdagi tartibda o'z slaydiga aylanadi."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Nega PDFConvertMe",
+        "intro": "Bizning bepul PDF'dan PowerPoint'ga o'tkazgichimiz PDF'ingizning har bir sahifasini tahrirlanadigan slaydga aylantiradi — bir necha soniyada, to'g'ridan-to'g'ri brauzerda, hech narsa o'rnatmasdan va faylingizni hech qachon ulashmasdan.",
+        "items": [
+          {
+            "title": "Maxfiy va xavfsiz",
+            "text": "Har bir yuklash shifrlangan (SSL) ulanish orqali o'tadi va bir necha soat ichida avtomatik o'chiriladi. Fayllaringizni hech kim ko'rib chiqmaydi."
+          },
+          {
+            "title": "Tez va aniq",
+            "text": "O'tkazishlar bir necha soniyada tugaydi va jadvallaringiz, tartibingiz va formatlashni imkon qadar aniq saqlaydi."
+          },
+          {
+            "title": "To'liq bepul",
+            "text": "Har bir vosita bepul — ro'yxatdan o'tishsiz, obunasiz, suv belgisisiz va yashirin cheklovlarsiz."
+          },
+          {
+            "title": "Har qanday qurilmada ishlaydi",
+            "text": "PDFConvertMe brauzeringizda ishlaydi, shuning uchun Windows, Mac, Linux, Android va iOS'da ishlaydi — hech narsa o'rnatmasdan."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Keng tarqalgan foydalanish holatlari",
+        "items": [
+          {
+            "title": "Eski taqdimotlarni qayta ishlatish",
+            "text": "Faqat PDF sifatida qolgan taqdimotni tiklang va matn, joylashuv va qaydlarni PowerPoint'da qayta tahrirlang."
+          },
+          {
+            "title": "Hisobotlardan tuzish",
+            "text": "Hisobot, bir sahifali hujjat yoki qisqacha ma'lumotni taqdim etish yoki moslash uchun tahrirlanadigan slaydlarga aylantiring."
+          },
+          {
+            "title": "O'qitish va trening",
+            "text": "Tarqatmalar yoki bosilgan slaydlarni keyingi dars yoki seminar uchun tahrirlanadigan taqdimotga qayta aylantiring."
+          },
+          {
+            "title": "Pitch va takliflar",
+            "text": "PDF sifatida ulashilgan pitch yoki taklifni noldan qaytadan tuzmasdan tahrirlang."
+          },
+          {
+            "title": "Tez tahrirlar",
+            "text": "Faqat PDF sifatida bor slayddagi xato, sana yoki raqamni tuzating."
+          },
+          {
+            "title": "Tarjima",
+            "text": "Slayd matnini tarjima qilish yoki mahalliylashtirish uchun PowerPoint'ga oling."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Maslahatlar va cheklovlar",
+        "items": [
+          {
+            "title": "Raqamli PDF'lar bilan eng yaxshi ishlaydi",
+            "text": "Vosita matnga asoslangan raqamli PDF'lar bilan eng yaxshi ishlaydi. Skanerlangan yoki faqat rasmli PDF'larda matn qatlami yo'q, shuning uchun ular hali o'tkazilmasligi mumkin — OCR qo'llab-quvvatlashi rejalashtirilgan."
+          },
+          {
+            "title": "Fayl hajmi",
+            "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+          },
+          {
+            "title": "Fayllaringiz o'chiriladi",
+            "text": "Yuklangan fayllar uzatish vaqtida shifrlanadi va bir necha soat ichida serverlarimizdan avtomatik o'chiriladi."
+          },
+          {
+            "title": "Nima o'tkaziladi",
+            "text": "Har bir sahifaning matni o'zining tahrirlanadigan slaydiga joylanadi. Murakkab grafika va aniq joylashuv keyin ozgina sozlashni talab qilishi mumkin."
           }
         ]
       }

@@ -640,6 +640,98 @@
           {
             "q": "Fungerar det på Windows, Mac och mobil?",
             "a": "Ja. PDFConvertMe körs helt i din webbläsare, så det fungerar på vilket operativsystem eller enhet som helst — Windows, Mac, Linux, Android och iOS."
+          },
+          {
+            "q": "Behöver jag installera något eller registrera mig?",
+            "a": "Nej. PDFConvertMe körs helt i din webbläsare — det finns inget att ladda ner eller installera, och inget konto eller någon registrering krävs."
+          },
+          {
+            "q": "Finns det en gräns för filstorleken?",
+            "a": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
+          },
+          {
+            "q": "Vilket format får jag?",
+            "a": "Du får en standard-.pptx-fil som öppnas i Microsoft PowerPoint, Google Presentationer, Apple Keynote och LibreOffice Impress."
+          },
+          {
+            "q": "Följer bilder och layout med?",
+            "a": "Texten kommer in rent på redigerbara bilder. Komplex grafik och exakt placering kan förskjutas något och kan justeras i PowerPoint."
+          },
+          {
+            "q": "En bild per sida?",
+            "a": "Ja. Varje sida i PDF:en blir en egen bild, i samma ordning som originaldokumentet."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Varför PDFConvertMe",
+        "intro": "Vår gratis PDF-till-PowerPoint-konverterare gör varje sida i din PDF till en redigerbar bild — på några sekunder, direkt i webbläsaren, utan att installera något och utan att dela din fil.",
+        "items": [
+          {
+            "title": "Privat och säkert",
+            "text": "Varje uppladdning går via en krypterad (SSL) anslutning och raderas automatiskt inom några timmar. Ingen granskar dina filer."
+          },
+          {
+            "title": "Snabbt och exakt",
+            "text": "Konverteringar är klara på några sekunder och bevarar dina tabeller, din layout och formatering så troget som möjligt."
+          },
+          {
+            "title": "Helt gratis",
+            "text": "Varje verktyg är gratis, utan registrering, utan prenumeration, utan vattenstämplar och utan dolda gränser."
+          },
+          {
+            "title": "Fungerar på alla enheter",
+            "text": "PDFConvertMe körs i din webbläsare, så det fungerar på Windows, Mac, Linux, Android och iOS — utan att installera något."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Vanliga användningsområden",
+        "items": [
+          {
+            "title": "Återanvänd gamla presentationer",
+            "text": "Få tillbaka en presentation du bara har som PDF och redigera text, layout och anteckningar igen i PowerPoint."
+          },
+          {
+            "title": "Bygg från rapporter",
+            "text": "Gör en rapport, en ensidare eller en sammanfattning till redigerbara bilder att presentera eller anpassa."
+          },
+          {
+            "title": "Undervisning och utbildning",
+            "text": "Omvandla utdelat material eller utskrivna bilder tillbaka till en redigerbar presentation för nästa lektion eller workshop."
+          },
+          {
+            "title": "Pitchar och förslag",
+            "text": "Redigera en pitch eller ett förslag som delats som PDF utan att bygga om det från grunden."
+          },
+          {
+            "title": "Snabba ändringar",
+            "text": "Rätta ett stavfel, ett datum eller en siffra på en bild du bara har som PDF."
+          },
+          {
+            "title": "Översättning",
+            "text": "Få bildtexten in i PowerPoint så att den kan översättas eller lokaliseras."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips och begränsningar",
+        "items": [
+          {
+            "title": "Bäst med digitala PDF-filer",
+            "text": "Verktyget fungerar bäst med digitala, textbaserade PDF-filer. Skannade eller bildbaserade PDF-filer har inget textlager, så de kanske inte kan konverteras ännu — OCR-stöd är planerat."
+          },
+          {
+            "title": "Filstorlek",
+            "text": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
+          },
+          {
+            "title": "Dina filer raderas",
+            "text": "Uppladdade filer krypteras under överföringen och raderas automatiskt från våra servrar inom några timmar."
+          },
+          {
+            "title": "Vad som förs över",
+            "text": "Texten från varje sida placeras på en egen redigerbar bild. Komplex grafik och exakt placering kan behöva en liten justering efteråt."
           }
         ]
       }

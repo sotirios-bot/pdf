@@ -640,6 +640,98 @@
           {
             "q": "Werkt het op Windows, Mac en mobiel?",
             "a": "Ja. PDFConvertMe draait volledig in je browser en werkt dus op elk besturingssysteem of apparaat — Windows, Mac, Linux, Android en iOS."
+          },
+          {
+            "q": "Moet ik iets installeren of me aanmelden?",
+            "a": "Nee. PDFConvertMe draait volledig in je browser — er is niets te downloaden of te installeren, en er is geen account of aanmelding nodig."
+          },
+          {
+            "q": "Is er een limiet voor de bestandsgrootte?",
+            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+          },
+          {
+            "q": "Welk formaat krijg ik?",
+            "a": "Je krijgt een standaard .pptx-bestand dat opent in Microsoft PowerPoint, Google Presentaties, Apple Keynote en LibreOffice Impress."
+          },
+          {
+            "q": "Komen afbeeldingen en lay-out mee?",
+            "a": "Tekst komt netjes op bewerkbare dia's. Complexe graphics en exacte positionering kunnen iets verschuiven en zijn in PowerPoint bij te werken."
+          },
+          {
+            "q": "Eén dia per pagina?",
+            "a": "Ja. Elke pagina van de PDF wordt een eigen dia, in dezelfde volgorde als het originele document."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Waarom PDFConvertMe",
+        "intro": "Onze gratis PDF-naar-PowerPoint-converter maakt van elke pagina van je PDF een bewerkbare dia — in enkele seconden, direct in je browser, zonder iets te installeren en zonder je bestand te delen.",
+        "items": [
+          {
+            "title": "Privé en veilig",
+            "text": "Elke upload gaat over een versleutelde (SSL) verbinding en wordt binnen enkele uren automatisch verwijderd. Niemand bekijkt je bestanden."
+          },
+          {
+            "title": "Snel en nauwkeurig",
+            "text": "Conversies zijn in enkele seconden klaar en behouden je tabellen, lay-out en opmaak zo getrouw mogelijk."
+          },
+          {
+            "title": "Helemaal gratis",
+            "text": "Elke tool is gratis, zonder aanmelden, zonder abonnement, zonder watermerken en zonder verborgen limieten."
+          },
+          {
+            "title": "Werkt op elk apparaat",
+            "text": "PDFConvertMe draait in je browser, dus het werkt op Windows, Mac, Linux, Android en iOS — zonder iets te installeren."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Veelvoorkomende toepassingen",
+        "items": [
+          {
+            "title": "Oude presentaties hergebruiken",
+            "text": "Haal een presentatie terug die je alleen als PDF hebt en bewerk tekst, lay-out en notities weer in PowerPoint."
+          },
+          {
+            "title": "Bouwen vanuit rapporten",
+            "text": "Maak van een rapport, one-pager of brief bewerkbare dia's om te presenteren of aan te passen."
+          },
+          {
+            "title": "Lesgeven en trainen",
+            "text": "Zet hand-outs of geprinte dia's terug om in een bewerkbaar deck voor je volgende les of workshop."
+          },
+          {
+            "title": "Pitches en voorstellen",
+            "text": "Bewerk een pitch of voorstel dat als PDF is gedeeld zonder het opnieuw op te bouwen."
+          },
+          {
+            "title": "Snelle bewerkingen",
+            "text": "Verbeter een typefout, datum of getal op een dia die je alleen als PDF hebt."
+          },
+          {
+            "title": "Vertaling",
+            "text": "Krijg de diatekst in PowerPoint zodat die vertaald of gelokaliseerd kan worden."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips en beperkingen",
+        "items": [
+          {
+            "title": "Het beste met digitale PDF's",
+            "text": "De tool werkt het best met digitale, op tekst gebaseerde PDF's. Gescande of alleen-afbeelding-PDF's hebben geen tekstlaag, dus die kunnen nog niet altijd worden geconverteerd — OCR-ondersteuning is gepland."
+          },
+          {
+            "title": "Bestandsgrootte",
+            "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+          },
+          {
+            "title": "Je bestanden worden verwijderd",
+            "text": "Geüploade bestanden worden tijdens het versturen versleuteld en binnen enkele uren automatisch van onze servers verwijderd."
+          },
+          {
+            "title": "Wat wordt overgenomen",
+            "text": "De tekst van elke pagina komt op een eigen bewerkbare dia. Complexe graphics en precieze positionering hebben achteraf misschien een kleine aanpassing nodig."
           }
         ]
       }
