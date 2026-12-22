@@ -852,6 +852,98 @@
           {
             "q": "Does it work on Windows, Mac, and mobile?",
             "a": "Yes. PDFConvertMe runs entirely in your browser, so it works on any operating system or device — Windows, Mac, Linux, Android, and iOS."
+          },
+          {
+            "q": "Do I need to install anything or sign up?",
+            "a": "No. PDFConvertMe runs entirely in your browser — there is nothing to download or install, and no account or sign-up is required."
+          },
+          {
+            "q": "Is there a file size limit?",
+            "a": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
+          },
+          {
+            "q": "What image formats can I use?",
+            "a": "This tool takes PNG images. For JPG or JPEG photos, use our JPG to PDF tool instead."
+          },
+          {
+            "q": "Can I put several images into one PDF?",
+            "a": "This tool converts one image per PDF. To combine several, convert each one and then join them with our Merge PDF tool."
+          },
+          {
+            "q": "Will my graphics stay sharp?",
+            "a": "Yes. Your PNG is embedded at full resolution and scaled to fit the page, so lines and text stay crisp."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Why use PDFConvertMe",
+        "intro": "Our free PNG to PDF converter turns screenshots, graphics and logos into a crisp, shareable PDF — in seconds, right in your browser, with nothing to install and your image never shared.",
+        "items": [
+          {
+            "title": "Private and secure",
+            "text": "Every upload travels over an encrypted (SSL) connection and is deleted automatically within a few hours. No one reviews your files."
+          },
+          {
+            "title": "Fast and accurate",
+            "text": "Conversions finish in seconds and preserve your tables, layout and formatting as faithfully as possible."
+          },
+          {
+            "title": "Completely free",
+            "text": "Every tool is free with no sign-up, no subscription, no watermarks and no hidden limits."
+          },
+          {
+            "title": "Works on every device",
+            "text": "PDFConvertMe runs in your browser, so it works on Windows, Mac, Linux, Android and iOS — nothing to install."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Common use cases",
+        "items": [
+          {
+            "title": "Screenshots",
+            "text": "Save a screenshot of a confirmation, error or chat as a PDF to attach, print or keep on file."
+          },
+          {
+            "title": "Charts and diagrams",
+            "text": "Turn an exported chart, graph or diagram into a PDF to drop into a report or share."
+          },
+          {
+            "title": "Logos and graphics",
+            "text": "Put a logo, badge or design export into a PDF for print shops, suppliers or sign-off."
+          },
+          {
+            "title": "UI and mockups",
+            "text": "Share app screens, wireframes or mockups as a tidy PDF for review and feedback."
+          },
+          {
+            "title": "Receipts and labels",
+            "text": "Save a screenshot of an online receipt, ticket or shipping label as a PDF record."
+          },
+          {
+            "title": "Printing",
+            "text": "Wrap a PNG in a correctly sized PDF page so it prints cleanly at the right scale."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips and limitations",
+        "items": [
+          {
+            "title": "Transparency",
+            "text": "PNG transparency is supported — transparent areas appear on a clean white page background in the PDF."
+          },
+          {
+            "title": "File size",
+            "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
+          },
+          {
+            "title": "Your files are deleted",
+            "text": "Uploaded files are encrypted in transit and automatically removed from our servers within a few hours."
+          },
+          {
+            "title": "One image per PDF",
+            "text": "This tool wraps a single image in a PDF. To combine several images, convert each and then join them with Merge PDF."
           }
         ]
       }

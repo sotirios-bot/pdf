@@ -852,6 +852,98 @@
           {
             "q": "Apakah berfungsi di Windows, Mac, dan ponsel?",
             "a": "Ya. PDFConvertMe berjalan sepenuhnya di browser Anda, jadi berfungsi di sistem operasi atau perangkat apa pun – Windows, Mac, Linux, Android, dan iOS."
+          },
+          {
+            "q": "Apakah saya perlu memasang sesuatu atau mendaftar?",
+            "a": "Tidak. PDFConvertMe berjalan sepenuhnya di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
+          },
+          {
+            "q": "Apakah ada batas ukuran berkas?",
+            "a": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+          },
+          {
+            "q": "Format gambar apa yang bisa saya pakai?",
+            "a": "Alat ini menerima gambar PNG. Untuk foto JPG atau JPEG, gunakan alat JPG ke PDF kami."
+          },
+          {
+            "q": "Bisakah saya memasukkan beberapa gambar ke satu PDF?",
+            "a": "Alat ini mengonversi satu gambar per PDF. Untuk menggabungkan beberapa, konversi masing-masing lalu gabungkan dengan alat Gabungkan PDF kami."
+          },
+          {
+            "q": "Apakah grafis saya tetap tajam?",
+            "a": "Ya. PNG Anda disematkan pada resolusi penuh dan diskalakan agar pas di halaman, jadi garis dan teks tetap tajam."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Mengapa memakai PDFConvertMe",
+        "intro": "Konverter PNG ke PDF gratis kami mengubah tangkapan layar, grafik, dan logo menjadi PDF tajam yang mudah dibagikan — dalam hitungan detik, langsung di peramban, tanpa memasang apa pun dan tanpa membagikan gambar Anda.",
+        "items": [
+          {
+            "title": "Privat dan aman",
+            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau berkas Anda."
+          },
+          {
+            "title": "Cepat dan akurat",
+            "text": "Konversi selesai dalam hitungan detik dan mempertahankan tabel, tata letak, dan format Anda sesetia mungkin."
+          },
+          {
+            "title": "Sepenuhnya gratis",
+            "text": "Setiap alat gratis tanpa pendaftaran, tanpa langganan, tanpa tanda air, dan tanpa batas tersembunyi."
+          },
+          {
+            "title": "Berfungsi di semua perangkat",
+            "text": "PDFConvertMe berjalan di peramban Anda, jadi berfungsi di Windows, Mac, Linux, Android, dan iOS — tanpa memasang apa pun."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Kasus penggunaan umum",
+        "items": [
+          {
+            "title": "Tangkapan layar",
+            "text": "Simpan tangkapan layar konfirmasi, error, atau obrolan sebagai PDF untuk dilampirkan, dicetak, atau diarsipkan."
+          },
+          {
+            "title": "Grafik dan diagram",
+            "text": "Ubah grafik, diagram, atau bagan yang diekspor menjadi PDF untuk dimasukkan ke laporan atau dibagikan."
+          },
+          {
+            "title": "Logo dan grafis",
+            "text": "Masukkan logo, lencana, atau ekspor desain ke PDF untuk percetakan, pemasok, atau persetujuan."
+          },
+          {
+            "title": "UI dan mockup",
+            "text": "Bagikan layar aplikasi, wireframe, atau mockup sebagai PDF rapi untuk ditinjau dan diberi masukan."
+          },
+          {
+            "title": "Struk dan label",
+            "text": "Simpan tangkapan struk online, tiket, atau label pengiriman sebagai catatan PDF."
+          },
+          {
+            "title": "Cetak",
+            "text": "Bungkus PNG dalam halaman PDF berukuran tepat agar tercetak rapi pada skala yang benar."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips dan batasan",
+        "items": [
+          {
+            "title": "Terbaik dengan PDF digital",
+            "text": "Alat ini bekerja paling baik dengan PDF digital berbasis teks. PDF hasil pindaian atau hanya gambar tidak memiliki lapisan teks, jadi mungkin belum bisa dikonversi — dukungan OCR sedang direncanakan."
+          },
+          {
+            "title": "Ukuran berkas",
+            "text": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+          },
+          {
+            "title": "Berkas Anda dihapus",
+            "text": "Berkas yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+          },
+          {
+            "title": "Transparansi",
+            "text": "Transparansi PNG didukung — area transparan muncul di atas latar halaman putih bersih dalam PDF."
           }
         ]
       }

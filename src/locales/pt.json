@@ -852,6 +852,98 @@
           {
             "q": "Funciona no Windows, Mac e celular?",
             "a": "Sim. A PDFConvertMe funciona totalmente no seu navegador, então funciona em qualquer sistema operacional ou dispositivo — Windows, Mac, Linux, Android e iOS."
+          },
+          {
+            "q": "Preciso instalar algo ou me cadastrar?",
+            "a": "Não. O PDFConvertMe roda inteiramente no seu navegador: não há nada para baixar ou instalar, e nenhuma conta ou cadastro é necessário."
+          },
+          {
+            "q": "Há um limite de tamanho de arquivo?",
+            "a": "Cada arquivo pode ter até 20 MB. Ao juntar vários PDFs, o total combinado pode chegar a 40 MB."
+          },
+          {
+            "q": "Quais formatos de imagem posso usar?",
+            "a": "Esta ferramenta aceita imagens PNG. Para fotos JPG ou JPEG, use nossa ferramenta JPG para PDF."
+          },
+          {
+            "q": "Posso colocar várias imagens em um PDF?",
+            "a": "Esta ferramenta converte uma imagem por PDF. Para combinar várias, converta cada uma e depois junte-as com nossa ferramenta Juntar PDF."
+          },
+          {
+            "q": "Meus gráficos continuarão nítidos?",
+            "a": "Sim. Seu PNG é incorporado em resolução total e redimensionado para caber na página, então linhas e texto ficam nítidos."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Por que usar o PDFConvertMe",
+        "intro": "Nosso conversor gratuito de PNG para PDF transforma capturas, gráficos e logotipos em um PDF nítido e fácil de compartilhar —em segundos, no navegador, sem instalar nada e sem compartilhar sua imagem.",
+        "items": [
+          {
+            "title": "Privado e seguro",
+            "text": "Cada envio trafega por uma conexão criptografada (SSL) e é removido automaticamente em algumas horas. Ninguém revisa seus arquivos."
+          },
+          {
+            "title": "Rápido e preciso",
+            "text": "As conversões terminam em segundos e preservam suas tabelas, layout e formatação com a maior fidelidade possível."
+          },
+          {
+            "title": "Totalmente grátis",
+            "text": "Todas as ferramentas são grátis, sem cadastro, sem assinatura, sem marcas d'água e sem limites ocultos."
+          },
+          {
+            "title": "Funciona em todos os dispositivos",
+            "text": "O PDFConvertMe roda no seu navegador, então funciona no Windows, Mac, Linux, Android e iOS, sem instalar nada."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Casos de uso comuns",
+        "items": [
+          {
+            "title": "Capturas de tela",
+            "text": "Salve a captura de uma confirmação, erro ou conversa como PDF para anexar, imprimir ou arquivar."
+          },
+          {
+            "title": "Gráficos e diagramas",
+            "text": "Transforme um gráfico, diagrama ou esquema exportado em um PDF para incluir em um relatório ou compartilhar."
+          },
+          {
+            "title": "Logotipos e gráficos",
+            "text": "Coloque um logotipo, selo ou exportação de design em um PDF para gráficas, fornecedores ou aprovação."
+          },
+          {
+            "title": "Interfaces e mockups",
+            "text": "Compartilhe telas de app, wireframes ou mockups como um PDF organizado para revisão e feedback."
+          },
+          {
+            "title": "Recibos e etiquetas",
+            "text": "Salve a captura de um recibo, ingresso ou etiqueta de envio online como registro em PDF."
+          },
+          {
+            "title": "Impressão",
+            "text": "Envolva um PNG em uma página PDF do tamanho certo para imprimir limpo e na escala correta."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Dicas e limitações",
+        "items": [
+          {
+            "title": "Melhor com PDFs digitais",
+            "text": "A ferramenta funciona melhor com PDFs digitais baseados em texto. PDFs digitalizados ou só de imagem não têm camada de texto, então podem não converter ainda; o suporte a OCR está planejado."
+          },
+          {
+            "title": "Tamanho do arquivo",
+            "text": "Cada arquivo pode ter até 20 MB. Ao juntar vários PDFs, o total combinado pode chegar a 40 MB."
+          },
+          {
+            "title": "Seus arquivos são excluídos",
+            "text": "Os arquivos enviados são criptografados em trânsito e removidos automaticamente dos nossos servidores em algumas horas."
+          },
+          {
+            "title": "Transparência",
+            "text": "A transparência do PNG é suportada: as áreas transparentes aparecem sobre um fundo de página branco e limpo no PDF."
           }
         ]
       }

@@ -852,6 +852,98 @@
           {
             "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?",
             "a": "Ha. PDFConvertMe butunlay brauzeringizda ishlaydi, shuning uchun u har qanday operatsion tizim yoki qurilmada - Windows, Mac, Linux, Android va iOS tizimlarida ishlaydi."
+          },
+          {
+            "q": "Biror narsa o'rnatishim yoki ro'yxatdan o'tishim kerakmi?",
+            "a": "Yo'q. PDFConvertMe to'liq brauzeringizda ishlaydi — yuklab olish yoki o'rnatish uchun hech narsa yo'q, hisob yoki ro'yxatdan o'tish talab qilinmaydi."
+          },
+          {
+            "q": "Fayl hajmi chegarasi bormi?",
+            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+          },
+          {
+            "q": "Qanday rasm formatlaridan foydalana olaman?",
+            "a": "Bu vosita PNG rasmlarini qabul qiladi. JPG yoki JPEG suratlar uchun «JPG'dan PDF'ga» vositamizdan foydalaning."
+          },
+          {
+            "q": "Bitta PDF'ga bir nechta rasm joylay olamanmi?",
+            "a": "Bu vosita bitta rasmni bitta PDF'ga aylantiradi. Bir nechtasini birlashtirish uchun har birini o'tkazing va «PDF birlashtirish» vositasi bilan birlashtiring."
+          },
+          {
+            "q": "Grafikalarim tiniq qoladimi?",
+            "a": "Ha. PNG'ingiz to'liq aniqlikda joylanadi va sahifaga sig'adigan qilib masshtablanadi, shuning uchun chiziqlar va matn tiniq qoladi."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Nega PDFConvertMe",
+        "intro": "Bizning bepul PNG'dan PDF'ga o'tkazgichimiz ekran suratlari, grafikalar va logotiplarni tiniq, ulashsa bo'ladigan PDF'ga aylantiradi — bir necha soniyada, to'g'ridan-to'g'ri brauzerda, hech narsa o'rnatmasdan va rasmingizni hech qachon ulashmasdan.",
+        "items": [
+          {
+            "title": "Maxfiy va xavfsiz",
+            "text": "Har bir yuklash shifrlangan (SSL) ulanish orqali o'tadi va bir necha soat ichida avtomatik o'chiriladi. Fayllaringizni hech kim ko'rib chiqmaydi."
+          },
+          {
+            "title": "Tez va aniq",
+            "text": "O'tkazishlar bir necha soniyada tugaydi va jadvallaringiz, tartibingiz va formatlashni imkon qadar aniq saqlaydi."
+          },
+          {
+            "title": "To'liq bepul",
+            "text": "Har bir vosita bepul — ro'yxatdan o'tishsiz, obunasiz, suv belgisisiz va yashirin cheklovlarsiz."
+          },
+          {
+            "title": "Har qanday qurilmada ishlaydi",
+            "text": "PDFConvertMe brauzeringizda ishlaydi, shuning uchun Windows, Mac, Linux, Android va iOS'da ishlaydi — hech narsa o'rnatmasdan."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Keng tarqalgan foydalanish holatlari",
+        "items": [
+          {
+            "title": "Ekran suratlari",
+            "text": "Tasdiq, xato yoki suhbat ekran suratini biriktirish, chop etish yoki yig'ib qo'yish uchun PDF sifatida saqlang."
+          },
+          {
+            "title": "Grafiklar va diagrammalar",
+            "text": "Eksport qilingan grafik, diagramma yoki sxemani hisobotga qo'shish yoki ulashish uchun PDF'ga aylantiring."
+          },
+          {
+            "title": "Logotiplar va grafikalar",
+            "text": "Logotip, nishon yoki dizayn eksportini bosmaxonalar, yetkazib beruvchilar yoki tasdiqlash uchun PDF'ga joylang."
+          },
+          {
+            "title": "Interfeys va maketlar",
+            "text": "Ilova ekranlari, wireframe'lar yoki maketlarni ko'rib chiqish va fikr uchun ozoda PDF sifatida ulashing."
+          },
+          {
+            "title": "Cheklar va yorliqlar",
+            "text": "Onlayn chek, chipta yoki yetkazib berish yorlig'i ekran suratini PDF yozuv sifatida saqlang."
+          },
+          {
+            "title": "Chop etish",
+            "text": "PNG'ni to'g'ri o'lchamdagi PDF sahifasiga joylang, toki u toza va to'g'ri masshtabda chop etilsin."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Maslahatlar va cheklovlar",
+        "items": [
+          {
+            "title": "Raqamli PDF'lar bilan eng yaxshi ishlaydi",
+            "text": "Vosita matnga asoslangan raqamli PDF'lar bilan eng yaxshi ishlaydi. Skanerlangan yoki faqat rasmli PDF'larda matn qatlami yo'q, shuning uchun ular hali o'tkazilmasligi mumkin — OCR qo'llab-quvvatlashi rejalashtirilgan."
+          },
+          {
+            "title": "Fayl hajmi",
+            "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+          },
+          {
+            "title": "Fayllaringiz o'chiriladi",
+            "text": "Yuklangan fayllar uzatish vaqtida shifrlanadi va bir necha soat ichida serverlarimizdan avtomatik o'chiriladi."
+          },
+          {
+            "title": "Shaffoflik",
+            "text": "PNG shaffofligi qo'llab-quvvatlanadi — shaffof joylar PDF'da toza oq sahifa fonida ko'rinadi."
           }
         ]
       }

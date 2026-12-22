@@ -852,6 +852,98 @@
           {
             "q": "Fonctionne-t-il sur Windows, Mac et mobile ?",
             "a": "Oui. PDFConvertMe fonctionne entièrement dans votre navigateur, il fonctionne donc sur n’importe quel système d’exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
+          },
+          {
+            "q": "Dois-je installer quelque chose ou m'inscrire ?",
+            "a": "Non. PDFConvertMe s'exécute entièrement dans votre navigateur : il n'y a rien à télécharger ni à installer, et aucun compte ni inscription n'est requis."
+          },
+          {
+            "q": "Y a-t-il une limite de taille de fichier ?",
+            "a": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+          },
+          {
+            "q": "Quels formats d'image puis-je utiliser ?",
+            "a": "Cet outil accepte les images PNG. Pour les photos JPG ou JPEG, utilisez notre outil JPG vers PDF."
+          },
+          {
+            "q": "Puis-je mettre plusieurs images dans un PDF ?",
+            "a": "Cet outil convertit une image par PDF. Pour en combiner plusieurs, convertissez chacune puis réunissez-les avec notre outil Fusionner PDF."
+          },
+          {
+            "q": "Mes visuels resteront-ils nets ?",
+            "a": "Oui. Votre PNG est intégré en pleine résolution et mis à l'échelle pour tenir sur la page : les traits et le texte restent nets."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Pourquoi utiliser PDFConvertMe",
+        "intro": "Notre convertisseur gratuit PNG vers PDF transforme captures d'écran, graphiques et logos en un PDF net et facile à partager —en quelques secondes, dans votre navigateur, sans rien installer et sans partager votre image.",
+        "items": [
+          {
+            "title": "Privé et sécurisé",
+            "text": "Chaque import transite par une connexion chiffrée (SSL) et est supprimé automatiquement en quelques heures. Personne ne consulte vos fichiers."
+          },
+          {
+            "title": "Rapide et précis",
+            "text": "Les conversions se terminent en quelques secondes et préservent vos tableaux, votre mise en page et votre mise en forme aussi fidèlement que possible."
+          },
+          {
+            "title": "Entièrement gratuit",
+            "text": "Tous les outils sont gratuits, sans inscription, sans abonnement, sans filigrane et sans limites cachées."
+          },
+          {
+            "title": "Fonctionne sur tous les appareils",
+            "text": "PDFConvertMe s'exécute dans votre navigateur : il fonctionne sur Windows, Mac, Linux, Android et iOS, sans rien installer."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Cas d'usage courants",
+        "items": [
+          {
+            "title": "Captures d'écran",
+            "text": "Enregistrez la capture d'une confirmation, d'une erreur ou d'un chat en PDF à joindre, imprimer ou archiver."
+          },
+          {
+            "title": "Graphiques et schémas",
+            "text": "Transformez un graphique, diagramme ou schéma exporté en PDF à insérer dans un rapport ou à partager."
+          },
+          {
+            "title": "Logos et visuels",
+            "text": "Placez un logo, un badge ou un export de design dans un PDF pour l'imprimeur, un fournisseur ou une validation."
+          },
+          {
+            "title": "UI et maquettes",
+            "text": "Partagez des écrans d'app, wireframes ou maquettes dans un PDF soigné pour relecture et retours."
+          },
+          {
+            "title": "Reçus et étiquettes",
+            "text": "Enregistrez la capture d'un reçu, billet ou étiquette d'expédition en ligne comme justificatif PDF."
+          },
+          {
+            "title": "Impression",
+            "text": "Placez un PNG dans une page PDF à la bonne taille pour qu'il s'imprime net et à la bonne échelle."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Conseils et limites",
+        "items": [
+          {
+            "title": "Idéal avec les PDF numériques",
+            "text": "L'outil fonctionne mieux avec des PDF numériques basés sur du texte. Les PDF scannés ou uniquement composés d'images n'ont pas de couche de texte et peuvent ne pas se convertir encore ; la prise en charge de l'OCR est prévue."
+          },
+          {
+            "title": "Taille du fichier",
+            "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+          },
+          {
+            "title": "Vos fichiers sont supprimés",
+            "text": "Les fichiers importés sont chiffrés pendant le transfert et automatiquement supprimés de nos serveurs en quelques heures."
+          },
+          {
+            "title": "Transparence",
+            "text": "La transparence PNG est prise en charge : les zones transparentes apparaissent sur un fond de page blanc propre dans le PDF."
           }
         ]
       }
