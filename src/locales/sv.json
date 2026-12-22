@@ -2536,6 +2536,98 @@
           {
             "q": "Fungerar det på Windows, Mac och mobil?",
             "a": "Ja. PDFConvertMe körs helt i din webbläsare, så det fungerar på vilket operativsystem eller enhet som helst — Windows, Mac, Linux, Android och iOS."
+          },
+          {
+            "q": "Behöver jag installera något eller registrera mig?",
+            "a": "Nej. PDFConvertMe körs helt i din webbläsare — det finns inget att ladda ner eller installera, och inget konto eller någon registrering krävs."
+          },
+          {
+            "q": "Finns det en gräns för filstorleken?",
+            "a": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
+          },
+          {
+            "q": "Hur väljer jag vilka sidor jag behåller?",
+            "a": "Ange sidnummer från 1, åtskilda med kommatecken, och blanda in intervall som 8-10. Bara de sidor du listar behålls; resten tas bort."
+          },
+          {
+            "q": "Tänk om jag vill ta bort sidor i stället?",
+            "a": "Om det är lättare att lista sidorna att ta bort än att behålla, använder du verktyget Ta bort PDF-sidor — det gör tvärtom."
+          },
+          {
+            "q": "Ändras mina originalfiler?",
+            "a": "Nej. Vi skapar en ny PDF med bara de sidor du valt att ladda ner; din originalfil lämnas orörd."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Varför PDFConvertMe",
+        "intro": "Vårt gratis verktyg Extrahera sidor behåller bara de sidor du väljer från en PDF och ger dig en ren ny fil — på några sekunder, direkt i webbläsaren, utan att installera något och utan att dela din fil.",
+        "items": [
+          {
+            "title": "Privat och säkert",
+            "text": "Varje uppladdning går via en krypterad (SSL) anslutning och raderas automatiskt inom några timmar. Ingen granskar dina filer."
+          },
+          {
+            "title": "Snabbt och exakt",
+            "text": "Konverteringar är klara på några sekunder och bevarar dina tabeller, din layout och formatering så troget som möjligt."
+          },
+          {
+            "title": "Helt gratis",
+            "text": "Varje verktyg är gratis, utan registrering, utan prenumeration, utan vattenstämplar och utan dolda gränser."
+          },
+          {
+            "title": "Fungerar på alla enheter",
+            "text": "PDFConvertMe körs i din webbläsare, så det fungerar på Windows, Mac, Linux, Android och iOS — utan att installera något."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Vanliga användningsområden",
+        "items": [
+          {
+            "title": "Plocka ut ett avsnitt",
+            "text": "Behåll bara ett kapitel, en avtalsklausul eller de sidor du faktiskt behöver ur en lång PDF."
+          },
+          {
+            "title": "Dela selektivt",
+            "text": "Skicka bara de relevanta sidorna till någon i stället för hela dokumentet."
+          },
+          {
+            "title": "Sidan du behöver",
+            "text": "Extrahera en enda faktura, ett intyg eller ett formulär ur en större fil."
+          },
+          {
+            "title": "Dela upp efter ämne",
+            "text": "Plocka ut sidorna för ett projekt, en kund eller en månad ur en sammanslagen PDF."
+          },
+          {
+            "title": "Banta före sändning",
+            "text": "Behåll bara det som spelar roll så att filen blir mindre och snabbare att öppna."
+          },
+          {
+            "title": "Bearbeta om",
+            "text": "Extrahera de sidor du vill ha och slå sedan ihop dem eller ordna om dem hur du vill."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips och begränsningar",
+        "items": [
+          {
+            "title": "Bäst med digitala PDF-filer",
+            "text": "Verktyget fungerar bäst med digitala, textbaserade PDF-filer. Skannade eller bildbaserade PDF-filer har inget textlager, så de kanske inte kan konverteras ännu — OCR-stöd är planerat."
+          },
+          {
+            "title": "Filstorlek",
+            "text": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
+          },
+          {
+            "title": "Dina filer raderas",
+            "text": "Uppladdade filer krypteras under överföringen och raderas automatiskt från våra servrar inom några timmar."
+          },
+          {
+            "title": "Så anger du sidor",
+            "text": "Ange sidnumren att behålla, från 1, åtskilda med kommatecken. Du kan blanda enskilda sidor och intervall, till exempel 1, 4, 8-10."
           }
         ]
       }
@@ -2597,6 +2689,98 @@
           {
             "q": "Fungerar det på Windows, Mac och mobil?",
             "a": "Ja. PDFConvertMe körs helt i din webbläsare, så det fungerar på vilket operativsystem eller enhet som helst — Windows, Mac, Linux, Android och iOS."
+          },
+          {
+            "q": "Behöver jag installera något eller registrera mig?",
+            "a": "Nej. PDFConvertMe körs helt i din webbläsare — det finns inget att ladda ner eller installera, och inget konto eller någon registrering krävs."
+          },
+          {
+            "q": "Finns det en gräns för filstorleken?",
+            "a": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
+          },
+          {
+            "q": "Kan jag välja vattenstämpeltexten?",
+            "a": "Ja. Skriv vilken text du vill — ett ord som KONFIDENTIELLT, ditt namn, ett datum eller en referens — och den stämplas på varje sida."
+          },
+          {
+            "q": "Förblir innehållet under läsbart?",
+            "a": "Ja. Vattenstämpeln är ljusgrå och halvtransparent och placeras diagonalt, så text och bilder under den förblir läsbara."
+          },
+          {
+            "q": "Stöder den andra språk?",
+            "a": "Ja. Vattenstämpeln fungerar med vilken skrift som helst, inklusive kinesiska och annan icke-latinsk text."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Varför PDFConvertMe",
+        "intro": "Vårt gratis verktyg PDF-vattenstämpel stämplar en diagonal textvattenstämpel på varje sida i din PDF — på några sekunder, direkt i webbläsaren, utan att installera något och utan att dela din fil.",
+        "items": [
+          {
+            "title": "Privat och säkert",
+            "text": "Varje uppladdning går via en krypterad (SSL) anslutning och raderas automatiskt inom några timmar. Ingen granskar dina filer."
+          },
+          {
+            "title": "Snabbt och exakt",
+            "text": "Konverteringar är klara på några sekunder och bevarar dina tabeller, din layout och formatering så troget som möjligt."
+          },
+          {
+            "title": "Helt gratis",
+            "text": "Varje verktyg är gratis, utan registrering, utan prenumeration, utan vattenstämplar och utan dolda gränser."
+          },
+          {
+            "title": "Fungerar på alla enheter",
+            "text": "PDFConvertMe körs i din webbläsare, så det fungerar på Windows, Mac, Linux, Android och iOS — utan att installera något."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Vanliga användningsområden",
+        "items": [
+          {
+            "title": "Märk som konfidentiellt",
+            "text": "Stämpla KONFIDENTIELLT, UTKAST eller INTERNT på ett dokument innan du delar det."
+          },
+          {
+            "title": "Skydda ditt arbete",
+            "text": "Lägg till ditt namn eller företag så att delade utkast, korrektur och prover tydligt är dina."
+          },
+          {
+            "title": "Korrektur och förhandsvisningar",
+            "text": "Vattenstämpla ett prov eller en förhandsvisning så att det kan granskas men inte användas som slutversion."
+          },
+          {
+            "title": "Status och versioner",
+            "text": "Märk en fil som UTKAST, SLUTLIG eller GODKÄND, eller med ett datum, så att det inte blir förvirring."
+          },
+          {
+            "title": "Upphovsrätt och ägande",
+            "text": "Lägg till en upphovsrättsrad eller vattenstämpel på foton, designer eller rapporter du skickar."
+          },
+          {
+            "title": "Juridik och efterlevnad",
+            "text": "Stämpla dokument med en referens, ett ärendenummer eller KOPIA innan du arkiverar eller skickar."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips och begränsningar",
+        "items": [
+          {
+            "title": "Bäst med digitala PDF-filer",
+            "text": "Verktyget fungerar bäst med digitala, textbaserade PDF-filer. Skannade eller bildbaserade PDF-filer har inget textlager, så de kanske inte kan konverteras ännu — OCR-stöd är planerat."
+          },
+          {
+            "title": "Filstorlek",
+            "text": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
+          },
+          {
+            "title": "Dina filer raderas",
+            "text": "Uppladdade filer krypteras under överföringen och raderas automatiskt från våra servrar inom några timmar."
+          },
+          {
+            "title": "Hur det ser ut",
+            "text": "Texten placeras diagonalt i mitten av varje sida, i ljusgrått och halvtransparent, så att innehållet under förblir läsbart."
           }
         ]
       }

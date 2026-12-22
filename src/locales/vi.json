@@ -2536,6 +2536,98 @@
           {
             "q": "Nó có hoạt động trên Windows, Mac và di động không?",
             "a": "Có. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn, vì vậy nó hoạt động trên mọi hệ điều hành hoặc thiết bị – Windows, Mac, Linux, Android và iOS."
+          },
+          {
+            "q": "Tôi có cần cài đặt gì hoặc đăng ký không?",
+            "a": "Không. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn — không có gì để tải xuống hay cài đặt, và không cần tài khoản hay đăng ký."
+          },
+          {
+            "q": "Có giới hạn kích thước tệp không?",
+            "a": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
+          },
+          {
+            "q": "Làm sao để chọn trang cần giữ?",
+            "a": "Nhập số trang bắt đầu từ 1, cách nhau bằng dấu phẩy, và trộn dải như 8-10. Chỉ những trang bạn liệt kê được giữ; phần còn lại bị loại."
+          },
+          {
+            "q": "Nếu tôi muốn xóa trang thì sao?",
+            "a": "Nếu liệt kê trang cần xóa dễ hơn là cần giữ, hãy dùng công cụ Xóa trang PDF — nó làm điều ngược lại."
+          },
+          {
+            "q": "Tệp gốc của tôi có thay đổi không?",
+            "a": "Không. Chúng tôi tạo một PDF mới chỉ với những trang bạn chọn để tải về; tệp gốc của bạn vẫn nguyên vẹn."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Vì sao chọn PDFConvertMe",
+        "intro": "Công cụ Trích xuất trang miễn phí của chúng tôi chỉ giữ lại những trang bạn chọn từ một PDF và trả lại một tệp mới gọn gàng — trong vài giây, ngay trong trình duyệt, không cần cài đặt gì và không bao giờ chia sẻ tệp của bạn.",
+        "items": [
+          {
+            "title": "Riêng tư và an toàn",
+            "text": "Mỗi lần tải lên đều đi qua kết nối được mã hóa (SSL) và tự động bị xóa trong vài giờ. Không ai xem tệp của bạn."
+          },
+          {
+            "title": "Nhanh và chính xác",
+            "text": "Các lần chuyển đổi hoàn tất trong vài giây và giữ nguyên bảng, bố cục và định dạng của bạn trung thực nhất có thể."
+          },
+          {
+            "title": "Hoàn toàn miễn phí",
+            "text": "Mọi công cụ đều miễn phí, không cần đăng ký, không đăng ký thuê bao, không hình mờ và không giới hạn ẩn."
+          },
+          {
+            "title": "Hoạt động trên mọi thiết bị",
+            "text": "PDFConvertMe chạy trong trình duyệt của bạn, nên hoạt động trên Windows, Mac, Linux, Android và iOS — không cần cài đặt gì."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Các trường hợp sử dụng phổ biến",
+        "items": [
+          {
+            "title": "Lấy ra một phần",
+            "text": "Chỉ giữ một chương, một điều khoản hợp đồng hoặc những trang bạn thực sự cần từ một PDF dài."
+          },
+          {
+            "title": "Chia sẻ có chọn lọc",
+            "text": "Chỉ gửi cho ai đó những trang liên quan thay vì cả tài liệu."
+          },
+          {
+            "title": "Trang bạn cần",
+            "text": "Trích một hóa đơn, chứng chỉ hoặc biểu mẫu từ một tệp lớn hơn."
+          },
+          {
+            "title": "Tách theo chủ đề",
+            "text": "Lấy các trang cho một dự án, khách hàng hoặc tháng từ một PDF gộp."
+          },
+          {
+            "title": "Cắt gọn trước khi gửi",
+            "text": "Chỉ giữ phần quan trọng để tệp nhỏ hơn và mở nhanh hơn."
+          },
+          {
+            "title": "Chỉnh lại",
+            "text": "Trích những trang bạn muốn, rồi gộp hoặc sắp xếp lại tùy ý."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Mẹo và hạn chế",
+        "items": [
+          {
+            "title": "Tốt nhất với PDF kỹ thuật số",
+            "text": "Công cụ hoạt động tốt nhất với PDF kỹ thuật số dựa trên văn bản. PDF được quét hoặc chỉ có ảnh không có lớp văn bản, nên có thể chưa chuyển đổi được — tính năng OCR đang được lên kế hoạch."
+          },
+          {
+            "title": "Kích thước tệp",
+            "text": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
+          },
+          {
+            "title": "Tệp của bạn được xóa",
+            "text": "Các tệp đã tải lên được mã hóa khi truyền và tự động xóa khỏi máy chủ của chúng tôi trong vài giờ."
+          },
+          {
+            "title": "Cách chỉ định trang",
+            "text": "Nhập số trang cần giữ, bắt đầu từ 1, cách nhau bằng dấu phẩy. Bạn có thể trộn trang đơn và dải, ví dụ 1, 4, 8-10."
           }
         ]
       }
@@ -2597,6 +2689,98 @@
           {
             "q": "Nó có hoạt động trên Windows, Mac và di động không?",
             "a": "Có. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn, vì vậy nó hoạt động trên mọi hệ điều hành hoặc thiết bị – Windows, Mac, Linux, Android và iOS."
+          },
+          {
+            "q": "Tôi có cần cài đặt gì hoặc đăng ký không?",
+            "a": "Không. PDFConvertMe chạy hoàn toàn trong trình duyệt của bạn — không có gì để tải xuống hay cài đặt, và không cần tài khoản hay đăng ký."
+          },
+          {
+            "q": "Có giới hạn kích thước tệp không?",
+            "a": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
+          },
+          {
+            "q": "Tôi có thể chọn văn bản hình mờ không?",
+            "a": "Có. Nhập bất kỳ văn bản nào — một từ như MẬT, tên bạn, một ngày tháng hoặc mã tham chiếu — và nó được đóng lên mọi trang."
+          },
+          {
+            "q": "Nội dung bên dưới có còn đọc được không?",
+            "a": "Có. Hình mờ màu xám nhạt và bán trong suốt, đặt theo đường chéo, nên chữ và hình bên dưới vẫn đọc được."
+          },
+          {
+            "q": "Nó có hỗ trợ ngôn ngữ khác không?",
+            "a": "Có. Hình mờ hoạt động với mọi hệ chữ, kể cả tiếng Trung và các văn bản không phải Latinh khác."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Vì sao chọn PDFConvertMe",
+        "intro": "Công cụ Hình mờ PDF miễn phí của chúng tôi đóng một hình mờ văn bản theo đường chéo lên mọi trang PDF của bạn — trong vài giây, ngay trong trình duyệt, không cần cài đặt gì và không bao giờ chia sẻ tệp của bạn.",
+        "items": [
+          {
+            "title": "Riêng tư và an toàn",
+            "text": "Mỗi lần tải lên đều đi qua kết nối được mã hóa (SSL) và tự động bị xóa trong vài giờ. Không ai xem tệp của bạn."
+          },
+          {
+            "title": "Nhanh và chính xác",
+            "text": "Các lần chuyển đổi hoàn tất trong vài giây và giữ nguyên bảng, bố cục và định dạng của bạn trung thực nhất có thể."
+          },
+          {
+            "title": "Hoàn toàn miễn phí",
+            "text": "Mọi công cụ đều miễn phí, không cần đăng ký, không đăng ký thuê bao, không hình mờ và không giới hạn ẩn."
+          },
+          {
+            "title": "Hoạt động trên mọi thiết bị",
+            "text": "PDFConvertMe chạy trong trình duyệt của bạn, nên hoạt động trên Windows, Mac, Linux, Android và iOS — không cần cài đặt gì."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Các trường hợp sử dụng phổ biến",
+        "items": [
+          {
+            "title": "Đánh dấu là mật",
+            "text": "Đóng MẬT, BẢN NHÁP hoặc NỘI BỘ lên một tài liệu trước khi chia sẻ."
+          },
+          {
+            "title": "Bảo vệ công sức của bạn",
+            "text": "Thêm tên hoặc công ty của bạn để các bản nháp, bản in thử và mẫu được chia sẻ rõ ràng là của bạn."
+          },
+          {
+            "title": "Bản in thử và bản xem trước",
+            "text": "Đóng hình mờ lên một mẫu hoặc bản xem trước để có thể duyệt mà không bị dùng như bản cuối."
+          },
+          {
+            "title": "Trạng thái và phiên bản",
+            "text": "Đánh dấu tệp là BẢN NHÁP, BẢN CUỐI hoặc ĐÃ DUYỆT, hoặc kèm ngày, để tránh nhầm lẫn."
+          },
+          {
+            "title": "Bản quyền và quyền sở hữu",
+            "text": "Thêm dòng bản quyền hoặc hình mờ vào ảnh, thiết kế hoặc báo cáo bạn gửi đi."
+          },
+          {
+            "title": "Pháp lý và tuân thủ",
+            "text": "Đóng dấu tài liệu với mã tham chiếu, số vụ việc hoặc BẢN SAO trước khi lưu hồ sơ hoặc gửi."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Mẹo và hạn chế",
+        "items": [
+          {
+            "title": "Tốt nhất với PDF kỹ thuật số",
+            "text": "Công cụ hoạt động tốt nhất với PDF kỹ thuật số dựa trên văn bản. PDF được quét hoặc chỉ có ảnh không có lớp văn bản, nên có thể chưa chuyển đổi được — tính năng OCR đang được lên kế hoạch."
+          },
+          {
+            "title": "Kích thước tệp",
+            "text": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
+          },
+          {
+            "title": "Tệp của bạn được xóa",
+            "text": "Các tệp đã tải lên được mã hóa khi truyền và tự động xóa khỏi máy chủ của chúng tôi trong vài giờ."
+          },
+          {
+            "title": "Trông như thế nào",
+            "text": "Văn bản được đặt theo đường chéo ở giữa mỗi trang, màu xám nhạt và bán trong suốt, nên nội dung bên dưới vẫn đọc được."
           }
         ]
       }

@@ -2536,6 +2536,98 @@
           {
             "q": "Werkt het op Windows, Mac en mobiel?",
             "a": "Ja. PDFConvertMe draait volledig in je browser en werkt dus op elk besturingssysteem of apparaat — Windows, Mac, Linux, Android en iOS."
+          },
+          {
+            "q": "Moet ik iets installeren of me aanmelden?",
+            "a": "Nee. PDFConvertMe draait volledig in je browser — er is niets te downloaden of te installeren, en er is geen account of aanmelding nodig."
+          },
+          {
+            "q": "Is er een limiet voor de bestandsgrootte?",
+            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+          },
+          {
+            "q": "Hoe kies ik welke pagina's ik houd?",
+            "a": "Voer paginanummers in vanaf 1, gescheiden door komma's, en meng reeksen zoals 8-10. Alleen de genoemde pagina's blijven; de rest vervalt."
+          },
+          {
+            "q": "En als ik juist pagina's wil verwijderen?",
+            "a": "Als het makkelijker is de te verwijderen pagina's op te geven dan de te behouden, gebruik dan PDF-pagina's verwijderen — die doet het omgekeerde."
+          },
+          {
+            "q": "Veranderen mijn originele bestanden?",
+            "a": "Nee. We maken een nieuwe PDF met alleen de gekozen pagina's om te downloaden; je originele bestand blijft ongewijzigd."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Waarom PDFConvertMe",
+        "intro": "Onze gratis tool Pagina's extraheren behoudt alleen de pagina's die je kiest uit een PDF en geeft je een nieuw, net bestand — in enkele seconden, direct in je browser, zonder iets te installeren en zonder je bestand te delen.",
+        "items": [
+          {
+            "title": "Privé en veilig",
+            "text": "Elke upload gaat over een versleutelde (SSL) verbinding en wordt binnen enkele uren automatisch verwijderd. Niemand bekijkt je bestanden."
+          },
+          {
+            "title": "Snel en nauwkeurig",
+            "text": "Conversies zijn in enkele seconden klaar en behouden je tabellen, lay-out en opmaak zo getrouw mogelijk."
+          },
+          {
+            "title": "Helemaal gratis",
+            "text": "Elke tool is gratis, zonder aanmelden, zonder abonnement, zonder watermerken en zonder verborgen limieten."
+          },
+          {
+            "title": "Werkt op elk apparaat",
+            "text": "PDFConvertMe draait in je browser, dus het werkt op Windows, Mac, Linux, Android en iOS — zonder iets te installeren."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Veelvoorkomende toepassingen",
+        "items": [
+          {
+            "title": "Een sectie eruit halen",
+            "text": "Houd alleen een hoofdstuk, een contractclausule of de pagina's die je echt nodig hebt uit een lange PDF."
+          },
+          {
+            "title": "Selectief delen",
+            "text": "Stuur iemand alleen de relevante pagina's in plaats van het hele document."
+          },
+          {
+            "title": "De pagina die je nodig hebt",
+            "text": "Haal één factuur, certificaat of formulier uit een groter bestand."
+          },
+          {
+            "title": "Splitsen op onderwerp",
+            "text": "Haal de pagina's voor één project, klant of maand uit een gecombineerde PDF."
+          },
+          {
+            "title": "Inkorten voor verzending",
+            "text": "Houd alleen wat telt zodat het bestand kleiner is en sneller opent."
+          },
+          {
+            "title": "Herwerken",
+            "text": "Haal de gewenste pagina's eruit en voeg ze daarna samen of herorden ze zoals je wilt."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips en beperkingen",
+        "items": [
+          {
+            "title": "Het beste met digitale PDF's",
+            "text": "De tool werkt het best met digitale, op tekst gebaseerde PDF's. Gescande of alleen-afbeelding-PDF's hebben geen tekstlaag, dus die kunnen nog niet altijd worden geconverteerd — OCR-ondersteuning is gepland."
+          },
+          {
+            "title": "Bestandsgrootte",
+            "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+          },
+          {
+            "title": "Je bestanden worden verwijderd",
+            "text": "Geüploade bestanden worden tijdens het versturen versleuteld en binnen enkele uren automatisch van onze servers verwijderd."
+          },
+          {
+            "title": "Hoe geef je pagina's op",
+            "text": "Voer de te behouden paginanummers in vanaf 1, gescheiden door komma's. Je kunt losse pagina's en reeksen mengen, bijvoorbeeld 1, 4, 8-10."
           }
         ]
       }
@@ -2597,6 +2689,98 @@
           {
             "q": "Werkt het op Windows, Mac en mobiel?",
             "a": "Ja. PDFConvertMe draait volledig in je browser en werkt dus op elk besturingssysteem of apparaat — Windows, Mac, Linux, Android en iOS."
+          },
+          {
+            "q": "Moet ik iets installeren of me aanmelden?",
+            "a": "Nee. PDFConvertMe draait volledig in je browser — er is niets te downloaden of te installeren, en er is geen account of aanmelding nodig."
+          },
+          {
+            "q": "Is er een limiet voor de bestandsgrootte?",
+            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+          },
+          {
+            "q": "Kan ik de watermerktekst kiezen?",
+            "a": "Ja. Typ de tekst die je wilt — een woord als VERTROUWELIJK, je naam, een datum of een referentie — en die wordt op elke pagina gezet."
+          },
+          {
+            "q": "Blijft de inhoud eronder leesbaar?",
+            "a": "Ja. Het watermerk is lichtgrijs en halftransparant en diagonaal geplaatst, dus de tekst en afbeeldingen eronder blijven leesbaar."
+          },
+          {
+            "q": "Ondersteunt het andere talen?",
+            "a": "Ja. Het watermerk werkt met elk schrift, waaronder Chinees en andere niet-Latijnse tekst."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Waarom PDFConvertMe",
+        "intro": "Onze gratis tool PDF-watermerk zet een diagonaal tekstwatermerk op elke pagina van je PDF — in enkele seconden, direct in je browser, zonder iets te installeren en zonder je bestand te delen.",
+        "items": [
+          {
+            "title": "Privé en veilig",
+            "text": "Elke upload gaat over een versleutelde (SSL) verbinding en wordt binnen enkele uren automatisch verwijderd. Niemand bekijkt je bestanden."
+          },
+          {
+            "title": "Snel en nauwkeurig",
+            "text": "Conversies zijn in enkele seconden klaar en behouden je tabellen, lay-out en opmaak zo getrouw mogelijk."
+          },
+          {
+            "title": "Helemaal gratis",
+            "text": "Elke tool is gratis, zonder aanmelden, zonder abonnement, zonder watermerken en zonder verborgen limieten."
+          },
+          {
+            "title": "Werkt op elk apparaat",
+            "text": "PDFConvertMe draait in je browser, dus het werkt op Windows, Mac, Linux, Android en iOS — zonder iets te installeren."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Veelvoorkomende toepassingen",
+        "items": [
+          {
+            "title": "Als vertrouwelijk markeren",
+            "text": "Zet VERTROUWELIJK, CONCEPT of INTERN op een document voordat je het deelt."
+          },
+          {
+            "title": "Je werk beschermen",
+            "text": "Voeg je naam of bedrijf toe zodat gedeelde concepten, proeven en samples duidelijk van jou zijn."
+          },
+          {
+            "title": "Proeven en previews",
+            "text": "Voorzie een sample of preview van een watermerk zodat het beoordeeld kan worden maar niet als definitief doorgaat."
+          },
+          {
+            "title": "Status en versies",
+            "text": "Markeer een bestand als CONCEPT, DEFINITIEF of GOEDGEKEURD, of met een datum, zodat er geen verwarring is."
+          },
+          {
+            "title": "Copyright en eigendom",
+            "text": "Voeg een copyrightregel of watermerk toe aan foto's, ontwerpen of rapporten die je verstuurt."
+          },
+          {
+            "title": "Juridisch en compliance",
+            "text": "Zet een referentie, zaaknummer of KOPIE op documenten voordat je ze archiveert of verstuurt."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips en beperkingen",
+        "items": [
+          {
+            "title": "Het beste met digitale PDF's",
+            "text": "De tool werkt het best met digitale, op tekst gebaseerde PDF's. Gescande of alleen-afbeelding-PDF's hebben geen tekstlaag, dus die kunnen nog niet altijd worden geconverteerd — OCR-ondersteuning is gepland."
+          },
+          {
+            "title": "Bestandsgrootte",
+            "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+          },
+          {
+            "title": "Je bestanden worden verwijderd",
+            "text": "Geüploade bestanden worden tijdens het versturen versleuteld en binnen enkele uren automatisch van onze servers verwijderd."
+          },
+          {
+            "title": "Hoe het eruitziet",
+            "text": "De tekst wordt diagonaal in het midden van elke pagina geplaatst, in lichtgrijs en halftransparant, zodat de inhoud eronder leesbaar blijft."
           }
         ]
       }

@@ -2536,6 +2536,98 @@
           {
             "q": "Fonctionne-t-il sur Windows, Mac et mobile ?",
             "a": "Oui. PDFConvertMe fonctionne entièrement dans votre navigateur, il fonctionne donc sur n’importe quel système d’exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
+          },
+          {
+            "q": "Dois-je installer quelque chose ou m'inscrire ?",
+            "a": "Non. PDFConvertMe s'exécute entièrement dans votre navigateur : il n'y a rien à télécharger ni à installer, et aucun compte ni inscription n'est requis."
+          },
+          {
+            "q": "Y a-t-il une limite de taille de fichier ?",
+            "a": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+          },
+          {
+            "q": "Comment choisir les pages à garder ?",
+            "a": "Saisissez des numéros de page à partir de 1, séparés par des virgules, et ajoutez des plages comme 8-10. Seules les pages indiquées sont gardées ; le reste est écarté."
+          },
+          {
+            "q": "Et si je veux plutôt supprimer des pages ?",
+            "a": "S'il est plus simple d'indiquer les pages à supprimer plutôt qu'à garder, utilisez notre outil Supprimer des pages PDF : il fait l'inverse."
+          },
+          {
+            "q": "Mes fichiers d'origine changent-ils ?",
+            "a": "Non. Nous créons un nouveau PDF avec seulement les pages choisies à télécharger ; votre fichier d'origine reste intact."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Pourquoi utiliser PDFConvertMe",
+        "intro": "Notre outil gratuit Extraire des pages ne garde que les pages que vous choisissez d'un PDF et vous donne un nouveau fichier propre —en quelques secondes, dans votre navigateur, sans rien installer et sans partager votre fichier.",
+        "items": [
+          {
+            "title": "Privé et sécurisé",
+            "text": "Chaque import transite par une connexion chiffrée (SSL) et est supprimé automatiquement en quelques heures. Personne ne consulte vos fichiers."
+          },
+          {
+            "title": "Rapide et précis",
+            "text": "Les conversions se terminent en quelques secondes et préservent vos tableaux, votre mise en page et votre mise en forme aussi fidèlement que possible."
+          },
+          {
+            "title": "Entièrement gratuit",
+            "text": "Tous les outils sont gratuits, sans inscription, sans abonnement, sans filigrane et sans limites cachées."
+          },
+          {
+            "title": "Fonctionne sur tous les appareils",
+            "text": "PDFConvertMe s'exécute dans votre navigateur : il fonctionne sur Windows, Mac, Linux, Android et iOS, sans rien installer."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Cas d'usage courants",
+        "items": [
+          {
+            "title": "Extraire une section",
+            "text": "Ne gardez qu'un chapitre, une clause de contrat ou les pages dont vous avez vraiment besoin d'un long PDF."
+          },
+          {
+            "title": "Partager de façon sélective",
+            "text": "Envoyez à quelqu'un uniquement les pages utiles plutôt que tout le document."
+          },
+          {
+            "title": "La page qu'il vous faut",
+            "text": "Extrayez une seule facture, un certificat ou un formulaire d'un fichier plus grand."
+          },
+          {
+            "title": "Séparer par thème",
+            "text": "Sortez les pages d'un projet, d'un client ou d'un mois d'un PDF combiné."
+          },
+          {
+            "title": "Alléger avant d'envoyer",
+            "text": "Ne gardez que l'essentiel pour que le fichier soit plus petit et plus rapide à ouvrir."
+          },
+          {
+            "title": "Retravailler",
+            "text": "Extrayez les pages voulues, puis fusionnez-les ou réorganisez-les à votre guise."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Conseils et limites",
+        "items": [
+          {
+            "title": "Idéal avec les PDF numériques",
+            "text": "L'outil fonctionne mieux avec des PDF numériques basés sur du texte. Les PDF scannés ou uniquement composés d'images n'ont pas de couche de texte et peuvent ne pas se convertir encore ; la prise en charge de l'OCR est prévue."
+          },
+          {
+            "title": "Taille du fichier",
+            "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+          },
+          {
+            "title": "Vos fichiers sont supprimés",
+            "text": "Les fichiers importés sont chiffrés pendant le transfert et automatiquement supprimés de nos serveurs en quelques heures."
+          },
+          {
+            "title": "Comment indiquer les pages",
+            "text": "Saisissez les numéros de page à garder, à partir de 1, séparés par des virgules. Vous pouvez mêler pages seules et plages, par exemple 1, 4, 8-10."
           }
         ]
       }
@@ -2597,6 +2689,98 @@
           {
             "q": "Fonctionne-t-il sur Windows, Mac et mobile ?",
             "a": "Oui. PDFConvertMe fonctionne entièrement dans votre navigateur, il fonctionne donc sur n’importe quel système d’exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
+          },
+          {
+            "q": "Dois-je installer quelque chose ou m'inscrire ?",
+            "a": "Non. PDFConvertMe s'exécute entièrement dans votre navigateur : il n'y a rien à télécharger ni à installer, et aucun compte ni inscription n'est requis."
+          },
+          {
+            "q": "Y a-t-il une limite de taille de fichier ?",
+            "a": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+          },
+          {
+            "q": "Puis-je choisir le texte du filigrane ?",
+            "a": "Oui. Saisissez le texte de votre choix — un mot comme CONFIDENTIEL, votre nom, une date ou une référence — et il est apposé sur chaque page."
+          },
+          {
+            "q": "Le contenu en dessous restera-t-il lisible ?",
+            "a": "Oui. Le filigrane est gris clair et semi-transparent et placé en diagonale, le texte et les images en dessous restent donc lisibles."
+          },
+          {
+            "q": "Prend-il en charge d'autres langues ?",
+            "a": "Oui. Le filigrane fonctionne avec n'importe quelle écriture, y compris le chinois et d'autres textes non latins."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Pourquoi utiliser PDFConvertMe",
+        "intro": "Notre outil gratuit Filigrane PDF appose un filigrane de texte en diagonale sur chaque page de votre PDF —en quelques secondes, dans votre navigateur, sans rien installer et sans partager votre fichier.",
+        "items": [
+          {
+            "title": "Privé et sécurisé",
+            "text": "Chaque import transite par une connexion chiffrée (SSL) et est supprimé automatiquement en quelques heures. Personne ne consulte vos fichiers."
+          },
+          {
+            "title": "Rapide et précis",
+            "text": "Les conversions se terminent en quelques secondes et préservent vos tableaux, votre mise en page et votre mise en forme aussi fidèlement que possible."
+          },
+          {
+            "title": "Entièrement gratuit",
+            "text": "Tous les outils sont gratuits, sans inscription, sans abonnement, sans filigrane et sans limites cachées."
+          },
+          {
+            "title": "Fonctionne sur tous les appareils",
+            "text": "PDFConvertMe s'exécute dans votre navigateur : il fonctionne sur Windows, Mac, Linux, Android et iOS, sans rien installer."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Cas d'usage courants",
+        "items": [
+          {
+            "title": "Marquer comme confidentiel",
+            "text": "Apposez CONFIDENTIEL, BROUILLON ou INTERNE sur un document avant de le partager."
+          },
+          {
+            "title": "Protéger votre travail",
+            "text": "Ajoutez votre nom ou votre entreprise pour que brouillons, épreuves et échantillons soient clairement les vôtres."
+          },
+          {
+            "title": "Épreuves et aperçus",
+            "text": "Filigranez un échantillon ou un aperçu pour qu'il soit relu sans être pris pour la version finale."
+          },
+          {
+            "title": "Statut et versions",
+            "text": "Marquez un fichier BROUILLON, FINAL ou APPROUVÉ, ou avec une date, pour éviter toute confusion."
+          },
+          {
+            "title": "Droits et propriété",
+            "text": "Ajoutez une mention de copyright ou un filigrane à des photos, designs ou rapports que vous envoyez."
+          },
+          {
+            "title": "Juridique et conformité",
+            "text": "Apposez une référence, un numéro de dossier ou COPIE sur des documents avant archivage ou envoi."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Conseils et limites",
+        "items": [
+          {
+            "title": "Idéal avec les PDF numériques",
+            "text": "L'outil fonctionne mieux avec des PDF numériques basés sur du texte. Les PDF scannés ou uniquement composés d'images n'ont pas de couche de texte et peuvent ne pas se convertir encore ; la prise en charge de l'OCR est prévue."
+          },
+          {
+            "title": "Taille du fichier",
+            "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+          },
+          {
+            "title": "Vos fichiers sont supprimés",
+            "text": "Les fichiers importés sont chiffrés pendant le transfert et automatiquement supprimés de nos serveurs en quelques heures."
+          },
+          {
+            "title": "À quoi ça ressemble",
+            "text": "Le texte est placé en diagonale au centre de chaque page, en gris clair et semi-transparent, pour que le contenu en dessous reste lisible."
           }
         ]
       }

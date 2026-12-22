@@ -2536,6 +2536,98 @@
           {
             "q": "Funziona su Windows, Mac e dispositivi mobili?",
             "a": "Sì. PDFConvertMe funziona interamente nel tuo browser, quindi funziona su qualsiasi sistema operativo o dispositivo: Windows, Mac, Linux, Android e iOS."
+          },
+          {
+            "q": "Devo installare qualcosa o registrarmi?",
+            "a": "No. PDFConvertMe gira interamente nel tuo browser: non c'è nulla da scaricare o installare e non serve alcun account né registrazione."
+          },
+          {
+            "q": "C'è un limite di dimensione del file?",
+            "a": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
+          },
+          {
+            "q": "Come scelgo quali pagine tenere?",
+            "a": "Inserisci i numeri di pagina da 1, separati da virgole, e aggiungi intervalli come 8-10. Vengono tenute solo le pagine elencate; il resto viene scartato."
+          },
+          {
+            "q": "E se volessi rimuovere pagine?",
+            "a": "Se è più facile elencare le pagine da rimuovere invece che da tenere, usa il nostro strumento Elimina pagine PDF: fa il contrario."
+          },
+          {
+            "q": "I miei file originali cambiano?",
+            "a": "No. Creiamo un nuovo PDF con solo le pagine scelte da scaricare; il tuo file originale resta intatto."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Perché usare PDFConvertMe",
+        "intro": "Il nostro strumento gratuito Estrai pagine mantiene solo le pagine che scegli da un PDF e ti dà un nuovo file pulito — in pochi secondi, direttamente nel browser, senza installare nulla e senza condividere il tuo file.",
+        "items": [
+          {
+            "title": "Privato e sicuro",
+            "text": "Ogni caricamento viaggia su una connessione cifrata (SSL) e viene eliminato automaticamente entro poche ore. Nessuno esamina i tuoi file."
+          },
+          {
+            "title": "Veloce e preciso",
+            "text": "Le conversioni finiscono in pochi secondi e conservano tabelle, impaginazione e formattazione il più fedelmente possibile."
+          },
+          {
+            "title": "Completamente gratis",
+            "text": "Ogni strumento è gratis, senza registrazione, senza abbonamento, senza filigrane e senza limiti nascosti."
+          },
+          {
+            "title": "Funziona su ogni dispositivo",
+            "text": "PDFConvertMe gira nel tuo browser, quindi funziona su Windows, Mac, Linux, Android e iOS, senza installare nulla."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Casi d'uso comuni",
+        "items": [
+          {
+            "title": "Estrarre una sezione",
+            "text": "Tieni solo un capitolo, una clausola di contratto o le pagine che ti servono davvero da un PDF lungo."
+          },
+          {
+            "title": "Condividere in modo selettivo",
+            "text": "Invia a qualcuno solo le pagine rilevanti invece dell'intero documento."
+          },
+          {
+            "title": "La pagina che ti serve",
+            "text": "Estrai una singola fattura, un certificato o un modulo da un file più grande."
+          },
+          {
+            "title": "Dividere per argomento",
+            "text": "Tira fuori le pagine di un progetto, cliente o mese da un PDF combinato."
+          },
+          {
+            "title": "Alleggerire prima di inviare",
+            "text": "Tieni solo ciò che conta così il file è più piccolo e veloce da aprire."
+          },
+          {
+            "title": "Rielaborare",
+            "text": "Estrai le pagine che vuoi, poi uniscile o riordinale come preferisci."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Consigli e limiti",
+        "items": [
+          {
+            "title": "Ideale con i PDF digitali",
+            "text": "Lo strumento funziona meglio con i PDF digitali basati su testo. I PDF scansionati o composti solo da immagini non hanno un livello di testo, quindi potrebbero non convertirsi ancora — il supporto OCR è previsto."
+          },
+          {
+            "title": "Dimensione del file",
+            "text": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
+          },
+          {
+            "title": "I tuoi file vengono eliminati",
+            "text": "I file caricati sono cifrati durante il trasferimento ed eliminati automaticamente dai nostri server entro poche ore."
+          },
+          {
+            "title": "Come indicare le pagine",
+            "text": "Inserisci i numeri delle pagine da tenere, partendo da 1, separati da virgole. Puoi mischiare pagine singole e intervalli, per esempio 1, 4, 8-10."
           }
         ]
       }
@@ -2597,6 +2689,98 @@
           {
             "q": "Funziona su Windows, Mac e dispositivi mobili?",
             "a": "Sì. PDFConvertMe funziona interamente nel tuo browser, quindi funziona su qualsiasi sistema operativo o dispositivo: Windows, Mac, Linux, Android e iOS."
+          },
+          {
+            "q": "Devo installare qualcosa o registrarmi?",
+            "a": "No. PDFConvertMe gira interamente nel tuo browser: non c'è nulla da scaricare o installare e non serve alcun account né registrazione."
+          },
+          {
+            "q": "C'è un limite di dimensione del file?",
+            "a": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
+          },
+          {
+            "q": "Posso scegliere il testo della filigrana?",
+            "a": "Sì. Scrivi il testo che vuoi — una parola come RISERVATO, il tuo nome, una data o un riferimento — e viene applicato su ogni pagina."
+          },
+          {
+            "q": "Il contenuto sottostante resterà leggibile?",
+            "a": "Sì. La filigrana è grigio chiaro e semitrasparente e posizionata in diagonale, quindi testo e immagini sottostanti restano leggibili."
+          },
+          {
+            "q": "Supporta altre lingue?",
+            "a": "Sì. La filigrana funziona con qualsiasi scrittura, incluso il cinese e altri testi non latini."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Perché usare PDFConvertMe",
+        "intro": "Il nostro strumento gratuito Filigrana PDF applica una filigrana di testo in diagonale su ogni pagina del tuo PDF — in pochi secondi, direttamente nel browser, senza installare nulla e senza condividere il tuo file.",
+        "items": [
+          {
+            "title": "Privato e sicuro",
+            "text": "Ogni caricamento viaggia su una connessione cifrata (SSL) e viene eliminato automaticamente entro poche ore. Nessuno esamina i tuoi file."
+          },
+          {
+            "title": "Veloce e preciso",
+            "text": "Le conversioni finiscono in pochi secondi e conservano tabelle, impaginazione e formattazione il più fedelmente possibile."
+          },
+          {
+            "title": "Completamente gratis",
+            "text": "Ogni strumento è gratis, senza registrazione, senza abbonamento, senza filigrane e senza limiti nascosti."
+          },
+          {
+            "title": "Funziona su ogni dispositivo",
+            "text": "PDFConvertMe gira nel tuo browser, quindi funziona su Windows, Mac, Linux, Android e iOS, senza installare nulla."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Casi d'uso comuni",
+        "items": [
+          {
+            "title": "Contrassegnare come riservato",
+            "text": "Applica RISERVATO, BOZZA o INTERNO su un documento prima di condividerlo."
+          },
+          {
+            "title": "Proteggere il tuo lavoro",
+            "text": "Aggiungi il tuo nome o la tua azienda così bozze, prove e campioni condivisi sono chiaramente tuoi."
+          },
+          {
+            "title": "Prove e anteprime",
+            "text": "Metti una filigrana su un campione o un'anteprima così da farlo rivedere senza spacciarlo per finale."
+          },
+          {
+            "title": "Stato e versioni",
+            "text": "Contrassegna un file come BOZZA, FINALE o APPROVATO, o con una data, per evitare confusione."
+          },
+          {
+            "title": "Copyright e proprietà",
+            "text": "Aggiungi una riga di copyright o una filigrana a foto, design o report che invii."
+          },
+          {
+            "title": "Legale e conformità",
+            "text": "Applica a documenti un riferimento, un numero di pratica o COPIA prima di archiviare o inviare."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Consigli e limiti",
+        "items": [
+          {
+            "title": "Ideale con i PDF digitali",
+            "text": "Lo strumento funziona meglio con i PDF digitali basati su testo. I PDF scansionati o composti solo da immagini non hanno un livello di testo, quindi potrebbero non convertirsi ancora — il supporto OCR è previsto."
+          },
+          {
+            "title": "Dimensione del file",
+            "text": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
+          },
+          {
+            "title": "I tuoi file vengono eliminati",
+            "text": "I file caricati sono cifrati durante il trasferimento ed eliminati automaticamente dai nostri server entro poche ore."
+          },
+          {
+            "title": "Come appare",
+            "text": "Il testo è posizionato in diagonale al centro di ogni pagina, in grigio chiaro e semitrasparente, così il contenuto sottostante resta leggibile."
           }
         ]
       }

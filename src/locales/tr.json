@@ -2528,6 +2528,98 @@
           {
             "q": "Windows, Mac ve mobil cihazlarda çalışır mı?",
             "a": "Evet. PDFConvertMe tamamen tarayıcınızda çalışır, bu nedenle herhangi bir işletim sistemi veya cihazda — Windows, Mac, Linux, Android ve iOS — çalışır."
+          },
+          {
+            "q": "Taranmış bir PDF'i dönüştürebilir miyim?",
+            "a": "Dönüştürücü dijital, metin tabanlı PDF'ler ile en iyi şekilde çalışır. Taranmış veya yalnızca görüntü içeren PDF'lerin metin katmanı yoktur, bu nedenle henüz dönüştürülemeyebilirler — OCR desteği planlanıyor."
+          },
+          {
+            "q": "Dönüştürebileceğim PDF sayısında bir sınır var mı?",
+            "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+          },
+          {
+            "q": "Hangi sayfaların tutulacağını nasıl seçerim?",
+            "a": "Sayfa numaralarını 1'den başlayarak virgülle ayırarak girin ve 8-10 gibi aralıkları ekleyin. Yalnızca listelediğiniz sayfalar tutulur; geri kalanı atılır."
+          },
+          {
+            "q": "Ya bunun yerine sayfa kaldırmak istersem?",
+            "a": "Tutulacak yerine kaldırılacak sayfaları yazmak daha kolaysa, bunun tersini yapan PDF Sayfalarını Sil aracını kullanın."
+          },
+          {
+            "q": "Orijinal dosyalarım değişir mi?",
+            "a": "Hayır. Yalnızca seçtiğiniz sayfaları içeren yeni bir PDF oluştururuz; orijinal dosyanız olduğu gibi kalır."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Neden PDFConvertMe",
+        "intro": "Ücretsiz Sayfaları Çıkar aracımız bir PDF'ten yalnızca seçtiğiniz sayfaları tutar ve size temiz, yeni bir dosya verir — saniyeler içinde, doğrudan tarayıcınızda, hiçbir şey kurmadan ve dosyanızı asla paylaşmadan.",
+        "items": [
+          {
+            "title": "Gizli ve güvenli",
+            "text": "Her yükleme şifreli (SSL) bir bağlantı üzerinden geçer ve birkaç saat içinde otomatik olarak silinir. Dosyalarınızı kimse incelemez."
+          },
+          {
+            "title": "Hızlı ve doğru",
+            "text": "Dönüştürmeler saniyeler içinde biter ve tablolarınızı, düzeninizi ve biçimlendirmenizi mümkün olduğunca sadık biçimde korur."
+          },
+          {
+            "title": "Tamamen ücretsiz",
+            "text": "Her araç ücretsizdir — kayıt yok, abonelik yok, filigran yok ve gizli sınır yok."
+          },
+          {
+            "title": "Her cihazda çalışır",
+            "text": "PDFConvertMe tarayıcınızda çalışır, bu yüzden Windows, Mac, Linux, Android ve iOS'ta çalışır — hiçbir şey kurmadan."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Yaygın kullanım alanları",
+        "items": [
+          {
+            "title": "Bir bölümü çıkar",
+            "text": "Uzun bir PDF'ten yalnızca bir bölümü, bir sözleşme maddesini veya gerçekten ihtiyacınız olan sayfaları tutun."
+          },
+          {
+            "title": "Seçerek paylaş",
+            "text": "Tüm belge yerine birine yalnızca ilgili sayfaları gönderin."
+          },
+          {
+            "title": "İhtiyacınız olan sayfa",
+            "text": "Daha büyük bir dosyadan tek bir faturayı, sertifikayı veya formu çıkarın."
+          },
+          {
+            "title": "Konuya göre ayır",
+            "text": "Birleştirilmiş bir PDF'ten bir proje, müşteri veya ay için sayfaları alın."
+          },
+          {
+            "title": "Göndermeden önce kırp",
+            "text": "Dosya daha küçük ve hızlı açılsın diye yalnızca önemli olanı tutun."
+          },
+          {
+            "title": "Yeniden düzenle",
+            "text": "İstediğiniz sayfaları çıkarın, sonra bunları dilediğiniz gibi birleştirin veya yeniden sıralayın."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "İpuçları ve sınırlamalar",
+        "items": [
+          {
+            "title": "Dijital PDF'lerle en iyi sonucu verir",
+            "text": "Araç, metin tabanlı dijital PDF'lerle en iyi şekilde çalışır. Taranmış veya yalnızca görüntü içeren PDF'lerin metin katmanı yoktur, bu yüzden henüz dönüştürülemeyebilir — OCR desteği planlanıyor."
+          },
+          {
+            "title": "Dosya boyutu",
+            "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+          },
+          {
+            "title": "Dosyalarınız silinir",
+            "text": "Yüklenen dosyalar aktarım sırasında şifrelenir ve birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+          },
+          {
+            "title": "Sayfaları nasıl belirtirsiniz",
+            "text": "Tutulacak sayfa numaralarını 1'den başlayarak virgülle ayırarak girin. Tek sayfaları ve aralıkları karıştırabilirsiniz, örneğin 1, 4, 8-10."
           }
         ]
       }
@@ -2589,6 +2681,98 @@
           {
             "q": "Windows, Mac ve mobil cihazlarda çalışır mı?",
             "a": "Evet. PDFConvertMe tamamen tarayıcınızda çalışır, bu nedenle herhangi bir işletim sistemi veya cihazda — Windows, Mac, Linux, Android ve iOS — çalışır."
+          },
+          {
+            "q": "Taranmış bir PDF'i dönüştürebilir miyim?",
+            "a": "Dönüştürücü dijital, metin tabanlı PDF'ler ile en iyi şekilde çalışır. Taranmış veya yalnızca görüntü içeren PDF'lerin metin katmanı yoktur, bu nedenle henüz dönüştürülemeyebilirler — OCR desteği planlanıyor."
+          },
+          {
+            "q": "Dönüştürebileceğim PDF sayısında bir sınır var mı?",
+            "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+          },
+          {
+            "q": "Filigran metnini seçebilir miyim?",
+            "a": "Evet. İstediğiniz metni yazın — GİZLİ gibi bir kelime, adınız, bir tarih ya da referans — ve her sayfaya eklenir."
+          },
+          {
+            "q": "Alttaki içerik yine okunabilir mi?",
+            "a": "Evet. Filigran açık gri ve yarı saydamdır, çapraz yerleştirilir; altındaki metin ve görseller okunabilir kalır."
+          },
+          {
+            "q": "Başka dilleri destekler mi?",
+            "a": "Evet. Filigran, Çince ve diğer Latin olmayan metinler dahil her yazıyla çalışır."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Neden PDFConvertMe",
+        "intro": "Ücretsiz PDF Filigran aracımız PDF'inizin her sayfasına çapraz bir metin filigranı ekler — saniyeler içinde, doğrudan tarayıcınızda, hiçbir şey kurmadan ve dosyanızı asla paylaşmadan.",
+        "items": [
+          {
+            "title": "Gizli ve güvenli",
+            "text": "Her yükleme şifreli (SSL) bir bağlantı üzerinden geçer ve birkaç saat içinde otomatik olarak silinir. Dosyalarınızı kimse incelemez."
+          },
+          {
+            "title": "Hızlı ve doğru",
+            "text": "Dönüştürmeler saniyeler içinde biter ve tablolarınızı, düzeninizi ve biçimlendirmenizi mümkün olduğunca sadık biçimde korur."
+          },
+          {
+            "title": "Tamamen ücretsiz",
+            "text": "Her araç ücretsizdir — kayıt yok, abonelik yok, filigran yok ve gizli sınır yok."
+          },
+          {
+            "title": "Her cihazda çalışır",
+            "text": "PDFConvertMe tarayıcınızda çalışır, bu yüzden Windows, Mac, Linux, Android ve iOS'ta çalışır — hiçbir şey kurmadan."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Yaygın kullanım alanları",
+        "items": [
+          {
+            "title": "Gizli olarak işaretle",
+            "text": "Paylaşmadan önce bir belgeye GİZLİ, TASLAK veya DAHİLİ ekleyin."
+          },
+          {
+            "title": "Çalışmanızı koruyun",
+            "text": "Paylaşılan taslaklar, provalar ve örnekler açıkça sizin olsun diye adınızı veya şirketinizi ekleyin."
+          },
+          {
+            "title": "Provalar ve önizlemeler",
+            "text": "Bir örneği veya önizlemeyi filigranlayın ki incelenebilsin ama son sürüm gibi kullanılmasın."
+          },
+          {
+            "title": "Durum ve sürümler",
+            "text": "Karışıklık olmasın diye bir dosyayı TASLAK, SON veya ONAYLANDI olarak ya da bir tarihle işaretleyin."
+          },
+          {
+            "title": "Telif ve sahiplik",
+            "text": "Gönderdiğiniz fotoğraflara, tasarımlara veya raporlara bir telif satırı ya da filigran ekleyin."
+          },
+          {
+            "title": "Hukuk ve uyum",
+            "text": "Dosyalamadan veya göndermeden önce belgelere bir referans, dosya numarası veya KOPYA ekleyin."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "İpuçları ve sınırlamalar",
+        "items": [
+          {
+            "title": "Dijital PDF'lerle en iyi sonucu verir",
+            "text": "Araç, metin tabanlı dijital PDF'lerle en iyi şekilde çalışır. Taranmış veya yalnızca görüntü içeren PDF'lerin metin katmanı yoktur, bu yüzden henüz dönüştürülemeyebilir — OCR desteği planlanıyor."
+          },
+          {
+            "title": "Dosya boyutu",
+            "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+          },
+          {
+            "title": "Dosyalarınız silinir",
+            "text": "Yüklenen dosyalar aktarım sırasında şifrelenir ve birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+          },
+          {
+            "title": "Nasıl görünür",
+            "text": "Metin her sayfanın ortasına çapraz olarak, açık gri ve yarı saydam şekilde yerleştirilir, böylece altındaki içerik okunabilir kalır."
           }
         ]
       }

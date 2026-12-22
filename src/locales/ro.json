@@ -2536,6 +2536,98 @@
           {
             "q": "Funcționează pe Windows, Mac și mobil?",
             "a": "Da. PDFConvertMe rulează în întregime în browserul tău, așa că funcționează pe orice sistem de operare sau dispozitiv — Windows, Mac, Linux, Android și iOS."
+          },
+          {
+            "q": "Trebuie să instalez ceva sau să mă înregistrez?",
+            "a": "Nu. PDFConvertMe rulează în întregime în browserul tău — nu ai nimic de descărcat sau de instalat și nu este nevoie de cont sau înregistrare."
+          },
+          {
+            "q": "Există o limită de dimensiune a fișierului?",
+            "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+          },
+          {
+            "q": "Cum aleg ce pagini păstrez?",
+            "a": "Introdu numere de pagină de la 1, separate prin virgule, și adaugă intervale ca 8-10. Se păstrează doar paginile listate; restul este eliminat."
+          },
+          {
+            "q": "Dacă vreau să elimin pagini?",
+            "a": "Dacă e mai ușor să listezi paginile de eliminat decât pe cele de păstrat, folosește instrumentul Șterge pagini PDF — face invers."
+          },
+          {
+            "q": "Fișierele mele originale se modifică?",
+            "a": "Nu. Creăm un PDF nou doar cu paginile alese pe care îl descarci; fișierul tău original rămâne neatins."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "De ce să folosești PDFConvertMe",
+        "intro": "Instrumentul nostru gratuit Extrage pagini păstrează doar paginile pe care le alegi dintr-un PDF și îți dă un fișier nou, curat — în câteva secunde, direct în browser, fără a instala nimic și fără a-ți partaja fișierul.",
+        "items": [
+          {
+            "title": "Privat și sigur",
+            "text": "Fiecare încărcare trece printr-o conexiune criptată (SSL) și este ștearsă automat în câteva ore. Nimeni nu îți examinează fișierele."
+          },
+          {
+            "title": "Rapid și precis",
+            "text": "Conversiile se termină în câteva secunde și păstrează tabelele, aspectul și formatarea cât mai fidel posibil."
+          },
+          {
+            "title": "Complet gratuit",
+            "text": "Fiecare instrument este gratuit, fără înregistrare, fără abonament, fără filigrane și fără limite ascunse."
+          },
+          {
+            "title": "Funcționează pe orice dispozitiv",
+            "text": "PDFConvertMe rulează în browserul tău, așa că funcționează pe Windows, Mac, Linux, Android și iOS — fără a instala nimic."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Cazuri de utilizare frecvente",
+        "items": [
+          {
+            "title": "Scoate o secțiune",
+            "text": "Păstrează doar un capitol, o clauză de contract sau paginile de care ai cu adevărat nevoie dintr-un PDF lung."
+          },
+          {
+            "title": "Partajează selectiv",
+            "text": "Trimite cuiva doar paginile relevante în loc de tot documentul."
+          },
+          {
+            "title": "Pagina de care ai nevoie",
+            "text": "Extrage o singură factură, un certificat sau un formular dintr-un fișier mai mare."
+          },
+          {
+            "title": "Împarte pe teme",
+            "text": "Scoate paginile pentru un proiect, client sau lună dintr-un PDF combinat."
+          },
+          {
+            "title": "Subțiază înainte de trimitere",
+            "text": "Păstrează doar ce contează ca fișierul să fie mai mic și să se deschidă mai repede."
+          },
+          {
+            "title": "Reprelucrează",
+            "text": "Extrage paginile dorite, apoi îmbină-le sau reordonează-le cum vrei."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Sfaturi și limitări",
+        "items": [
+          {
+            "title": "Cel mai bine cu PDF-uri digitale",
+            "text": "Instrumentul funcționează cel mai bine cu PDF-uri digitale bazate pe text. PDF-urile scanate sau care conțin doar imagini nu au un strat de text, așa că este posibil să nu se convertească încă — suportul OCR este planificat."
+          },
+          {
+            "title": "Dimensiunea fișierului",
+            "text": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+          },
+          {
+            "title": "Fișierele tale sunt șterse",
+            "text": "Fișierele încărcate sunt criptate în tranzit și șterse automat de pe serverele noastre în câteva ore."
+          },
+          {
+            "title": "Cum indici paginile",
+            "text": "Introdu numerele paginilor de păstrat, începând de la 1, separate prin virgule. Poți combina pagini individuale și intervale, de exemplu 1, 4, 8-10."
           }
         ]
       }
@@ -2597,6 +2689,98 @@
           {
             "q": "Funcționează pe Windows, Mac și mobil?",
             "a": "Da. PDFConvertMe rulează în întregime în browserul tău, așa că funcționează pe orice sistem de operare sau dispozitiv — Windows, Mac, Linux, Android și iOS."
+          },
+          {
+            "q": "Trebuie să instalez ceva sau să mă înregistrez?",
+            "a": "Nu. PDFConvertMe rulează în întregime în browserul tău — nu ai nimic de descărcat sau de instalat și nu este nevoie de cont sau înregistrare."
+          },
+          {
+            "q": "Există o limită de dimensiune a fișierului?",
+            "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+          },
+          {
+            "q": "Pot alege textul filigranului?",
+            "a": "Da. Scrie orice text dorești — un cuvânt ca CONFIDENȚIAL, numele tău, o dată sau o referință — și este aplicat pe fiecare pagină."
+          },
+          {
+            "q": "Conținutul de dedesubt va rămâne lizibil?",
+            "a": "Da. Filigranul este gri deschis și semitransparent și este plasat pe diagonală, așa că textul și imaginile de sub el rămân lizibile."
+          },
+          {
+            "q": "Acceptă alte limbi?",
+            "a": "Da. Filigranul funcționează cu orice scriere, inclusiv chineză și alte texte nelatine."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "De ce să folosești PDFConvertMe",
+        "intro": "Instrumentul nostru gratuit Filigran PDF aplică un filigran text pe diagonală pe fiecare pagină a PDF-ului tău — în câteva secunde, direct în browser, fără a instala nimic și fără a-ți partaja fișierul.",
+        "items": [
+          {
+            "title": "Privat și sigur",
+            "text": "Fiecare încărcare trece printr-o conexiune criptată (SSL) și este ștearsă automat în câteva ore. Nimeni nu îți examinează fișierele."
+          },
+          {
+            "title": "Rapid și precis",
+            "text": "Conversiile se termină în câteva secunde și păstrează tabelele, aspectul și formatarea cât mai fidel posibil."
+          },
+          {
+            "title": "Complet gratuit",
+            "text": "Fiecare instrument este gratuit, fără înregistrare, fără abonament, fără filigrane și fără limite ascunse."
+          },
+          {
+            "title": "Funcționează pe orice dispozitiv",
+            "text": "PDFConvertMe rulează în browserul tău, așa că funcționează pe Windows, Mac, Linux, Android și iOS — fără a instala nimic."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Cazuri de utilizare frecvente",
+        "items": [
+          {
+            "title": "Marchează drept confidențial",
+            "text": "Aplică CONFIDENȚIAL, CIORNĂ sau INTERN pe un document înainte de a-l partaja."
+          },
+          {
+            "title": "Protejează-ți munca",
+            "text": "Adaugă numele sau firma ta astfel încât ciornele, probele și mostrele partajate să fie clar ale tale."
+          },
+          {
+            "title": "Probe și previzualizări",
+            "text": "Pune un filigran pe o mostră sau o previzualizare ca să poată fi revizuită, dar nu folosită drept finală."
+          },
+          {
+            "title": "Stare și versiuni",
+            "text": "Marchează un fișier ca CIORNĂ, FINAL sau APROBAT, ori cu o dată, ca să nu fie confuzie."
+          },
+          {
+            "title": "Drepturi de autor și proprietate",
+            "text": "Adaugă o linie de copyright sau un filigran la fotografii, design-uri sau rapoarte pe care le trimiți."
+          },
+          {
+            "title": "Juridic și conformitate",
+            "text": "Aplică pe documente o referință, un număr de caz sau COPIE înainte de arhivare sau trimitere."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Sfaturi și limitări",
+        "items": [
+          {
+            "title": "Cel mai bine cu PDF-uri digitale",
+            "text": "Instrumentul funcționează cel mai bine cu PDF-uri digitale bazate pe text. PDF-urile scanate sau care conțin doar imagini nu au un strat de text, așa că este posibil să nu se convertească încă — suportul OCR este planificat."
+          },
+          {
+            "title": "Dimensiunea fișierului",
+            "text": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+          },
+          {
+            "title": "Fișierele tale sunt șterse",
+            "text": "Fișierele încărcate sunt criptate în tranzit și șterse automat de pe serverele noastre în câteva ore."
+          },
+          {
+            "title": "Cum arată",
+            "text": "Textul este plasat pe diagonală în centrul fiecărei pagini, în gri deschis și semitransparent, astfel încât conținutul de dedesubt rămâne lizibil."
           }
         ]
       }

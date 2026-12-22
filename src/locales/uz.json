@@ -2536,6 +2536,98 @@
           {
             "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?",
             "a": "Ha. PDFConvertMe butunlay brauzeringizda ishlaydi, shuning uchun u har qanday operatsion tizim yoki qurilmada - Windows, Mac, Linux, Android va iOS tizimlarida ishlaydi."
+          },
+          {
+            "q": "Biror narsa o'rnatishim yoki ro'yxatdan o'tishim kerakmi?",
+            "a": "Yo'q. PDFConvertMe to'liq brauzeringizda ishlaydi — yuklab olish yoki o'rnatish uchun hech narsa yo'q, hisob yoki ro'yxatdan o'tish talab qilinmaydi."
+          },
+          {
+            "q": "Fayl hajmi chegarasi bormi?",
+            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+          },
+          {
+            "q": "Saqlanadigan sahifalarni qanday tanlayman?",
+            "a": "Sahifa raqamlarini 1 dan boshlab vergul bilan ajratib kiriting va 8-10 kabi oraliqlarni qo'shing. Faqat siz ko'rsatgan sahifalar saqlanadi; qolgani tashlab yuboriladi."
+          },
+          {
+            "q": "Agar sahifalarni o'chirmoqchi bo'lsam-chi?",
+            "a": "Saqlanadigan emas, o'chiriladigan sahifalarni yozish osonroq bo'lsa, buning teskarisini qiladigan «PDF sahifalarini o'chirish» vositasidan foydalaning."
+          },
+          {
+            "q": "Asl fayllarim o'zgaradimi?",
+            "a": "Yo'q. Biz faqat siz tanlagan sahifalardan iborat yangi PDF yaratamiz; asl faylingiz o'zgarishsiz qoladi."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Nega PDFConvertMe",
+        "intro": "Bizning bepul «Sahifalarni ajratish» vositamiz PDF'dan faqat siz tanlagan sahifalarni saqlab, toza yangi fayl beradi — bir necha soniyada, to'g'ridan-to'g'ri brauzerda, hech narsa o'rnatmasdan va faylingizni hech qachon ulashmasdan.",
+        "items": [
+          {
+            "title": "Maxfiy va xavfsiz",
+            "text": "Har bir yuklash shifrlangan (SSL) ulanish orqali o'tadi va bir necha soat ichida avtomatik o'chiriladi. Fayllaringizni hech kim ko'rib chiqmaydi."
+          },
+          {
+            "title": "Tez va aniq",
+            "text": "O'tkazishlar bir necha soniyada tugaydi va jadvallaringiz, tartibingiz va formatlashni imkon qadar aniq saqlaydi."
+          },
+          {
+            "title": "To'liq bepul",
+            "text": "Har bir vosita bepul — ro'yxatdan o'tishsiz, obunasiz, suv belgisisiz va yashirin cheklovlarsiz."
+          },
+          {
+            "title": "Har qanday qurilmada ishlaydi",
+            "text": "PDFConvertMe brauzeringizda ishlaydi, shuning uchun Windows, Mac, Linux, Android va iOS'da ishlaydi — hech narsa o'rnatmasdan."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Keng tarqalgan foydalanish holatlari",
+        "items": [
+          {
+            "title": "Bir bo'limni ajratish",
+            "text": "Uzun PDF'dan faqat bobni, shartnoma bandini yoki haqiqatan kerakli sahifalarni saqlang."
+          },
+          {
+            "title": "Tanlab ulashish",
+            "text": "Butun hujjat o'rniga birovga faqat tegishli sahifalarni yuboring."
+          },
+          {
+            "title": "Sizga kerak sahifa",
+            "text": "Kattaroq fayldan bitta hisob-faktura, sertifikat yoki formani ajrating."
+          },
+          {
+            "title": "Mavzu bo'yicha bo'lish",
+            "text": "Birlashtirilgan PDF'dan bitta loyiha, mijoz yoki oy sahifalarini oling."
+          },
+          {
+            "title": "Yuborishdan oldin qisqartirish",
+            "text": "Fayl kichikroq va tez ochilishi uchun faqat muhimini saqlang."
+          },
+          {
+            "title": "Qayta ishlash",
+            "text": "Kerakli sahifalarni ajrating, keyin ularni xohlaganingizcha birlashtiring yoki qayta tartiblang."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Maslahatlar va cheklovlar",
+        "items": [
+          {
+            "title": "Raqamli PDF'lar bilan eng yaxshi ishlaydi",
+            "text": "Vosita matnga asoslangan raqamli PDF'lar bilan eng yaxshi ishlaydi. Skanerlangan yoki faqat rasmli PDF'larda matn qatlami yo'q, shuning uchun ular hali o'tkazilmasligi mumkin — OCR qo'llab-quvvatlashi rejalashtirilgan."
+          },
+          {
+            "title": "Fayl hajmi",
+            "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+          },
+          {
+            "title": "Fayllaringiz o'chiriladi",
+            "text": "Yuklangan fayllar uzatish vaqtida shifrlanadi va bir necha soat ichida serverlarimizdan avtomatik o'chiriladi."
+          },
+          {
+            "title": "Sahifalarni qanday ko'rsatish",
+            "text": "Saqlanadigan sahifa raqamlarini 1 dan boshlab vergul bilan ajratib kiriting. Alohida sahifalar va oraliqlarni aralashtira olasiz, masalan 1, 4, 8-10."
           }
         ]
       }
@@ -2597,6 +2689,98 @@
           {
             "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?",
             "a": "Ha. PDFConvertMe butunlay brauzeringizda ishlaydi, shuning uchun u har qanday operatsion tizim yoki qurilmada - Windows, Mac, Linux, Android va iOS tizimlarida ishlaydi."
+          },
+          {
+            "q": "Biror narsa o'rnatishim yoki ro'yxatdan o'tishim kerakmi?",
+            "a": "Yo'q. PDFConvertMe to'liq brauzeringizda ishlaydi — yuklab olish yoki o'rnatish uchun hech narsa yo'q, hisob yoki ro'yxatdan o'tish talab qilinmaydi."
+          },
+          {
+            "q": "Fayl hajmi chegarasi bormi?",
+            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+          },
+          {
+            "q": "Suv belgisi matnini tanlay olamanmi?",
+            "a": "Ha. Istalgan matnni yozing — MAXFIY kabi so'z, ismingiz, sana yoki havola — va u har bir sahifaga qo'yiladi."
+          },
+          {
+            "q": "Ostidagi tarkib hamon o'qiladimi?",
+            "a": "Ha. Suv belgisi och kulrang va yarim shaffof hamda diagonal joylashtiriladi, shuning uchun ostidagi matn va rasmlar o'qilishi mumkin bo'lib qoladi."
+          },
+          {
+            "q": "Boshqa tillarni qo'llab-quvvatlaydimi?",
+            "a": "Ha. Suv belgisi har qanday yozuv, jumladan xitoy va boshqa lotin bo'lmagan matn bilan ishlaydi."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Nega PDFConvertMe",
+        "intro": "Bizning bepul «PDF suv belgisi» vositamiz PDF'ingizning har bir sahifasiga diagonal matnli suv belgisini qo'yadi — bir necha soniyada, to'g'ridan-to'g'ri brauzerda, hech narsa o'rnatmasdan va faylingizni hech qachon ulashmasdan.",
+        "items": [
+          {
+            "title": "Maxfiy va xavfsiz",
+            "text": "Har bir yuklash shifrlangan (SSL) ulanish orqali o'tadi va bir necha soat ichida avtomatik o'chiriladi. Fayllaringizni hech kim ko'rib chiqmaydi."
+          },
+          {
+            "title": "Tez va aniq",
+            "text": "O'tkazishlar bir necha soniyada tugaydi va jadvallaringiz, tartibingiz va formatlashni imkon qadar aniq saqlaydi."
+          },
+          {
+            "title": "To'liq bepul",
+            "text": "Har bir vosita bepul — ro'yxatdan o'tishsiz, obunasiz, suv belgisisiz va yashirin cheklovlarsiz."
+          },
+          {
+            "title": "Har qanday qurilmada ishlaydi",
+            "text": "PDFConvertMe brauzeringizda ishlaydi, shuning uchun Windows, Mac, Linux, Android va iOS'da ishlaydi — hech narsa o'rnatmasdan."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Keng tarqalgan foydalanish holatlari",
+        "items": [
+          {
+            "title": "Maxfiy deb belgilash",
+            "text": "Ulashishdan oldin hujjatga MAXFIY, QORALAMA yoki ICHKI deb qo'ying."
+          },
+          {
+            "title": "Ishingizni himoyalash",
+            "text": "Ulashilgan qoralamalar, namunalar aniq sizniki bo'lishi uchun ismingiz yoki kompaniyangizni qo'shing."
+          },
+          {
+            "title": "Namunalar va oldindan ko'rish",
+            "text": "Namuna yoki oldindan ko'rishni suv belgisi bilan belgilang — uni ko'rib chiqsa bo'ladi, lekin yakuniy sifatida ishlatib bo'lmaydi."
+          },
+          {
+            "title": "Holat va versiyalar",
+            "text": "Chalkashmaslik uchun faylni QORALAMA, YAKUNIY yoki TASDIQLANGAN deb yoki sana bilan belgilang."
+          },
+          {
+            "title": "Mualliflik va egalik",
+            "text": "Yuboradigan suratlar, dizaynlar yoki hisobotlarga mualliflik huquqi satri yoki suv belgisi qo'shing."
+          },
+          {
+            "title": "Yuridik va muvofiqlik",
+            "text": "Yig'ib qo'yish yoki yuborishdan oldin hujjatlarga havola, ish raqami yoki NUSXA deb qo'ying."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Maslahatlar va cheklovlar",
+        "items": [
+          {
+            "title": "Raqamli PDF'lar bilan eng yaxshi ishlaydi",
+            "text": "Vosita matnga asoslangan raqamli PDF'lar bilan eng yaxshi ishlaydi. Skanerlangan yoki faqat rasmli PDF'larda matn qatlami yo'q, shuning uchun ular hali o'tkazilmasligi mumkin — OCR qo'llab-quvvatlashi rejalashtirilgan."
+          },
+          {
+            "title": "Fayl hajmi",
+            "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+          },
+          {
+            "title": "Fayllaringiz o'chiriladi",
+            "text": "Yuklangan fayllar uzatish vaqtida shifrlanadi va bir necha soat ichida serverlarimizdan avtomatik o'chiriladi."
+          },
+          {
+            "title": "Qanday ko'rinadi",
+            "text": "Matn har bir sahifaning markaziga diagonal ravishda, och kulrang va yarim shaffof qilib joylashtiriladi, shuning uchun ostidagi tarkib o'qilishi mumkin bo'lib qoladi."
           }
         ]
       }

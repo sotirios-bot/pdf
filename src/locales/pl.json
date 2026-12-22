@@ -2536,6 +2536,98 @@
           {
             "q": "Czy działa na Windows, Mac i urządzeniach mobilnych?",
             "a": "Tak. PDFConvertMe działa w całości w Twojej przeglądarce, więc działa w każdym systemie operacyjnym i na każdym urządzeniu – Windows, Mac, Linux, Android i iOS."
+          },
+          {
+            "q": "Czy muszę coś instalować lub się rejestrować?",
+            "a": "Nie. PDFConvertMe działa w całości w Twojej przeglądarce – nie ma nic do pobrania ani instalowania, a konto ani rejestracja nie są wymagane."
+          },
+          {
+            "q": "Czy jest limit rozmiaru pliku?",
+            "a": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+          },
+          {
+            "q": "Jak wybrać, które strony zachować?",
+            "a": "Wpisz numery stron od 1, oddzielone przecinkami, i dodaj zakresy jak 8-10. Zachowywane są tylko wypisane strony; reszta jest odrzucana."
+          },
+          {
+            "q": "A jeśli wolę usunąć strony?",
+            "a": "Jeśli łatwiej wypisać strony do usunięcia niż do zachowania, użyj narzędzia Usuń strony PDF — robi odwrotnie."
+          },
+          {
+            "q": "Czy moje oryginalne pliki się zmieniają?",
+            "a": "Nie. Tworzymy nowy PDF tylko z wybranymi stronami do pobrania; Twój oryginalny plik pozostaje nietknięty."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Dlaczego warto wybrać PDFConvertMe",
+        "intro": "Nasze darmowe narzędzie Wyodrębnij strony zachowuje tylko wybrane przez Ciebie strony z pliku PDF i daje czysty, nowy plik — w kilka sekund, prosto w przeglądarce, bez instalowania czegokolwiek i bez udostępniania pliku.",
+        "items": [
+          {
+            "title": "Prywatnie i bezpiecznie",
+            "text": "Każdy plik jest przesyłany szyfrowanym połączeniem (SSL) i automatycznie usuwany w ciągu kilku godzin. Nikt nie przegląda Twoich plików."
+          },
+          {
+            "title": "Szybko i dokładnie",
+            "text": "Konwersje kończą się w kilka sekund i zachowują tabele, układ i formatowanie tak wiernie, jak to możliwe."
+          },
+          {
+            "title": "Całkowicie za darmo",
+            "text": "Każde narzędzie jest darmowe – bez rejestracji, bez subskrypcji, bez znaków wodnych i bez ukrytych limitów."
+          },
+          {
+            "title": "Działa na każdym urządzeniu",
+            "text": "PDFConvertMe działa w przeglądarce, więc działa w systemach Windows, Mac, Linux, Android i iOS – bez instalowania czegokolwiek."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Typowe zastosowania",
+        "items": [
+          {
+            "title": "Wyjmij sekcję",
+            "text": "Zachowaj tylko rozdział, klauzulę umowy lub strony, których naprawdę potrzebujesz z długiego PDF."
+          },
+          {
+            "title": "Udostępniaj wybiórczo",
+            "text": "Wyślij komuś tylko istotne strony zamiast całego dokumentu."
+          },
+          {
+            "title": "Strona, której potrzebujesz",
+            "text": "Wyodrębnij pojedynczą fakturę, certyfikat lub formularz z większego pliku."
+          },
+          {
+            "title": "Podziel według tematu",
+            "text": "Wyjmij strony jednego projektu, klienta lub miesiąca z połączonego PDF."
+          },
+          {
+            "title": "Przytnij przed wysłaniem",
+            "text": "Zachowaj tylko to, co istotne, aby plik był mniejszy i szybciej się otwierał."
+          },
+          {
+            "title": "Przerób",
+            "text": "Wyodrębnij żądane strony, a potem połącz je lub zmień ich kolejność według uznania."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Wskazówki i ograniczenia",
+        "items": [
+          {
+            "title": "Najlepiej z cyfrowymi plikami PDF",
+            "text": "Narzędzie działa najlepiej z cyfrowymi plikami PDF opartymi na tekście. Zeskanowane lub wyłącznie obrazowe pliki PDF nie mają warstwy tekstowej, więc mogą się jeszcze nie konwertować — obsługa OCR jest planowana."
+          },
+          {
+            "title": "Rozmiar pliku",
+            "text": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+          },
+          {
+            "title": "Twoje pliki są usuwane",
+            "text": "Przesłane pliki są szyfrowane podczas przesyłania i automatycznie usuwane z naszych serwerów w ciągu kilku godzin."
+          },
+          {
+            "title": "Jak wskazać strony",
+            "text": "Wpisz numery stron do zachowania, zaczynając od 1, oddzielone przecinkami. Możesz łączyć pojedyncze strony i zakresy, na przykład 1, 4, 8-10."
           }
         ]
       }
@@ -2597,6 +2689,98 @@
           {
             "q": "Czy działa na Windows, Mac i urządzeniach mobilnych?",
             "a": "Tak. PDFConvertMe działa w całości w Twojej przeglądarce, więc działa w każdym systemie operacyjnym i na każdym urządzeniu – Windows, Mac, Linux, Android i iOS."
+          },
+          {
+            "q": "Czy muszę coś instalować lub się rejestrować?",
+            "a": "Nie. PDFConvertMe działa w całości w Twojej przeglądarce – nie ma nic do pobrania ani instalowania, a konto ani rejestracja nie są wymagane."
+          },
+          {
+            "q": "Czy jest limit rozmiaru pliku?",
+            "a": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+          },
+          {
+            "q": "Czy mogę wybrać tekst znaku wodnego?",
+            "a": "Tak. Wpisz dowolny tekst — słowo jak POUFNE, swoje imię, datę lub sygnaturę — a zostanie naniesiony na każdą stronę."
+          },
+          {
+            "q": "Czy treść pod spodem pozostanie czytelna?",
+            "a": "Tak. Znak wodny jest jasnoszary i półprzezroczysty, umieszczony ukośnie, więc tekst i obrazy pod nim pozostają czytelne."
+          },
+          {
+            "q": "Czy obsługuje inne języki?",
+            "a": "Tak. Znak wodny działa z dowolnym pismem, w tym chińskim i innym tekstem niełacińskim."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Dlaczego warto wybrać PDFConvertMe",
+        "intro": "Nasze darmowe narzędzie Znak wodny PDF nanosi ukośny tekstowy znak wodny na każdą stronę Twojego PDF — w kilka sekund, prosto w przeglądarce, bez instalowania czegokolwiek i bez udostępniania pliku.",
+        "items": [
+          {
+            "title": "Prywatnie i bezpiecznie",
+            "text": "Każdy plik jest przesyłany szyfrowanym połączeniem (SSL) i automatycznie usuwany w ciągu kilku godzin. Nikt nie przegląda Twoich plików."
+          },
+          {
+            "title": "Szybko i dokładnie",
+            "text": "Konwersje kończą się w kilka sekund i zachowują tabele, układ i formatowanie tak wiernie, jak to możliwe."
+          },
+          {
+            "title": "Całkowicie za darmo",
+            "text": "Każde narzędzie jest darmowe – bez rejestracji, bez subskrypcji, bez znaków wodnych i bez ukrytych limitów."
+          },
+          {
+            "title": "Działa na każdym urządzeniu",
+            "text": "PDFConvertMe działa w przeglądarce, więc działa w systemach Windows, Mac, Linux, Android i iOS – bez instalowania czegokolwiek."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Typowe zastosowania",
+        "items": [
+          {
+            "title": "Oznacz jako poufne",
+            "text": "Nanieś POUFNE, SZKIC lub WEWNĘTRZNE na dokument przed udostępnieniem."
+          },
+          {
+            "title": "Chroń swoją pracę",
+            "text": "Dodaj swoje imię lub firmę, aby udostępniane szkice, odbitki i próbki były wyraźnie Twoje."
+          },
+          {
+            "title": "Odbitki i podglądy",
+            "text": "Oznacz próbkę lub podgląd znakiem wodnym, aby można było je sprawdzić, ale nie podać za wersję finalną."
+          },
+          {
+            "title": "Status i wersje",
+            "text": "Oznacz plik jako SZKIC, FINALNE lub ZATWIERDZONE albo datą, aby nie było nieporozumień."
+          },
+          {
+            "title": "Prawa autorskie i własność",
+            "text": "Dodaj linijkę praw autorskich lub znak wodny do zdjęć, projektów lub raportów, które wysyłasz."
+          },
+          {
+            "title": "Prawo i zgodność",
+            "text": "Nanieś na dokumenty sygnaturę, numer sprawy lub KOPIA przed archiwizacją lub wysyłką."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Wskazówki i ograniczenia",
+        "items": [
+          {
+            "title": "Najlepiej z cyfrowymi plikami PDF",
+            "text": "Narzędzie działa najlepiej z cyfrowymi plikami PDF opartymi na tekście. Zeskanowane lub wyłącznie obrazowe pliki PDF nie mają warstwy tekstowej, więc mogą się jeszcze nie konwertować — obsługa OCR jest planowana."
+          },
+          {
+            "title": "Rozmiar pliku",
+            "text": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+          },
+          {
+            "title": "Twoje pliki są usuwane",
+            "text": "Przesłane pliki są szyfrowane podczas przesyłania i automatycznie usuwane z naszych serwerów w ciągu kilku godzin."
+          },
+          {
+            "title": "Jak to wygląda",
+            "text": "Tekst jest umieszczany ukośnie na środku każdej strony, w jasnoszarym i półprzezroczystym kolorze, aby treść pod spodem pozostała czytelna."
           }
         ]
       }

@@ -2536,6 +2536,98 @@
           {
             "q": "Funciona no Windows, Mac e celular?",
             "a": "Sim. A PDFConvertMe funciona totalmente no seu navegador, então funciona em qualquer sistema operacional ou dispositivo — Windows, Mac, Linux, Android e iOS."
+          },
+          {
+            "q": "Preciso instalar algo ou me cadastrar?",
+            "a": "Não. O PDFConvertMe roda inteiramente no seu navegador: não há nada para baixar ou instalar, e nenhuma conta ou cadastro é necessário."
+          },
+          {
+            "q": "Há um limite de tamanho de arquivo?",
+            "a": "Cada arquivo pode ter até 20 MB. Ao juntar vários PDFs, o total combinado pode chegar a 40 MB."
+          },
+          {
+            "q": "Como escolho quais páginas manter?",
+            "a": "Informe números de página começando em 1, separados por vírgulas, e misture intervalos como 8-10. Só as páginas que você listar são mantidas; o resto é descartado."
+          },
+          {
+            "q": "E se eu quiser remover páginas?",
+            "a": "Se for mais fácil listar as páginas a remover em vez de manter, use nossa ferramenta Excluir páginas de PDF: faz o contrário."
+          },
+          {
+            "q": "Meus arquivos originais mudam?",
+            "a": "Não. Criamos um PDF novo só com as páginas que você escolheu para baixar; seu arquivo original fica intacto."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Por que usar o PDFConvertMe",
+        "intro": "Nossa ferramenta gratuita Extrair páginas mantém só as páginas que você escolher de um PDF e entrega um arquivo novo e limpo —em segundos, no navegador, sem instalar nada e sem compartilhar seu arquivo.",
+        "items": [
+          {
+            "title": "Privado e seguro",
+            "text": "Cada envio trafega por uma conexão criptografada (SSL) e é removido automaticamente em algumas horas. Ninguém revisa seus arquivos."
+          },
+          {
+            "title": "Rápido e preciso",
+            "text": "As conversões terminam em segundos e preservam suas tabelas, layout e formatação com a maior fidelidade possível."
+          },
+          {
+            "title": "Totalmente grátis",
+            "text": "Todas as ferramentas são grátis, sem cadastro, sem assinatura, sem marcas d'água e sem limites ocultos."
+          },
+          {
+            "title": "Funciona em todos os dispositivos",
+            "text": "O PDFConvertMe roda no seu navegador, então funciona no Windows, Mac, Linux, Android e iOS, sem instalar nada."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Casos de uso comuns",
+        "items": [
+          {
+            "title": "Tirar uma seção",
+            "text": "Mantenha só um capítulo, uma cláusula de contrato ou as páginas de que realmente precisa de um PDF longo."
+          },
+          {
+            "title": "Compartilhar de forma seletiva",
+            "text": "Envie a alguém só as páginas relevantes em vez do documento inteiro."
+          },
+          {
+            "title": "A página que você precisa",
+            "text": "Extraia uma única fatura, certificado ou formulário de um arquivo maior."
+          },
+          {
+            "title": "Dividir por tema",
+            "text": "Tire as páginas de um projeto, cliente ou mês de um PDF combinado."
+          },
+          {
+            "title": "Enxugar antes de enviar",
+            "text": "Mantenha só o que importa para o arquivo ficar menor e abrir mais rápido."
+          },
+          {
+            "title": "Reorganizar",
+            "text": "Extraia as páginas que quiser e depois junte-as ou reordene-as como preferir."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Dicas e limitações",
+        "items": [
+          {
+            "title": "Melhor com PDFs digitais",
+            "text": "A ferramenta funciona melhor com PDFs digitais baseados em texto. PDFs digitalizados ou só de imagem não têm camada de texto, então podem não converter ainda; o suporte a OCR está planejado."
+          },
+          {
+            "title": "Tamanho do arquivo",
+            "text": "Cada arquivo pode ter até 20 MB. Ao juntar vários PDFs, o total combinado pode chegar a 40 MB."
+          },
+          {
+            "title": "Seus arquivos são excluídos",
+            "text": "Os arquivos enviados são criptografados em trânsito e removidos automaticamente dos nossos servidores em algumas horas."
+          },
+          {
+            "title": "Como indicar as páginas",
+            "text": "Informe os números de página a manter, começando em 1, separados por vírgulas. Você pode misturar páginas avulsas e intervalos, por exemplo 1, 4, 8-10."
           }
         ]
       }
@@ -2597,6 +2689,98 @@
           {
             "q": "Funciona no Windows, Mac e celular?",
             "a": "Sim. A PDFConvertMe funciona totalmente no seu navegador, então funciona em qualquer sistema operacional ou dispositivo — Windows, Mac, Linux, Android e iOS."
+          },
+          {
+            "q": "Preciso instalar algo ou me cadastrar?",
+            "a": "Não. O PDFConvertMe roda inteiramente no seu navegador: não há nada para baixar ou instalar, e nenhuma conta ou cadastro é necessário."
+          },
+          {
+            "q": "Há um limite de tamanho de arquivo?",
+            "a": "Cada arquivo pode ter até 20 MB. Ao juntar vários PDFs, o total combinado pode chegar a 40 MB."
+          },
+          {
+            "q": "Posso escolher o texto da marca d'água?",
+            "a": "Sim. Digite o texto que quiser — uma palavra como CONFIDENCIAL, seu nome, uma data ou uma referência — e ele é carimbado em todas as páginas."
+          },
+          {
+            "q": "O conteúdo embaixo continuará legível?",
+            "a": "Sim. A marca d'água é cinza clara e semitransparente e fica na diagonal, então o texto e as imagens embaixo continuam legíveis."
+          },
+          {
+            "q": "Suporta outros idiomas?",
+            "a": "Sim. A marca d'água funciona com qualquer alfabeto, incluindo chinês e outros textos não latinos."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Por que usar o PDFConvertMe",
+        "intro": "Nossa ferramenta gratuita Marca d'água PDF carimba uma marca d'água de texto na diagonal em todas as páginas do seu PDF —em segundos, no navegador, sem instalar nada e sem compartilhar seu arquivo.",
+        "items": [
+          {
+            "title": "Privado e seguro",
+            "text": "Cada envio trafega por uma conexão criptografada (SSL) e é removido automaticamente em algumas horas. Ninguém revisa seus arquivos."
+          },
+          {
+            "title": "Rápido e preciso",
+            "text": "As conversões terminam em segundos e preservam suas tabelas, layout e formatação com a maior fidelidade possível."
+          },
+          {
+            "title": "Totalmente grátis",
+            "text": "Todas as ferramentas são grátis, sem cadastro, sem assinatura, sem marcas d'água e sem limites ocultos."
+          },
+          {
+            "title": "Funciona em todos os dispositivos",
+            "text": "O PDFConvertMe roda no seu navegador, então funciona no Windows, Mac, Linux, Android e iOS, sem instalar nada."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Casos de uso comuns",
+        "items": [
+          {
+            "title": "Marcar como confidencial",
+            "text": "Carimbe CONFIDENCIAL, RASCUNHO ou INTERNO em um documento antes de compartilhá-lo."
+          },
+          {
+            "title": "Proteger seu trabalho",
+            "text": "Adicione seu nome ou empresa para que rascunhos, provas e amostras sejam claramente seus."
+          },
+          {
+            "title": "Provas e prévias",
+            "text": "Coloque marca d'água em uma amostra ou prévia para que seja revisada, mas não usada como final."
+          },
+          {
+            "title": "Status e versões",
+            "text": "Marque um arquivo como RASCUNHO, FINAL ou APROVADO, ou com uma data, para não haver confusão."
+          },
+          {
+            "title": "Direitos autorais e propriedade",
+            "text": "Adicione uma linha de copyright ou marca d'água a fotos, designs ou relatórios que você envia."
+          },
+          {
+            "title": "Jurídico e conformidade",
+            "text": "Carimbe documentos com uma referência, número de processo ou CÓPIA antes de arquivar ou enviar."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Dicas e limitações",
+        "items": [
+          {
+            "title": "Melhor com PDFs digitais",
+            "text": "A ferramenta funciona melhor com PDFs digitais baseados em texto. PDFs digitalizados ou só de imagem não têm camada de texto, então podem não converter ainda; o suporte a OCR está planejado."
+          },
+          {
+            "title": "Tamanho do arquivo",
+            "text": "Cada arquivo pode ter até 20 MB. Ao juntar vários PDFs, o total combinado pode chegar a 40 MB."
+          },
+          {
+            "title": "Seus arquivos são excluídos",
+            "text": "Os arquivos enviados são criptografados em trânsito e removidos automaticamente dos nossos servidores em algumas horas."
+          },
+          {
+            "title": "Como fica",
+            "text": "O texto é colocado na diagonal no centro de cada página, em cinza claro e semitransparente, para que o conteúdo embaixo continue legível."
           }
         ]
       }

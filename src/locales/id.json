@@ -2536,6 +2536,98 @@
           {
             "q": "Apakah berfungsi di Windows, Mac, dan ponsel?",
             "a": "Ya. PDFConvertMe berjalan sepenuhnya di browser Anda, jadi berfungsi di sistem operasi atau perangkat apa pun – Windows, Mac, Linux, Android, dan iOS."
+          },
+          {
+            "q": "Apakah saya perlu memasang sesuatu atau mendaftar?",
+            "a": "Tidak. PDFConvertMe berjalan sepenuhnya di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
+          },
+          {
+            "q": "Apakah ada batas ukuran berkas?",
+            "a": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+          },
+          {
+            "q": "Bagaimana memilih halaman yang disimpan?",
+            "a": "Masukkan nomor halaman mulai dari 1, dipisah koma, dan campur rentang seperti 8-10. Hanya halaman yang Anda sebut yang disimpan; sisanya dibuang."
+          },
+          {
+            "q": "Bagaimana jika saya ingin menghapus halaman?",
+            "a": "Jika lebih mudah menyebut halaman yang dihapus ketimbang disimpan, gunakan alat Hapus Halaman PDF — fungsinya kebalikannya."
+          },
+          {
+            "q": "Apakah berkas asli saya berubah?",
+            "a": "Tidak. Kami membuat PDF baru hanya dengan halaman yang Anda pilih untuk diunduh; berkas asli Anda tetap utuh."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Mengapa memakai PDFConvertMe",
+        "intro": "Alat gratis Ekstrak Halaman kami menyimpan hanya halaman yang Anda pilih dari PDF dan memberi Anda berkas baru yang rapi — dalam hitungan detik, langsung di peramban, tanpa memasang apa pun dan tanpa membagikan berkas Anda.",
+        "items": [
+          {
+            "title": "Privat dan aman",
+            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau berkas Anda."
+          },
+          {
+            "title": "Cepat dan akurat",
+            "text": "Konversi selesai dalam hitungan detik dan mempertahankan tabel, tata letak, dan format Anda sesetia mungkin."
+          },
+          {
+            "title": "Sepenuhnya gratis",
+            "text": "Setiap alat gratis tanpa pendaftaran, tanpa langganan, tanpa tanda air, dan tanpa batas tersembunyi."
+          },
+          {
+            "title": "Berfungsi di semua perangkat",
+            "text": "PDFConvertMe berjalan di peramban Anda, jadi berfungsi di Windows, Mac, Linux, Android, dan iOS — tanpa memasang apa pun."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Kasus penggunaan umum",
+        "items": [
+          {
+            "title": "Ambil satu bagian",
+            "text": "Simpan hanya satu bab, satu klausul kontrak, atau halaman yang benar-benar Anda butuhkan dari PDF panjang."
+          },
+          {
+            "title": "Bagikan selektif",
+            "text": "Kirimkan hanya halaman relevan, bukan seluruh dokumen."
+          },
+          {
+            "title": "Halaman yang Anda butuhkan",
+            "text": "Ekstrak satu faktur, sertifikat, atau formulir dari berkas yang lebih besar."
+          },
+          {
+            "title": "Pisah berdasarkan topik",
+            "text": "Ambil halaman untuk satu proyek, klien, atau bulan dari PDF gabungan."
+          },
+          {
+            "title": "Pangkas sebelum mengirim",
+            "text": "Simpan hanya yang penting agar berkas lebih kecil dan cepat dibuka."
+          },
+          {
+            "title": "Olah ulang",
+            "text": "Ekstrak halaman yang Anda mau, lalu gabungkan atau urutkan ulang sesuka Anda."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips dan batasan",
+        "items": [
+          {
+            "title": "Terbaik dengan PDF digital",
+            "text": "Alat ini bekerja paling baik dengan PDF digital berbasis teks. PDF hasil pindaian atau hanya gambar tidak memiliki lapisan teks, jadi mungkin belum bisa dikonversi — dukungan OCR sedang direncanakan."
+          },
+          {
+            "title": "Ukuran berkas",
+            "text": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+          },
+          {
+            "title": "Berkas Anda dihapus",
+            "text": "Berkas yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+          },
+          {
+            "title": "Cara menentukan halaman",
+            "text": "Masukkan nomor halaman yang akan disimpan, mulai dari 1, dipisah koma. Anda bisa mencampur halaman tunggal dan rentang, misalnya 1, 4, 8-10."
           }
         ]
       }
@@ -2597,6 +2689,98 @@
           {
             "q": "Apakah berfungsi di Windows, Mac, dan ponsel?",
             "a": "Ya. PDFConvertMe berjalan sepenuhnya di browser Anda, jadi berfungsi di sistem operasi atau perangkat apa pun – Windows, Mac, Linux, Android, dan iOS."
+          },
+          {
+            "q": "Apakah saya perlu memasang sesuatu atau mendaftar?",
+            "a": "Tidak. PDFConvertMe berjalan sepenuhnya di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
+          },
+          {
+            "q": "Apakah ada batas ukuran berkas?",
+            "a": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+          },
+          {
+            "q": "Bisakah saya memilih teks tanda air?",
+            "a": "Ya. Ketik teks apa pun — kata seperti RAHASIA, nama Anda, tanggal, atau referensi — dan dibubuhkan di setiap halaman."
+          },
+          {
+            "q": "Apakah konten di bawahnya tetap terbaca?",
+            "a": "Ya. Tanda air berwarna abu-abu muda dan semitransparan serta ditempatkan diagonal, jadi teks dan gambar di bawahnya tetap terbaca."
+          },
+          {
+            "q": "Apakah mendukung bahasa lain?",
+            "a": "Ya. Tanda air berfungsi dengan aksara apa pun, termasuk Mandarin dan teks non-Latin lainnya."
+          }
+        ]
+      },
+      "benefits": {
+        "heading": "Mengapa memakai PDFConvertMe",
+        "intro": "Alat gratis Tanda Air PDF kami membubuhkan tanda air teks diagonal di setiap halaman PDF Anda — dalam hitungan detik, langsung di peramban, tanpa memasang apa pun dan tanpa membagikan berkas Anda.",
+        "items": [
+          {
+            "title": "Privat dan aman",
+            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau berkas Anda."
+          },
+          {
+            "title": "Cepat dan akurat",
+            "text": "Konversi selesai dalam hitungan detik dan mempertahankan tabel, tata letak, dan format Anda sesetia mungkin."
+          },
+          {
+            "title": "Sepenuhnya gratis",
+            "text": "Setiap alat gratis tanpa pendaftaran, tanpa langganan, tanpa tanda air, dan tanpa batas tersembunyi."
+          },
+          {
+            "title": "Berfungsi di semua perangkat",
+            "text": "PDFConvertMe berjalan di peramban Anda, jadi berfungsi di Windows, Mac, Linux, Android, dan iOS — tanpa memasang apa pun."
+          }
+        ]
+      },
+      "useCases": {
+        "heading": "Kasus penggunaan umum",
+        "items": [
+          {
+            "title": "Tandai sebagai rahasia",
+            "text": "Bubuhkan RAHASIA, DRAF, atau INTERNAL pada dokumen sebelum dibagikan."
+          },
+          {
+            "title": "Lindungi karya Anda",
+            "text": "Tambahkan nama atau perusahaan Anda agar draf, proof, dan sampel yang dibagikan jelas milik Anda."
+          },
+          {
+            "title": "Proof dan pratinjau",
+            "text": "Beri tanda air pada sampel atau pratinjau agar bisa ditinjau tapi tidak dianggap final."
+          },
+          {
+            "title": "Status dan versi",
+            "text": "Tandai berkas sebagai DRAF, FINAL, atau DISETUJUI, atau dengan tanggal, agar tidak membingungkan."
+          },
+          {
+            "title": "Hak cipta dan kepemilikan",
+            "text": "Tambahkan baris hak cipta atau tanda air ke foto, desain, atau laporan yang Anda kirim."
+          },
+          {
+            "title": "Hukum dan kepatuhan",
+            "text": "Bubuhkan referensi, nomor perkara, atau SALINAN pada dokumen sebelum diarsipkan atau dikirim."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips dan batasan",
+        "items": [
+          {
+            "title": "Terbaik dengan PDF digital",
+            "text": "Alat ini bekerja paling baik dengan PDF digital berbasis teks. PDF hasil pindaian atau hanya gambar tidak memiliki lapisan teks, jadi mungkin belum bisa dikonversi — dukungan OCR sedang direncanakan."
+          },
+          {
+            "title": "Ukuran berkas",
+            "text": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+          },
+          {
+            "title": "Berkas Anda dihapus",
+            "text": "Berkas yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+          },
+          {
+            "title": "Tampilannya",
+            "text": "Teks ditempatkan secara diagonal di tengah setiap halaman, dengan warna abu-abu muda dan semitransparan, agar konten di bawahnya tetap terbaca."
           }
         ]
       }
