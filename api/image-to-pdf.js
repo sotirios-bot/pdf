@@ -3,7 +3,8 @@
 // We detect JPEG vs PNG from the magic bytes, embed the image with pdf-lib,
 // and fit it onto an A4 page (portrait), preserving aspect ratio.
 
-import { PDFDocument } from "pdf-lib";
+import { PDFDocument, degrees } from "pdf-lib";
+import { sendFile } from "./_common.js";
 
 export const config = { api: { bodyParser: false } };
 
@@ -39,6 +40,30 @@ function detectType(buf) {
   return null;
 }
 
+// EXIF orientation (1–8) of a JPEG, or 1 when absent.
+function exifOrientation(buf) {
+  let i = 2;
+  while (i + 4 <= buf.length && buf[i] === 0xff) {
+    const marker = buf[i + 1];
+    const len = buf.readUInt16BE(i + 2);
+    if (marker === 0xda || len < 2) break;
+    if (marker === 0xe1 && buf.toString("latin1", i + 4, i + 10) === "Exif\0\0") {
+      const tiff = buf.subarray(i + 10, i + 2 + len);
+      if (tiff.length < 8) return 1;
+      const le = tiff[0] === 0x49;
+      const u16 = (o) => (o + 2 > tiff.length ? 0 : le ? tiff.readUInt16LE(o) : tiff.readUInt16BE(o));
+      const ifd = le ? tiff.readUInt32LE(4) : tiff.readUInt32BE(4);
+      for (let n = 0; n < u16(ifd); n++) {
+        const entry = ifd + 2 + n * 12;
+        if (u16(entry) === 0x0112) return u16(entry + 8);
+      }
+      return 1;
+    }
+    i += 2 + len;
+  }
+  return 1;
+}
+
 // Core conversion, exported for testing. Returns a PDF Buffer.
 // Throws Error("BAD_IMAGE") if the bytes aren't a supported JPG/PNG.
 export async function imageToPdf(buffer) {
@@ -49,18 +74,19 @@ export async function imageToPdf(buffer) {
   const img =
     type === "jpg" ? await pdf.embedJpg(buffer) : await pdf.embedPng(buffer);
 
+  // Phone cameras store photos sideways plus an EXIF "turn me" flag, which PDF
+  // ignores — so apply it here.
+  const turn = type === "jpg" ? { 3: 180, 6: 270, 8: 90 }[exifOrientation(buffer)] || 0 : 0;
+  const sideways = turn === 90 || turn === 270;
   const page = pdf.addPage([A4.w, A4.h]);
   const maxW = A4.w - MARGIN * 2;
   const maxH = A4.h - MARGIN * 2;
-  const scale = Math.min(maxW / img.width, maxH / img.height, 1);
+  const scale = Math.min(maxW / (sideways ? img.height : img.width), maxH / (sideways ? img.width : img.height), 1);
   const w = img.width * scale;
   const h = img.height * scale;
-  page.drawImage(img, {
-    x: (A4.w - w) / 2,
-    y: (A4.h - h) / 2,
-    width: w,
-    height: h
-  });
+  // drawImage rotates about the bottom-left corner; offset so it stays centered.
+  const [dx, dy] = { 0: [-w / 2, -h / 2], 90: [h / 2, -w / 2], 180: [w / 2, h / 2], 270: [-h / 2, w / 2] }[turn];
+  page.drawImage(img, { x: A4.w / 2 + dx, y: A4.h / 2 + dy, width: w, height: h, rotate: degrees(turn) });
 
   return Buffer.from(await pdf.save());
 }
@@ -87,9 +113,7 @@ export default async function handler(req, res) {
 
   try {
     const out = await imageToPdf(buffer);
-    res.setHeader("Content-Type", "application/pdf");
-    res.setHeader("Content-Disposition", 'attachment; filename="converted.pdf"');
-    res.status(200).send(out);
+    await sendFile(res, "application/pdf", "converted.pdf", out);
   } catch (err) {
     if (err.message === "BAD_IMAGE") {
       res.status(422).json({ error: "Unsupported or corrupt image. Please upload a JPG or PNG." });

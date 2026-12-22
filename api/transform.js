@@ -14,14 +14,16 @@
 // loads what that request needs.
 
 import { createRequire } from "node:module";
-import path from "node:path";
+import { AppError, openPdf, openPdfjs, sendError, sendFile } from "./_common.js";
 
 const require = createRequire(import.meta.url);
 
 export const config = { api: { bodyParser: false } };
 
 const MAX_BYTES = 20 * 1024 * 1024; // 20 MB
-const RENDER_SCALE = 2; // 144 DPI-ish, a good quality/size balance
+const RENDER_SCALE = 2; // 144 DPI, a good quality/size balance
+const MAX_PIXELS = 24e6;
+const JPEG_QUALITY = 90; // @napi-rs/canvas expects 0-100, not 0-1
 
 function readBody(req) {
   return new Promise((resolve, reject) => {
@@ -41,14 +43,12 @@ function readBody(req) {
   });
 }
 
-// pdfjs-dist v3 legacy build is the CommonJS bundle that runs in Node without a
-// browser. The standard-font data ships in the package and must be pointed at
-// explicitly, or base-14 (Helvetica/Times/Courier) text renders blank.
-function loadPdfjs() {
-  const pdfjs = require("pdfjs-dist/legacy/build/pdf.js");
-  const standardFontDataUrl =
-    path.join(path.dirname(require.resolve("pdfjs-dist/package.json")), "standard_fonts") + "/";
-  return { pdfjs, standardFontDataUrl };
+// PDF.js draws paths, gradients and clipping through these browser classes; Node
+// has neither, and without them parts of a page are silently skipped.
+function installCanvasGlobals() {
+  const canvas = require("@napi-rs/canvas");
+  globalThis.DOMMatrix ||= canvas.DOMMatrix;
+  globalThis.Path2D ||= canvas.Path2D;
 }
 
 function makeCanvasFactory() {
@@ -72,20 +72,13 @@ function makeCanvasFactory() {
 
 // ----- pdf-to-jpg / pdf-to-png -----
 async function rasterize(buffer, format /* "png" | "jpeg" */) {
-  const { pdfjs, standardFontDataUrl } = loadPdfjs();
+  installCanvasGlobals();
   const JSZip = require("jszip");
   const cf = makeCanvasFactory();
-
-  const pdf = await pdfjs.getDocument({
-    data: new Uint8Array(buffer),
-    canvasFactory: cf,
-    standardFontDataUrl,
-    isEvalSupported: false,
-    useSystemFonts: false
-  }).promise;
+  const pdf = await openPdfjs(buffer, { canvasFactory: cf, useSystemFonts: false });
 
   const n = pdf.numPages;
-  if (!n) throw new Error("NO_PAGES");
+  if (!n) throw new AppError("NOT_PDF");
 
   const zip = new JSZip();
   const ext = format === "jpeg" ? "jpg" : "png";
@@ -94,13 +87,16 @@ async function rasterize(buffer, format /* "png" | "jpeg" */) {
 
   for (let i = 1; i <= n; i++) {
     const page = await pdf.getPage(i);
-    const vp = page.getViewport({ scale: RENDER_SCALE });
+    // Poster-size pages would exhaust the function's memory at full scale.
+    const base = page.getViewport({ scale: 1 });
+    const scale = Math.min(RENDER_SCALE, Math.sqrt(MAX_PIXELS / (base.width * base.height)));
+    const vp = page.getViewport({ scale });
     const cc = cf.create(vp.width, vp.height);
     // White background for JPEG (no alpha) and for transparent PDFs.
     cc.context.fillStyle = "#ffffff";
     cc.context.fillRect(0, 0, cc.canvas.width, cc.canvas.height);
     await page.render({ canvasContext: cc.context, viewport: vp, canvasFactory: cf }).promise;
-    const out = format === "jpeg" ? cc.canvas.toBuffer(mime, 0.9) : cc.canvas.toBuffer(mime);
+    const out = format === "jpeg" ? cc.canvas.toBuffer(mime, JPEG_QUALITY) : cc.canvas.toBuffer(mime);
     cf.destroy(cc);
     page.cleanup();
     zip.file(`page-${String(i).padStart(pad, "0")}.${ext}`, out);
@@ -110,120 +106,122 @@ async function rasterize(buffer, format /* "png" | "jpeg" */) {
 }
 
 // ----- extract-images -----
-// Walk the PDF for image XObjects. DCTDecode (JPEG) and JPXDecode (JPEG2000)
-// streams are saved as-is. Flate/LZW DeviceRGB/DeviceGray 8-bit bitmaps are
-// re-encoded to PNG via canvas. Anything exotic (CMYK, indexed, 1-bit, masks
-// with predictors) is skipped rather than risk a corrupt file.
+// Plain JPEG streams are copied out untouched (original quality). Every other
+// kind (Flate, indexed, ICC, CMYK, fax, JPEG 2000, transparent ...) is placed
+// alone on a temporary page at its native pixel size and rendered to PNG, so
+// whatever a PDF reader can show, we can extract.
 async function extractImages(buffer) {
-  const { PDFName, PDFRawStream, PDFDocument } = require("pdf-lib");
-  const doc = await PDFDocument.load(buffer, { ignoreEncryption: true, updateMetadata: false });
-  const JSZip = require("jszip");
+  const { PDFName, PDFNumber, PDFRawStream, PDFBool } = require("pdf-lib");
+  const doc = await openPdf(buffer, { updateMetadata: false });
+  const name = (n) => PDFName.of(n);
+  const originalPages = doc.getPageCount();
 
-  const context = doc.context;
-  const zip = new JSZip();
-  let count = 0;
-  let cf = null;
+  const images = [];
+  const masks = new Set(); // transparency masks aren't pictures in their own right
+  for (const [ref, obj] of doc.context.enumerateIndirectObjects()) {
+    if (!(obj instanceof PDFRawStream) || obj.dict.lookup(name("Subtype")) !== name("Image")) continue;
+    for (const key of ["SMask", "Mask"]) if (obj.dict.has(name(key))) masks.add(String(obj.dict.get(name(key))));
+    if (obj.dict.lookup(name("ImageMask")) !== PDFBool.True) images.push({ ref, obj });
+  }
 
-  const enumerated = context.enumerateIndirectObjects();
-  for (const [, obj] of enumerated) {
-    if (!(obj instanceof PDFRawStream)) continue;
+  const files = [];
+  const toRender = [];
+  for (const { ref, obj } of images) {
+    if (masks.has(String(ref))) continue;
     const dict = obj.dict;
-    const subtype = dict.get(PDFName.of("Subtype"));
-    if (!subtype || subtype.toString() !== "/Image") continue;
+    const filter = String(dict.lookup(name("Filter")) || "").replace(/[[\]\s]/g, "");
+    const colorSpace = String(dict.lookup(name("ColorSpace")) || "");
+    // Transparent, CMYK or remapped JPEGs would look wrong copied out raw.
+    const plain = !dict.has(name("SMask")) && !dict.has(name("Decode")) && !/CMYK|Separation|DeviceN|Indexed/.test(colorSpace);
+    if (filter === "/DCTDecode" && plain) {
+      files.push({ ext: "jpg", data: obj.getContents() });
+      continue;
+    }
+    const w = dict.lookup(name("Width"));
+    const h = dict.lookup(name("Height"));
+    if (!(w instanceof PDFNumber) || !(h instanceof PDFNumber)) continue;
+    const [width, height] = [w.asNumber(), h.asNumber()];
+    if (width < 1 || height < 1) continue;
+    const page = doc.addPage([width, height]);
+    page.node.set(name("Resources"), doc.context.obj({ XObject: { Im0: ref } }));
+    page.node.set(name("Contents"), doc.context.register(doc.context.stream(`q ${width} 0 0 ${height} 0 0 cm /Im0 Do Q`)));
+    const file = { ext: "png", data: null };
+    files.push(file);
+    toRender.push({ file, width, height, page: originalPages + toRender.length + 1 });
+  }
 
-    const filterRaw = dict.get(PDFName.of("Filter"));
-    const filter = filterRaw ? filterRaw.toString() : "";
-    const bytes = obj.getContents();
-
-    try {
-      if (filter.includes("DCTDecode")) {
-        count++;
-        zip.file(`image-${String(count).padStart(3, "0")}.jpg`, bytes);
-        continue;
-      }
-      if (filter.includes("JPXDecode")) {
-        count++;
-        zip.file(`image-${String(count).padStart(3, "0")}.jp2`, bytes);
-        continue;
-      }
-      // Flate / LZW raw bitmap -> PNG, only for simple 8-bit RGB/Gray.
-      const w = dict.get(PDFName.of("Width"));
-      const h = dict.get(PDFName.of("Height"));
-      const bpc = dict.get(PDFName.of("BitsPerComponent"));
-      const cs = dict.get(PDFName.of("ColorSpace"));
-      const csName = cs ? cs.toString() : "";
-      const width = w && w.asNumber ? w.asNumber() : 0;
-      const height = h && h.asNumber ? h.asNumber() : 0;
-      const bits = bpc && bpc.asNumber ? bpc.asNumber() : 0;
-      const isRGB = csName.includes("DeviceRGB");
-      const isGray = csName.includes("DeviceGray");
-      if (bits !== 8 || !width || !height || (!isRGB && !isGray)) continue; // skip exotic
-
-      // pdf-lib already decoded Flate for getContents()? No — getContents is raw.
-      // Inflate Flate streams; skip LZW/others.
-      if (!filter.includes("FlateDecode")) continue;
-      const zlib = require("node:zlib");
-      let raw;
-      try {
-        raw = zlib.inflateSync(Buffer.from(bytes));
-      } catch (_) {
-        continue;
-      }
-      const channels = isRGB ? 3 : 1;
-      if (raw.length < width * height * channels) continue;
-
-      if (!cf) cf = makeCanvasFactory();
-      const cc = cf.create(width, height);
-      const imgData = cc.context.createImageData(width, height);
-      const d = imgData.data;
-      for (let p = 0, s = 0; p < width * height; p++) {
-        const o = p * 4;
-        if (isRGB) {
-          d[o] = raw[s++]; d[o + 1] = raw[s++]; d[o + 2] = raw[s++];
-        } else {
-          const g = raw[s++]; d[o] = g; d[o + 1] = g; d[o + 2] = g;
-        }
-        d[o + 3] = 255;
-      }
-      cc.context.putImageData(imgData, 0, 0);
-      count++;
-      zip.file(`image-${String(count).padStart(3, "0")}.png`, cc.canvas.toBuffer("image/png"));
+  if (toRender.length) {
+    installCanvasGlobals();
+    const cf = makeCanvasFactory();
+    const pdf = await openPdfjs(Buffer.from(await doc.save()), { canvasFactory: cf });
+    for (const { file, width, height, page: n } of toRender) {
+      const page = await pdf.getPage(n);
+      const viewport = page.getViewport({ scale: Math.min(1, Math.sqrt(MAX_PIXELS / (width * height))) });
+      const cc = cf.create(viewport.width, viewport.height);
+      await page.render({ canvasContext: cc.context, viewport, canvasFactory: cf, background: "rgba(0,0,0,0)" }).promise;
+      file.data = cc.canvas.toBuffer("image/png");
       cf.destroy(cc);
-    } catch (_) {
-      /* skip any image we can't safely decode */
+      page.cleanup();
     }
   }
 
-  if (count === 0) throw new Error("NO_IMAGES");
+  if (!files.length) throw new AppError("NO_IMAGES");
+  const JSZip = require("jszip");
+  const zip = new JSZip();
+  files.forEach((f, i) => zip.file(`image-${String(i + 1).padStart(3, "0")}.${f.ext}`, f.data));
   return zip.generateAsync({ type: "nodebuffer", compression: "STORE" });
 }
 
 // ----- protect (encrypt) -----
 async function protectPdf(buffer, password) {
-  if (!password) throw new Error("NO_PASSWORD");
+  if (!password) throw new AppError("NO_PASSWORD");
+  // Readers disagree on how to encode other characters, so such a password
+  // could lock the owner out of their own file.
+  if (!/^[\x20-\x7e]{1,32}$/.test(password)) throw new AppError("PASSWORD_CHARS");
+  await openPdf(buffer); // rejects damaged or already-protected files
   const cantoo = require("@cantoo/pdf-lib");
-  let doc;
-  try {
-    doc = await cantoo.PDFDocument.load(buffer);
-  } catch (e) {
-    throw new Error("ALREADY_ENCRYPTED");
-  }
-  await doc.encrypt({ userPassword: password, ownerPassword: password });
+  const doc = await cantoo.PDFDocument.load(buffer);
+  // The library picks the cipher from the PDF version, which would give older
+  // files 40-bit RC4. Force AES-128, which every reader opens.
+  doc.context.header = cantoo.PDFHeader.forVersion(1, 7);
+  await doc.encrypt({
+    userPassword: password,
+    ownerPassword: password,
+    // Whoever has the password may do everything; it only guards opening.
+    permissions: {
+      printing: "highResolution", modifying: true, copying: true, annotating: true,
+      fillingForms: true, contentAccessibility: true, documentAssembly: true
+    }
+  });
   return Buffer.from(await doc.save());
 }
 
+// Newer files hold the password as UTF-8 bytes; this gives them in the
+// one-char-per-byte form the library consumes.
+const utf8Bytes = (s) => Buffer.from(s, "utf8").toString("latin1");
+
 // ----- unlock (decrypt) -----
 async function unlockPdf(buffer, password) {
-  if (!password) throw new Error("NO_PASSWORD");
-  const cantoo = require("@cantoo/pdf-lib");
-  let doc;
+  if (!password) throw new AppError("NO_PASSWORD");
+  let encrypted = false;
   try {
-    doc = await cantoo.PDFDocument.load(buffer, { password });
-  } catch (e) {
-    throw new Error("WRONG_PASSWORD");
+    await openPdf(buffer);
+  } catch (err) {
+    if (err.code !== "LOCKED") throw err;
+    encrypted = true;
   }
-  const out = await doc.save();
-  return Buffer.from(out);
+  if (!encrypted) throw new AppError("NOT_ENCRYPTED");
+  const cantoo = require("@cantoo/pdf-lib");
+  for (const candidate of new Set([password, utf8Bytes(password)])) {
+    let doc;
+    try {
+      doc = await cantoo.PDFDocument.load(buffer, { password: candidate });
+    } catch (_) {
+      continue;
+    }
+    return Buffer.from(await doc.save());
+  }
+  throw new AppError("WRONG_PASSWORD");
 }
 
 const OPS = ["pdf-to-jpg", "pdf-to-png", "extract-images", "protect", "unlock"];
@@ -255,49 +253,22 @@ export default async function handler(req, res) {
     return;
   }
 
-  const password = req.headers["x-pdf-password"]
-    ? decodeURIComponent(String(req.headers["x-pdf-password"]))
-    : "";
+  let password = String(req.headers["x-pdf-password"] || "");
+  try {
+    password = decodeURIComponent(password);
+  } catch (_) {
+    /* sent unencoded — use as is */
+  }
 
   try {
-    if (op === "pdf-to-jpg" || op === "pdf-to-png") {
-      const out = await rasterize(buffer, op === "pdf-to-jpg" ? "jpeg" : "png");
-      res.setHeader("Content-Type", "application/zip");
-      res.setHeader("Content-Disposition", 'attachment; filename="images.zip"');
-      res.status(200).send(out);
-      return;
-    }
-    if (op === "extract-images") {
-      const out = await extractImages(buffer);
-      res.setHeader("Content-Type", "application/zip");
-      res.setHeader("Content-Disposition", 'attachment; filename="images.zip"');
-      res.status(200).send(out);
-      return;
-    }
-    if (op === "protect") {
-      const out = await protectPdf(buffer, password);
-      res.setHeader("Content-Type", "application/pdf");
-      res.setHeader("Content-Disposition", 'attachment; filename="protected.pdf"');
-      res.status(200).send(out);
-      return;
-    }
-    // unlock
-    const out = await unlockPdf(buffer, password);
-    res.setHeader("Content-Type", "application/pdf");
-    res.setHeader("Content-Disposition", 'attachment; filename="unlocked.pdf"');
-    res.status(200).send(out);
+    const [type, name, out] =
+      op === "protect" ? ["application/pdf", "protected.pdf", await protectPdf(buffer, password)]
+      : op === "unlock" ? ["application/pdf", "unlocked.pdf", await unlockPdf(buffer, password)]
+      : op === "extract-images" ? ["application/zip", "images.zip", await extractImages(buffer)]
+      : ["application/zip", "images.zip", await rasterize(buffer, op === "pdf-to-jpg" ? "jpeg" : "png")];
+    await sendFile(res, type, name, out);
   } catch (err) {
-    const map = {
-      NO_PASSWORD: [400, "Enter a password."],
-      WRONG_PASSWORD: [400, "That password is incorrect, or the file is not password-protected."],
-      ALREADY_ENCRYPTED: [400, "This PDF is already password-protected. Unlock it first."],
-      NO_IMAGES: [400, "No extractable images were found in this PDF."],
-      NO_PAGES: [400, "This PDF has no pages."]
-    };
-    if (map[err.message]) {
-      res.status(map[err.message][0]).json({ error: map[err.message][1] });
-      return;
-    }
+    if (sendError(res, err)) return;
     console.error(`Transform op '${op}' failed:`, err);
     res.status(500).json({ error: "Failed. Make sure the file is a valid PDF." });
   }

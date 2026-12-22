@@ -8,7 +8,8 @@
     "build": "node build.js",
     "dev": "node build.js && node scripts/serve.js",
     "preview": "node build.js && node scripts/preview.js",
-    "clean": "rm -rf public previews"
+    "clean": "rm -rf public previews",
+    "test": "node scripts/test-api.mjs"
   },
   "engines": {
     "node": ">=18"

@@ -7,12 +7,7 @@
 // Works on digital/text-based PDFs. Scanned (image-only) PDFs have no text
 // layer and return a clear error.
 
-import { createRequire } from "node:module";
-
-// pdfjs-dist v3 legacy build is the CommonJS bundle that runs in Node without a
-// DOM/worker. Load it via createRequire to avoid ESM/CJS interop pitfalls.
-const require = createRequire(import.meta.url);
-const pdfjsLib = require("pdfjs-dist/legacy/build/pdf.js");
+import { openPdfjs, sendFile, sendError, AppError } from "./_common.js";
 
 export const config = { api: { bodyParser: false } };
 
@@ -39,11 +34,7 @@ function readBody(req) {
 // Core extraction, exported for testing. Returns a UTF-8 text Buffer.
 // Throws Error("NO_TEXT") when the PDF has no extractable text layer.
 export async function pdfToText(buffer) {
-  const doc = await pdfjsLib.getDocument({
-    data: new Uint8Array(buffer),
-    isEvalSupported: false, // hardening: never eval content from the PDF
-    useSystemFonts: true
-  }).promise;
+  const doc = await openPdfjs(buffer);
 
   const pages = [];
   let totalChars = 0;
@@ -84,7 +75,7 @@ export async function pdfToText(buffer) {
     pages.push(text);
   }
 
-  if (totalChars === 0) throw new Error("NO_TEXT");
+  if (totalChars === 0) throw new AppError("NO_TEXT");
   // Separate pages with a blank line; trim leading/trailing whitespace.
   const out = pages.join("\n\n").replace(/\n{3,}/g, "\n\n").trim() + "\n";
   return Buffer.from(out, "utf8");
@@ -112,16 +103,9 @@ export default async function handler(req, res) {
 
   try {
     const out = await pdfToText(buffer);
-    res.setHeader("Content-Type", "text/plain; charset=utf-8");
-    res.setHeader("Content-Disposition", 'attachment; filename="converted.txt"');
-    res.status(200).send(out);
+    await sendFile(res, "text/plain; charset=utf-8", "converted.txt", out);
   } catch (err) {
-    if (err.message === "NO_TEXT") {
-      res.status(422).json({
-        error: "No extractable text found. The PDF may be scanned or image-only."
-      });
-      return;
-    }
+    if (sendError(res, err)) return;
     console.error("PDF→text failed:", err);
     res.status(500).json({ error: "Conversion failed. Make sure the file is a valid PDF." });
   }

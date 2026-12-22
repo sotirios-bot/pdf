@@ -9,13 +9,8 @@
 // and return a clear error. TODO (later): pdfplumber service for ruled tables
 // and OCR for scanned documents.
 
-import { createRequire } from "node:module";
+import { openPdfjs, sendFile, sendError, AppError } from "./_common.js";
 import ExcelJS from "exceljs";
-
-// pdfjs-dist v3 legacy build is the CommonJS bundle that runs in Node without a
-// DOM/worker. Load it via createRequire to avoid ESM/CJS interop pitfalls.
-const require = createRequire(import.meta.url);
-const pdfjsLib = require("pdfjs-dist/legacy/build/pdf.js");
 
 export const config = {
   api: { bodyParser: false } // we read the raw stream ourselves
@@ -142,11 +137,7 @@ function cellValue(s) {
 // Core conversion, exported for testing. Returns an XLSX Buffer.
 // Throws Error("NO_TEXT") when the PDF has no extractable text layer.
 export async function convertPdfToXlsx(buffer) {
-  const doc = await pdfjsLib.getDocument({
-    data: new Uint8Array(buffer),
-    isEvalSupported: false, // hardening: never eval content from the PDF
-    useSystemFonts: true
-  }).promise;
+  const doc = await openPdfjs(buffer);
 
   const workbook = new ExcelJS.Workbook();
   workbook.creator = "PDFConvertMe";
@@ -181,7 +172,7 @@ export async function convertPdfToXlsx(buffer) {
     });
   }
 
-  if (totalCells === 0) throw new Error("NO_TEXT");
+  if (totalCells === 0) throw new AppError("NO_TEXT");
   return Buffer.from(await workbook.xlsx.writeBuffer());
 }
 
@@ -207,19 +198,9 @@ export default async function handler(req, res) {
 
   try {
     const out = await convertPdfToXlsx(buffer);
-    res.setHeader(
-      "Content-Type",
-      "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
-    );
-    res.setHeader("Content-Disposition", 'attachment; filename="converted.xlsx"');
-    res.status(200).send(out);
+    await sendFile(res, "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet", "converted.xlsx", out);
   } catch (err) {
-    if (err.message === "NO_TEXT") {
-      res.status(422).json({
-        error: "No extractable text found. The PDF may be scanned or image-only."
-      });
-      return;
-    }
+    if (sendError(res, err)) return;
     console.error("Conversion failed:", err);
     res.status(500).json({ error: "Conversion failed" });
   }

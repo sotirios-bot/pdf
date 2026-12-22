@@ -11,6 +11,7 @@
 // scanned/raster PDFs have no vector layer and return a clear error.
 
 import { createRequire } from "node:module";
+import { openPdfjs, sendFile, sendError, AppError } from "./_common.js";
 
 const require = createRequire(import.meta.url);
 const pdfjsLib = require("pdfjs-dist/legacy/build/pdf.js");
@@ -156,11 +157,7 @@ function constructPath(ops, coords, ctm, subpaths, counter) {
 // Core conversion, exported for testing. Returns a DXF text Buffer.
 // Throws Error("NO_CONTENT") when the PDF has no vector geometry or text.
 export async function pdfToDxf(buffer) {
-  const doc = await pdfjsLib.getDocument({
-    data: new Uint8Array(buffer),
-    isEvalSupported: false,
-    useSystemFonts: true
-  }).promise;
+  const doc = await openPdfjs(buffer);
 
   const entities = []; // DXF entity strings
   const counter = { n: 0 };
@@ -185,7 +182,9 @@ export async function pdfToDxf(buffer) {
   };
 
   const addText = (str, x, y, height) => {
-    const clean = String(str).replace(/[\r\n]+/g, " ").replace(/[\x00-\x1f]/g, "").trim();
+    const clean = String(str).replace(/[\r\n]+/g, " ").replace(/[\x00-\x1f]/g, "").trim()
+      // R12 DXF text is ASCII; AutoCAD reads other characters as \U+XXXX.
+      .replace(/[^\x20-\x7e]/g, (c) => "\\U+" + c.charCodeAt(0).toString(16).toUpperCase().padStart(4, "0"));
     if (!clean) return;
     counter.n += 1;
     entities.push(
@@ -237,7 +236,7 @@ export async function pdfToDxf(buffer) {
     yCursor += pageHeight + 40; // gap between stacked pages
   }
 
-  if (!entities.length) throw new Error("NO_CONTENT");
+  if (!entities.length) throw new AppError("NO_CONTENT");
 
   const dxf =
     "0\nSECTION\n2\nHEADER\n9\n$ACADVER\n1\nAC1009\n0\nENDSEC\n" +
@@ -269,16 +268,9 @@ export default async function handler(req, res) {
 
   try {
     const out = await pdfToDxf(buffer);
-    res.setHeader("Content-Type", "image/vnd.dxf");
-    res.setHeader("Content-Disposition", 'attachment; filename="converted.dxf"');
-    res.status(200).send(out);
+    await sendFile(res, "image/vnd.dxf", "converted.dxf", out);
   } catch (err) {
-    if (err.message === "NO_CONTENT") {
-      res.status(422).json({
-        error: "No vector content found. The PDF may be scanned or image-only, which can't be converted to CAD."
-      });
-      return;
-    }
+    if (sendError(res, err)) return;
     console.error("PDF→DXF failed:", err);
     res.status(500).json({ error: "Conversion failed. Make sure the file is a valid PDF." });
   }

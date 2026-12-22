@@ -4,6 +4,7 @@
 
 import { PDFDocument } from "pdf-lib";
 import JSZip from "jszip";
+import { openPdf, sendFile, sendError } from "./_common.js";
 
 export const config = { api: { bodyParser: false } };
 
@@ -29,7 +30,7 @@ function readBody(req) {
 
 // Core split, exported for testing. Returns a ZIP Buffer.
 export async function splitPdf(buffer) {
-  const src = await PDFDocument.load(buffer, { ignoreEncryption: true });
+  const src = await openPdf(buffer);
   const count = src.getPageCount();
   const zip = new JSZip();
   const pad = String(count).length;
@@ -65,10 +66,9 @@ export default async function handler(req, res) {
 
   try {
     const out = await splitPdf(buffer);
-    res.setHeader("Content-Type", "application/zip");
-    res.setHeader("Content-Disposition", 'attachment; filename="split-pages.zip"');
-    res.status(200).send(out);
+    await sendFile(res, "application/zip", "split-pages.zip", out);
   } catch (err) {
+    if (sendError(res, err)) return;
     console.error("Split failed:", err);
     res.status(500).json({ error: "Split failed. Make sure the file is a valid PDF." });
   }

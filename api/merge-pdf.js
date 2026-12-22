@@ -3,6 +3,7 @@
 // in the order selected. We parse with busboy and concatenate with pdf-lib.
 
 import busboy from "busboy";
+import { openPdf, sendFile, sendError } from "./_common.js";
 import { PDFDocument } from "pdf-lib";
 
 export const config = { api: { bodyParser: false } };
@@ -37,7 +38,7 @@ function readFiles(req) {
 export async function mergePdfs(buffers) {
   const out = await PDFDocument.create();
   for (const buf of buffers) {
-    const src = await PDFDocument.load(buf, { ignoreEncryption: true });
+    const src = await openPdf(buf);
     const pages = await out.copyPages(src, src.getPageIndices());
     pages.forEach((p) => out.addPage(p));
   }
@@ -66,10 +67,9 @@ export default async function handler(req, res) {
 
   try {
     const out = await mergePdfs(files);
-    res.setHeader("Content-Type", "application/pdf");
-    res.setHeader("Content-Disposition", 'attachment; filename="merged.pdf"');
-    res.status(200).send(out);
+    await sendFile(res, "application/pdf", "merged.pdf", out);
   } catch (err) {
+    if (sendError(res, err)) return;
     console.error("Merge failed:", err);
     res.status(500).json({ error: "Merge failed. Make sure every file is a valid PDF." });
   }

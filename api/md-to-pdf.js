@@ -5,8 +5,10 @@
 // blockquotes, fenced code blocks, horizontal rules, and inline bold/italic/
 // code plus links/images — and lay it out onto A4 pages with pdf-lib.
 
-import { PDFDocument, StandardFonts, rgb } from "pdf-lib";
-import { hasCJK, loadCJKFontBytes, fontkit, CJK_CLASS } from "./_cjkfont.js";
+import { PDFDocument, rgb } from "pdf-lib";
+import { hasCJK, CJK_CLASS } from "./_cjkfont.js";
+import { sendFile } from "./_common.js";
+import { breakWord, clean, decodeText, embedFaces } from "./_text.js";
 
 export const config = { api: { bodyParser: false } };
 
@@ -37,35 +39,6 @@ function readBody(req) {
     req.on("end", () => resolve(Buffer.concat(chunks)));
     req.on("error", reject);
   });
-}
-
-// Standard fonts use WinAnsi (CP1252); map smart punctuation and replace
-// anything unencodable so drawText never throws.
-const CHAR_MAP = {
-  "‘": "'", "’": "'", "‚": ",", "“": '"', "”": '"',
-  "–": "-", "—": "-", "…": "...", "•": "-", " ": " ", "\t": "    "
-};
-// When `keep` is true (a CJK font is embedded), pass Unicode through unchanged
-// — the font can draw it — only expanding tabs and dropping control chars.
-function sanitize(s, keep) {
-  let out = "";
-  for (const ch of String(s)) {
-    if (keep) {
-      if (ch === "\t") { out += "    "; continue; }
-      const cp = ch.codePointAt(0);
-      if (cp < 0x20) continue;
-      out += ch;
-      continue;
-    }
-    if (CHAR_MAP[ch] != null) {
-      out += CHAR_MAP[ch];
-      continue;
-    }
-    const cp = ch.codePointAt(0);
-    if ((cp >= 0x20 && cp <= 0x7e) || (cp >= 0xa0 && cp <= 0xff)) out += ch;
-    else out += "?";
-  }
-  return out;
 }
 
 // --- inline parsing: text -> [{ text, bold, italic, code }] ---
@@ -142,13 +115,13 @@ function drawFlow(L, runs, opts) {
   for (const r of runs) {
     const f = pickFont(L, r);
     if (!L.cjk) {
-      for (const w of sanitize(r.text).split(/\s+/)) {
+      for (const w of clean(r.text).split(/\s+/)) {
         if (w !== "") words.push({ w, f, space: true });
       }
     } else {
       for (const p of r.text.match(TOKEN_RE) || []) {
         if (/^\s+$/.test(p)) { pendingSpace = true; continue; }
-        words.push({ w: sanitize(p, true), f, space: pendingSpace });
+        words.push({ w: clean(p), f, space: pendingSpace });
         pendingSpace = false;
       }
     }
@@ -158,10 +131,18 @@ function drawFlow(L, runs, opts) {
     return;
   }
 
+  // Hard-break anything wider than the line (long URLs), so it never runs off
+  // the page.
+  const cells = words.flatMap((c) =>
+    c.f.widthOfTextAtSize(c.w, size) <= maxX - startX
+      ? [c]
+      : breakWord(c.w, c.f, size, maxX - startX).map((w, i) => ({ w, f: c.f, space: i === 0 && c.space }))
+  );
+
   L.ensure(lh);
   let x = startX;
   let yy = L.y - size;
-  for (const { w, f, space } of words) {
+  for (const { w, f, space } of cells) {
     const ww = f.widthOfTextAtSize(w, size);
     const sp = x > startX && space ? f.widthOfTextAtSize(" ", size) : 0;
     if (x + sp + ww > maxX && x > startX) {
@@ -172,7 +153,7 @@ function drawFlow(L, runs, opts) {
     } else {
       x += sp;
     }
-    L.page.drawText(w, { x, y: yy, size, font: f, color });
+    f.draw(L.page, w, { x, y: yy, size, color });
     x += ww;
   }
   L.y -= lh + (opts.gapBelow != null ? opts.gapBelow : 6);
@@ -201,7 +182,7 @@ function drawHr(L) {
 function drawListItem(L, marker, text) {
   const size = 11;
   L.ensure(size * 1.45);
-  L.page.drawText(marker, { x: MARGIN + 6, y: L.y - size, size, font: L.fonts.regular, color: rgb(0.1, 0.1, 0.1) });
+  L.fonts.regular.draw(L.page, marker, { x: MARGIN + 6, y: L.y - size, size, color: rgb(0.1, 0.1, 0.1) });
   drawFlow(L, parseInline(text), { size, indent: 24, gapBelow: 2 });
 }
 
@@ -231,11 +212,11 @@ function drawCodeBlock(L, lines) {
     let chunk = "";
     const flush = () => {
       L.ensure(lh);
-      L.page.drawText(chunk, { x: MARGIN + 6, y: L.y - size, size, font: f, color: rgb(0.15, 0.15, 0.15) });
+      f.draw(L.page, chunk, { x: MARGIN + 6, y: L.y - size, size, color: rgb(0.15, 0.15, 0.15) });
       L.y -= lh;
       chunk = "";
     };
-    for (const c of sanitize(line, L.cjk)) {
+    for (const c of clean(line)) {
       if (f.widthOfTextAtSize(chunk + c, size) > maxX - MARGIN && chunk) flush();
       chunk += c;
     }
@@ -247,36 +228,14 @@ function drawCodeBlock(L, lines) {
 // Core conversion, exported for testing. Returns a PDF Buffer.
 // Throws Error("EMPTY") when the input has no content.
 export async function markdownToPdf(buffer) {
-  const raw = buffer.toString("utf8");
+  const raw = decodeText(buffer);
   if (!raw.trim()) throw new Error("EMPTY");
 
   const pdf = await PDFDocument.create();
 
-  // When the document contains CJK, embed WenQuanYi (one face, reused for
-  // every role — it has no bold/italic cuts) so Chinese renders instead of
-  // "?". Latin-only documents keep the full Helvetica family.
-  let fonts = null;
-  let cjk = false;
-  if (hasCJK(raw)) {
-    const bytes = loadCJKFontBytes();
-    if (bytes) {
-      pdf.registerFontkit(fontkit);
-      const cf = await pdf.embedFont(bytes, { subset: true });
-      fonts = { regular: cf, bold: cf, italic: cf, boldItalic: cf, mono: cf };
-      cjk = true;
-    }
-  }
-  if (!fonts) {
-    fonts = {
-      regular: await pdf.embedFont(StandardFonts.Helvetica),
-      bold: await pdf.embedFont(StandardFonts.HelveticaBold),
-      italic: await pdf.embedFont(StandardFonts.HelveticaOblique),
-      boldItalic: await pdf.embedFont(StandardFonts.HelveticaBoldOblique),
-      mono: await pdf.embedFont(StandardFonts.Courier)
-    };
-  }
+  const fonts = await embedFaces(pdf, raw, ["regular", "bold", "italic", "boldItalic", "mono"]);
   const L = makeLayout(pdf, fonts);
-  L.cjk = cjk;
+  L.cjk = hasCJK(raw);
 
   const lines = raw.replace(/\r\n?/g, "\n").split("\n");
   let inCode = false;
@@ -354,9 +313,7 @@ export default async function handler(req, res) {
 
   try {
     const out = await markdownToPdf(buffer);
-    res.setHeader("Content-Type", "application/pdf");
-    res.setHeader("Content-Disposition", 'attachment; filename="converted.pdf"');
-    res.status(200).send(out);
+    await sendFile(res, "application/pdf", "converted.pdf", out);
   } catch (err) {
     if (err.message === "EMPTY") {
       res.status(400).json({ error: "The Markdown file is empty." });

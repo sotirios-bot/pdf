@@ -7,20 +7,28 @@
   "redirects": [
     {
       "source": "/:path*",
-      "has": [{ "type": "host", "value": "pdfconvertme.com" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "pdfconvertme.com"
+        }
+      ],
       "destination": "https://www.pdfconvertme.com/:path*",
       "permanent": true
     }
   ],
   "functions": {
     "api/convert.js": {
-      "maxDuration": 30
+      "maxDuration": 30,
+      "includeFiles": "node_modules/pdfjs-dist/{cmaps,standard_fonts}/**"
     },
     "api/convert-word.js": {
-      "maxDuration": 30
+      "maxDuration": 30,
+      "includeFiles": "node_modules/pdfjs-dist/{cmaps,standard_fonts}/**"
     },
     "api/convert-ppt.js": {
-      "maxDuration": 30
+      "maxDuration": 30,
+      "includeFiles": "node_modules/pdfjs-dist/{cmaps,standard_fonts}/**"
     },
     "api/image-to-pdf.js": {
       "maxDuration": 30
@@ -34,10 +42,12 @@
       "includeFiles": "api/_fonts/**"
     },
     "api/pdf-to-text.js": {
-      "maxDuration": 30
+      "maxDuration": 30,
+      "includeFiles": "node_modules/pdfjs-dist/{cmaps,standard_fonts}/**"
     },
     "api/pdf-to-autocad.js": {
-      "maxDuration": 30
+      "maxDuration": 30,
+      "includeFiles": "node_modules/pdfjs-dist/{cmaps,standard_fonts}/**"
     },
     "api/merge-pdf.js": {
       "maxDuration": 30
@@ -46,11 +56,12 @@
       "maxDuration": 30
     },
     "api/edit.js": {
-      "maxDuration": 30
+      "maxDuration": 30,
+      "includeFiles": "api/_fonts/**"
     },
     "api/transform.js": {
       "maxDuration": 60,
-      "includeFiles": "node_modules/pdfjs-dist/standard_fonts/**"
+      "includeFiles": "node_modules/pdfjs-dist/{cmaps,standard_fonts}/**"
     }
   },
   "headers": [

@@ -8,11 +8,8 @@
 // Handles digital/text-based PDFs. Scanned (image-only) PDFs have no text layer
 // and return a clear error. TODO (later): layout-aware conversion and OCR.
 
-import { createRequire } from "node:module";
+import { openPdfjs, sendFile, sendError, AppError } from "./_common.js";
 import { Document, Packer, Paragraph, TextRun } from "docx";
-
-const require = createRequire(import.meta.url);
-const pdfjsLib = require("pdfjs-dist/legacy/build/pdf.js");
 
 export const config = { api: { bodyParser: false } };
 
@@ -75,11 +72,7 @@ function toLines(items) {
 // Core conversion, exported for testing. Returns a .docx Buffer.
 // Throws Error("NO_TEXT") when the PDF has no extractable text layer.
 export async function convertPdfToDocx(buffer) {
-  const doc = await pdfjsLib.getDocument({
-    data: new Uint8Array(buffer),
-    isEvalSupported: false,
-    useSystemFonts: true
-  }).promise;
+  const doc = await openPdfjs(buffer);
 
   const paragraphs = [];
   let totalChars = 0;
@@ -104,7 +97,7 @@ export async function convertPdfToDocx(buffer) {
     }
   }
 
-  if (totalChars === 0) throw new Error("NO_TEXT");
+  if (totalChars === 0) throw new AppError("NO_TEXT");
 
   const out = new Document({
     creator: "PDFConvertMe",
@@ -135,19 +128,9 @@ export default async function handler(req, res) {
 
   try {
     const out = await convertPdfToDocx(buffer);
-    res.setHeader(
-      "Content-Type",
-      "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
-    );
-    res.setHeader("Content-Disposition", 'attachment; filename="converted.docx"');
-    res.status(200).send(out);
+    await sendFile(res, "application/vnd.openxmlformats-officedocument.wordprocessingml.document", "converted.docx", out);
   } catch (err) {
-    if (err.message === "NO_TEXT") {
-      res.status(422).json({
-        error: "No extractable text found. The PDF may be scanned or image-only."
-      });
-      return;
-    }
+    if (sendError(res, err)) return;
     console.error("Word conversion failed:", err);
     res.status(500).json({ error: "Conversion failed" });
   }

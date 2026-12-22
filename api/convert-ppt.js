@@ -5,11 +5,8 @@
 // text-based PDFs; scanned (image-only) PDFs return a clear error.
 // TODO (later): preserve layout/images per slide.
 
-import { createRequire } from "node:module";
+import { openPdfjs, sendFile, sendError, AppError } from "./_common.js";
 import pptxgen from "pptxgenjs";
-
-const require = createRequire(import.meta.url);
-const pdfjsLib = require("pdfjs-dist/legacy/build/pdf.js");
 
 export const config = { api: { bodyParser: false } };
 
@@ -71,11 +68,7 @@ function toLines(items) {
 // Core conversion, exported for testing. Returns a .pptx Buffer.
 // Throws Error("NO_TEXT") when the PDF has no extractable text layer.
 export async function convertPdfToPptx(buffer) {
-  const doc = await pdfjsLib.getDocument({
-    data: new Uint8Array(buffer),
-    isEvalSupported: false,
-    useSystemFonts: true
-  }).promise;
+  const doc = await openPdfjs(buffer);
 
   const pptx = new pptxgen();
   pptx.author = "PDFConvertMe";
@@ -110,7 +103,7 @@ export async function convertPdfToPptx(buffer) {
     });
   }
 
-  if (totalChars === 0) throw new Error("NO_TEXT");
+  if (totalChars === 0) throw new AppError("NO_TEXT");
   return pptx.write({ outputType: "nodebuffer" });
 }
 
@@ -136,19 +129,9 @@ export default async function handler(req, res) {
 
   try {
     const out = await convertPdfToPptx(buffer);
-    res.setHeader(
-      "Content-Type",
-      "application/vnd.openxmlformats-officedocument.presentationml.presentation"
-    );
-    res.setHeader("Content-Disposition", 'attachment; filename="converted.pptx"');
-    res.status(200).send(out);
+    await sendFile(res, "application/vnd.openxmlformats-officedocument.presentationml.presentation", "converted.pptx", out);
   } catch (err) {
-    if (err.message === "NO_TEXT") {
-      res.status(422).json({
-        error: "No extractable text found. The PDF may be scanned or image-only."
-      });
-      return;
-    }
+    if (sendError(res, err)) return;
     console.error("PDF→PPTX failed:", err);
     res.status(500).json({ error: "Conversion failed" });
   }
