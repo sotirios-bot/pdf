@@ -318,8 +318,8 @@
     },
     "pdfToExcel": {
       "slug": "pdf-to-excel",
-      "title": "Konvertera PDF till Excel — Gratis PDF till Excel-konverterare online (XLSX)",
-      "metaDescription": "Konvertera PDF till Excel online gratis. Förvandla PDF-filer till redigerbara XLSX-kalkylblad på några sekunder – ingen installation, ingen registrering. Snabb, exakt och säker filkonvertering på vilken enhet som helst.",
+      "title": "Konvertera PDF till Excel — gratis online",
+      "metaDescription": "Konvertera PDF till Excel online gratis. Förvandla PDF-filer till redigerbara XLSX-kalkylblad på några sekunder – ingen installation, ingen registrering.",
       "h1": "Konvertera PDF till Excel GRATIS",
       "subtitle": "Förvandla PDF-filer till fullt redigerbara Excel-kalkylblad (XLSX) på några sekunder – gratis, online och säkert.",
       "uploader": {
@@ -458,24 +458,24 @@
             "text": "Verktyget fungerar bäst med digitala, textbaserade PDF-filer. Skannade eller bildbaserade PDF-filer har inget textlager, så de kanske inte kan konverteras ännu — OCR-stöd är planerat."
           },
           {
+            "title": "Komplexa tabeller",
+            "text": "Mycket komplexa tabeller med sammanfogade celler eller nästlade rubriker kan behöva en liten justering efter konverteringen."
+          },
+          {
             "title": "Filstorlek",
             "text": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
           },
           {
             "title": "Dina filer raderas",
             "text": "Uppladdade filer krypteras under överföringen och raderas automatiskt från våra servrar inom några timmar."
-          },
-          {
-            "title": "Komplexa tabeller",
-            "text": "Mycket komplexa tabeller med sammanfogade celler eller nästlade rubriker kan behöva en liten justering efter konverteringen."
           }
         ]
       }
     },
     "pdfToWord": {
       "slug": "pdf-to-word",
-      "title": "Konvertera PDF till Word — Gratis PDF till Word-konverterare online (DOCX)",
-      "metaDescription": "Konvertera PDF till Word online gratis. Förvandla PDF-filer till redigerbara Word-dokument (DOCX) på några sekunder – ingen installation, ingen registrering. Snabbt, exakt och säkert.",
+      "title": "Konvertera PDF till Word — gratis online",
+      "metaDescription": "Konvertera PDF till Word online gratis. Förvandla PDF-filer till redigerbara Word-dokument (DOCX) på några sekunder – ingen installation, ingen registrering.",
       "h1": "Konvertera PDF till Word GRATIS",
       "subtitle": "Förvandla PDF-filer till fullt redigerbara Word-dokument (DOCX) på några sekunder – gratis, online och säkert.",
       "uploader": {
@@ -614,24 +614,24 @@
             "text": "Verktyget fungerar bäst med digitala, textbaserade PDF-filer. Skannade eller bildbaserade PDF-filer har inget textlager, så de kanske inte kan konverteras ännu — OCR-stöd är planerat."
           },
           {
+            "title": "Formattrohet",
+            "text": "Enkla dokument konverteras mycket rent. Täta flerspaltiga layouter, textrutor och ovanliga teckensnitt kan förskjutas något och behöva en snabb justering efteråt."
+          },
+          {
             "title": "Filstorlek",
             "text": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
           },
           {
             "title": "Dina filer raderas",
             "text": "Uppladdade filer krypteras under överföringen och raderas automatiskt från våra servrar inom några timmar."
-          },
-          {
-            "title": "Formattrohet",
-            "text": "Enkla dokument konverteras mycket rent. Täta flerspaltiga layouter, textrutor och ovanliga teckensnitt kan förskjutas något och behöva en snabb justering efteråt."
           }
         ]
       }
     },
     "pdfToPpt": {
       "slug": "pdf-to-ppt",
-      "title": "Konvertera PDF till PowerPoint — Gratis PDF till PPT-konverterare online (PPTX)",
-      "metaDescription": "Konvertera PDF till PowerPoint online gratis. Förvandla PDF-sidor till redigerbara PPTX-bilder på några sekunder – ingen installation, ingen registrering. Snabbt, exakt och säkert.",
+      "title": "Konvertera PDF till PowerPoint — gratis online",
+      "metaDescription": "Konvertera PDF till PowerPoint online gratis. Förvandla PDF-sidor till redigerbara PPTX-bilder på några sekunder – ingen installation, ingen registrering.",
       "h1": "Konvertera PDF till PowerPoint GRATIS",
       "subtitle": "Förvandla PDF-filer till redigerbara PowerPoint-presentationer (PPTX) på några sekunder – gratis, online och säkert.",
       "uploader": {
@@ -770,16 +770,16 @@
             "text": "Verktyget fungerar bäst med digitala, textbaserade PDF-filer. Skannade eller bildbaserade PDF-filer har inget textlager, så de kanske inte kan konverteras ännu — OCR-stöd är planerat."
           },
           {
+            "title": "Vad som förs över",
+            "text": "Texten från varje sida placeras på en egen redigerbar bild. Komplex grafik och exakt placering kan behöva en liten justering efteråt."
+          },
+          {
             "title": "Filstorlek",
             "text": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
           },
           {
             "title": "Dina filer raderas",
             "text": "Uppladdade filer krypteras under överföringen och raderas automatiskt från våra servrar inom några timmar."
-          },
-          {
-            "title": "Vad som förs över",
-            "text": "Texten från varje sida placeras på en egen redigerbar bild. Komplex grafik och exakt placering kan behöva en liten justering efteråt."
           }
         ]
       }
@@ -787,7 +787,7 @@
     "jpgToPdf": {
       "slug": "jpg-to-pdf",
       "title": "Konvertera JPG till PDF — Gratis JPG till PDF-konverterare online",
-      "metaDescription": "Konvertera JPG till PDF online gratis. Förvandla dina JPG-bilder till ett PDF-dokument på några sekunder – ingen installation, ingen registrering. Snabbt, säkert och fungerar på vilken enhet som helst.",
+      "metaDescription": "Konvertera JPG till PDF online gratis. Förvandla dina JPG-bilder till ett PDF-dokument på några sekunder – ingen installation, ingen registrering.",
       "h1": "Konvertera JPG till PDF GRATIS",
       "subtitle": "Förvandla dina JPG-bilder till ett PDF-dokument på några sekunder – gratis, online och säkert.",
       "uploader": {
@@ -918,8 +918,8 @@
         "heading": "Tips och begränsningar",
         "items": [
           {
-            "title": "Bäst med digitala PDF-filer",
-            "text": "Verktyget fungerar bäst med digitala, textbaserade PDF-filer. Skannade eller bildbaserade PDF-filer har inget textlager, så de kanske inte kan konverteras ännu — OCR-stöd är planerat."
+            "title": "Bildkvalitet",
+            "text": "Din bild bäddas in i full kvalitet och skalas för att passa sidan utan förvrängning."
           },
           {
             "title": "Filstorlek",
@@ -928,10 +928,6 @@
           {
             "title": "Dina filer raderas",
             "text": "Uppladdade filer krypteras under överföringen och raderas automatiskt från våra servrar inom några timmar."
-          },
-          {
-            "title": "Bildkvalitet",
-            "text": "Din bild bäddas in i full kvalitet och skalas för att passa sidan utan förvrängning."
           }
         ]
       }
@@ -939,7 +935,7 @@
     "pngToPdf": {
       "slug": "png-to-pdf",
       "title": "Konvertera PNG till PDF — Gratis PNG till PDF-konverterare online",
-      "metaDescription": "Konvertera PNG till PDF online gratis. Förvandla dina PNG-bilder till ett PDF-dokument på några sekunder – ingen installation, ingen registrering. Snabbt, säkert och fungerar på vilken enhet som helst.",
+      "metaDescription": "Konvertera PNG till PDF online gratis. Förvandla dina PNG-bilder till ett PDF-dokument på några sekunder – ingen installation, ingen registrering.",
       "h1": "Konvertera PNG till PDF GRATIS",
       "subtitle": "Förvandla dina PNG-bilder till ett PDF-dokument på några sekunder – gratis, online och säkert.",
       "uploader": {
@@ -1070,8 +1066,8 @@
         "heading": "Tips och begränsningar",
         "items": [
           {
-            "title": "Bäst med digitala PDF-filer",
-            "text": "Verktyget fungerar bäst med digitala, textbaserade PDF-filer. Skannade eller bildbaserade PDF-filer har inget textlager, så de kanske inte kan konverteras ännu — OCR-stöd är planerat."
+            "title": "Transparens",
+            "text": "PNG-transparens stöds — transparenta ytor visas i PDF:en mot en ren vit sidbakgrund."
           },
           {
             "title": "Filstorlek",
@@ -1080,10 +1076,6 @@
           {
             "title": "Dina filer raderas",
             "text": "Uppladdade filer krypteras under överföringen och raderas automatiskt från våra servrar inom några timmar."
-          },
-          {
-            "title": "Transparens",
-            "text": "PNG-transparens stöds — transparenta ytor visas i PDF:en mot en ren vit sidbakgrund."
           }
         ]
       }
@@ -1223,8 +1215,8 @@
         "heading": "Tips och begränsningar",
         "items": [
           {
-            "title": "Bäst med digitala PDF-filer",
-            "text": "Verktyget fungerar bäst med digitala, textbaserade PDF-filer. Skannade eller bildbaserade PDF-filer har inget textlager, så de kanske inte kan konverteras ännu — OCR-stöd är planerat."
+            "title": "Ordningen spelar roll",
+            "text": "Filerna slås ihop i den ordning du väljer dem, så välj dem i den följd du vill att de ska visas."
           },
           {
             "title": "Filstorlek",
@@ -1233,10 +1225,6 @@
           {
             "title": "Dina filer raderas",
             "text": "Uppladdade filer krypteras under överföringen och raderas automatiskt från våra servrar inom några timmar."
-          },
-          {
-            "title": "Ordningen spelar roll",
-            "text": "Filerna slås ihop i den ordning du väljer dem, så välj dem i den följd du vill att de ska visas."
           }
         ]
       }
@@ -1375,8 +1363,8 @@
         "heading": "Tips och begränsningar",
         "items": [
           {
-            "title": "Bäst med digitala PDF-filer",
-            "text": "Verktyget fungerar bäst med digitala, textbaserade PDF-filer. Skannade eller bildbaserade PDF-filer har inget textlager, så de kanske inte kan konverteras ännu — OCR-stöd är planerat."
+            "title": "Vad du får tillbaka",
+            "text": "Du får en ZIP-fil som innehåller en ensidig PDF per sida (page-1.pdf, page-2.pdf och så vidare)."
           },
           {
             "title": "Filstorlek",
@@ -1385,17 +1373,13 @@
           {
             "title": "Dina filer raderas",
             "text": "Uppladdade filer krypteras under överföringen och raderas automatiskt från våra servrar inom några timmar."
-          },
-          {
-            "title": "Vad du får tillbaka",
-            "text": "Du får en ZIP-fil som innehåller en ensidig PDF per sida (page-1.pdf, page-2.pdf och så vidare)."
           }
         ]
       }
     },
     "deletePdfPages": {
       "slug": "delete-pdf-pages",
-      "title": "Ta bort PDF-sidor — Gratis verktyg online för att ta bort PDF-sidor",
+      "title": "Ta bort PDF-sidor — gratis online",
       "metaDescription": "Ta bort sidor från en PDF online gratis. Ta bort specifika sidor från din PDF på några sekunder – ingen installation, ingen registrering. Snabbt och säkert.",
       "h1": "Ta bort PDF-sidor GRATIS",
       "subtitle": "Ta bort specifika sidor från ett PDF-dokument på några sekunder – gratis, online och säkert.",
@@ -1528,8 +1512,8 @@
         "heading": "Tips och begränsningar",
         "items": [
           {
-            "title": "Bäst med digitala PDF-filer",
-            "text": "Verktyget fungerar bäst med digitala, textbaserade PDF-filer. Skannade eller bildbaserade PDF-filer har inget textlager, så de kanske inte kan konverteras ännu — OCR-stöd är planerat."
+            "title": "Så anger du sidor",
+            "text": "Ange sidnummer från 1, åtskilda med kommatecken. Du kan blanda enskilda sidor och intervall, till exempel 2, 5-7."
           },
           {
             "title": "Filstorlek",
@@ -1538,10 +1522,6 @@
           {
             "title": "Dina filer raderas",
             "text": "Uppladdade filer krypteras under överföringen och raderas automatiskt från våra servrar inom några timmar."
-          },
-          {
-            "title": "Så anger du sidor",
-            "text": "Ange sidnummer från 1, åtskilda med kommatecken. Du kan blanda enskilda sidor och intervall, till exempel 2, 5-7."
           }
         ]
       }
@@ -1572,7 +1552,7 @@
           },
           {
             "title": "Starta bearbetningen",
-            "text": "Vårt gratis onlineverktyg optimerar den interna strukturen i din PDF för att minska filstorleken på några sekunder."
+            "text": "Vårt gratisverktyg komprimerar bilderna i din PDF och städar upp den interna strukturen för att minska filstorleken på några sekunder."
           },
           {
             "title": "Ladda ner",
@@ -1589,7 +1569,7 @@
           },
           {
             "q": "Hur mycket mindre blir min PDF?",
-            "a": "Det beror på filen. Vi optimerar PDF:ens interna struktur för att minska dess storlek, så PDF-filer som inte redan är optimerade kan krympa märkbart, medan mycket optimerade eller bildtunga PDF-filer kan krympa mindre. Vi returnerar aldrig en fil som är större än originalet."
+            "a": "Det beror på innehållet. PDF-filer med foton eller skannade sidor blir oftast mycket mindre, ofta mer än hälften. PDF-filer med mest text är redan små och krymper bara lite. Du får aldrig tillbaka en fil som är större än originalet."
           },
           {
             "q": "Är PDF-komprimeraren gratis?",
@@ -1613,11 +1593,11 @@
           },
           {
             "q": "Försämras kvaliteten?",
-            "a": "Vi optimerar PDF:ens interna struktur i stället för att komprimera om bilder aggressivt, så texten förblir skarp och dokumentet ser fortfarande rätt ut."
+            "a": "Text och ritningar förblir lika skarpa. Foton och skanningar komprimeras med en liten detaljförlust som är svår att se på skärmen eller i vanlig utskrift."
           },
           {
             "q": "Varför blev min PDF inte mycket mindre?",
-            "a": "Om din PDF redan är optimerad eller mest består av högupplösta bilder kan det finnas lite kvar att ta bort. Då returnerar vi originalet oförändrat i stället för en större fil."
+            "a": "I filer med mest text, eller där bilderna redan är komprimerade, finns inte mycket att ta bort. Kan vi inte göra filen mindre får du tillbaka originalet oförändrat."
           },
           {
             "q": "Ändrar komprimeringen min originalfil?",
@@ -1684,8 +1664,8 @@
         "heading": "Tips och begränsningar",
         "items": [
           {
-            "title": "Bäst med digitala PDF-filer",
-            "text": "Verktyget fungerar bäst med digitala, textbaserade PDF-filer. Skannade eller bildbaserade PDF-filer har inget textlager, så de kanske inte kan konverteras ännu — OCR-stöd är planerat."
+            "title": "Hur mycket den krymper",
+            "text": "PDF-filer med foton och skanningar krymper mest. Rena textfiler är redan små och ändras knappt."
           },
           {
             "title": "Filstorlek",
@@ -1694,10 +1674,6 @@
           {
             "title": "Dina filer raderas",
             "text": "Uppladdade filer krypteras under överföringen och raderas automatiskt från våra servrar inom några timmar."
-          },
-          {
-            "title": "Hur mycket den krymper",
-            "text": "Besparingen beror på filen. PDF-filer som inte redan är optimerade kan krympa mycket, medan starkt optimerade eller bildtunga PDF-filer krymper mindre."
           }
         ]
       }
@@ -1705,7 +1681,7 @@
     "mdToPdf": {
       "slug": "md-to-pdf",
       "title": "Markdown till PDF — Gratis MD till PDF-konverterare online",
-      "metaDescription": "Konvertera Markdown till PDF online gratis. Förvandla .md-filer till en ren, formaterad PDF på några sekunder – ingen installation, ingen registrering. Snabbt och säkert.",
+      "metaDescription": "Konvertera Markdown till PDF online gratis. Förvandla .md-filer till en ren, formaterad PDF på några sekunder – ingen installation, ingen registrering.",
       "h1": "Konvertera Markdown till PDF GRATIS",
       "subtitle": "Förvandla dina Markdown-filer (.md) till en ren, formaterad PDF på några sekunder – gratis, online och säkert.",
       "uploader": {
@@ -1836,8 +1812,8 @@
         "heading": "Tips och begränsningar",
         "items": [
           {
-            "title": "Bäst med digitala PDF-filer",
-            "text": "Verktyget fungerar bäst med digitala, textbaserade PDF-filer. Skannade eller bildbaserade PDF-filer har inget textlager, så de kanske inte kan konverteras ännu — OCR-stöd är planerat."
+            "title": "Vad som renderas",
+            "text": "Rubriker, fetstil och kursiv, inline- och kodblock, listor, citat, linjer och länkar renderas allt. Inbäddade bilder och tabeller förenklas för att hålla layouten ren."
           },
           {
             "title": "Filstorlek",
@@ -1846,10 +1822,6 @@
           {
             "title": "Dina filer raderas",
             "text": "Uppladdade filer krypteras under överföringen och raderas automatiskt från våra servrar inom några timmar."
-          },
-          {
-            "title": "Vad som renderas",
-            "text": "Rubriker, fetstil och kursiv, inline- och kodblock, listor, citat, linjer och länkar renderas allt. Inbäddade bilder och tabeller förenklas för att hålla layouten ren."
           }
         ]
       }
@@ -1857,7 +1829,7 @@
     "textToPdf": {
       "slug": "text-to-pdf",
       "title": "TXT till PDF — Gratis text till PDF-konverterare online",
-      "metaDescription": "Konvertera TXT till PDF online gratis. Förvandla vanliga textfiler (.txt) till en ren, paginerad PDF på några sekunder – ingen installation, ingen registrering. Snabbt och säkert.",
+      "metaDescription": "Konvertera TXT till PDF online gratis. Förvandla vanliga textfiler (.txt) till en ren, paginerad PDF på några sekunder – ingen installation, ingen registrering.",
       "h1": "Konvertera TXT till PDF GRATIS",
       "subtitle": "Förvandla vanliga textfiler (.txt) till en ren, paginerad PDF på några sekunder – gratis, online och säkert.",
       "uploader": {
@@ -1988,8 +1960,8 @@
         "heading": "Tips och begränsningar",
         "items": [
           {
-            "title": "Bäst med digitala PDF-filer",
-            "text": "Verktyget fungerar bäst med digitala, textbaserade PDF-filer. Skannade eller bildbaserade PDF-filer har inget textlager, så de kanske inte kan konverteras ännu — OCR-stöd är planerat."
+            "title": "Layout för ren text",
+            "text": "Radbrytningar och stycken behålls och långa rader radbryts för att passa sidan. Ren text har inga teckensnitt eller stilar, så PDF:en använder ett rent, läsbart teckensnitt."
           },
           {
             "title": "Filstorlek",
@@ -1998,10 +1970,6 @@
           {
             "title": "Dina filer raderas",
             "text": "Uppladdade filer krypteras under överföringen och raderas automatiskt från våra servrar inom några timmar."
-          },
-          {
-            "title": "Layout för ren text",
-            "text": "Radbrytningar och stycken behålls och långa rader radbryts för att passa sidan. Ren text har inga teckensnitt eller stilar, så PDF:en använder ett rent, läsbart teckensnitt."
           }
         ]
       }
@@ -2009,7 +1977,7 @@
     "pdfToText": {
       "slug": "pdf-to-text",
       "title": "PDF till TXT — Gratis PDF till text-konverterare online",
-      "metaDescription": "Konvertera PDF till text online gratis. Extrahera texten från en PDF till en vanlig .txt-fil på några sekunder – ingen installation, ingen registrering. Snabbt och säkert.",
+      "metaDescription": "Konvertera PDF till text online gratis. Extrahera texten från en PDF till en vanlig .txt-fil på några sekunder – ingen installation, ingen registrering.",
       "h1": "Konvertera PDF till text GRATIS",
       "subtitle": "Extrahera texten från en PDF till en vanlig .txt-fil på några sekunder – gratis, online och säkert.",
       "uploader": {
@@ -2144,16 +2112,16 @@
             "text": "Verktyget fungerar bäst med digitala, textbaserade PDF-filer. Skannade eller bildbaserade PDF-filer har inget textlager, så de kanske inte kan konverteras ännu — OCR-stöd är planerat."
           },
           {
+            "title": "Endast ren text",
+            "text": "Du får den läsbara texten i läsordning. Kolumner, tabeller och formatering kan inte behållas i en .txt, så komplexa layouter plattas ut till rader."
+          },
+          {
             "title": "Filstorlek",
             "text": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
           },
           {
             "title": "Dina filer raderas",
             "text": "Uppladdade filer krypteras under överföringen och raderas automatiskt från våra servrar inom några timmar."
-          },
-          {
-            "title": "Endast ren text",
-            "text": "Du får den läsbara texten i läsordning. Kolumner, tabeller och formatering kan inte behållas i en .txt, så komplexa layouter plattas ut till rader."
           }
         ]
       }
@@ -2161,7 +2129,7 @@
     "pdfToAutocad": {
       "slug": "pdf-to-autocad",
       "title": "PDF till AutoCAD — Gratis PDF till DXF-konverterare online",
-      "metaDescription": "Konvertera PDF till AutoCAD online gratis. Förvandla vektor-PDF-filer till redigerbara DXF-ritningar som du kan öppna i AutoCAD på några sekunder – ingen installation, ingen registrering. Snabbt och säkert.",
+      "metaDescription": "Konvertera PDF till AutoCAD online gratis. Förvandla vektor-PDF-filer till redigerbara DXF-ritningar som du kan öppna i AutoCAD på några sekunder. Snabbt och säkert.",
       "h1": "Konvertera PDF till AutoCAD GRATIS",
       "subtitle": "Förvandla vektor-PDF-filer till redigerbara AutoCAD DXF-ritningar på några sekunder – gratis, online och säkert.",
       "uploader": {
@@ -2292,8 +2260,8 @@
         "heading": "Tips och begränsningar",
         "items": [
           {
-            "title": "Bäst med digitala PDF-filer",
-            "text": "Verktyget fungerar bäst med digitala, textbaserade PDF-filer. Skannade eller bildbaserade PDF-filer har inget textlager, så de kanske inte kan konverteras ännu — OCR-stöd är planerat."
+            "title": "Endast vektor-PDF:er",
+            "text": "Fungerar med vektor-PDF:er exporterade från CAD- eller designprogram. Skannade eller bildbaserade PDF:er är rasterbilder utan linjer att extrahera."
           },
           {
             "title": "Filstorlek",
@@ -2302,10 +2270,6 @@
           {
             "title": "Dina filer raderas",
             "text": "Uppladdade filer krypteras under överföringen och raderas automatiskt från våra servrar inom några timmar."
-          },
-          {
-            "title": "Endast vektor-PDF:er",
-            "text": "Fungerar med vektor-PDF:er exporterade från CAD- eller designprogram. Skannade eller bildbaserade PDF:er är rasterbilder utan linjer att extrahera."
           }
         ]
       }
@@ -2445,8 +2409,8 @@
         "heading": "Tips och begränsningar",
         "items": [
           {
-            "title": "Bäst med digitala PDF-filer",
-            "text": "Verktyget fungerar bäst med digitala, textbaserade PDF-filer. Skannade eller bildbaserade PDF-filer har inget textlager, så de kanske inte kan konverteras ännu — OCR-stöd är planerat."
+            "title": "Gäller varje sida",
+            "text": "Den rotation du väljer tillämpas på alla sidor i dokumentet. Ange 90, 180 eller 270 grader medurs."
           },
           {
             "title": "Filstorlek",
@@ -2455,10 +2419,6 @@
           {
             "title": "Dina filer raderas",
             "text": "Uppladdade filer krypteras under överföringen och raderas automatiskt från våra servrar inom några timmar."
-          },
-          {
-            "title": "Gäller varje sida",
-            "text": "Den rotation du väljer tillämpas på alla sidor i dokumentet. Ange 90, 180 eller 270 grader medurs."
           }
         ]
       }
@@ -2593,8 +2553,8 @@
         "heading": "Tips och begränsningar",
         "items": [
           {
-            "title": "Bäst med digitala PDF-filer",
-            "text": "Verktyget fungerar bäst med digitala, textbaserade PDF-filer. Skannade eller bildbaserade PDF-filer har inget textlager, så de kanske inte kan konverteras ännu — OCR-stöd är planerat."
+            "title": "Vad tillplattning gör",
+            "text": "Interaktiva formulärfält bakas in i sidans innehåll, så värdena du ser förblir synliga men kan inte längre ändras eller fyllas i."
           },
           {
             "title": "Filstorlek",
@@ -2603,10 +2563,6 @@
           {
             "title": "Dina filer raderas",
             "text": "Uppladdade filer krypteras under överföringen och raderas automatiskt från våra servrar inom några timmar."
-          },
-          {
-            "title": "Vad tillplattning gör",
-            "text": "Interaktiva formulärfält bakas in i sidans innehåll, så värdena du ser förblir synliga men kan inte längre ändras eller fyllas i."
           }
         ]
       }
@@ -2742,8 +2698,8 @@
         "heading": "Tips och begränsningar",
         "items": [
           {
-            "title": "Bäst med digitala PDF-filer",
-            "text": "Verktyget fungerar bäst med digitala, textbaserade PDF-filer. Skannade eller bildbaserade PDF-filer har inget textlager, så de kanske inte kan konverteras ännu — OCR-stöd är planerat."
+            "title": "Så anger du sidor",
+            "text": "Ange sidnumren att behålla, från 1, åtskilda med kommatecken. Du kan blanda enskilda sidor och intervall, till exempel 1, 4, 8-10."
           },
           {
             "title": "Filstorlek",
@@ -2752,10 +2708,6 @@
           {
             "title": "Dina filer raderas",
             "text": "Uppladdade filer krypteras under överföringen och raderas automatiskt från våra servrar inom några timmar."
-          },
-          {
-            "title": "Så anger du sidor",
-            "text": "Ange sidnumren att behålla, från 1, åtskilda med kommatecken. Du kan blanda enskilda sidor och intervall, till exempel 1, 4, 8-10."
           }
         ]
       }
@@ -2763,7 +2715,7 @@
     "watermarkPdf": {
       "slug": "watermark-pdf",
       "title": "PDF-vattenstämpel — Gratis verktyg för PDF-vattenstämpel online",
-      "metaDescription": "Lägg till en vattenstämpel i en PDF online gratis. Stämpla text som KONFIDENTIELLT på varje sida på några sekunder – ingen installation, ingen registrering. Snabbt och säkert.",
+      "metaDescription": "Lägg till en vattenstämpel i en PDF online gratis. Stämpla text som KONFIDENTIELLT på varje sida på några sekunder – ingen installation, ingen registrering.",
       "h1": "Lägg till en vattenstämpel i en PDF GRATIS",
       "subtitle": "Stämpla på några sekunder en diagonal textvattenstämpel på varje sida i en PDF – gratis, online och säkert.",
       "paramPlaceholder": "Vattenstämpeltext, t.ex. KONFIDENTIELLT",
@@ -2895,8 +2847,8 @@
         "heading": "Tips och begränsningar",
         "items": [
           {
-            "title": "Bäst med digitala PDF-filer",
-            "text": "Verktyget fungerar bäst med digitala, textbaserade PDF-filer. Skannade eller bildbaserade PDF-filer har inget textlager, så de kanske inte kan konverteras ännu — OCR-stöd är planerat."
+            "title": "Hur det ser ut",
+            "text": "Texten placeras diagonalt i mitten av varje sida, i ljusgrått och halvtransparent, så att innehållet under förblir läsbart."
           },
           {
             "title": "Filstorlek",
@@ -2905,10 +2857,6 @@
           {
             "title": "Dina filer raderas",
             "text": "Uppladdade filer krypteras under överföringen och raderas automatiskt från våra servrar inom några timmar."
-          },
-          {
-            "title": "Hur det ser ut",
-            "text": "Texten placeras diagonalt i mitten av varje sida, i ljusgrått och halvtransparent, så att innehållet under förblir läsbart."
           }
         ]
       }
@@ -3047,8 +2995,8 @@
         "heading": "Tips och begränsningar",
         "items": [
           {
-            "title": "Bäst med digitala PDF-filer",
-            "text": "Verktyget fungerar bäst med digitala, textbaserade PDF-filer. Skannade eller bildbaserade PDF-filer har inget textlager, så de kanske inte kan konverteras ännu — OCR-stöd är planerat."
+            "title": "Var numren hamnar",
+            "text": "Varje sida får ett centrerat nummer längst ner, visat som sidans position av totalen — till exempel 3 / 12."
           },
           {
             "title": "Filstorlek",
@@ -3057,10 +3005,6 @@
           {
             "title": "Dina filer raderas",
             "text": "Uppladdade filer krypteras under överföringen och raderas automatiskt från våra servrar inom några timmar."
-          },
-          {
-            "title": "Var numren hamnar",
-            "text": "Varje sida får ett centrerat nummer längst ner, visat som sidans position av totalen — till exempel 3 / 12."
           }
         ]
       }
@@ -3068,7 +3012,7 @@
     "pdfToJpg": {
       "slug": "pdf-to-jpg",
       "title": "PDF till JPG — Gratis PDF-till-bild-konverterare",
-      "metaDescription": "Konvertera PDF till JPG online gratis. Gör varje sida i en PDF till en högkvalitativ JPG-bild på några sekunder, utan installation och utan registrering. Snabbt och säkert.",
+      "metaDescription": "Konvertera PDF till JPG online gratis. Gör varje sida i en PDF till en högkvalitativ JPG-bild på några sekunder, utan installation och utan registrering.",
       "h1": "PDF till JPG GRATIS",
       "subtitle": "Gör varje sida i din PDF till en högkvalitativ JPG-bild på några sekunder: gratis, online och säkert.",
       "uploader": {
@@ -3212,7 +3156,7 @@
     "pdfToPng": {
       "slug": "pdf-to-png",
       "title": "PDF till PNG — Gratis PDF-till-bild-konverterare",
-      "metaDescription": "Konvertera PDF till PNG online gratis. Gör varje sida i en PDF till en skarp, förlustfri PNG-bild på några sekunder, utan installation och utan registrering. Snabbt och säkert.",
+      "metaDescription": "Konvertera PDF till PNG online gratis. Gör varje sida i en PDF till en skarp, förlustfri PNG-bild på några sekunder, utan installation och utan registrering.",
       "h1": "PDF till PNG GRATIS",
       "subtitle": "Gör varje sida i din PDF till en skarp, förlustfri PNG-bild på några sekunder: gratis, online och säkert.",
       "uploader": {
@@ -3356,7 +3300,7 @@
     "extractImages": {
       "slug": "extract-images",
       "title": "Extrahera bilder från PDF — Gratis bildextraktor",
-      "metaDescription": "Extrahera bilder från en PDF online gratis. Plocka ut de ursprungliga inbäddade foton och grafiken ur en PDF på några sekunder, utan installation och utan registrering. Snabbt och säkert.",
+      "metaDescription": "Extrahera bilder från en PDF online gratis. Plocka ut de ursprungliga inbäddade foton och grafiken ur en PDF på några sekunder. Snabbt och säkert.",
       "h1": "Extrahera bilder från PDF GRATIS",
       "subtitle": "Plocka ut de ursprungliga inbäddade foton och grafiken ur en PDF på några sekunder: gratis, online och säkert.",
       "uploader": {
@@ -3500,7 +3444,7 @@
     "protectPdf": {
       "slug": "protect-pdf",
       "title": "Skydda PDF — Gratis PDF-lösenordsskydd",
-      "metaDescription": "Skydda en PDF med lösenord online gratis. Lägg till ett lösenord så att bara de du väljer kan öppna din PDF, på några sekunder, utan installation och utan registrering. Snabbt och säkert.",
+      "metaDescription": "Skydda en PDF med lösenord online gratis. Lägg till ett lösenord så att bara de du väljer kan öppna din PDF, på några sekunder. Snabbt och säkert.",
       "h1": "Skydda PDF GRATIS",
       "subtitle": "Lägg till ett lösenord så att bara personer du litar på kan öppna din PDF: gratis, online och säkert.",
       "paramPlaceholder": "Välj ett lösenord",
@@ -3645,7 +3589,7 @@
     "unlockPdf": {
       "slug": "unlock-pdf",
       "title": "Lås upp PDF — Gratis borttagning av PDF-lösenord",
-      "metaDescription": "Lås upp en PDF online gratis. Ta bort lösenordet från en PDF vars lösenord du redan har, på några sekunder, utan installation och utan registrering. Snabbt och säkert.",
+      "metaDescription": "Lås upp en PDF online gratis. Ta bort lösenordet från en PDF vars lösenord du redan har, på några sekunder, utan installation och utan registrering.",
       "h1": "Lås upp PDF GRATIS",
       "subtitle": "Ta bort lösenordet från en PDF som du redan kan öppna: gratis, online och säkert.",
       "paramPlaceholder": "Ange PDF:ens lösenord",

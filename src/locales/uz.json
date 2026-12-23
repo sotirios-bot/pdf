@@ -318,8 +318,8 @@
     },
     "pdfToExcel": {
       "slug": "pdf-to-excel",
-      "title": "PDFni Excelga o‘girish - Bepul onlayn PDFni Excelga o‘girish vositasi (XLSX)",
-      "metaDescription": "PDF faylni bepul Excel formatiga aylantiring. O‘rnatish va ro‘yxatdan o‘tmasdan bir necha soniyada PDF fayllarni tahrirlanadigan XLSX jadvallariga aylantiring. Istalgan qurilmada fayllarni tez, aniq va xavfsiz o‘girish.",
+      "title": "PDFni Excelga o‘girish — bepul onlayn",
+      "metaDescription": "PDF faylni bepul Excel formatiga aylantiring. O‘rnatish va ro‘yxatdan o‘tmasdan bir necha soniyada PDF fayllarni tahrirlanadigan XLSX jadvallariga aylantiring.",
       "h1": "PDF faylni bepul Excel formatiga o‘girish",
       "subtitle": "PDF fayllarni soniyalar ichida bepul, onlayn va xavfsiz tarzda to‘liq tahrirlanadigan Excel (XLSX) jadvallariga aylantiring.",
       "uploader": {
@@ -458,24 +458,24 @@
             "text": "Vosita matnga asoslangan raqamli PDF'lar bilan eng yaxshi ishlaydi. Skanerlangan yoki faqat rasmli PDF'larda matn qatlami yo'q, shuning uchun ular hali o'tkazilmasligi mumkin — OCR qo'llab-quvvatlashi rejalashtirilgan."
           },
           {
+            "title": "Murakkab jadvallar",
+            "text": "Birlashtirilgan katakchalari yoki ichki sarlavhalari bo'lgan juda murakkab jadvallar o'tkazishdan keyin bir oz tartibga solishni talab qilishi mumkin."
+          },
+          {
             "title": "Fayl hajmi",
             "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
             "title": "Fayllaringiz o'chiriladi",
             "text": "Yuklangan fayllar uzatish vaqtida shifrlanadi va bir necha soat ichida serverlarimizdan avtomatik o'chiriladi."
-          },
-          {
-            "title": "Murakkab jadvallar",
-            "text": "Birlashtirilgan katakchalari yoki ichki sarlavhalari bo'lgan juda murakkab jadvallar o'tkazishdan keyin bir oz tartibga solishni talab qilishi mumkin."
           }
         ]
       }
     },
     "pdfToWord": {
       "slug": "pdf-to-word",
-      "title": "PDFni Wordga o‘girish - Bepul onlayn PDFni Wordga o‘girish vositasi (DOCX)",
-      "metaDescription": "PDF faylni bepul Word formatiga aylantiring. O‘rnatish va ro‘yxatdan o‘tmasdan bir necha soniyada PDF fayllarni tahrirlanadigan Word (DOCX) hujjatlariga aylantiring. Tez, aniq va xavfsiz.",
+      "title": "PDFni Wordga o‘girish — bepul onlayn",
+      "metaDescription": "PDF faylni bepul Word formatiga aylantiring. O‘rnatish va ro‘yxatdan o‘tmasdan bir necha soniyada PDF fayllarni tahrirlanadigan Word (DOCX) hujjatlariga aylantiring.",
       "h1": "PDFni Wordga bepul o‘giring",
       "subtitle": "PDF fayllarni bir necha soniyada to‘liq tahrirlanadigan Word hujjatlariga (DOCX) aylantiring — bepul, onlayn va xavfsiz.",
       "uploader": {
@@ -614,24 +614,24 @@
             "text": "Vosita matnga asoslangan raqamli PDF'lar bilan eng yaxshi ishlaydi. Skanerlangan yoki faqat rasmli PDF'larda matn qatlami yo'q, shuning uchun ular hali o'tkazilmasligi mumkin — OCR qo'llab-quvvatlashi rejalashtirilgan."
           },
           {
+            "title": "Format aniqligi",
+            "text": "Oddiy hujjatlar juda toza o'tkaziladi. Zich ko'p ustunli joylashuvlar, matn maydonlari va g'ayrioddiy shriftlar biroz siljishi va keyin qisqa tartibga solishni talab qilishi mumkin."
+          },
+          {
             "title": "Fayl hajmi",
             "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
             "title": "Fayllaringiz o'chiriladi",
             "text": "Yuklangan fayllar uzatish vaqtida shifrlanadi va bir necha soat ichida serverlarimizdan avtomatik o'chiriladi."
-          },
-          {
-            "title": "Format aniqligi",
-            "text": "Oddiy hujjatlar juda toza o'tkaziladi. Zich ko'p ustunli joylashuvlar, matn maydonlari va g'ayrioddiy shriftlar biroz siljishi va keyin qisqa tartibga solishni talab qilishi mumkin."
           }
         ]
       }
     },
     "pdfToPpt": {
       "slug": "pdf-to-ppt",
-      "title": "PDFni PowerPointga o‘girish - Bepul onlayn PDFni PowerPointga o‘girish vositasi (PPTX)",
-      "metaDescription": "PDF faylni bepul PowerPoint formatiga aylantiring. O‘rnatish va ro‘yxatdan o‘tmasdan bir necha soniyada PDF sahifalarini tahrirlanadigan PowerPoint (PPTX) slaydlariga aylantiring. Tez, aniq va xavfsiz.",
+      "title": "PDFni PowerPointga o‘girish — bepul onlayn",
+      "metaDescription": "PDF faylni bepul PowerPoint formatiga aylantiring. O‘rnatish va ro‘yxatdan o‘tmasdan bir necha soniyada PDF sahifalarini tahrirlanadigan PowerPoint (PPTX) slaydlariga aylantiring.",
       "h1": "PDFni PowerPointga BEPUL aylantiring",
       "subtitle": "PDF fayllarni bir necha soniyada tahrirlanadigan PowerPoint taqdimotlariga (PPTX) aylantiring — bepul, onlayn va xavfsiz.",
       "uploader": {
@@ -770,24 +770,24 @@
             "text": "Vosita matnga asoslangan raqamli PDF'lar bilan eng yaxshi ishlaydi. Skanerlangan yoki faqat rasmli PDF'larda matn qatlami yo'q, shuning uchun ular hali o'tkazilmasligi mumkin — OCR qo'llab-quvvatlashi rejalashtirilgan."
           },
           {
+            "title": "Nima o'tkaziladi",
+            "text": "Har bir sahifaning matni o'zining tahrirlanadigan slaydiga joylanadi. Murakkab grafika va aniq joylashuv keyin ozgina sozlashni talab qilishi mumkin."
+          },
+          {
             "title": "Fayl hajmi",
             "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
             "title": "Fayllaringiz o'chiriladi",
             "text": "Yuklangan fayllar uzatish vaqtida shifrlanadi va bir necha soat ichida serverlarimizdan avtomatik o'chiriladi."
-          },
-          {
-            "title": "Nima o'tkaziladi",
-            "text": "Har bir sahifaning matni o'zining tahrirlanadigan slaydiga joylanadi. Murakkab grafika va aniq joylashuv keyin ozgina sozlashni talab qilishi mumkin."
           }
         ]
       }
     },
     "jpgToPdf": {
       "slug": "jpg-to-pdf",
-      "title": "JPGni PDFga o‘girish - Bepul onlayn JPGdan PDFga o‘girish vositasi",
-      "metaDescription": "JPGni bepul PDFga aylantiring. JPG rasmlaringizni bir necha soniyada PDF hujjatiga aylantiring — o‘rnatish va ro‘yxatdan o‘tmasdan. Tez, xavfsiz va har qanday qurilmada ishlaydi.",
+      "title": "JPGni PDFga o‘girish — bepul onlayn",
+      "metaDescription": "JPGni bepul PDFga aylantiring. JPG rasmlaringizni bir necha soniyada PDF hujjatiga aylantiring — o‘rnatish va ro‘yxatdan o‘tmasdan.",
       "h1": "JPG formatini PDFga BEPUL aylantiring",
       "subtitle": "JPG rasmlaringizni bir necha soniyada PDF hujjatiga aylantiring — bepul, onlayn va xavfsiz.",
       "uploader": {
@@ -918,8 +918,8 @@
         "heading": "Maslahatlar va cheklovlar",
         "items": [
           {
-            "title": "Raqamli PDF'lar bilan eng yaxshi ishlaydi",
-            "text": "Vosita matnga asoslangan raqamli PDF'lar bilan eng yaxshi ishlaydi. Skanerlangan yoki faqat rasmli PDF'larda matn qatlami yo'q, shuning uchun ular hali o'tkazilmasligi mumkin — OCR qo'llab-quvvatlashi rejalashtirilgan."
+            "title": "Rasm sifati",
+            "text": "Rasmingiz to'liq sifatda joylanadi va buzilmasdan sahifaga sig'adigan qilib masshtablanadi."
           },
           {
             "title": "Fayl hajmi",
@@ -928,18 +928,14 @@
           {
             "title": "Fayllaringiz o'chiriladi",
             "text": "Yuklangan fayllar uzatish vaqtida shifrlanadi va bir necha soat ichida serverlarimizdan avtomatik o'chiriladi."
-          },
-          {
-            "title": "Rasm sifati",
-            "text": "Rasmingiz to'liq sifatda joylanadi va buzilmasdan sahifaga sig'adigan qilib masshtablanadi."
           }
         ]
       }
     },
     "pngToPdf": {
       "slug": "png-to-pdf",
-      "title": "PNGni PDFga o‘girish - Bepul onlayn PNGdan PDFga o‘girish vositasi",
-      "metaDescription": "PNGni bepul PDFga aylantiring. PNG rasmlaringizni bir necha soniyada PDF hujjatiga aylantiring — o‘rnatish va ro‘yxatdan o‘tmasdan. Tez, xavfsiz va har qanday qurilmada ishlaydi.",
+      "title": "PNGni PDFga o‘girish — bepul onlayn",
+      "metaDescription": "PNGni bepul PDFga aylantiring. PNG rasmlaringizni bir necha soniyada PDF hujjatiga aylantiring — o‘rnatish va ro‘yxatdan o‘tmasdan.",
       "h1": "PNGni PDFga BEPUL aylantiring",
       "subtitle": "PNG rasmlaringizni bir necha soniyada PDF hujjatiga aylantiring — bepul, onlayn va xavfsiz.",
       "uploader": {
@@ -1070,8 +1066,8 @@
         "heading": "Maslahatlar va cheklovlar",
         "items": [
           {
-            "title": "Raqamli PDF'lar bilan eng yaxshi ishlaydi",
-            "text": "Vosita matnga asoslangan raqamli PDF'lar bilan eng yaxshi ishlaydi. Skanerlangan yoki faqat rasmli PDF'larda matn qatlami yo'q, shuning uchun ular hali o'tkazilmasligi mumkin — OCR qo'llab-quvvatlashi rejalashtirilgan."
+            "title": "Shaffoflik",
+            "text": "PNG shaffofligi qo'llab-quvvatlanadi — shaffof joylar PDF'da toza oq sahifa fonida ko'rinadi."
           },
           {
             "title": "Fayl hajmi",
@@ -1080,10 +1076,6 @@
           {
             "title": "Fayllaringiz o'chiriladi",
             "text": "Yuklangan fayllar uzatish vaqtida shifrlanadi va bir necha soat ichida serverlarimizdan avtomatik o'chiriladi."
-          },
-          {
-            "title": "Shaffoflik",
-            "text": "PNG shaffofligi qo'llab-quvvatlanadi — shaffof joylar PDF'da toza oq sahifa fonida ko'rinadi."
           }
         ]
       }
@@ -1223,8 +1215,8 @@
         "heading": "Maslahatlar va cheklovlar",
         "items": [
           {
-            "title": "Raqamli PDF'lar bilan eng yaxshi ishlaydi",
-            "text": "Vosita matnga asoslangan raqamli PDF'lar bilan eng yaxshi ishlaydi. Skanerlangan yoki faqat rasmli PDF'larda matn qatlami yo'q, shuning uchun ular hali o'tkazilmasligi mumkin — OCR qo'llab-quvvatlashi rejalashtirilgan."
+            "title": "Tartib muhim",
+            "text": "Fayllar siz tanlagan tartibda birlashtiriladi, shuning uchun ularni paydo bo'lishini istagan tartibda tanlang."
           },
           {
             "title": "Fayl hajmi",
@@ -1233,10 +1225,6 @@
           {
             "title": "Fayllaringiz o'chiriladi",
             "text": "Yuklangan fayllar uzatish vaqtida shifrlanadi va bir necha soat ichida serverlarimizdan avtomatik o'chiriladi."
-          },
-          {
-            "title": "Tartib muhim",
-            "text": "Fayllar siz tanlagan tartibda birlashtiriladi, shuning uchun ularni paydo bo'lishini istagan tartibda tanlang."
           }
         ]
       }
@@ -1375,8 +1363,8 @@
         "heading": "Maslahatlar va cheklovlar",
         "items": [
           {
-            "title": "Raqamli PDF'lar bilan eng yaxshi ishlaydi",
-            "text": "Vosita matnga asoslangan raqamli PDF'lar bilan eng yaxshi ishlaydi. Skanerlangan yoki faqat rasmli PDF'larda matn qatlami yo'q, shuning uchun ular hali o'tkazilmasligi mumkin — OCR qo'llab-quvvatlashi rejalashtirilgan."
+            "title": "Nima olasiz",
+            "text": "Siz har bir sahifa uchun bitta bir sahifali PDF bo'lgan ZIP faylini olasiz (page-1.pdf, page-2.pdf va hokazo)."
           },
           {
             "title": "Fayl hajmi",
@@ -1385,10 +1373,6 @@
           {
             "title": "Fayllaringiz o'chiriladi",
             "text": "Yuklangan fayllar uzatish vaqtida shifrlanadi va bir necha soat ichida serverlarimizdan avtomatik o'chiriladi."
-          },
-          {
-            "title": "Nima olasiz",
-            "text": "Siz har bir sahifa uchun bitta bir sahifali PDF bo'lgan ZIP faylini olasiz (page-1.pdf, page-2.pdf va hokazo)."
           }
         ]
       }
@@ -1528,8 +1512,8 @@
         "heading": "Maslahatlar va cheklovlar",
         "items": [
           {
-            "title": "Raqamli PDF'lar bilan eng yaxshi ishlaydi",
-            "text": "Vosita matnga asoslangan raqamli PDF'lar bilan eng yaxshi ishlaydi. Skanerlangan yoki faqat rasmli PDF'larda matn qatlami yo'q, shuning uchun ular hali o'tkazilmasligi mumkin — OCR qo'llab-quvvatlashi rejalashtirilgan."
+            "title": "Sahifalarni qanday ko'rsatish",
+            "text": "1 dan boshlanadigan sahifa raqamlarini vergul bilan ajratib kiriting. Alohida sahifalar va oraliqlarni aralashtira olasiz, masalan 2, 5-7."
           },
           {
             "title": "Fayl hajmi",
@@ -1538,10 +1522,6 @@
           {
             "title": "Fayllaringiz o'chiriladi",
             "text": "Yuklangan fayllar uzatish vaqtida shifrlanadi va bir necha soat ichida serverlarimizdan avtomatik o'chiriladi."
-          },
-          {
-            "title": "Sahifalarni qanday ko'rsatish",
-            "text": "1 dan boshlanadigan sahifa raqamlarini vergul bilan ajratib kiriting. Alohida sahifalar va oraliqlarni aralashtira olasiz, masalan 2, 5-7."
           }
         ]
       }
@@ -1572,7 +1552,7 @@
           },
           {
             "title": "Qayta ishlashni boshlash",
-            "text": "Bepul onlayn vositamiz PDF faylingizning ichki tuzilishini fayl hajmini bir necha soniyada kamaytirish uchun optimallashtiradi."
+            "text": "Bepul vositamiz PDF ichidagi rasmlarni siqadi va ichki tuzilishini tartibga solib, fayl hajmini bir necha soniyada kamaytiradi."
           },
           {
             "title": "Yuklab olish",
@@ -1589,7 +1569,7 @@
           },
           {
             "q": "PDF qanchaga kichrayadi?",
-            "a": "Bu faylga bog‘liq. PDF fayl hajmini kamaytirish uchun uning ichki tuzilishini optimallashtiramiz, shuning uchun optimallashtirilmagan PDF fayllar sezilarli darajada kichrayishi mumkin, yuqori darajada optimallashtirilgan yoki tasvirlarga boy PDF fayllar esa kamroq kichrayishi mumkin. Biz hech qachon asl nusxadan kattaroq faylni qaytarmaymiz."
+            "a": "Tarkibiga bog'liq. Fotosuratlar yoki skanerlangan sahifalari bor PDF'lar odatda ancha kichrayadi, ko'pincha yarmidan ko'proqqa. Asosan matndan iborat PDF'lar allaqachon kichik, shuning uchun oz kichrayadi. Biz hech qachon asl nusxadan katta fayl qaytarmaymiz."
           },
           {
             "q": "PDF kompressori bepulmi?",
@@ -1613,11 +1593,11 @@
           },
           {
             "q": "Sifat pasayadimi?",
-            "a": "Biz rasmlarni keskin qayta siqish o'rniga PDF'ning ichki tuzilishini optimallashtiramiz, shuning uchun matn tiniq qoladi va hujjat hamon to'g'ri ko'rinadi."
+            "a": "Matn va chizmalar avvalgidek aniq qoladi. Fotosuratlar va skanerlar ekranda yoki oddiy chop etishda sezilishi qiyin bo'lgan ozgina tafsilot yo'qotishi bilan siqiladi."
           },
           {
             "q": "Nega PDF'im ko'p kichraymadi?",
-            "a": "Agar PDF'ingiz allaqachon optimallangan bo'lsa yoki asosan yuqori aniqlikdagi rasmlardan iborat bo'lsa, olib tashlanadigan narsa kam qolishi mumkin. Bunday holda biz kattaroq fayl o'rniga asl nusxani o'zgarishsiz qaytaramiz."
+            "a": "Asosan matndan iborat yoki rasmlari allaqachon siqilgan fayllarda olib tashlaydigan narsa kam. Faylni kichraytira olmasak, asl nusxani o'zgarishsiz qaytaramiz."
           },
           {
             "q": "Siqish asl faylimni o'zgartiradimi?",
@@ -1684,8 +1664,8 @@
         "heading": "Maslahatlar va cheklovlar",
         "items": [
           {
-            "title": "Raqamli PDF'lar bilan eng yaxshi ishlaydi",
-            "text": "Vosita matnga asoslangan raqamli PDF'lar bilan eng yaxshi ishlaydi. Skanerlangan yoki faqat rasmli PDF'larda matn qatlami yo'q, shuning uchun ular hali o'tkazilmasligi mumkin — OCR qo'llab-quvvatlashi rejalashtirilgan."
+            "title": "Qanchalik kichrayadi",
+            "text": "Fotosurat va skanerli PDF'lar eng ko'p kichrayadi. Faqat matnli PDF'lar allaqachon kichik va deyarli o'zgarmaydi."
           },
           {
             "title": "Fayl hajmi",
@@ -1694,18 +1674,14 @@
           {
             "title": "Fayllaringiz o'chiriladi",
             "text": "Yuklangan fayllar uzatish vaqtida shifrlanadi va bir necha soat ichida serverlarimizdan avtomatik o'chiriladi."
-          },
-          {
-            "title": "Qanchalik kichrayadi",
-            "text": "Tejash faylga bog'liq. Hali optimallanmagan PDF'lar ko'p kichrayishi mumkin, kuchli optimallangan yoki rasmga boy PDF'lar esa kamroq kichrayadi."
           }
         ]
       }
     },
     "mdToPdf": {
       "slug": "md-to-pdf",
-      "title": "Markdown'ni PDFga aylantirish — Bepul onlayn MD'dan PDFga konvertor",
-      "metaDescription": "Markdown'ni bepul onlayn PDFga aylantiring. .md fayllarni bir necha soniyada toza, formatlangan PDFga aylantiring — o‘rnatish va ro‘yxatdan o‘tmasdan. Tez va xavfsiz.",
+      "title": "Markdown'ni PDFga aylantirish — bepul onlayn",
+      "metaDescription": "Markdown'ni bepul onlayn PDFga aylantiring. .md fayllarni bir necha soniyada toza, formatlangan PDFga aylantiring — o‘rnatish va ro‘yxatdan o‘tmasdan.",
       "h1": "Markdown faylini PDFga BEPUL aylantiring",
       "subtitle": "Markdown (.md) fayllaringizni bir necha soniyada toza, formatlangan PDFga aylantiring — bepul, onlayn va xavfsiz.",
       "uploader": {
@@ -1836,8 +1812,8 @@
         "heading": "Maslahatlar va cheklovlar",
         "items": [
           {
-            "title": "Raqamli PDF'lar bilan eng yaxshi ishlaydi",
-            "text": "Vosita matnga asoslangan raqamli PDF'lar bilan eng yaxshi ishlaydi. Skanerlangan yoki faqat rasmli PDF'larda matn qatlami yo'q, shuning uchun ular hali o'tkazilmasligi mumkin — OCR qo'llab-quvvatlashi rejalashtirilgan."
+            "title": "Nima render qilinadi",
+            "text": "Sarlavhalar, qalin va kursiv, satr ichidagi va blok kod, ro'yxatlar, iqtiboslar, chiziqlar va havolalar render qilinadi. O'rnatilgan rasmlar va jadvallar joylashuv toza qolishi uchun soddalashtiriladi."
           },
           {
             "title": "Fayl hajmi",
@@ -1846,10 +1822,6 @@
           {
             "title": "Fayllaringiz o'chiriladi",
             "text": "Yuklangan fayllar uzatish vaqtida shifrlanadi va bir necha soat ichida serverlarimizdan avtomatik o'chiriladi."
-          },
-          {
-            "title": "Nima render qilinadi",
-            "text": "Sarlavhalar, qalin va kursiv, satr ichidagi va blok kod, ro'yxatlar, iqtiboslar, chiziqlar va havolalar render qilinadi. O'rnatilgan rasmlar va jadvallar joylashuv toza qolishi uchun soddalashtiriladi."
           }
         ]
       }
@@ -1857,7 +1829,7 @@
     "textToPdf": {
       "slug": "text-to-pdf",
       "title": "TXT'ni PDFga aylantirish — Bepul onlayn matndan PDFga konvertor",
-      "metaDescription": "TXT'ni bepul onlayn PDFga aylantiring. Oddiy matn (.txt) fayllarini bir necha soniyada toza, sahifali PDFga aylantiring — o‘rnatish va ro‘yxatdan o‘tmasdan. Tez va xavfsiz.",
+      "metaDescription": "TXT'ni bepul onlayn PDFga aylantiring. Oddiy matn (.txt) fayllarini bir necha soniyada toza, sahifali PDFga aylantiring — o‘rnatish va ro‘yxatdan o‘tmasdan.",
       "h1": "TXT matnni PDFga BEPUL o‘girish",
       "subtitle": "Oddiy matn (.txt) fayllarini bir necha soniyada toza, sahifali PDFga aylantiring — bepul, onlayn va xavfsiz.",
       "uploader": {
@@ -1988,8 +1960,8 @@
         "heading": "Maslahatlar va cheklovlar",
         "items": [
           {
-            "title": "Raqamli PDF'lar bilan eng yaxshi ishlaydi",
-            "text": "Vosita matnga asoslangan raqamli PDF'lar bilan eng yaxshi ishlaydi. Skanerlangan yoki faqat rasmli PDF'larda matn qatlami yo'q, shuning uchun ular hali o'tkazilmasligi mumkin — OCR qo'llab-quvvatlashi rejalashtirilgan."
+            "title": "Oddiy matn joylashuvi",
+            "text": "Satr uzilishlari va paragraflar saqlanadi, uzun satrlar esa sahifaga sig'adigan qilib o'raladi. Oddiy matnda shrift yoki uslub yo'q, shuning uchun PDF bitta toza, o'qiladigan shrift ishlatadi."
           },
           {
             "title": "Fayl hajmi",
@@ -1998,10 +1970,6 @@
           {
             "title": "Fayllaringiz o'chiriladi",
             "text": "Yuklangan fayllar uzatish vaqtida shifrlanadi va bir necha soat ichida serverlarimizdan avtomatik o'chiriladi."
-          },
-          {
-            "title": "Oddiy matn joylashuvi",
-            "text": "Satr uzilishlari va paragraflar saqlanadi, uzun satrlar esa sahifaga sig'adigan qilib o'raladi. Oddiy matnda shrift yoki uslub yo'q, shuning uchun PDF bitta toza, o'qiladigan shrift ishlatadi."
           }
         ]
       }
@@ -2144,24 +2112,24 @@
             "text": "Vosita matnga asoslangan raqamli PDF'lar bilan eng yaxshi ishlaydi. Skanerlangan yoki faqat rasmli PDF'larda matn qatlami yo'q, shuning uchun ular hali o'tkazilmasligi mumkin — OCR qo'llab-quvvatlashi rejalashtirilgan."
           },
           {
+            "title": "Faqat oddiy matn",
+            "text": "O'qiladigan matnni o'qish tartibida olasiz. Ustunlar, jadvallar va uslublarni .txt'da saqlab bo'lmaydi, shuning uchun murakkab joylashuvlar qatorlarga tekislanadi."
+          },
+          {
             "title": "Fayl hajmi",
             "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
             "title": "Fayllaringiz o'chiriladi",
             "text": "Yuklangan fayllar uzatish vaqtida shifrlanadi va bir necha soat ichida serverlarimizdan avtomatik o'chiriladi."
-          },
-          {
-            "title": "Faqat oddiy matn",
-            "text": "O'qiladigan matnni o'qish tartibida olasiz. Ustunlar, jadvallar va uslublarni .txt'da saqlab bo'lmaydi, shuning uchun murakkab joylashuvlar qatorlarga tekislanadi."
           }
         ]
       }
     },
     "pdfToAutocad": {
       "slug": "pdf-to-autocad",
-      "title": "PDF'ni AutoCADga aylantirish — Bepul onlayn PDF'dan DXF'ga konvertor",
-      "metaDescription": "PDF'ni bepul onlayn AutoCADga aylantiring. Vektorli PDF fayllarni AutoCADda ochiladigan tahrirlanadigan DXF chizmalariga bir necha soniyada aylantiring — o‘rnatish va ro‘yxatdan o‘tmasdan. Tez va xavfsiz.",
+      "title": "PDF'ni AutoCADga aylantirish — bepul onlayn",
+      "metaDescription": "PDF'ni bepul onlayn AutoCADga aylantiring. Vektorli PDF fayllarni AutoCADda ochiladigan tahrirlanadigan DXF chizmalariga bir necha soniyada aylantiring.",
       "h1": "PDFni AutoCADga BEPUL aylantiring",
       "subtitle": "Vektorli PDF fayllarni bir necha soniyada tahrirlanadigan AutoCAD DXF chizmalariga aylantiring — bepul, onlayn va xavfsiz.",
       "uploader": {
@@ -2292,8 +2260,8 @@
         "heading": "Maslahatlar va cheklovlar",
         "items": [
           {
-            "title": "Raqamli PDF'lar bilan eng yaxshi ishlaydi",
-            "text": "Vosita matnga asoslangan raqamli PDF'lar bilan eng yaxshi ishlaydi. Skanerlangan yoki faqat rasmli PDF'larda matn qatlami yo'q, shuning uchun ular hali o'tkazilmasligi mumkin — OCR qo'llab-quvvatlashi rejalashtirilgan."
+            "title": "Faqat vektorli PDF'lar",
+            "text": "CAD yoki dizayn dasturidan eksport qilingan vektorli PDF'lar bilan ishlaydi. Skanerlangan yoki faqat rasmli PDF'lar — chiqariladigan chiziqlari yo'q rastr tasvirlardir."
           },
           {
             "title": "Fayl hajmi",
@@ -2302,10 +2270,6 @@
           {
             "title": "Fayllaringiz o'chiriladi",
             "text": "Yuklangan fayllar uzatish vaqtida shifrlanadi va bir necha soat ichida serverlarimizdan avtomatik o'chiriladi."
-          },
-          {
-            "title": "Faqat vektorli PDF'lar",
-            "text": "CAD yoki dizayn dasturidan eksport qilingan vektorli PDF'lar bilan ishlaydi. Skanerlangan yoki faqat rasmli PDF'lar — chiqariladigan chiziqlari yo'q rastr tasvirlardir."
           }
         ]
       }
@@ -2445,8 +2409,8 @@
         "heading": "Maslahatlar va cheklovlar",
         "items": [
           {
-            "title": "Raqamli PDF'lar bilan eng yaxshi ishlaydi",
-            "text": "Vosita matnga asoslangan raqamli PDF'lar bilan eng yaxshi ishlaydi. Skanerlangan yoki faqat rasmli PDF'larda matn qatlami yo'q, shuning uchun ular hali o'tkazilmasligi mumkin — OCR qo'llab-quvvatlashi rejalashtirilgan."
+            "title": "Har bir sahifaga qo'llaniladi",
+            "text": "Siz tanlagan aylanish hujjatning barcha sahifalariga qo'llaniladi. Soat yo'nalishi bo'yicha 90, 180 yoki 270 gradus kiriting."
           },
           {
             "title": "Fayl hajmi",
@@ -2455,10 +2419,6 @@
           {
             "title": "Fayllaringiz o'chiriladi",
             "text": "Yuklangan fayllar uzatish vaqtida shifrlanadi va bir necha soat ichida serverlarimizdan avtomatik o'chiriladi."
-          },
-          {
-            "title": "Har bir sahifaga qo'llaniladi",
-            "text": "Siz tanlagan aylanish hujjatning barcha sahifalariga qo'llaniladi. Soat yo'nalishi bo'yicha 90, 180 yoki 270 gradus kiriting."
           }
         ]
       }
@@ -2466,7 +2426,7 @@
     "flattenPdf": {
       "slug": "flatten-pdf",
       "title": "PDF tekislash — Bepul onlayn PDF tekislagich",
-      "metaDescription": "PDF fayllarni bepul onlayn tekislang. Shakl maydonlari va izohlarni bir necha soniyada sahifa bilan birlashtiring — o‘rnatish va ro‘yxatdan o‘tmasdan. Tez va xavfsiz.",
+      "metaDescription": "PDF fayllarni bepul onlayn tekislang. Shakl maydonlari va izohlarni bir necha soniyada sahifa bilan birlashtiring — o‘rnatish va ro‘yxatdan o‘tmasdan.",
       "h1": "PDFni BEPUL tekislang",
       "subtitle": "Shakl maydonlari va izohlarni sahifa bilan birlashtiring, shunda PDFingizni tahrir qilib bo‘lmaydi — bir necha soniyada, bepul, onlayn va xavfsiz.",
       "uploader": {
@@ -2593,8 +2553,8 @@
         "heading": "Maslahatlar va cheklovlar",
         "items": [
           {
-            "title": "Raqamli PDF'lar bilan eng yaxshi ishlaydi",
-            "text": "Vosita matnga asoslangan raqamli PDF'lar bilan eng yaxshi ishlaydi. Skanerlangan yoki faqat rasmli PDF'larda matn qatlami yo'q, shuning uchun ular hali o'tkazilmasligi mumkin — OCR qo'llab-quvvatlashi rejalashtirilgan."
+            "title": "Tekislash nima qiladi",
+            "text": "Interaktiv forma maydonlari sahifa tarkibiga singdiriladi, shuning uchun siz ko'rgan qiymatlar ko'rinib turadi, lekin endi o'zgartirib yoki to'ldirib bo'lmaydi."
           },
           {
             "title": "Fayl hajmi",
@@ -2603,10 +2563,6 @@
           {
             "title": "Fayllaringiz o'chiriladi",
             "text": "Yuklangan fayllar uzatish vaqtida shifrlanadi va bir necha soat ichida serverlarimizdan avtomatik o'chiriladi."
-          },
-          {
-            "title": "Tekislash nima qiladi",
-            "text": "Interaktiv forma maydonlari sahifa tarkibiga singdiriladi, shuning uchun siz ko'rgan qiymatlar ko'rinib turadi, lekin endi o'zgartirib yoki to'ldirib bo'lmaydi."
           }
         ]
       }
@@ -2742,8 +2698,8 @@
         "heading": "Maslahatlar va cheklovlar",
         "items": [
           {
-            "title": "Raqamli PDF'lar bilan eng yaxshi ishlaydi",
-            "text": "Vosita matnga asoslangan raqamli PDF'lar bilan eng yaxshi ishlaydi. Skanerlangan yoki faqat rasmli PDF'larda matn qatlami yo'q, shuning uchun ular hali o'tkazilmasligi mumkin — OCR qo'llab-quvvatlashi rejalashtirilgan."
+            "title": "Sahifalarni qanday ko'rsatish",
+            "text": "Saqlanadigan sahifa raqamlarini 1 dan boshlab vergul bilan ajratib kiriting. Alohida sahifalar va oraliqlarni aralashtira olasiz, masalan 1, 4, 8-10."
           },
           {
             "title": "Fayl hajmi",
@@ -2752,10 +2708,6 @@
           {
             "title": "Fayllaringiz o'chiriladi",
             "text": "Yuklangan fayllar uzatish vaqtida shifrlanadi va bir necha soat ichida serverlarimizdan avtomatik o'chiriladi."
-          },
-          {
-            "title": "Sahifalarni qanday ko'rsatish",
-            "text": "Saqlanadigan sahifa raqamlarini 1 dan boshlab vergul bilan ajratib kiriting. Alohida sahifalar va oraliqlarni aralashtira olasiz, masalan 1, 4, 8-10."
           }
         ]
       }
@@ -2895,8 +2847,8 @@
         "heading": "Maslahatlar va cheklovlar",
         "items": [
           {
-            "title": "Raqamli PDF'lar bilan eng yaxshi ishlaydi",
-            "text": "Vosita matnga asoslangan raqamli PDF'lar bilan eng yaxshi ishlaydi. Skanerlangan yoki faqat rasmli PDF'larda matn qatlami yo'q, shuning uchun ular hali o'tkazilmasligi mumkin — OCR qo'llab-quvvatlashi rejalashtirilgan."
+            "title": "Qanday ko'rinadi",
+            "text": "Matn har bir sahifaning markaziga diagonal ravishda, och kulrang va yarim shaffof qilib joylashtiriladi, shuning uchun ostidagi tarkib o'qilishi mumkin bo'lib qoladi."
           },
           {
             "title": "Fayl hajmi",
@@ -2905,10 +2857,6 @@
           {
             "title": "Fayllaringiz o'chiriladi",
             "text": "Yuklangan fayllar uzatish vaqtida shifrlanadi va bir necha soat ichida serverlarimizdan avtomatik o'chiriladi."
-          },
-          {
-            "title": "Qanday ko'rinadi",
-            "text": "Matn har bir sahifaning markaziga diagonal ravishda, och kulrang va yarim shaffof qilib joylashtiriladi, shuning uchun ostidagi tarkib o'qilishi mumkin bo'lib qoladi."
           }
         ]
       }
@@ -3047,8 +2995,8 @@
         "heading": "Maslahatlar va cheklovlar",
         "items": [
           {
-            "title": "Raqamli PDF'lar bilan eng yaxshi ishlaydi",
-            "text": "Vosita matnga asoslangan raqamli PDF'lar bilan eng yaxshi ishlaydi. Skanerlangan yoki faqat rasmli PDF'larda matn qatlami yo'q, shuning uchun ular hali o'tkazilmasligi mumkin — OCR qo'llab-quvvatlashi rejalashtirilgan."
+            "title": "Raqamlar qayerda bo'ladi",
+            "text": "Har bir sahifa pastki qismida markazlashtirilgan raqam oladi, u sahifaning umumiy sondan o'rni sifatida ko'rsatiladi — masalan 3 / 12."
           },
           {
             "title": "Fayl hajmi",
@@ -3057,10 +3005,6 @@
           {
             "title": "Fayllaringiz o'chiriladi",
             "text": "Yuklangan fayllar uzatish vaqtida shifrlanadi va bir necha soat ichida serverlarimizdan avtomatik o'chiriladi."
-          },
-          {
-            "title": "Raqamlar qayerda bo'ladi",
-            "text": "Har bir sahifa pastki qismida markazlashtirilgan raqam oladi, u sahifaning umumiy sondan o'rni sifatida ko'rsatiladi — masalan 3 / 12."
           }
         ]
       }
@@ -3068,7 +3012,7 @@
     "pdfToJpg": {
       "slug": "pdf-to-jpg",
       "title": "PDF'dan JPG'ga — Bepul PDF'dan rasmga o'tkazgich",
-      "metaDescription": "PDF'ni onlayn bepul JPG'ga aylantiring. PDF'ning har bir sahifasini bir necha soniyada yuqori sifatli JPG rasmiga aylantiring, o'rnatishsiz va ro'yxatdan o'tishsiz. Tez va xavfsiz.",
+      "metaDescription": "PDF'ni onlayn bepul JPG'ga aylantiring. PDF'ning har bir sahifasini bir necha soniyada yuqori sifatli JPG rasmiga aylantiring, o'rnatishsiz va ro'yxatdan o'tishsiz.",
       "h1": "PDF'dan JPG'ga BEPUL",
       "subtitle": "PDF'ingizning har bir sahifasini bir necha soniyada yuqori sifatli JPG rasmiga aylantiring: bepul, onlayn va xavfsiz.",
       "uploader": {
@@ -3212,7 +3156,7 @@
     "pdfToPng": {
       "slug": "pdf-to-png",
       "title": "PDF'dan PNG'ga — Bepul PDF'dan rasmga o'tkazgich",
-      "metaDescription": "PDF'ni onlayn bepul PNG'ga aylantiring. PDF'ning har bir sahifasini bir necha soniyada aniq, yo'qotishsiz PNG rasmiga aylantiring, o'rnatishsiz va ro'yxatdan o'tishsiz. Tez va xavfsiz.",
+      "metaDescription": "PDF'ni onlayn bepul PNG'ga aylantiring. PDF'ning har bir sahifasini bir necha soniyada aniq, yo'qotishsiz PNG rasmiga aylantiring. Tez va xavfsiz.",
       "h1": "PDF'dan PNG'ga BEPUL",
       "subtitle": "PDF'ingizning har bir sahifasini bir necha soniyada aniq, yo'qotishsiz PNG rasmiga aylantiring: bepul, onlayn va xavfsiz.",
       "uploader": {
@@ -3500,7 +3444,7 @@
     "protectPdf": {
       "slug": "protect-pdf",
       "title": "PDF'ni himoyalash — Bepul PDF parol himoyasi",
-      "metaDescription": "PDF'ni onlayn bepul parol bilan himoyalang. PDF'ingizni faqat ishonchli odamlar ocha olishi uchun bir necha soniyada parol qo'shing, o'rnatishsiz va ro'yxatdan o'tishsiz. Tez va xavfsiz.",
+      "metaDescription": "PDF'ni onlayn bepul parol bilan himoyalang. PDF'ingizni faqat ishonchli odamlar ocha olishi uchun bir necha soniyada parol qo'shing. Tez va xavfsiz.",
       "h1": "PDF'ni himoyalash BEPUL",
       "subtitle": "PDF'ingizni faqat ishonchli odamlar ocha olishi uchun parol qo'shing: bepul, onlayn va xavfsiz.",
       "paramPlaceholder": "Parol tanlang",

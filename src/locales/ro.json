@@ -318,8 +318,8 @@
     },
     "pdfToExcel": {
       "slug": "pdf-to-excel",
-      "title": "Convertește PDF în Excel — Convertor PDF în Excel online gratuit (XLSX)",
-      "metaDescription": "Convertește PDF în Excel online gratuit. Transformă fișierele PDF în foi de calcul XLSX editabile în câteva secunde, fără instalare și fără înregistrare. Conversie de fișiere rapidă, precisă și sigură pe orice dispozitiv.",
+      "title": "Convertește PDF în Excel — Convertor PDF în Excel online gratuit",
+      "metaDescription": "Convertește PDF în Excel online gratuit. Transformă fișierele PDF în foi de calcul XLSX editabile în câteva secunde, fără instalare și fără înregistrare.",
       "h1": "Convertește PDF în Excel GRATIS",
       "subtitle": "Transformă fișierele PDF în foi de calcul Excel (XLSX) complet editabile în câteva secunde – gratuit, online și sigur.",
       "uploader": {
@@ -458,24 +458,24 @@
             "text": "Instrumentul funcționează cel mai bine cu PDF-uri digitale bazate pe text. PDF-urile scanate sau care conțin doar imagini nu au un strat de text, așa că este posibil să nu se convertească încă — suportul OCR este planificat."
           },
           {
+            "title": "Tabele complexe",
+            "text": "Tabelele foarte complexe cu celule îmbinate sau anteturi imbricate pot necesita o mică ajustare după conversie."
+          },
+          {
             "title": "Dimensiunea fișierului",
             "text": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
           },
           {
             "title": "Fișierele tale sunt șterse",
             "text": "Fișierele încărcate sunt criptate în tranzit și șterse automat de pe serverele noastre în câteva ore."
-          },
-          {
-            "title": "Tabele complexe",
-            "text": "Tabelele foarte complexe cu celule îmbinate sau anteturi imbricate pot necesita o mică ajustare după conversie."
           }
         ]
       }
     },
     "pdfToWord": {
       "slug": "pdf-to-word",
-      "title": "Convertește PDF în Word — Convertor PDF în Word online gratuit (DOCX)",
-      "metaDescription": "Convertește PDF în Word online gratuit. Transformă fișierele PDF în documente Word (DOCX) editabile în câteva secunde, fără instalare și fără înregistrare. Rapid, precis și sigur.",
+      "title": "Convertește PDF în Word — Convertor PDF în Word online gratuit",
+      "metaDescription": "Convertește PDF în Word online gratuit. Transformă fișierele PDF în documente Word (DOCX) editabile în câteva secunde, fără instalare și fără înregistrare.",
       "h1": "Convertește PDF în Word GRATIS",
       "subtitle": "Transformă fișierele PDF în documente Word (DOCX) complet editabile în câteva secunde – gratuit, online și sigur.",
       "uploader": {
@@ -614,24 +614,24 @@
             "text": "Instrumentul funcționează cel mai bine cu PDF-uri digitale bazate pe text. PDF-urile scanate sau care conțin doar imagini nu au un strat de text, așa că este posibil să nu se convertească încă — suportul OCR este planificat."
           },
           {
+            "title": "Fidelitatea formatării",
+            "text": "Documentele simple se convertesc foarte curat. Aspectele dense pe mai multe coloane, casetele de text și fonturile neobișnuite se pot deplasa ușor și pot necesita o mică ajustare ulterioară."
+          },
+          {
             "title": "Dimensiunea fișierului",
             "text": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
           },
           {
             "title": "Fișierele tale sunt șterse",
             "text": "Fișierele încărcate sunt criptate în tranzit și șterse automat de pe serverele noastre în câteva ore."
-          },
-          {
-            "title": "Fidelitatea formatării",
-            "text": "Documentele simple se convertesc foarte curat. Aspectele dense pe mai multe coloane, casetele de text și fonturile neobișnuite se pot deplasa ușor și pot necesita o mică ajustare ulterioară."
           }
         ]
       }
     },
     "pdfToPpt": {
       "slug": "pdf-to-ppt",
-      "title": "Convertește PDF în PowerPoint — Convertor PDF în PPT online gratuit (PPTX)",
-      "metaDescription": "Convertește PDF în PowerPoint online gratuit. Transformă paginile PDF în diapozitive PPTX editabile în câteva secunde, fără instalare și fără înregistrare. Rapid, precis și sigur.",
+      "title": "Convertește PDF în PowerPoint — gratuit online",
+      "metaDescription": "Convertește PDF în PowerPoint online gratuit. Transformă paginile PDF în diapozitive PPTX editabile în câteva secunde, fără instalare și fără înregistrare.",
       "h1": "Convertește PDF în PowerPoint GRATIS",
       "subtitle": "Transformă fișierele PDF în prezentări PowerPoint (PPTX) editabile în câteva secunde – gratuit, online și sigur.",
       "uploader": {
@@ -770,16 +770,16 @@
             "text": "Instrumentul funcționează cel mai bine cu PDF-uri digitale bazate pe text. PDF-urile scanate sau care conțin doar imagini nu au un strat de text, așa că este posibil să nu se convertească încă — suportul OCR este planificat."
           },
           {
+            "title": "Ce se transferă",
+            "text": "Textul fiecărei pagini este pus pe propriul slide editabil. Graficele complexe și poziționarea exactă pot necesita o mică ajustare ulterioară."
+          },
+          {
             "title": "Dimensiunea fișierului",
             "text": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
           },
           {
             "title": "Fișierele tale sunt șterse",
             "text": "Fișierele încărcate sunt criptate în tranzit și șterse automat de pe serverele noastre în câteva ore."
-          },
-          {
-            "title": "Ce se transferă",
-            "text": "Textul fiecărei pagini este pus pe propriul slide editabil. Graficele complexe și poziționarea exactă pot necesita o mică ajustare ulterioară."
           }
         ]
       }
@@ -787,7 +787,7 @@
     "jpgToPdf": {
       "slug": "jpg-to-pdf",
       "title": "Convertește JPG în PDF — Convertor JPG în PDF online gratuit",
-      "metaDescription": "Convertește JPG în PDF online gratuit. Transformă imaginile JPG într-un document PDF în câteva secunde, fără instalare și fără înregistrare. Rapid, sigur și funcționează pe orice dispozitiv.",
+      "metaDescription": "Convertește JPG în PDF online gratuit. Transformă imaginile JPG într-un document PDF în câteva secunde, fără instalare și fără înregistrare.",
       "h1": "Convertește JPG în PDF GRATIS",
       "subtitle": "Transformă imaginile JPG într-un document PDF în câteva secunde – gratuit, online și sigur.",
       "uploader": {
@@ -918,8 +918,8 @@
         "heading": "Sfaturi și limitări",
         "items": [
           {
-            "title": "Cel mai bine cu PDF-uri digitale",
-            "text": "Instrumentul funcționează cel mai bine cu PDF-uri digitale bazate pe text. PDF-urile scanate sau care conțin doar imagini nu au un strat de text, așa că este posibil să nu se convertească încă — suportul OCR este planificat."
+            "title": "Calitatea imaginii",
+            "text": "Imaginea ta este încorporată la calitate maximă și scalată ca să încapă pe pagină fără distorsiune."
           },
           {
             "title": "Dimensiunea fișierului",
@@ -928,10 +928,6 @@
           {
             "title": "Fișierele tale sunt șterse",
             "text": "Fișierele încărcate sunt criptate în tranzit și șterse automat de pe serverele noastre în câteva ore."
-          },
-          {
-            "title": "Calitatea imaginii",
-            "text": "Imaginea ta este încorporată la calitate maximă și scalată ca să încapă pe pagină fără distorsiune."
           }
         ]
       }
@@ -939,7 +935,7 @@
     "pngToPdf": {
       "slug": "png-to-pdf",
       "title": "Convertește PNG în PDF — Convertor PNG în PDF online gratuit",
-      "metaDescription": "Convertește PNG în PDF online gratuit. Transformă imaginile PNG într-un document PDF în câteva secunde, fără instalare și fără înregistrare. Rapid, sigur și funcționează pe orice dispozitiv.",
+      "metaDescription": "Convertește PNG în PDF online gratuit. Transformă imaginile PNG într-un document PDF în câteva secunde, fără instalare și fără înregistrare.",
       "h1": "Convertește PNG în PDF GRATIS",
       "subtitle": "Transformă imaginile PNG într-un document PDF în câteva secunde – gratuit, online și sigur.",
       "uploader": {
@@ -1070,8 +1066,8 @@
         "heading": "Sfaturi și limitări",
         "items": [
           {
-            "title": "Cel mai bine cu PDF-uri digitale",
-            "text": "Instrumentul funcționează cel mai bine cu PDF-uri digitale bazate pe text. PDF-urile scanate sau care conțin doar imagini nu au un strat de text, așa că este posibil să nu se convertească încă — suportul OCR este planificat."
+            "title": "Transparență",
+            "text": "Transparența PNG este acceptată — zonele transparente apar în PDF pe un fundal de pagină alb și curat."
           },
           {
             "title": "Dimensiunea fișierului",
@@ -1080,10 +1076,6 @@
           {
             "title": "Fișierele tale sunt șterse",
             "text": "Fișierele încărcate sunt criptate în tranzit și șterse automat de pe serverele noastre în câteva ore."
-          },
-          {
-            "title": "Transparență",
-            "text": "Transparența PNG este acceptată — zonele transparente apar în PDF pe un fundal de pagină alb și curat."
           }
         ]
       }
@@ -1223,8 +1215,8 @@
         "heading": "Sfaturi și limitări",
         "items": [
           {
-            "title": "Cel mai bine cu PDF-uri digitale",
-            "text": "Instrumentul funcționează cel mai bine cu PDF-uri digitale bazate pe text. PDF-urile scanate sau care conțin doar imagini nu au un strat de text, așa că este posibil să nu se convertească încă — suportul OCR este planificat."
+            "title": "Ordinea contează",
+            "text": "Fișierele sunt îmbinate în ordinea în care le selectezi, așa că alege-le în secvența în care vrei să apară."
           },
           {
             "title": "Dimensiunea fișierului",
@@ -1233,10 +1225,6 @@
           {
             "title": "Fișierele tale sunt șterse",
             "text": "Fișierele încărcate sunt criptate în tranzit și șterse automat de pe serverele noastre în câteva ore."
-          },
-          {
-            "title": "Ordinea contează",
-            "text": "Fișierele sunt îmbinate în ordinea în care le selectezi, așa că alege-le în secvența în care vrei să apară."
           }
         ]
       }
@@ -1375,8 +1363,8 @@
         "heading": "Sfaturi și limitări",
         "items": [
           {
-            "title": "Cel mai bine cu PDF-uri digitale",
-            "text": "Instrumentul funcționează cel mai bine cu PDF-uri digitale bazate pe text. PDF-urile scanate sau care conțin doar imagini nu au un strat de text, așa că este posibil să nu se convertească încă — suportul OCR este planificat."
+            "title": "Ce primești",
+            "text": "Primești un fișier ZIP care conține câte un PDF de o singură pagină pentru fiecare pagină (page-1.pdf, page-2.pdf și așa mai departe)."
           },
           {
             "title": "Dimensiunea fișierului",
@@ -1385,17 +1373,13 @@
           {
             "title": "Fișierele tale sunt șterse",
             "text": "Fișierele încărcate sunt criptate în tranzit și șterse automat de pe serverele noastre în câteva ore."
-          },
-          {
-            "title": "Ce primești",
-            "text": "Primești un fișier ZIP care conține câte un PDF de o singură pagină pentru fiecare pagină (page-1.pdf, page-2.pdf și așa mai departe)."
           }
         ]
       }
     },
     "deletePdfPages": {
       "slug": "delete-pdf-pages",
-      "title": "Șterge pagini PDF — Instrument online gratuit pentru eliminarea paginilor PDF",
+      "title": "Șterge pagini PDF — gratuit online",
       "metaDescription": "Șterge pagini dintr-un PDF online gratuit. Elimină anumite pagini din PDF-ul tău în câteva secunde, fără instalare și fără înregistrare. Rapid și sigur.",
       "h1": "Șterge pagini PDF GRATIS",
       "subtitle": "Elimină anumite pagini dintr-un document PDF în câteva secunde – gratuit, online și sigur.",
@@ -1528,8 +1512,8 @@
         "heading": "Sfaturi și limitări",
         "items": [
           {
-            "title": "Cel mai bine cu PDF-uri digitale",
-            "text": "Instrumentul funcționează cel mai bine cu PDF-uri digitale bazate pe text. PDF-urile scanate sau care conțin doar imagini nu au un strat de text, așa că este posibil să nu se convertească încă — suportul OCR este planificat."
+            "title": "Cum indici paginile",
+            "text": "Introdu numere de pagină începând de la 1, separate prin virgule. Poți combina pagini individuale și intervale, de exemplu 2, 5-7."
           },
           {
             "title": "Dimensiunea fișierului",
@@ -1538,10 +1522,6 @@
           {
             "title": "Fișierele tale sunt șterse",
             "text": "Fișierele încărcate sunt criptate în tranzit și șterse automat de pe serverele noastre în câteva ore."
-          },
-          {
-            "title": "Cum indici paginile",
-            "text": "Introdu numere de pagină începând de la 1, separate prin virgule. Poți combina pagini individuale și intervale, de exemplu 2, 5-7."
           }
         ]
       }
@@ -1572,7 +1552,7 @@
           },
           {
             "title": "Începe procesarea",
-            "text": "Instrumentul nostru online gratuit optimizează structura internă a PDF-ului tău pentru a-i reduce dimensiunea în câteva secunde."
+            "text": "Instrumentul nostru gratuit comprimă imaginile din PDF și îi ordonează structura internă pentru a reduce dimensiunea în câteva secunde."
           },
           {
             "title": "Descarcă",
@@ -1589,7 +1569,7 @@
           },
           {
             "q": "Cu cât se va micșora PDF-ul meu?",
-            "a": "Depinde de fișier. Optimizăm structura internă a PDF-ului pentru a-i reduce dimensiunea, așa că PDF-urile care nu sunt deja optimizate se pot micșora considerabil, în timp ce PDF-urile foarte optimizate sau bogate în imagini se pot micșora mai puțin. Nu returnăm niciodată un fișier mai mare decât originalul."
+            "a": "Depinde de conținut. PDF-urile cu fotografii sau pagini scanate se micșorează de obicei mult, adesea cu peste jumătate. Cele care conțin mai ales text sunt deja mici și se reduc puțin. Nu returnăm niciodată un fișier mai mare decât originalul."
           },
           {
             "q": "Compresorul PDF este gratuit?",
@@ -1613,11 +1593,11 @@
           },
           {
             "q": "Va scădea calitatea?",
-            "a": "Optimizăm structura internă a PDF-ului în loc să recomprimăm agresiv imaginile, așa că textul rămâne clar, iar documentul arată în continuare corect."
+            "a": "Textul și desenele rămân la fel de clare. Fotografiile și scanările sunt comprimate cu o mică pierdere de detaliu, greu de observat pe ecran sau la tipărirea obișnuită."
           },
           {
             "q": "De ce nu s-a micșorat mult PDF-ul meu?",
-            "a": "Dacă PDF-ul tău este deja optimizat sau conține mai ales imagini de înaltă rezoluție, s-ar putea să mai rămână puțin de eliminat. În acest caz returnăm originalul neschimbat în loc de un fișier mai mare."
+            "a": "În fișierele care conțin mai ales text sau imagini deja comprimate rămâne puțin de eliminat. Dacă nu putem micșora fișierul, primești originalul neschimbat."
           },
           {
             "q": "Comprimarea îmi modifică fișierul original?",
@@ -1684,8 +1664,8 @@
         "heading": "Sfaturi și limitări",
         "items": [
           {
-            "title": "Cel mai bine cu PDF-uri digitale",
-            "text": "Instrumentul funcționează cel mai bine cu PDF-uri digitale bazate pe text. PDF-urile scanate sau care conțin doar imagini nu au un strat de text, așa că este posibil să nu se convertească încă — suportul OCR este planificat."
+            "title": "Cât de mult se micșorează",
+            "text": "PDF-urile cu fotografii și scanări se micșorează cel mai mult. Cele doar cu text sunt deja mici și se schimbă puțin."
           },
           {
             "title": "Dimensiunea fișierului",
@@ -1694,10 +1674,6 @@
           {
             "title": "Fișierele tale sunt șterse",
             "text": "Fișierele încărcate sunt criptate în tranzit și șterse automat de pe serverele noastre în câteva ore."
-          },
-          {
-            "title": "Cât de mult se micșorează",
-            "text": "Economia depinde de fișier. PDF-urile care nu sunt deja optimizate se pot micșora mult, în timp ce cele foarte optimizate sau pline de imagini se micșorează mai puțin."
           }
         ]
       }
@@ -1705,7 +1681,7 @@
     "mdToPdf": {
       "slug": "md-to-pdf",
       "title": "Markdown în PDF — Convertor MD în PDF online gratuit",
-      "metaDescription": "Convertește Markdown în PDF online gratuit. Transformă fișierele .md într-un PDF curat și formatat în câteva secunde, fără instalare și fără înregistrare. Rapid și sigur.",
+      "metaDescription": "Convertește Markdown în PDF online gratuit. Transformă fișierele .md într-un PDF curat și formatat în câteva secunde, fără instalare și fără înregistrare.",
       "h1": "Convertește Markdown în PDF GRATIS",
       "subtitle": "Transformă fișierele Markdown (.md) într-un PDF curat și formatat în câteva secunde – gratuit, online și sigur.",
       "uploader": {
@@ -1836,8 +1812,8 @@
         "heading": "Sfaturi și limitări",
         "items": [
           {
-            "title": "Cel mai bine cu PDF-uri digitale",
-            "text": "Instrumentul funcționează cel mai bine cu PDF-uri digitale bazate pe text. PDF-urile scanate sau care conțin doar imagini nu au un strat de text, așa că este posibil să nu se convertească încă — suportul OCR este planificat."
+            "title": "Ce se redă",
+            "text": "Titlurile, aldinele și cursivele, codul inline și pe blocuri, listele, citatele, liniile și linkurile sunt toate redate. Imaginile și tabelele încorporate sunt simplificate ca să păstreze aspectul curat."
           },
           {
             "title": "Dimensiunea fișierului",
@@ -1846,10 +1822,6 @@
           {
             "title": "Fișierele tale sunt șterse",
             "text": "Fișierele încărcate sunt criptate în tranzit și șterse automat de pe serverele noastre în câteva ore."
-          },
-          {
-            "title": "Ce se redă",
-            "text": "Titlurile, aldinele și cursivele, codul inline și pe blocuri, listele, citatele, liniile și linkurile sunt toate redate. Imaginile și tabelele încorporate sunt simplificate ca să păstreze aspectul curat."
           }
         ]
       }
@@ -1857,7 +1829,7 @@
     "textToPdf": {
       "slug": "text-to-pdf",
       "title": "TXT în PDF — Convertor text în PDF online gratuit",
-      "metaDescription": "Convertește TXT în PDF online gratuit. Transformă fișierele text (.txt) într-un PDF curat și paginat în câteva secunde, fără instalare și fără înregistrare. Rapid și sigur.",
+      "metaDescription": "Convertește TXT în PDF online gratuit. Transformă fișierele text (.txt) într-un PDF curat și paginat în câteva secunde, fără instalare și fără înregistrare.",
       "h1": "Convertește TXT în PDF GRATIS",
       "subtitle": "Transformă fișierele text (.txt) într-un PDF curat și paginat în câteva secunde – gratuit, online și sigur.",
       "uploader": {
@@ -1988,8 +1960,8 @@
         "heading": "Sfaturi și limitări",
         "items": [
           {
-            "title": "Cel mai bine cu PDF-uri digitale",
-            "text": "Instrumentul funcționează cel mai bine cu PDF-uri digitale bazate pe text. PDF-urile scanate sau care conțin doar imagini nu au un strat de text, așa că este posibil să nu se convertească încă — suportul OCR este planificat."
+            "title": "Aspectul textului simplu",
+            "text": "Întreruperile de rând și paragrafele se păstrează, iar rândurile lungi se încadrează în pagină. Textul simplu nu are fonturi sau stiluri, așa că PDF-ul folosește un singur font curat și lizibil."
           },
           {
             "title": "Dimensiunea fișierului",
@@ -1998,10 +1970,6 @@
           {
             "title": "Fișierele tale sunt șterse",
             "text": "Fișierele încărcate sunt criptate în tranzit și șterse automat de pe serverele noastre în câteva ore."
-          },
-          {
-            "title": "Aspectul textului simplu",
-            "text": "Întreruperile de rând și paragrafele se păstrează, iar rândurile lungi se încadrează în pagină. Textul simplu nu are fonturi sau stiluri, așa că PDF-ul folosește un singur font curat și lizibil."
           }
         ]
       }
@@ -2144,16 +2112,16 @@
             "text": "Instrumentul funcționează cel mai bine cu PDF-uri digitale bazate pe text. PDF-urile scanate sau care conțin doar imagini nu au un strat de text, așa că este posibil să nu se convertească încă — suportul OCR este planificat."
           },
           {
+            "title": "Doar text simplu",
+            "text": "Primești textul lizibil în ordinea citirii. Coloanele, tabelele și stilizarea nu pot fi păstrate într-un .txt, așa că aspectele complexe sunt aplatizate în rânduri."
+          },
+          {
             "title": "Dimensiunea fișierului",
             "text": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
           },
           {
             "title": "Fișierele tale sunt șterse",
             "text": "Fișierele încărcate sunt criptate în tranzit și șterse automat de pe serverele noastre în câteva ore."
-          },
-          {
-            "title": "Doar text simplu",
-            "text": "Primești textul lizibil în ordinea citirii. Coloanele, tabelele și stilizarea nu pot fi păstrate într-un .txt, așa că aspectele complexe sunt aplatizate în rânduri."
           }
         ]
       }
@@ -2161,7 +2129,7 @@
     "pdfToAutocad": {
       "slug": "pdf-to-autocad",
       "title": "PDF în AutoCAD — Convertor PDF în DXF online gratuit",
-      "metaDescription": "Convertește PDF în AutoCAD online gratuit. Transformă PDF-urile vectoriale în desene DXF editabile pe care le poți deschide în AutoCAD în câteva secunde, fără instalare și fără înregistrare. Rapid și sigur.",
+      "metaDescription": "Convertește PDF în AutoCAD online gratuit. Transformă PDF-urile vectoriale în desene DXF editabile pe care le poți deschide în AutoCAD în câteva secunde.",
       "h1": "Convertește PDF în AutoCAD GRATIS",
       "subtitle": "Transformă PDF-urile vectoriale în desene DXF AutoCAD editabile în câteva secunde – gratuit, online și sigur.",
       "uploader": {
@@ -2292,8 +2260,8 @@
         "heading": "Sfaturi și limitări",
         "items": [
           {
-            "title": "Cel mai bine cu PDF-uri digitale",
-            "text": "Instrumentul funcționează cel mai bine cu PDF-uri digitale bazate pe text. PDF-urile scanate sau care conțin doar imagini nu au un strat de text, așa că este posibil să nu se convertească încă — suportul OCR este planificat."
+            "title": "Doar PDF-uri vectoriale",
+            "text": "Funcționează cu PDF-uri vectoriale exportate din software CAD sau de proiectare. PDF-urile scanate sau care conțin doar imagini sunt imagini raster fără linii de extras."
           },
           {
             "title": "Dimensiunea fișierului",
@@ -2302,10 +2270,6 @@
           {
             "title": "Fișierele tale sunt șterse",
             "text": "Fișierele încărcate sunt criptate în tranzit și șterse automat de pe serverele noastre în câteva ore."
-          },
-          {
-            "title": "Doar PDF-uri vectoriale",
-            "text": "Funcționează cu PDF-uri vectoriale exportate din software CAD sau de proiectare. PDF-urile scanate sau care conțin doar imagini sunt imagini raster fără linii de extras."
           }
         ]
       }
@@ -2445,8 +2409,8 @@
         "heading": "Sfaturi și limitări",
         "items": [
           {
-            "title": "Cel mai bine cu PDF-uri digitale",
-            "text": "Instrumentul funcționează cel mai bine cu PDF-uri digitale bazate pe text. PDF-urile scanate sau care conțin doar imagini nu au un strat de text, așa că este posibil să nu se convertească încă — suportul OCR este planificat."
+            "title": "Se aplică fiecărei pagini",
+            "text": "Rotația aleasă se aplică tuturor paginilor documentului. Introdu 90, 180 sau 270 de grade în sensul acelor de ceasornic."
           },
           {
             "title": "Dimensiunea fișierului",
@@ -2455,17 +2419,13 @@
           {
             "title": "Fișierele tale sunt șterse",
             "text": "Fișierele încărcate sunt criptate în tranzit și șterse automat de pe serverele noastre în câteva ore."
-          },
-          {
-            "title": "Se aplică fiecărei pagini",
-            "text": "Rotația aleasă se aplică tuturor paginilor documentului. Introdu 90, 180 sau 270 de grade în sensul acelor de ceasornic."
           }
         ]
       }
     },
     "flattenPdf": {
       "slug": "flatten-pdf",
-      "title": "Aplatizează PDF — Instrument online gratuit pentru aplatizarea PDF",
+      "title": "Aplatizează PDF — gratuit online",
       "metaDescription": "Aplatizează fișiere PDF online gratuit. Îmbină câmpurile de formular și adnotările în pagină în câteva secunde, fără instalare și fără înregistrare. Rapid și sigur.",
       "h1": "Aplatizează PDF GRATIS",
       "subtitle": "Îmbină câmpurile de formular și adnotările în pagină astfel încât PDF-ul tău să nu poată fi editat – în câteva secunde, gratuit, online și sigur.",
@@ -2593,8 +2553,8 @@
         "heading": "Sfaturi și limitări",
         "items": [
           {
-            "title": "Cel mai bine cu PDF-uri digitale",
-            "text": "Instrumentul funcționează cel mai bine cu PDF-uri digitale bazate pe text. PDF-urile scanate sau care conțin doar imagini nu au un strat de text, așa că este posibil să nu se convertească încă — suportul OCR este planificat."
+            "title": "Ce face aplatizarea",
+            "text": "Câmpurile de formular interactive sunt încorporate în conținutul paginii, așa că valorile pe care le vezi rămân vizibile, dar nu mai pot fi modificate sau completate."
           },
           {
             "title": "Dimensiunea fișierului",
@@ -2603,10 +2563,6 @@
           {
             "title": "Fișierele tale sunt șterse",
             "text": "Fișierele încărcate sunt criptate în tranzit și șterse automat de pe serverele noastre în câteva ore."
-          },
-          {
-            "title": "Ce face aplatizarea",
-            "text": "Câmpurile de formular interactive sunt încorporate în conținutul paginii, așa că valorile pe care le vezi rămân vizibile, dar nu mai pot fi modificate sau completate."
           }
         ]
       }
@@ -2742,8 +2698,8 @@
         "heading": "Sfaturi și limitări",
         "items": [
           {
-            "title": "Cel mai bine cu PDF-uri digitale",
-            "text": "Instrumentul funcționează cel mai bine cu PDF-uri digitale bazate pe text. PDF-urile scanate sau care conțin doar imagini nu au un strat de text, așa că este posibil să nu se convertească încă — suportul OCR este planificat."
+            "title": "Cum indici paginile",
+            "text": "Introdu numerele paginilor de păstrat, începând de la 1, separate prin virgule. Poți combina pagini individuale și intervale, de exemplu 1, 4, 8-10."
           },
           {
             "title": "Dimensiunea fișierului",
@@ -2752,10 +2708,6 @@
           {
             "title": "Fișierele tale sunt șterse",
             "text": "Fișierele încărcate sunt criptate în tranzit și șterse automat de pe serverele noastre în câteva ore."
-          },
-          {
-            "title": "Cum indici paginile",
-            "text": "Introdu numerele paginilor de păstrat, începând de la 1, separate prin virgule. Poți combina pagini individuale și intervale, de exemplu 1, 4, 8-10."
           }
         ]
       }
@@ -2763,7 +2715,7 @@
     "watermarkPdf": {
       "slug": "watermark-pdf",
       "title": "Filigran PDF — Instrument online gratuit pentru filigran PDF",
-      "metaDescription": "Adaugă un filigran într-un PDF online gratuit. Aplică în câteva secunde un text precum CONFIDENȚIAL pe fiecare pagină, fără instalare și fără înregistrare. Rapid și sigur.",
+      "metaDescription": "Adaugă un filigran într-un PDF online gratuit. Aplică în câteva secunde un text precum CONFIDENȚIAL pe fiecare pagină, fără instalare și fără înregistrare.",
       "h1": "Adaugă un filigran într-un PDF GRATIS",
       "subtitle": "Aplică în câteva secunde un filigran text pe diagonală pe fiecare pagină a unui PDF – gratuit, online și sigur.",
       "paramPlaceholder": "Text filigran, de ex. CONFIDENȚIAL",
@@ -2895,8 +2847,8 @@
         "heading": "Sfaturi și limitări",
         "items": [
           {
-            "title": "Cel mai bine cu PDF-uri digitale",
-            "text": "Instrumentul funcționează cel mai bine cu PDF-uri digitale bazate pe text. PDF-urile scanate sau care conțin doar imagini nu au un strat de text, așa că este posibil să nu se convertească încă — suportul OCR este planificat."
+            "title": "Cum arată",
+            "text": "Textul este plasat pe diagonală în centrul fiecărei pagini, în gri deschis și semitransparent, astfel încât conținutul de dedesubt rămâne lizibil."
           },
           {
             "title": "Dimensiunea fișierului",
@@ -2905,10 +2857,6 @@
           {
             "title": "Fișierele tale sunt șterse",
             "text": "Fișierele încărcate sunt criptate în tranzit și șterse automat de pe serverele noastre în câteva ore."
-          },
-          {
-            "title": "Cum arată",
-            "text": "Textul este plasat pe diagonală în centrul fiecărei pagini, în gri deschis și semitransparent, astfel încât conținutul de dedesubt rămâne lizibil."
           }
         ]
       }
@@ -3047,8 +2995,8 @@
         "heading": "Sfaturi și limitări",
         "items": [
           {
-            "title": "Cel mai bine cu PDF-uri digitale",
-            "text": "Instrumentul funcționează cel mai bine cu PDF-uri digitale bazate pe text. PDF-urile scanate sau care conțin doar imagini nu au un strat de text, așa că este posibil să nu se convertească încă — suportul OCR este planificat."
+            "title": "Unde ajung numerele",
+            "text": "Fiecare pagină primește un număr centrat în partea de jos, afișat ca poziția paginii din total — de exemplu 3 / 12."
           },
           {
             "title": "Dimensiunea fișierului",
@@ -3057,10 +3005,6 @@
           {
             "title": "Fișierele tale sunt șterse",
             "text": "Fișierele încărcate sunt criptate în tranzit și șterse automat de pe serverele noastre în câteva ore."
-          },
-          {
-            "title": "Unde ajung numerele",
-            "text": "Fiecare pagină primește un număr centrat în partea de jos, afișat ca poziția paginii din total — de exemplu 3 / 12."
           }
         ]
       }
@@ -3068,7 +3012,7 @@
     "pdfToJpg": {
       "slug": "pdf-to-jpg",
       "title": "PDF în JPG — Convertor gratuit PDF în imagine",
-      "metaDescription": "Convertește PDF în JPG online gratuit. Transformă fiecare pagină a unui PDF într-o imagine JPG de înaltă calitate în câteva secunde, fără instalare și fără înregistrare. Rapid și sigur.",
+      "metaDescription": "Convertește PDF în JPG online gratuit. Transformă fiecare pagină a unui PDF într-o imagine JPG de înaltă calitate în câteva secunde. Rapid și sigur.",
       "h1": "PDF în JPG GRATUIT",
       "subtitle": "Transformă fiecare pagină a PDF-ului tău într-o imagine JPG de înaltă calitate în câteva secunde: gratuit, online și sigur.",
       "uploader": {
@@ -3212,7 +3156,7 @@
     "pdfToPng": {
       "slug": "pdf-to-png",
       "title": "PDF în PNG — Convertor gratuit PDF în imagine",
-      "metaDescription": "Convertește PDF în PNG online gratuit. Transformă fiecare pagină a unui PDF într-o imagine PNG clară și fără pierderi în câteva secunde, fără instalare și fără înregistrare. Rapid și sigur.",
+      "metaDescription": "Convertește PDF în PNG online gratuit. Transformă fiecare pagină a unui PDF într-o imagine PNG clară și fără pierderi în câteva secunde. Rapid și sigur.",
       "h1": "PDF în PNG GRATUIT",
       "subtitle": "Transformă fiecare pagină a PDF-ului tău într-o imagine PNG clară și fără pierderi în câteva secunde: gratuit, online și sigur.",
       "uploader": {
@@ -3356,7 +3300,7 @@
     "extractImages": {
       "slug": "extract-images",
       "title": "Extrage imagini din PDF — Extractor de imagini gratuit",
-      "metaDescription": "Extrage imagini dintr-un PDF online gratuit. Scoate fotografiile și graficele originale încorporate într-un PDF în câteva secunde, fără instalare și fără înregistrare. Rapid și sigur.",
+      "metaDescription": "Extrage imagini dintr-un PDF online gratuit. Scoate fotografiile și graficele originale încorporate într-un PDF în câteva secunde. Rapid și sigur.",
       "h1": "Extrage imagini din PDF GRATUIT",
       "subtitle": "Scoate fotografiile și graficele originale încorporate într-un PDF în câteva secunde: gratuit, online și sigur.",
       "uploader": {
@@ -3500,7 +3444,7 @@
     "protectPdf": {
       "slug": "protect-pdf",
       "title": "Protejează PDF — Protecție PDF cu parolă gratuită",
-      "metaDescription": "Protejează un PDF cu parolă online gratuit. Adaugă o parolă ca doar cine decizi tu să-ți poată deschide PDF-ul, în câteva secunde, fără instalare și fără înregistrare. Rapid și sigur.",
+      "metaDescription": "Protejează un PDF cu parolă online gratuit. Adaugă o parolă ca doar cine decizi tu să-ți poată deschide PDF-ul, în câteva secunde. Rapid și sigur.",
       "h1": "Protejează PDF GRATUIT",
       "subtitle": "Adaugă o parolă ca doar persoanele de încredere să-ți poată deschide PDF-ul: gratuit, online și sigur.",
       "paramPlaceholder": "Alege o parolă",

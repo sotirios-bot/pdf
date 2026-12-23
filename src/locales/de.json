@@ -318,8 +318,8 @@
     },
     "pdfToExcel": {
       "slug": "pdf-to-excel",
-      "title": "PDF in Excel umwandeln – Kostenloser Online-PDF-in-Excel-Konverter (XLSX)",
-      "metaDescription": "Wandeln Sie PDF online kostenlos in Excel um. Verwandeln Sie PDF-Dateien in Sekunden in bearbeitbare XLSX-Tabellen – ohne Installation, ohne Registrierung. Schnelle, präzise und sichere Dateikonvertierung auf jedem Gerät.",
+      "title": "PDF in Excel umwandeln — kostenlos online",
+      "metaDescription": "Wandeln Sie PDF online kostenlos in Excel um. Verwandeln Sie PDF-Dateien in Sekunden in bearbeitbare XLSX-Tabellen – ohne Installation, ohne Registrierung.",
       "h1": "PDF KOSTENLOS in Excel umwandeln",
       "subtitle": "Verwandeln Sie PDF-Dateien in Sekunden in vollständig bearbeitbare Excel-Tabellen (XLSX) – kostenlos, online und sicher.",
       "uploader": {
@@ -458,24 +458,24 @@
             "text": "Das Werkzeug funktioniert am besten mit digitalen, textbasierten PDFs. Gescannte oder reine Bild-PDFs haben keine Textebene und lassen sich daher möglicherweise noch nicht konvertieren – OCR-Unterstützung ist geplant."
           },
           {
+            "title": "Komplexe Tabellen",
+            "text": "Sehr komplexe Tabellen mit verbundenen Zellen oder verschachtelten Überschriften benötigen nach der Konvertierung möglicherweise eine kleine Nacharbeit."
+          },
+          {
             "title": "Dateigröße",
             "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
             "title": "Ihre Dateien werden gelöscht",
             "text": "Hochgeladene Dateien werden bei der Übertragung verschlüsselt und innerhalb weniger Stunden automatisch von unseren Servern gelöscht."
-          },
-          {
-            "title": "Komplexe Tabellen",
-            "text": "Sehr komplexe Tabellen mit verbundenen Zellen oder verschachtelten Überschriften benötigen nach der Konvertierung möglicherweise eine kleine Nacharbeit."
           }
         ]
       }
     },
     "pdfToWord": {
       "slug": "pdf-to-word",
-      "title": "PDF in Word umwandeln – Kostenloser Online-PDF-in-Word-Konverter (DOCX)",
-      "metaDescription": "Wandeln Sie PDF online kostenlos in Word um. Verwandeln Sie PDF-Dateien in Sekunden in bearbeitbare Word-Dokumente (DOCX) – ohne Installation, ohne Registrierung. Schnell, präzise und sicher.",
+      "title": "PDF in Word umwandeln – Kostenloser Online-PDF-in-Word-Konverter",
+      "metaDescription": "Wandeln Sie PDF online kostenlos in Word um. Verwandeln Sie PDF-Dateien in Sekunden in bearbeitbare Word-Dokumente (DOCX) – ohne Installation, ohne Registrierung.",
       "h1": "PDF KOSTENLOS in Word umwandeln",
       "subtitle": "Verwandeln Sie PDF-Dateien in Sekunden in vollständig bearbeitbare Word-Dokumente (DOCX) – kostenlos, online und sicher.",
       "uploader": {
@@ -614,24 +614,24 @@
             "text": "Das Werkzeug funktioniert am besten mit digitalen, textbasierten PDFs. Gescannte oder reine Bild-PDFs haben keine Textebene und lassen sich daher möglicherweise noch nicht konvertieren – OCR-Unterstützung ist geplant."
           },
           {
+            "title": "Formattreue",
+            "text": "Einfache Dokumente werden sehr sauber konvertiert. Dichte mehrspaltige Layouts, Textfelder und ungewöhnliche Schriften können leicht verrutschen und erfordern danach eine kurze Nacharbeit."
+          },
+          {
             "title": "Dateigröße",
             "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
             "title": "Ihre Dateien werden gelöscht",
             "text": "Hochgeladene Dateien werden bei der Übertragung verschlüsselt und innerhalb weniger Stunden automatisch von unseren Servern gelöscht."
-          },
-          {
-            "title": "Formattreue",
-            "text": "Einfache Dokumente werden sehr sauber konvertiert. Dichte mehrspaltige Layouts, Textfelder und ungewöhnliche Schriften können leicht verrutschen und erfordern danach eine kurze Nacharbeit."
           }
         ]
       }
     },
     "pdfToPpt": {
       "slug": "pdf-to-ppt",
-      "title": "PDF in PowerPoint umwandeln – Kostenloser Online-PDF-in-PPT-Konverter (PPTX)",
-      "metaDescription": "Wandeln Sie PDF online kostenlos in PowerPoint um. Verwandeln Sie PDF-Seiten in Sekunden in bearbeitbare PPTX-Folien – ohne Installation, ohne Registrierung. Schnell, präzise und sicher.",
+      "title": "PDF in PowerPoint umwandeln — kostenlos online",
+      "metaDescription": "Wandeln Sie PDF online kostenlos in PowerPoint um. Verwandeln Sie PDF-Seiten in Sekunden in bearbeitbare PPTX-Folien – ohne Installation, ohne Registrierung.",
       "h1": "PDF KOSTENLOS in PowerPoint umwandeln",
       "subtitle": "Verwandeln Sie PDF-Dateien in Sekunden in bearbeitbare PowerPoint-Präsentationen (PPTX) – kostenlos, online und sicher.",
       "uploader": {
@@ -770,16 +770,16 @@
             "text": "Das Werkzeug funktioniert am besten mit digitalen, textbasierten PDFs. Gescannte oder reine Bild-PDFs haben keine Textebene und lassen sich daher möglicherweise noch nicht konvertieren – OCR-Unterstützung ist geplant."
           },
           {
+            "title": "Was übertragen wird",
+            "text": "Der Text jeder Seite wird auf eine eigene bearbeitbare Folie gesetzt. Komplexe Grafiken und die genaue Positionierung erfordern danach eventuell eine kleine Anpassung."
+          },
+          {
             "title": "Dateigröße",
             "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
             "title": "Ihre Dateien werden gelöscht",
             "text": "Hochgeladene Dateien werden bei der Übertragung verschlüsselt und innerhalb weniger Stunden automatisch von unseren Servern gelöscht."
-          },
-          {
-            "title": "Was übertragen wird",
-            "text": "Der Text jeder Seite wird auf eine eigene bearbeitbare Folie gesetzt. Komplexe Grafiken und die genaue Positionierung erfordern danach eventuell eine kleine Anpassung."
           }
         ]
       }
@@ -787,7 +787,7 @@
     "jpgToPdf": {
       "slug": "jpg-to-pdf",
       "title": "JPG in PDF umwandeln – Kostenloser Online-JPG-in-PDF-Konverter",
-      "metaDescription": "Wandeln Sie JPG online kostenlos in PDF um. Verwandeln Sie Ihre JPG-Bilder in Sekunden in ein PDF-Dokument – ohne Installation, ohne Registrierung. Schnell, sicher und funktioniert auf jedem Gerät.",
+      "metaDescription": "Wandeln Sie JPG online kostenlos in PDF um. Verwandeln Sie Ihre JPG-Bilder in Sekunden in ein PDF-Dokument – ohne Installation, ohne Registrierung.",
       "h1": "JPG KOSTENLOS in PDF umwandeln",
       "subtitle": "Verwandeln Sie Ihre JPG-Bilder in Sekunden in ein PDF-Dokument – kostenlos, online und sicher.",
       "uploader": {
@@ -918,8 +918,8 @@
         "heading": "Tipps und Grenzen",
         "items": [
           {
-            "title": "Am besten mit digitalen PDFs",
-            "text": "Das Werkzeug funktioniert am besten mit digitalen, textbasierten PDFs. Gescannte oder reine Bild-PDFs haben keine Textebene und lassen sich daher möglicherweise noch nicht konvertieren – OCR-Unterstützung ist geplant."
+            "title": "Bildqualität",
+            "text": "Ihr Bild wird in voller Qualität eingebettet und ohne Verzerrung auf die Seite skaliert."
           },
           {
             "title": "Dateigröße",
@@ -928,10 +928,6 @@
           {
             "title": "Ihre Dateien werden gelöscht",
             "text": "Hochgeladene Dateien werden bei der Übertragung verschlüsselt und innerhalb weniger Stunden automatisch von unseren Servern gelöscht."
-          },
-          {
-            "title": "Bildqualität",
-            "text": "Ihr Bild wird in voller Qualität eingebettet und ohne Verzerrung auf die Seite skaliert."
           }
         ]
       }
@@ -939,7 +935,7 @@
     "pngToPdf": {
       "slug": "png-to-pdf",
       "title": "PNG in PDF umwandeln – Kostenloser Online-PNG-in-PDF-Konverter",
-      "metaDescription": "Wandeln Sie PNG online kostenlos in PDF um. Verwandeln Sie Ihre PNG-Bilder in Sekunden in ein PDF-Dokument – ohne Installation, ohne Registrierung. Schnell, sicher und funktioniert auf jedem Gerät.",
+      "metaDescription": "Wandeln Sie PNG online kostenlos in PDF um. Verwandeln Sie Ihre PNG-Bilder in Sekunden in ein PDF-Dokument – ohne Installation, ohne Registrierung.",
       "h1": "PNG KOSTENLOS in PDF umwandeln",
       "subtitle": "Verwandeln Sie Ihre PNG-Bilder in Sekunden in ein PDF-Dokument – kostenlos, online und sicher.",
       "uploader": {
@@ -1070,8 +1066,8 @@
         "heading": "Tipps und Grenzen",
         "items": [
           {
-            "title": "Am besten mit digitalen PDFs",
-            "text": "Das Werkzeug funktioniert am besten mit digitalen, textbasierten PDFs. Gescannte oder reine Bild-PDFs haben keine Textebene und lassen sich daher möglicherweise noch nicht konvertieren – OCR-Unterstützung ist geplant."
+            "title": "Transparenz",
+            "text": "PNG-Transparenz wird unterstützt — transparente Bereiche erscheinen im PDF auf einem sauberen weißen Seitenhintergrund."
           },
           {
             "title": "Dateigröße",
@@ -1080,18 +1076,14 @@
           {
             "title": "Ihre Dateien werden gelöscht",
             "text": "Hochgeladene Dateien werden bei der Übertragung verschlüsselt und innerhalb weniger Stunden automatisch von unseren Servern gelöscht."
-          },
-          {
-            "title": "Transparenz",
-            "text": "PNG-Transparenz wird unterstützt — transparente Bereiche erscheinen im PDF auf einem sauberen weißen Seitenhintergrund."
           }
         ]
       }
     },
     "mergePdf": {
       "slug": "merge-pdf",
-      "title": "PDF zusammenführen – Kostenloses Online-Tool zum Zusammenführen von PDF",
-      "metaDescription": "Führen Sie PDF-Dateien online kostenlos zusammen. Fügen Sie mehrere PDFs in Sekunden zu einem einzigen Dokument zusammen – ohne Installation, ohne Registrierung. Schnell und sicher.",
+      "title": "PDF zusammenführen — kostenlos online",
+      "metaDescription": "Führen Sie PDF-Dateien online kostenlos zusammen. Fügen Sie mehrere PDFs in Sekunden zu einem einzigen Dokument zusammen – ohne Installation, ohne Registrierung.",
       "h1": "PDF KOSTENLOS zusammenführen",
       "subtitle": "Fügen Sie mehrere PDF-Dateien in Sekunden zu einem Dokument zusammen – kostenlos, online und sicher.",
       "uploader": {
@@ -1223,8 +1215,8 @@
         "heading": "Tipps und Grenzen",
         "items": [
           {
-            "title": "Am besten mit digitalen PDFs",
-            "text": "Das Werkzeug funktioniert am besten mit digitalen, textbasierten PDFs. Gescannte oder reine Bild-PDFs haben keine Textebene und lassen sich daher möglicherweise noch nicht konvertieren – OCR-Unterstützung ist geplant."
+            "title": "Die Reihenfolge zählt",
+            "text": "Dateien werden in der Reihenfolge zusammengeführt, in der Sie sie auswählen — wählen Sie sie also in der gewünschten Abfolge."
           },
           {
             "title": "Dateigröße",
@@ -1233,10 +1225,6 @@
           {
             "title": "Ihre Dateien werden gelöscht",
             "text": "Hochgeladene Dateien werden bei der Übertragung verschlüsselt und innerhalb weniger Stunden automatisch von unseren Servern gelöscht."
-          },
-          {
-            "title": "Die Reihenfolge zählt",
-            "text": "Dateien werden in der Reihenfolge zusammengeführt, in der Sie sie auswählen — wählen Sie sie also in der gewünschten Abfolge."
           }
         ]
       }
@@ -1244,7 +1232,7 @@
     "splitPdf": {
       "slug": "split-pdf",
       "title": "PDF teilen – Kostenloses Online-Tool zum Teilen von PDF",
-      "metaDescription": "Teilen Sie PDF-Dateien online kostenlos. Trennen Sie ein PDF in Sekunden in einzelne einseitige Dateien auf – ohne Installation, ohne Registrierung. Schnell und sicher.",
+      "metaDescription": "Teilen Sie PDF-Dateien online kostenlos. Trennen Sie ein PDF in Sekunden in einzelne einseitige Dateien auf – ohne Installation, ohne Registrierung.",
       "h1": "PDF KOSTENLOS teilen",
       "subtitle": "Teilen Sie ein PDF in Sekunden in einzelne einseitige Dateien auf – kostenlos, online und sicher.",
       "uploader": {
@@ -1375,8 +1363,8 @@
         "heading": "Tipps und Grenzen",
         "items": [
           {
-            "title": "Am besten mit digitalen PDFs",
-            "text": "Das Werkzeug funktioniert am besten mit digitalen, textbasierten PDFs. Gescannte oder reine Bild-PDFs haben keine Textebene und lassen sich daher möglicherweise noch nicht konvertieren – OCR-Unterstützung ist geplant."
+            "title": "Was Sie erhalten",
+            "text": "Sie erhalten eine ZIP-Datei mit je einem einseitigen PDF pro Seite (page-1.pdf, page-2.pdf usw.)."
           },
           {
             "title": "Dateigröße",
@@ -1385,10 +1373,6 @@
           {
             "title": "Ihre Dateien werden gelöscht",
             "text": "Hochgeladene Dateien werden bei der Übertragung verschlüsselt und innerhalb weniger Stunden automatisch von unseren Servern gelöscht."
-          },
-          {
-            "title": "Was Sie erhalten",
-            "text": "Sie erhalten eine ZIP-Datei mit je einem einseitigen PDF pro Seite (page-1.pdf, page-2.pdf usw.)."
           }
         ]
       }
@@ -1396,7 +1380,7 @@
     "deletePdfPages": {
       "slug": "delete-pdf-pages",
       "title": "PDF-Seiten löschen – Kostenloser Online-PDF-Seiten-Entferner",
-      "metaDescription": "Löschen Sie Seiten aus einem PDF online kostenlos. Entfernen Sie bestimmte Seiten in Sekunden aus Ihrem PDF – ohne Installation, ohne Registrierung. Schnell und sicher.",
+      "metaDescription": "Löschen Sie Seiten aus einem PDF online kostenlos. Entfernen Sie bestimmte Seiten in Sekunden aus Ihrem PDF – ohne Installation, ohne Registrierung.",
       "h1": "PDF-Seiten KOSTENLOS löschen",
       "subtitle": "Entfernen Sie bestimmte Seiten in Sekunden aus einem PDF-Dokument – kostenlos, online und sicher.",
       "paramPlaceholder": "Zu löschende Seiten, z. B. 2, 5-7",
@@ -1528,8 +1512,8 @@
         "heading": "Tipps und Grenzen",
         "items": [
           {
-            "title": "Am besten mit digitalen PDFs",
-            "text": "Das Werkzeug funktioniert am besten mit digitalen, textbasierten PDFs. Gescannte oder reine Bild-PDFs haben keine Textebene und lassen sich daher möglicherweise noch nicht konvertieren – OCR-Unterstützung ist geplant."
+            "title": "So geben Sie Seiten an",
+            "text": "Geben Sie Seitenzahlen ab 1 ein, durch Kommas getrennt. Sie können einzelne Seiten und Bereiche mischen, zum Beispiel 2, 5-7."
           },
           {
             "title": "Dateigröße",
@@ -1538,10 +1522,6 @@
           {
             "title": "Ihre Dateien werden gelöscht",
             "text": "Hochgeladene Dateien werden bei der Übertragung verschlüsselt und innerhalb weniger Stunden automatisch von unseren Servern gelöscht."
-          },
-          {
-            "title": "So geben Sie Seiten an",
-            "text": "Geben Sie Seitenzahlen ab 1 ein, durch Kommas getrennt. Sie können einzelne Seiten und Bereiche mischen, zum Beispiel 2, 5-7."
           }
         ]
       }
@@ -1572,7 +1552,7 @@
           },
           {
             "title": "Verarbeitung starten",
-            "text": "Unser kostenloses Online-Tool optimiert die interne Struktur Ihres PDFs, um seine Dateigröße in Sekunden zu reduzieren."
+            "text": "Unser kostenloses Online-Tool komprimiert die Bilder in Ihrem PDF und räumt die interne Struktur auf, um die Dateigröße in Sekunden zu verringern."
           },
           {
             "title": "Herunterladen",
@@ -1589,7 +1569,7 @@
           },
           {
             "q": "Wie viel kleiner wird mein PDF?",
-            "a": "Das hängt von der Datei ab. Wir optimieren die interne Struktur des PDFs, um seine Größe zu reduzieren. PDFs, die noch nicht optimiert sind, können daher deutlich kleiner werden, während stark optimierte oder bildlastige PDFs weniger schrumpfen. Wir geben niemals eine Datei zurück, die größer als das Original ist."
+            "a": "Das hängt vom Inhalt ab. PDFs mit Fotos oder gescannten Seiten werden meist deutlich kleiner, oft um mehr als die Hälfte. PDFs, die fast nur Text enthalten, sind schon klein und schrumpfen nur wenig. Sie erhalten nie eine größere Datei als das Original."
           },
           {
             "q": "Ist der PDF-Kompressor kostenlos?",
@@ -1613,11 +1593,11 @@
           },
           {
             "q": "Leidet die Qualität?",
-            "a": "Wir optimieren die interne Struktur des PDFs, statt Bilder aggressiv neu zu komprimieren, sodass Text scharf bleibt und das Dokument weiterhin gut aussieht."
+            "a": "Text und Zeichnungen bleiben genauso scharf wie zuvor. Fotos und Scans werden mit einem kleinen Detailverlust komprimiert, der am Bildschirm oder im normalen Druck kaum auffällt."
           },
           {
             "q": "Warum ist mein PDF nicht viel kleiner geworden?",
-            "a": "Wenn Ihr PDF bereits optimiert ist oder vor allem aus hochauflösenden Bildern besteht, bleibt möglicherweise wenig zu entfernen. Dann geben wir das Original unverändert zurück statt einer größeren Datei."
+            "a": "Bei Dateien, die fast nur Text enthalten oder deren Bilder schon komprimiert sind, gibt es wenig zu entfernen. Lässt sich die Datei nicht verkleinern, erhalten Sie das Original unverändert zurück."
           },
           {
             "q": "Ändert das Komprimieren meine Originaldatei?",
@@ -1684,8 +1664,8 @@
         "heading": "Tipps und Grenzen",
         "items": [
           {
-            "title": "Am besten mit digitalen PDFs",
-            "text": "Das Werkzeug funktioniert am besten mit digitalen, textbasierten PDFs. Gescannte oder reine Bild-PDFs haben keine Textebene und lassen sich daher möglicherweise noch nicht konvertieren – OCR-Unterstützung ist geplant."
+            "title": "Wie stark es schrumpft",
+            "text": "PDFs mit Fotos und Scans werden am stärksten verkleinert. Reine Text-PDFs sind schon klein und ändern sich kaum."
           },
           {
             "title": "Dateigröße",
@@ -1694,10 +1674,6 @@
           {
             "title": "Ihre Dateien werden gelöscht",
             "text": "Hochgeladene Dateien werden bei der Übertragung verschlüsselt und innerhalb weniger Stunden automatisch von unseren Servern gelöscht."
-          },
-          {
-            "title": "Wie stark es schrumpft",
-            "text": "Die Ersparnis hängt von der Datei ab. Noch nicht optimierte PDFs können stark schrumpfen, während stark optimierte oder bildlastige PDFs weniger schrumpfen."
           }
         ]
       }
@@ -1705,7 +1681,7 @@
     "mdToPdf": {
       "slug": "md-to-pdf",
       "title": "Markdown in PDF – Kostenloser Online-MD-in-PDF-Konverter",
-      "metaDescription": "Wandeln Sie Markdown online kostenlos in PDF um. Verwandeln Sie .md-Dateien in Sekunden in ein sauberes, formatiertes PDF – ohne Installation, ohne Registrierung. Schnell und sicher.",
+      "metaDescription": "Wandeln Sie Markdown online kostenlos in PDF um. Verwandeln Sie .md-Dateien in Sekunden in ein sauberes, formatiertes PDF – ohne Installation, ohne Registrierung.",
       "h1": "Markdown KOSTENLOS in PDF umwandeln",
       "subtitle": "Verwandeln Sie Ihre Markdown-Dateien (.md) in Sekunden in ein sauberes, formatiertes PDF – kostenlos, online und sicher.",
       "uploader": {
@@ -1836,8 +1812,8 @@
         "heading": "Tipps und Grenzen",
         "items": [
           {
-            "title": "Am besten mit digitalen PDFs",
-            "text": "Das Werkzeug funktioniert am besten mit digitalen, textbasierten PDFs. Gescannte oder reine Bild-PDFs haben keine Textebene und lassen sich daher möglicherweise noch nicht konvertieren – OCR-Unterstützung ist geplant."
+            "title": "Was gerendert wird",
+            "text": "Überschriften, Fett und Kursiv, Inline- und Codeblöcke, Listen, Zitate, Linien und Links werden gerendert. Eingebettete Bilder und Tabellen werden vereinfacht, damit das Layout sauber bleibt."
           },
           {
             "title": "Dateigröße",
@@ -1846,10 +1822,6 @@
           {
             "title": "Ihre Dateien werden gelöscht",
             "text": "Hochgeladene Dateien werden bei der Übertragung verschlüsselt und innerhalb weniger Stunden automatisch von unseren Servern gelöscht."
-          },
-          {
-            "title": "Was gerendert wird",
-            "text": "Überschriften, Fett und Kursiv, Inline- und Codeblöcke, Listen, Zitate, Linien und Links werden gerendert. Eingebettete Bilder und Tabellen werden vereinfacht, damit das Layout sauber bleibt."
           }
         ]
       }
@@ -1857,7 +1829,7 @@
     "textToPdf": {
       "slug": "text-to-pdf",
       "title": "TXT in PDF – Kostenloser Online-Text-in-PDF-Konverter",
-      "metaDescription": "Wandeln Sie TXT online kostenlos in PDF um. Verwandeln Sie Textdateien (.txt) in Sekunden in ein sauberes, paginiertes PDF – ohne Installation, ohne Registrierung. Schnell und sicher.",
+      "metaDescription": "Wandeln Sie TXT online kostenlos in PDF um. Verwandeln Sie Textdateien (.txt) in Sekunden in ein sauberes, paginiertes PDF – ohne Installation, ohne Registrierung.",
       "h1": "TXT KOSTENLOS in PDF umwandeln",
       "subtitle": "Verwandeln Sie Textdateien (.txt) in Sekunden in ein sauberes, paginiertes PDF – kostenlos, online und sicher.",
       "uploader": {
@@ -1988,8 +1960,8 @@
         "heading": "Tipps und Grenzen",
         "items": [
           {
-            "title": "Am besten mit digitalen PDFs",
-            "text": "Das Werkzeug funktioniert am besten mit digitalen, textbasierten PDFs. Gescannte oder reine Bild-PDFs haben keine Textebene und lassen sich daher möglicherweise noch nicht konvertieren – OCR-Unterstützung ist geplant."
+            "title": "Klartext-Layout",
+            "text": "Zeilenumbrüche und Absätze bleiben erhalten und lange Zeilen werden umbrochen. Klartext hat keine Schriften oder Stile, das PDF verwendet daher eine saubere, lesbare Schrift."
           },
           {
             "title": "Dateigröße",
@@ -1998,10 +1970,6 @@
           {
             "title": "Ihre Dateien werden gelöscht",
             "text": "Hochgeladene Dateien werden bei der Übertragung verschlüsselt und innerhalb weniger Stunden automatisch von unseren Servern gelöscht."
-          },
-          {
-            "title": "Klartext-Layout",
-            "text": "Zeilenumbrüche und Absätze bleiben erhalten und lange Zeilen werden umbrochen. Klartext hat keine Schriften oder Stile, das PDF verwendet daher eine saubere, lesbare Schrift."
           }
         ]
       }
@@ -2009,7 +1977,7 @@
     "pdfToText": {
       "slug": "pdf-to-text",
       "title": "PDF in TXT – Kostenloser Online-PDF-in-Text-Konverter",
-      "metaDescription": "Wandeln Sie PDF online kostenlos in Text um. Extrahieren Sie den Text aus einem PDF in Sekunden in eine .txt-Datei – ohne Installation, ohne Registrierung. Schnell und sicher.",
+      "metaDescription": "Wandeln Sie PDF online kostenlos in Text um. Extrahieren Sie den Text aus einem PDF in Sekunden in eine .txt-Datei – ohne Installation, ohne Registrierung.",
       "h1": "PDF KOSTENLOS in Text umwandeln",
       "subtitle": "Extrahieren Sie den Text aus einem PDF in Sekunden in eine .txt-Datei – kostenlos, online und sicher.",
       "uploader": {
@@ -2144,16 +2112,16 @@
             "text": "Das Werkzeug funktioniert am besten mit digitalen, textbasierten PDFs. Gescannte oder reine Bild-PDFs haben keine Textebene und lassen sich daher möglicherweise noch nicht konvertieren – OCR-Unterstützung ist geplant."
           },
           {
+            "title": "Nur reiner Text",
+            "text": "Sie erhalten den lesbaren Text in Lesereihenfolge. Spalten, Tabellen und Formatierung lassen sich in einer .txt nicht erhalten, komplexe Layouts werden daher in Zeilen abgeflacht."
+          },
+          {
             "title": "Dateigröße",
             "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
             "title": "Ihre Dateien werden gelöscht",
             "text": "Hochgeladene Dateien werden bei der Übertragung verschlüsselt und innerhalb weniger Stunden automatisch von unseren Servern gelöscht."
-          },
-          {
-            "title": "Nur reiner Text",
-            "text": "Sie erhalten den lesbaren Text in Lesereihenfolge. Spalten, Tabellen und Formatierung lassen sich in einer .txt nicht erhalten, komplexe Layouts werden daher in Zeilen abgeflacht."
           }
         ]
       }
@@ -2161,7 +2129,7 @@
     "pdfToAutocad": {
       "slug": "pdf-to-autocad",
       "title": "PDF in AutoCAD – Kostenloser Online-PDF-in-DXF-Konverter",
-      "metaDescription": "Wandeln Sie PDF online kostenlos in AutoCAD um. Verwandeln Sie Vektor-PDFs in Sekunden in bearbeitbare DXF-Zeichnungen, die Sie in AutoCAD öffnen können – ohne Installation, ohne Registrierung. Schnell und sicher.",
+      "metaDescription": "Wandeln Sie PDF online kostenlos in AutoCAD um. Verwandeln Sie Vektor-PDFs in Sekunden in bearbeitbare DXF-Zeichnungen, die Sie in AutoCAD öffnen können.",
       "h1": "PDF KOSTENLOS in AutoCAD umwandeln",
       "subtitle": "Verwandeln Sie Vektor-PDFs in Sekunden in bearbeitbare AutoCAD-DXF-Zeichnungen – kostenlos, online und sicher.",
       "uploader": {
@@ -2292,8 +2260,8 @@
         "heading": "Tipps und Grenzen",
         "items": [
           {
-            "title": "Am besten mit digitalen PDFs",
-            "text": "Das Werkzeug funktioniert am besten mit digitalen, textbasierten PDFs. Gescannte oder reine Bild-PDFs haben keine Textebene und lassen sich daher möglicherweise noch nicht konvertieren – OCR-Unterstützung ist geplant."
+            "title": "Nur Vektor-PDFs",
+            "text": "Funktioniert mit Vektor-PDFs aus CAD- oder Design-Software. Gescannte oder reine Bild-PDFs sind Rasterbilder ohne Linien zum Extrahieren."
           },
           {
             "title": "Dateigröße",
@@ -2302,10 +2270,6 @@
           {
             "title": "Ihre Dateien werden gelöscht",
             "text": "Hochgeladene Dateien werden bei der Übertragung verschlüsselt und innerhalb weniger Stunden automatisch von unseren Servern gelöscht."
-          },
-          {
-            "title": "Nur Vektor-PDFs",
-            "text": "Funktioniert mit Vektor-PDFs aus CAD- oder Design-Software. Gescannte oder reine Bild-PDFs sind Rasterbilder ohne Linien zum Extrahieren."
           }
         ]
       }
@@ -2313,7 +2277,7 @@
     "rotatePdf": {
       "slug": "rotate-pdf",
       "title": "PDF drehen – Kostenloses Online-Tool zum Drehen von PDF",
-      "metaDescription": "Drehen Sie PDF-Seiten online kostenlos. Drehen Sie die Seiten eines PDFs in Sekunden um 90, 180 oder 270 Grad – ohne Installation, ohne Registrierung. Schnell und sicher.",
+      "metaDescription": "Drehen Sie PDF-Seiten online kostenlos. Drehen Sie die Seiten eines PDFs in Sekunden um 90, 180 oder 270 Grad – ohne Installation, ohne Registrierung.",
       "h1": "PDF KOSTENLOS drehen",
       "subtitle": "Drehen Sie die Seiten eines PDFs in Sekunden um 90, 180 oder 270 Grad – kostenlos, online und sicher.",
       "paramPlaceholder": "Drehwinkel: 90, 180 oder 270",
@@ -2445,8 +2409,8 @@
         "heading": "Tipps und Grenzen",
         "items": [
           {
-            "title": "Am besten mit digitalen PDFs",
-            "text": "Das Werkzeug funktioniert am besten mit digitalen, textbasierten PDFs. Gescannte oder reine Bild-PDFs haben keine Textebene und lassen sich daher möglicherweise noch nicht konvertieren – OCR-Unterstützung ist geplant."
+            "title": "Gilt für jede Seite",
+            "text": "Die gewählte Drehung wird auf alle Seiten des Dokuments angewendet. Geben Sie 90, 180 oder 270 Grad im Uhrzeigersinn ein."
           },
           {
             "title": "Dateigröße",
@@ -2455,10 +2419,6 @@
           {
             "title": "Ihre Dateien werden gelöscht",
             "text": "Hochgeladene Dateien werden bei der Übertragung verschlüsselt und innerhalb weniger Stunden automatisch von unseren Servern gelöscht."
-          },
-          {
-            "title": "Gilt für jede Seite",
-            "text": "Die gewählte Drehung wird auf alle Seiten des Dokuments angewendet. Geben Sie 90, 180 oder 270 Grad im Uhrzeigersinn ein."
           }
         ]
       }
@@ -2466,7 +2426,7 @@
     "flattenPdf": {
       "slug": "flatten-pdf",
       "title": "PDF glätten – Kostenloses Online-Tool zum Glätten von PDF",
-      "metaDescription": "Glätten Sie PDF-Dateien online kostenlos. Führen Sie Formularfelder und Anmerkungen in Sekunden in die Seite ein – ohne Installation, ohne Registrierung. Schnell und sicher.",
+      "metaDescription": "Glätten Sie PDF-Dateien online kostenlos. Führen Sie Formularfelder und Anmerkungen in Sekunden in die Seite ein – ohne Installation, ohne Registrierung.",
       "h1": "PDF KOSTENLOS glätten",
       "subtitle": "Führen Sie Formularfelder und Anmerkungen in die Seite ein, sodass Ihr PDF nicht bearbeitet werden kann – in Sekunden, kostenlos, online und sicher.",
       "uploader": {
@@ -2593,8 +2553,8 @@
         "heading": "Tipps und Grenzen",
         "items": [
           {
-            "title": "Am besten mit digitalen PDFs",
-            "text": "Das Werkzeug funktioniert am besten mit digitalen, textbasierten PDFs. Gescannte oder reine Bild-PDFs haben keine Textebene und lassen sich daher möglicherweise noch nicht konvertieren – OCR-Unterstützung ist geplant."
+            "title": "Was das Reduzieren bewirkt",
+            "text": "Interaktive Formularfelder werden in den Seiteninhalt eingebacken, sodass die angezeigten Werte sichtbar bleiben, aber nicht mehr geändert oder ausgefüllt werden können."
           },
           {
             "title": "Dateigröße",
@@ -2603,10 +2563,6 @@
           {
             "title": "Ihre Dateien werden gelöscht",
             "text": "Hochgeladene Dateien werden bei der Übertragung verschlüsselt und innerhalb weniger Stunden automatisch von unseren Servern gelöscht."
-          },
-          {
-            "title": "Was das Reduzieren bewirkt",
-            "text": "Interaktive Formularfelder werden in den Seiteninhalt eingebacken, sodass die angezeigten Werte sichtbar bleiben, aber nicht mehr geändert oder ausgefüllt werden können."
           }
         ]
       }
@@ -2614,7 +2570,7 @@
     "extractPages": {
       "slug": "extract-pages",
       "title": "PDF-Seiten extrahieren — Kostenloser PDF-Seitenextraktor online",
-      "metaDescription": "Extrahieren Sie Seiten aus einem PDF online kostenlos. Behalten Sie in Sekunden nur die benötigten Seiten – ohne Installation, ohne Registrierung. Schnell und sicher.",
+      "metaDescription": "Extrahieren Sie Seiten aus einem PDF online kostenlos. Behalten Sie in Sekunden nur die benötigten Seiten – ohne Installation, ohne Registrierung.",
       "h1": "PDF-Seiten KOSTENLOS extrahieren",
       "subtitle": "Behalten Sie in Sekunden nur die Seiten, die Sie aus einem PDF-Dokument auswählen – kostenlos, online und sicher.",
       "paramPlaceholder": "Zu behaltende Seiten, z. B. 1, 4, 8-10",
@@ -2742,8 +2698,8 @@
         "heading": "Tipps und Grenzen",
         "items": [
           {
-            "title": "Am besten mit digitalen PDFs",
-            "text": "Das Werkzeug funktioniert am besten mit digitalen, textbasierten PDFs. Gescannte oder reine Bild-PDFs haben keine Textebene und lassen sich daher möglicherweise noch nicht konvertieren – OCR-Unterstützung ist geplant."
+            "title": "So geben Sie Seiten an",
+            "text": "Geben Sie die zu behaltenden Seitenzahlen ab 1 ein, durch Kommas getrennt. Sie können einzelne Seiten und Bereiche mischen, zum Beispiel 1, 4, 8-10."
           },
           {
             "title": "Dateigröße",
@@ -2752,10 +2708,6 @@
           {
             "title": "Ihre Dateien werden gelöscht",
             "text": "Hochgeladene Dateien werden bei der Übertragung verschlüsselt und innerhalb weniger Stunden automatisch von unseren Servern gelöscht."
-          },
-          {
-            "title": "So geben Sie Seiten an",
-            "text": "Geben Sie die zu behaltenden Seitenzahlen ab 1 ein, durch Kommas getrennt. Sie können einzelne Seiten und Bereiche mischen, zum Beispiel 1, 4, 8-10."
           }
         ]
       }
@@ -2763,7 +2715,7 @@
     "watermarkPdf": {
       "slug": "watermark-pdf",
       "title": "PDF mit Wasserzeichen — Kostenloses PDF-Wasserzeichen-Tool online",
-      "metaDescription": "Fügen Sie einem PDF online kostenlos ein Wasserzeichen hinzu. Setzen Sie in Sekunden Text wie VERTRAULICH auf jede Seite – ohne Installation, ohne Registrierung. Schnell und sicher.",
+      "metaDescription": "Fügen Sie einem PDF online kostenlos ein Wasserzeichen hinzu. Setzen Sie in Sekunden Text wie VERTRAULICH auf jede Seite – ohne Installation, ohne Registrierung.",
       "h1": "PDF KOSTENLOS mit Wasserzeichen versehen",
       "subtitle": "Setzen Sie in Sekunden ein diagonales Text-Wasserzeichen auf jede Seite eines PDFs – kostenlos, online und sicher.",
       "paramPlaceholder": "Wasserzeichen-Text, z. B. VERTRAULICH",
@@ -2895,8 +2847,8 @@
         "heading": "Tipps und Grenzen",
         "items": [
           {
-            "title": "Am besten mit digitalen PDFs",
-            "text": "Das Werkzeug funktioniert am besten mit digitalen, textbasierten PDFs. Gescannte oder reine Bild-PDFs haben keine Textebene und lassen sich daher möglicherweise noch nicht konvertieren – OCR-Unterstützung ist geplant."
+            "title": "So sieht es aus",
+            "text": "Der Text wird diagonal in der Mitte jeder Seite in Hellgrau und halbtransparent platziert, sodass der darunterliegende Inhalt lesbar bleibt."
           },
           {
             "title": "Dateigröße",
@@ -2905,10 +2857,6 @@
           {
             "title": "Ihre Dateien werden gelöscht",
             "text": "Hochgeladene Dateien werden bei der Übertragung verschlüsselt und innerhalb weniger Stunden automatisch von unseren Servern gelöscht."
-          },
-          {
-            "title": "So sieht es aus",
-            "text": "Der Text wird diagonal in der Mitte jeder Seite in Hellgrau und halbtransparent platziert, sodass der darunterliegende Inhalt lesbar bleibt."
           }
         ]
       }
@@ -3047,8 +2995,8 @@
         "heading": "Tipps und Grenzen",
         "items": [
           {
-            "title": "Am besten mit digitalen PDFs",
-            "text": "Das Werkzeug funktioniert am besten mit digitalen, textbasierten PDFs. Gescannte oder reine Bild-PDFs haben keine Textebene und lassen sich daher möglicherweise noch nicht konvertieren – OCR-Unterstützung ist geplant."
+            "title": "Wo die Zahlen stehen",
+            "text": "Jede Seite erhält unten eine zentrierte Zahl, angezeigt als Position der Seite von der Gesamtzahl — zum Beispiel 3 / 12."
           },
           {
             "title": "Dateigröße",
@@ -3057,10 +3005,6 @@
           {
             "title": "Ihre Dateien werden gelöscht",
             "text": "Hochgeladene Dateien werden bei der Übertragung verschlüsselt und innerhalb weniger Stunden automatisch von unseren Servern gelöscht."
-          },
-          {
-            "title": "Wo die Zahlen stehen",
-            "text": "Jede Seite erhält unten eine zentrierte Zahl, angezeigt als Position der Seite von der Gesamtzahl — zum Beispiel 3 / 12."
           }
         ]
       }
@@ -3068,7 +3012,7 @@
     "pdfToJpg": {
       "slug": "pdf-to-jpg",
       "title": "PDF in JPG — Kostenloser PDF-zu-Bild-Konverter",
-      "metaDescription": "PDF online kostenlos in JPG umwandeln. Verwandeln Sie jede Seite eines PDFs in Sekunden in ein hochwertiges JPG-Bild, ohne Installation und ohne Anmeldung. Schnell und sicher.",
+      "metaDescription": "PDF online kostenlos in JPG umwandeln. Verwandeln Sie jede Seite eines PDFs in Sekunden in ein hochwertiges JPG-Bild, ohne Installation und ohne Anmeldung.",
       "h1": "PDF in JPG KOSTENLOS",
       "subtitle": "Verwandeln Sie jede Seite Ihres PDFs in Sekunden in ein hochwertiges JPG-Bild: kostenlos, online und sicher.",
       "uploader": {
@@ -3212,7 +3156,7 @@
     "pdfToPng": {
       "slug": "pdf-to-png",
       "title": "PDF in PNG — Kostenloser PDF-zu-Bild-Konverter",
-      "metaDescription": "PDF online kostenlos in PNG umwandeln. Verwandeln Sie jede Seite eines PDFs in Sekunden in ein scharfes, verlustfreies PNG-Bild, ohne Installation und ohne Anmeldung. Schnell und sicher.",
+      "metaDescription": "PDF online kostenlos in PNG umwandeln. Verwandeln Sie jede Seite eines PDFs in Sekunden in ein scharfes, verlustfreies PNG-Bild. Schnell und sicher.",
       "h1": "PDF in PNG KOSTENLOS",
       "subtitle": "Verwandeln Sie jede Seite Ihres PDFs in Sekunden in ein scharfes, verlustfreies PNG-Bild: kostenlos, online und sicher.",
       "uploader": {
@@ -3356,7 +3300,7 @@
     "extractImages": {
       "slug": "extract-images",
       "title": "Bilder aus PDF extrahieren — Kostenloser Bild-Extraktor",
-      "metaDescription": "Extrahieren Sie Bilder aus einem PDF online kostenlos. Holen Sie die originalen eingebetteten Fotos und Grafiken aus einem PDF in Sekunden, ohne Installation und ohne Anmeldung. Schnell und sicher.",
+      "metaDescription": "Extrahieren Sie Bilder aus einem PDF online kostenlos. Holen Sie die originalen eingebetteten Fotos und Grafiken aus einem PDF in Sekunden. Schnell und sicher.",
       "h1": "Bilder aus PDF extrahieren KOSTENLOS",
       "subtitle": "Holen Sie die originalen eingebetteten Fotos und Grafiken aus einem PDF in Sekunden: kostenlos, online und sicher.",
       "uploader": {
@@ -3500,7 +3444,7 @@
     "protectPdf": {
       "slug": "protect-pdf",
       "title": "PDF schützen — Kostenloser PDF-Passwortschutz",
-      "metaDescription": "Schützen Sie ein PDF online kostenlos mit Passwort. Fügen Sie ein Passwort hinzu, damit nur die von Ihnen bestimmten Personen Ihr PDF öffnen können, in Sekunden, ohne Installation und ohne Anmeldung. Schnell und sicher.",
+      "metaDescription": "Schützen Sie ein PDF online kostenlos mit Passwort. Fügen Sie ein Passwort hinzu, damit nur die von Ihnen bestimmten Personen Ihr PDF öffnen können.",
       "h1": "PDF schützen KOSTENLOS",
       "subtitle": "Fügen Sie ein Passwort hinzu, damit nur die Personen Ihres Vertrauens Ihr PDF öffnen können: kostenlos, online und sicher.",
       "paramPlaceholder": "Passwort wählen",
@@ -3645,7 +3589,7 @@
     "unlockPdf": {
       "slug": "unlock-pdf",
       "title": "PDF entsperren — Kostenloser PDF-Passwort-Entferner",
-      "metaDescription": "Entsperren Sie ein PDF online kostenlos. Entfernen Sie das Passwort aus einem PDF, dessen Passwort Sie bereits haben, in Sekunden, ohne Installation und ohne Anmeldung. Schnell und sicher.",
+      "metaDescription": "Entsperren Sie ein PDF online kostenlos. Entfernen Sie das Passwort aus einem PDF, dessen Passwort Sie bereits haben. Schnell und sicher.",
       "h1": "PDF entsperren KOSTENLOS",
       "subtitle": "Entfernen Sie das Passwort aus einem PDF, das Sie bereits öffnen können: kostenlos, online und sicher.",
       "paramPlaceholder": "Passwort des PDFs eingeben",

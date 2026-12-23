@@ -318,8 +318,8 @@
     },
     "pdfToExcel": {
       "slug": "pdf-to-excel",
-      "title": "Converter PDF para Excel — Conversor de PDF para Excel online grátis (XLSX)",
-      "metaDescription": "Converta PDF para Excel online de graça. Transforme arquivos PDF em planilhas XLSX editáveis em segundos, sem instalação nem cadastro. Conversão de arquivos rápida, precisa e segura em qualquer dispositivo.",
+      "title": "Converter PDF para Excel — grátis online",
+      "metaDescription": "Converta PDF para Excel online de graça. Transforme arquivos PDF em planilhas XLSX editáveis em segundos, sem instalação nem cadastro.",
       "h1": "Converta PDF para Excel GRÁTIS",
       "subtitle": "Transforme arquivos PDF em planilhas do Excel (XLSX) totalmente editáveis em segundos: grátis, online e seguro.",
       "uploader": {
@@ -458,24 +458,24 @@
             "text": "A ferramenta funciona melhor com PDFs digitais baseados em texto. PDFs digitalizados ou só de imagem não têm camada de texto, então podem não converter ainda; o suporte a OCR está planejado."
           },
           {
+            "title": "Tabelas complexas",
+            "text": "Tabelas muito complexas com células mescladas ou cabeçalhos aninhados podem precisar de um pequeno ajuste após a conversão."
+          },
+          {
             "title": "Tamanho do arquivo",
             "text": "Cada arquivo pode ter até 20 MB. Ao juntar vários PDFs, o total combinado pode chegar a 40 MB."
           },
           {
             "title": "Seus arquivos são excluídos",
             "text": "Os arquivos enviados são criptografados em trânsito e removidos automaticamente dos nossos servidores em algumas horas."
-          },
-          {
-            "title": "Tabelas complexas",
-            "text": "Tabelas muito complexas com células mescladas ou cabeçalhos aninhados podem precisar de um pequeno ajuste após a conversão."
           }
         ]
       }
     },
     "pdfToWord": {
       "slug": "pdf-to-word",
-      "title": "Converter PDF para Word — Conversor de PDF para Word online grátis (DOCX)",
-      "metaDescription": "Converta PDF para Word online de graça. Transforme arquivos PDF em documentos do Word (DOCX) editáveis em segundos, sem instalação nem cadastro. Rápido, preciso e seguro.",
+      "title": "Converter PDF para Word — grátis online",
+      "metaDescription": "Converta PDF para Word online de graça. Transforme arquivos PDF em documentos do Word (DOCX) editáveis em segundos, sem instalação nem cadastro.",
       "h1": "Converta PDF para Word GRÁTIS",
       "subtitle": "Transforme arquivos PDF em documentos do Word (DOCX) totalmente editáveis em segundos: grátis, online e seguro.",
       "uploader": {
@@ -614,23 +614,23 @@
             "text": "A ferramenta funciona melhor com PDFs digitais baseados em texto. PDFs digitalizados ou só de imagem não têm camada de texto, então podem não converter ainda; o suporte a OCR está planejado."
           },
           {
+            "title": "Fidelidade de formatação",
+            "text": "Documentos simples convertem com muita limpeza. Layouts densos em várias colunas, caixas de texto e fontes incomuns podem deslocar um pouco e precisar de um pequeno ajuste depois."
+          },
+          {
             "title": "Tamanho do arquivo",
             "text": "Cada arquivo pode ter até 20 MB. Ao juntar vários PDFs, o total combinado pode chegar a 40 MB."
           },
           {
             "title": "Seus arquivos são excluídos",
             "text": "Os arquivos enviados são criptografados em trânsito e removidos automaticamente dos nossos servidores em algumas horas."
-          },
-          {
-            "title": "Fidelidade de formatação",
-            "text": "Documentos simples convertem com muita limpeza. Layouts densos em várias colunas, caixas de texto e fontes incomuns podem deslocar um pouco e precisar de um pequeno ajuste depois."
           }
         ]
       }
     },
     "pdfToPpt": {
       "slug": "pdf-to-ppt",
-      "title": "Converter PDF para PowerPoint — Conversor de PDF para PPT online grátis (PPTX)",
+      "title": "Converter PDF para PowerPoint — grátis online",
       "metaDescription": "Converta PDF para PowerPoint online de graça. Transforme páginas de PDF em slides PPTX editáveis em segundos, sem instalação nem cadastro. Rápido, preciso e seguro.",
       "h1": "Converta PDF para PowerPoint GRÁTIS",
       "subtitle": "Transforme arquivos PDF em apresentações do PowerPoint (PPTX) editáveis em segundos: grátis, online e seguro.",
@@ -770,16 +770,16 @@
             "text": "A ferramenta funciona melhor com PDFs digitais baseados em texto. PDFs digitalizados ou só de imagem não têm camada de texto, então podem não converter ainda; o suporte a OCR está planejado."
           },
           {
+            "title": "O que é transferido",
+            "text": "O texto de cada página é colocado em seu próprio slide editável. Gráficos complexos e o posicionamento exato podem precisar de um pequeno ajuste depois."
+          },
+          {
             "title": "Tamanho do arquivo",
             "text": "Cada arquivo pode ter até 20 MB. Ao juntar vários PDFs, o total combinado pode chegar a 40 MB."
           },
           {
             "title": "Seus arquivos são excluídos",
             "text": "Os arquivos enviados são criptografados em trânsito e removidos automaticamente dos nossos servidores em algumas horas."
-          },
-          {
-            "title": "O que é transferido",
-            "text": "O texto de cada página é colocado em seu próprio slide editável. Gráficos complexos e o posicionamento exato podem precisar de um pequeno ajuste depois."
           }
         ]
       }
@@ -787,7 +787,7 @@
     "jpgToPdf": {
       "slug": "jpg-to-pdf",
       "title": "Converter JPG para PDF — Conversor de JPG para PDF online grátis",
-      "metaDescription": "Converta JPG para PDF online de graça. Transforme suas imagens JPG em um documento PDF em segundos, sem instalação nem cadastro. Rápido, seguro e funciona em qualquer dispositivo.",
+      "metaDescription": "Converta JPG para PDF online de graça. Transforme suas imagens JPG em um documento PDF em segundos, sem instalação nem cadastro.",
       "h1": "Converta JPG para PDF GRÁTIS",
       "subtitle": "Transforme suas imagens JPG em um documento PDF em segundos: grátis, online e seguro.",
       "uploader": {
@@ -918,8 +918,8 @@
         "heading": "Dicas e limitações",
         "items": [
           {
-            "title": "Melhor com PDFs digitais",
-            "text": "A ferramenta funciona melhor com PDFs digitais baseados em texto. PDFs digitalizados ou só de imagem não têm camada de texto, então podem não converter ainda; o suporte a OCR está planejado."
+            "title": "Qualidade da imagem",
+            "text": "Sua imagem é incorporada em qualidade total e redimensionada para caber na página sem distorção."
           },
           {
             "title": "Tamanho do arquivo",
@@ -928,10 +928,6 @@
           {
             "title": "Seus arquivos são excluídos",
             "text": "Os arquivos enviados são criptografados em trânsito e removidos automaticamente dos nossos servidores em algumas horas."
-          },
-          {
-            "title": "Qualidade da imagem",
-            "text": "Sua imagem é incorporada em qualidade total e redimensionada para caber na página sem distorção."
           }
         ]
       }
@@ -939,7 +935,7 @@
     "pngToPdf": {
       "slug": "png-to-pdf",
       "title": "Converter PNG para PDF — Conversor de PNG para PDF online grátis",
-      "metaDescription": "Converta PNG para PDF online de graça. Transforme suas imagens PNG em um documento PDF em segundos, sem instalação nem cadastro. Rápido, seguro e funciona em qualquer dispositivo.",
+      "metaDescription": "Converta PNG para PDF online de graça. Transforme suas imagens PNG em um documento PDF em segundos, sem instalação nem cadastro.",
       "h1": "Converta PNG para PDF GRÁTIS",
       "subtitle": "Transforme suas imagens PNG em um documento PDF em segundos: grátis, online e seguro.",
       "uploader": {
@@ -1070,8 +1066,8 @@
         "heading": "Dicas e limitações",
         "items": [
           {
-            "title": "Melhor com PDFs digitais",
-            "text": "A ferramenta funciona melhor com PDFs digitais baseados em texto. PDFs digitalizados ou só de imagem não têm camada de texto, então podem não converter ainda; o suporte a OCR está planejado."
+            "title": "Transparência",
+            "text": "A transparência do PNG é suportada: as áreas transparentes aparecem sobre um fundo de página branco e limpo no PDF."
           },
           {
             "title": "Tamanho do arquivo",
@@ -1080,10 +1076,6 @@
           {
             "title": "Seus arquivos são excluídos",
             "text": "Os arquivos enviados são criptografados em trânsito e removidos automaticamente dos nossos servidores em algumas horas."
-          },
-          {
-            "title": "Transparência",
-            "text": "A transparência do PNG é suportada: as áreas transparentes aparecem sobre um fundo de página branco e limpo no PDF."
           }
         ]
       }
@@ -1223,8 +1215,8 @@
         "heading": "Dicas e limitações",
         "items": [
           {
-            "title": "Melhor com PDFs digitais",
-            "text": "A ferramenta funciona melhor com PDFs digitais baseados em texto. PDFs digitalizados ou só de imagem não têm camada de texto, então podem não converter ainda; o suporte a OCR está planejado."
+            "title": "A ordem importa",
+            "text": "Os arquivos são unidos na ordem em que você os seleciona, então escolha-os na sequência em que quer que apareçam."
           },
           {
             "title": "Tamanho do arquivo",
@@ -1233,10 +1225,6 @@
           {
             "title": "Seus arquivos são excluídos",
             "text": "Os arquivos enviados são criptografados em trânsito e removidos automaticamente dos nossos servidores em algumas horas."
-          },
-          {
-            "title": "A ordem importa",
-            "text": "Os arquivos são unidos na ordem em que você os seleciona, então escolha-os na sequência em que quer que apareçam."
           }
         ]
       }
@@ -1375,8 +1363,8 @@
         "heading": "Dicas e limitações",
         "items": [
           {
-            "title": "Melhor com PDFs digitais",
-            "text": "A ferramenta funciona melhor com PDFs digitais baseados em texto. PDFs digitalizados ou só de imagem não têm camada de texto, então podem não converter ainda; o suporte a OCR está planejado."
+            "title": "O que você recebe",
+            "text": "Você recebe um arquivo ZIP com um PDF de página única por página (page-1.pdf, page-2.pdf e assim por diante)."
           },
           {
             "title": "Tamanho do arquivo",
@@ -1385,17 +1373,13 @@
           {
             "title": "Seus arquivos são excluídos",
             "text": "Os arquivos enviados são criptografados em trânsito e removidos automaticamente dos nossos servidores em algumas horas."
-          },
-          {
-            "title": "O que você recebe",
-            "text": "Você recebe um arquivo ZIP com um PDF de página única por página (page-1.pdf, page-2.pdf e assim por diante)."
           }
         ]
       }
     },
     "deletePdfPages": {
       "slug": "delete-pdf-pages",
-      "title": "Excluir páginas de PDF — Removedor de páginas de PDF online grátis",
+      "title": "Excluir páginas de PDF — grátis online",
       "metaDescription": "Exclua páginas de um PDF online de graça. Remova páginas específicas do seu PDF em segundos, sem instalação nem cadastro. Rápido e seguro.",
       "h1": "Exclua páginas de PDF GRÁTIS",
       "subtitle": "Remova páginas específicas de um documento PDF em segundos: grátis, online e seguro.",
@@ -1528,8 +1512,8 @@
         "heading": "Dicas e limitações",
         "items": [
           {
-            "title": "Melhor com PDFs digitais",
-            "text": "A ferramenta funciona melhor com PDFs digitais baseados em texto. PDFs digitalizados ou só de imagem não têm camada de texto, então podem não converter ainda; o suporte a OCR está planejado."
+            "title": "Como indicar as páginas",
+            "text": "Informe números de página começando em 1, separados por vírgulas. Você pode misturar páginas avulsas e intervalos, por exemplo 2, 5-7."
           },
           {
             "title": "Tamanho do arquivo",
@@ -1538,10 +1522,6 @@
           {
             "title": "Seus arquivos são excluídos",
             "text": "Os arquivos enviados são criptografados em trânsito e removidos automaticamente dos nossos servidores em algumas horas."
-          },
-          {
-            "title": "Como indicar as páginas",
-            "text": "Informe números de página começando em 1, separados por vírgulas. Você pode misturar páginas avulsas e intervalos, por exemplo 2, 5-7."
           }
         ]
       }
@@ -1572,7 +1552,7 @@
           },
           {
             "title": "Inicie o processamento",
-            "text": "Nossa ferramenta online gratuita otimiza a estrutura interna do seu PDF para reduzir o tamanho do arquivo em segundos."
+            "text": "Nossa ferramenta gratuita comprime as imagens do seu PDF e organiza a estrutura interna para reduzir o tamanho em segundos."
           },
           {
             "title": "Baixe",
@@ -1589,7 +1569,7 @@
           },
           {
             "q": "Quanto menor meu PDF vai ficar?",
-            "a": "Depende do arquivo. Otimizamos a estrutura interna do PDF para reduzir seu tamanho, então PDFs que ainda não estão otimizados podem diminuir bastante, enquanto PDFs muito otimizados ou com muitas imagens podem diminuir menos. Nunca devolvemos um arquivo maior que o original."
+            "a": "Depende do conteúdo. PDFs com fotos ou páginas digitalizadas costumam diminuir bastante, muitas vezes mais da metade. PDFs quase só de texto já são pequenos e diminuem pouco. Nunca devolvemos um arquivo maior que o original."
           },
           {
             "q": "O compressor de PDF é gratuito?",
@@ -1613,11 +1593,11 @@
           },
           {
             "q": "A qualidade vai cair?",
-            "a": "Otimizamos a estrutura interna do PDF em vez de recomprimir as imagens de forma agressiva, então o texto continua nítido e o documento continua com boa aparência."
+            "a": "Texto e desenhos continuam com a mesma nitidez. Fotos e digitalizações são comprimidas com uma pequena perda de detalhe, difícil de notar na tela ou na impressão comum."
           },
           {
             "q": "Por que meu PDF não diminuiu muito?",
-            "a": "Se o seu PDF já está otimizado ou é feito principalmente de imagens de alta resolução, pode sobrar pouco para remover. Nesse caso devolvemos o original sem alterações em vez de um arquivo maior."
+            "a": "Arquivos quase só de texto, ou com imagens já comprimidas, têm pouco a remover. Se não conseguirmos reduzir, você recebe o original sem alterações."
           },
           {
             "q": "Comprimir altera meu arquivo original?",
@@ -1684,8 +1664,8 @@
         "heading": "Dicas e limitações",
         "items": [
           {
-            "title": "Melhor com PDFs digitais",
-            "text": "A ferramenta funciona melhor com PDFs digitais baseados em texto. PDFs digitalizados ou só de imagem não têm camada de texto, então podem não converter ainda; o suporte a OCR está planejado."
+            "title": "Quanto reduz",
+            "text": "PDFs com fotos e digitalizações são os que mais diminuem. PDFs só de texto já são pequenos e mudam pouco."
           },
           {
             "title": "Tamanho do arquivo",
@@ -1694,10 +1674,6 @@
           {
             "title": "Seus arquivos são excluídos",
             "text": "Os arquivos enviados são criptografados em trânsito e removidos automaticamente dos nossos servidores em algumas horas."
-          },
-          {
-            "title": "Quanto reduz",
-            "text": "A economia depende do arquivo. PDFs que ainda não estão otimizados podem encolher bastante, enquanto os muito otimizados ou com muitas imagens encolhem menos."
           }
         ]
       }
@@ -1836,8 +1812,8 @@
         "heading": "Dicas e limitações",
         "items": [
           {
-            "title": "Melhor com PDFs digitais",
-            "text": "A ferramenta funciona melhor com PDFs digitais baseados em texto. PDFs digitalizados ou só de imagem não têm camada de texto, então podem não converter ainda; o suporte a OCR está planejado."
+            "title": "O que é renderizado",
+            "text": "Títulos, negrito e itálico, código em linha e em bloco, listas, citações, linhas e links são renderizados. Imagens e tabelas incorporadas são simplificadas para manter o layout limpo."
           },
           {
             "title": "Tamanho do arquivo",
@@ -1846,10 +1822,6 @@
           {
             "title": "Seus arquivos são excluídos",
             "text": "Os arquivos enviados são criptografados em trânsito e removidos automaticamente dos nossos servidores em algumas horas."
-          },
-          {
-            "title": "O que é renderizado",
-            "text": "Títulos, negrito e itálico, código em linha e em bloco, listas, citações, linhas e links são renderizados. Imagens e tabelas incorporadas são simplificadas para manter o layout limpo."
           }
         ]
       }
@@ -1988,8 +1960,8 @@
         "heading": "Dicas e limitações",
         "items": [
           {
-            "title": "Melhor com PDFs digitais",
-            "text": "A ferramenta funciona melhor com PDFs digitais baseados em texto. PDFs digitalizados ou só de imagem não têm camada de texto, então podem não converter ainda; o suporte a OCR está planejado."
+            "title": "Layout de texto simples",
+            "text": "Quebras de linha e parágrafos são mantidos, e linhas longas se ajustam à página. Texto simples não tem fontes nem estilos, então o PDF usa uma única fonte limpa e legível."
           },
           {
             "title": "Tamanho do arquivo",
@@ -1998,10 +1970,6 @@
           {
             "title": "Seus arquivos são excluídos",
             "text": "Os arquivos enviados são criptografados em trânsito e removidos automaticamente dos nossos servidores em algumas horas."
-          },
-          {
-            "title": "Layout de texto simples",
-            "text": "Quebras de linha e parágrafos são mantidos, e linhas longas se ajustam à página. Texto simples não tem fontes nem estilos, então o PDF usa uma única fonte limpa e legível."
           }
         ]
       }
@@ -2144,16 +2112,16 @@
             "text": "A ferramenta funciona melhor com PDFs digitais baseados em texto. PDFs digitalizados ou só de imagem não têm camada de texto, então podem não converter ainda; o suporte a OCR está planejado."
           },
           {
+            "title": "Apenas texto sem formatação",
+            "text": "Você recebe o texto legível em ordem de leitura. Colunas, tabelas e estilos não podem ser mantidos em um .txt, então layouts complexos são achatados em linhas."
+          },
+          {
             "title": "Tamanho do arquivo",
             "text": "Cada arquivo pode ter até 20 MB. Ao juntar vários PDFs, o total combinado pode chegar a 40 MB."
           },
           {
             "title": "Seus arquivos são excluídos",
             "text": "Os arquivos enviados são criptografados em trânsito e removidos automaticamente dos nossos servidores em algumas horas."
-          },
-          {
-            "title": "Apenas texto sem formatação",
-            "text": "Você recebe o texto legível em ordem de leitura. Colunas, tabelas e estilos não podem ser mantidos em um .txt, então layouts complexos são achatados em linhas."
           }
         ]
       }
@@ -2161,7 +2129,7 @@
     "pdfToAutocad": {
       "slug": "pdf-to-autocad",
       "title": "PDF para AutoCAD — Conversor de PDF para DXF online grátis",
-      "metaDescription": "Converta PDF para AutoCAD online de graça. Transforme PDFs vetoriais em desenhos DXF editáveis que você pode abrir no AutoCAD em segundos, sem instalação nem cadastro. Rápido e seguro.",
+      "metaDescription": "Converta PDF para AutoCAD online de graça. Transforme PDFs vetoriais em desenhos DXF editáveis que você pode abrir no AutoCAD em segundos. Rápido e seguro.",
       "h1": "Converta PDF para AutoCAD GRÁTIS",
       "subtitle": "Transforme PDFs vetoriais em desenhos DXF do AutoCAD editáveis em segundos: grátis, online e seguro.",
       "uploader": {
@@ -2292,8 +2260,8 @@
         "heading": "Dicas e limitações",
         "items": [
           {
-            "title": "Melhor com PDFs digitais",
-            "text": "A ferramenta funciona melhor com PDFs digitais baseados em texto. PDFs digitalizados ou só de imagem não têm camada de texto, então podem não converter ainda; o suporte a OCR está planejado."
+            "title": "Apenas PDFs vetoriais",
+            "text": "Funciona com PDFs vetoriais exportados de software CAD ou de design. PDFs digitalizados ou só de imagem são imagens rasterizadas sem linhas para extrair."
           },
           {
             "title": "Tamanho do arquivo",
@@ -2302,10 +2270,6 @@
           {
             "title": "Seus arquivos são excluídos",
             "text": "Os arquivos enviados são criptografados em trânsito e removidos automaticamente dos nossos servidores em algumas horas."
-          },
-          {
-            "title": "Apenas PDFs vetoriais",
-            "text": "Funciona com PDFs vetoriais exportados de software CAD ou de design. PDFs digitalizados ou só de imagem são imagens rasterizadas sem linhas para extrair."
           }
         ]
       }
@@ -2445,8 +2409,8 @@
         "heading": "Dicas e limitações",
         "items": [
           {
-            "title": "Melhor com PDFs digitais",
-            "text": "A ferramenta funciona melhor com PDFs digitais baseados em texto. PDFs digitalizados ou só de imagem não têm camada de texto, então podem não converter ainda; o suporte a OCR está planejado."
+            "title": "Aplica-se a todas as páginas",
+            "text": "A rotação escolhida é aplicada a todas as páginas do documento. Informe 90, 180 ou 270 graus no sentido horário."
           },
           {
             "title": "Tamanho do arquivo",
@@ -2455,10 +2419,6 @@
           {
             "title": "Seus arquivos são excluídos",
             "text": "Os arquivos enviados são criptografados em trânsito e removidos automaticamente dos nossos servidores em algumas horas."
-          },
-          {
-            "title": "Aplica-se a todas as páginas",
-            "text": "A rotação escolhida é aplicada a todas as páginas do documento. Informe 90, 180 ou 270 graus no sentido horário."
           }
         ]
       }
@@ -2593,8 +2553,8 @@
         "heading": "Dicas e limitações",
         "items": [
           {
-            "title": "Melhor com PDFs digitais",
-            "text": "A ferramenta funciona melhor com PDFs digitais baseados em texto. PDFs digitalizados ou só de imagem não têm camada de texto, então podem não converter ainda; o suporte a OCR está planejado."
+            "title": "O que o achatamento faz",
+            "text": "Os campos de formulário interativos são fixados no conteúdo da página, então os valores que você vê continuam visíveis, mas não podem mais ser alterados ou preenchidos."
           },
           {
             "title": "Tamanho do arquivo",
@@ -2603,10 +2563,6 @@
           {
             "title": "Seus arquivos são excluídos",
             "text": "Os arquivos enviados são criptografados em trânsito e removidos automaticamente dos nossos servidores em algumas horas."
-          },
-          {
-            "title": "O que o achatamento faz",
-            "text": "Os campos de formulário interativos são fixados no conteúdo da página, então os valores que você vê continuam visíveis, mas não podem mais ser alterados ou preenchidos."
           }
         ]
       }
@@ -2742,8 +2698,8 @@
         "heading": "Dicas e limitações",
         "items": [
           {
-            "title": "Melhor com PDFs digitais",
-            "text": "A ferramenta funciona melhor com PDFs digitais baseados em texto. PDFs digitalizados ou só de imagem não têm camada de texto, então podem não converter ainda; o suporte a OCR está planejado."
+            "title": "Como indicar as páginas",
+            "text": "Informe os números de página a manter, começando em 1, separados por vírgulas. Você pode misturar páginas avulsas e intervalos, por exemplo 1, 4, 8-10."
           },
           {
             "title": "Tamanho do arquivo",
@@ -2752,17 +2708,13 @@
           {
             "title": "Seus arquivos são excluídos",
             "text": "Os arquivos enviados são criptografados em trânsito e removidos automaticamente dos nossos servidores em algumas horas."
-          },
-          {
-            "title": "Como indicar as páginas",
-            "text": "Informe os números de página a manter, começando em 1, separados por vírgulas. Você pode misturar páginas avulsas e intervalos, por exemplo 1, 4, 8-10."
           }
         ]
       }
     },
     "watermarkPdf": {
       "slug": "watermark-pdf",
-      "title": "Marca d'água em PDF — Ferramenta de marca d'água PDF online grátis",
+      "title": "Marca d'água em PDF — grátis online",
       "metaDescription": "Adicione uma marca d'água a um PDF online de graça. Carimbe texto como CONFIDENCIAL em todas as páginas em segundos, sem instalação nem cadastro. Rápido e seguro.",
       "h1": "Adicione uma marca d'água a um PDF GRÁTIS",
       "subtitle": "Carimbe uma marca d'água de texto na diagonal em todas as páginas de um PDF em segundos: grátis, online e seguro.",
@@ -2895,8 +2847,8 @@
         "heading": "Dicas e limitações",
         "items": [
           {
-            "title": "Melhor com PDFs digitais",
-            "text": "A ferramenta funciona melhor com PDFs digitais baseados em texto. PDFs digitalizados ou só de imagem não têm camada de texto, então podem não converter ainda; o suporte a OCR está planejado."
+            "title": "Como fica",
+            "text": "O texto é colocado na diagonal no centro de cada página, em cinza claro e semitransparente, para que o conteúdo embaixo continue legível."
           },
           {
             "title": "Tamanho do arquivo",
@@ -2905,10 +2857,6 @@
           {
             "title": "Seus arquivos são excluídos",
             "text": "Os arquivos enviados são criptografados em trânsito e removidos automaticamente dos nossos servidores em algumas horas."
-          },
-          {
-            "title": "Como fica",
-            "text": "O texto é colocado na diagonal no centro de cada página, em cinza claro e semitransparente, para que o conteúdo embaixo continue legível."
           }
         ]
       }
@@ -3047,8 +2995,8 @@
         "heading": "Dicas e limitações",
         "items": [
           {
-            "title": "Melhor com PDFs digitais",
-            "text": "A ferramenta funciona melhor com PDFs digitais baseados em texto. PDFs digitalizados ou só de imagem não têm camada de texto, então podem não converter ainda; o suporte a OCR está planejado."
+            "title": "Onde os números ficam",
+            "text": "Cada página recebe um número centralizado na parte inferior, mostrado como a posição da página em relação ao total, por exemplo 3 / 12."
           },
           {
             "title": "Tamanho do arquivo",
@@ -3057,10 +3005,6 @@
           {
             "title": "Seus arquivos são excluídos",
             "text": "Os arquivos enviados são criptografados em trânsito e removidos automaticamente dos nossos servidores em algumas horas."
-          },
-          {
-            "title": "Onde os números ficam",
-            "text": "Cada página recebe um número centralizado na parte inferior, mostrado como a posição da página em relação ao total, por exemplo 3 / 12."
           }
         ]
       }
@@ -3068,7 +3012,7 @@
     "pdfToJpg": {
       "slug": "pdf-to-jpg",
       "title": "PDF para JPG — Conversor de PDF em imagem grátis",
-      "metaDescription": "Converta PDF para JPG online grátis. Transforme cada página de um PDF em uma imagem JPG de alta qualidade em segundos, sem instalar nada nem se cadastrar. Rápido e seguro.",
+      "metaDescription": "Converta PDF para JPG online grátis. Transforme cada página de um PDF em uma imagem JPG de alta qualidade em segundos, sem instalar nada nem se cadastrar.",
       "h1": "PDF para JPG GRÁTIS",
       "subtitle": "Transforme cada página do seu PDF em uma imagem JPG de alta qualidade em segundos: grátis, online e seguro.",
       "uploader": {
@@ -3212,7 +3156,7 @@
     "pdfToPng": {
       "slug": "pdf-to-png",
       "title": "PDF para PNG — Conversor de PDF em imagem grátis",
-      "metaDescription": "Converta PDF para PNG online grátis. Transforme cada página de um PDF em uma imagem PNG nítida e sem perdas em segundos, sem instalar nada nem se cadastrar. Rápido e seguro.",
+      "metaDescription": "Converta PDF para PNG online grátis. Transforme cada página de um PDF em uma imagem PNG nítida e sem perdas em segundos, sem instalar nada nem se cadastrar.",
       "h1": "PDF para PNG GRÁTIS",
       "subtitle": "Transforme cada página do seu PDF em uma imagem PNG nítida e sem perdas em segundos: grátis, online e seguro.",
       "uploader": {
@@ -3500,7 +3444,7 @@
     "protectPdf": {
       "slug": "protect-pdf",
       "title": "Proteger PDF — Proteção de PDF com senha grátis",
-      "metaDescription": "Proteja um PDF com senha online grátis. Adicione uma senha para que só quem você decidir possa abrir seu PDF, em segundos, sem instalar nada nem se cadastrar. Rápido e seguro.",
+      "metaDescription": "Proteja um PDF com senha online grátis. Adicione uma senha para que só quem você decidir possa abrir seu PDF, em segundos, sem instalar nada nem se cadastrar.",
       "h1": "Proteger PDF GRÁTIS",
       "subtitle": "Adicione uma senha para que só pessoas de confiança possam abrir seu PDF: grátis, online e seguro.",
       "paramPlaceholder": "Escolha uma senha",

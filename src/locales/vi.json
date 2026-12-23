@@ -318,8 +318,8 @@
     },
     "pdfToExcel": {
       "slug": "pdf-to-excel",
-      "title": "Chuyển đổi PDF sang Excel – Trình chuyển đổi PDF sang Excel trực tuyến miễn phí (XLSX)",
-      "metaDescription": "Chuyển đổi PDF sang Excel trực tuyến miễn phí. Biến tệp PDF thành bảng tính XLSX có thể chỉnh sửa trong vài giây – không cần cài đặt, không cần đăng ký. Chuyển đổi tệp nhanh chóng, chính xác và an toàn trên mọi thiết bị.",
+      "title": "Chuyển đổi PDF sang Excel — miễn phí trực tuyến",
+      "metaDescription": "Chuyển đổi PDF sang Excel trực tuyến miễn phí. Biến tệp PDF thành bảng tính XLSX có thể chỉnh sửa trong vài giây – không cần cài đặt, không cần đăng ký.",
       "h1": "Chuyển đổi PDF sang Excel MIỄN PHÍ",
       "subtitle": "Biến tệp PDF thành bảng tính Excel (XLSX) có thể chỉnh sửa hoàn toàn trong vài giây – miễn phí, trực tuyến và an toàn.",
       "uploader": {
@@ -458,24 +458,24 @@
             "text": "Công cụ hoạt động tốt nhất với PDF kỹ thuật số dựa trên văn bản. PDF được quét hoặc chỉ có ảnh không có lớp văn bản, nên có thể chưa chuyển đổi được — tính năng OCR đang được lên kế hoạch."
           },
           {
+            "title": "Bảng phức tạp",
+            "text": "Các bảng rất phức tạp với ô được gộp hoặc tiêu đề lồng nhau có thể cần chỉnh sửa đôi chút sau khi chuyển đổi."
+          },
+          {
             "title": "Kích thước tệp",
             "text": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
           },
           {
             "title": "Tệp của bạn được xóa",
             "text": "Các tệp đã tải lên được mã hóa khi truyền và tự động xóa khỏi máy chủ của chúng tôi trong vài giờ."
-          },
-          {
-            "title": "Bảng phức tạp",
-            "text": "Các bảng rất phức tạp với ô được gộp hoặc tiêu đề lồng nhau có thể cần chỉnh sửa đôi chút sau khi chuyển đổi."
           }
         ]
       }
     },
     "pdfToWord": {
       "slug": "pdf-to-word",
-      "title": "Chuyển đổi PDF sang Word – Trình chuyển đổi PDF sang Word trực tuyến miễn phí (DOCX)",
-      "metaDescription": "Chuyển đổi PDF sang Word trực tuyến miễn phí. Biến tệp PDF thành tài liệu Word (DOCX) có thể chỉnh sửa trong vài giây – không cần cài đặt, không cần đăng ký. Nhanh chóng, chính xác và an toàn.",
+      "title": "Chuyển đổi PDF sang Word — miễn phí trực tuyến",
+      "metaDescription": "Chuyển đổi PDF sang Word trực tuyến miễn phí. Biến tệp PDF thành tài liệu Word (DOCX) có thể chỉnh sửa trong vài giây – không cần cài đặt, không cần đăng ký.",
       "h1": "Chuyển đổi PDF sang Word MIỄN PHÍ",
       "subtitle": "Biến tệp PDF thành tài liệu Word (DOCX) có thể chỉnh sửa hoàn toàn trong vài giây – miễn phí, trực tuyến và an toàn.",
       "uploader": {
@@ -614,24 +614,24 @@
             "text": "Công cụ hoạt động tốt nhất với PDF kỹ thuật số dựa trên văn bản. PDF được quét hoặc chỉ có ảnh không có lớp văn bản, nên có thể chưa chuyển đổi được — tính năng OCR đang được lên kế hoạch."
           },
           {
+            "title": "Độ trung thực định dạng",
+            "text": "Tài liệu đơn giản chuyển đổi rất gọn gàng. Bố cục nhiều cột dày đặc, hộp văn bản và phông chữ không phổ biến có thể xê dịch đôi chút và cần chỉnh lại nhanh sau đó."
+          },
+          {
             "title": "Kích thước tệp",
             "text": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
           },
           {
             "title": "Tệp của bạn được xóa",
             "text": "Các tệp đã tải lên được mã hóa khi truyền và tự động xóa khỏi máy chủ của chúng tôi trong vài giờ."
-          },
-          {
-            "title": "Độ trung thực định dạng",
-            "text": "Tài liệu đơn giản chuyển đổi rất gọn gàng. Bố cục nhiều cột dày đặc, hộp văn bản và phông chữ không phổ biến có thể xê dịch đôi chút và cần chỉnh lại nhanh sau đó."
           }
         ]
       }
     },
     "pdfToPpt": {
       "slug": "pdf-to-ppt",
-      "title": "Chuyển đổi PDF sang PowerPoint – Trình chuyển đổi PDF sang PPT trực tuyến miễn phí (PPTX)",
-      "metaDescription": "Chuyển đổi PDF sang PowerPoint trực tuyến miễn phí. Biến trang PDF thành slide PPTX có thể chỉnh sửa trong vài giây – không cần cài đặt, không cần đăng ký. Nhanh chóng, chính xác và an toàn.",
+      "title": "Chuyển đổi PDF sang PowerPoint — miễn phí trực tuyến",
+      "metaDescription": "Chuyển đổi PDF sang PowerPoint trực tuyến miễn phí. Biến trang PDF thành slide PPTX có thể chỉnh sửa trong vài giây – không cần cài đặt, không cần đăng ký.",
       "h1": "Chuyển đổi PDF sang PowerPoint MIỄN PHÍ",
       "subtitle": "Biến tệp PDF thành bài thuyết trình PowerPoint (PPTX) có thể chỉnh sửa trong vài giây – miễn phí, trực tuyến và an toàn.",
       "uploader": {
@@ -770,24 +770,24 @@
             "text": "Công cụ hoạt động tốt nhất với PDF kỹ thuật số dựa trên văn bản. PDF được quét hoặc chỉ có ảnh không có lớp văn bản, nên có thể chưa chuyển đổi được — tính năng OCR đang được lên kế hoạch."
           },
           {
+            "title": "Những gì được chuyển sang",
+            "text": "Văn bản của mỗi trang được đặt trên trang chiếu riêng có thể chỉnh sửa. Đồ họa phức tạp và vị trí chính xác có thể cần chỉnh nhẹ sau đó."
+          },
+          {
             "title": "Kích thước tệp",
             "text": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
           },
           {
             "title": "Tệp của bạn được xóa",
             "text": "Các tệp đã tải lên được mã hóa khi truyền và tự động xóa khỏi máy chủ của chúng tôi trong vài giờ."
-          },
-          {
-            "title": "Những gì được chuyển sang",
-            "text": "Văn bản của mỗi trang được đặt trên trang chiếu riêng có thể chỉnh sửa. Đồ họa phức tạp và vị trí chính xác có thể cần chỉnh nhẹ sau đó."
           }
         ]
       }
     },
     "jpgToPdf": {
       "slug": "jpg-to-pdf",
-      "title": "Chuyển đổi JPG sang PDF – Trình chuyển đổi JPG sang PDF trực tuyến miễn phí",
-      "metaDescription": "Chuyển đổi JPG sang PDF trực tuyến miễn phí. Biến hình ảnh JPG của bạn thành tài liệu PDF trong vài giây – không cần cài đặt, không cần đăng ký. Nhanh chóng, an toàn và hoạt động trên mọi thiết bị.",
+      "title": "Chuyển đổi JPG sang PDF — miễn phí trực tuyến",
+      "metaDescription": "Chuyển đổi JPG sang PDF trực tuyến miễn phí. Biến hình ảnh JPG của bạn thành tài liệu PDF trong vài giây – không cần cài đặt, không cần đăng ký.",
       "h1": "Chuyển đổi JPG sang PDF MIỄN PHÍ",
       "subtitle": "Biến hình ảnh JPG của bạn thành tài liệu PDF trong vài giây – miễn phí, trực tuyến và an toàn.",
       "uploader": {
@@ -918,8 +918,8 @@
         "heading": "Mẹo và hạn chế",
         "items": [
           {
-            "title": "Tốt nhất với PDF kỹ thuật số",
-            "text": "Công cụ hoạt động tốt nhất với PDF kỹ thuật số dựa trên văn bản. PDF được quét hoặc chỉ có ảnh không có lớp văn bản, nên có thể chưa chuyển đổi được — tính năng OCR đang được lên kế hoạch."
+            "title": "Chất lượng ảnh",
+            "text": "Ảnh của bạn được nhúng ở chất lượng đầy đủ và co giãn vừa trang mà không méo."
           },
           {
             "title": "Kích thước tệp",
@@ -928,18 +928,14 @@
           {
             "title": "Tệp của bạn được xóa",
             "text": "Các tệp đã tải lên được mã hóa khi truyền và tự động xóa khỏi máy chủ của chúng tôi trong vài giờ."
-          },
-          {
-            "title": "Chất lượng ảnh",
-            "text": "Ảnh của bạn được nhúng ở chất lượng đầy đủ và co giãn vừa trang mà không méo."
           }
         ]
       }
     },
     "pngToPdf": {
       "slug": "png-to-pdf",
-      "title": "Chuyển đổi PNG sang PDF – Trình chuyển đổi PNG sang PDF trực tuyến miễn phí",
-      "metaDescription": "Chuyển đổi PNG sang PDF trực tuyến miễn phí. Biến hình ảnh PNG của bạn thành tài liệu PDF trong vài giây – không cần cài đặt, không cần đăng ký. Nhanh chóng, an toàn và hoạt động trên mọi thiết bị.",
+      "title": "Chuyển đổi PNG sang PDF — miễn phí trực tuyến",
+      "metaDescription": "Chuyển đổi PNG sang PDF trực tuyến miễn phí. Biến hình ảnh PNG của bạn thành tài liệu PDF trong vài giây – không cần cài đặt, không cần đăng ký.",
       "h1": "Chuyển đổi PNG sang PDF MIỄN PHÍ",
       "subtitle": "Biến hình ảnh PNG của bạn thành tài liệu PDF trong vài giây – miễn phí, trực tuyến và an toàn.",
       "uploader": {
@@ -1070,8 +1066,8 @@
         "heading": "Mẹo và hạn chế",
         "items": [
           {
-            "title": "Tốt nhất với PDF kỹ thuật số",
-            "text": "Công cụ hoạt động tốt nhất với PDF kỹ thuật số dựa trên văn bản. PDF được quét hoặc chỉ có ảnh không có lớp văn bản, nên có thể chưa chuyển đổi được — tính năng OCR đang được lên kế hoạch."
+            "title": "Độ trong suốt",
+            "text": "Độ trong suốt của PNG được hỗ trợ — các vùng trong suốt hiển thị trên nền trang trắng sạch trong PDF."
           },
           {
             "title": "Kích thước tệp",
@@ -1080,10 +1076,6 @@
           {
             "title": "Tệp của bạn được xóa",
             "text": "Các tệp đã tải lên được mã hóa khi truyền và tự động xóa khỏi máy chủ của chúng tôi trong vài giờ."
-          },
-          {
-            "title": "Độ trong suốt",
-            "text": "Độ trong suốt của PNG được hỗ trợ — các vùng trong suốt hiển thị trên nền trang trắng sạch trong PDF."
           }
         ]
       }
@@ -1223,8 +1215,8 @@
         "heading": "Mẹo và hạn chế",
         "items": [
           {
-            "title": "Tốt nhất với PDF kỹ thuật số",
-            "text": "Công cụ hoạt động tốt nhất với PDF kỹ thuật số dựa trên văn bản. PDF được quét hoặc chỉ có ảnh không có lớp văn bản, nên có thể chưa chuyển đổi được — tính năng OCR đang được lên kế hoạch."
+            "title": "Thứ tự quan trọng",
+            "text": "Các tệp được gộp theo thứ tự bạn chọn, vì vậy hãy chọn chúng theo trình tự bạn muốn chúng xuất hiện."
           },
           {
             "title": "Kích thước tệp",
@@ -1233,10 +1225,6 @@
           {
             "title": "Tệp của bạn được xóa",
             "text": "Các tệp đã tải lên được mã hóa khi truyền và tự động xóa khỏi máy chủ của chúng tôi trong vài giờ."
-          },
-          {
-            "title": "Thứ tự quan trọng",
-            "text": "Các tệp được gộp theo thứ tự bạn chọn, vì vậy hãy chọn chúng theo trình tự bạn muốn chúng xuất hiện."
           }
         ]
       }
@@ -1375,8 +1363,8 @@
         "heading": "Mẹo và hạn chế",
         "items": [
           {
-            "title": "Tốt nhất với PDF kỹ thuật số",
-            "text": "Công cụ hoạt động tốt nhất với PDF kỹ thuật số dựa trên văn bản. PDF được quét hoặc chỉ có ảnh không có lớp văn bản, nên có thể chưa chuyển đổi được — tính năng OCR đang được lên kế hoạch."
+            "title": "Bạn nhận được gì",
+            "text": "Bạn nhận được một tệp ZIP chứa mỗi trang là một PDF một trang (page-1.pdf, page-2.pdf, v.v.)."
           },
           {
             "title": "Kích thước tệp",
@@ -1385,10 +1373,6 @@
           {
             "title": "Tệp của bạn được xóa",
             "text": "Các tệp đã tải lên được mã hóa khi truyền và tự động xóa khỏi máy chủ của chúng tôi trong vài giờ."
-          },
-          {
-            "title": "Bạn nhận được gì",
-            "text": "Bạn nhận được một tệp ZIP chứa mỗi trang là một PDF một trang (page-1.pdf, page-2.pdf, v.v.)."
           }
         ]
       }
@@ -1528,8 +1512,8 @@
         "heading": "Mẹo và hạn chế",
         "items": [
           {
-            "title": "Tốt nhất với PDF kỹ thuật số",
-            "text": "Công cụ hoạt động tốt nhất với PDF kỹ thuật số dựa trên văn bản. PDF được quét hoặc chỉ có ảnh không có lớp văn bản, nên có thể chưa chuyển đổi được — tính năng OCR đang được lên kế hoạch."
+            "title": "Cách chỉ định trang",
+            "text": "Nhập số trang bắt đầu từ 1, cách nhau bằng dấu phẩy. Bạn có thể trộn trang đơn và dải, ví dụ 2, 5-7."
           },
           {
             "title": "Kích thước tệp",
@@ -1538,10 +1522,6 @@
           {
             "title": "Tệp của bạn được xóa",
             "text": "Các tệp đã tải lên được mã hóa khi truyền và tự động xóa khỏi máy chủ của chúng tôi trong vài giờ."
-          },
-          {
-            "title": "Cách chỉ định trang",
-            "text": "Nhập số trang bắt đầu từ 1, cách nhau bằng dấu phẩy. Bạn có thể trộn trang đơn và dải, ví dụ 2, 5-7."
           }
         ]
       }
@@ -1572,7 +1552,7 @@
           },
           {
             "title": "Bắt đầu xử lý",
-            "text": "Công cụ trực tuyến miễn phí của chúng tôi tối ưu hóa cấu trúc bên trong của PDF để giảm kích thước tệp trong vài giây."
+            "text": "Công cụ miễn phí của chúng tôi nén hình ảnh trong PDF và sắp xếp lại cấu trúc bên trong để giảm dung lượng tệp trong vài giây."
           },
           {
             "title": "Tải xuống",
@@ -1589,7 +1569,7 @@
           },
           {
             "q": "PDF của tôi sẽ nhỏ hơn bao nhiêu?",
-            "a": "Điều đó phụ thuộc vào tệp. Chúng tôi tối ưu hóa cấu trúc bên trong của PDF để giảm kích thước của nó, vì vậy các tệp PDF chưa được tối ưu hóa có thể thu nhỏ đáng kể, trong khi các tệp PDF đã được tối ưu hóa cao hoặc nhiều hình ảnh có thể thu nhỏ ít hơn. Chúng tôi không bao giờ trả về tệp lớn hơn tệp gốc."
+            "a": "Tùy vào nội dung. PDF có ảnh hoặc trang quét thường giảm nhiều, thường hơn một nửa. PDF chủ yếu là chữ vốn đã nhỏ nên chỉ giảm chút ít. Chúng tôi không bao giờ trả lại tệp lớn hơn bản gốc."
           },
           {
             "q": "Công cụ nén PDF có miễn phí không?",
@@ -1613,11 +1593,11 @@
           },
           {
             "q": "Chất lượng có giảm không?",
-            "a": "Chúng tôi tối ưu cấu trúc bên trong của PDF thay vì nén lại ảnh một cách quá mạnh, nên chữ vẫn sắc nét và tài liệu vẫn trông đúng."
+            "a": "Chữ và hình vẽ vẫn sắc nét như cũ. Ảnh và trang quét được nén với một chút mất chi tiết, khó nhận ra trên màn hình hay khi in thông thường."
           },
           {
             "q": "Vì sao PDF của tôi không nhỏ đi nhiều?",
-            "a": "Nếu PDF của bạn đã được tối ưu hoặc chủ yếu là ảnh độ phân giải cao, có thể còn rất ít thứ để loại bỏ. Khi đó chúng tôi trả lại bản gốc không đổi thay vì một tệp lớn hơn."
+            "a": "Tệp chủ yếu là chữ, hoặc có ảnh đã được nén sẵn, không còn nhiều để giảm. Nếu không thể làm nhỏ hơn, bạn nhận lại tệp gốc nguyên vẹn."
           },
           {
             "q": "Nén có thay đổi tệp gốc của tôi không?",
@@ -1684,8 +1664,8 @@
         "heading": "Mẹo và hạn chế",
         "items": [
           {
-            "title": "Tốt nhất với PDF kỹ thuật số",
-            "text": "Công cụ hoạt động tốt nhất với PDF kỹ thuật số dựa trên văn bản. PDF được quét hoặc chỉ có ảnh không có lớp văn bản, nên có thể chưa chuyển đổi được — tính năng OCR đang được lên kế hoạch."
+            "title": "Thu nhỏ được bao nhiêu",
+            "text": "PDF có ảnh và trang quét giảm nhiều nhất. PDF chỉ có chữ vốn đã nhỏ nên ít thay đổi."
           },
           {
             "title": "Kích thước tệp",
@@ -1694,18 +1674,14 @@
           {
             "title": "Tệp của bạn được xóa",
             "text": "Các tệp đã tải lên được mã hóa khi truyền và tự động xóa khỏi máy chủ của chúng tôi trong vài giờ."
-          },
-          {
-            "title": "Thu nhỏ được bao nhiêu",
-            "text": "Mức tiết kiệm tùy vào tệp. PDF chưa được tối ưu có thể nhỏ đi nhiều, còn PDF đã tối ưu kỹ hoặc nhiều ảnh thì nhỏ đi ít hơn."
           }
         ]
       }
     },
     "mdToPdf": {
       "slug": "md-to-pdf",
-      "title": "Markdown sang PDF – Trình chuyển đổi MD sang PDF trực tuyến miễn phí",
-      "metaDescription": "Chuyển đổi Markdown sang PDF trực tuyến miễn phí. Biến tệp .md thành PDF gọn gàng, có định dạng trong vài giây – không cần cài đặt, không cần đăng ký. Nhanh chóng và an toàn.",
+      "title": "Markdown sang PDF — miễn phí trực tuyến",
+      "metaDescription": "Chuyển đổi Markdown sang PDF trực tuyến miễn phí. Biến tệp .md thành PDF gọn gàng, có định dạng trong vài giây – không cần cài đặt, không cần đăng ký.",
       "h1": "Chuyển đổi Markdown sang PDF MIỄN PHÍ",
       "subtitle": "Biến tệp Markdown (.md) của bạn thành PDF gọn gàng, có định dạng trong vài giây – miễn phí, trực tuyến và an toàn.",
       "uploader": {
@@ -1836,8 +1812,8 @@
         "heading": "Mẹo và hạn chế",
         "items": [
           {
-            "title": "Tốt nhất với PDF kỹ thuật số",
-            "text": "Công cụ hoạt động tốt nhất với PDF kỹ thuật số dựa trên văn bản. PDF được quét hoặc chỉ có ảnh không có lớp văn bản, nên có thể chưa chuyển đổi được — tính năng OCR đang được lên kế hoạch."
+            "title": "Những gì được kết xuất",
+            "text": "Tiêu đề, in đậm và in nghiêng, mã nội tuyến và khối mã, danh sách, trích dẫn, đường kẻ và liên kết đều được kết xuất. Hình ảnh và bảng nhúng được đơn giản hóa để giữ bố cục gọn gàng."
           },
           {
             "title": "Kích thước tệp",
@@ -1846,18 +1822,14 @@
           {
             "title": "Tệp của bạn được xóa",
             "text": "Các tệp đã tải lên được mã hóa khi truyền và tự động xóa khỏi máy chủ của chúng tôi trong vài giờ."
-          },
-          {
-            "title": "Những gì được kết xuất",
-            "text": "Tiêu đề, in đậm và in nghiêng, mã nội tuyến và khối mã, danh sách, trích dẫn, đường kẻ và liên kết đều được kết xuất. Hình ảnh và bảng nhúng được đơn giản hóa để giữ bố cục gọn gàng."
           }
         ]
       }
     },
     "textToPdf": {
       "slug": "text-to-pdf",
-      "title": "TXT sang PDF – Trình chuyển đổi văn bản sang PDF trực tuyến miễn phí",
-      "metaDescription": "Chuyển đổi TXT sang PDF trực tuyến miễn phí. Biến tệp văn bản thuần (.txt) thành PDF gọn gàng, phân trang trong vài giây – không cần cài đặt, không cần đăng ký. Nhanh chóng và an toàn.",
+      "title": "TXT sang PDF — miễn phí trực tuyến",
+      "metaDescription": "Chuyển đổi TXT sang PDF trực tuyến miễn phí. Biến tệp văn bản thuần (.txt) thành PDF gọn gàng, phân trang trong vài giây – không cần cài đặt, không cần đăng ký.",
       "h1": "Chuyển đổi TXT sang PDF MIỄN PHÍ",
       "subtitle": "Biến tệp văn bản thuần (.txt) thành PDF gọn gàng, phân trang trong vài giây – miễn phí, trực tuyến và an toàn.",
       "uploader": {
@@ -1988,8 +1960,8 @@
         "heading": "Mẹo và hạn chế",
         "items": [
           {
-            "title": "Tốt nhất với PDF kỹ thuật số",
-            "text": "Công cụ hoạt động tốt nhất với PDF kỹ thuật số dựa trên văn bản. PDF được quét hoặc chỉ có ảnh không có lớp văn bản, nên có thể chưa chuyển đổi được — tính năng OCR đang được lên kế hoạch."
+            "title": "Bố cục văn bản thuần",
+            "text": "Ngắt dòng và đoạn được giữ lại, và dòng dài tự xuống hàng vừa trang. Văn bản thuần không có phông hay kiểu, nên PDF dùng một phông chữ sạch, dễ đọc."
           },
           {
             "title": "Kích thước tệp",
@@ -1998,18 +1970,14 @@
           {
             "title": "Tệp của bạn được xóa",
             "text": "Các tệp đã tải lên được mã hóa khi truyền và tự động xóa khỏi máy chủ của chúng tôi trong vài giờ."
-          },
-          {
-            "title": "Bố cục văn bản thuần",
-            "text": "Ngắt dòng và đoạn được giữ lại, và dòng dài tự xuống hàng vừa trang. Văn bản thuần không có phông hay kiểu, nên PDF dùng một phông chữ sạch, dễ đọc."
           }
         ]
       }
     },
     "pdfToText": {
       "slug": "pdf-to-text",
-      "title": "PDF sang TXT – Trình chuyển đổi PDF sang văn bản trực tuyến miễn phí",
-      "metaDescription": "Chuyển đổi PDF sang văn bản trực tuyến miễn phí. Trích xuất văn bản từ PDF thành tệp .txt thuần túy trong vài giây – không cần cài đặt, không cần đăng ký. Nhanh chóng và an toàn.",
+      "title": "PDF sang TXT — miễn phí trực tuyến",
+      "metaDescription": "Chuyển đổi PDF sang văn bản trực tuyến miễn phí. Trích xuất văn bản từ PDF thành tệp .txt thuần túy trong vài giây – không cần cài đặt, không cần đăng ký.",
       "h1": "Chuyển đổi PDF sang văn bản MIỄN PHÍ",
       "subtitle": "Trích xuất văn bản từ PDF thành tệp .txt thuần túy trong vài giây – miễn phí, trực tuyến và an toàn.",
       "uploader": {
@@ -2144,24 +2112,24 @@
             "text": "Công cụ hoạt động tốt nhất với PDF kỹ thuật số dựa trên văn bản. PDF được quét hoặc chỉ có ảnh không có lớp văn bản, nên có thể chưa chuyển đổi được — tính năng OCR đang được lên kế hoạch."
           },
           {
+            "title": "Chỉ văn bản thuần",
+            "text": "Bạn nhận được văn bản đọc được theo thứ tự đọc. Cột, bảng và định dạng không thể giữ trong .txt, nên bố cục phức tạp được làm phẳng thành các dòng."
+          },
+          {
             "title": "Kích thước tệp",
             "text": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
           },
           {
             "title": "Tệp của bạn được xóa",
             "text": "Các tệp đã tải lên được mã hóa khi truyền và tự động xóa khỏi máy chủ của chúng tôi trong vài giờ."
-          },
-          {
-            "title": "Chỉ văn bản thuần",
-            "text": "Bạn nhận được văn bản đọc được theo thứ tự đọc. Cột, bảng và định dạng không thể giữ trong .txt, nên bố cục phức tạp được làm phẳng thành các dòng."
           }
         ]
       }
     },
     "pdfToAutocad": {
       "slug": "pdf-to-autocad",
-      "title": "PDF sang AutoCAD – Trình chuyển đổi PDF sang DXF trực tuyến miễn phí",
-      "metaDescription": "Chuyển đổi PDF sang AutoCAD trực tuyến miễn phí. Biến PDF vector thành bản vẽ DXF có thể chỉnh sửa mà bạn có thể mở trong AutoCAD trong vài giây – không cần cài đặt, không cần đăng ký. Nhanh chóng và an toàn.",
+      "title": "PDF sang AutoCAD — miễn phí trực tuyến",
+      "metaDescription": "Chuyển đổi PDF sang AutoCAD trực tuyến miễn phí. Biến PDF vector thành bản vẽ DXF có thể chỉnh sửa mà bạn có thể mở trong AutoCAD trong vài giây.",
       "h1": "Chuyển đổi PDF sang AutoCAD MIỄN PHÍ",
       "subtitle": "Biến PDF vector thành bản vẽ DXF AutoCAD có thể chỉnh sửa trong vài giây – miễn phí, trực tuyến và an toàn.",
       "uploader": {
@@ -2292,8 +2260,8 @@
         "heading": "Mẹo và hạn chế",
         "items": [
           {
-            "title": "Tốt nhất với PDF kỹ thuật số",
-            "text": "Công cụ hoạt động tốt nhất với PDF kỹ thuật số dựa trên văn bản. PDF được quét hoặc chỉ có ảnh không có lớp văn bản, nên có thể chưa chuyển đổi được — tính năng OCR đang được lên kế hoạch."
+            "title": "Chỉ PDF vector",
+            "text": "Hoạt động với PDF vector xuất từ phần mềm CAD hoặc thiết kế. PDF được quét hoặc chỉ có ảnh là ảnh raster không có đường nét để trích."
           },
           {
             "title": "Kích thước tệp",
@@ -2302,10 +2270,6 @@
           {
             "title": "Tệp của bạn được xóa",
             "text": "Các tệp đã tải lên được mã hóa khi truyền và tự động xóa khỏi máy chủ của chúng tôi trong vài giờ."
-          },
-          {
-            "title": "Chỉ PDF vector",
-            "text": "Hoạt động với PDF vector xuất từ phần mềm CAD hoặc thiết kế. PDF được quét hoặc chỉ có ảnh là ảnh raster không có đường nét để trích."
           }
         ]
       }
@@ -2445,8 +2409,8 @@
         "heading": "Mẹo và hạn chế",
         "items": [
           {
-            "title": "Tốt nhất với PDF kỹ thuật số",
-            "text": "Công cụ hoạt động tốt nhất với PDF kỹ thuật số dựa trên văn bản. PDF được quét hoặc chỉ có ảnh không có lớp văn bản, nên có thể chưa chuyển đổi được — tính năng OCR đang được lên kế hoạch."
+            "title": "Áp dụng cho mọi trang",
+            "text": "Góc xoay bạn chọn được áp dụng cho tất cả các trang của tài liệu. Nhập 90, 180 hoặc 270 độ theo chiều kim đồng hồ."
           },
           {
             "title": "Kích thước tệp",
@@ -2455,10 +2419,6 @@
           {
             "title": "Tệp của bạn được xóa",
             "text": "Các tệp đã tải lên được mã hóa khi truyền và tự động xóa khỏi máy chủ của chúng tôi trong vài giờ."
-          },
-          {
-            "title": "Áp dụng cho mọi trang",
-            "text": "Góc xoay bạn chọn được áp dụng cho tất cả các trang của tài liệu. Nhập 90, 180 hoặc 270 độ theo chiều kim đồng hồ."
           }
         ]
       }
@@ -2466,7 +2426,7 @@
     "flattenPdf": {
       "slug": "flatten-pdf",
       "title": "Làm phẳng PDF — Công cụ làm phẳng PDF trực tuyến miễn phí",
-      "metaDescription": "Làm phẳng tệp PDF trực tuyến miễn phí. Hợp nhất các trường biểu mẫu và chú thích vào trang trong vài giây – không cần cài đặt, không cần đăng ký. Nhanh chóng và an toàn.",
+      "metaDescription": "Làm phẳng tệp PDF trực tuyến miễn phí. Hợp nhất các trường biểu mẫu và chú thích vào trang trong vài giây – không cần cài đặt, không cần đăng ký.",
       "h1": "Làm phẳng PDF MIỄN PHÍ",
       "subtitle": "Hợp nhất các trường biểu mẫu và chú thích vào trang để PDF của bạn không thể chỉnh sửa – trong vài giây, miễn phí, trực tuyến và an toàn.",
       "uploader": {
@@ -2593,8 +2553,8 @@
         "heading": "Mẹo và hạn chế",
         "items": [
           {
-            "title": "Tốt nhất với PDF kỹ thuật số",
-            "text": "Công cụ hoạt động tốt nhất với PDF kỹ thuật số dựa trên văn bản. PDF được quét hoặc chỉ có ảnh không có lớp văn bản, nên có thể chưa chuyển đổi được — tính năng OCR đang được lên kế hoạch."
+            "title": "Làm phẳng làm gì",
+            "text": "Các trường biểu mẫu tương tác được nung vào nội dung trang, nên các giá trị bạn thấy vẫn hiển thị nhưng không còn thay đổi hay điền được nữa."
           },
           {
             "title": "Kích thước tệp",
@@ -2603,17 +2563,13 @@
           {
             "title": "Tệp của bạn được xóa",
             "text": "Các tệp đã tải lên được mã hóa khi truyền và tự động xóa khỏi máy chủ của chúng tôi trong vài giờ."
-          },
-          {
-            "title": "Làm phẳng làm gì",
-            "text": "Các trường biểu mẫu tương tác được nung vào nội dung trang, nên các giá trị bạn thấy vẫn hiển thị nhưng không còn thay đổi hay điền được nữa."
           }
         ]
       }
     },
     "extractPages": {
       "slug": "extract-pages",
-      "title": "Trích xuất trang PDF — Công cụ trích xuất trang PDF trực tuyến miễn phí",
+      "title": "Trích xuất trang PDF — miễn phí trực tuyến",
       "metaDescription": "Trích xuất trang từ PDF trực tuyến miễn phí. Chỉ giữ lại những trang bạn cần trong vài giây – không cần cài đặt, không cần đăng ký. Nhanh chóng và an toàn.",
       "h1": "Trích xuất trang PDF MIỄN PHÍ",
       "subtitle": "Chỉ giữ lại những trang bạn chọn từ một tài liệu PDF trong vài giây – miễn phí, trực tuyến và an toàn.",
@@ -2742,8 +2698,8 @@
         "heading": "Mẹo và hạn chế",
         "items": [
           {
-            "title": "Tốt nhất với PDF kỹ thuật số",
-            "text": "Công cụ hoạt động tốt nhất với PDF kỹ thuật số dựa trên văn bản. PDF được quét hoặc chỉ có ảnh không có lớp văn bản, nên có thể chưa chuyển đổi được — tính năng OCR đang được lên kế hoạch."
+            "title": "Cách chỉ định trang",
+            "text": "Nhập số trang cần giữ, bắt đầu từ 1, cách nhau bằng dấu phẩy. Bạn có thể trộn trang đơn và dải, ví dụ 1, 4, 8-10."
           },
           {
             "title": "Kích thước tệp",
@@ -2752,10 +2708,6 @@
           {
             "title": "Tệp của bạn được xóa",
             "text": "Các tệp đã tải lên được mã hóa khi truyền và tự động xóa khỏi máy chủ của chúng tôi trong vài giờ."
-          },
-          {
-            "title": "Cách chỉ định trang",
-            "text": "Nhập số trang cần giữ, bắt đầu từ 1, cách nhau bằng dấu phẩy. Bạn có thể trộn trang đơn và dải, ví dụ 1, 4, 8-10."
           }
         ]
       }
@@ -2895,8 +2847,8 @@
         "heading": "Mẹo và hạn chế",
         "items": [
           {
-            "title": "Tốt nhất với PDF kỹ thuật số",
-            "text": "Công cụ hoạt động tốt nhất với PDF kỹ thuật số dựa trên văn bản. PDF được quét hoặc chỉ có ảnh không có lớp văn bản, nên có thể chưa chuyển đổi được — tính năng OCR đang được lên kế hoạch."
+            "title": "Trông như thế nào",
+            "text": "Văn bản được đặt theo đường chéo ở giữa mỗi trang, màu xám nhạt và bán trong suốt, nên nội dung bên dưới vẫn đọc được."
           },
           {
             "title": "Kích thước tệp",
@@ -2905,10 +2857,6 @@
           {
             "title": "Tệp của bạn được xóa",
             "text": "Các tệp đã tải lên được mã hóa khi truyền và tự động xóa khỏi máy chủ của chúng tôi trong vài giờ."
-          },
-          {
-            "title": "Trông như thế nào",
-            "text": "Văn bản được đặt theo đường chéo ở giữa mỗi trang, màu xám nhạt và bán trong suốt, nên nội dung bên dưới vẫn đọc được."
           }
         ]
       }
@@ -3047,8 +2995,8 @@
         "heading": "Mẹo và hạn chế",
         "items": [
           {
-            "title": "Tốt nhất với PDF kỹ thuật số",
-            "text": "Công cụ hoạt động tốt nhất với PDF kỹ thuật số dựa trên văn bản. PDF được quét hoặc chỉ có ảnh không có lớp văn bản, nên có thể chưa chuyển đổi được — tính năng OCR đang được lên kế hoạch."
+            "title": "Số nằm ở đâu",
+            "text": "Mỗi trang nhận một số căn giữa ở cuối, hiển thị dưới dạng vị trí của trang trên tổng số — ví dụ 3 / 12."
           },
           {
             "title": "Kích thước tệp",
@@ -3057,10 +3005,6 @@
           {
             "title": "Tệp của bạn được xóa",
             "text": "Các tệp đã tải lên được mã hóa khi truyền và tự động xóa khỏi máy chủ của chúng tôi trong vài giờ."
-          },
-          {
-            "title": "Số nằm ở đâu",
-            "text": "Mỗi trang nhận một số căn giữa ở cuối, hiển thị dưới dạng vị trí của trang trên tổng số — ví dụ 3 / 12."
           }
         ]
       }
@@ -3212,7 +3156,7 @@
     "pdfToPng": {
       "slug": "pdf-to-png",
       "title": "PDF sang PNG — Trình chuyển PDF sang ảnh miễn phí",
-      "metaDescription": "Chuyển PDF sang PNG trực tuyến miễn phí. Biến mỗi trang PDF thành ảnh PNG sắc nét, không mất chất lượng trong vài giây, không cần cài đặt hay đăng ký. Nhanh và an toàn.",
+      "metaDescription": "Chuyển PDF sang PNG trực tuyến miễn phí. Biến mỗi trang PDF thành ảnh PNG sắc nét, không mất chất lượng trong vài giây, không cần cài đặt hay đăng ký.",
       "h1": "PDF sang PNG MIỄN PHÍ",
       "subtitle": "Biến mỗi trang PDF của bạn thành ảnh PNG sắc nét, không mất chất lượng trong vài giây: miễn phí, trực tuyến và an toàn.",
       "uploader": {
@@ -3500,7 +3444,7 @@
     "protectPdf": {
       "slug": "protect-pdf",
       "title": "Bảo vệ PDF — Bảo vệ PDF bằng mật khẩu miễn phí",
-      "metaDescription": "Bảo vệ PDF bằng mật khẩu trực tuyến miễn phí. Thêm mật khẩu để chỉ người bạn tin tưởng mới mở được PDF, trong vài giây, không cần cài đặt hay đăng ký. Nhanh và an toàn.",
+      "metaDescription": "Bảo vệ PDF bằng mật khẩu trực tuyến miễn phí. Thêm mật khẩu để chỉ người bạn tin tưởng mới mở được PDF, trong vài giây, không cần cài đặt hay đăng ký.",
       "h1": "Bảo vệ PDF MIỄN PHÍ",
       "subtitle": "Thêm mật khẩu để chỉ những người bạn tin tưởng mới mở được PDF: miễn phí, trực tuyến và an toàn.",
       "paramPlaceholder": "Chọn một mật khẩu",

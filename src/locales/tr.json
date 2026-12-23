@@ -318,8 +318,8 @@
     },
     "pdfToExcel": {
       "slug": "pdf-to-excel",
-      "title": "PDF'yi Excel'e Dönüştür — Ücretsiz Çevrimiçi PDF'den Excel'e Dönüştürücü (XLSX)",
-      "metaDescription": "PDF'yi çevrimiçi olarak ücretsiz Excel'e dönüştürün. PDF dosyalarını saniyeler içinde düzenlenebilir XLSX elektronik tablolarına çevirin — kurulum ve kayıt gerekmez. Her cihazda hızlı, doğru ve güvenli dosya dönüştürme.",
+      "title": "PDF'yi Excel'e Dönüştür — Ücretsiz Çevrimiçi",
+      "metaDescription": "PDF'yi çevrimiçi olarak ücretsiz Excel'e dönüştürün. PDF dosyalarını saniyeler içinde düzenlenebilir XLSX elektronik tablolarına çevirin — kurulum ve kayıt gerekmez.",
       "h1": "PDF'yi Excel'e ÜCRETSİZ Dönüştür",
       "subtitle": "PDF dosyalarını saniyeler içinde tamamen düzenlenebilir Excel (XLSX) elektronik tablolarına dönüştürün — ücretsiz, çevrimiçi ve güvenli.",
       "uploader": {
@@ -458,24 +458,24 @@
             "text": "Araç, metin tabanlı dijital PDF'lerle en iyi şekilde çalışır. Taranmış veya yalnızca görüntü içeren PDF'lerin metin katmanı yoktur, bu yüzden henüz dönüştürülemeyebilir — OCR desteği planlanıyor."
           },
           {
+            "title": "Karmaşık tablolar",
+            "text": "Birleştirilmiş hücreler veya iç içe başlıklar içeren çok karmaşık tablolar dönüştürmeden sonra biraz düzenleme gerektirebilir."
+          },
+          {
             "title": "Dosya boyutu",
             "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
             "title": "Dosyalarınız silinir",
             "text": "Yüklenen dosyalar aktarım sırasında şifrelenir ve birkaç saat içinde sunucularımızdan otomatik olarak silinir."
-          },
-          {
-            "title": "Karmaşık tablolar",
-            "text": "Birleştirilmiş hücreler veya iç içe başlıklar içeren çok karmaşık tablolar dönüştürmeden sonra biraz düzenleme gerektirebilir."
           }
         ]
       }
     },
     "pdfToWord": {
       "slug": "pdf-to-word",
-      "title": "PDF'yi Word'e Dönüştür — Ücretsiz Çevrimiçi PDF'den Word'e Dönüştürücü (DOCX)",
-      "metaDescription": "PDF'yi çevrimiçi olarak ücretsiz Word'e dönüştürün. PDF dosyalarını saniyeler içinde düzenlenebilir Word (DOCX) belgelerine çevirin — kurulum ve kayıt gerekmez. Hızlı, doğru ve güvenli.",
+      "title": "PDF'yi Word'e Dönüştür — Ücretsiz Çevrimiçi",
+      "metaDescription": "PDF'yi çevrimiçi olarak ücretsiz Word'e dönüştürün. PDF dosyalarını saniyeler içinde düzenlenebilir Word (DOCX) belgelerine çevirin — kurulum ve kayıt gerekmez.",
       "h1": "PDF'yi Word'e ÜCRETSİZ Dönüştür",
       "subtitle": "PDF dosyalarını saniyeler içinde tamamen düzenlenebilir Word (DOCX) belgelerine dönüştürün — ücretsiz, çevrimiçi ve güvenli.",
       "uploader": {
@@ -614,24 +614,24 @@
             "text": "Araç, metin tabanlı dijital PDF'lerle en iyi şekilde çalışır. Taranmış veya yalnızca görüntü içeren PDF'lerin metin katmanı yoktur, bu yüzden henüz dönüştürülemeyebilir — OCR desteği planlanıyor."
           },
           {
+            "title": "Biçim sadakati",
+            "text": "Basit belgeler çok temiz dönüştürülür. Yoğun çok sütunlu düzenler, metin kutuları ve alışılmadık yazı tipleri biraz kayabilir ve sonrasında kısa bir düzenleme gerektirebilir."
+          },
+          {
             "title": "Dosya boyutu",
             "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
             "title": "Dosyalarınız silinir",
             "text": "Yüklenen dosyalar aktarım sırasında şifrelenir ve birkaç saat içinde sunucularımızdan otomatik olarak silinir."
-          },
-          {
-            "title": "Biçim sadakati",
-            "text": "Basit belgeler çok temiz dönüştürülür. Yoğun çok sütunlu düzenler, metin kutuları ve alışılmadık yazı tipleri biraz kayabilir ve sonrasında kısa bir düzenleme gerektirebilir."
           }
         ]
       }
     },
     "pdfToPpt": {
       "slug": "pdf-to-ppt",
-      "title": "PDF'yi PowerPoint'e Dönüştür — Ücretsiz Çevrimiçi PDF'den PowerPoint'e Dönüştürücü (PPTX)",
-      "metaDescription": "PDF'yi çevrimiçi olarak ücretsiz PowerPoint'e dönüştürün. PDF sayfalarını saniyeler içinde düzenlenebilir PPTX slaytlarına çevirin — kurulum ve kayıt gerekmez. Hızlı, doğru ve güvenli.",
+      "title": "PDF'yi PowerPoint'e Dönüştür — Ücretsiz Çevrimiçi",
+      "metaDescription": "PDF'yi çevrimiçi olarak ücretsiz PowerPoint'e dönüştürün. PDF sayfalarını saniyeler içinde düzenlenebilir PPTX slaytlarına çevirin — kurulum ve kayıt gerekmez.",
       "h1": "PDF'i ücretsiz olarak PowerPoint'e dönüştürün",
       "subtitle": "PDF dosyalarını saniyeler içinde düzenlenebilir PowerPoint sunumlarına (PPTX) dönüştürün - ücretsiz, çevrimiçi ve güvenli.",
       "uploader": {
@@ -770,24 +770,24 @@
             "text": "Araç, metin tabanlı dijital PDF'lerle en iyi şekilde çalışır. Taranmış veya yalnızca görüntü içeren PDF'lerin metin katmanı yoktur, bu yüzden henüz dönüştürülemeyebilir — OCR desteği planlanıyor."
           },
           {
+            "title": "Ne aktarılır",
+            "text": "Her sayfanın metni kendi düzenlenebilir slaytına yerleştirilir. Karmaşık grafikler ve kesin konumlandırma sonrasında biraz ayar gerektirebilir."
+          },
+          {
             "title": "Dosya boyutu",
             "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
             "title": "Dosyalarınız silinir",
             "text": "Yüklenen dosyalar aktarım sırasında şifrelenir ve birkaç saat içinde sunucularımızdan otomatik olarak silinir."
-          },
-          {
-            "title": "Ne aktarılır",
-            "text": "Her sayfanın metni kendi düzenlenebilir slaytına yerleştirilir. Karmaşık grafikler ve kesin konumlandırma sonrasında biraz ayar gerektirebilir."
           }
         ]
       }
     },
     "jpgToPdf": {
       "slug": "jpg-to-pdf",
-      "title": "JPG'yi PDF'e Dönüştür — Ücretsiz Çevrimiçi JPG'den PDF'e Dönüştürücü",
-      "metaDescription": "JPG'yi çevrimiçi olarak ücretsiz PDF'e dönüştürün. JPG resimlerinizi saniyeler içinde PDF belgesine çevirin — kurulum ve kayıt gerekmez. Hızlı, güvenli ve her cihazda çalışır.",
+      "title": "JPG'yi PDF'e Dönüştür — Ücretsiz Çevrimiçi",
+      "metaDescription": "JPG'yi çevrimiçi olarak ücretsiz PDF'e dönüştürün. JPG resimlerinizi saniyeler içinde PDF belgesine çevirin — kurulum ve kayıt gerekmez.",
       "h1": "JPG'yi ücretsiz olarak PDF'e dönüştürün",
       "subtitle": "JPG resimlerinizi saniyeler içinde PDF belgesine dönüştürün - ücretsiz, çevrimiçi ve güvenli bir şekilde.",
       "uploader": {
@@ -918,8 +918,8 @@
         "heading": "İpuçları ve sınırlamalar",
         "items": [
           {
-            "title": "Dijital PDF'lerle en iyi sonucu verir",
-            "text": "Araç, metin tabanlı dijital PDF'lerle en iyi şekilde çalışır. Taranmış veya yalnızca görüntü içeren PDF'lerin metin katmanı yoktur, bu yüzden henüz dönüştürülemeyebilir — OCR desteği planlanıyor."
+            "title": "Görsel kalitesi",
+            "text": "Görseliniz tam kalitede gömülür ve bozulmadan sayfaya sığacak şekilde ölçeklenir."
           },
           {
             "title": "Dosya boyutu",
@@ -928,18 +928,14 @@
           {
             "title": "Dosyalarınız silinir",
             "text": "Yüklenen dosyalar aktarım sırasında şifrelenir ve birkaç saat içinde sunucularımızdan otomatik olarak silinir."
-          },
-          {
-            "title": "Görsel kalitesi",
-            "text": "Görseliniz tam kalitede gömülür ve bozulmadan sayfaya sığacak şekilde ölçeklenir."
           }
         ]
       }
     },
     "pngToPdf": {
       "slug": "png-to-pdf",
-      "title": "PNG'yi PDF'e Dönüştür — Ücretsiz Çevrimiçi PNG'den PDF'e Dönüştürücü",
-      "metaDescription": "PNG'yi çevrimiçi olarak ücretsiz PDF'e dönüştürün. PNG resimlerinizi saniyeler içinde PDF belgesine çevirin — kurulum ve kayıt gerekmez. Hızlı, güvenli ve her cihazda çalışır.",
+      "title": "PNG'yi PDF'e Dönüştür — Ücretsiz Çevrimiçi",
+      "metaDescription": "PNG'yi çevrimiçi olarak ücretsiz PDF'e dönüştürün. PNG resimlerinizi saniyeler içinde PDF belgesine çevirin — kurulum ve kayıt gerekmez.",
       "h1": "PNG'yi ücretsiz olarak PDF'e dönüştürün",
       "subtitle": "PNG resimlerinizi saniyeler içinde PDF belgesine dönüştürün — ücretsiz, çevrimiçi ve güvenli.",
       "uploader": {
@@ -1070,8 +1066,8 @@
         "heading": "İpuçları ve sınırlamalar",
         "items": [
           {
-            "title": "Dijital PDF'lerle en iyi sonucu verir",
-            "text": "Araç, metin tabanlı dijital PDF'lerle en iyi şekilde çalışır. Taranmış veya yalnızca görüntü içeren PDF'lerin metin katmanı yoktur, bu yüzden henüz dönüştürülemeyebilir — OCR desteği planlanıyor."
+            "title": "Saydamlık",
+            "text": "PNG saydamlığı desteklenir — saydam alanlar PDF'te temiz beyaz bir sayfa arka planında görünür."
           },
           {
             "title": "Dosya boyutu",
@@ -1080,10 +1076,6 @@
           {
             "title": "Dosyalarınız silinir",
             "text": "Yüklenen dosyalar aktarım sırasında şifrelenir ve birkaç saat içinde sunucularımızdan otomatik olarak silinir."
-          },
-          {
-            "title": "Saydamlık",
-            "text": "PNG saydamlığı desteklenir — saydam alanlar PDF'te temiz beyaz bir sayfa arka planında görünür."
           }
         ]
       }
@@ -1223,8 +1215,8 @@
         "heading": "İpuçları ve sınırlamalar",
         "items": [
           {
-            "title": "Dijital PDF'lerle en iyi sonucu verir",
-            "text": "Araç, metin tabanlı dijital PDF'lerle en iyi şekilde çalışır. Taranmış veya yalnızca görüntü içeren PDF'lerin metin katmanı yoktur, bu yüzden henüz dönüştürülemeyebilir — OCR desteği planlanıyor."
+            "title": "Sıra önemlidir",
+            "text": "Dosyalar, seçtiğiniz sırayla birleştirilir; bu yüzden görünmelerini istediğiniz sırada seçin."
           },
           {
             "title": "Dosya boyutu",
@@ -1233,10 +1225,6 @@
           {
             "title": "Dosyalarınız silinir",
             "text": "Yüklenen dosyalar aktarım sırasında şifrelenir ve birkaç saat içinde sunucularımızdan otomatik olarak silinir."
-          },
-          {
-            "title": "Sıra önemlidir",
-            "text": "Dosyalar, seçtiğiniz sırayla birleştirilir; bu yüzden görünmelerini istediğiniz sırada seçin."
           }
         ]
       }
@@ -1375,8 +1363,8 @@
         "heading": "İpuçları ve sınırlamalar",
         "items": [
           {
-            "title": "Dijital PDF'lerle en iyi sonucu verir",
-            "text": "Araç, metin tabanlı dijital PDF'lerle en iyi şekilde çalışır. Taranmış veya yalnızca görüntü içeren PDF'lerin metin katmanı yoktur, bu yüzden henüz dönüştürülemeyebilir — OCR desteği planlanıyor."
+            "title": "Ne alırsınız",
+            "text": "Her sayfa için bir tek sayfalık PDF içeren bir ZIP dosyası alırsınız (page-1.pdf, page-2.pdf vb.)."
           },
           {
             "title": "Dosya boyutu",
@@ -1385,10 +1373,6 @@
           {
             "title": "Dosyalarınız silinir",
             "text": "Yüklenen dosyalar aktarım sırasında şifrelenir ve birkaç saat içinde sunucularımızdan otomatik olarak silinir."
-          },
-          {
-            "title": "Ne alırsınız",
-            "text": "Her sayfa için bir tek sayfalık PDF içeren bir ZIP dosyası alırsınız (page-1.pdf, page-2.pdf vb.)."
           }
         ]
       }
@@ -1528,8 +1512,8 @@
         "heading": "İpuçları ve sınırlamalar",
         "items": [
           {
-            "title": "Dijital PDF'lerle en iyi sonucu verir",
-            "text": "Araç, metin tabanlı dijital PDF'lerle en iyi şekilde çalışır. Taranmış veya yalnızca görüntü içeren PDF'lerin metin katmanı yoktur, bu yüzden henüz dönüştürülemeyebilir — OCR desteği planlanıyor."
+            "title": "Sayfaları nasıl belirtirsiniz",
+            "text": "1'den başlayan sayfa numaralarını virgülle ayırarak girin. Tek sayfaları ve aralıkları karıştırabilirsiniz, örneğin 2, 5-7."
           },
           {
             "title": "Dosya boyutu",
@@ -1538,10 +1522,6 @@
           {
             "title": "Dosyalarınız silinir",
             "text": "Yüklenen dosyalar aktarım sırasında şifrelenir ve birkaç saat içinde sunucularımızdan otomatik olarak silinir."
-          },
-          {
-            "title": "Sayfaları nasıl belirtirsiniz",
-            "text": "1'den başlayan sayfa numaralarını virgülle ayırarak girin. Tek sayfaları ve aralıkları karıştırabilirsiniz, örneğin 2, 5-7."
           }
         ]
       }
@@ -1572,7 +1552,7 @@
           },
           {
             "title": "İşlemeye başlayın",
-            "text": "Ücretsiz çevrimiçi aracımız, dosya boyutunu saniyeler içinde azaltmak için PDF'inizin iç yapısını optimize eder."
+            "text": "Ücretsiz aracımız PDF'inizdeki görselleri sıkıştırır ve iç yapısını düzenleyerek dosya boyutunu saniyeler içinde küçültür."
           },
           {
             "title": "İndirin",
@@ -1589,7 +1569,7 @@
           },
           {
             "q": "PDF'im ne kadar küçülecek?",
-            "a": "Bu dosyaya bağlıdır. PDF'in boyutunu azaltmak için iç yapısını optimize ediyoruz, böylece henüz optimize edilmemiş PDF'ler önemli ölçüde küçülürken, yüksek düzeyde optimize edilmiş veya görüntü yüklü PDF'ler daha az küçülür. Aslından daha büyük bir dosyayı asla geri vermeyiz."
+            "a": "İçeriğe bağlıdır. Fotoğraf veya taranmış sayfa içeren PDF'ler genellikle çok küçülür, çoğu zaman yarıdan fazla. Çoğunlukla metinden oluşan PDF'ler zaten küçüktür ve az küçülür. Size asla orijinalden büyük bir dosya vermeyiz."
           },
           {
             "q": "PDF sıkıştırıcı ücretsiz mi?",
@@ -1613,11 +1593,11 @@
           },
           {
             "q": "Kalite düşer mi?",
-            "a": "Görselleri agresif biçimde yeniden sıkıştırmak yerine PDF'in iç yapısını optimize ederiz; böylece metin net kalır ve belge yine düzgün görünür."
+            "a": "Metin ve çizimler aynı netlikte kalır. Fotoğraflar ve taramalar, ekranda ya da normal baskıda zor fark edilen küçük bir ayrıntı kaybıyla sıkıştırılır."
           },
           {
             "q": "PDF'im neden pek küçülmedi?",
-            "a": "PDF'iniz zaten optimize edilmişse veya çoğunlukla yüksek çözünürlüklü görsellerden oluşuyorsa, çıkarılacak pek bir şey kalmamış olabilir. Bu durumda daha büyük bir dosya yerine orijinali değiştirmeden döndürürüz."
+            "a": "Çoğunlukla metinden oluşan veya görselleri zaten sıkıştırılmış dosyalarda çıkarılacak pek bir şey yoktur. Dosyayı küçültemezsek orijinali değişmeden geri alırsınız."
           },
           {
             "q": "Sıkıştırmak orijinal dosyamı değiştirir mi?",
@@ -1684,8 +1664,8 @@
         "heading": "İpuçları ve sınırlamalar",
         "items": [
           {
-            "title": "Dijital PDF'lerle en iyi sonucu verir",
-            "text": "Araç, metin tabanlı dijital PDF'lerle en iyi şekilde çalışır. Taranmış veya yalnızca görüntü içeren PDF'lerin metin katmanı yoktur, bu yüzden henüz dönüştürülemeyebilir — OCR desteği planlanıyor."
+            "title": "Ne kadar küçülür",
+            "text": "En çok fotoğraf ve tarama içeren PDF'ler küçülür. Yalnızca metin içeren PDF'ler zaten küçüktür ve az değişir."
           },
           {
             "title": "Dosya boyutu",
@@ -1694,18 +1674,14 @@
           {
             "title": "Dosyalarınız silinir",
             "text": "Yüklenen dosyalar aktarım sırasında şifrelenir ve birkaç saat içinde sunucularımızdan otomatik olarak silinir."
-          },
-          {
-            "title": "Ne kadar küçülür",
-            "text": "Kazanç dosyaya bağlıdır. Henüz optimize edilmemiş PDF'ler çok küçülebilir, çok optimize edilmiş veya görsel ağırlıklı PDF'ler ise daha az küçülür."
           }
         ]
       }
     },
     "mdToPdf": {
       "slug": "md-to-pdf",
-      "title": "Markdown'u PDF'e Dönüştür — Ücretsiz Çevrimiçi MD'den PDF'e Dönüştürücü",
-      "metaDescription": "Markdown'u çevrimiçi olarak ücretsiz PDF'e dönüştürün. .md dosyalarını saniyeler içinde temiz, formatlı bir PDF'e dönüştürün — kurulum ve kayıt gerekmez. Hızlı ve güvenli.",
+      "title": "Markdown'u PDF'e Dönüştür — Ücretsiz Çevrimiçi",
+      "metaDescription": "Markdown'u çevrimiçi olarak ücretsiz PDF'e dönüştürün. .md dosyalarını saniyeler içinde temiz, formatlı bir PDF'e dönüştürün — kurulum ve kayıt gerekmez.",
       "h1": "Markdown'u PDF'e ÜCRETSİZ Dönüştürün",
       "subtitle": "Markdown (.md) dosyalarınızı saniyeler içinde temiz, formatlı bir PDF'e dönüştürün — ücretsiz, çevrimiçi ve güvenli.",
       "uploader": {
@@ -1836,8 +1812,8 @@
         "heading": "İpuçları ve sınırlamalar",
         "items": [
           {
-            "title": "Dijital PDF'lerle en iyi sonucu verir",
-            "text": "Araç, metin tabanlı dijital PDF'lerle en iyi şekilde çalışır. Taranmış veya yalnızca görüntü içeren PDF'lerin metin katmanı yoktur, bu yüzden henüz dönüştürülemeyebilir — OCR desteği planlanıyor."
+            "title": "Neler işlenir",
+            "text": "Başlıklar, kalın ve italik, satır içi ve blok kod, listeler, alıntılar, çizgiler ve bağlantılar işlenir. Gömülü görseller ve tablolar, düzen temiz kalsın diye sadeleştirilir."
           },
           {
             "title": "Dosya boyutu",
@@ -1846,18 +1822,14 @@
           {
             "title": "Dosyalarınız silinir",
             "text": "Yüklenen dosyalar aktarım sırasında şifrelenir ve birkaç saat içinde sunucularımızdan otomatik olarak silinir."
-          },
-          {
-            "title": "Neler işlenir",
-            "text": "Başlıklar, kalın ve italik, satır içi ve blok kod, listeler, alıntılar, çizgiler ve bağlantılar işlenir. Gömülü görseller ve tablolar, düzen temiz kalsın diye sadeleştirilir."
           }
         ]
       }
     },
     "textToPdf": {
       "slug": "text-to-pdf",
-      "title": "TXT'i PDF'e Dönüştür — Ücretsiz Çevrimiçi Metin'den PDF'e Dönüştürücü",
-      "metaDescription": "TXT'i çevrimiçi olarak ücretsiz PDF'e dönüştürün. Düz metin (.txt) dosyalarını saniyeler içinde temiz, sayfalı bir PDF'e dönüştürün — kurulum ve kayıt gerekmez. Hızlı ve güvenli.",
+      "title": "TXT'i PDF'e Dönüştür — Ücretsiz Çevrimiçi",
+      "metaDescription": "TXT'i çevrimiçi olarak ücretsiz PDF'e dönüştürün. Düz metin (.txt) dosyalarını saniyeler içinde temiz, sayfalı bir PDF'e dönüştürün — kurulum ve kayıt gerekmez.",
       "h1": "TXT'i PDF'e ÜCRETSİZ Dönüştürün",
       "subtitle": "Sıradan metin (.txt) dosyalarını saniyeler içinde temiz, sayfalı bir PDF'e dönüştürün — ücretsiz, çevrimiçi ve güvenli.",
       "uploader": {
@@ -1988,8 +1960,8 @@
         "heading": "İpuçları ve sınırlamalar",
         "items": [
           {
-            "title": "Dijital PDF'lerle en iyi sonucu verir",
-            "text": "Araç, metin tabanlı dijital PDF'lerle en iyi şekilde çalışır. Taranmış veya yalnızca görüntü içeren PDF'lerin metin katmanı yoktur, bu yüzden henüz dönüştürülemeyebilir — OCR desteği planlanıyor."
+            "title": "Düz metin düzeni",
+            "text": "Satır sonları ve paragraflar korunur ve uzun satırlar sayfaya sığacak şekilde kaydırılır. Düz metnin yazı tipi veya stili yoktur, bu yüzden PDF tek bir temiz, okunabilir yazı tipi kullanır."
           },
           {
             "title": "Dosya boyutu",
@@ -1998,17 +1970,13 @@
           {
             "title": "Dosyalarınız silinir",
             "text": "Yüklenen dosyalar aktarım sırasında şifrelenir ve birkaç saat içinde sunucularımızdan otomatik olarak silinir."
-          },
-          {
-            "title": "Düz metin düzeni",
-            "text": "Satır sonları ve paragraflar korunur ve uzun satırlar sayfaya sığacak şekilde kaydırılır. Düz metnin yazı tipi veya stili yoktur, bu yüzden PDF tek bir temiz, okunabilir yazı tipi kullanır."
           }
         ]
       }
     },
     "pdfToText": {
       "slug": "pdf-to-text",
-      "title": "PDF'i Metne Dönüştür — Ücretsiz Çevrimiçi PDF'ten Metne Dönüştürücü",
+      "title": "PDF'i Metne Dönüştür — Ücretsiz Çevrimiçi",
       "metaDescription": "PDF'i çevrimiçi olarak ücretsiz metne dönüştürün. Bir PDF'ten metni saniyeler içinde basit bir .txt dosyasına çıkarın — kurulum ve kayıt gerekmez. Hızlı ve güvenli.",
       "h1": "PDF'i Metne ÜCRETSİZ Dönüştürün",
       "subtitle": "Bir PDF'ten metni saniyeler içinde basit bir .txt dosyasına çıkarın — ücretsiz, çevrimiçi ve güvenli.",
@@ -2144,24 +2112,24 @@
             "text": "Araç, metin tabanlı dijital PDF'lerle en iyi şekilde çalışır. Taranmış veya yalnızca görüntü içeren PDF'lerin metin katmanı yoktur, bu yüzden henüz dönüştürülemeyebilir — OCR desteği planlanıyor."
           },
           {
+            "title": "Yalnızca düz metin",
+            "text": "Okunabilir metni okuma sırasıyla alırsınız. Sütunlar, tablolar ve biçimlendirme bir .txt'de tutulamaz, bu yüzden karmaşık düzenler satırlara indirgenir."
+          },
+          {
             "title": "Dosya boyutu",
             "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
             "title": "Dosyalarınız silinir",
             "text": "Yüklenen dosyalar aktarım sırasında şifrelenir ve birkaç saat içinde sunucularımızdan otomatik olarak silinir."
-          },
-          {
-            "title": "Yalnızca düz metin",
-            "text": "Okunabilir metni okuma sırasıyla alırsınız. Sütunlar, tablolar ve biçimlendirme bir .txt'de tutulamaz, bu yüzden karmaşık düzenler satırlara indirgenir."
           }
         ]
       }
     },
     "pdfToAutocad": {
       "slug": "pdf-to-autocad",
-      "title": "PDF'i AutoCAD'a Dönüştür — Ücretsiz Çevrimiçi PDF'ten DXF'e Dönüştürücü",
-      "metaDescription": "PDF'i çevrimiçi olarak ücretsiz AutoCAD'a dönüştürün. Vektör PDF'leri AutoCAD'da açabileceğiniz düzenlenebilir DXF çizimlerine saniyeler içinde dönüştürün — kurulum ve kayıt gerekmez. Hızlı ve güvenli.",
+      "title": "PDF'i AutoCAD'a Dönüştür — Ücretsiz Çevrimiçi",
+      "metaDescription": "PDF'i çevrimiçi olarak ücretsiz AutoCAD'a dönüştürün. Vektör PDF'leri AutoCAD'da açabileceğiniz düzenlenebilir DXF çizimlerine saniyeler içinde dönüştürün.",
       "h1": "PDF'i AutoCAD'a ÜCRETSİZ Dönüştürün",
       "subtitle": "Vektör PDF'leri saniyeler içinde düzenlenebilir AutoCAD DXF çizimlerine dönüştürün — ücretsiz, çevrimiçi ve güvenli.",
       "uploader": {
@@ -2292,8 +2260,8 @@
         "heading": "İpuçları ve sınırlamalar",
         "items": [
           {
-            "title": "Dijital PDF'lerle en iyi sonucu verir",
-            "text": "Araç, metin tabanlı dijital PDF'lerle en iyi şekilde çalışır. Taranmış veya yalnızca görüntü içeren PDF'lerin metin katmanı yoktur, bu yüzden henüz dönüştürülemeyebilir — OCR desteği planlanıyor."
+            "title": "Yalnızca vektör PDF'ler",
+            "text": "CAD veya tasarım yazılımından dışa aktarılan vektör PDF'lerle çalışır. Taranmış veya yalnızca görüntü içeren PDF'ler, çıkarılacak çizgisi olmayan raster resimlerdir."
           },
           {
             "title": "Dosya boyutu",
@@ -2302,10 +2270,6 @@
           {
             "title": "Dosyalarınız silinir",
             "text": "Yüklenen dosyalar aktarım sırasında şifrelenir ve birkaç saat içinde sunucularımızdan otomatik olarak silinir."
-          },
-          {
-            "title": "Yalnızca vektör PDF'ler",
-            "text": "CAD veya tasarım yazılımından dışa aktarılan vektör PDF'lerle çalışır. Taranmış veya yalnızca görüntü içeren PDF'ler, çıkarılacak çizgisi olmayan raster resimlerdir."
           }
         ]
       }
@@ -2313,7 +2277,7 @@
     "rotatePdf": {
       "slug": "rotate-pdf",
       "title": "PDF Döndür — Ücretsiz Çevrimiçi PDF Döndürücü",
-      "metaDescription": "PDF sayfalarını çevrimiçi olarak ücretsiz döndürün. Bir PDF'nin sayfalarını saniyeler içinde 90, 180 veya 270 derece çevirin — kurulum ve kayıt gerekmez. Hızlı ve güvenli.",
+      "metaDescription": "PDF sayfalarını çevrimiçi olarak ücretsiz döndürün. Bir PDF'nin sayfalarını saniyeler içinde 90, 180 veya 270 derece çevirin — kurulum ve kayıt gerekmez.",
       "h1": "PDF'yi ÜCRETSİZ Döndürün",
       "subtitle": "Bir PDF'nin sayfalarını saniyeler içinde 90, 180 veya 270 derece döndürün — ücretsiz, çevrimiçi ve güvenli.",
       "paramPlaceholder": "Döndürme açısı: 90, 180 veya 270",
@@ -2445,8 +2409,8 @@
         "heading": "İpuçları ve sınırlamalar",
         "items": [
           {
-            "title": "Dijital PDF'lerle en iyi sonucu verir",
-            "text": "Araç, metin tabanlı dijital PDF'lerle en iyi şekilde çalışır. Taranmış veya yalnızca görüntü içeren PDF'lerin metin katmanı yoktur, bu yüzden henüz dönüştürülemeyebilir — OCR desteği planlanıyor."
+            "title": "Her sayfaya uygulanır",
+            "text": "Seçtiğiniz döndürme belgenin tüm sayfalarına uygulanır. Saat yönünde 90, 180 veya 270 derece girin."
           },
           {
             "title": "Dosya boyutu",
@@ -2455,10 +2419,6 @@
           {
             "title": "Dosyalarınız silinir",
             "text": "Yüklenen dosyalar aktarım sırasında şifrelenir ve birkaç saat içinde sunucularımızdan otomatik olarak silinir."
-          },
-          {
-            "title": "Her sayfaya uygulanır",
-            "text": "Seçtiğiniz döndürme belgenin tüm sayfalarına uygulanır. Saat yönünde 90, 180 veya 270 derece girin."
           }
         ]
       }
@@ -2466,7 +2426,7 @@
     "flattenPdf": {
       "slug": "flatten-pdf",
       "title": "PDF Düzleştir — Ücretsiz Çevrimiçi PDF Düzleştirici",
-      "metaDescription": "PDF dosyalarını çevrimiçi olarak ücretsiz düzleştirin. Form alanlarını ve ek açıklamaları saniyeler içinde sayfayla birleştirin — kurulum ve kayıt gerekmez. Hızlı ve güvenli.",
+      "metaDescription": "PDF dosyalarını çevrimiçi olarak ücretsiz düzleştirin. Form alanlarını ve ek açıklamaları saniyeler içinde sayfayla birleştirin — kurulum ve kayıt gerekmez.",
       "h1": "PDF'yi ÜCRETSİZ Düzleştirin",
       "subtitle": "Form alanlarını ve ek açıklamaları sayfayla birleştirin, böylece PDF'niz düzenlenemez — saniyeler içinde, ücretsiz, çevrimiçi ve güvenli.",
       "uploader": {
@@ -2593,8 +2553,8 @@
         "heading": "İpuçları ve sınırlamalar",
         "items": [
           {
-            "title": "Dijital PDF'lerle en iyi sonucu verir",
-            "text": "Araç, metin tabanlı dijital PDF'lerle en iyi şekilde çalışır. Taranmış veya yalnızca görüntü içeren PDF'lerin metin katmanı yoktur, bu yüzden henüz dönüştürülemeyebilir — OCR desteği planlanıyor."
+            "title": "Düzleştirme ne yapar",
+            "text": "Etkileşimli form alanları sayfa içeriğine işlenir; böylece gördüğünüz değerler görünür kalır ama artık değiştirilemez veya doldurulamaz."
           },
           {
             "title": "Dosya boyutu",
@@ -2603,10 +2563,6 @@
           {
             "title": "Dosyalarınız silinir",
             "text": "Yüklenen dosyalar aktarım sırasında şifrelenir ve birkaç saat içinde sunucularımızdan otomatik olarak silinir."
-          },
-          {
-            "title": "Düzleştirme ne yapar",
-            "text": "Etkileşimli form alanları sayfa içeriğine işlenir; böylece gördüğünüz değerler görünür kalır ama artık değiştirilemez veya doldurulamaz."
           }
         ]
       }
@@ -2742,8 +2698,8 @@
         "heading": "İpuçları ve sınırlamalar",
         "items": [
           {
-            "title": "Dijital PDF'lerle en iyi sonucu verir",
-            "text": "Araç, metin tabanlı dijital PDF'lerle en iyi şekilde çalışır. Taranmış veya yalnızca görüntü içeren PDF'lerin metin katmanı yoktur, bu yüzden henüz dönüştürülemeyebilir — OCR desteği planlanıyor."
+            "title": "Sayfaları nasıl belirtirsiniz",
+            "text": "Tutulacak sayfa numaralarını 1'den başlayarak virgülle ayırarak girin. Tek sayfaları ve aralıkları karıştırabilirsiniz, örneğin 1, 4, 8-10."
           },
           {
             "title": "Dosya boyutu",
@@ -2752,10 +2708,6 @@
           {
             "title": "Dosyalarınız silinir",
             "text": "Yüklenen dosyalar aktarım sırasında şifrelenir ve birkaç saat içinde sunucularımızdan otomatik olarak silinir."
-          },
-          {
-            "title": "Sayfaları nasıl belirtirsiniz",
-            "text": "Tutulacak sayfa numaralarını 1'den başlayarak virgülle ayırarak girin. Tek sayfaları ve aralıkları karıştırabilirsiniz, örneğin 1, 4, 8-10."
           }
         ]
       }
@@ -2895,8 +2847,8 @@
         "heading": "İpuçları ve sınırlamalar",
         "items": [
           {
-            "title": "Dijital PDF'lerle en iyi sonucu verir",
-            "text": "Araç, metin tabanlı dijital PDF'lerle en iyi şekilde çalışır. Taranmış veya yalnızca görüntü içeren PDF'lerin metin katmanı yoktur, bu yüzden henüz dönüştürülemeyebilir — OCR desteği planlanıyor."
+            "title": "Nasıl görünür",
+            "text": "Metin her sayfanın ortasına çapraz olarak, açık gri ve yarı saydam şekilde yerleştirilir, böylece altındaki içerik okunabilir kalır."
           },
           {
             "title": "Dosya boyutu",
@@ -2905,10 +2857,6 @@
           {
             "title": "Dosyalarınız silinir",
             "text": "Yüklenen dosyalar aktarım sırasında şifrelenir ve birkaç saat içinde sunucularımızdan otomatik olarak silinir."
-          },
-          {
-            "title": "Nasıl görünür",
-            "text": "Metin her sayfanın ortasına çapraz olarak, açık gri ve yarı saydam şekilde yerleştirilir, böylece altındaki içerik okunabilir kalır."
           }
         ]
       }
@@ -3047,8 +2995,8 @@
         "heading": "İpuçları ve sınırlamalar",
         "items": [
           {
-            "title": "Dijital PDF'lerle en iyi sonucu verir",
-            "text": "Araç, metin tabanlı dijital PDF'lerle en iyi şekilde çalışır. Taranmış veya yalnızca görüntü içeren PDF'lerin metin katmanı yoktur, bu yüzden henüz dönüştürülemeyebilir — OCR desteği planlanıyor."
+            "title": "Numaralar nereye gelir",
+            "text": "Her sayfa, altta ortalanmış bir numara alır; sayfanın toplam içindeki konumu olarak gösterilir — örneğin 3 / 12."
           },
           {
             "title": "Dosya boyutu",
@@ -3057,10 +3005,6 @@
           {
             "title": "Dosyalarınız silinir",
             "text": "Yüklenen dosyalar aktarım sırasında şifrelenir ve birkaç saat içinde sunucularımızdan otomatik olarak silinir."
-          },
-          {
-            "title": "Numaralar nereye gelir",
-            "text": "Her sayfa, altta ortalanmış bir numara alır; sayfanın toplam içindeki konumu olarak gösterilir — örneğin 3 / 12."
           }
         ]
       }
@@ -3238,7 +3182,7 @@
     "pdfToJpg": {
       "slug": "pdf-to-jpg",
       "title": "PDF'ten JPG'ye — Ücretsiz PDF Görsel Dönüştürücü",
-      "metaDescription": "PDF'i çevrimiçi ücretsiz JPG'ye dönüştürün. Bir PDF'in her sayfasını saniyeler içinde yüksek kaliteli bir JPG görseline dönüştürün, kurulum ve kayıt olmadan. Hızlı ve güvenli.",
+      "metaDescription": "PDF'i çevrimiçi ücretsiz JPG'ye dönüştürün. Bir PDF'in her sayfasını saniyeler içinde yüksek kaliteli bir JPG görseline dönüştürün, kurulum ve kayıt olmadan.",
       "h1": "PDF'ten JPG'ye ÜCRETSİZ",
       "subtitle": "PDF'inizin her sayfasını saniyeler içinde yüksek kaliteli bir JPG görseline dönüştürün: ücretsiz, çevrimiçi ve güvenli.",
       "uploader": {
@@ -3382,7 +3326,7 @@
     "pdfToPng": {
       "slug": "pdf-to-png",
       "title": "PDF'ten PNG'ye — Ücretsiz PDF Görsel Dönüştürücü",
-      "metaDescription": "PDF'i çevrimiçi ücretsiz PNG'ye dönüştürün. Bir PDF'in her sayfasını saniyeler içinde net, kayıpsız bir PNG görseline dönüştürün, kurulum ve kayıt olmadan. Hızlı ve güvenli.",
+      "metaDescription": "PDF'i çevrimiçi ücretsiz PNG'ye dönüştürün. Bir PDF'in her sayfasını saniyeler içinde net, kayıpsız bir PNG görseline dönüştürün, kurulum ve kayıt olmadan.",
       "h1": "PDF'ten PNG'ye ÜCRETSİZ",
       "subtitle": "PDF'inizin her sayfasını saniyeler içinde net, kayıpsız bir PNG görseline dönüştürün: ücretsiz, çevrimiçi ve güvenli.",
       "uploader": {
@@ -3670,7 +3614,7 @@
     "protectPdf": {
       "slug": "protect-pdf",
       "title": "PDF Koru — Ücretsiz PDF Parola Koruması",
-      "metaDescription": "PDF'i çevrimiçi ücretsiz parolayla koruyun. Yalnızca güvendiğiniz kişilerin PDF'inizi açabilmesi için saniyeler içinde parola ekleyin, kurulum ve kayıt olmadan. Hızlı ve güvenli.",
+      "metaDescription": "PDF'i çevrimiçi ücretsiz parolayla koruyun. Yalnızca güvendiğiniz kişilerin PDF'inizi açabilmesi için saniyeler içinde parola ekleyin, kurulum ve kayıt olmadan.",
       "h1": "PDF Koru ÜCRETSİZ",
       "subtitle": "Yalnızca güvendiğiniz kişilerin PDF'inizi açabilmesi için parola ekleyin: ücretsiz, çevrimiçi ve güvenli.",
       "paramPlaceholder": "Bir parola seçin",

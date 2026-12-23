@@ -319,7 +319,7 @@
     "pdfToExcel": {
       "slug": "pdf-to-excel",
       "title": "Convert PDF to Excel — Free Online PDF to Excel Converter (XLSX)",
-      "metaDescription": "Convert PDF to Excel online for free. Turn PDF files into editable XLSX spreadsheets in seconds — no installation, no sign-up. Fast, accurate, and secure file conversion on any device.",
+      "metaDescription": "Convert PDF to Excel online for free. Turn PDF files into editable XLSX spreadsheets in seconds — no installation, no sign-up.",
       "h1": "Convert PDF to Excel for FREE",
       "subtitle": "Turn PDF files into fully editable Excel spreadsheets (XLSX) in seconds — free, online, and secure.",
       "uploader": {
@@ -458,16 +458,16 @@
             "text": "The tool works best with digital, text-based PDFs. Scanned or image-only PDFs have no text layer, so they may not convert yet — OCR support is planned."
           },
           {
+            "title": "Complex tables",
+            "text": "Very complex tables with merged cells or nested headers may need a little cleanup after conversion."
+          },
+          {
             "title": "File size",
             "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
             "title": "Your files are deleted",
             "text": "Uploaded files are encrypted in transit and automatically removed from our servers within a few hours."
-          },
-          {
-            "title": "Complex tables",
-            "text": "Very complex tables with merged cells or nested headers may need a little cleanup after conversion."
           }
         ]
       }
@@ -614,23 +614,23 @@
             "text": "The tool works best with digital, text-based PDFs. Scanned or image-only PDFs have no text layer, so they may not convert yet — OCR support is planned."
           },
           {
+            "title": "Formatting fidelity",
+            "text": "Simple documents convert very cleanly. Heavy multi-column layouts, text boxes and unusual fonts may shift slightly and need a quick tidy-up afterwards."
+          },
+          {
             "title": "File size",
             "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
             "title": "Your files are deleted",
             "text": "Uploaded files are encrypted in transit and automatically removed from our servers within a few hours."
-          },
-          {
-            "title": "Formatting fidelity",
-            "text": "Simple documents convert very cleanly. Heavy multi-column layouts, text boxes and unusual fonts may shift slightly and need a quick tidy-up afterwards."
           }
         ]
       }
     },
     "pdfToPpt": {
       "slug": "pdf-to-ppt",
-      "title": "Convert PDF to PowerPoint — Free Online PDF to PPT Converter (PPTX)",
+      "title": "Convert PDF to PowerPoint — Free Online PDF to PPT Converter",
       "metaDescription": "Convert PDF to PowerPoint online for free. Turn PDF pages into editable PPTX slides in seconds — no installation, no sign-up. Fast, accurate, and secure.",
       "h1": "Convert PDF to PowerPoint for FREE",
       "subtitle": "Turn PDF files into editable PowerPoint presentations (PPTX) in seconds — free, online, and secure.",
@@ -922,16 +922,16 @@
             "text": "Your image is embedded at full quality and scaled to fit the page without distortion."
           },
           {
+            "title": "One image per PDF",
+            "text": "This tool wraps a single image in a PDF. To combine several images, convert each and then join them with Merge PDF."
+          },
+          {
             "title": "File size",
             "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
             "title": "Your files are deleted",
             "text": "Uploaded files are encrypted in transit and automatically removed from our servers within a few hours."
-          },
-          {
-            "title": "One image per PDF",
-            "text": "This tool wraps a single image in a PDF. To combine several images, convert each and then join them with Merge PDF."
           }
         ]
       }
@@ -1074,16 +1074,16 @@
             "text": "PNG transparency is supported — transparent areas appear on a clean white page background in the PDF."
           },
           {
+            "title": "One image per PDF",
+            "text": "This tool wraps a single image in a PDF. To combine several images, convert each and then join them with Merge PDF."
+          },
+          {
             "title": "File size",
             "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
             "title": "Your files are deleted",
             "text": "Uploaded files are encrypted in transit and automatically removed from our servers within a few hours."
-          },
-          {
-            "title": "One image per PDF",
-            "text": "This tool wraps a single image in a PDF. To combine several images, convert each and then join them with Merge PDF."
           }
         ]
       }
@@ -1227,16 +1227,16 @@
             "text": "Files are merged in the order you select them, so choose them in the sequence you want them to appear."
           },
           {
+            "title": "Originals are untouched",
+            "text": "Merging produces a new combined PDF to download; your original files are left exactly as they were."
+          },
+          {
             "title": "File size",
             "text": "Each file can be up to 20 MB and the combined total can be up to 40 MB, which covers most everyday documents."
           },
           {
             "title": "Your files are deleted",
             "text": "Uploaded files are encrypted in transit and automatically removed from our servers within a few hours."
-          },
-          {
-            "title": "Originals are untouched",
-            "text": "Merging produces a new combined PDF to download; your original files are left exactly as they were."
           }
         ]
       }
@@ -1379,16 +1379,16 @@
             "text": "You receive a ZIP file containing one single-page PDF per page (page-1.pdf, page-2.pdf, and so on)."
           },
           {
+            "title": "Quality is preserved",
+            "text": "Each page is copied exactly as it was in the original PDF — nothing is re-rendered or compressed."
+          },
+          {
             "title": "File size",
             "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
             "title": "Your files are deleted",
             "text": "Uploaded files are encrypted in transit and automatically removed from our servers within a few hours."
-          },
-          {
-            "title": "Quality is preserved",
-            "text": "Each page is copied exactly as it was in the original PDF — nothing is re-rendered or compressed."
           }
         ]
       }
@@ -1532,16 +1532,16 @@
             "text": "Enter page numbers starting from 1, separated by commas. You can mix single pages and ranges, for example 2, 5-7."
           },
           {
+            "title": "Keep at least one page",
+            "text": "You cannot remove every page — at least one page must remain in the document."
+          },
+          {
             "title": "File size",
             "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
             "title": "Your files are deleted",
             "text": "Uploaded files are encrypted in transit and automatically removed from our servers within a few hours."
-          },
-          {
-            "title": "Keep at least one page",
-            "text": "You cannot remove every page — at least one page must remain in the document."
           }
         ]
       }
@@ -1572,7 +1572,7 @@
           },
           {
             "title": "Start processing",
-            "text": "Our free online tool optimizes the internal structure of your PDF to reduce its file size in seconds."
+            "text": "Our free online tool compresses the images in your PDF and tidies its internal structure to reduce the file size in seconds."
           },
           {
             "title": "Download",
@@ -1589,7 +1589,7 @@
           },
           {
             "q": "How much smaller will my PDF get?",
-            "a": "It depends on the file. We optimize the PDF's internal structure to reduce its size, so PDFs that aren't already optimized can shrink noticeably, while highly optimized or image-heavy PDFs may shrink less. We never return a file larger than the original."
+            "a": "It depends on what is inside. PDFs with photos or scanned pages usually shrink a lot, often by more than half. PDFs that are mostly text are already small, so they shrink only a little. We never return a file larger than the original."
           },
           {
             "q": "Is the PDF compressor free?",
@@ -1613,11 +1613,11 @@
           },
           {
             "q": "Will the quality drop?",
-            "a": "We optimize the PDF's internal structure rather than aggressively re-compressing images, so text stays crisp and the document still looks right."
+            "a": "Text and drawings stay exactly as sharp as before. Photos and scans are compressed with a small loss of detail that is hard to notice on screen or in normal printing."
           },
           {
             "q": "Why didn't my PDF get much smaller?",
-            "a": "If your PDF is already optimized or is mostly high-resolution images, there may be little left to remove. In that case we return the original unchanged rather than a larger file."
+            "a": "Files that are mostly text, or whose images are already compressed, have little left to remove. If we can't make the file smaller, you get the original back unchanged."
           },
           {
             "q": "Does compressing change my original file?",
@@ -1685,7 +1685,11 @@
         "items": [
           {
             "title": "How much it shrinks",
-            "text": "The savings depend on the file. PDFs that are not already optimized can shrink a lot, while highly optimized or image-heavy PDFs shrink less."
+            "text": "PDFs with photos and scans shrink the most. Text-only PDFs are already small, so they change little."
+          },
+          {
+            "title": "Never bigger than the original",
+            "text": "If a file cannot be made smaller, we return it unchanged — you never get back a file larger than the one you uploaded."
           },
           {
             "title": "File size",
@@ -1694,10 +1698,6 @@
           {
             "title": "Your files are deleted",
             "text": "Uploaded files are encrypted in transit and automatically removed from our servers within a few hours."
-          },
-          {
-            "title": "Never bigger than the original",
-            "text": "If a file cannot be made smaller, we return it unchanged — you never get back a file larger than the one you uploaded."
           }
         ]
       }
@@ -1840,16 +1840,16 @@
             "text": "Headings, bold and italic, inline and fenced code, lists, blockquotes, rules and links are all rendered. Embedded images and tables are simplified to keep the layout clean."
           },
           {
+            "title": "Plain, readable styling",
+            "text": "The PDF uses a clean, readable layout rather than a custom theme, so it looks tidy on any device or printout."
+          },
+          {
             "title": "File size",
             "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
             "title": "Your files are deleted",
             "text": "Uploaded files are encrypted in transit and automatically removed from our servers within a few hours."
-          },
-          {
-            "title": "Plain, readable styling",
-            "text": "The PDF uses a clean, readable layout rather than a custom theme, so it looks tidy on any device or printout."
           }
         ]
       }
@@ -1992,16 +1992,16 @@
             "text": "Line breaks and paragraphs are kept and long lines wrap to fit the page. Plain text has no fonts or styles, so the PDF uses one clean, readable font."
           },
           {
+            "title": "A4 pages",
+            "text": "The text is laid out on clean A4 pages and paginated automatically, so it prints consistently everywhere."
+          },
+          {
             "title": "File size",
             "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
             "title": "Your files are deleted",
             "text": "Uploaded files are encrypted in transit and automatically removed from our servers within a few hours."
-          },
-          {
-            "title": "A4 pages",
-            "text": "The text is laid out on clean A4 pages and paginated automatically, so it prints consistently everywhere."
           }
         ]
       }
@@ -2161,7 +2161,7 @@
     "pdfToAutocad": {
       "slug": "pdf-to-autocad",
       "title": "PDF to AutoCAD — Free Online PDF to DXF Converter",
-      "metaDescription": "Convert PDF to AutoCAD online for free. Turn vector PDFs into editable DXF drawings you can open in AutoCAD in seconds — no installation, no sign-up. Fast and secure.",
+      "metaDescription": "Convert PDF to AutoCAD online for free. Turn vector PDFs into editable DXF drawings you can open in AutoCAD in seconds — no installation, no sign-up.",
       "h1": "Convert PDF to AutoCAD for FREE",
       "subtitle": "Turn vector PDFs into editable AutoCAD DXF drawings in seconds — free, online, and secure.",
       "uploader": {
@@ -2449,16 +2449,16 @@
             "text": "The rotation you choose is applied to all pages of the document. Enter 90, 180 or 270 degrees clockwise."
           },
           {
+            "title": "No quality loss",
+            "text": "Rotating only changes how each page is displayed; the content itself is untouched, so there is no loss of quality."
+          },
+          {
             "title": "File size",
             "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
             "title": "Your files are deleted",
             "text": "Uploaded files are encrypted in transit and automatically removed from our servers within a few hours."
-          },
-          {
-            "title": "No quality loss",
-            "text": "Rotating only changes how each page is displayed; the content itself is untouched, so there is no loss of quality."
           }
         ]
       }
@@ -2746,16 +2746,16 @@
             "text": "Enter the page numbers to keep, starting from 1, separated by commas. You can mix single pages and ranges, for example 1, 4, 8-10."
           },
           {
+            "title": "Order is preserved",
+            "text": "The pages you keep stay in their original document order, so the result reads the same way, just shorter."
+          },
+          {
             "title": "File size",
             "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
             "title": "Your files are deleted",
             "text": "Uploaded files are encrypted in transit and automatically removed from our servers within a few hours."
-          },
-          {
-            "title": "Order is preserved",
-            "text": "The pages you keep stay in their original document order, so the result reads the same way, just shorter."
           }
         ]
       }
@@ -2899,16 +2899,16 @@
             "text": "The text is placed diagonally across the centre of every page in light grey and semi-transparent, so the content underneath stays readable."
           },
           {
+            "title": "Applies to every page",
+            "text": "The watermark text you enter is stamped across all pages of the document in one go."
+          },
+          {
             "title": "File size",
             "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
             "title": "Your files are deleted",
             "text": "Uploaded files are encrypted in transit and automatically removed from our servers within a few hours."
-          },
-          {
-            "title": "Applies to every page",
-            "text": "The watermark text you enter is stamped across all pages of the document in one go."
           }
         ]
       }
@@ -3051,16 +3051,16 @@
             "text": "Each page gets a number centred at the bottom, shown as the page's position out of the total — for example 3 / 12."
           },
           {
+            "title": "It won't cover your content",
+            "text": "The number sits in the bottom margin in small grey text, so it does not overlap the content of your pages."
+          },
+          {
             "title": "File size",
             "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
             "title": "Your files are deleted",
             "text": "Uploaded files are encrypted in transit and automatically removed from our servers within a few hours."
-          },
-          {
-            "title": "It won't cover your content",
-            "text": "The number sits in the bottom margin in small grey text, so it does not overlap the content of your pages."
           }
         ]
       }

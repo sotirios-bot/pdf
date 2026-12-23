@@ -318,8 +318,8 @@
     },
     "pdfToExcel": {
       "slug": "pdf-to-excel",
-      "title": "Konwertuj PDF na Excel – Darmowy konwerter PDF na Excel online (XLSX)",
-      "metaDescription": "Konwertuj PDF na Excel online za darmo. Zamień pliki PDF na edytowalne arkusze XLSX w kilka sekund – bez instalacji, bez rejestracji. Szybka, dokładna i bezpieczna konwersja plików na każdym urządzeniu.",
+      "title": "Konwertuj PDF na Excel – Darmowy konwerter PDF na Excel online",
+      "metaDescription": "Konwertuj PDF na Excel online za darmo. Zamień pliki PDF na edytowalne arkusze XLSX w kilka sekund – bez instalacji, bez rejestracji.",
       "h1": "Konwertuj PDF na Excel ZA DARMO",
       "subtitle": "Zamień pliki PDF na w pełni edytowalne arkusze Excel (XLSX) w kilka sekund – za darmo, online i bezpiecznie.",
       "uploader": {
@@ -458,24 +458,24 @@
             "text": "Narzędzie działa najlepiej z cyfrowymi plikami PDF opartymi na tekście. Zeskanowane lub wyłącznie obrazowe pliki PDF nie mają warstwy tekstowej, więc mogą się jeszcze nie konwertować — obsługa OCR jest planowana."
           },
           {
+            "title": "Złożone tabele",
+            "text": "Bardzo złożone tabele ze scalonymi komórkami lub zagnieżdżonymi nagłówkami mogą wymagać drobnych poprawek po konwersji."
+          },
+          {
             "title": "Rozmiar pliku",
             "text": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
           },
           {
             "title": "Twoje pliki są usuwane",
             "text": "Przesłane pliki są szyfrowane podczas przesyłania i automatycznie usuwane z naszych serwerów w ciągu kilku godzin."
-          },
-          {
-            "title": "Złożone tabele",
-            "text": "Bardzo złożone tabele ze scalonymi komórkami lub zagnieżdżonymi nagłówkami mogą wymagać drobnych poprawek po konwersji."
           }
         ]
       }
     },
     "pdfToWord": {
       "slug": "pdf-to-word",
-      "title": "Konwertuj PDF na Word – Darmowy konwerter PDF na Word online (DOCX)",
-      "metaDescription": "Konwertuj PDF na Word online za darmo. Zamień pliki PDF na edytowalne dokumenty Word (DOCX) w kilka sekund – bez instalacji, bez rejestracji. Szybko, dokładnie i bezpiecznie.",
+      "title": "Konwertuj PDF na Word – Darmowy konwerter PDF na Word online",
+      "metaDescription": "Konwertuj PDF na Word online za darmo. Zamień pliki PDF na edytowalne dokumenty Word (DOCX) w kilka sekund – bez instalacji, bez rejestracji.",
       "h1": "Konwertuj PDF na Word ZA DARMO",
       "subtitle": "Zamień pliki PDF na w pełni edytowalne dokumenty Word (DOCX) w kilka sekund – za darmo, online i bezpiecznie.",
       "uploader": {
@@ -614,24 +614,24 @@
             "text": "Narzędzie działa najlepiej z cyfrowymi plikami PDF opartymi na tekście. Zeskanowane lub wyłącznie obrazowe pliki PDF nie mają warstwy tekstowej, więc mogą się jeszcze nie konwertować — obsługa OCR jest planowana."
           },
           {
+            "title": "Wierność formatowania",
+            "text": "Proste dokumenty konwertują się bardzo czysto. Gęste układy wielokolumnowe, pola tekstowe i nietypowe czcionki mogą się nieco przesunąć i wymagać drobnej poprawki."
+          },
+          {
             "title": "Rozmiar pliku",
             "text": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
           },
           {
             "title": "Twoje pliki są usuwane",
             "text": "Przesłane pliki są szyfrowane podczas przesyłania i automatycznie usuwane z naszych serwerów w ciągu kilku godzin."
-          },
-          {
-            "title": "Wierność formatowania",
-            "text": "Proste dokumenty konwertują się bardzo czysto. Gęste układy wielokolumnowe, pola tekstowe i nietypowe czcionki mogą się nieco przesunąć i wymagać drobnej poprawki."
           }
         ]
       }
     },
     "pdfToPpt": {
       "slug": "pdf-to-ppt",
-      "title": "Konwertuj PDF na PowerPoint – Darmowy konwerter PDF na PPT online (PPTX)",
-      "metaDescription": "Konwertuj PDF na PowerPoint online za darmo. Zamień strony PDF na edytowalne slajdy PPTX w kilka sekund – bez instalacji, bez rejestracji. Szybko, dokładnie i bezpiecznie.",
+      "title": "Konwertuj PDF na PowerPoint – Darmowy konwerter PDF na PPT online",
+      "metaDescription": "Konwertuj PDF na PowerPoint online za darmo. Zamień strony PDF na edytowalne slajdy PPTX w kilka sekund – bez instalacji, bez rejestracji.",
       "h1": "Konwertuj PDF na PowerPoint ZA DARMO",
       "subtitle": "Zamień pliki PDF na edytowalne prezentacje PowerPoint (PPTX) w kilka sekund – za darmo, online i bezpiecznie.",
       "uploader": {
@@ -770,16 +770,16 @@
             "text": "Narzędzie działa najlepiej z cyfrowymi plikami PDF opartymi na tekście. Zeskanowane lub wyłącznie obrazowe pliki PDF nie mają warstwy tekstowej, więc mogą się jeszcze nie konwertować — obsługa OCR jest planowana."
           },
           {
+            "title": "Co jest przenoszone",
+            "text": "Tekst z każdej strony trafia na własny edytowalny slajd. Złożona grafika i dokładne pozycjonowanie mogą wymagać drobnej korekty później."
+          },
+          {
             "title": "Rozmiar pliku",
             "text": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
           },
           {
             "title": "Twoje pliki są usuwane",
             "text": "Przesłane pliki są szyfrowane podczas przesyłania i automatycznie usuwane z naszych serwerów w ciągu kilku godzin."
-          },
-          {
-            "title": "Co jest przenoszone",
-            "text": "Tekst z każdej strony trafia na własny edytowalny slajd. Złożona grafika i dokładne pozycjonowanie mogą wymagać drobnej korekty później."
           }
         ]
       }
@@ -787,7 +787,7 @@
     "jpgToPdf": {
       "slug": "jpg-to-pdf",
       "title": "Konwertuj JPG na PDF – Darmowy konwerter JPG na PDF online",
-      "metaDescription": "Konwertuj JPG na PDF online za darmo. Zamień swoje obrazy JPG na dokument PDF w kilka sekund – bez instalacji, bez rejestracji. Szybko, bezpiecznie i działa na każdym urządzeniu.",
+      "metaDescription": "Konwertuj JPG na PDF online za darmo. Zamień swoje obrazy JPG na dokument PDF w kilka sekund – bez instalacji, bez rejestracji.",
       "h1": "Konwertuj JPG na PDF ZA DARMO",
       "subtitle": "Zamień swoje obrazy JPG na dokument PDF w kilka sekund – za darmo, online i bezpiecznie.",
       "uploader": {
@@ -918,8 +918,8 @@
         "heading": "Wskazówki i ograniczenia",
         "items": [
           {
-            "title": "Najlepiej z cyfrowymi plikami PDF",
-            "text": "Narzędzie działa najlepiej z cyfrowymi plikami PDF opartymi na tekście. Zeskanowane lub wyłącznie obrazowe pliki PDF nie mają warstwy tekstowej, więc mogą się jeszcze nie konwertować — obsługa OCR jest planowana."
+            "title": "Jakość obrazu",
+            "text": "Twój obraz jest osadzany w pełnej jakości i skalowany do strony bez zniekształceń."
           },
           {
             "title": "Rozmiar pliku",
@@ -928,10 +928,6 @@
           {
             "title": "Twoje pliki są usuwane",
             "text": "Przesłane pliki są szyfrowane podczas przesyłania i automatycznie usuwane z naszych serwerów w ciągu kilku godzin."
-          },
-          {
-            "title": "Jakość obrazu",
-            "text": "Twój obraz jest osadzany w pełnej jakości i skalowany do strony bez zniekształceń."
           }
         ]
       }
@@ -939,7 +935,7 @@
     "pngToPdf": {
       "slug": "png-to-pdf",
       "title": "Konwertuj PNG na PDF – Darmowy konwerter PNG na PDF online",
-      "metaDescription": "Konwertuj PNG na PDF online za darmo. Zamień swoje obrazy PNG na dokument PDF w kilka sekund – bez instalacji, bez rejestracji. Szybko, bezpiecznie i działa na każdym urządzeniu.",
+      "metaDescription": "Konwertuj PNG na PDF online za darmo. Zamień swoje obrazy PNG na dokument PDF w kilka sekund – bez instalacji, bez rejestracji.",
       "h1": "Konwertuj PNG na PDF ZA DARMO",
       "subtitle": "Zamień swoje obrazy PNG na dokument PDF w kilka sekund – za darmo, online i bezpiecznie.",
       "uploader": {
@@ -1070,8 +1066,8 @@
         "heading": "Wskazówki i ograniczenia",
         "items": [
           {
-            "title": "Najlepiej z cyfrowymi plikami PDF",
-            "text": "Narzędzie działa najlepiej z cyfrowymi plikami PDF opartymi na tekście. Zeskanowane lub wyłącznie obrazowe pliki PDF nie mają warstwy tekstowej, więc mogą się jeszcze nie konwertować — obsługa OCR jest planowana."
+            "title": "Przezroczystość",
+            "text": "Przezroczystość PNG jest obsługiwana — obszary przezroczyste pojawiają się w PDF na czystym białym tle strony."
           },
           {
             "title": "Rozmiar pliku",
@@ -1080,10 +1076,6 @@
           {
             "title": "Twoje pliki są usuwane",
             "text": "Przesłane pliki są szyfrowane podczas przesyłania i automatycznie usuwane z naszych serwerów w ciągu kilku godzin."
-          },
-          {
-            "title": "Przezroczystość",
-            "text": "Przezroczystość PNG jest obsługiwana — obszary przezroczyste pojawiają się w PDF na czystym białym tle strony."
           }
         ]
       }
@@ -1223,8 +1215,8 @@
         "heading": "Wskazówki i ograniczenia",
         "items": [
           {
-            "title": "Najlepiej z cyfrowymi plikami PDF",
-            "text": "Narzędzie działa najlepiej z cyfrowymi plikami PDF opartymi na tekście. Zeskanowane lub wyłącznie obrazowe pliki PDF nie mają warstwy tekstowej, więc mogą się jeszcze nie konwertować — obsługa OCR jest planowana."
+            "title": "Kolejność ma znaczenie",
+            "text": "Pliki są łączone w kolejności, w jakiej je zaznaczasz, więc wybieraj je w takiej sekwencji, w jakiej mają się pojawić."
           },
           {
             "title": "Rozmiar pliku",
@@ -1233,10 +1225,6 @@
           {
             "title": "Twoje pliki są usuwane",
             "text": "Przesłane pliki są szyfrowane podczas przesyłania i automatycznie usuwane z naszych serwerów w ciągu kilku godzin."
-          },
-          {
-            "title": "Kolejność ma znaczenie",
-            "text": "Pliki są łączone w kolejności, w jakiej je zaznaczasz, więc wybieraj je w takiej sekwencji, w jakiej mają się pojawić."
           }
         ]
       }
@@ -1375,8 +1363,8 @@
         "heading": "Wskazówki i ograniczenia",
         "items": [
           {
-            "title": "Najlepiej z cyfrowymi plikami PDF",
-            "text": "Narzędzie działa najlepiej z cyfrowymi plikami PDF opartymi na tekście. Zeskanowane lub wyłącznie obrazowe pliki PDF nie mają warstwy tekstowej, więc mogą się jeszcze nie konwertować — obsługa OCR jest planowana."
+            "title": "Co otrzymujesz",
+            "text": "Otrzymujesz plik ZIP zawierający jeden jednostronicowy PDF na stronę (page-1.pdf, page-2.pdf itd.)."
           },
           {
             "title": "Rozmiar pliku",
@@ -1385,10 +1373,6 @@
           {
             "title": "Twoje pliki są usuwane",
             "text": "Przesłane pliki są szyfrowane podczas przesyłania i automatycznie usuwane z naszych serwerów w ciągu kilku godzin."
-          },
-          {
-            "title": "Co otrzymujesz",
-            "text": "Otrzymujesz plik ZIP zawierający jeden jednostronicowy PDF na stronę (page-1.pdf, page-2.pdf itd.)."
           }
         ]
       }
@@ -1528,8 +1512,8 @@
         "heading": "Wskazówki i ograniczenia",
         "items": [
           {
-            "title": "Najlepiej z cyfrowymi plikami PDF",
-            "text": "Narzędzie działa najlepiej z cyfrowymi plikami PDF opartymi na tekście. Zeskanowane lub wyłącznie obrazowe pliki PDF nie mają warstwy tekstowej, więc mogą się jeszcze nie konwertować — obsługa OCR jest planowana."
+            "title": "Jak wskazać strony",
+            "text": "Wpisz numery stron zaczynając od 1, oddzielone przecinkami. Możesz łączyć pojedyncze strony i zakresy, na przykład 2, 5-7."
           },
           {
             "title": "Rozmiar pliku",
@@ -1538,10 +1522,6 @@
           {
             "title": "Twoje pliki są usuwane",
             "text": "Przesłane pliki są szyfrowane podczas przesyłania i automatycznie usuwane z naszych serwerów w ciągu kilku godzin."
-          },
-          {
-            "title": "Jak wskazać strony",
-            "text": "Wpisz numery stron zaczynając od 1, oddzielone przecinkami. Możesz łączyć pojedyncze strony i zakresy, na przykład 2, 5-7."
           }
         ]
       }
@@ -1572,7 +1552,7 @@
           },
           {
             "title": "Rozpocznij przetwarzanie",
-            "text": "Nasze darmowe narzędzie online optymalizuje wewnętrzną strukturę Twojego pliku PDF, aby zmniejszyć jego rozmiar w kilka sekund."
+            "text": "Nasze darmowe narzędzie kompresuje obrazy w PDF i porządkuje jego wewnętrzną strukturę, aby w kilka sekund zmniejszyć rozmiar pliku."
           },
           {
             "title": "Pobierz",
@@ -1589,7 +1569,7 @@
           },
           {
             "q": "O ile mniejszy będzie mój plik PDF?",
-            "a": "To zależy od pliku. Optymalizujemy wewnętrzną strukturę pliku PDF, aby zmniejszyć jego rozmiar, więc pliki PDF, które nie są jeszcze zoptymalizowane, mogą się zauważalnie zmniejszyć, podczas gdy mocno zoptymalizowane lub bogate w obrazy pliki PDF mogą zmniejszyć się mniej. Nigdy nie zwracamy pliku większego niż oryginał."
+            "a": "To zależy od zawartości. Pliki ze zdjęciami lub skanami zwykle zmniejszają się znacznie, często o ponad połowę. Pliki złożone głównie z tekstu są już małe i zmniejszają się niewiele. Nigdy nie zwracamy pliku większego niż oryginał."
           },
           {
             "q": "Czy kompresor PDF jest darmowy?",
@@ -1613,11 +1593,11 @@
           },
           {
             "q": "Czy jakość spadnie?",
-            "a": "Optymalizujemy wewnętrzną strukturę PDF, zamiast agresywnie ponownie kompresować obrazy, więc tekst pozostaje ostry, a dokument nadal wygląda dobrze."
+            "a": "Tekst i rysunki pozostają tak samo ostre. Zdjęcia i skany są kompresowane z niewielką utratą szczegółów, trudną do zauważenia na ekranie i w zwykłym druku."
           },
           {
             "q": "Dlaczego mój PDF nie zmniejszył się znacznie?",
-            "a": "Jeśli Twój PDF jest już zoptymalizowany lub składa się głównie z obrazów w wysokiej rozdzielczości, może zostać niewiele do usunięcia. Wtedy zwracamy oryginał bez zmian zamiast większego pliku."
+            "a": "W plikach złożonych głównie z tekstu lub z już skompresowanymi obrazami niewiele da się usunąć. Jeśli nie możemy zmniejszyć pliku, otrzymasz niezmieniony oryginał."
           },
           {
             "q": "Czy kompresja zmienia mój oryginalny plik?",
@@ -1684,8 +1664,8 @@
         "heading": "Wskazówki i ograniczenia",
         "items": [
           {
-            "title": "Najlepiej z cyfrowymi plikami PDF",
-            "text": "Narzędzie działa najlepiej z cyfrowymi plikami PDF opartymi na tekście. Zeskanowane lub wyłącznie obrazowe pliki PDF nie mają warstwy tekstowej, więc mogą się jeszcze nie konwertować — obsługa OCR jest planowana."
+            "title": "O ile się zmniejsza",
+            "text": "Najbardziej zmniejszają się pliki ze zdjęciami i skanami. Pliki z samym tekstem są już małe i prawie się nie zmieniają."
           },
           {
             "title": "Rozmiar pliku",
@@ -1694,10 +1674,6 @@
           {
             "title": "Twoje pliki są usuwane",
             "text": "Przesłane pliki są szyfrowane podczas przesyłania i automatycznie usuwane z naszych serwerów w ciągu kilku godzin."
-          },
-          {
-            "title": "O ile się zmniejsza",
-            "text": "Oszczędność zależy od pliku. Pliki PDF, które nie są jeszcze zoptymalizowane, mogą mocno się zmniejszyć, a mocno zoptymalizowane lub bogate w obrazy — mniej."
           }
         ]
       }
@@ -1836,8 +1812,8 @@
         "heading": "Wskazówki i ograniczenia",
         "items": [
           {
-            "title": "Najlepiej z cyfrowymi plikami PDF",
-            "text": "Narzędzie działa najlepiej z cyfrowymi plikami PDF opartymi na tekście. Zeskanowane lub wyłącznie obrazowe pliki PDF nie mają warstwy tekstowej, więc mogą się jeszcze nie konwertować — obsługa OCR jest planowana."
+            "title": "Co jest renderowane",
+            "text": "Nagłówki, pogrubienie i kursywa, kod wierszowy i blokowy, listy, cytaty, linie i linki — wszystko jest renderowane. Osadzone obrazy i tabele są upraszczane, aby układ pozostał czysty."
           },
           {
             "title": "Rozmiar pliku",
@@ -1846,10 +1822,6 @@
           {
             "title": "Twoje pliki są usuwane",
             "text": "Przesłane pliki są szyfrowane podczas przesyłania i automatycznie usuwane z naszych serwerów w ciągu kilku godzin."
-          },
-          {
-            "title": "Co jest renderowane",
-            "text": "Nagłówki, pogrubienie i kursywa, kod wierszowy i blokowy, listy, cytaty, linie i linki — wszystko jest renderowane. Osadzone obrazy i tabele są upraszczane, aby układ pozostał czysty."
           }
         ]
       }
@@ -1857,7 +1829,7 @@
     "textToPdf": {
       "slug": "text-to-pdf",
       "title": "TXT na PDF – Darmowy konwerter tekstu na PDF online",
-      "metaDescription": "Konwertuj TXT na PDF online za darmo. Zamień pliki tekstowe (.txt) na czysty, podzielony na strony PDF w kilka sekund – bez instalacji, bez rejestracji. Szybko i bezpiecznie.",
+      "metaDescription": "Konwertuj TXT na PDF online za darmo. Zamień pliki tekstowe (.txt) na czysty, podzielony na strony PDF w kilka sekund – bez instalacji, bez rejestracji.",
       "h1": "Konwertuj TXT na PDF ZA DARMO",
       "subtitle": "Zamień pliki tekstowe (.txt) na czysty, podzielony na strony PDF w kilka sekund – za darmo, online i bezpiecznie.",
       "uploader": {
@@ -1988,8 +1960,8 @@
         "heading": "Wskazówki i ograniczenia",
         "items": [
           {
-            "title": "Najlepiej z cyfrowymi plikami PDF",
-            "text": "Narzędzie działa najlepiej z cyfrowymi plikami PDF opartymi na tekście. Zeskanowane lub wyłącznie obrazowe pliki PDF nie mają warstwy tekstowej, więc mogą się jeszcze nie konwertować — obsługa OCR jest planowana."
+            "title": "Układ zwykłego tekstu",
+            "text": "Podziały wierszy i akapity są zachowywane, a długie wiersze są zawijane do strony. Zwykły tekst nie ma czcionek ani stylów, więc PDF używa jednej czystej, czytelnej czcionki."
           },
           {
             "title": "Rozmiar pliku",
@@ -1998,10 +1970,6 @@
           {
             "title": "Twoje pliki są usuwane",
             "text": "Przesłane pliki są szyfrowane podczas przesyłania i automatycznie usuwane z naszych serwerów w ciągu kilku godzin."
-          },
-          {
-            "title": "Układ zwykłego tekstu",
-            "text": "Podziały wierszy i akapity są zachowywane, a długie wiersze są zawijane do strony. Zwykły tekst nie ma czcionek ani stylów, więc PDF używa jednej czystej, czytelnej czcionki."
           }
         ]
       }
@@ -2144,16 +2112,16 @@
             "text": "Narzędzie działa najlepiej z cyfrowymi plikami PDF opartymi na tekście. Zeskanowane lub wyłącznie obrazowe pliki PDF nie mają warstwy tekstowej, więc mogą się jeszcze nie konwertować — obsługa OCR jest planowana."
           },
           {
+            "title": "Tylko zwykły tekst",
+            "text": "Otrzymujesz czytelny tekst w kolejności czytania. Kolumn, tabel i stylów nie da się zachować w .txt, więc złożone układy są spłaszczane do wierszy."
+          },
+          {
             "title": "Rozmiar pliku",
             "text": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
           },
           {
             "title": "Twoje pliki są usuwane",
             "text": "Przesłane pliki są szyfrowane podczas przesyłania i automatycznie usuwane z naszych serwerów w ciągu kilku godzin."
-          },
-          {
-            "title": "Tylko zwykły tekst",
-            "text": "Otrzymujesz czytelny tekst w kolejności czytania. Kolumn, tabel i stylów nie da się zachować w .txt, więc złożone układy są spłaszczane do wierszy."
           }
         ]
       }
@@ -2161,7 +2129,7 @@
     "pdfToAutocad": {
       "slug": "pdf-to-autocad",
       "title": "PDF na AutoCAD – Darmowy konwerter PDF na DXF online",
-      "metaDescription": "Konwertuj PDF na AutoCAD online za darmo. Zamień wektorowe pliki PDF na edytowalne rysunki DXF, które otworzysz w programie AutoCAD, w kilka sekund – bez instalacji, bez rejestracji. Szybko i bezpiecznie.",
+      "metaDescription": "Konwertuj PDF na AutoCAD online za darmo. Zamień wektorowe pliki PDF na edytowalne rysunki DXF, które otworzysz w programie AutoCAD, w kilka sekund.",
       "h1": "Konwertuj PDF na AutoCAD ZA DARMO",
       "subtitle": "Zamień wektorowe pliki PDF na edytowalne rysunki DXF programu AutoCAD w kilka sekund – za darmo, online i bezpiecznie.",
       "uploader": {
@@ -2292,8 +2260,8 @@
         "heading": "Wskazówki i ograniczenia",
         "items": [
           {
-            "title": "Najlepiej z cyfrowymi plikami PDF",
-            "text": "Narzędzie działa najlepiej z cyfrowymi plikami PDF opartymi na tekście. Zeskanowane lub wyłącznie obrazowe pliki PDF nie mają warstwy tekstowej, więc mogą się jeszcze nie konwertować — obsługa OCR jest planowana."
+            "title": "Tylko wektorowe PDF",
+            "text": "Działa z wektorowymi plikami PDF wyeksportowanymi z oprogramowania CAD lub projektowego. Zeskanowane lub wyłącznie obrazowe PDF to obrazy rastrowe bez linii do wyodrębnienia."
           },
           {
             "title": "Rozmiar pliku",
@@ -2302,10 +2270,6 @@
           {
             "title": "Twoje pliki są usuwane",
             "text": "Przesłane pliki są szyfrowane podczas przesyłania i automatycznie usuwane z naszych serwerów w ciągu kilku godzin."
-          },
-          {
-            "title": "Tylko wektorowe PDF",
-            "text": "Działa z wektorowymi plikami PDF wyeksportowanymi z oprogramowania CAD lub projektowego. Zeskanowane lub wyłącznie obrazowe PDF to obrazy rastrowe bez linii do wyodrębnienia."
           }
         ]
       }
@@ -2445,8 +2409,8 @@
         "heading": "Wskazówki i ograniczenia",
         "items": [
           {
-            "title": "Najlepiej z cyfrowymi plikami PDF",
-            "text": "Narzędzie działa najlepiej z cyfrowymi plikami PDF opartymi na tekście. Zeskanowane lub wyłącznie obrazowe pliki PDF nie mają warstwy tekstowej, więc mogą się jeszcze nie konwertować — obsługa OCR jest planowana."
+            "title": "Dotyczy każdej strony",
+            "text": "Wybrany obrót jest stosowany do wszystkich stron dokumentu. Wpisz 90, 180 lub 270 stopni zgodnie z ruchem wskazówek zegara."
           },
           {
             "title": "Rozmiar pliku",
@@ -2455,10 +2419,6 @@
           {
             "title": "Twoje pliki są usuwane",
             "text": "Przesłane pliki są szyfrowane podczas przesyłania i automatycznie usuwane z naszych serwerów w ciągu kilku godzin."
-          },
-          {
-            "title": "Dotyczy każdej strony",
-            "text": "Wybrany obrót jest stosowany do wszystkich stron dokumentu. Wpisz 90, 180 lub 270 stopni zgodnie z ruchem wskazówek zegara."
           }
         ]
       }
@@ -2593,8 +2553,8 @@
         "heading": "Wskazówki i ograniczenia",
         "items": [
           {
-            "title": "Najlepiej z cyfrowymi plikami PDF",
-            "text": "Narzędzie działa najlepiej z cyfrowymi plikami PDF opartymi na tekście. Zeskanowane lub wyłącznie obrazowe pliki PDF nie mają warstwy tekstowej, więc mogą się jeszcze nie konwertować — obsługa OCR jest planowana."
+            "title": "Co robi spłaszczanie",
+            "text": "Interaktywne pola formularza są wtapiane w treść strony, więc widoczne wartości pozostają widoczne, ale nie można ich już zmieniać ani wypełniać."
           },
           {
             "title": "Rozmiar pliku",
@@ -2603,10 +2563,6 @@
           {
             "title": "Twoje pliki są usuwane",
             "text": "Przesłane pliki są szyfrowane podczas przesyłania i automatycznie usuwane z naszych serwerów w ciągu kilku godzin."
-          },
-          {
-            "title": "Co robi spłaszczanie",
-            "text": "Interaktywne pola formularza są wtapiane w treść strony, więc widoczne wartości pozostają widoczne, ale nie można ich już zmieniać ani wypełniać."
           }
         ]
       }
@@ -2742,8 +2698,8 @@
         "heading": "Wskazówki i ograniczenia",
         "items": [
           {
-            "title": "Najlepiej z cyfrowymi plikami PDF",
-            "text": "Narzędzie działa najlepiej z cyfrowymi plikami PDF opartymi na tekście. Zeskanowane lub wyłącznie obrazowe pliki PDF nie mają warstwy tekstowej, więc mogą się jeszcze nie konwertować — obsługa OCR jest planowana."
+            "title": "Jak wskazać strony",
+            "text": "Wpisz numery stron do zachowania, zaczynając od 1, oddzielone przecinkami. Możesz łączyć pojedyncze strony i zakresy, na przykład 1, 4, 8-10."
           },
           {
             "title": "Rozmiar pliku",
@@ -2752,10 +2708,6 @@
           {
             "title": "Twoje pliki są usuwane",
             "text": "Przesłane pliki są szyfrowane podczas przesyłania i automatycznie usuwane z naszych serwerów w ciągu kilku godzin."
-          },
-          {
-            "title": "Jak wskazać strony",
-            "text": "Wpisz numery stron do zachowania, zaczynając od 1, oddzielone przecinkami. Możesz łączyć pojedyncze strony i zakresy, na przykład 1, 4, 8-10."
           }
         ]
       }
@@ -2895,8 +2847,8 @@
         "heading": "Wskazówki i ograniczenia",
         "items": [
           {
-            "title": "Najlepiej z cyfrowymi plikami PDF",
-            "text": "Narzędzie działa najlepiej z cyfrowymi plikami PDF opartymi na tekście. Zeskanowane lub wyłącznie obrazowe pliki PDF nie mają warstwy tekstowej, więc mogą się jeszcze nie konwertować — obsługa OCR jest planowana."
+            "title": "Jak to wygląda",
+            "text": "Tekst jest umieszczany ukośnie na środku każdej strony, w jasnoszarym i półprzezroczystym kolorze, aby treść pod spodem pozostała czytelna."
           },
           {
             "title": "Rozmiar pliku",
@@ -2905,10 +2857,6 @@
           {
             "title": "Twoje pliki są usuwane",
             "text": "Przesłane pliki są szyfrowane podczas przesyłania i automatycznie usuwane z naszych serwerów w ciągu kilku godzin."
-          },
-          {
-            "title": "Jak to wygląda",
-            "text": "Tekst jest umieszczany ukośnie na środku każdej strony, w jasnoszarym i półprzezroczystym kolorze, aby treść pod spodem pozostała czytelna."
           }
         ]
       }
@@ -3047,8 +2995,8 @@
         "heading": "Wskazówki i ograniczenia",
         "items": [
           {
-            "title": "Najlepiej z cyfrowymi plikami PDF",
-            "text": "Narzędzie działa najlepiej z cyfrowymi plikami PDF opartymi na tekście. Zeskanowane lub wyłącznie obrazowe pliki PDF nie mają warstwy tekstowej, więc mogą się jeszcze nie konwertować — obsługa OCR jest planowana."
+            "title": "Gdzie trafiają numery",
+            "text": "Każda strona otrzymuje numer wyśrodkowany na dole, pokazany jako pozycja strony spośród wszystkich — na przykład 3 / 12."
           },
           {
             "title": "Rozmiar pliku",
@@ -3057,10 +3005,6 @@
           {
             "title": "Twoje pliki są usuwane",
             "text": "Przesłane pliki są szyfrowane podczas przesyłania i automatycznie usuwane z naszych serwerów w ciągu kilku godzin."
-          },
-          {
-            "title": "Gdzie trafiają numery",
-            "text": "Każda strona otrzymuje numer wyśrodkowany na dole, pokazany jako pozycja strony spośród wszystkich — na przykład 3 / 12."
           }
         ]
       }
@@ -3500,7 +3444,7 @@
     "protectPdf": {
       "slug": "protect-pdf",
       "title": "Zabezpiecz PDF — Darmowa ochrona PDF hasłem",
-      "metaDescription": "Zabezpiecz PDF hasłem online za darmo. Dodaj hasło, aby tylko wybrane osoby mogły otworzyć Twój PDF, w kilka sekund, bez instalacji i rejestracji. Szybko i bezpiecznie.",
+      "metaDescription": "Zabezpiecz PDF hasłem online za darmo. Dodaj hasło, aby tylko wybrane osoby mogły otworzyć Twój PDF, w kilka sekund, bez instalacji i rejestracji.",
       "h1": "Zabezpiecz PDF ZA DARMO",
       "subtitle": "Dodaj hasło, aby tylko zaufane osoby mogły otworzyć Twój PDF: za darmo, online i bezpiecznie.",
       "paramPlaceholder": "Wybierz hasło",

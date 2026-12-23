@@ -318,8 +318,8 @@
     },
     "pdfToExcel": {
       "slug": "pdf-to-excel",
-      "title": "Konversi PDF ke Excel – Konverter PDF ke Excel Online Gratis (XLSX)",
-      "metaDescription": "Konversi PDF ke Excel online secara gratis. Ubah file PDF menjadi spreadsheet XLSX yang dapat diedit dalam hitungan detik – tanpa instalasi, tanpa pendaftaran. Konversi file cepat, akurat, dan aman di perangkat apa pun.",
+      "title": "Konversi PDF ke Excel – Konverter PDF ke Excel Online Gratis",
+      "metaDescription": "Konversi PDF ke Excel online secara gratis. Ubah file PDF menjadi spreadsheet XLSX yang dapat diedit dalam hitungan detik – tanpa instalasi, tanpa pendaftaran.",
       "h1": "Konversi PDF ke Excel GRATIS",
       "subtitle": "Ubah file PDF menjadi spreadsheet Excel (XLSX) yang sepenuhnya dapat diedit dalam hitungan detik – gratis, online, dan aman.",
       "uploader": {
@@ -458,16 +458,16 @@
             "text": "Alat ini bekerja paling baik dengan PDF digital berbasis teks. PDF hasil pindaian atau hanya gambar tidak memiliki lapisan teks, jadi mungkin belum bisa dikonversi — dukungan OCR sedang direncanakan."
           },
           {
+            "title": "Tabel kompleks",
+            "text": "Tabel yang sangat kompleks dengan sel yang digabung atau header bertingkat mungkin perlu sedikit dirapikan setelah konversi."
+          },
+          {
             "title": "Ukuran berkas",
             "text": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
             "title": "Berkas Anda dihapus",
             "text": "Berkas yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
-          },
-          {
-            "title": "Tabel kompleks",
-            "text": "Tabel yang sangat kompleks dengan sel yang digabung atau header bertingkat mungkin perlu sedikit dirapikan setelah konversi."
           }
         ]
       }
@@ -475,7 +475,7 @@
     "pdfToWord": {
       "slug": "pdf-to-word",
       "title": "Konversi PDF ke Word – Konverter PDF ke Word Online Gratis (DOCX)",
-      "metaDescription": "Konversi PDF ke Word online secara gratis. Ubah file PDF menjadi dokumen Word (DOCX) yang dapat diedit dalam hitungan detik – tanpa instalasi, tanpa pendaftaran. Cepat, akurat, dan aman.",
+      "metaDescription": "Konversi PDF ke Word online secara gratis. Ubah file PDF menjadi dokumen Word (DOCX) yang dapat diedit dalam hitungan detik – tanpa instalasi, tanpa pendaftaran.",
       "h1": "Konversi PDF ke Word GRATIS",
       "subtitle": "Ubah file PDF menjadi dokumen Word (DOCX) yang sepenuhnya dapat diedit dalam hitungan detik – gratis, online, dan aman.",
       "uploader": {
@@ -614,24 +614,24 @@
             "text": "Alat ini bekerja paling baik dengan PDF digital berbasis teks. PDF hasil pindaian atau hanya gambar tidak memiliki lapisan teks, jadi mungkin belum bisa dikonversi — dukungan OCR sedang direncanakan."
           },
           {
+            "title": "Kesetiaan format",
+            "text": "Dokumen sederhana dikonversi dengan sangat rapi. Tata letak padat berkolom banyak, kotak teks, dan font tidak biasa mungkin sedikit bergeser dan perlu dirapikan sedikit setelahnya."
+          },
+          {
             "title": "Ukuran berkas",
             "text": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
             "title": "Berkas Anda dihapus",
             "text": "Berkas yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
-          },
-          {
-            "title": "Kesetiaan format",
-            "text": "Dokumen sederhana dikonversi dengan sangat rapi. Tata letak padat berkolom banyak, kotak teks, dan font tidak biasa mungkin sedikit bergeser dan perlu dirapikan sedikit setelahnya."
           }
         ]
       }
     },
     "pdfToPpt": {
       "slug": "pdf-to-ppt",
-      "title": "Konversi PDF ke PowerPoint – Konverter PDF ke PPT Online Gratis (PPTX)",
-      "metaDescription": "Konversi PDF ke PowerPoint online secara gratis. Ubah halaman PDF menjadi slide PPTX yang dapat diedit dalam hitungan detik – tanpa instalasi, tanpa pendaftaran. Cepat, akurat, dan aman.",
+      "title": "Konversi PDF ke PowerPoint – Konverter PDF ke PPT Online Gratis",
+      "metaDescription": "Konversi PDF ke PowerPoint online secara gratis. Ubah halaman PDF menjadi slide PPTX yang dapat diedit dalam hitungan detik – tanpa instalasi, tanpa pendaftaran.",
       "h1": "Konversi PDF ke PowerPoint GRATIS",
       "subtitle": "Ubah file PDF menjadi presentasi PowerPoint (PPTX) yang dapat diedit dalam hitungan detik – gratis, online, dan aman.",
       "uploader": {
@@ -770,16 +770,16 @@
             "text": "Alat ini bekerja paling baik dengan PDF digital berbasis teks. PDF hasil pindaian atau hanya gambar tidak memiliki lapisan teks, jadi mungkin belum bisa dikonversi — dukungan OCR sedang direncanakan."
           },
           {
+            "title": "Yang ditransfer",
+            "text": "Teks dari tiap halaman ditempatkan di slide-nya sendiri yang bisa diedit. Grafik kompleks dan posisi presisi mungkin perlu sedikit disesuaikan setelahnya."
+          },
+          {
             "title": "Ukuran berkas",
             "text": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
             "title": "Berkas Anda dihapus",
             "text": "Berkas yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
-          },
-          {
-            "title": "Yang ditransfer",
-            "text": "Teks dari tiap halaman ditempatkan di slide-nya sendiri yang bisa diedit. Grafik kompleks dan posisi presisi mungkin perlu sedikit disesuaikan setelahnya."
           }
         ]
       }
@@ -787,7 +787,7 @@
     "jpgToPdf": {
       "slug": "jpg-to-pdf",
       "title": "Konversi JPG ke PDF – Konverter JPG ke PDF Online Gratis",
-      "metaDescription": "Konversi JPG ke PDF online secara gratis. Ubah gambar JPG Anda menjadi dokumen PDF dalam hitungan detik – tanpa instalasi, tanpa pendaftaran. Cepat, aman, dan berfungsi di perangkat apa pun.",
+      "metaDescription": "Konversi JPG ke PDF online secara gratis. Ubah gambar JPG Anda menjadi dokumen PDF dalam hitungan detik – tanpa instalasi, tanpa pendaftaran.",
       "h1": "Konversi JPG ke PDF GRATIS",
       "subtitle": "Ubah gambar JPG Anda menjadi dokumen PDF dalam hitungan detik – gratis, online, dan aman.",
       "uploader": {
@@ -918,8 +918,8 @@
         "heading": "Tips dan batasan",
         "items": [
           {
-            "title": "Terbaik dengan PDF digital",
-            "text": "Alat ini bekerja paling baik dengan PDF digital berbasis teks. PDF hasil pindaian atau hanya gambar tidak memiliki lapisan teks, jadi mungkin belum bisa dikonversi — dukungan OCR sedang direncanakan."
+            "title": "Kualitas gambar",
+            "text": "Gambar Anda disematkan dengan kualitas penuh dan diskalakan agar pas di halaman tanpa distorsi."
           },
           {
             "title": "Ukuran berkas",
@@ -928,10 +928,6 @@
           {
             "title": "Berkas Anda dihapus",
             "text": "Berkas yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
-          },
-          {
-            "title": "Kualitas gambar",
-            "text": "Gambar Anda disematkan dengan kualitas penuh dan diskalakan agar pas di halaman tanpa distorsi."
           }
         ]
       }
@@ -939,7 +935,7 @@
     "pngToPdf": {
       "slug": "png-to-pdf",
       "title": "Konversi PNG ke PDF – Konverter PNG ke PDF Online Gratis",
-      "metaDescription": "Konversi PNG ke PDF online secara gratis. Ubah gambar PNG Anda menjadi dokumen PDF dalam hitungan detik – tanpa instalasi, tanpa pendaftaran. Cepat, aman, dan berfungsi di perangkat apa pun.",
+      "metaDescription": "Konversi PNG ke PDF online secara gratis. Ubah gambar PNG Anda menjadi dokumen PDF dalam hitungan detik – tanpa instalasi, tanpa pendaftaran.",
       "h1": "Konversi PNG ke PDF GRATIS",
       "subtitle": "Ubah gambar PNG Anda menjadi dokumen PDF dalam hitungan detik – gratis, online, dan aman.",
       "uploader": {
@@ -1070,8 +1066,8 @@
         "heading": "Tips dan batasan",
         "items": [
           {
-            "title": "Terbaik dengan PDF digital",
-            "text": "Alat ini bekerja paling baik dengan PDF digital berbasis teks. PDF hasil pindaian atau hanya gambar tidak memiliki lapisan teks, jadi mungkin belum bisa dikonversi — dukungan OCR sedang direncanakan."
+            "title": "Transparansi",
+            "text": "Transparansi PNG didukung — area transparan muncul di atas latar halaman putih bersih dalam PDF."
           },
           {
             "title": "Ukuran berkas",
@@ -1080,10 +1076,6 @@
           {
             "title": "Berkas Anda dihapus",
             "text": "Berkas yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
-          },
-          {
-            "title": "Transparansi",
-            "text": "Transparansi PNG didukung — area transparan muncul di atas latar halaman putih bersih dalam PDF."
           }
         ]
       }
@@ -1223,8 +1215,8 @@
         "heading": "Tips dan batasan",
         "items": [
           {
-            "title": "Terbaik dengan PDF digital",
-            "text": "Alat ini bekerja paling baik dengan PDF digital berbasis teks. PDF hasil pindaian atau hanya gambar tidak memiliki lapisan teks, jadi mungkin belum bisa dikonversi — dukungan OCR sedang direncanakan."
+            "title": "Urutan penting",
+            "text": "Berkas digabung sesuai urutan Anda memilihnya, jadi pilihlah dalam urutan yang Anda inginkan agar tampil."
           },
           {
             "title": "Ukuran berkas",
@@ -1233,10 +1225,6 @@
           {
             "title": "Berkas Anda dihapus",
             "text": "Berkas yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
-          },
-          {
-            "title": "Urutan penting",
-            "text": "Berkas digabung sesuai urutan Anda memilihnya, jadi pilihlah dalam urutan yang Anda inginkan agar tampil."
           }
         ]
       }
@@ -1375,8 +1363,8 @@
         "heading": "Tips dan batasan",
         "items": [
           {
-            "title": "Terbaik dengan PDF digital",
-            "text": "Alat ini bekerja paling baik dengan PDF digital berbasis teks. PDF hasil pindaian atau hanya gambar tidak memiliki lapisan teks, jadi mungkin belum bisa dikonversi — dukungan OCR sedang direncanakan."
+            "title": "Yang Anda terima",
+            "text": "Anda menerima berkas ZIP berisi satu PDF satu halaman per halaman (page-1.pdf, page-2.pdf, dan seterusnya)."
           },
           {
             "title": "Ukuran berkas",
@@ -1385,10 +1373,6 @@
           {
             "title": "Berkas Anda dihapus",
             "text": "Berkas yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
-          },
-          {
-            "title": "Yang Anda terima",
-            "text": "Anda menerima berkas ZIP berisi satu PDF satu halaman per halaman (page-1.pdf, page-2.pdf, dan seterusnya)."
           }
         ]
       }
@@ -1528,8 +1512,8 @@
         "heading": "Tips dan batasan",
         "items": [
           {
-            "title": "Terbaik dengan PDF digital",
-            "text": "Alat ini bekerja paling baik dengan PDF digital berbasis teks. PDF hasil pindaian atau hanya gambar tidak memiliki lapisan teks, jadi mungkin belum bisa dikonversi — dukungan OCR sedang direncanakan."
+            "title": "Cara menentukan halaman",
+            "text": "Masukkan nomor halaman mulai dari 1, dipisah koma. Anda bisa mencampur halaman tunggal dan rentang, misalnya 2, 5-7."
           },
           {
             "title": "Ukuran berkas",
@@ -1538,10 +1522,6 @@
           {
             "title": "Berkas Anda dihapus",
             "text": "Berkas yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
-          },
-          {
-            "title": "Cara menentukan halaman",
-            "text": "Masukkan nomor halaman mulai dari 1, dipisah koma. Anda bisa mencampur halaman tunggal dan rentang, misalnya 2, 5-7."
           }
         ]
       }
@@ -1572,7 +1552,7 @@
           },
           {
             "title": "Mulai proses",
-            "text": "Alat online gratis kami mengoptimalkan struktur internal PDF Anda untuk mengurangi ukuran filenya dalam hitungan detik."
+            "text": "Alat gratis kami mengompresi gambar di PDF Anda dan merapikan struktur internalnya untuk memperkecil ukuran berkas dalam hitungan detik."
           },
           {
             "title": "Unduh",
@@ -1589,7 +1569,7 @@
           },
           {
             "q": "Seberapa kecil PDF saya akan menjadi?",
-            "a": "Itu tergantung pada filenya. Kami mengoptimalkan struktur internal PDF untuk mengurangi ukurannya, sehingga PDF yang belum dioptimalkan dapat menyusut secara nyata, sementara PDF yang sangat dioptimalkan atau penuh gambar mungkin menyusut lebih sedikit. Kami tidak pernah mengembalikan file yang lebih besar dari aslinya."
+            "a": "Tergantung isinya. PDF berisi foto atau halaman pindaian biasanya mengecil banyak, sering lebih dari separuh. PDF yang sebagian besar teks sudah kecil, jadi hanya mengecil sedikit. Kami tidak pernah mengembalikan berkas yang lebih besar dari aslinya."
           },
           {
             "q": "Apakah kompresor PDF gratis?",
@@ -1613,11 +1593,11 @@
           },
           {
             "q": "Apakah kualitas menurun?",
-            "a": "Kami mengoptimalkan struktur internal PDF alih-alih mengompres ulang gambar secara agresif, jadi teks tetap tajam dan dokumen tetap terlihat baik."
+            "a": "Teks dan gambar garis tetap setajam semula. Foto dan pindaian dikompresi dengan sedikit kehilangan detail yang sulit terlihat di layar atau cetakan biasa."
           },
           {
             "q": "Mengapa PDF saya tidak banyak mengecil?",
-            "a": "Jika PDF Anda sudah dioptimalkan atau sebagian besar berupa gambar resolusi tinggi, mungkin sedikit yang bisa dihapus. Dalam hal itu kami mengembalikan aslinya tanpa perubahan, bukan berkas yang lebih besar."
+            "a": "Berkas yang sebagian besar teks, atau yang gambarnya sudah terkompresi, hanya menyisakan sedikit untuk dikurangi. Jika tidak bisa diperkecil, Anda menerima berkas asli tanpa perubahan."
           },
           {
             "q": "Apakah kompresi mengubah berkas asli saya?",
@@ -1684,8 +1664,8 @@
         "heading": "Tips dan batasan",
         "items": [
           {
-            "title": "Terbaik dengan PDF digital",
-            "text": "Alat ini bekerja paling baik dengan PDF digital berbasis teks. PDF hasil pindaian atau hanya gambar tidak memiliki lapisan teks, jadi mungkin belum bisa dikonversi — dukungan OCR sedang direncanakan."
+            "title": "Seberapa kecil jadinya",
+            "text": "PDF berisi foto dan pindaian paling banyak mengecil. PDF teks saja sudah kecil, jadi hampir tidak berubah."
           },
           {
             "title": "Ukuran berkas",
@@ -1694,10 +1674,6 @@
           {
             "title": "Berkas Anda dihapus",
             "text": "Berkas yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
-          },
-          {
-            "title": "Seberapa kecil jadinya",
-            "text": "Penghematan tergantung berkasnya. PDF yang belum dioptimalkan bisa menyusut banyak, sedangkan yang sangat dioptimalkan atau penuh gambar menyusut lebih sedikit."
           }
         ]
       }
@@ -1705,7 +1681,7 @@
     "mdToPdf": {
       "slug": "md-to-pdf",
       "title": "Markdown ke PDF – Konverter MD ke PDF Online Gratis",
-      "metaDescription": "Konversi Markdown ke PDF online secara gratis. Ubah file .md menjadi PDF yang bersih dan terformat dalam hitungan detik – tanpa instalasi, tanpa pendaftaran. Cepat dan aman.",
+      "metaDescription": "Konversi Markdown ke PDF online secara gratis. Ubah file .md menjadi PDF yang bersih dan terformat dalam hitungan detik – tanpa instalasi, tanpa pendaftaran.",
       "h1": "Konversi Markdown ke PDF GRATIS",
       "subtitle": "Ubah file Markdown (.md) Anda menjadi PDF yang bersih dan terformat dalam hitungan detik – gratis, online, dan aman.",
       "uploader": {
@@ -1836,8 +1812,8 @@
         "heading": "Tips dan batasan",
         "items": [
           {
-            "title": "Terbaik dengan PDF digital",
-            "text": "Alat ini bekerja paling baik dengan PDF digital berbasis teks. PDF hasil pindaian atau hanya gambar tidak memiliki lapisan teks, jadi mungkin belum bisa dikonversi — dukungan OCR sedang direncanakan."
+            "title": "Yang dirender",
+            "text": "Judul, tebal dan miring, kode sebaris dan blok kode, daftar, kutipan, garis, dan tautan semuanya dirender. Gambar dan tabel tertanam disederhanakan agar tata letak tetap rapi."
           },
           {
             "title": "Ukuran berkas",
@@ -1846,10 +1822,6 @@
           {
             "title": "Berkas Anda dihapus",
             "text": "Berkas yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
-          },
-          {
-            "title": "Yang dirender",
-            "text": "Judul, tebal dan miring, kode sebaris dan blok kode, daftar, kutipan, garis, dan tautan semuanya dirender. Gambar dan tabel tertanam disederhanakan agar tata letak tetap rapi."
           }
         ]
       }
@@ -1857,7 +1829,7 @@
     "textToPdf": {
       "slug": "text-to-pdf",
       "title": "TXT ke PDF – Konverter Teks ke PDF Online Gratis",
-      "metaDescription": "Konversi TXT ke PDF online secara gratis. Ubah file teks biasa (.txt) menjadi PDF yang bersih dan berhalaman dalam hitungan detik – tanpa instalasi, tanpa pendaftaran. Cepat dan aman.",
+      "metaDescription": "Konversi TXT ke PDF online secara gratis. Ubah file teks biasa (.txt) menjadi PDF yang bersih dan berhalaman dalam hitungan detik. Cepat dan aman.",
       "h1": "Konversi TXT ke PDF GRATIS",
       "subtitle": "Ubah file teks biasa (.txt) menjadi PDF yang bersih dan berhalaman dalam hitungan detik – gratis, online, dan aman.",
       "uploader": {
@@ -1988,8 +1960,8 @@
         "heading": "Tips dan batasan",
         "items": [
           {
-            "title": "Terbaik dengan PDF digital",
-            "text": "Alat ini bekerja paling baik dengan PDF digital berbasis teks. PDF hasil pindaian atau hanya gambar tidak memiliki lapisan teks, jadi mungkin belum bisa dikonversi — dukungan OCR sedang direncanakan."
+            "title": "Tata letak teks polos",
+            "text": "Pemutus baris dan paragraf dipertahankan, dan baris panjang dibungkus agar pas di halaman. Teks polos tidak punya font atau gaya, jadi PDF memakai satu font bersih yang mudah dibaca."
           },
           {
             "title": "Ukuran berkas",
@@ -1998,10 +1970,6 @@
           {
             "title": "Berkas Anda dihapus",
             "text": "Berkas yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
-          },
-          {
-            "title": "Tata letak teks polos",
-            "text": "Pemutus baris dan paragraf dipertahankan, dan baris panjang dibungkus agar pas di halaman. Teks polos tidak punya font atau gaya, jadi PDF memakai satu font bersih yang mudah dibaca."
           }
         ]
       }
@@ -2144,16 +2112,16 @@
             "text": "Alat ini bekerja paling baik dengan PDF digital berbasis teks. PDF hasil pindaian atau hanya gambar tidak memiliki lapisan teks, jadi mungkin belum bisa dikonversi — dukungan OCR sedang direncanakan."
           },
           {
+            "title": "Hanya teks polos",
+            "text": "Anda mendapat teks terbaca dalam urutan baca. Kolom, tabel, dan gaya tidak bisa dipertahankan dalam .txt, jadi tata letak kompleks diratakan menjadi baris."
+          },
+          {
             "title": "Ukuran berkas",
             "text": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
             "title": "Berkas Anda dihapus",
             "text": "Berkas yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
-          },
-          {
-            "title": "Hanya teks polos",
-            "text": "Anda mendapat teks terbaca dalam urutan baca. Kolom, tabel, dan gaya tidak bisa dipertahankan dalam .txt, jadi tata letak kompleks diratakan menjadi baris."
           }
         ]
       }
@@ -2161,7 +2129,7 @@
     "pdfToAutocad": {
       "slug": "pdf-to-autocad",
       "title": "PDF ke AutoCAD – Konverter PDF ke DXF Online Gratis",
-      "metaDescription": "Konversi PDF ke AutoCAD online secara gratis. Ubah PDF vektor menjadi gambar DXF yang dapat diedit dan dapat Anda buka di AutoCAD dalam hitungan detik – tanpa instalasi, tanpa pendaftaran. Cepat dan aman.",
+      "metaDescription": "Konversi PDF ke AutoCAD online secara gratis. Ubah PDF vektor menjadi gambar DXF yang dapat diedit dan dapat Anda buka di AutoCAD dalam hitungan detik.",
       "h1": "Konversi PDF ke AutoCAD GRATIS",
       "subtitle": "Ubah PDF vektor menjadi gambar DXF AutoCAD yang dapat diedit dalam hitungan detik – gratis, online, dan aman.",
       "uploader": {
@@ -2292,8 +2260,8 @@
         "heading": "Tips dan batasan",
         "items": [
           {
-            "title": "Terbaik dengan PDF digital",
-            "text": "Alat ini bekerja paling baik dengan PDF digital berbasis teks. PDF hasil pindaian atau hanya gambar tidak memiliki lapisan teks, jadi mungkin belum bisa dikonversi — dukungan OCR sedang direncanakan."
+            "title": "Hanya PDF vektor",
+            "text": "Bekerja dengan PDF vektor yang diekspor dari perangkat lunak CAD atau desain. PDF hasil pindaian atau hanya gambar adalah gambar raster tanpa garis untuk diekstrak."
           },
           {
             "title": "Ukuran berkas",
@@ -2302,10 +2270,6 @@
           {
             "title": "Berkas Anda dihapus",
             "text": "Berkas yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
-          },
-          {
-            "title": "Hanya PDF vektor",
-            "text": "Bekerja dengan PDF vektor yang diekspor dari perangkat lunak CAD atau desain. PDF hasil pindaian atau hanya gambar adalah gambar raster tanpa garis untuk diekstrak."
           }
         ]
       }
@@ -2313,7 +2277,7 @@
     "rotatePdf": {
       "slug": "rotate-pdf",
       "title": "Putar PDF — Pemutar PDF Online Gratis",
-      "metaDescription": "Putar halaman PDF online secara gratis. Putar halaman PDF sebesar 90, 180, atau 270 derajat dalam hitungan detik – tanpa instalasi, tanpa pendaftaran. Cepat dan aman.",
+      "metaDescription": "Putar halaman PDF online secara gratis. Putar halaman PDF sebesar 90, 180, atau 270 derajat dalam hitungan detik – tanpa instalasi, tanpa pendaftaran.",
       "h1": "Putar PDF GRATIS",
       "subtitle": "Putar halaman PDF sebesar 90, 180, atau 270 derajat dalam hitungan detik – gratis, online, dan aman.",
       "paramPlaceholder": "Sudut putar: 90, 180, atau 270",
@@ -2445,8 +2409,8 @@
         "heading": "Tips dan batasan",
         "items": [
           {
-            "title": "Terbaik dengan PDF digital",
-            "text": "Alat ini bekerja paling baik dengan PDF digital berbasis teks. PDF hasil pindaian atau hanya gambar tidak memiliki lapisan teks, jadi mungkin belum bisa dikonversi — dukungan OCR sedang direncanakan."
+            "title": "Berlaku untuk setiap halaman",
+            "text": "Rotasi yang Anda pilih diterapkan ke semua halaman dokumen. Masukkan 90, 180, atau 270 derajat searah jarum jam."
           },
           {
             "title": "Ukuran berkas",
@@ -2455,10 +2419,6 @@
           {
             "title": "Berkas Anda dihapus",
             "text": "Berkas yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
-          },
-          {
-            "title": "Berlaku untuk setiap halaman",
-            "text": "Rotasi yang Anda pilih diterapkan ke semua halaman dokumen. Masukkan 90, 180, atau 270 derajat searah jarum jam."
           }
         ]
       }
@@ -2466,7 +2426,7 @@
     "flattenPdf": {
       "slug": "flatten-pdf",
       "title": "Ratakan PDF — Perata PDF Online Gratis",
-      "metaDescription": "Ratakan file PDF online secara gratis. Gabungkan bidang formulir dan anotasi ke dalam halaman dalam hitungan detik – tanpa instalasi, tanpa pendaftaran. Cepat dan aman.",
+      "metaDescription": "Ratakan file PDF online secara gratis. Gabungkan bidang formulir dan anotasi ke dalam halaman dalam hitungan detik – tanpa instalasi, tanpa pendaftaran.",
       "h1": "Ratakan PDF GRATIS",
       "subtitle": "Gabungkan bidang formulir dan anotasi ke dalam halaman sehingga PDF Anda tidak dapat diedit – dalam hitungan detik, gratis, online, dan aman.",
       "uploader": {
@@ -2593,8 +2553,8 @@
         "heading": "Tips dan batasan",
         "items": [
           {
-            "title": "Terbaik dengan PDF digital",
-            "text": "Alat ini bekerja paling baik dengan PDF digital berbasis teks. PDF hasil pindaian atau hanya gambar tidak memiliki lapisan teks, jadi mungkin belum bisa dikonversi — dukungan OCR sedang direncanakan."
+            "title": "Yang dilakukan perataan",
+            "text": "Kolom formulir interaktif dipadukan ke dalam konten halaman, jadi nilai yang Anda lihat tetap tampak tapi tidak bisa lagi diubah atau diisi."
           },
           {
             "title": "Ukuran berkas",
@@ -2603,10 +2563,6 @@
           {
             "title": "Berkas Anda dihapus",
             "text": "Berkas yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
-          },
-          {
-            "title": "Yang dilakukan perataan",
-            "text": "Kolom formulir interaktif dipadukan ke dalam konten halaman, jadi nilai yang Anda lihat tetap tampak tapi tidak bisa lagi diubah atau diisi."
           }
         ]
       }
@@ -2742,8 +2698,8 @@
         "heading": "Tips dan batasan",
         "items": [
           {
-            "title": "Terbaik dengan PDF digital",
-            "text": "Alat ini bekerja paling baik dengan PDF digital berbasis teks. PDF hasil pindaian atau hanya gambar tidak memiliki lapisan teks, jadi mungkin belum bisa dikonversi — dukungan OCR sedang direncanakan."
+            "title": "Cara menentukan halaman",
+            "text": "Masukkan nomor halaman yang akan disimpan, mulai dari 1, dipisah koma. Anda bisa mencampur halaman tunggal dan rentang, misalnya 1, 4, 8-10."
           },
           {
             "title": "Ukuran berkas",
@@ -2752,10 +2708,6 @@
           {
             "title": "Berkas Anda dihapus",
             "text": "Berkas yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
-          },
-          {
-            "title": "Cara menentukan halaman",
-            "text": "Masukkan nomor halaman yang akan disimpan, mulai dari 1, dipisah koma. Anda bisa mencampur halaman tunggal dan rentang, misalnya 1, 4, 8-10."
           }
         ]
       }
@@ -2763,7 +2715,7 @@
     "watermarkPdf": {
       "slug": "watermark-pdf",
       "title": "Tanda Air PDF — Alat Tanda Air PDF Online Gratis",
-      "metaDescription": "Tambahkan tanda air ke PDF online secara gratis. Bubuhkan teks seperti RAHASIA di setiap halaman dalam hitungan detik – tanpa instalasi, tanpa pendaftaran. Cepat dan aman.",
+      "metaDescription": "Tambahkan tanda air ke PDF online secara gratis. Bubuhkan teks seperti RAHASIA di setiap halaman dalam hitungan detik – tanpa instalasi, tanpa pendaftaran.",
       "h1": "Tambah Tanda Air ke PDF GRATIS",
       "subtitle": "Bubuhkan tanda air teks diagonal di setiap halaman PDF dalam hitungan detik – gratis, online, dan aman.",
       "paramPlaceholder": "Teks tanda air, mis. RAHASIA",
@@ -2895,8 +2847,8 @@
         "heading": "Tips dan batasan",
         "items": [
           {
-            "title": "Terbaik dengan PDF digital",
-            "text": "Alat ini bekerja paling baik dengan PDF digital berbasis teks. PDF hasil pindaian atau hanya gambar tidak memiliki lapisan teks, jadi mungkin belum bisa dikonversi — dukungan OCR sedang direncanakan."
+            "title": "Tampilannya",
+            "text": "Teks ditempatkan secara diagonal di tengah setiap halaman, dengan warna abu-abu muda dan semitransparan, agar konten di bawahnya tetap terbaca."
           },
           {
             "title": "Ukuran berkas",
@@ -2905,10 +2857,6 @@
           {
             "title": "Berkas Anda dihapus",
             "text": "Berkas yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
-          },
-          {
-            "title": "Tampilannya",
-            "text": "Teks ditempatkan secara diagonal di tengah setiap halaman, dengan warna abu-abu muda dan semitransparan, agar konten di bawahnya tetap terbaca."
           }
         ]
       }
@@ -3047,8 +2995,8 @@
         "heading": "Tips dan batasan",
         "items": [
           {
-            "title": "Terbaik dengan PDF digital",
-            "text": "Alat ini bekerja paling baik dengan PDF digital berbasis teks. PDF hasil pindaian atau hanya gambar tidak memiliki lapisan teks, jadi mungkin belum bisa dikonversi — dukungan OCR sedang direncanakan."
+            "title": "Letak nomor",
+            "text": "Tiap halaman mendapat nomor di tengah bagian bawah, ditampilkan sebagai posisi halaman dari total — misalnya 3 / 12."
           },
           {
             "title": "Ukuran berkas",
@@ -3057,10 +3005,6 @@
           {
             "title": "Berkas Anda dihapus",
             "text": "Berkas yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
-          },
-          {
-            "title": "Letak nomor",
-            "text": "Tiap halaman mendapat nomor di tengah bagian bawah, ditampilkan sebagai posisi halaman dari total — misalnya 3 / 12."
           }
         ]
       }
@@ -3068,7 +3012,7 @@
     "pdfToJpg": {
       "slug": "pdf-to-jpg",
       "title": "PDF ke JPG — Konverter PDF ke Gambar Gratis",
-      "metaDescription": "Konversi PDF ke JPG online gratis. Ubah setiap halaman PDF menjadi gambar JPG berkualitas tinggi dalam hitungan detik, tanpa pemasangan atau pendaftaran. Cepat dan aman.",
+      "metaDescription": "Konversi PDF ke JPG online gratis. Ubah setiap halaman PDF menjadi gambar JPG berkualitas tinggi dalam hitungan detik, tanpa pemasangan atau pendaftaran.",
       "h1": "PDF ke JPG GRATIS",
       "subtitle": "Ubah setiap halaman PDF Anda menjadi gambar JPG berkualitas tinggi dalam hitungan detik: gratis, online, dan aman.",
       "uploader": {
@@ -3212,7 +3156,7 @@
     "pdfToPng": {
       "slug": "pdf-to-png",
       "title": "PDF ke PNG — Konverter PDF ke Gambar Gratis",
-      "metaDescription": "Konversi PDF ke PNG online gratis. Ubah setiap halaman PDF menjadi gambar PNG tajam tanpa kehilangan kualitas dalam hitungan detik, tanpa pemasangan atau pendaftaran. Cepat dan aman.",
+      "metaDescription": "Konversi PDF ke PNG online gratis. Ubah setiap halaman PDF menjadi gambar PNG tajam tanpa kehilangan kualitas dalam hitungan detik. Cepat dan aman.",
       "h1": "PDF ke PNG GRATIS",
       "subtitle": "Ubah setiap halaman PDF Anda menjadi gambar PNG tajam tanpa kehilangan kualitas dalam hitungan detik: gratis, online, dan aman.",
       "uploader": {
@@ -3500,7 +3444,7 @@
     "protectPdf": {
       "slug": "protect-pdf",
       "title": "Lindungi PDF — Proteksi Kata Sandi PDF Gratis",
-      "metaDescription": "Lindungi PDF dengan kata sandi online gratis. Tambahkan kata sandi agar hanya orang yang Anda percaya bisa membuka PDF Anda, dalam hitungan detik, tanpa pemasangan atau pendaftaran. Cepat dan aman.",
+      "metaDescription": "Lindungi PDF dengan kata sandi online gratis. Tambahkan kata sandi agar hanya orang yang Anda percaya bisa membuka PDF Anda, dalam hitungan detik. Cepat dan aman.",
       "h1": "Lindungi PDF GRATIS",
       "subtitle": "Tambahkan kata sandi agar hanya orang yang Anda percaya bisa membuka PDF Anda: gratis, online, dan aman.",
       "paramPlaceholder": "Pilih kata sandi",
@@ -3645,7 +3589,7 @@
     "unlockPdf": {
       "slug": "unlock-pdf",
       "title": "Buka Kunci PDF — Hapus Kata Sandi PDF Gratis",
-      "metaDescription": "Buka kunci PDF online gratis. Hapus kata sandi dari PDF yang kata sandinya sudah Anda miliki, dalam hitungan detik, tanpa pemasangan atau pendaftaran. Cepat dan aman.",
+      "metaDescription": "Buka kunci PDF online gratis. Hapus kata sandi dari PDF yang kata sandinya sudah Anda miliki, dalam hitungan detik, tanpa pemasangan atau pendaftaran.",
       "h1": "Buka Kunci PDF GRATIS",
       "subtitle": "Hapus kata sandi dari PDF yang sudah bisa Anda buka: gratis, online, dan aman.",
       "paramPlaceholder": "Masukkan kata sandi PDF",

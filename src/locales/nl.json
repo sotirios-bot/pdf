@@ -318,8 +318,8 @@
     },
     "pdfToExcel": {
       "slug": "pdf-to-excel",
-      "title": "PDF naar Excel converteren — Gratis online PDF naar Excel-converter (XLSX)",
-      "metaDescription": "Converteer PDF online gratis naar Excel. Zet PDF-bestanden in enkele seconden om in bewerkbare XLSX-spreadsheets, zonder installatie of registratie. Snelle, nauwkeurige en veilige bestandsconversie op elk apparaat.",
+      "title": "PDF naar Excel converteren — gratis online",
+      "metaDescription": "Converteer PDF online gratis naar Excel. Zet PDF-bestanden in enkele seconden om in bewerkbare XLSX-spreadsheets, zonder installatie of registratie.",
       "h1": "Converteer PDF GRATIS naar Excel",
       "subtitle": "Zet PDF-bestanden in enkele seconden om in volledig bewerkbare Excel-spreadsheets (XLSX) – gratis, online en veilig.",
       "uploader": {
@@ -458,24 +458,24 @@
             "text": "De tool werkt het best met digitale, op tekst gebaseerde PDF's. Gescande of alleen-afbeelding-PDF's hebben geen tekstlaag, dus die kunnen nog niet altijd worden geconverteerd — OCR-ondersteuning is gepland."
           },
           {
+            "title": "Complexe tabellen",
+            "text": "Zeer complexe tabellen met samengevoegde cellen of geneste kopteksten hebben na de conversie misschien een kleine opschoning nodig."
+          },
+          {
             "title": "Bestandsgrootte",
             "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
             "title": "Je bestanden worden verwijderd",
             "text": "Geüploade bestanden worden tijdens het versturen versleuteld en binnen enkele uren automatisch van onze servers verwijderd."
-          },
-          {
-            "title": "Complexe tabellen",
-            "text": "Zeer complexe tabellen met samengevoegde cellen of geneste kopteksten hebben na de conversie misschien een kleine opschoning nodig."
           }
         ]
       }
     },
     "pdfToWord": {
       "slug": "pdf-to-word",
-      "title": "PDF naar Word converteren — Gratis online PDF naar Word-converter (DOCX)",
-      "metaDescription": "Converteer PDF online gratis naar Word. Zet PDF-bestanden in enkele seconden om in bewerkbare Word-documenten (DOCX), zonder installatie of registratie. Snel, nauwkeurig en veilig.",
+      "title": "PDF naar Word converteren — Gratis online PDF naar Word-converter",
+      "metaDescription": "Converteer PDF online gratis naar Word. Zet PDF-bestanden in enkele seconden om in bewerkbare Word-documenten (DOCX), zonder installatie of registratie.",
       "h1": "Converteer PDF GRATIS naar Word",
       "subtitle": "Zet PDF-bestanden in enkele seconden om in volledig bewerkbare Word-documenten (DOCX) – gratis, online en veilig.",
       "uploader": {
@@ -614,24 +614,24 @@
             "text": "De tool werkt het best met digitale, op tekst gebaseerde PDF's. Gescande of alleen-afbeelding-PDF's hebben geen tekstlaag, dus die kunnen nog niet altijd worden geconverteerd — OCR-ondersteuning is gepland."
           },
           {
+            "title": "Opmaaktrouw",
+            "text": "Eenvoudige documenten converteren heel netjes. Dichte meerkoloms lay-outs, tekstvakken en ongewone lettertypen kunnen iets verschuiven en hebben achteraf een snelle opschoning nodig."
+          },
+          {
             "title": "Bestandsgrootte",
             "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
             "title": "Je bestanden worden verwijderd",
             "text": "Geüploade bestanden worden tijdens het versturen versleuteld en binnen enkele uren automatisch van onze servers verwijderd."
-          },
-          {
-            "title": "Opmaaktrouw",
-            "text": "Eenvoudige documenten converteren heel netjes. Dichte meerkoloms lay-outs, tekstvakken en ongewone lettertypen kunnen iets verschuiven en hebben achteraf een snelle opschoning nodig."
           }
         ]
       }
     },
     "pdfToPpt": {
       "slug": "pdf-to-ppt",
-      "title": "PDF naar PowerPoint converteren — Gratis online PDF naar PPT-converter (PPTX)",
-      "metaDescription": "Converteer PDF online gratis naar PowerPoint. Zet PDF-pagina's in enkele seconden om in bewerkbare PPTX-dia's, zonder installatie of registratie. Snel, nauwkeurig en veilig.",
+      "title": "PDF naar PowerPoint converteren — gratis online",
+      "metaDescription": "Converteer PDF online gratis naar PowerPoint. Zet PDF-pagina's in enkele seconden om in bewerkbare PPTX-dia's, zonder installatie of registratie.",
       "h1": "Converteer PDF GRATIS naar PowerPoint",
       "subtitle": "Zet PDF-bestanden in enkele seconden om in bewerkbare PowerPoint-presentaties (PPTX) – gratis, online en veilig.",
       "uploader": {
@@ -770,16 +770,16 @@
             "text": "De tool werkt het best met digitale, op tekst gebaseerde PDF's. Gescande of alleen-afbeelding-PDF's hebben geen tekstlaag, dus die kunnen nog niet altijd worden geconverteerd — OCR-ondersteuning is gepland."
           },
           {
+            "title": "Wat wordt overgenomen",
+            "text": "De tekst van elke pagina komt op een eigen bewerkbare dia. Complexe graphics en precieze positionering hebben achteraf misschien een kleine aanpassing nodig."
+          },
+          {
             "title": "Bestandsgrootte",
             "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
             "title": "Je bestanden worden verwijderd",
             "text": "Geüploade bestanden worden tijdens het versturen versleuteld en binnen enkele uren automatisch van onze servers verwijderd."
-          },
-          {
-            "title": "Wat wordt overgenomen",
-            "text": "De tekst van elke pagina komt op een eigen bewerkbare dia. Complexe graphics en precieze positionering hebben achteraf misschien een kleine aanpassing nodig."
           }
         ]
       }
@@ -787,7 +787,7 @@
     "jpgToPdf": {
       "slug": "jpg-to-pdf",
       "title": "JPG naar PDF converteren — Gratis online JPG naar PDF-converter",
-      "metaDescription": "Converteer JPG online gratis naar PDF. Zet je JPG-afbeeldingen in enkele seconden om in een PDF-document, zonder installatie of registratie. Snel, veilig en werkt op elk apparaat.",
+      "metaDescription": "Converteer JPG online gratis naar PDF. Zet je JPG-afbeeldingen in enkele seconden om in een PDF-document, zonder installatie of registratie.",
       "h1": "Converteer JPG GRATIS naar PDF",
       "subtitle": "Zet je JPG-afbeeldingen in enkele seconden om in een PDF-document – gratis, online en veilig.",
       "uploader": {
@@ -918,8 +918,8 @@
         "heading": "Tips en beperkingen",
         "items": [
           {
-            "title": "Het beste met digitale PDF's",
-            "text": "De tool werkt het best met digitale, op tekst gebaseerde PDF's. Gescande of alleen-afbeelding-PDF's hebben geen tekstlaag, dus die kunnen nog niet altijd worden geconverteerd — OCR-ondersteuning is gepland."
+            "title": "Beeldkwaliteit",
+            "text": "Je afbeelding wordt op volledige kwaliteit ingesloten en zonder vervorming op de pagina geschaald."
           },
           {
             "title": "Bestandsgrootte",
@@ -928,10 +928,6 @@
           {
             "title": "Je bestanden worden verwijderd",
             "text": "Geüploade bestanden worden tijdens het versturen versleuteld en binnen enkele uren automatisch van onze servers verwijderd."
-          },
-          {
-            "title": "Beeldkwaliteit",
-            "text": "Je afbeelding wordt op volledige kwaliteit ingesloten en zonder vervorming op de pagina geschaald."
           }
         ]
       }
@@ -939,7 +935,7 @@
     "pngToPdf": {
       "slug": "png-to-pdf",
       "title": "PNG naar PDF converteren — Gratis online PNG naar PDF-converter",
-      "metaDescription": "Converteer PNG online gratis naar PDF. Zet je PNG-afbeeldingen in enkele seconden om in een PDF-document, zonder installatie of registratie. Snel, veilig en werkt op elk apparaat.",
+      "metaDescription": "Converteer PNG online gratis naar PDF. Zet je PNG-afbeeldingen in enkele seconden om in een PDF-document, zonder installatie of registratie.",
       "h1": "Converteer PNG GRATIS naar PDF",
       "subtitle": "Zet je PNG-afbeeldingen in enkele seconden om in een PDF-document – gratis, online en veilig.",
       "uploader": {
@@ -1070,8 +1066,8 @@
         "heading": "Tips en beperkingen",
         "items": [
           {
-            "title": "Het beste met digitale PDF's",
-            "text": "De tool werkt het best met digitale, op tekst gebaseerde PDF's. Gescande of alleen-afbeelding-PDF's hebben geen tekstlaag, dus die kunnen nog niet altijd worden geconverteerd — OCR-ondersteuning is gepland."
+            "title": "Transparantie",
+            "text": "PNG-transparantie wordt ondersteund — transparante gebieden verschijnen in de PDF op een schone witte pagina-achtergrond."
           },
           {
             "title": "Bestandsgrootte",
@@ -1080,10 +1076,6 @@
           {
             "title": "Je bestanden worden verwijderd",
             "text": "Geüploade bestanden worden tijdens het versturen versleuteld en binnen enkele uren automatisch van onze servers verwijderd."
-          },
-          {
-            "title": "Transparantie",
-            "text": "PNG-transparantie wordt ondersteund — transparante gebieden verschijnen in de PDF op een schone witte pagina-achtergrond."
           }
         ]
       }
@@ -1223,8 +1215,8 @@
         "heading": "Tips en beperkingen",
         "items": [
           {
-            "title": "Het beste met digitale PDF's",
-            "text": "De tool werkt het best met digitale, op tekst gebaseerde PDF's. Gescande of alleen-afbeelding-PDF's hebben geen tekstlaag, dus die kunnen nog niet altijd worden geconverteerd — OCR-ondersteuning is gepland."
+            "title": "Volgorde telt",
+            "text": "Bestanden worden samengevoegd in de volgorde waarin je ze selecteert, dus kies ze in de volgorde waarin ze moeten verschijnen."
           },
           {
             "title": "Bestandsgrootte",
@@ -1233,10 +1225,6 @@
           {
             "title": "Je bestanden worden verwijderd",
             "text": "Geüploade bestanden worden tijdens het versturen versleuteld en binnen enkele uren automatisch van onze servers verwijderd."
-          },
-          {
-            "title": "Volgorde telt",
-            "text": "Bestanden worden samengevoegd in de volgorde waarin je ze selecteert, dus kies ze in de volgorde waarin ze moeten verschijnen."
           }
         ]
       }
@@ -1375,8 +1363,8 @@
         "heading": "Tips en beperkingen",
         "items": [
           {
-            "title": "Het beste met digitale PDF's",
-            "text": "De tool werkt het best met digitale, op tekst gebaseerde PDF's. Gescande of alleen-afbeelding-PDF's hebben geen tekstlaag, dus die kunnen nog niet altijd worden geconverteerd — OCR-ondersteuning is gepland."
+            "title": "Wat je terugkrijgt",
+            "text": "Je krijgt een ZIP-bestand met per pagina één PDF van één pagina (page-1.pdf, page-2.pdf, enzovoort)."
           },
           {
             "title": "Bestandsgrootte",
@@ -1385,17 +1373,13 @@
           {
             "title": "Je bestanden worden verwijderd",
             "text": "Geüploade bestanden worden tijdens het versturen versleuteld en binnen enkele uren automatisch van onze servers verwijderd."
-          },
-          {
-            "title": "Wat je terugkrijgt",
-            "text": "Je krijgt een ZIP-bestand met per pagina één PDF van één pagina (page-1.pdf, page-2.pdf, enzovoort)."
           }
         ]
       }
     },
     "deletePdfPages": {
       "slug": "delete-pdf-pages",
-      "title": "PDF-pagina's verwijderen — Gratis online tool om PDF-pagina's te verwijderen",
+      "title": "PDF-pagina's verwijderen — gratis online",
       "metaDescription": "Verwijder pagina's uit een PDF online gratis. Verwijder specifieke pagina's in enkele seconden uit je PDF, zonder installatie of registratie. Snel en veilig.",
       "h1": "Verwijder PDF-pagina's GRATIS",
       "subtitle": "Verwijder specifieke pagina's in enkele seconden uit een PDF-document – gratis, online en veilig.",
@@ -1528,8 +1512,8 @@
         "heading": "Tips en beperkingen",
         "items": [
           {
-            "title": "Het beste met digitale PDF's",
-            "text": "De tool werkt het best met digitale, op tekst gebaseerde PDF's. Gescande of alleen-afbeelding-PDF's hebben geen tekstlaag, dus die kunnen nog niet altijd worden geconverteerd — OCR-ondersteuning is gepland."
+            "title": "Hoe geef je pagina's op",
+            "text": "Voer paginanummers in vanaf 1, gescheiden door komma's. Je kunt losse pagina's en reeksen mengen, bijvoorbeeld 2, 5-7."
           },
           {
             "title": "Bestandsgrootte",
@@ -1538,10 +1522,6 @@
           {
             "title": "Je bestanden worden verwijderd",
             "text": "Geüploade bestanden worden tijdens het versturen versleuteld en binnen enkele uren automatisch van onze servers verwijderd."
-          },
-          {
-            "title": "Hoe geef je pagina's op",
-            "text": "Voer paginanummers in vanaf 1, gescheiden door komma's. Je kunt losse pagina's en reeksen mengen, bijvoorbeeld 2, 5-7."
           }
         ]
       }
@@ -1572,7 +1552,7 @@
           },
           {
             "title": "Start de verwerking",
-            "text": "Onze gratis online tool optimaliseert de interne structuur van je PDF om de bestandsgrootte in enkele seconden te verkleinen."
+            "text": "Onze gratis tool comprimeert de afbeeldingen in je PDF en ruimt de interne structuur op om het bestand in enkele seconden kleiner te maken."
           },
           {
             "title": "Downloaden",
@@ -1589,7 +1569,7 @@
           },
           {
             "q": "Hoeveel kleiner wordt mijn PDF?",
-            "a": "Dat hangt van het bestand af. We optimaliseren de interne structuur van de PDF om de grootte te verkleinen, dus PDF's die nog niet geoptimaliseerd zijn kunnen merkbaar kleiner worden, terwijl sterk geoptimaliseerde of beeldrijke PDF's minder kleiner worden. We leveren nooit een bestand terug dat groter is dan het origineel."
+            "a": "Dat hangt af van de inhoud. PDF's met foto's of gescande pagina's worden meestal veel kleiner, vaak meer dan de helft. PDF's met vooral tekst zijn al klein en krimpen maar weinig. Je krijgt nooit een bestand dat groter is dan het origineel."
           },
           {
             "q": "Is de PDF-compressor gratis?",
@@ -1613,11 +1593,11 @@
           },
           {
             "q": "Gaat de kwaliteit achteruit?",
-            "a": "We optimaliseren de interne structuur van de PDF in plaats van afbeeldingen agressief opnieuw te comprimeren, dus tekst blijft scherp en het document ziet er nog goed uit."
+            "a": "Tekst en tekeningen blijven even scherp. Foto's en scans worden gecomprimeerd met een klein verlies aan detail dat op het scherm of bij normaal afdrukken nauwelijks opvalt."
           },
           {
             "q": "Waarom is mijn PDF niet veel kleiner geworden?",
-            "a": "Als je PDF al geoptimaliseerd is of vooral uit afbeeldingen met hoge resolutie bestaat, is er misschien weinig te verwijderen. Dan geven we het origineel ongewijzigd terug in plaats van een groter bestand."
+            "a": "Bij bestanden met vooral tekst, of met afbeeldingen die al gecomprimeerd zijn, valt er weinig te verwijderen. Kunnen we het bestand niet verkleinen, dan krijg je het origineel ongewijzigd terug."
           },
           {
             "q": "Verandert comprimeren mijn originele bestand?",
@@ -1684,8 +1664,8 @@
         "heading": "Tips en beperkingen",
         "items": [
           {
-            "title": "Het beste met digitale PDF's",
-            "text": "De tool werkt het best met digitale, op tekst gebaseerde PDF's. Gescande of alleen-afbeelding-PDF's hebben geen tekstlaag, dus die kunnen nog niet altijd worden geconverteerd — OCR-ondersteuning is gepland."
+            "title": "Hoeveel het krimpt",
+            "text": "PDF's met foto's en scans krimpen het meest. PDF's met alleen tekst zijn al klein en veranderen weinig."
           },
           {
             "title": "Bestandsgrootte",
@@ -1694,10 +1674,6 @@
           {
             "title": "Je bestanden worden verwijderd",
             "text": "Geüploade bestanden worden tijdens het versturen versleuteld en binnen enkele uren automatisch van onze servers verwijderd."
-          },
-          {
-            "title": "Hoeveel het krimpt",
-            "text": "De besparing hangt van het bestand af. PDF's die nog niet geoptimaliseerd zijn kunnen flink krimpen, terwijl sterk geoptimaliseerde of beeldrijke PDF's minder krimpen."
           }
         ]
       }
@@ -1836,8 +1812,8 @@
         "heading": "Tips en beperkingen",
         "items": [
           {
-            "title": "Het beste met digitale PDF's",
-            "text": "De tool werkt het best met digitale, op tekst gebaseerde PDF's. Gescande of alleen-afbeelding-PDF's hebben geen tekstlaag, dus die kunnen nog niet altijd worden geconverteerd — OCR-ondersteuning is gepland."
+            "title": "Wat wordt gerenderd",
+            "text": "Koppen, vet en cursief, inline- en codeblokken, lijsten, citaten, lijnen en links worden allemaal gerenderd. Ingesloten afbeeldingen en tabellen worden vereenvoudigd om de lay-out netjes te houden."
           },
           {
             "title": "Bestandsgrootte",
@@ -1846,10 +1822,6 @@
           {
             "title": "Je bestanden worden verwijderd",
             "text": "Geüploade bestanden worden tijdens het versturen versleuteld en binnen enkele uren automatisch van onze servers verwijderd."
-          },
-          {
-            "title": "Wat wordt gerenderd",
-            "text": "Koppen, vet en cursief, inline- en codeblokken, lijsten, citaten, lijnen en links worden allemaal gerenderd. Ingesloten afbeeldingen en tabellen worden vereenvoudigd om de lay-out netjes te houden."
           }
         ]
       }
@@ -1857,7 +1829,7 @@
     "textToPdf": {
       "slug": "text-to-pdf",
       "title": "TXT naar PDF — Gratis online tekst naar PDF-converter",
-      "metaDescription": "Converteer TXT online gratis naar PDF. Zet tekstbestanden (.txt) in enkele seconden om in een nette, gepagineerde PDF, zonder installatie of registratie. Snel en veilig.",
+      "metaDescription": "Converteer TXT online gratis naar PDF. Zet tekstbestanden (.txt) in enkele seconden om in een nette, gepagineerde PDF, zonder installatie of registratie.",
       "h1": "Converteer TXT GRATIS naar PDF",
       "subtitle": "Zet tekstbestanden (.txt) in enkele seconden om in een nette, gepagineerde PDF – gratis, online en veilig.",
       "uploader": {
@@ -1988,8 +1960,8 @@
         "heading": "Tips en beperkingen",
         "items": [
           {
-            "title": "Het beste met digitale PDF's",
-            "text": "De tool werkt het best met digitale, op tekst gebaseerde PDF's. Gescande of alleen-afbeelding-PDF's hebben geen tekstlaag, dus die kunnen nog niet altijd worden geconverteerd — OCR-ondersteuning is gepland."
+            "title": "Platte-tekst lay-out",
+            "text": "Regeleinden en alinea's blijven behouden en lange regels lopen door om op de pagina te passen. Platte tekst heeft geen lettertypen of stijlen, dus de PDF gebruikt één schoon, leesbaar lettertype."
           },
           {
             "title": "Bestandsgrootte",
@@ -1998,10 +1970,6 @@
           {
             "title": "Je bestanden worden verwijderd",
             "text": "Geüploade bestanden worden tijdens het versturen versleuteld en binnen enkele uren automatisch van onze servers verwijderd."
-          },
-          {
-            "title": "Platte-tekst lay-out",
-            "text": "Regeleinden en alinea's blijven behouden en lange regels lopen door om op de pagina te passen. Platte tekst heeft geen lettertypen of stijlen, dus de PDF gebruikt één schoon, leesbaar lettertype."
           }
         ]
       }
@@ -2144,16 +2112,16 @@
             "text": "De tool werkt het best met digitale, op tekst gebaseerde PDF's. Gescande of alleen-afbeelding-PDF's hebben geen tekstlaag, dus die kunnen nog niet altijd worden geconverteerd — OCR-ondersteuning is gepland."
           },
           {
+            "title": "Alleen kale tekst",
+            "text": "Je krijgt de leesbare tekst in leesvolgorde. Kolommen, tabellen en opmaak kunnen niet in een .txt bewaard blijven, dus complexe lay-outs worden tot regels afgevlakt."
+          },
+          {
             "title": "Bestandsgrootte",
             "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
             "title": "Je bestanden worden verwijderd",
             "text": "Geüploade bestanden worden tijdens het versturen versleuteld en binnen enkele uren automatisch van onze servers verwijderd."
-          },
-          {
-            "title": "Alleen kale tekst",
-            "text": "Je krijgt de leesbare tekst in leesvolgorde. Kolommen, tabellen en opmaak kunnen niet in een .txt bewaard blijven, dus complexe lay-outs worden tot regels afgevlakt."
           }
         ]
       }
@@ -2161,7 +2129,7 @@
     "pdfToAutocad": {
       "slug": "pdf-to-autocad",
       "title": "PDF naar AutoCAD — Gratis online PDF naar DXF-converter",
-      "metaDescription": "Converteer PDF online gratis naar AutoCAD. Zet vector-PDF's in enkele seconden om in bewerkbare DXF-tekeningen die je in AutoCAD kunt openen, zonder installatie of registratie. Snel en veilig.",
+      "metaDescription": "Converteer PDF online gratis naar AutoCAD. Zet vector-PDF's in enkele seconden om in bewerkbare DXF-tekeningen die je in AutoCAD kunt openen. Snel en veilig.",
       "h1": "Converteer PDF GRATIS naar AutoCAD",
       "subtitle": "Zet vector-PDF's in enkele seconden om in bewerkbare AutoCAD DXF-tekeningen – gratis, online en veilig.",
       "uploader": {
@@ -2292,8 +2260,8 @@
         "heading": "Tips en beperkingen",
         "items": [
           {
-            "title": "Het beste met digitale PDF's",
-            "text": "De tool werkt het best met digitale, op tekst gebaseerde PDF's. Gescande of alleen-afbeelding-PDF's hebben geen tekstlaag, dus die kunnen nog niet altijd worden geconverteerd — OCR-ondersteuning is gepland."
+            "title": "Alleen vector-PDF's",
+            "text": "Werkt met vector-PDF's geëxporteerd uit CAD- of ontwerpsoftware. Gescande of alleen-afbeelding-PDF's zijn rasterbeelden zonder lijnen om te extraheren."
           },
           {
             "title": "Bestandsgrootte",
@@ -2302,10 +2270,6 @@
           {
             "title": "Je bestanden worden verwijderd",
             "text": "Geüploade bestanden worden tijdens het versturen versleuteld en binnen enkele uren automatisch van onze servers verwijderd."
-          },
-          {
-            "title": "Alleen vector-PDF's",
-            "text": "Werkt met vector-PDF's geëxporteerd uit CAD- of ontwerpsoftware. Gescande of alleen-afbeelding-PDF's zijn rasterbeelden zonder lijnen om te extraheren."
           }
         ]
       }
@@ -2445,8 +2409,8 @@
         "heading": "Tips en beperkingen",
         "items": [
           {
-            "title": "Het beste met digitale PDF's",
-            "text": "De tool werkt het best met digitale, op tekst gebaseerde PDF's. Gescande of alleen-afbeelding-PDF's hebben geen tekstlaag, dus die kunnen nog niet altijd worden geconverteerd — OCR-ondersteuning is gepland."
+            "title": "Geldt voor elke pagina",
+            "text": "De gekozen rotatie wordt op alle pagina's van het document toegepast. Voer 90, 180 of 270 graden met de klok mee in."
           },
           {
             "title": "Bestandsgrootte",
@@ -2455,10 +2419,6 @@
           {
             "title": "Je bestanden worden verwijderd",
             "text": "Geüploade bestanden worden tijdens het versturen versleuteld en binnen enkele uren automatisch van onze servers verwijderd."
-          },
-          {
-            "title": "Geldt voor elke pagina",
-            "text": "De gekozen rotatie wordt op alle pagina's van het document toegepast. Voer 90, 180 of 270 graden met de klok mee in."
           }
         ]
       }
@@ -2593,8 +2553,8 @@
         "heading": "Tips en beperkingen",
         "items": [
           {
-            "title": "Het beste met digitale PDF's",
-            "text": "De tool werkt het best met digitale, op tekst gebaseerde PDF's. Gescande of alleen-afbeelding-PDF's hebben geen tekstlaag, dus die kunnen nog niet altijd worden geconverteerd — OCR-ondersteuning is gepland."
+            "title": "Wat platmaken doet",
+            "text": "Interactieve formuliervelden worden in de pagina-inhoud gebakken, dus de waarden die je ziet blijven zichtbaar maar kunnen niet meer gewijzigd of ingevuld worden."
           },
           {
             "title": "Bestandsgrootte",
@@ -2603,10 +2563,6 @@
           {
             "title": "Je bestanden worden verwijderd",
             "text": "Geüploade bestanden worden tijdens het versturen versleuteld en binnen enkele uren automatisch van onze servers verwijderd."
-          },
-          {
-            "title": "Wat platmaken doet",
-            "text": "Interactieve formuliervelden worden in de pagina-inhoud gebakken, dus de waarden die je ziet blijven zichtbaar maar kunnen niet meer gewijzigd of ingevuld worden."
           }
         ]
       }
@@ -2742,8 +2698,8 @@
         "heading": "Tips en beperkingen",
         "items": [
           {
-            "title": "Het beste met digitale PDF's",
-            "text": "De tool werkt het best met digitale, op tekst gebaseerde PDF's. Gescande of alleen-afbeelding-PDF's hebben geen tekstlaag, dus die kunnen nog niet altijd worden geconverteerd — OCR-ondersteuning is gepland."
+            "title": "Hoe geef je pagina's op",
+            "text": "Voer de te behouden paginanummers in vanaf 1, gescheiden door komma's. Je kunt losse pagina's en reeksen mengen, bijvoorbeeld 1, 4, 8-10."
           },
           {
             "title": "Bestandsgrootte",
@@ -2752,10 +2708,6 @@
           {
             "title": "Je bestanden worden verwijderd",
             "text": "Geüploade bestanden worden tijdens het versturen versleuteld en binnen enkele uren automatisch van onze servers verwijderd."
-          },
-          {
-            "title": "Hoe geef je pagina's op",
-            "text": "Voer de te behouden paginanummers in vanaf 1, gescheiden door komma's. Je kunt losse pagina's en reeksen mengen, bijvoorbeeld 1, 4, 8-10."
           }
         ]
       }
@@ -2895,8 +2847,8 @@
         "heading": "Tips en beperkingen",
         "items": [
           {
-            "title": "Het beste met digitale PDF's",
-            "text": "De tool werkt het best met digitale, op tekst gebaseerde PDF's. Gescande of alleen-afbeelding-PDF's hebben geen tekstlaag, dus die kunnen nog niet altijd worden geconverteerd — OCR-ondersteuning is gepland."
+            "title": "Hoe het eruitziet",
+            "text": "De tekst wordt diagonaal in het midden van elke pagina geplaatst, in lichtgrijs en halftransparant, zodat de inhoud eronder leesbaar blijft."
           },
           {
             "title": "Bestandsgrootte",
@@ -2905,10 +2857,6 @@
           {
             "title": "Je bestanden worden verwijderd",
             "text": "Geüploade bestanden worden tijdens het versturen versleuteld en binnen enkele uren automatisch van onze servers verwijderd."
-          },
-          {
-            "title": "Hoe het eruitziet",
-            "text": "De tekst wordt diagonaal in het midden van elke pagina geplaatst, in lichtgrijs en halftransparant, zodat de inhoud eronder leesbaar blijft."
           }
         ]
       }
@@ -3047,8 +2995,8 @@
         "heading": "Tips en beperkingen",
         "items": [
           {
-            "title": "Het beste met digitale PDF's",
-            "text": "De tool werkt het best met digitale, op tekst gebaseerde PDF's. Gescande of alleen-afbeelding-PDF's hebben geen tekstlaag, dus die kunnen nog niet altijd worden geconverteerd — OCR-ondersteuning is gepland."
+            "title": "Waar de nummers staan",
+            "text": "Elke pagina krijgt onderaan een gecentreerd nummer, weergegeven als de positie van de pagina van het totaal — bijvoorbeeld 3 / 12."
           },
           {
             "title": "Bestandsgrootte",
@@ -3057,10 +3005,6 @@
           {
             "title": "Je bestanden worden verwijderd",
             "text": "Geüploade bestanden worden tijdens het versturen versleuteld en binnen enkele uren automatisch van onze servers verwijderd."
-          },
-          {
-            "title": "Waar de nummers staan",
-            "text": "Elke pagina krijgt onderaan een gecentreerd nummer, weergegeven als de positie van de pagina van het totaal — bijvoorbeeld 3 / 12."
           }
         ]
       }
@@ -3068,7 +3012,7 @@
     "pdfToJpg": {
       "slug": "pdf-to-jpg",
       "title": "PDF naar JPG — Gratis PDF-naar-afbeelding-converter",
-      "metaDescription": "Zet PDF gratis online om naar JPG. Maak van elke pagina van een PDF in enkele seconden een JPG-afbeelding van hoge kwaliteit, zonder installatie of registratie. Snel en veilig.",
+      "metaDescription": "Zet PDF gratis online om naar JPG. Maak van elke pagina van een PDF in enkele seconden een JPG-afbeelding van hoge kwaliteit, zonder installatie of registratie.",
       "h1": "PDF naar JPG GRATIS",
       "subtitle": "Maak van elke pagina van je PDF in enkele seconden een JPG-afbeelding van hoge kwaliteit: gratis, online en veilig.",
       "uploader": {
@@ -3212,7 +3156,7 @@
     "pdfToPng": {
       "slug": "pdf-to-png",
       "title": "PDF naar PNG — Gratis PDF-naar-afbeelding-converter",
-      "metaDescription": "Zet PDF gratis online om naar PNG. Maak van elke pagina van een PDF in enkele seconden een scherpe, verliesvrije PNG-afbeelding, zonder installatie of registratie. Snel en veilig.",
+      "metaDescription": "Zet PDF gratis online om naar PNG. Maak van elke pagina van een PDF in enkele seconden een scherpe, verliesvrije PNG-afbeelding, zonder installatie of registratie.",
       "h1": "PDF naar PNG GRATIS",
       "subtitle": "Maak van elke pagina van je PDF in enkele seconden een scherpe, verliesvrije PNG-afbeelding: gratis, online en veilig.",
       "uploader": {
@@ -3356,7 +3300,7 @@
     "extractImages": {
       "slug": "extract-images",
       "title": "Afbeeldingen uit PDF halen — Gratis afbeeldingsextractor",
-      "metaDescription": "Haal afbeeldingen gratis online uit een PDF. Haal de originele ingesloten foto's en graphics in enkele seconden uit een PDF, zonder installatie of registratie. Snel en veilig.",
+      "metaDescription": "Haal afbeeldingen gratis online uit een PDF. Haal de originele ingesloten foto's en graphics in enkele seconden uit een PDF, zonder installatie of registratie.",
       "h1": "Afbeeldingen uit PDF halen GRATIS",
       "subtitle": "Haal de originele ingesloten foto's en graphics in enkele seconden uit een PDF: gratis, online en veilig.",
       "uploader": {
@@ -3500,7 +3444,7 @@
     "protectPdf": {
       "slug": "protect-pdf",
       "title": "PDF beveiligen — Gratis PDF-wachtwoordbeveiliging",
-      "metaDescription": "Beveilig een PDF gratis online met een wachtwoord. Voeg een wachtwoord toe zodat alleen wie jij kiest je PDF kan openen, in enkele seconden, zonder installatie of registratie. Snel en veilig.",
+      "metaDescription": "Beveilig een PDF gratis online met een wachtwoord. Voeg een wachtwoord toe zodat alleen wie jij kiest je PDF kan openen, in enkele seconden. Snel en veilig.",
       "h1": "PDF beveiligen GRATIS",
       "subtitle": "Voeg een wachtwoord toe zodat alleen vertrouwde personen je PDF kunnen openen: gratis, online en veilig.",
       "paramPlaceholder": "Kies een wachtwoord",
@@ -3645,7 +3589,7 @@
     "unlockPdf": {
       "slug": "unlock-pdf",
       "title": "PDF ontgrendelen — Gratis PDF-wachtwoord verwijderen",
-      "metaDescription": "Ontgrendel een PDF gratis online. Verwijder het wachtwoord uit een PDF waarvan je het wachtwoord al hebt, in enkele seconden, zonder installatie of registratie. Snel en veilig.",
+      "metaDescription": "Ontgrendel een PDF gratis online. Verwijder het wachtwoord uit een PDF waarvan je het wachtwoord al hebt, in enkele seconden, zonder installatie of registratie.",
       "h1": "PDF ontgrendelen GRATIS",
       "subtitle": "Verwijder het wachtwoord uit een PDF die je al kunt openen: gratis, online en veilig.",
       "paramPlaceholder": "Voer het wachtwoord van de PDF in",
