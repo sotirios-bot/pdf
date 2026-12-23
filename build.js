@@ -62,7 +62,7 @@ const config = {
     { id: "protectPdf", template: "converter.html", type: "converter", category: "security", endpoint: "/api/transform?op=protect", ext: "pdf", downloadEvent: "protect_pdf_download", inputAccept: "application/pdf,.pdf", acceptExt: "pdf", param: "password", paramType: "password", paramIn: "header", paramHeader: "x-pdf-password", locales: ["en", "ru", "tr", "kk", "uz", "es", "pt", "fr", "de", "pl", "id", "vi", "it", "nl", "ro", "sv", "zh-hans", "zh-hant"] },
     { id: "unlockPdf", template: "converter.html", type: "converter", category: "security", endpoint: "/api/transform?op=unlock", ext: "pdf", downloadEvent: "unlock_pdf_download", inputAccept: "application/pdf,.pdf", acceptExt: "pdf", param: "password", paramType: "password", paramIn: "header", paramHeader: "x-pdf-password", locales: ["en", "ru", "tr", "kk", "uz", "es", "pt", "fr", "de", "pl", "id", "vi", "it", "nl", "ro", "sv", "zh-hans", "zh-hant"] },
     { id: "terms", template: "legal.html", type: "legal", locales: ["en", "ru", "tr"] },
-    { id: "privacy", template: "legal.html", type: "legal", updated: "2026-12-23" }
+    { id: "privacy", template: "legal.html", type: "legal", locales: ["en", "ru", "tr"] }
   ]
 };
 
@@ -310,8 +310,8 @@ const localToolsHref = await (async () => {
   return `/assets/tools/${dir}/index.js`;
 })();
 
-// Locales that have their own Terms page (used for footer link fallback).
-const termsLocales = pageLocales(config.pages.find((p) => p.id === "terms"));
+// Locales that have legal pages (used for footer link fallback).
+const legalLocales = pageLocales(config.pages.find((p) => p.id === "privacy"));
 const privacySlug = defaultT.pages.privacy.slug || "privacy";
 const termsSlug = defaultT.pages.terms.slug || "terms";
 
@@ -384,9 +384,9 @@ for (const locale of config.locales) {
       )
       .join("\n  ");
 
-    // The Terms link falls back to the configured locale when this language
-    // has no Terms page of its own (e.g. Kazakh → English).
-    const termsLoc = termsLocales.includes(locale)
+    // Legal links fall back to the configured locale when this language
+    // has no legal pages of its own (e.g. Kazakh → English).
+    const legalLoc = legalLocales.includes(locale)
       ? locale
       : config.legalFallbackLocale;
 
@@ -474,8 +474,8 @@ for (const locale of config.locales) {
       lang: t.lang,
       dir: t.dir,
       homeHref: urlPath(locale, ""),
-      privacyHref: urlPath(locale, privacySlug),
-      termsHref: urlPath(termsLoc, termsSlug),
+      privacyHref: urlPath(legalLoc, privacySlug),
+      termsHref: urlPath(legalLoc, termsSlug),
       canonical,
       robots: "",
       hreflang,
@@ -707,17 +707,13 @@ for (const locale of config.locales) {
         : "";
     } else if (page.type === "legal") {
       ctx.lastUpdatedLabel = pdata.lastUpdatedLabel;
-      ctx.lastUpdated =
-        pdata.lastUpdated ||
-        new Date(page.updated).toLocaleDateString(t.lang, { dateStyle: "long", timeZone: "UTC" });
+      ctx.lastUpdated = pdata.lastUpdated;
       ctx.sectionsHtml = pdata.sections
         .map(
           (s) =>
             `<section class="legal-section">
           <h2>${s.heading}</h2>
-          ${s.body
-            .map((p) => (Array.isArray(p) ? `<ul>${p.map((li) => `<li>${li}</li>`).join("")}</ul>` : `<p>${p}</p>`))
-            .join("\n          ")}
+          ${s.body.map((p) => `<p>${p}</p>`).join("\n          ")}
         </section>`
         )
         .join("\n        ");
