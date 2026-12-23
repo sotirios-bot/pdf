@@ -124,6 +124,30 @@ tests["page numbers sit bottom-center even on rotated pages"] = async () => {
     assert.ok(Math.abs(x + it.width / 2 - vp.width / 2) < 2 && Math.abs(vp.height - y - 24) < 1, `rotate ${rotate}: ${x},${y}`);
   }
 };
+tests["compress shrinks photos and scans, keeps text, never grows a file"] = async () => {
+  const big = createCanvas(2400, 1800);
+  const g = big.getContext("2d");
+  for (let i = 0; i < 6000; i++) { g.fillStyle = `hsl(${i * 7},70%,50%)`; g.fillRect((i * 337) % 2400, (i * 193) % 1800, 60, 60); }
+  for (const kind of ["jpg", "png"]) {
+    const d = await PDFDocument.create();
+    const img = kind === "jpg" ? await d.embedJpg(big.toBuffer("image/jpeg", 97)) : await d.embedPng(big.toBuffer("image/png"));
+    const p = d.addPage([595, 842]);
+    p.drawText("Marker1", { x: 50, y: 700, size: 20, font: await d.embedFont(StandardFonts.Helvetica) });
+    p.drawImage(img, { x: 50, y: 200, width: 400, height: 300 });
+    const before = Buffer.from(await d.save());
+    const { buf } = await call("edit?op=compress", before);
+    if (kind === "jpg") assert.ok(buf.length < before.length * 0.7, `${kind}: ${before.length} -> ${buf.length}`);
+    assert.ok(buf.length <= before.length);
+    assert.match(await textOf(buf), /Marker1/);
+    const [[, page]] = await filesOf((await call("transform?op=pdf-to-png", buf)).buf);
+    const [[, ref]] = await filesOf((await call("transform?op=pdf-to-png", before)).buf);
+    const pixels = async (z) => { const im = await loadImage(await z.async("nodebuffer")); const c = createCanvas(im.width, im.height); c.getContext("2d").drawImage(im, 0, 0); return c.getContext("2d").getImageData(0, 0, im.width, im.height).data; };
+    const [x, y] = [await pixels(page), await pixels(ref)];
+    let diff = 0;
+    for (let i = 0; i < x.length; i++) diff += Math.abs(x[i] - y[i]);
+    assert.ok(diff / x.length < 4, `${kind}: picture changed by ${(diff / x.length).toFixed(1)}`);
+  }
+};
 tests["split and merge"] = async () => {
   const parts = await filesOf((await call("split-pdf", pdf)).buf);
   assert.equal(parts.length, 3);

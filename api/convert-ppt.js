@@ -104,7 +104,7 @@ export async function convertPdfToPptx(buffer) {
   }
 
   if (totalChars === 0) throw new AppError("NO_TEXT");
-  return pptx.write({ outputType: "nodebuffer" });
+  return pptx.write({ outputType: "uint8array" });
 }
 
 export default async function handler(req, res) {

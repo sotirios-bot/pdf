@@ -5,20 +5,16 @@
 // Latin, Cyrillic, Greek, Vietnamese) and, for Chinese/Japanese, WenQuanYi.
 // Fonts are chosen per character, so mixed-script lines render correctly.
 
-import { readFileSync } from "node:fs";
-import { fileURLToPath } from "node:url";
-import { dirname, join } from "node:path";
 import { StandardFonts } from "pdf-lib";
 import { hasCJK, loadCJKFontBytes, fontkit } from "./_cjkfont.js";
-
-const DIR = join(dirname(fileURLToPath(import.meta.url)), "_fonts");
+import { readFont } from "./_platform.js";
 
 const ROLES = {
-  regular: { std: StandardFonts.Helvetica, load: () => readFileSync(join(DIR, "LiberationSans-Regular.ttf")) },
-  bold: { std: StandardFonts.HelveticaBold, load: () => readFileSync(join(DIR, "LiberationSans-Bold.ttf")) },
-  italic: { std: StandardFonts.HelveticaOblique, load: () => readFileSync(join(DIR, "LiberationSans-Italic.ttf")) },
-  boldItalic: { std: StandardFonts.HelveticaBoldOblique, load: () => readFileSync(join(DIR, "LiberationSans-BoldItalic.ttf")) },
-  mono: { std: StandardFonts.Courier, load: () => readFileSync(join(DIR, "LiberationMono-Regular.ttf")) }
+  regular: { std: StandardFonts.Helvetica, file: "LiberationSans-Regular.ttf" },
+  bold: { std: StandardFonts.HelveticaBold, file: "LiberationSans-Bold.ttf" },
+  italic: { std: StandardFonts.HelveticaOblique, file: "LiberationSans-Italic.ttf" },
+  boldItalic: { std: StandardFonts.HelveticaBoldOblique, file: "LiberationSans-BoldItalic.ttf" },
+  mono: { std: StandardFonts.Courier, file: "LiberationMono-Regular.ttf" }
 };
 
 // Expand tabs, drop control characters and zero-width marks fonts can't draw.
@@ -50,23 +46,37 @@ export function decodeText(buffer) {
 class Face {
   constructor(fonts) {
     this.fonts = fonts; // [{ font, has(codePoint) }], in order of preference
+    this.chars = new Map(); // char -> { font, ch, width at size 1 }
+  }
+  // Which font draws `ch`, and how wide it is. Remembered per character, so
+  // measuring megabytes of text stays fast.
+  char(ch) {
+    let c = this.chars.get(ch);
+    if (!c) {
+      const f = this.fonts.find((x) => x.has(ch.codePointAt(0)));
+      const font = (f || this.fonts[0]).font;
+      const shown = f ? ch : "?";
+      c = { font, ch: shown, width: font.widthOfTextAtSize(shown, 1000) / 1000 };
+      this.chars.set(ch, c);
+    }
+    return c;
   }
   runs(text) {
     const out = [];
-    for (let ch of text) {
-      let f = this.fonts.find((x) => x.has(ch.codePointAt(0)));
-      if (!f) {
-        f = this.fonts[0];
-        ch = "?";
-      }
+    for (const ch of text) {
+      const c = this.char(ch);
       const last = out[out.length - 1];
-      if (last && last.font === f.font) last.text += ch;
-      else out.push({ font: f.font, text: ch });
+      if (last && last.font === c.font) {
+        last.text += c.ch;
+        last.width += c.width;
+      } else out.push({ font: c.font, text: c.ch, width: c.width });
     }
     return out;
   }
   widthOfTextAtSize(text, size) {
-    return this.runs(text).reduce((w, r) => w + r.font.widthOfTextAtSize(r.text, size), 0);
+    let w = 0;
+    for (const ch of text) w += this.char(ch).width;
+    return w * size;
   }
   draw(page, text, opts) {
     const angle = opts.angle || 0;
@@ -74,7 +84,7 @@ class Face {
     let { x, y } = opts;
     for (const r of this.runs(text)) {
       page.drawText(r.text, { ...rest, x, y, font: r.font });
-      const w = r.font.widthOfTextAtSize(r.text, opts.size);
+      const w = r.width * opts.size;
       x += w * Math.cos(angle);
       y += w * Math.sin(angle);
     }
@@ -96,9 +106,9 @@ export async function embedFaces(pdf, text, roles = ["regular"]) {
     const covered = new Set(fontkit.create(bytes).characterSet);
     return { font: await pdf.embedFont(bytes, { subset: true }), has: (cp) => covered.has(cp) };
   };
-  const cjkBytes = hasCJK(text) ? loadCJKFontBytes() : null;
+  const cjkBytes = hasCJK(text) ? await loadCJKFontBytes() : null;
   const cjk = cjkBytes ? await embed(cjkBytes) : null;
-  for (const r of roles) faces[r] = new Face([await embed(ROLES[r].load()), ...(cjk ? [cjk] : [])]);
+  for (const r of roles) faces[r] = new Face([await embed(await readFont(ROLES[r].file)), ...(cjk ? [cjk] : [])]);
   return faces;
 }
 
@@ -106,12 +116,16 @@ export async function embedFaces(pdf, text, roles = ["regular"]) {
 export function breakWord(word, face, size, maxWidth) {
   const out = [];
   let cur = "";
+  let used = 0;
   for (const c of word) {
-    if (cur && face.widthOfTextAtSize(cur + c, size) > maxWidth) {
+    const w = face.widthOfTextAtSize(c, size);
+    if (cur && used + w > maxWidth) {
       out.push(cur);
       cur = "";
+      used = 0;
     }
     cur += c;
+    used += w;
   }
   if (cur) out.push(cur);
   return out;

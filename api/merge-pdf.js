@@ -42,7 +42,7 @@ export async function mergePdfs(buffers) {
     const pages = await out.copyPages(src, src.getPageIndices());
     pages.forEach((p) => out.addPage(p));
   }
-  return Buffer.from(await out.save());
+  return await out.save();
 }
 
 export default async function handler(req, res) {

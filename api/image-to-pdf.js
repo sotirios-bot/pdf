@@ -42,17 +42,19 @@ function detectType(buf) {
 
 // EXIF orientation (1–8) of a JPEG, or 1 when absent.
 function exifOrientation(buf) {
+  const v = new DataView(buf.buffer, buf.byteOffset, buf.byteLength);
   let i = 2;
   while (i + 4 <= buf.length && buf[i] === 0xff) {
     const marker = buf[i + 1];
-    const len = buf.readUInt16BE(i + 2);
+    const len = v.getUint16(i + 2);
     if (marker === 0xda || len < 2) break;
-    if (marker === 0xe1 && buf.toString("latin1", i + 4, i + 10) === "Exif\0\0") {
-      const tiff = buf.subarray(i + 10, i + 2 + len);
-      if (tiff.length < 8) return 1;
-      const le = tiff[0] === 0x49;
-      const u16 = (o) => (o + 2 > tiff.length ? 0 : le ? tiff.readUInt16LE(o) : tiff.readUInt16BE(o));
-      const ifd = le ? tiff.readUInt32LE(4) : tiff.readUInt32BE(4);
+    if (marker === 0xe1 && String.fromCharCode(...buf.subarray(i + 4, i + 10)) === "Exif\0\0") {
+      const start = i + 10;
+      const end = Math.min(i + 2 + len, buf.length);
+      if (end - start < 8) return 1;
+      const le = buf[start] === 0x49;
+      const u16 = (o) => (start + o + 2 > end ? 0 : v.getUint16(start + o, le));
+      const ifd = v.getUint32(start + 4, le);
       for (let n = 0; n < u16(ifd); n++) {
         const entry = ifd + 2 + n * 12;
         if (u16(entry) === 0x0112) return u16(entry + 8);
@@ -88,7 +90,7 @@ export async function imageToPdf(buffer) {
   const [dx, dy] = { 0: [-w / 2, -h / 2], 90: [h / 2, -w / 2], 180: [w / 2, h / 2], 270: [-h / 2, w / 2] }[turn];
   page.drawImage(img, { x: A4.w / 2 + dx, y: A4.h / 2 + dy, width: w, height: h, rotate: degrees(turn) });
 
-  return Buffer.from(await pdf.save());
+  return await pdf.save();
 }
 
 export default async function handler(req, res) {

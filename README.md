@@ -46,6 +46,17 @@ npm run build      # generates public/
 npm run dev        # build + serve at http://localhost:3000
 ```
 
+Run `npm test` after changing anything in `api/`: it runs every tool on real
+files and reads the results back.
+
+### Large files
+
+Vercel rejects uploads over 4.5 MB, so files above 4 MB are processed in the
+visitor's browser. It is the same code: `build.js` bundles the functions in
+`api/` with `src/local/` standing in for the Node-only parts, and `app.js`
+loads the bundle on demand. Keep tool code free of Node APIs outside
+`_platform.js`, `_canvas.js` and the request handlers.
+
 To test the conversion API locally, use the Vercel CLI:
 
 ```bash

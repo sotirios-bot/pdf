@@ -41,7 +41,7 @@ export async function splitPdf(buffer) {
     const bytes = await doc.save();
     zip.file(`page-${String(i + 1).padStart(pad, "0")}.pdf`, bytes);
   }
-  return zip.generateAsync({ type: "nodebuffer" });
+  return zip.generateAsync({ type: "uint8array" });
 }
 
 export default async function handler(req, res) {

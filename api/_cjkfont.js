@@ -7,10 +7,8 @@
 // loadCJKFontBytes() returns null and the caller falls back to Helvetica
 // (CJK then shows as "?"), rather than the endpoint failing.
 
-import { readFileSync } from "node:fs";
-import { fileURLToPath } from "node:url";
-import { dirname, join } from "node:path";
 import fontkit from "@pdf-lib/fontkit";
+import { readFont } from "./_platform.js";
 
 // Unicode ranges that WenQuanYi covers and that we treat as "needs CJK font".
 // Kept in sync with the subset ranges in _fonts/README.md.
@@ -26,17 +24,11 @@ export function hasCJK(s) {
   return CJK_RE.test(String(s));
 }
 
-const FONT_PATH = join(
-  dirname(fileURLToPath(import.meta.url)),
-  "_fonts",
-  "wqy-zenhei-cjk.ttf"
-);
-
-let cache; // undefined = not tried, null = failed, Buffer = loaded
-export function loadCJKFontBytes() {
+let cache; // undefined = not tried, null = failed, bytes = loaded
+export async function loadCJKFontBytes() {
   if (cache === undefined) {
     try {
-      cache = readFileSync(FONT_PATH);
+      cache = await readFont("wqy-zenhei-cjk.ttf");
     } catch (err) {
       console.error("CJK font unavailable, falling back to Helvetica:", err.message);
       cache = null;

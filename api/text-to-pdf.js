@@ -36,18 +36,22 @@ function readBody(req) {
 
 // Wrap a single logical line to fit `maxWidth` at the given font/size.
 function wrapLine(line, font, size, maxWidth) {
+  const space = font.widthOfTextAtSize(" ", size);
   const lines = [];
-  let cur = "";
+  let cur = null; // text of the line being filled, null when none
+  let used = 0;
   for (const word of line.split(" ")) {
-    const candidate = cur === "" ? word : cur + " " + word;
-    if (font.widthOfTextAtSize(candidate, size) <= maxWidth) {
-      cur = candidate;
+    const w = font.widthOfTextAtSize(word, size);
+    if (cur !== null && used + space + w <= maxWidth) {
+      cur += " " + word;
+      used += space + w;
       continue;
     }
-    if (cur !== "") lines.push(cur);
+    if (cur !== null) lines.push(cur);
     // A word wider than the page (long URL, Chinese sentence) is hard-broken.
-    const pieces = breakWord(word, font, size, maxWidth);
-    cur = pieces.pop() || "";
+    const pieces = w > maxWidth ? breakWord(word, font, size, maxWidth) : [word];
+    cur = pieces.pop();
+    used = pieces.length ? font.widthOfTextAtSize(cur, size) : w;
     lines.push(...pieces);
   }
   lines.push(cur);
@@ -84,7 +88,7 @@ export async function textToPdf(buffer) {
     }
   }
 
-  return Buffer.from(await pdf.save());
+  return await pdf.save();
 }
 
 export default async function handler(req, res) {

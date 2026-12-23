@@ -103,7 +103,7 @@ export async function convertPdfToDocx(buffer) {
     creator: "PDFConvertMe",
     sections: [{ children: paragraphs }]
   });
-  return Packer.toBuffer(out);
+  return new Uint8Array(await Packer.toArrayBuffer(out));
 }
 
 export default async function handler(req, res) {

@@ -141,6 +141,9 @@
   }
 
   var MAX_BYTES = 20 * 1024 * 1024; // 20 MB
+  // The hosting platform rejects request bodies over 4.5 MB; larger files are
+  // processed in the browser instead.
+  var UPLOAD_LIMIT = 4 * 1024 * 1024;
   var msg = {
     converting: form.dataset.msgConverting,
     ready: form.dataset.msgReady,
@@ -263,47 +266,60 @@
     setStatus(msg.converting);
     showProgress(true);
 
-    var request;
-    if (multiple) {
-      var fd = new FormData();
-      selectedFiles.forEach(function (f) {
-        fd.append("files", f);
-      });
-      request = fetch(endpoint, { method: "POST", body: fd });
-    } else {
+    // Failures carry a `code`; HTTP 413 means the server won't take the size.
+    function onServer() {
       var url = endpoint;
-      var headers = {
-        "Content-Type": selectedFiles[0].type || "application/octet-stream",
-        "X-Filename": encodeURIComponent(selectedFiles[0].name)
-      };
-      if (paramVal) {
-        // Sensitive params (e.g. passwords) go in a header so they never land
-        // in the URL/query string (and therefore not in access logs).
-        if (paramInput.dataset.paramIn === "header") {
-          headers[paramInput.dataset.paramHeader || "x-pdf-password"] = encodeURIComponent(paramVal);
-        } else {
-          url +=
-            (url.indexOf("?") >= 0 ? "&" : "?") +
-            encodeURIComponent(paramInput.dataset.param) +
-            "=" +
-            encodeURIComponent(paramVal);
+      var options = { method: "POST" };
+      if (multiple) {
+        options.body = new FormData();
+        selectedFiles.forEach(function (f) {
+          options.body.append("files", f);
+        });
+      } else {
+        options.body = selectedFiles[0];
+        options.headers = {
+          "Content-Type": selectedFiles[0].type || "application/octet-stream",
+          "X-Filename": encodeURIComponent(selectedFiles[0].name)
+        };
+        if (paramVal) {
+          // Sensitive params (e.g. passwords) go in a header so they never land
+          // in the URL/query string (and therefore not in access logs).
+          if (paramInput.dataset.paramIn === "header") {
+            options.headers[paramInput.dataset.paramHeader || "x-pdf-password"] = encodeURIComponent(paramVal);
+          } else {
+            url +=
+              (url.indexOf("?") >= 0 ? "&" : "?") +
+              encodeURIComponent(paramInput.dataset.param) +
+              "=" +
+              encodeURIComponent(paramVal);
+          }
         }
       }
-      request = fetch(url, {
-        method: "POST",
-        headers: headers,
-        body: selectedFiles[0]
+      return fetch(url, options).then(function (res) {
+        if (res.ok) return res.blob();
+        if (res.status === 413) throw { code: "TOO_LARGE" };
+        return res.json().catch(function () { return {}; }).then(function (body) {
+          throw { code: body.code };
+        });
       });
     }
+    // The same tools, run right here in the browser: nothing is uploaded, so
+    // the server's size limit doesn't apply.
+    function inBrowser() {
+      return new Promise(function (go) { setTimeout(go, 50); }) // let the progress bar paint first
+        .then(function () { return import(form.dataset.local); })
+        .then(function (tools) { return tools.run(endpoint, selectedFiles, paramVal); });
+    }
+
+    var request =
+      originalSize > UPLOAD_LIMIT
+        ? inBrowser()
+        : onServer().catch(function (err) {
+            if (err.code === "TOO_LARGE") return inBrowser();
+            throw err;
+          });
 
     request
-      .then(function (res) {
-        if (res.ok) return res.blob();
-        if (res.status === 413) throw { userMessage: errorCopy.tooLarge };
-        return res.json().catch(function () { return {}; }).then(function (body) {
-          throw { userMessage: errorCopy[ERROR_KEYS[body.code]] };
-        });
-      })
       .then(function (blob) {
         var url2 = URL.createObjectURL(blob);
         downloadLink.href = url2;
@@ -320,7 +336,7 @@
         convertBtn.disabled = false;
       })
       .catch(function (err) {
-        setStatus((err && err.userMessage) || msg.error, true);
+        setStatus((err && errorCopy[ERROR_KEYS[err.code]]) || msg.error, true);
         showProgress(false);
         convertBtn.disabled = false;
       });

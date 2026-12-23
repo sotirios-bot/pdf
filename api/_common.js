@@ -9,11 +9,7 @@
 //  - sendFile: stream the result in chunks — buffered responses are capped at
 //    4.5 MB on Vercel, streamed ones are not.
 
-import { createRequire } from "node:module";
-import path from "node:path";
-import { once } from "node:events";
-
-const require = createRequire(import.meta.url);
+import { getPdfjs } from "./_platform.js";
 
 const ERRORS = {
   LOCKED: [422, "This PDF is password-protected. Unlock it first."],
@@ -58,19 +54,15 @@ export async function openPdf(buffer, options = {}) {
 }
 
 export async function openPdfjs(buffer, options = {}) {
-  const pdfjs = require("pdfjs-dist/legacy/build/pdf.js");
-  // PDF.js otherwise loads its worker through eval("require"), which bundlers
-  // can't see; requiring it here guarantees it ships with the function.
-  globalThis.pdfjsWorker ||= require("pdfjs-dist/legacy/build/pdf.worker.js");
-  const root = path.dirname(require.resolve("pdfjs-dist/package.json"));
+  const { pdfjs, assets } = await getPdfjs();
   try {
     return await pdfjs.getDocument({
       data: new Uint8Array(buffer),
       isEvalSupported: false, // hardening: never eval content from the PDF
       useSystemFonts: true,
-      cMapUrl: path.join(root, "cmaps") + "/",
+      cMapUrl: assets + "cmaps/",
       cMapPacked: true,
-      standardFontDataUrl: path.join(root, "standard_fonts") + "/",
+      standardFontDataUrl: assets + "standard_fonts/",
       verbosity: 0,
       ...options
     }).promise;
@@ -81,6 +73,27 @@ export async function openPdfjs(buffer, options = {}) {
   }
 }
 
+// PDF.js options for drawing pages onto a canvas from getCanvas().
+export function drawingOptions(canvas) {
+  const size = (n) => Math.max(1, Math.ceil(n));
+  return {
+    ...canvas.pdfjsOptions,
+    canvasFactory: {
+      create(w, h) {
+        const c = canvas.create(size(w), size(h));
+        return { canvas: c, context: c.getContext("2d") };
+      },
+      reset(cc, w, h) {
+        cc.canvas.width = size(w);
+        cc.canvas.height = size(h);
+      },
+      destroy(cc) {
+        cc.canvas.width = cc.canvas.height = 0;
+      }
+    }
+  };
+}
+
 export async function sendFile(res, type, filename, buffer) {
   res.statusCode = 200;
   res.setHeader("Content-Type", type);
@@ -88,7 +101,9 @@ export async function sendFile(res, type, filename, buffer) {
   const CHUNK = 256 * 1024;
   for (let i = 0; i < buffer.length; i += CHUNK) {
     if (res.destroyed) return;
-    if (!res.write(buffer.subarray(i, i + CHUNK))) await once(res, "drain");
+    if (!res.write(buffer.subarray(i, i + CHUNK))) {
+      await new Promise((go) => res.once("drain", go).once("close", go));
+    }
   }
   res.end();
 }

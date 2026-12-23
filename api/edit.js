@@ -13,6 +13,7 @@
 
 import { PDFDocument, degrees, radians, rgb } from "pdf-lib";
 import { AppError, openPdf, sendError, sendFile } from "./_common.js";
+import { compressImages } from "./_compress.js";
 import { clean, embedFaces } from "./_text.js";
 
 export const config = { api: { bodyParser: false } };
@@ -46,7 +47,7 @@ export async function rotatePdf(buffer, angleRaw) {
     const current = page.getRotation().angle || 0;
     page.setRotation(degrees((current + angle) % 360));
   }
-  return Buffer.from(await doc.save());
+  return await doc.save();
 }
 
 // ----- flatten -----
@@ -63,14 +64,13 @@ export async function flattenPdf(buffer) {
   } catch (_) {
     /* no AcroForm (or an unflattenable one) — return the document re-saved */
   }
-  return Buffer.from(await doc.save());
+  return await doc.save();
 }
 
 // ----- compress -----
 export async function compressPdf(buffer) {
-  const doc = await openPdf(buffer, { updateMetadata: false });
-  const out = await doc.save({ useObjectStreams: true });
-  return Buffer.from(out.length < buffer.length ? out : buffer);
+  const out = await compressImages(buffer);
+  return out.length < buffer.length ? out : buffer;
 }
 
 // ----- delete pages -----
@@ -103,7 +103,7 @@ export async function deletePages(buffer, spec) {
   if (remaining.length === count) throw new AppError("BAD_PAGES"); // none within range
   if (remaining.length === 0) throw new AppError("ALL_PAGES");
   for (let i = count; i >= 1; i--) if (toRemove.has(i)) doc.removePage(i - 1);
-  return Buffer.from(await doc.save());
+  return await doc.save();
 }
 
 // ----- extract pages (keep only the selected pages, in document order) -----
@@ -118,7 +118,7 @@ export async function extractPages(buffer, spec) {
   const out = await PDFDocument.create();
   const copied = await out.copyPages(src, indices);
   copied.forEach((p) => out.addPage(p));
-  return Buffer.from(await out.save());
+  return await out.save();
 }
 
 // Pages can carry a /Rotate flag (common in scans and phone photos), so what the
@@ -166,7 +166,7 @@ export async function watermarkPdf(buffer, textRaw) {
       rotate: radians(angle + turn)
     });
   }
-  return Buffer.from(await doc.save());
+  return await doc.save();
 }
 
 // ----- add page numbers (bottom-center, "n / total") -----
@@ -181,8 +181,20 @@ export async function addPageNumbers(buffer) {
     const at = toPage((width - font.widthOfTextAtSize(label, size)) / 2, 24);
     font.draw(page, label, { ...at, size, angle: turn, rotate: radians(turn), color: rgb(0.3, 0.3, 0.3) });
   });
-  return Buffer.from(await doc.save());
+  return await doc.save();
 }
+
+// Every operation takes at most one parameter.
+const OPS = {
+  rotate: { param: "angle", file: "rotated", run: rotatePdf },
+  flatten: { file: "flattened", run: flattenPdf },
+  compress: { file: "compressed", run: compressPdf },
+  delete: { param: "pages", file: "edited", run: deletePages },
+  extract: { param: "pages", file: "extracted", run: extractPages },
+  watermark: { param: "text", file: "watermarked", run: watermarkPdf },
+  pagenum: { file: "numbered", run: addPageNumbers }
+};
+export const runEdit = (op, buffer, param) => OPS[op].run(buffer, param || "");
 
 export default async function handler(req, res) {
   if (req.method !== "POST") {
@@ -193,7 +205,7 @@ export default async function handler(req, res) {
 
   const params = new URL(req.url, "http://x").searchParams;
   const op = params.get("op") || "";
-  if (!["rotate", "flatten", "compress", "delete", "extract", "watermark", "pagenum"].includes(op)) {
+  if (!Object.hasOwn(OPS, op)) {
     res.status(400).json({ error: "Unknown operation" });
     return;
   }
@@ -212,17 +224,8 @@ export default async function handler(req, res) {
   }
 
   try {
-    let out;
-    if (op === "rotate") out = await rotatePdf(buffer, params.get("angle") || "");
-    else if (op === "flatten") out = await flattenPdf(buffer);
-    else if (op === "compress") out = await compressPdf(buffer);
-    else if (op === "extract") out = await extractPages(buffer, params.get("pages") || "");
-    else if (op === "watermark") out = await watermarkPdf(buffer, params.get("text") || "");
-    else if (op === "pagenum") out = await addPageNumbers(buffer);
-    else out = await deletePages(buffer, params.get("pages") || "");
-
-    const name = { rotate: "rotated", flatten: "flattened", compress: "compressed", delete: "edited", extract: "extracted", watermark: "watermarked", pagenum: "numbered" }[op];
-    await sendFile(res, "application/pdf", `${name}.pdf`, out);
+    const out = await runEdit(op, buffer, params.get(OPS[op].param));
+    await sendFile(res, "application/pdf", `${OPS[op].file}.pdf`, out);
   } catch (err) {
     if (sendError(res, err)) return;
     if (err.message === "BAD_ANGLE") {

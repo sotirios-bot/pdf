@@ -288,7 +288,7 @@ export async function markdownToPdf(buffer) {
   }
   if (inCode && codeBuf.length) drawCodeBlock(L, codeBuf);
 
-  return Buffer.from(await pdf.save());
+  return await pdf.save();
 }
 
 export default async function handler(req, res) {

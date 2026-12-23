@@ -10,12 +10,10 @@
 // DWG, which is a proprietary binary format. Works on vector/line-art PDFs;
 // scanned/raster PDFs have no vector layer and return a clear error.
 
-import { createRequire } from "node:module";
+import { getPdfjs } from "./_platform.js";
 import { openPdfjs, sendFile, sendError, AppError } from "./_common.js";
 
-const require = createRequire(import.meta.url);
-const pdfjsLib = require("pdfjs-dist/legacy/build/pdf.js");
-const OPS = pdfjsLib.OPS;
+let OPS; // PDF.js operator codes, set on first use
 
 export const config = { api: { bodyParser: false } };
 
@@ -157,6 +155,7 @@ function constructPath(ops, coords, ctm, subpaths, counter) {
 // Core conversion, exported for testing. Returns a DXF text Buffer.
 // Throws Error("NO_CONTENT") when the PDF has no vector geometry or text.
 export async function pdfToDxf(buffer) {
+  OPS = (await getPdfjs()).pdfjs.OPS;
   const doc = await openPdfjs(buffer);
 
   const entities = []; // DXF entity strings
@@ -243,7 +242,7 @@ export async function pdfToDxf(buffer) {
     "0\nSECTION\n2\nENTITIES\n" +
     entities.join("\n") +
     "\n0\nENDSEC\n0\nEOF\n";
-  return Buffer.from(dxf, "utf8");
+  return new TextEncoder().encode(dxf);
 }
 
 export default async function handler(req, res) {

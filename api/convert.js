@@ -173,7 +173,7 @@ export async function convertPdfToXlsx(buffer) {
   }
 
   if (totalCells === 0) throw new AppError("NO_TEXT");
-  return Buffer.from(await workbook.xlsx.writeBuffer());
+  return new Uint8Array(await workbook.xlsx.writeBuffer());
 }
 
 export default async function handler(req, res) {

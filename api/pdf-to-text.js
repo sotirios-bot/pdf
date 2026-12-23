@@ -78,7 +78,7 @@ export async function pdfToText(buffer) {
   if (totalChars === 0) throw new AppError("NO_TEXT");
   // Separate pages with a blank line; trim leading/trailing whitespace.
   const out = pages.join("\n\n").replace(/\n{3,}/g, "\n\n").trim() + "\n";
-  return Buffer.from(out, "utf8");
+  return new TextEncoder().encode(out);
 }
 
 export default async function handler(req, res) {

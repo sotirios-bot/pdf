@@ -1,9 +1,10 @@
-// build.js — generates the static site from templates + locale JSON.
-// Zero dependencies. Run with: npm run build
+// build.js — generates the static site from templates + locale JSON, and
+// bundles the in-browser tools (esbuild). Run with: npm run build
 import fs from "node:fs";
 import path from "node:path";
 import crypto from "node:crypto";
 import { fileURLToPath } from "node:url";
+import esbuild from "esbuild";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const SRC = path.join(__dirname, "src");
@@ -272,6 +273,43 @@ const assetVer = (rel) =>
 const cssHref = `/assets/css/styles.css?v=${assetVer("assets/css/styles.css")}`;
 const jsHref = `/assets/js/app.js?v=${assetVer("assets/js/app.js")}`;
 
+// The tools, bundled to run in the browser. app.js loads them on demand for
+// files above the server's upload limit. The directory name is a content hash.
+const localToolsHref = await (async () => {
+  const tmp = path.join(OUT, "assets", "tools", "tmp");
+  const result = await esbuild.build({
+    entryPoints: [path.join(SRC, "local", "index.js")],
+    outdir: tmp,
+    bundle: true,
+    splitting: true,
+    format: "esm",
+    platform: "browser",
+    target: "es2022",
+    minify: true,
+    legalComments: "none",
+    logLevel: "error",
+    metafile: true,
+    define: { global: "globalThis" },
+    alias: { busboy: path.join(SRC, "local", "empty.js") }, // multipart parsing is server-only
+    plugins: [{
+      name: "browser-platform",
+      setup(b) {
+        b.onResolve({ filter: /\/_(platform|canvas)\.js$/ }, (a) => ({ path: path.join(SRC, "local", path.basename(a.path).slice(1)) }));
+      }
+    }]
+  });
+  const nm = path.join(__dirname, "node_modules", "pdfjs-dist");
+  fs.copyFileSync(path.join(nm, "legacy", "build", "pdf.worker.min.js"), path.join(tmp, "pdf.worker.min.js"));
+  copyDir(path.join(nm, "cmaps"), path.join(tmp, "cmaps"));
+  copyDir(path.join(nm, "standard_fonts"), path.join(tmp, "standard_fonts"));
+  copyDir(path.join(__dirname, "api", "_fonts"), path.join(tmp, "fonts"));
+  const hash = crypto.createHash("md5");
+  for (const f of Object.keys(result.metafile.outputs).sort()) hash.update(read(path.join(__dirname, f)));
+  const dir = hash.digest("hex").slice(0, 8);
+  fs.renameSync(tmp, path.join(OUT, "assets", "tools", dir));
+  return `/assets/tools/${dir}/index.js`;
+})();
+
 // Locales that have legal pages (used for footer link fallback).
 const legalLocales = pageLocales(config.pages.find((p) => p.id === "privacy"));
 const privacySlug = defaultT.pages.privacy.slug || "privacy";
@@ -480,6 +518,7 @@ for (const locale of config.locales) {
       );
       ctx.relatedSection = relatedSection(locale, t, page.id);
       ctx.endpoint = page.endpoint;
+      ctx.localToolsHref = localToolsHref;
       ctx.downloadExt = page.ext;
       ctx.downloadEvent = page.downloadEvent;
       ctx.inputAccept = page.inputAccept;
