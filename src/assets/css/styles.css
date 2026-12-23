@@ -609,7 +609,10 @@ input:focus-visible, .drop-zone:focus-within {
 .legal .last-updated { color: var(--muted); margin: 0 0 2rem; font-size: 0.9rem; }
 .legal-section { margin: 0 0 1.75rem; }
 .legal-section h2 { font-size: 1.25rem; margin: 0 0 0.6rem; }
-.legal-section p { margin: 0 0 0.75rem; color: #374151; }
+.legal-section p, .legal-section li { color: #374151; }
+.legal-section p { margin: 0 0 0.75rem; }
+.legal-section ul { margin: 0 0 0.75rem; padding-inline-start: 1.25rem; }
+.legal-section li { margin: 0 0 0.35rem; }
 
 /* Tablets: hang the wide menus off the header's right edge instead of their
    button, so they can't run off the left of the screen. */

@@ -2,6 +2,19 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="google-adsense-account" content="ca-pub-5220550180754289" />
+  <!-- Consent mode: in the EEA, UK and Switzerland, Google tags use no cookies until
+       the visitor agrees in AdSense's consent message. Must stay above all Google tags. -->
+  <script>
+  window.dataLayer = window.dataLayer || [];
+  (function () { dataLayer.push(arguments); })("consent", "default", {
+    ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied", analytics_storage: "denied",
+    wait_for_update: 500,
+    region: ["AT","BE","BG","HR","CY","CZ","DK","EE","FI","FR","DE","GR","HU","IS","IE","IT","LV","LI","LT","LU","MT","NL","NO","PL","PT","RO","SK","SI","ES","SE","GB","CH"]
+  });
+  (function () { dataLayer.push(arguments); })("consent", "default", {
+    ad_storage: "granted", ad_user_data: "granted", ad_personalization: "granted", analytics_storage: "granted"
+  });
+  </script>
   <!-- Google AdSense — lazy-loaded off the critical render path for Core Web Vitals.
        Loads on first interaction, or when the browser is idle (3.5s fallback), so
        ads still appear for passive visitors without blocking initial render. -->

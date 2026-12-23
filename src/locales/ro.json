@@ -3730,6 +3730,133 @@
           }
         ]
       }
+    },
+    "privacy": {
+      "slug": "privacy",
+      "title": "Politica de confidențialitate — PDFConvertMe",
+      "metaDescription": "Cum tratează PDFConvertMe fișierele tale, modulele cookie, statisticile și reclamele și ce opțiuni ai.",
+      "h1": "Politica de confidențialitate",
+      "lastUpdatedLabel": "Ultima actualizare",
+      "sections": [
+        {
+          "heading": "1. Introducere",
+          "body": [
+            "Această Politică de confidențialitate explică modul în care colectăm, folosim și protejăm informațiile tale personale când utilizezi acest site și serviciile sale de conversie a fișierelor („Serviciul”). Ne angajăm să îți protejăm confidențialitatea și să îți tratăm datele în mod responsabil."
+          ]
+        },
+        {
+          "heading": "2. Cine suntem",
+          "body": [
+            "Serviciul este operat de Mytheon Technologies, operatorul de date, cu sediul în 133/1 Gagarin Avenue, Almaty, Kazahstan."
+          ]
+        },
+        {
+          "heading": "3. Ce informații colectăm",
+          "body": [
+            "<strong>Fișierele pe care le convertești.</strong> Fișierele alese, numele lor și ceea ce scrii într-un instrument, de exemplu o parolă, numere de pagină sau textul unui filigran.",
+            "<strong>Informații tehnice.</strong> Furnizorul nostru de găzduire primește automat informațiile obișnuite ale fiecărei cereri, precum adresa ta IP, tipul browserului, pagina sau adresa solicitată și ora. Dacă scrii numere de pagină sau textul unui filigran, acestea pot face parte din adresa solicitată. Parolele nu.",
+            "<strong>Informații despre utilizare.</strong> Folosim Google Tag Manager și Google Analytics pentru a înțelege cum este folosit Serviciul, de exemplu ce instrumente sunt deschise, tipul și dimensiunea unui fișier și dacă rezultatul este descărcat. Nu trimitem către Google conținutul fișierelor tale și nici numele lor.",
+            "<strong>Informații publicitare.</strong> Google și partenerii săi colectează informații pentru a afișa și măsura reclamele. Vezi secțiunea 7.",
+            "Nu ai nevoie de cont și nu îți cerem numele sau adresa de e-mail pentru a folosi instrumentele."
+          ]
+        },
+        {
+          "heading": "4. Cum folosim informațiile tale",
+          "body": [
+            "Folosim fișierele tale doar pentru a efectua operația cerută. Nu le folosim pentru publicitate, statistici sau antrenarea inteligenței artificiale. Folosim informațiile tehnice și de utilizare pentru a opera, securiza și îmbunătăți Serviciul și pentru a ne respecta obligațiile legale. Publicitatea finanțează Serviciul, astfel încât să rămână gratuit.",
+            "Dacă te afli în Spațiul Economic European, Regatul Unit sau Elveția, ne bazăm pe aceste temeiuri juridice: furnizarea serviciului cerut, pentru fișierele tale; interesul nostru legitim pentru un site sigur și funcțional, pentru informațiile tehnice; și consimțământul tău, pentru modulele cookie statistice și publicitare."
+          ]
+        },
+        {
+          "heading": "5. Prelucrarea și păstrarea fișierelor",
+          "body": [
+            "<strong>Fișierele mai mici</strong> (până la aproximativ 4 MB) sunt trimise la serverul nostru printr-o conexiune criptată. Rămân în memorie doar cât sunt prelucrate și nu sunt salvate în spațiul nostru de stocare. După ce primești rezultatul, nu păstrăm nici fișierul, nici rezultatul.",
+            "<strong>Fișierele mai mari</strong> sunt prelucrate în propriul tău browser și nu sunt încărcate pe serverul nostru.",
+            "<strong>Fișierele alese pe pagina principală</strong> sunt păstrate temporar în memoria browserului, pe dispozitivul tău, pentru ca instrumentul ales să le poată deschide. Copia este ștearsă la deschiderea instrumentului. Dacă nu deschizi niciun instrument, rămâne pe dispozitiv până alegi alt fișier sau ștergi datele browserului.",
+            "Prelucrarea este automată. Angajații noștri nu îți verifică fișierele."
+          ]
+        },
+        {
+          "heading": "6. Module cookie și tehnologii similare",
+          "body": [
+            "Instrumentele noastre nu au nevoie de module cookie pentru a funcționa. Pe acest site, modulele cookie și tehnologiile similare sunt folosite pentru:",
+            [
+              "<strong>Statistici:</strong> modulele cookie Google Analytics ne ajută să numărăm vizitele și să vedem ce instrumente sunt folosite.",
+              "<strong>Publicitate:</strong> Google și partenerii săi folosesc module cookie pentru a afișa reclame, a limita frecvența lor, a le măsura și a preveni frauda."
+            ],
+            "Dacă te afli în Spațiul Economic European, Regatul Unit sau Elveția, îți cerem consimțământul înainte de folosirea acestor module cookie. Îți poți schimba sau retrage alegerea oricând prin linkul către setările de confidențialitate și cookie de pe acest site.",
+            "Poți, de asemenea, să blochezi sau să ștergi modulele cookie din setările browserului. Instrumentele vor funcționa în continuare."
+          ]
+        },
+        {
+          "heading": "7. Publicitate",
+          "body": [
+            "Afișăm reclame prin Google AdSense. Furnizori terți, inclusiv Google, folosesc module cookie pentru a afișa reclame pe baza vizitelor tale anterioare pe acest site sau pe altele. Modulele cookie publicitare permit Google și partenerilor săi să îți afișeze reclame pe baza vizitelor pe acest site și pe alte site-uri de pe internet.",
+            "Poți dezactiva publicitatea personalizată Google din <a href=\"https://adssettings.google.com\" target=\"_blank\" rel=\"noopener\">setările pentru reclame Google</a>. Poți refuza publicitatea personalizată a altor furnizori la <a href=\"https://www.aboutads.info/choices\" target=\"_blank\" rel=\"noopener\">aboutads.info</a> sau, în Europa, la <a href=\"https://www.youronlinechoices.eu\" target=\"_blank\" rel=\"noopener\">youronlinechoices.eu</a>. Vei vedea în continuare reclame, dar vor fi mai puțin relevante pentru tine.",
+            "Află mai multe despre <a href=\"https://policies.google.com/technologies/partner-sites\" target=\"_blank\" rel=\"noopener\">cum folosește Google informațiile de pe site-urile care îi utilizează serviciile</a>."
+          ]
+        },
+        {
+          "heading": "8. Securitatea datelor",
+          "body": [
+            "Aplicăm măsuri de securitate standard în domeniu, inclusiv criptarea SSL/TLS, pentru a-ți proteja datele în timpul transmiterii. Totuși, nicio metodă de transmitere sau stocare nu este complet sigură și nu putem garanta securitatea absolută."
+          ]
+        },
+        {
+          "heading": "9. Divulgarea informațiilor tale",
+          "body": [
+            "Nu vindem și nu închiriem fișierele tale sau conținutul lor și nu le divulgăm agenților de publicitate. Divulgăm informații doar către:",
+            [
+              "<strong>Vercel</strong>, care găzduiește site-ul și rulează instrumentele de pe server;",
+              "<strong>Google</strong>, care furnizează statistici și publicitate, așa cum este descris în secțiunile 3, 6 și 7;",
+              "autorități, atunci când legea ne obligă."
+            ],
+            "Potrivit unor legi, inclusiv din anumite state din SUA, permisiunea ca partenerii publicitari să folosească module cookie poate fi considerată „vânzare” sau „divulgare” de informații personale. Poți refuza folosind opțiunile din secțiunile 6 și 7."
+          ]
+        },
+        {
+          "heading": "10. Transferuri internaționale de date",
+          "body": [
+            "Avem sediul în Kazahstan. Furnizorii noștri de găzduire, statistici și publicitate pot prelucra informații în Statele Unite și în alte țări. Când transferăm date la nivel internațional, luăm măsuri pentru a le proteja conform legilor aplicabile."
+          ]
+        },
+        {
+          "heading": "11. Cât timp păstrăm informațiile",
+          "body": [
+            [
+              "<strong>Fișierele tale:</strong> nu sunt păstrate după prelucrare, așa cum este descris în secțiunea 5.",
+              "<strong>Jurnalele de găzduire:</strong> sunt păstrate o perioadă scurtă, stabilită de furnizorul nostru.",
+              "<strong>Informațiile statistice:</strong> sunt păstrate cel mult 14 luni.",
+              "<strong>Modulele cookie publicitare:</strong> sunt păstrate pe perioadele stabilite de Google și partenerii săi."
+            ]
+          ]
+        },
+        {
+          "heading": "12. Drepturile tale",
+          "body": [
+            "În funcție de locul în care te afli, poți avea dreptul de a accesa, corecta sau șterge informațiile tale personale, de a te opune anumitor prelucrări sau de a le restricționa, de a primi o copie a informațiilor și de a-ți retrage consimțământul oricând. Poți depune și o plângere la autoritatea locală pentru protecția datelor. Pentru a-ți exercita aceste drepturi, contactează-ne folosind datele de mai jos.",
+            "Deoarece nu păstrăm fișierele tale, nu le putem recupera sau returna după prelucrare."
+          ]
+        },
+        {
+          "heading": "13. Confidențialitatea copiilor",
+          "body": [
+            "Serviciul nu se adresează copiilor sub 13 ani și nu colectăm cu bună știință informații personale de la copii. Dacă crezi că un copil ne-a furnizat informații personale, contactează-ne pentru a le putea șterge."
+          ]
+        },
+        {
+          "heading": "14. Modificări ale acestei politici",
+          "body": [
+            "Putem actualiza periodic această Politică de confidențialitate. Modificările vor fi publicate pe această pagină cu noua dată de intrare în vigoare."
+          ]
+        },
+        {
+          "heading": "15. Contact",
+          "body": [
+            "Dacă ai întrebări despre această Politică de confidențialitate sau despre modul în care îți tratăm datele, contactează-ne la Mytheon Technologies, 133/1 Gagarin Avenue, Almaty, Kazahstan, sau prin e-mail la hello@xyzlab.com."
+          ]
+        }
+      ]
     }
   }
 }

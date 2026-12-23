@@ -3150,10 +3150,9 @@
     "privacy": {
       "slug": "privacy",
       "title": "Privacy Policy — PDFConvertMe by Mytheon Technologies",
-      "metaDescription": "Read the Privacy Policy for the PDFConvertMe online file conversion service, operated by Mytheon Technologies Learn how we collect, use, and protect your data.",
+      "metaDescription": "How PDFConvertMe handles your files, cookies, analytics and ads, and the choices you have.",
       "h1": "Privacy Policy",
       "lastUpdatedLabel": "Last updated",
-      "lastUpdated": "2 June 2026",
       "sections": [
         {
           "heading": "1. Introduction",
@@ -3170,65 +3169,105 @@
         {
           "heading": "3. Information We Collect",
           "body": [
-            "We collect the files you upload for conversion. We may also automatically collect limited technical information such as your IP address, browser type, device information, and usage data through cookies and similar technologies, in order to operate and improve the Service."
+            "<strong>Files you convert.</strong> The files you choose, their names, and anything you type for a tool, such as a password, page numbers, or watermark text.",
+            "<strong>Technical information.</strong> Our hosting provider automatically receives standard request information, such as your IP address, browser type, the page or address requested, and the time of the request. If you type page numbers or watermark text, these can form part of the address requested. Passwords do not.",
+            "<strong>Usage information.</strong> We use Google Tag Manager and Google Analytics to understand how the Service is used, for example which tools are opened, the type and size of a file, and whether a result is downloaded. We do not send the contents of your files, or their names, to Google.",
+            "<strong>Advertising information.</strong> Google and its partners collect information to show and measure ads. See section 7.",
+            "You do not need an account, and we do not ask for your name or email address to use the tools."
           ]
         },
         {
           "heading": "4. How We Use Your Information",
           "body": [
-            "We use the files you upload solely to perform the conversion you request. We use technical and usage information to provide, maintain, secure, and improve the Service, and to comply with our legal obligations."
+            "We use your files only to perform the task you request. We do not use them for advertising, for analytics, or to train artificial intelligence. We use technical and usage information to run, secure, and improve the Service, and to comply with our legal obligations. Advertising pays for the Service so that it can stay free.",
+            "If you are in the European Economic Area, the United Kingdom, or Switzerland, we rely on these legal bases: providing the service you request, for your files; our legitimate interest in a secure and working website, for technical information; and your consent, for analytics and advertising cookies."
           ]
         },
         {
           "heading": "5. File Handling and Retention",
           "body": [
-            "Your uploaded files and their converted outputs are processed automatically and are not reviewed by our staff. Files are deleted from our servers automatically within three hours of upload, and you may delete them sooner once your download is complete."
+            "<strong>Smaller files</strong> (up to about 4 MB) are sent to our server over an encrypted connection. They are held in memory only while they are processed and are not saved to our storage. Once your result has been sent back, neither the file nor the result is kept.",
+            "<strong>Larger files</strong> are processed in your own browser and are not uploaded to our server.",
+            "<strong>Files chosen on the homepage</strong> are kept temporarily in your browser's own storage, on your device, so that the tool you pick can open them. The copy is deleted when the tool opens. If you do not open a tool, it stays on your device until you choose another file or clear your browser data.",
+            "Processing is automatic. Our staff do not review your files."
           ]
         },
         {
-          "heading": "6. Cookies",
+          "heading": "6. Cookies and Similar Technologies",
           "body": [
-            "We use cookies and similar technologies to enable core functionality, remember your preferences, and analyse how the Service is used. You can control or disable cookies through your browser settings, although some features may not function properly as a result."
+            "Our tools do not need cookies to work. Cookies and similar technologies are used on this website for:",
+            [
+              "<strong>Analytics:</strong> Google Analytics cookies help us count visits and see which tools are used.",
+              "<strong>Advertising:</strong> Google and its partners use cookies to show ads, limit how often you see them, measure them, and prevent fraud."
+            ],
+            "If you are in the European Economic Area, the United Kingdom, or Switzerland, we ask for your consent before these cookies are used. You can change or withdraw your choice at any time through the \"Privacy and cookie settings\" link on this website.",
+            "You can also block or delete cookies in your browser settings. The tools will continue to work."
           ]
         },
         {
-          "heading": "7. Data Security",
+          "heading": "7. Advertising",
           "body": [
-            "We use industry-standard security measures, including 256-bit SSL encryption, to protect your data during transmission. However, no method of transmission or storage is completely secure, and we cannot guarantee absolute security."
+            "We show ads through Google AdSense. Third-party vendors, including Google, use cookies to serve ads based on your previous visits to this website or other websites. Google's use of advertising cookies enables it and its partners to serve ads to you based on your visits to this website and other websites on the Internet.",
+            "You can turn off personalised advertising from Google in <a href=\"https://adssettings.google.com\" target=\"_blank\" rel=\"noopener\">Google Ads Settings</a>. You can opt out of personalised advertising from some other vendors at <a href=\"https://www.aboutads.info/choices\" target=\"_blank\" rel=\"noopener\">aboutads.info</a> or, in Europe, at <a href=\"https://www.youronlinechoices.eu\" target=\"_blank\" rel=\"noopener\">youronlinechoices.eu</a>. You will still see ads, but they will be less relevant to you.",
+            "Read more about <a href=\"https://policies.google.com/technologies/partner-sites\" target=\"_blank\" rel=\"noopener\">how Google uses information from websites that use its services</a>."
           ]
         },
         {
-          "heading": "8. Sharing of Your Information",
+          "heading": "8. Data Security",
           "body": [
-            "We do not sell or rent your personal information. We may share limited information with trusted service providers who help us operate the Service, or where we are required to do so by law. Any such providers are bound by appropriate confidentiality and data protection obligations."
+            "We use industry-standard security measures, including SSL/TLS encryption, to protect your data during transmission. However, no method of transmission or storage is completely secure, and we cannot guarantee absolute security."
           ]
         },
         {
-          "heading": "9. International Data Transfers",
+          "heading": "9. Sharing of Your Information",
           "body": [
-            "We are based in Kazakhstan, and your information may be processed in Kazakhstan or other countries. Where we transfer data internationally, we take steps to ensure it is protected in accordance with applicable data protection laws."
+            "We do not sell or rent your files or their contents, and we do not share them with advertisers. We share information only with:",
+            [
+              "<strong>Vercel</strong>, which hosts the website and runs the server-side tools;",
+              "<strong>Google</strong>, which provides analytics and advertising, as described in sections 3, 6, and 7;",
+              "authorities, where we are required to do so by law."
+            ],
+            "Under some laws, including those of certain US states, allowing advertising partners to use cookies may count as \"selling\" or \"sharing\" personal information. You can opt out using the choices in sections 6 and 7."
           ]
         },
         {
-          "heading": "10. Your Rights",
+          "heading": "10. International Data Transfers",
           "body": [
-            "Depending on your location, you may have the right to access, correct, or delete your personal information, or to object to or restrict certain processing. To exercise these rights, please contact us using the details below."
+            "We are based in Kazakhstan. Our hosting, analytics, and advertising providers may process information in the United States and other countries. Where we transfer data internationally, we take steps to ensure it is protected in accordance with applicable data protection laws."
           ]
         },
         {
-          "heading": "11. Children's Privacy",
+          "heading": "11. How Long We Keep Information",
+          "body": [
+            [
+              "<strong>Your files:</strong> not kept after processing, as described in section 5.",
+              "<strong>Hosting logs:</strong> kept for a short period set by our hosting provider.",
+              "<strong>Analytics information:</strong> kept for no longer than 14 months.",
+              "<strong>Advertising cookies:</strong> kept for the periods set by Google and its partners."
+            ]
+          ]
+        },
+        {
+          "heading": "12. Your Rights",
+          "body": [
+            "Depending on your location, you may have the right to access, correct, or delete your personal information, to object to or restrict certain processing, to receive a copy of your information, and to withdraw your consent at any time. You may also complain to your local data protection authority. To exercise these rights, please contact us using the details below.",
+            "Because we do not keep your files, we cannot retrieve or return them after processing."
+          ]
+        },
+        {
+          "heading": "13. Children's Privacy",
           "body": [
             "The Service is not directed to children under the age of 13, and we do not knowingly collect personal information from children. If you believe a child has provided us with personal information, please contact us so that we can delete it."
           ]
         },
         {
-          "heading": "12. Changes to This Policy",
+          "heading": "14. Changes to This Policy",
           "body": [
             "We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated effective date."
           ]
         },
         {
-          "heading": "13. Contact Us",
+          "heading": "15. Contact Us",
           "body": [
             "If you have any questions about this Privacy Policy or how we handle your data, please contact us at Mytheon Technologies, 133/1 Gagarin Avenue, Almaty, Kazakhstan, or by email at hello@xyzlab.com."
           ]

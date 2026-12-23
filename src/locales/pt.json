@@ -3730,6 +3730,133 @@
           }
         ]
       }
+    },
+    "privacy": {
+      "slug": "privacy",
+      "title": "Política de Privacidade — PDFConvertMe",
+      "metaDescription": "Como o PDFConvertMe trata seus arquivos, cookies, dados de uso e anúncios, e quais são as suas opções.",
+      "h1": "Política de Privacidade",
+      "lastUpdatedLabel": "Última atualização",
+      "sections": [
+        {
+          "heading": "1. Introdução",
+          "body": [
+            "Esta Política de Privacidade explica como coletamos, usamos e protegemos suas informações pessoais quando você usa este site e seus serviços de conversão de arquivos (o \"Serviço\"). Temos o compromisso de proteger sua privacidade e tratar seus dados com responsabilidade."
+          ]
+        },
+        {
+          "heading": "2. Quem somos",
+          "body": [
+            "O Serviço é operado pela Mytheon Technologies, controladora dos dados, com sede em 133/1 Gagarin Avenue, Almaty, Cazaquistão."
+          ]
+        },
+        {
+          "heading": "3. Informações que coletamos",
+          "body": [
+            "<strong>Arquivos que você converte.</strong> Os arquivos que você escolhe, seus nomes e o que você digita em uma ferramenta, como uma senha, números de página ou o texto de uma marca d'água.",
+            "<strong>Informações técnicas.</strong> Nosso provedor de hospedagem recebe automaticamente dados comuns de cada solicitação, como seu endereço IP, tipo de navegador, página ou endereço solicitado e horário. Se você digitar números de página ou o texto de uma marca d'água, eles podem fazer parte do endereço solicitado. Senhas, não.",
+            "<strong>Informações de uso.</strong> Usamos o Google Tag Manager e o Google Analytics para entender como o Serviço é usado, por exemplo quais ferramentas são abertas, o tipo e o tamanho de um arquivo e se o resultado é baixado. Não enviamos ao Google o conteúdo dos seus arquivos nem os nomes deles.",
+            "<strong>Informações de publicidade.</strong> O Google e seus parceiros coletam informações para exibir e medir anúncios. Veja a seção 7.",
+            "Você não precisa de uma conta, e não pedimos seu nome nem seu e-mail para usar as ferramentas."
+          ]
+        },
+        {
+          "heading": "4. Como usamos suas informações",
+          "body": [
+            "Usamos seus arquivos somente para realizar a tarefa que você solicita. Não os usamos para publicidade, análise ou treinamento de inteligência artificial. Usamos informações técnicas e de uso para operar, proteger e melhorar o Serviço e para cumprir nossas obrigações legais. A publicidade paga o Serviço para que ele continue gratuito.",
+            "Se você está no Espaço Econômico Europeu, no Reino Unido ou na Suíça, nos baseamos nestes fundamentos legais: a prestação do serviço que você solicita, para seus arquivos; nosso interesse legítimo em um site seguro e funcional, para informações técnicas; e seu consentimento, para cookies de análise e publicidade."
+          ]
+        },
+        {
+          "heading": "5. Tratamento e retenção de arquivos",
+          "body": [
+            "<strong>Arquivos menores</strong> (até cerca de 4 MB) são enviados ao nosso servidor por uma conexão criptografada. Ficam na memória apenas enquanto são processados e não são salvos em nosso armazenamento. Depois que o resultado é enviado a você, não guardamos nem o arquivo nem o resultado.",
+            "<strong>Arquivos maiores</strong> são processados no seu próprio navegador e não são enviados ao nosso servidor.",
+            "<strong>Arquivos escolhidos na página inicial</strong> ficam temporariamente no armazenamento do seu navegador, no seu dispositivo, para que a ferramenta escolhida possa abri-los. A cópia é apagada quando a ferramenta abre. Se você não abrir nenhuma ferramenta, ela permanece no dispositivo até você escolher outro arquivo ou limpar os dados do navegador.",
+            "O processamento é automático. Nossa equipe não analisa seus arquivos."
+          ]
+        },
+        {
+          "heading": "6. Cookies e tecnologias semelhantes",
+          "body": [
+            "Nossas ferramentas não precisam de cookies para funcionar. Cookies e tecnologias semelhantes são usados neste site para:",
+            [
+              "<strong>Análise:</strong> os cookies do Google Analytics nos ajudam a contar visitas e a ver quais ferramentas são usadas.",
+              "<strong>Publicidade:</strong> o Google e seus parceiros usam cookies para exibir anúncios, limitar a frequência com que você os vê, medi-los e prevenir fraudes."
+            ],
+            "Se você está no Espaço Econômico Europeu, no Reino Unido ou na Suíça, pedimos seu consentimento antes de usar esses cookies. Você pode mudar ou retirar sua escolha a qualquer momento pelo link de configurações de privacidade e cookies neste site.",
+            "Você também pode bloquear ou excluir cookies nas configurações do navegador. As ferramentas continuarão funcionando."
+          ]
+        },
+        {
+          "heading": "7. Publicidade",
+          "body": [
+            "Exibimos anúncios por meio do Google AdSense. Fornecedores terceiros, incluindo o Google, usam cookies para exibir anúncios com base em suas visitas anteriores a este site ou a outros sites. O uso de cookies de publicidade permite que o Google e seus parceiros exibam anúncios com base em suas visitas a este e a outros sites na Internet.",
+            "Você pode desativar a publicidade personalizada do Google nas <a href=\"https://adssettings.google.com\" target=\"_blank\" rel=\"noopener\">Configurações de anúncios do Google</a>. Pode recusar a publicidade personalizada de outros fornecedores em <a href=\"https://www.aboutads.info/choices\" target=\"_blank\" rel=\"noopener\">aboutads.info</a> ou, na Europa, em <a href=\"https://www.youronlinechoices.eu\" target=\"_blank\" rel=\"noopener\">youronlinechoices.eu</a>. Você continuará vendo anúncios, mas eles serão menos relevantes.",
+            "Saiba mais sobre <a href=\"https://policies.google.com/technologies/partner-sites\" target=\"_blank\" rel=\"noopener\">como o Google usa informações de sites que utilizam seus serviços</a>."
+          ]
+        },
+        {
+          "heading": "8. Segurança dos dados",
+          "body": [
+            "Usamos medidas de segurança padrão do setor, incluindo criptografia SSL/TLS, para proteger seus dados durante a transmissão. No entanto, nenhum método de transmissão ou armazenamento é totalmente seguro, e não podemos garantir segurança absoluta."
+          ]
+        },
+        {
+          "heading": "9. Compartilhamento das suas informações",
+          "body": [
+            "Não vendemos nem alugamos seus arquivos ou o conteúdo deles e não os compartilhamos com anunciantes. Compartilhamos informações somente com:",
+            [
+              "<strong>Vercel</strong>, que hospeda o site e executa as ferramentas do servidor;",
+              "<strong>Google</strong>, que fornece análise e publicidade, conforme descrito nas seções 3, 6 e 7;",
+              "autoridades, quando exigido por lei."
+            ],
+            "Segundo algumas leis, incluindo as de certos estados dos EUA, permitir que parceiros de publicidade usem cookies pode ser considerado \"venda\" ou \"compartilhamento\" de informações pessoais. Você pode recusar usando as opções das seções 6 e 7."
+          ]
+        },
+        {
+          "heading": "10. Transferências internacionais de dados",
+          "body": [
+            "Estamos sediados no Cazaquistão. Nossos provedores de hospedagem, análise e publicidade podem tratar informações nos Estados Unidos e em outros países. Quando transferimos dados internacionalmente, tomamos medidas para protegê-los de acordo com as leis de proteção de dados aplicáveis."
+          ]
+        },
+        {
+          "heading": "11. Por quanto tempo guardamos as informações",
+          "body": [
+            [
+              "<strong>Seus arquivos:</strong> não são guardados após o processamento, conforme descrito na seção 5.",
+              "<strong>Registros de hospedagem:</strong> guardados por um curto período definido pelo nosso provedor.",
+              "<strong>Informações de análise:</strong> guardadas por no máximo 14 meses.",
+              "<strong>Cookies de publicidade:</strong> guardados pelos períodos definidos pelo Google e seus parceiros."
+            ]
+          ]
+        },
+        {
+          "heading": "12. Seus direitos",
+          "body": [
+            "Dependendo de onde você está, você pode ter o direito de acessar, corrigir ou excluir suas informações pessoais, de se opor a certos tratamentos ou limitá-los, de receber uma cópia das suas informações e de retirar seu consentimento a qualquer momento. Você também pode reclamar à autoridade local de proteção de dados. Para exercer esses direitos, entre em contato conosco pelos dados abaixo.",
+            "Como não guardamos seus arquivos, não podemos recuperá-los nem devolvê-los após o processamento."
+          ]
+        },
+        {
+          "heading": "13. Privacidade de crianças",
+          "body": [
+            "O Serviço não é destinado a menores de 13 anos, e não coletamos intencionalmente informações pessoais de crianças. Se você acredita que uma criança nos forneceu informações pessoais, entre em contato para que possamos excluí-las."
+          ]
+        },
+        {
+          "heading": "14. Alterações nesta política",
+          "body": [
+            "Podemos atualizar esta Política de Privacidade periodicamente. As alterações serão publicadas nesta página com a nova data de vigência."
+          ]
+        },
+        {
+          "heading": "15. Contato",
+          "body": [
+            "Se tiver dúvidas sobre esta Política de Privacidade ou sobre como tratamos seus dados, fale conosco: Mytheon Technologies, 133/1 Gagarin Avenue, Almaty, Cazaquistão, ou pelo e-mail hello@xyzlab.com."
+          ]
+        }
+      ]
     }
   }
 }
