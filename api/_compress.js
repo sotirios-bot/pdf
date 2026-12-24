@@ -15,7 +15,7 @@ const NORMAL = { side: 2000, quality: 75, minBytes: 16 * 1024, jpegGain: 0.9, lo
 // For an exact target size: from gentlest to strongest. The last step is about
 // as far as a scanned page stays readable.
 const STEPS = [
-  [2000, 75], [1800, 65], [1600, 58], [1450, 50], [1300, 44], [1150, 38], [1000, 34], [900, 28]
+  [2000, 75], [1800, 65], [1600, 58], [1450, 50], [1300, 44], [1150, 38], [1000, 34], [900, 28], [760, 24]
 ].map(([side, quality]) => ({ side, quality, minBytes: 4 * 1024, jpegGain: 0.98, losslessGain: 0.98 }));
 
 // Compresses no more than needed to get to `maxBytes`. When even the strongest

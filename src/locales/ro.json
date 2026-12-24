@@ -36,7 +36,11 @@
     "unlockPdf": "Deblochează PDF",
     "compressTo100kb": "Comprimă PDF la 100 KB",
     "compressTo200kb": "Comprimă PDF la 200 KB",
-    "compressTo1mb": "Comprimă PDF la 1 MB"
+    "compressTo1mb": "Comprimă PDF la 1 MB",
+    "compressTo50kb": "Comprimă PDF la 50 KB",
+    "compressTo300kb": "Comprimă PDF la 300 KB",
+    "compressTo500kb": "Comprimă PDF la 500 KB",
+    "compressTo2mb": "Comprimă PDF la 2 MB"
   },
   "footer": {
     "rights": "Toate drepturile rezervate.",
@@ -65,7 +69,16 @@
       "allPages": "Așa ai șterge toate paginile. Păstrează cel puțin una.",
       "tooLarge": "Acest fișier este prea mare pentru serverul nostru. Încearcă un fișier mai mic."
     },
-    "exactSizes": "Comprimă la o dimensiune exactă"
+    "exactSizes": "Comprimă la o dimensiune exactă",
+    "sizes": {
+      "compressTo50kb": "50 KB",
+      "compressTo100kb": "100 KB",
+      "compressTo200kb": "200 KB",
+      "compressTo300kb": "300 KB",
+      "compressTo500kb": "500 KB",
+      "compressTo1mb": "1 MB",
+      "compressTo2mb": "2 MB"
+    }
   },
   "meta": {
     "manifestDescription": "Convertește PDF în Excel gratuit – rapid, online și sigur.",
@@ -162,6 +175,12 @@
           "badge": ""
         },
         {
+          "id": "compressTo50kb",
+          "name": "Comprimă PDF la 50 KB",
+          "description": "Pentru formulare cu limită de 50 KB.",
+          "badge": ""
+        },
+        {
           "id": "compressTo100kb",
           "name": "Comprimă PDF la 100 KB",
           "description": "Pentru formulare cu limită de 100 KB.",
@@ -174,9 +193,27 @@
           "badge": ""
         },
         {
+          "id": "compressTo300kb",
+          "name": "Comprimă PDF la 300 KB",
+          "description": "Pentru formulare cu limită de 300 KB.",
+          "badge": ""
+        },
+        {
+          "id": "compressTo500kb",
+          "name": "Comprimă PDF la 500 KB",
+          "description": "Pentru formulare cu limită de 500 KB.",
+          "badge": ""
+        },
+        {
           "id": "compressTo1mb",
           "name": "Comprimă PDF la 1 MB",
           "description": "Pentru formulare cu limită de 1 MB.",
+          "badge": ""
+        },
+        {
+          "id": "compressTo2mb",
+          "name": "Comprimă PDF la 2 MB",
+          "description": "Pentru formulare cu limită de 2 MB.",
           "badge": ""
         },
         {
@@ -4014,6 +4051,382 @@
           },
           {
             "q": "Ce fac dacă PDF-ul depășește în continuare 1 MB?",
+            "a": "Șterge paginile de care nu ai nevoie sau împarte PDF-ul și încarcă părțile separat. Scanarea alb-negru sau la 150 DPI produce și ea un fișier mult mai mic."
+          },
+          {
+            "q": "Compresorul PDF este gratuit?",
+            "a": "Da. PDFConvertMe este complet gratuit de utilizat, fără înregistrare, fără abonament și fără taxe ascunse."
+          },
+          {
+            "q": "Fișierele mele sunt sigure și private?",
+            "a": "Fișierul tău este trimis printr-o conexiune criptată (SSL) și procesat automat fără ca cineva să îl examineze. Fișierele încărcate sunt șterse automat de pe serverele noastre în câteva ore."
+          },
+          {
+            "q": "Există o limită de dimensiune a fișierului?",
+            "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+          },
+          {
+            "q": "Comprimarea îmi modifică fișierul original?",
+            "a": "Nu. Îți păstrezi originalul — comprimarea afectează doar noua copie pe care o descarci, așa că nu ai ce să anulezi."
+          }
+        ]
+      }
+    },
+    "compressTo50kb": {
+      "slug": "compress-pdf-to-50kb",
+      "title": "Comprimă PDF la 50 KB — Gratuit online",
+      "metaDescription": "Comprimă un PDF la 50 KB sau mai puțin, online și gratuit. Ne oprim imediat ce fișierul încape, ca să rămână cât mai clar. Fără instalare și fără înregistrare.",
+      "h1": "Comprimă PDF la 50 KB",
+      "subtitle": "Adu PDF-ul sub 50 KB pentru formulare și e-mail, cu cea mai mică pierdere de calitate posibilă.",
+      "uploader": {
+        "dropText": "Trage PDF-ul aici sau fă clic pentru a încărca",
+        "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
+        "button": "Comprimă PDF",
+        "converting": "Se comprimă PDF-ul tău…",
+        "downloadReady": "Gata! PDF-ul tău comprimat este pregătit.",
+        "download": "Descarcă PDF",
+        "errorGeneric": "A apărut o eroare în timpul comprimării. Încearcă din nou.",
+        "errorFileType": "Alege un fișier PDF.",
+        "errorTooLarge": "Acest fișier este prea mare. Dimensiunea maximă este 20 MB.",
+        "missed": "Este cea mai mică dimensiune pe care am putut-o obține, dar depășește în continuare 50 KB. Încearcă să ștergi pagini sau să împarți PDF-ul."
+      },
+      "howTo": {
+        "heading": "Cum comprimi un PDF la 50 KB",
+        "steps": [
+          {
+            "title": "Încarcă",
+            "text": "Selectează fișierul PDF pe care vrei să îl comprimi. Trage-l în caseta de mai sus sau caută-l pe dispozitivul tău."
+          },
+          {
+            "title": "Începe procesarea",
+            "text": "Începem cu o compresie ușoară și o creștem doar până când PDF-ul încape în 50 KB, ca să păstreze cât mai multă calitate."
+          },
+          {
+            "title": "Descarcă",
+            "text": "PDF-ul tău mai mic va fi gata de descărcare imediat. După ce descărcarea este finalizată, orice fișiere rămase pe care le-ai încărcat vor fi șterse de pe serverul nostru."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Sfaturi și limitări",
+        "items": [
+          {
+            "title": "Când să alegi 50 KB",
+            "text": "Ideal pentru o semnătură, un act cu fotografie sau un certificat simplu, când formularul acceptă doar fișiere foarte mici."
+          },
+          {
+            "title": "Este deja suficient de mic?",
+            "text": "Dacă PDF-ul are deja sub 50 KB, îl primești înapoi neschimbat."
+          },
+          {
+            "title": "Dimensiunea fișierului",
+            "text": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+          },
+          {
+            "title": "Fișierele tale sunt șterse",
+            "text": "Fișierele încărcate sunt criptate în tranzit și șterse automat de pe serverele noastre în câteva ore."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Întrebări frecvente",
+        "items": [
+          {
+            "q": "Poate fi comprimat orice PDF la 50 KB?",
+            "a": "Nu. Fotografiile și paginile scanate se pot micșora mult, dar textul, fonturile și desenele aproape deloc. Dacă PDF-ul nu poate coborî sub 50 KB, îți spunem și îți dăm cea mai mică versiune obținută."
+          },
+          {
+            "q": "Câte pagini încap în 50 KB?",
+            "a": "O pagină scanată simplă, precum un act de identitate sau un certificat. O pagină plină de text abia încape și devine vizibil mai puțin clară."
+          },
+          {
+            "q": "Va scădea calitatea?",
+            "a": "Textul mare rămâne clar, dar scrisul mic și fotografiile pierd detalii vizibile. Verifică întotdeauna rezultatul și alege 100 KB dacă formularul permite."
+          },
+          {
+            "q": "Ce fac dacă PDF-ul depășește în continuare 50 KB?",
+            "a": "Șterge paginile de care nu ai nevoie sau împarte PDF-ul și încarcă părțile separat. Scanarea alb-negru sau la 150 DPI produce și ea un fișier mult mai mic."
+          },
+          {
+            "q": "Compresorul PDF este gratuit?",
+            "a": "Da. PDFConvertMe este complet gratuit de utilizat, fără înregistrare, fără abonament și fără taxe ascunse."
+          },
+          {
+            "q": "Fișierele mele sunt sigure și private?",
+            "a": "Fișierul tău este trimis printr-o conexiune criptată (SSL) și procesat automat fără ca cineva să îl examineze. Fișierele încărcate sunt șterse automat de pe serverele noastre în câteva ore."
+          },
+          {
+            "q": "Există o limită de dimensiune a fișierului?",
+            "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+          },
+          {
+            "q": "Comprimarea îmi modifică fișierul original?",
+            "a": "Nu. Îți păstrezi originalul — comprimarea afectează doar noua copie pe care o descarci, așa că nu ai ce să anulezi."
+          }
+        ]
+      }
+    },
+    "compressTo300kb": {
+      "slug": "compress-pdf-to-300kb",
+      "title": "Comprimă PDF la 300 KB — Gratuit online",
+      "metaDescription": "Comprimă un PDF la 300 KB sau mai puțin, online și gratuit. Ne oprim imediat ce fișierul încape, ca să rămână cât mai clar. Fără instalare și fără înregistrare.",
+      "h1": "Comprimă PDF la 300 KB",
+      "subtitle": "Adu PDF-ul sub 300 KB pentru formulare și e-mail, cu cea mai mică pierdere de calitate posibilă.",
+      "uploader": {
+        "dropText": "Trage PDF-ul aici sau fă clic pentru a încărca",
+        "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
+        "button": "Comprimă PDF",
+        "converting": "Se comprimă PDF-ul tău…",
+        "downloadReady": "Gata! PDF-ul tău comprimat este pregătit.",
+        "download": "Descarcă PDF",
+        "errorGeneric": "A apărut o eroare în timpul comprimării. Încearcă din nou.",
+        "errorFileType": "Alege un fișier PDF.",
+        "errorTooLarge": "Acest fișier este prea mare. Dimensiunea maximă este 20 MB.",
+        "missed": "Este cea mai mică dimensiune pe care am putut-o obține, dar depășește în continuare 300 KB. Încearcă să ștergi pagini sau să împarți PDF-ul."
+      },
+      "howTo": {
+        "heading": "Cum comprimi un PDF la 300 KB",
+        "steps": [
+          {
+            "title": "Încarcă",
+            "text": "Selectează fișierul PDF pe care vrei să îl comprimi. Trage-l în caseta de mai sus sau caută-l pe dispozitivul tău."
+          },
+          {
+            "title": "Începe procesarea",
+            "text": "Începem cu o compresie ușoară și o creștem doar până când PDF-ul încape în 300 KB, ca să păstreze cât mai multă calitate."
+          },
+          {
+            "title": "Descarcă",
+            "text": "PDF-ul tău mai mic va fi gata de descărcare imediat. După ce descărcarea este finalizată, orice fișiere rămase pe care le-ai încărcat vor fi șterse de pe serverul nostru."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Sfaturi și limitări",
+        "items": [
+          {
+            "title": "Când să alegi 300 KB",
+            "text": "Ideal pentru o cerere scurtă: un CV de două pagini sau un act de identitate față-verso și încă o pagină."
+          },
+          {
+            "title": "Este deja suficient de mic?",
+            "text": "Dacă PDF-ul are deja sub 300 KB, îl primești înapoi neschimbat."
+          },
+          {
+            "title": "Dimensiunea fișierului",
+            "text": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+          },
+          {
+            "title": "Fișierele tale sunt șterse",
+            "text": "Fișierele încărcate sunt criptate în tranzit și șterse automat de pe serverele noastre în câteva ore."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Întrebări frecvente",
+        "items": [
+          {
+            "q": "Poate fi comprimat orice PDF la 300 KB?",
+            "a": "Nu. Fotografiile și paginile scanate se pot micșora mult, dar textul, fonturile și desenele aproape deloc. Dacă PDF-ul nu poate coborî sub 300 KB, îți spunem și îți dăm cea mai mică versiune obținută."
+          },
+          {
+            "q": "Câte pagini încap în 300 KB?",
+            "a": "De obicei aproximativ trei pagini scanate. În PDF-urile create în Word sau într-un program similar încap adesea mult mai multe."
+          },
+          {
+            "q": "Va scădea calitatea?",
+            "a": "Două sau trei pagini scanate rămân ușor de citit. Fotografiile pot părea puțin mai neclare."
+          },
+          {
+            "q": "Ce fac dacă PDF-ul depășește în continuare 300 KB?",
+            "a": "Șterge paginile de care nu ai nevoie sau împarte PDF-ul și încarcă părțile separat. Scanarea alb-negru sau la 150 DPI produce și ea un fișier mult mai mic."
+          },
+          {
+            "q": "Compresorul PDF este gratuit?",
+            "a": "Da. PDFConvertMe este complet gratuit de utilizat, fără înregistrare, fără abonament și fără taxe ascunse."
+          },
+          {
+            "q": "Fișierele mele sunt sigure și private?",
+            "a": "Fișierul tău este trimis printr-o conexiune criptată (SSL) și procesat automat fără ca cineva să îl examineze. Fișierele încărcate sunt șterse automat de pe serverele noastre în câteva ore."
+          },
+          {
+            "q": "Există o limită de dimensiune a fișierului?",
+            "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+          },
+          {
+            "q": "Comprimarea îmi modifică fișierul original?",
+            "a": "Nu. Îți păstrezi originalul — comprimarea afectează doar noua copie pe care o descarci, așa că nu ai ce să anulezi."
+          }
+        ]
+      }
+    },
+    "compressTo500kb": {
+      "slug": "compress-pdf-to-500kb",
+      "title": "Comprimă PDF la 500 KB — Gratuit online",
+      "metaDescription": "Comprimă un PDF la 500 KB sau mai puțin, online și gratuit. Ne oprim imediat ce fișierul încape, ca să rămână cât mai clar. Fără instalare și fără înregistrare.",
+      "h1": "Comprimă PDF la 500 KB",
+      "subtitle": "Adu PDF-ul sub 500 KB pentru formulare și e-mail, cu cea mai mică pierdere de calitate posibilă.",
+      "uploader": {
+        "dropText": "Trage PDF-ul aici sau fă clic pentru a încărca",
+        "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
+        "button": "Comprimă PDF",
+        "converting": "Se comprimă PDF-ul tău…",
+        "downloadReady": "Gata! PDF-ul tău comprimat este pregătit.",
+        "download": "Descarcă PDF",
+        "errorGeneric": "A apărut o eroare în timpul comprimării. Încearcă din nou.",
+        "errorFileType": "Alege un fișier PDF.",
+        "errorTooLarge": "Acest fișier este prea mare. Dimensiunea maximă este 20 MB.",
+        "missed": "Este cea mai mică dimensiune pe care am putut-o obține, dar depășește în continuare 500 KB. Încearcă să ștergi pagini sau să împarți PDF-ul."
+      },
+      "howTo": {
+        "heading": "Cum comprimi un PDF la 500 KB",
+        "steps": [
+          {
+            "title": "Încarcă",
+            "text": "Selectează fișierul PDF pe care vrei să îl comprimi. Trage-l în caseta de mai sus sau caută-l pe dispozitivul tău."
+          },
+          {
+            "title": "Începe procesarea",
+            "text": "Începem cu o compresie ușoară și o creștem doar până când PDF-ul încape în 500 KB, ca să păstreze cât mai multă calitate."
+          },
+          {
+            "title": "Descarcă",
+            "text": "PDF-ul tău mai mic va fi gata de descărcare imediat. După ce descărcarea este finalizată, orice fișiere rămase pe care le-ai încărcat vor fi șterse de pe serverul nostru."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Sfaturi și limitări",
+        "items": [
+          {
+            "title": "Când să alegi 500 KB",
+            "text": "Ideal pentru mai multe documente într-un singur PDF, precum un CV cu certificate, sau un contract de cinci pagini."
+          },
+          {
+            "title": "Este deja suficient de mic?",
+            "text": "Dacă PDF-ul are deja sub 500 KB, îl primești înapoi neschimbat."
+          },
+          {
+            "title": "Dimensiunea fișierului",
+            "text": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+          },
+          {
+            "title": "Fișierele tale sunt șterse",
+            "text": "Fișierele încărcate sunt criptate în tranzit și șterse automat de pe serverele noastre în câteva ore."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Întrebări frecvente",
+        "items": [
+          {
+            "q": "Poate fi comprimat orice PDF la 500 KB?",
+            "a": "Nu. Fotografiile și paginile scanate se pot micșora mult, dar textul, fonturile și desenele aproape deloc. Dacă PDF-ul nu poate coborî sub 500 KB, îți spunem și îți dăm cea mai mică versiune obținută."
+          },
+          {
+            "q": "Câte pagini încap în 500 KB?",
+            "a": "De obicei aproximativ cinci pagini scanate, uneori șapte. În PDF-urile create în Word sau într-un program similar încap adesea zeci de pagini."
+          },
+          {
+            "q": "Va scădea calitatea?",
+            "a": "Până la cinci pagini scanate rămân ușor de citit. O singură pagină sau fotografie arată aproape la fel ca înainte."
+          },
+          {
+            "q": "Ce fac dacă PDF-ul depășește în continuare 500 KB?",
+            "a": "Șterge paginile de care nu ai nevoie sau împarte PDF-ul și încarcă părțile separat. Scanarea alb-negru sau la 150 DPI produce și ea un fișier mult mai mic."
+          },
+          {
+            "q": "Compresorul PDF este gratuit?",
+            "a": "Da. PDFConvertMe este complet gratuit de utilizat, fără înregistrare, fără abonament și fără taxe ascunse."
+          },
+          {
+            "q": "Fișierele mele sunt sigure și private?",
+            "a": "Fișierul tău este trimis printr-o conexiune criptată (SSL) și procesat automat fără ca cineva să îl examineze. Fișierele încărcate sunt șterse automat de pe serverele noastre în câteva ore."
+          },
+          {
+            "q": "Există o limită de dimensiune a fișierului?",
+            "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+          },
+          {
+            "q": "Comprimarea îmi modifică fișierul original?",
+            "a": "Nu. Îți păstrezi originalul — comprimarea afectează doar noua copie pe care o descarci, așa că nu ai ce să anulezi."
+          }
+        ]
+      }
+    },
+    "compressTo2mb": {
+      "slug": "compress-pdf-to-2mb",
+      "title": "Comprimă PDF la 2 MB — Gratuit online",
+      "metaDescription": "Comprimă un PDF la 2 MB sau mai puțin, online și gratuit. Ne oprim imediat ce fișierul încape, ca să rămână cât mai clar. Fără instalare și fără înregistrare.",
+      "h1": "Comprimă PDF la 2 MB",
+      "subtitle": "Adu PDF-ul sub 2 MB pentru formulare și e-mail, cu cea mai mică pierdere de calitate posibilă.",
+      "uploader": {
+        "dropText": "Trage PDF-ul aici sau fă clic pentru a încărca",
+        "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
+        "button": "Comprimă PDF",
+        "converting": "Se comprimă PDF-ul tău…",
+        "downloadReady": "Gata! PDF-ul tău comprimat este pregătit.",
+        "download": "Descarcă PDF",
+        "errorGeneric": "A apărut o eroare în timpul comprimării. Încearcă din nou.",
+        "errorFileType": "Alege un fișier PDF.",
+        "errorTooLarge": "Acest fișier este prea mare. Dimensiunea maximă este 20 MB.",
+        "missed": "Este cea mai mică dimensiune pe care am putut-o obține, dar depășește în continuare 2 MB. Încearcă să ștergi pagini sau să împarți PDF-ul."
+      },
+      "howTo": {
+        "heading": "Cum comprimi un PDF la 2 MB",
+        "steps": [
+          {
+            "title": "Încarcă",
+            "text": "Selectează fișierul PDF pe care vrei să îl comprimi. Trage-l în caseta de mai sus sau caută-l pe dispozitivul tău."
+          },
+          {
+            "title": "Începe procesarea",
+            "text": "Începem cu o compresie ușoară și o creștem doar până când PDF-ul încape în 2 MB, ca să păstreze cât mai multă calitate."
+          },
+          {
+            "title": "Descarcă",
+            "text": "PDF-ul tău mai mic va fi gata de descărcare imediat. După ce descărcarea este finalizată, orice fișiere rămase pe care le-ai încărcat vor fi șterse de pe serverul nostru."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Sfaturi și limitări",
+        "items": [
+          {
+            "title": "Când să alegi 2 MB",
+            "text": "Ideal pentru scanări lungi, rapoarte cu imagini și portofolii care trebuie să rămână clare pe un ecran mare."
+          },
+          {
+            "title": "Este deja suficient de mic?",
+            "text": "Dacă PDF-ul are deja sub 2 MB, îl primești înapoi neschimbat."
+          },
+          {
+            "title": "Dimensiunea fișierului",
+            "text": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+          },
+          {
+            "title": "Fișierele tale sunt șterse",
+            "text": "Fișierele încărcate sunt criptate în tranzit și șterse automat de pe serverele noastre în câteva ore."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Întrebări frecvente",
+        "items": [
+          {
+            "q": "Poate fi comprimat orice PDF la 2 MB?",
+            "a": "Nu. Fotografiile și paginile scanate se pot micșora mult, dar textul, fonturile și desenele aproape deloc. Dacă PDF-ul nu poate coborî sub 2 MB, îți spunem și îți dăm cea mai mică versiune obținută."
+          },
+          {
+            "q": "Câte pagini încap în 2 MB?",
+            "a": "De obicei aproximativ douăzeci de pagini scanate sau vreo zece cu o calitate vizibil mai bună."
+          },
+          {
+            "q": "Va scădea calitatea?",
+            "a": "Scanările de până la zece pagini arată aproape la fel ca înainte. La douăzeci de pagini, scrisul mic poate părea puțin mai neclar."
+          },
+          {
+            "q": "Ce fac dacă PDF-ul depășește în continuare 2 MB?",
             "a": "Șterge paginile de care nu ai nevoie sau împarte PDF-ul și încarcă părțile separat. Scanarea alb-negru sau la 150 DPI produce și ea un fișier mult mai mic."
           },
           {

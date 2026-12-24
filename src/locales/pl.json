@@ -36,7 +36,11 @@
     "unlockPdf": "Odblokuj PDF",
     "compressTo100kb": "Kompresuj PDF do 100 KB",
     "compressTo200kb": "Kompresuj PDF do 200 KB",
-    "compressTo1mb": "Kompresuj PDF do 1 MB"
+    "compressTo1mb": "Kompresuj PDF do 1 MB",
+    "compressTo50kb": "Kompresuj PDF do 50 KB",
+    "compressTo300kb": "Kompresuj PDF do 300 KB",
+    "compressTo500kb": "Kompresuj PDF do 500 KB",
+    "compressTo2mb": "Kompresuj PDF do 2 MB"
   },
   "footer": {
     "rights": "Wszelkie prawa zastrzeżone.",
@@ -65,7 +69,16 @@
       "allPages": "To usunęłoby wszystkie strony. Zostaw przynajmniej jedną.",
       "tooLarge": "Ten plik jest za duży dla naszego serwera. Spróbuj z mniejszym plikiem."
     },
-    "exactSizes": "Kompresuj do dokładnego rozmiaru"
+    "exactSizes": "Kompresuj do dokładnego rozmiaru",
+    "sizes": {
+      "compressTo50kb": "50 KB",
+      "compressTo100kb": "100 KB",
+      "compressTo200kb": "200 KB",
+      "compressTo300kb": "300 KB",
+      "compressTo500kb": "500 KB",
+      "compressTo1mb": "1 MB",
+      "compressTo2mb": "2 MB"
+    }
   },
   "meta": {
     "manifestDescription": "Konwertuj PDF na Excel za darmo – szybko, online i bezpiecznie.",
@@ -162,6 +175,12 @@
           "badge": ""
         },
         {
+          "id": "compressTo50kb",
+          "name": "Kompresuj PDF do 50 KB",
+          "description": "Do formularzy z limitem 50 KB.",
+          "badge": ""
+        },
+        {
           "id": "compressTo100kb",
           "name": "Kompresuj PDF do 100 KB",
           "description": "Do formularzy z limitem 100 KB.",
@@ -174,9 +193,27 @@
           "badge": ""
         },
         {
+          "id": "compressTo300kb",
+          "name": "Kompresuj PDF do 300 KB",
+          "description": "Do formularzy z limitem 300 KB.",
+          "badge": ""
+        },
+        {
+          "id": "compressTo500kb",
+          "name": "Kompresuj PDF do 500 KB",
+          "description": "Do formularzy z limitem 500 KB.",
+          "badge": ""
+        },
+        {
           "id": "compressTo1mb",
           "name": "Kompresuj PDF do 1 MB",
           "description": "Do formularzy z limitem 1 MB.",
+          "badge": ""
+        },
+        {
+          "id": "compressTo2mb",
+          "name": "Kompresuj PDF do 2 MB",
+          "description": "Do formularzy z limitem 2 MB.",
           "badge": ""
         },
         {
@@ -4014,6 +4051,382 @@
           },
           {
             "q": "Co zrobić, gdy PDF nadal przekracza 1 MB?",
+            "a": "Usuń niepotrzebne strony albo podziel PDF i prześlij części osobno. Skanowanie w czerni i bieli lub w 150 DPI także daje znacznie mniejszy plik."
+          },
+          {
+            "q": "Czy kompresor PDF jest darmowy?",
+            "a": "Tak. PDFConvertMe jest całkowicie darmowy, bez rejestracji, bez subskrypcji i bez ukrytych opłat."
+          },
+          {
+            "q": "Czy moje pliki są bezpieczne i prywatne?",
+            "a": "Twój plik jest wysyłany przez szyfrowane połączenie (SSL) i przetwarzany automatycznie, bez przeglądania przez nikogo. Przesłane pliki są automatycznie usuwane z naszych serwerów w ciągu kilku godzin."
+          },
+          {
+            "q": "Czy jest limit rozmiaru pliku?",
+            "a": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+          },
+          {
+            "q": "Czy kompresja zmienia mój oryginalny plik?",
+            "a": "Nie. Zachowujesz oryginał — kompresja dotyczy tylko nowej kopii, którą pobierasz, więc nie ma czego cofać."
+          }
+        ]
+      }
+    },
+    "compressTo50kb": {
+      "slug": "compress-pdf-to-50kb",
+      "title": "Kompresuj PDF do 50 KB — Za darmo online",
+      "metaDescription": "Skompresuj PDF do 50 KB lub mniej online za darmo. Zatrzymujemy się, gdy plik się mieści, aby pozostał jak najbardziej wyraźny. Bez instalacji i rejestracji.",
+      "h1": "Kompresuj PDF do 50 KB",
+      "subtitle": "Zmniejsz PDF poniżej 50 KB do formularzy i e-maili, z możliwie najmniejszą utratą jakości.",
+      "uploader": {
+        "dropText": "Upuść tutaj plik PDF lub kliknij, aby przesłać",
+        "hint": "Maksymalny rozmiar pliku: 20 MB · Twój plik jest przetwarzany bezpiecznie",
+        "button": "Kompresuj PDF",
+        "converting": "Kompresowanie pliku PDF…",
+        "downloadReady": "Gotowe! Twój skompresowany plik PDF jest gotowy.",
+        "download": "Pobierz PDF",
+        "errorGeneric": "Coś poszło nie tak podczas kompresji. Spróbuj ponownie.",
+        "errorFileType": "Wybierz plik PDF.",
+        "errorTooLarge": "Ten plik jest za duży. Maksymalny rozmiar to 20 MB.",
+        "missed": "Mniejszego pliku nie udało się uzyskać, ale nadal przekracza 50 KB. Spróbuj usunąć strony lub podzielić PDF."
+      },
+      "howTo": {
+        "heading": "Jak skompresować PDF do 50 KB",
+        "steps": [
+          {
+            "title": "Prześlij",
+            "text": "Wybierz plik PDF, który chcesz skompresować. Przeciągnij i upuść go w polu powyżej lub wyszukaj na swoim urządzeniu."
+          },
+          {
+            "title": "Rozpocznij przetwarzanie",
+            "text": "Zaczynamy od delikatnej kompresji i zwiększamy ją tylko do chwili, gdy PDF zmieści się w 50 KB, aby zachować jak najwięcej jakości."
+          },
+          {
+            "title": "Pobierz",
+            "text": "Twój mniejszy plik PDF będzie gotowy do pobrania natychmiast. Po zakończeniu pobierania wszystkie pozostałe przesłane przez Ciebie pliki zostaną usunięte z naszego serwera."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Wskazówki i ograniczenia",
+        "items": [
+          {
+            "title": "Kiedy wybrać 50 KB",
+            "text": "Najlepsze dla jednego podpisu, dokumentu ze zdjęciem lub prostego zaświadczenia, gdy formularz przyjmuje tylko bardzo małe pliki."
+          },
+          {
+            "title": "Plik jest już wystarczająco mały?",
+            "text": "Jeśli Twój PDF ma już mniej niż 50 KB, otrzymasz go bez zmian."
+          },
+          {
+            "title": "Rozmiar pliku",
+            "text": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+          },
+          {
+            "title": "Twoje pliki są usuwane",
+            "text": "Przesłane pliki są szyfrowane podczas przesyłania i automatycznie usuwane z naszych serwerów w ciągu kilku godzin."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Najczęściej zadawane pytania",
+        "items": [
+          {
+            "q": "Czy każdy PDF można skompresować do 50 KB?",
+            "a": "Nie. Zdjęcia i skany można mocno zmniejszyć, ale tekst, czcionki i rysunki prawie się nie zmniejszają. Jeśli Twój PDF nie zmieści się w 50 KB, powiemy o tym i oddamy najmniejszą wersję, jaką udało się uzyskać."
+          },
+          {
+            "q": "Ile stron mieści się w 50 KB?",
+            "a": "Jedna prosta zeskanowana strona, na przykład dowód lub zaświadczenie. Strona wypełniona tekstem ledwo się mieści i jest wyraźnie mniej ostra."
+          },
+          {
+            "q": "Czy jakość spadnie?",
+            "a": "Duży tekst pozostaje wyraźny, ale drobny druk i zdjęcia tracą widoczne szczegóły. Zawsze sprawdź wynik i wybierz 100 KB, jeśli formularz na to pozwala."
+          },
+          {
+            "q": "Co zrobić, gdy PDF nadal przekracza 50 KB?",
+            "a": "Usuń niepotrzebne strony albo podziel PDF i prześlij części osobno. Skanowanie w czerni i bieli lub w 150 DPI także daje znacznie mniejszy plik."
+          },
+          {
+            "q": "Czy kompresor PDF jest darmowy?",
+            "a": "Tak. PDFConvertMe jest całkowicie darmowy, bez rejestracji, bez subskrypcji i bez ukrytych opłat."
+          },
+          {
+            "q": "Czy moje pliki są bezpieczne i prywatne?",
+            "a": "Twój plik jest wysyłany przez szyfrowane połączenie (SSL) i przetwarzany automatycznie, bez przeglądania przez nikogo. Przesłane pliki są automatycznie usuwane z naszych serwerów w ciągu kilku godzin."
+          },
+          {
+            "q": "Czy jest limit rozmiaru pliku?",
+            "a": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+          },
+          {
+            "q": "Czy kompresja zmienia mój oryginalny plik?",
+            "a": "Nie. Zachowujesz oryginał — kompresja dotyczy tylko nowej kopii, którą pobierasz, więc nie ma czego cofać."
+          }
+        ]
+      }
+    },
+    "compressTo300kb": {
+      "slug": "compress-pdf-to-300kb",
+      "title": "Kompresuj PDF do 300 KB — Za darmo online",
+      "metaDescription": "Skompresuj PDF do 300 KB lub mniej online za darmo. Zatrzymujemy się, gdy plik się mieści, aby pozostał jak najbardziej wyraźny. Bez instalacji i rejestracji.",
+      "h1": "Kompresuj PDF do 300 KB",
+      "subtitle": "Zmniejsz PDF poniżej 300 KB do formularzy i e-maili, z możliwie najmniejszą utratą jakości.",
+      "uploader": {
+        "dropText": "Upuść tutaj plik PDF lub kliknij, aby przesłać",
+        "hint": "Maksymalny rozmiar pliku: 20 MB · Twój plik jest przetwarzany bezpiecznie",
+        "button": "Kompresuj PDF",
+        "converting": "Kompresowanie pliku PDF…",
+        "downloadReady": "Gotowe! Twój skompresowany plik PDF jest gotowy.",
+        "download": "Pobierz PDF",
+        "errorGeneric": "Coś poszło nie tak podczas kompresji. Spróbuj ponownie.",
+        "errorFileType": "Wybierz plik PDF.",
+        "errorTooLarge": "Ten plik jest za duży. Maksymalny rozmiar to 20 MB.",
+        "missed": "Mniejszego pliku nie udało się uzyskać, ale nadal przekracza 300 KB. Spróbuj usunąć strony lub podzielić PDF."
+      },
+      "howTo": {
+        "heading": "Jak skompresować PDF do 300 KB",
+        "steps": [
+          {
+            "title": "Prześlij",
+            "text": "Wybierz plik PDF, który chcesz skompresować. Przeciągnij i upuść go w polu powyżej lub wyszukaj na swoim urządzeniu."
+          },
+          {
+            "title": "Rozpocznij przetwarzanie",
+            "text": "Zaczynamy od delikatnej kompresji i zwiększamy ją tylko do chwili, gdy PDF zmieści się w 300 KB, aby zachować jak najwięcej jakości."
+          },
+          {
+            "title": "Pobierz",
+            "text": "Twój mniejszy plik PDF będzie gotowy do pobrania natychmiast. Po zakończeniu pobierania wszystkie pozostałe przesłane przez Ciebie pliki zostaną usunięte z naszego serwera."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Wskazówki i ograniczenia",
+        "items": [
+          {
+            "title": "Kiedy wybrać 300 KB",
+            "text": "Najlepsze dla krótkiego wniosku: dwustronicowe CV albo dowód z obu stron i jeszcze jedna strona."
+          },
+          {
+            "title": "Plik jest już wystarczająco mały?",
+            "text": "Jeśli Twój PDF ma już mniej niż 300 KB, otrzymasz go bez zmian."
+          },
+          {
+            "title": "Rozmiar pliku",
+            "text": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+          },
+          {
+            "title": "Twoje pliki są usuwane",
+            "text": "Przesłane pliki są szyfrowane podczas przesyłania i automatycznie usuwane z naszych serwerów w ciągu kilku godzin."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Najczęściej zadawane pytania",
+        "items": [
+          {
+            "q": "Czy każdy PDF można skompresować do 300 KB?",
+            "a": "Nie. Zdjęcia i skany można mocno zmniejszyć, ale tekst, czcionki i rysunki prawie się nie zmniejszają. Jeśli Twój PDF nie zmieści się w 300 KB, powiemy o tym i oddamy najmniejszą wersję, jaką udało się uzyskać."
+          },
+          {
+            "q": "Ile stron mieści się w 300 KB?",
+            "a": "Zwykle około trzech zeskanowanych stron. W plikach PDF z Worda lub podobnego programu często mieści się ich znacznie więcej."
+          },
+          {
+            "q": "Czy jakość spadnie?",
+            "a": "Dwie lub trzy zeskanowane strony czyta się bez trudu. Zdjęcia mogą być nieco mniej ostre."
+          },
+          {
+            "q": "Co zrobić, gdy PDF nadal przekracza 300 KB?",
+            "a": "Usuń niepotrzebne strony albo podziel PDF i prześlij części osobno. Skanowanie w czerni i bieli lub w 150 DPI także daje znacznie mniejszy plik."
+          },
+          {
+            "q": "Czy kompresor PDF jest darmowy?",
+            "a": "Tak. PDFConvertMe jest całkowicie darmowy, bez rejestracji, bez subskrypcji i bez ukrytych opłat."
+          },
+          {
+            "q": "Czy moje pliki są bezpieczne i prywatne?",
+            "a": "Twój plik jest wysyłany przez szyfrowane połączenie (SSL) i przetwarzany automatycznie, bez przeglądania przez nikogo. Przesłane pliki są automatycznie usuwane z naszych serwerów w ciągu kilku godzin."
+          },
+          {
+            "q": "Czy jest limit rozmiaru pliku?",
+            "a": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+          },
+          {
+            "q": "Czy kompresja zmienia mój oryginalny plik?",
+            "a": "Nie. Zachowujesz oryginał — kompresja dotyczy tylko nowej kopii, którą pobierasz, więc nie ma czego cofać."
+          }
+        ]
+      }
+    },
+    "compressTo500kb": {
+      "slug": "compress-pdf-to-500kb",
+      "title": "Kompresuj PDF do 500 KB — Za darmo online",
+      "metaDescription": "Skompresuj PDF do 500 KB lub mniej online za darmo. Zatrzymujemy się, gdy plik się mieści, aby pozostał jak najbardziej wyraźny. Bez instalacji i rejestracji.",
+      "h1": "Kompresuj PDF do 500 KB",
+      "subtitle": "Zmniejsz PDF poniżej 500 KB do formularzy i e-maili, z możliwie najmniejszą utratą jakości.",
+      "uploader": {
+        "dropText": "Upuść tutaj plik PDF lub kliknij, aby przesłać",
+        "hint": "Maksymalny rozmiar pliku: 20 MB · Twój plik jest przetwarzany bezpiecznie",
+        "button": "Kompresuj PDF",
+        "converting": "Kompresowanie pliku PDF…",
+        "downloadReady": "Gotowe! Twój skompresowany plik PDF jest gotowy.",
+        "download": "Pobierz PDF",
+        "errorGeneric": "Coś poszło nie tak podczas kompresji. Spróbuj ponownie.",
+        "errorFileType": "Wybierz plik PDF.",
+        "errorTooLarge": "Ten plik jest za duży. Maksymalny rozmiar to 20 MB.",
+        "missed": "Mniejszego pliku nie udało się uzyskać, ale nadal przekracza 500 KB. Spróbuj usunąć strony lub podzielić PDF."
+      },
+      "howTo": {
+        "heading": "Jak skompresować PDF do 500 KB",
+        "steps": [
+          {
+            "title": "Prześlij",
+            "text": "Wybierz plik PDF, który chcesz skompresować. Przeciągnij i upuść go w polu powyżej lub wyszukaj na swoim urządzeniu."
+          },
+          {
+            "title": "Rozpocznij przetwarzanie",
+            "text": "Zaczynamy od delikatnej kompresji i zwiększamy ją tylko do chwili, gdy PDF zmieści się w 500 KB, aby zachować jak najwięcej jakości."
+          },
+          {
+            "title": "Pobierz",
+            "text": "Twój mniejszy plik PDF będzie gotowy do pobrania natychmiast. Po zakończeniu pobierania wszystkie pozostałe przesłane przez Ciebie pliki zostaną usunięte z naszego serwera."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Wskazówki i ograniczenia",
+        "items": [
+          {
+            "title": "Kiedy wybrać 500 KB",
+            "text": "Najlepsze dla kilku dokumentów w jednym PDF, na przykład CV z certyfikatami, lub pięciostronicowej umowy."
+          },
+          {
+            "title": "Plik jest już wystarczająco mały?",
+            "text": "Jeśli Twój PDF ma już mniej niż 500 KB, otrzymasz go bez zmian."
+          },
+          {
+            "title": "Rozmiar pliku",
+            "text": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+          },
+          {
+            "title": "Twoje pliki są usuwane",
+            "text": "Przesłane pliki są szyfrowane podczas przesyłania i automatycznie usuwane z naszych serwerów w ciągu kilku godzin."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Najczęściej zadawane pytania",
+        "items": [
+          {
+            "q": "Czy każdy PDF można skompresować do 500 KB?",
+            "a": "Nie. Zdjęcia i skany można mocno zmniejszyć, ale tekst, czcionki i rysunki prawie się nie zmniejszają. Jeśli Twój PDF nie zmieści się w 500 KB, powiemy o tym i oddamy najmniejszą wersję, jaką udało się uzyskać."
+          },
+          {
+            "q": "Ile stron mieści się w 500 KB?",
+            "a": "Zwykle około pięciu zeskanowanych stron, czasem siedem. W plikach PDF z Worda lub podobnego programu często mieszczą się dziesiątki stron."
+          },
+          {
+            "q": "Czy jakość spadnie?",
+            "a": "Do pięciu zeskanowanych stron czyta się bez trudu. Pojedyncza strona lub zdjęcie wygląda prawie tak samo jak wcześniej."
+          },
+          {
+            "q": "Co zrobić, gdy PDF nadal przekracza 500 KB?",
+            "a": "Usuń niepotrzebne strony albo podziel PDF i prześlij części osobno. Skanowanie w czerni i bieli lub w 150 DPI także daje znacznie mniejszy plik."
+          },
+          {
+            "q": "Czy kompresor PDF jest darmowy?",
+            "a": "Tak. PDFConvertMe jest całkowicie darmowy, bez rejestracji, bez subskrypcji i bez ukrytych opłat."
+          },
+          {
+            "q": "Czy moje pliki są bezpieczne i prywatne?",
+            "a": "Twój plik jest wysyłany przez szyfrowane połączenie (SSL) i przetwarzany automatycznie, bez przeglądania przez nikogo. Przesłane pliki są automatycznie usuwane z naszych serwerów w ciągu kilku godzin."
+          },
+          {
+            "q": "Czy jest limit rozmiaru pliku?",
+            "a": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+          },
+          {
+            "q": "Czy kompresja zmienia mój oryginalny plik?",
+            "a": "Nie. Zachowujesz oryginał — kompresja dotyczy tylko nowej kopii, którą pobierasz, więc nie ma czego cofać."
+          }
+        ]
+      }
+    },
+    "compressTo2mb": {
+      "slug": "compress-pdf-to-2mb",
+      "title": "Kompresuj PDF do 2 MB — Za darmo online",
+      "metaDescription": "Skompresuj PDF do 2 MB lub mniej online za darmo. Zatrzymujemy się, gdy plik się mieści, aby pozostał jak najbardziej wyraźny. Bez instalacji i rejestracji.",
+      "h1": "Kompresuj PDF do 2 MB",
+      "subtitle": "Zmniejsz PDF poniżej 2 MB do formularzy i e-maili, z możliwie najmniejszą utratą jakości.",
+      "uploader": {
+        "dropText": "Upuść tutaj plik PDF lub kliknij, aby przesłać",
+        "hint": "Maksymalny rozmiar pliku: 20 MB · Twój plik jest przetwarzany bezpiecznie",
+        "button": "Kompresuj PDF",
+        "converting": "Kompresowanie pliku PDF…",
+        "downloadReady": "Gotowe! Twój skompresowany plik PDF jest gotowy.",
+        "download": "Pobierz PDF",
+        "errorGeneric": "Coś poszło nie tak podczas kompresji. Spróbuj ponownie.",
+        "errorFileType": "Wybierz plik PDF.",
+        "errorTooLarge": "Ten plik jest za duży. Maksymalny rozmiar to 20 MB.",
+        "missed": "Mniejszego pliku nie udało się uzyskać, ale nadal przekracza 2 MB. Spróbuj usunąć strony lub podzielić PDF."
+      },
+      "howTo": {
+        "heading": "Jak skompresować PDF do 2 MB",
+        "steps": [
+          {
+            "title": "Prześlij",
+            "text": "Wybierz plik PDF, który chcesz skompresować. Przeciągnij i upuść go w polu powyżej lub wyszukaj na swoim urządzeniu."
+          },
+          {
+            "title": "Rozpocznij przetwarzanie",
+            "text": "Zaczynamy od delikatnej kompresji i zwiększamy ją tylko do chwili, gdy PDF zmieści się w 2 MB, aby zachować jak najwięcej jakości."
+          },
+          {
+            "title": "Pobierz",
+            "text": "Twój mniejszy plik PDF będzie gotowy do pobrania natychmiast. Po zakończeniu pobierania wszystkie pozostałe przesłane przez Ciebie pliki zostaną usunięte z naszego serwera."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Wskazówki i ograniczenia",
+        "items": [
+          {
+            "title": "Kiedy wybrać 2 MB",
+            "text": "Najlepsze dla długich skanów, raportów z obrazami i portfolio, które muszą być wyraźne na dużym ekranie."
+          },
+          {
+            "title": "Plik jest już wystarczająco mały?",
+            "text": "Jeśli Twój PDF ma już mniej niż 2 MB, otrzymasz go bez zmian."
+          },
+          {
+            "title": "Rozmiar pliku",
+            "text": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+          },
+          {
+            "title": "Twoje pliki są usuwane",
+            "text": "Przesłane pliki są szyfrowane podczas przesyłania i automatycznie usuwane z naszych serwerów w ciągu kilku godzin."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Najczęściej zadawane pytania",
+        "items": [
+          {
+            "q": "Czy każdy PDF można skompresować do 2 MB?",
+            "a": "Nie. Zdjęcia i skany można mocno zmniejszyć, ale tekst, czcionki i rysunki prawie się nie zmniejszają. Jeśli Twój PDF nie zmieści się w 2 MB, powiemy o tym i oddamy najmniejszą wersję, jaką udało się uzyskać."
+          },
+          {
+            "q": "Ile stron mieści się w 2 MB?",
+            "a": "Zwykle około dwudziestu zeskanowanych stron, a przy wyraźnie lepszej jakości około dziesięciu."
+          },
+          {
+            "q": "Czy jakość spadnie?",
+            "a": "Skany do dziesięciu stron wyglądają prawie tak samo jak wcześniej. Przy dwudziestu stronach drobny druk może być nieco mniej ostry."
+          },
+          {
+            "q": "Co zrobić, gdy PDF nadal przekracza 2 MB?",
             "a": "Usuń niepotrzebne strony albo podziel PDF i prześlij części osobno. Skanowanie w czerni i bieli lub w 150 DPI także daje znacznie mniejszy plik."
           },
           {

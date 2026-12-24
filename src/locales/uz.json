@@ -36,7 +36,11 @@
     "unlockPdf": "PDF qulfini ochish",
     "compressTo100kb": "PDF'ni 100 KB gacha siqish",
     "compressTo200kb": "PDF'ni 200 KB gacha siqish",
-    "compressTo1mb": "PDF'ni 1 MB gacha siqish"
+    "compressTo1mb": "PDF'ni 1 MB gacha siqish",
+    "compressTo50kb": "PDF'ni 50 KB gacha siqish",
+    "compressTo300kb": "PDF'ni 300 KB gacha siqish",
+    "compressTo500kb": "PDF'ni 500 KB gacha siqish",
+    "compressTo2mb": "PDF'ni 2 MB gacha siqish"
   },
   "footer": {
     "rights": "Barcha huquqlar himoyalangan.",
@@ -65,7 +69,16 @@
       "allPages": "Bu barcha sahifalarni o'chirib yuboradi. Kamida bittasini qoldiring.",
       "tooLarge": "Bu fayl serverimiz uchun juda katta. Kichikroq fayl bilan urinib ko'ring."
     },
-    "exactSizes": "Aniq hajmgacha siqish"
+    "exactSizes": "Aniq hajmgacha siqish",
+    "sizes": {
+      "compressTo50kb": "50 KB",
+      "compressTo100kb": "100 KB",
+      "compressTo200kb": "200 KB",
+      "compressTo300kb": "300 KB",
+      "compressTo500kb": "500 KB",
+      "compressTo1mb": "1 MB",
+      "compressTo2mb": "2 MB"
+    }
   },
   "meta": {
     "manifestDescription": "PDFni bepul Excelga aylantiring - tez, onlayn va xavfsiz.",
@@ -162,6 +175,12 @@
           "badge": ""
         },
         {
+          "id": "compressTo50kb",
+          "name": "PDF'ni 50 KB gacha siqish",
+          "description": "50 KB chegarasi bor yuklash shakllari uchun.",
+          "badge": ""
+        },
+        {
           "id": "compressTo100kb",
           "name": "PDF'ni 100 KB gacha siqish",
           "description": "100 KB chegarasi bor yuklash shakllari uchun.",
@@ -174,9 +193,27 @@
           "badge": ""
         },
         {
+          "id": "compressTo300kb",
+          "name": "PDF'ni 300 KB gacha siqish",
+          "description": "300 KB chegarasi bor yuklash shakllari uchun.",
+          "badge": ""
+        },
+        {
+          "id": "compressTo500kb",
+          "name": "PDF'ni 500 KB gacha siqish",
+          "description": "500 KB chegarasi bor yuklash shakllari uchun.",
+          "badge": ""
+        },
+        {
           "id": "compressTo1mb",
           "name": "PDF'ni 1 MB gacha siqish",
           "description": "1 MB chegarasi bor yuklash shakllari uchun.",
+          "badge": ""
+        },
+        {
+          "id": "compressTo2mb",
+          "name": "PDF'ni 2 MB gacha siqish",
+          "description": "2 MB chegarasi bor yuklash shakllari uchun.",
           "badge": ""
         },
         {
@@ -4014,6 +4051,382 @@
           },
           {
             "q": "PDF hali ham 1 MB dan katta bo'lsa-chi?",
+            "a": "Keraksiz sahifalarni o'chiring yoki PDF'ni bo'lib, qismlarini alohida yuklang. Oq-qora yoki 150 DPI skanerlash ham faylni ancha kichraytiradi."
+          },
+          {
+            "q": "PDF kompressori bepulmi?",
+            "a": "Ha. PDFConvertMe ro'yxatdan o'tish, obuna va yashirin to'lovlarsiz foydalanish uchun mutlaqo bepul."
+          },
+          {
+            "q": "Fayllarim xavfsiz va maxfiymi?",
+            "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o'chirib tashlanadi."
+          },
+          {
+            "q": "Fayl hajmi chegarasi bormi?",
+            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+          },
+          {
+            "q": "Siqish asl faylimni o'zgartiradimi?",
+            "a": "Yo'q. Asl nusxa sizda qoladi — siqish faqat siz yuklab oladigan yangi nusxaga ta'sir qiladi, shuning uchun bekor qiladigan narsa yo'q."
+          }
+        ]
+      }
+    },
+    "compressTo50kb": {
+      "slug": "compress-pdf-to-50kb",
+      "title": "PDF'ni 50 KB gacha siqish — Bepul onlayn",
+      "metaDescription": "PDF'ni 50 KB yoki undan kichik hajmgacha onlayn bepul siqing. Fayl sig'ishi bilan to'xtaymiz, shuning uchun aniqlik saqlanadi. O'rnatish shart emas.",
+      "h1": "PDF'ni 50 KB gacha siqish",
+      "subtitle": "Yuklash shakllari va elektron pochta uchun PDF hajmini sifatni imkon qadar saqlab 50 KB gacha kamaytiring.",
+      "uploader": {
+        "dropText": "PDF faylni shu yerga tashlang yoki yuklash uchun bosing",
+        "hint": "Maksimal fayl hajmi: 20 MB · Faylingiz xavfsiz qayta ishlanadi",
+        "button": "PDF faylni siqish",
+        "converting": "PDF faylingiz siqilmoqda…",
+        "downloadReady": "Tayyor! Siqilgan PDF faylingiz tayyor.",
+        "download": "PDF yuklab olish",
+        "errorGeneric": "Siqish vaqtida xatolik yuz berdi. Iltimos, qaytadan urinib ko'ring.",
+        "errorFileType": "PDF faylni tanlang.",
+        "errorTooLarge": "Bu fayl juda katta. Maksimal hajmi 20 MB.",
+        "missed": "Bundan ortiq kichraytira olmadik, lekin fayl hali ham 50 KB dan katta. Sahifalarni o'chirib yoki PDF'ni bo'lib ko'ring."
+      },
+      "howTo": {
+        "heading": "PDF'ni 50 KB gacha qanday siqish mumkin",
+        "steps": [
+          {
+            "title": "Yuklash",
+            "text": "Siqiladigan PDF faylni tanlang. Uni yuqoridagi katakchaga tortib tashlang yoki qurilmangizdan tanlang."
+          },
+          {
+            "title": "Qayta ishlashni boshlash",
+            "text": "Yengil siqishdan boshlaymiz va PDF 50 KB chegarasiga sig'gunicha kuchaytiramiz, shuning uchun sifat imkon qadar saqlanadi."
+          },
+          {
+            "title": "Yuklab olish",
+            "text": "Kichikroq PDF fayl darhol yuklab olishga tayyor bo'ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan o'chirib tashlanadi."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Maslahatlar va cheklovlar",
+        "items": [
+          {
+            "title": "50 KB qachon tanlanadi",
+            "text": "Shakl faqat juda kichik fayllarni qabul qilganda bitta imzo, fotosuratli guvohnoma yoki oddiy sertifikat uchun eng mos."
+          },
+          {
+            "title": "Fayl allaqachon kichikmi?",
+            "text": "PDF allaqachon 50 KB dan kichik bo'lsa, uni o'zgarishsiz qaytaramiz."
+          },
+          {
+            "title": "Fayl hajmi",
+            "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+          },
+          {
+            "title": "Fayllaringiz o'chiriladi",
+            "text": "Yuklangan fayllar uzatish vaqtida shifrlanadi va bir necha soat ichida serverlarimizdan avtomatik o'chiriladi."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Savol-javob",
+        "items": [
+          {
+            "q": "Har qanday PDF'ni 50 KB gacha siqish mumkinmi?",
+            "a": "Yo'q. Fotosuratlar va skanerlangan sahifalar ancha kichrayadi, matn, shriftlar va chizmalar esa deyarli kichraymaydi. PDF 50 KB chegarasiga sig'masa, buni aytamiz va chiqqan eng kichik variantni beramiz."
+          },
+          {
+            "q": "50 KB hajmga nechta sahifa sig'adi?",
+            "a": "Guvohnoma yoki sertifikat kabi bitta oddiy skanerlangan sahifa. Matnga to'la sahifa zo'rg'a sig'adi va sezilarli xira ko'rinadi."
+          },
+          {
+            "q": "Sifat pasayadimi?",
+            "a": "Yirik matn aniq qoladi, lekin mayda matn va fotosuratlar tafsilotlarini sezilarli yo'qotadi. Natijani albatta tekshiring va shakl ruxsat bersa, 100 KB ni tanlang."
+          },
+          {
+            "q": "PDF hali ham 50 KB dan katta bo'lsa-chi?",
+            "a": "Keraksiz sahifalarni o'chiring yoki PDF'ni bo'lib, qismlarini alohida yuklang. Oq-qora yoki 150 DPI skanerlash ham faylni ancha kichraytiradi."
+          },
+          {
+            "q": "PDF kompressori bepulmi?",
+            "a": "Ha. PDFConvertMe ro'yxatdan o'tish, obuna va yashirin to'lovlarsiz foydalanish uchun mutlaqo bepul."
+          },
+          {
+            "q": "Fayllarim xavfsiz va maxfiymi?",
+            "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o'chirib tashlanadi."
+          },
+          {
+            "q": "Fayl hajmi chegarasi bormi?",
+            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+          },
+          {
+            "q": "Siqish asl faylimni o'zgartiradimi?",
+            "a": "Yo'q. Asl nusxa sizda qoladi — siqish faqat siz yuklab oladigan yangi nusxaga ta'sir qiladi, shuning uchun bekor qiladigan narsa yo'q."
+          }
+        ]
+      }
+    },
+    "compressTo300kb": {
+      "slug": "compress-pdf-to-300kb",
+      "title": "PDF'ni 300 KB gacha siqish — Bepul onlayn",
+      "metaDescription": "PDF'ni 300 KB yoki undan kichik hajmgacha onlayn bepul siqing. Fayl sig'ishi bilan to'xtaymiz, shuning uchun aniqlik saqlanadi. O'rnatish shart emas.",
+      "h1": "PDF'ni 300 KB gacha siqish",
+      "subtitle": "Yuklash shakllari va elektron pochta uchun PDF hajmini sifatni imkon qadar saqlab 300 KB gacha kamaytiring.",
+      "uploader": {
+        "dropText": "PDF faylni shu yerga tashlang yoki yuklash uchun bosing",
+        "hint": "Maksimal fayl hajmi: 20 MB · Faylingiz xavfsiz qayta ishlanadi",
+        "button": "PDF faylni siqish",
+        "converting": "PDF faylingiz siqilmoqda…",
+        "downloadReady": "Tayyor! Siqilgan PDF faylingiz tayyor.",
+        "download": "PDF yuklab olish",
+        "errorGeneric": "Siqish vaqtida xatolik yuz berdi. Iltimos, qaytadan urinib ko'ring.",
+        "errorFileType": "PDF faylni tanlang.",
+        "errorTooLarge": "Bu fayl juda katta. Maksimal hajmi 20 MB.",
+        "missed": "Bundan ortiq kichraytira olmadik, lekin fayl hali ham 300 KB dan katta. Sahifalarni o'chirib yoki PDF'ni bo'lib ko'ring."
+      },
+      "howTo": {
+        "heading": "PDF'ni 300 KB gacha qanday siqish mumkin",
+        "steps": [
+          {
+            "title": "Yuklash",
+            "text": "Siqiladigan PDF faylni tanlang. Uni yuqoridagi katakchaga tortib tashlang yoki qurilmangizdan tanlang."
+          },
+          {
+            "title": "Qayta ishlashni boshlash",
+            "text": "Yengil siqishdan boshlaymiz va PDF 300 KB chegarasiga sig'gunicha kuchaytiramiz, shuning uchun sifat imkon qadar saqlanadi."
+          },
+          {
+            "title": "Yuklab olish",
+            "text": "Kichikroq PDF fayl darhol yuklab olishga tayyor bo'ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan o'chirib tashlanadi."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Maslahatlar va cheklovlar",
+        "items": [
+          {
+            "title": "300 KB qachon tanlanadi",
+            "text": "Qisqa ariza uchun eng mos: ikki sahifali rezyume yoki guvohnomaning ikki tomoni va yana bir sahifa."
+          },
+          {
+            "title": "Fayl allaqachon kichikmi?",
+            "text": "PDF allaqachon 300 KB dan kichik bo'lsa, uni o'zgarishsiz qaytaramiz."
+          },
+          {
+            "title": "Fayl hajmi",
+            "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+          },
+          {
+            "title": "Fayllaringiz o'chiriladi",
+            "text": "Yuklangan fayllar uzatish vaqtida shifrlanadi va bir necha soat ichida serverlarimizdan avtomatik o'chiriladi."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Savol-javob",
+        "items": [
+          {
+            "q": "Har qanday PDF'ni 300 KB gacha siqish mumkinmi?",
+            "a": "Yo'q. Fotosuratlar va skanerlangan sahifalar ancha kichrayadi, matn, shriftlar va chizmalar esa deyarli kichraymaydi. PDF 300 KB chegarasiga sig'masa, buni aytamiz va chiqqan eng kichik variantni beramiz."
+          },
+          {
+            "q": "300 KB hajmga nechta sahifa sig'adi?",
+            "a": "Odatda taxminan uchta skanerlangan sahifa. Word yoki shunga o'xshash dasturda yaratilgan PDF'ga ko'pincha ancha ko'p sahifa sig'adi."
+          },
+          {
+            "q": "Sifat pasayadimi?",
+            "a": "Ikki-uch skanerlangan sahifa oson o'qiladi. Fotosuratlar biroz xiraroq ko'rinishi mumkin."
+          },
+          {
+            "q": "PDF hali ham 300 KB dan katta bo'lsa-chi?",
+            "a": "Keraksiz sahifalarni o'chiring yoki PDF'ni bo'lib, qismlarini alohida yuklang. Oq-qora yoki 150 DPI skanerlash ham faylni ancha kichraytiradi."
+          },
+          {
+            "q": "PDF kompressori bepulmi?",
+            "a": "Ha. PDFConvertMe ro'yxatdan o'tish, obuna va yashirin to'lovlarsiz foydalanish uchun mutlaqo bepul."
+          },
+          {
+            "q": "Fayllarim xavfsiz va maxfiymi?",
+            "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o'chirib tashlanadi."
+          },
+          {
+            "q": "Fayl hajmi chegarasi bormi?",
+            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+          },
+          {
+            "q": "Siqish asl faylimni o'zgartiradimi?",
+            "a": "Yo'q. Asl nusxa sizda qoladi — siqish faqat siz yuklab oladigan yangi nusxaga ta'sir qiladi, shuning uchun bekor qiladigan narsa yo'q."
+          }
+        ]
+      }
+    },
+    "compressTo500kb": {
+      "slug": "compress-pdf-to-500kb",
+      "title": "PDF'ni 500 KB gacha siqish — Bepul onlayn",
+      "metaDescription": "PDF'ni 500 KB yoki undan kichik hajmgacha onlayn bepul siqing. Fayl sig'ishi bilan to'xtaymiz, shuning uchun aniqlik saqlanadi. O'rnatish shart emas.",
+      "h1": "PDF'ni 500 KB gacha siqish",
+      "subtitle": "Yuklash shakllari va elektron pochta uchun PDF hajmini sifatni imkon qadar saqlab 500 KB gacha kamaytiring.",
+      "uploader": {
+        "dropText": "PDF faylni shu yerga tashlang yoki yuklash uchun bosing",
+        "hint": "Maksimal fayl hajmi: 20 MB · Faylingiz xavfsiz qayta ishlanadi",
+        "button": "PDF faylni siqish",
+        "converting": "PDF faylingiz siqilmoqda…",
+        "downloadReady": "Tayyor! Siqilgan PDF faylingiz tayyor.",
+        "download": "PDF yuklab olish",
+        "errorGeneric": "Siqish vaqtida xatolik yuz berdi. Iltimos, qaytadan urinib ko'ring.",
+        "errorFileType": "PDF faylni tanlang.",
+        "errorTooLarge": "Bu fayl juda katta. Maksimal hajmi 20 MB.",
+        "missed": "Bundan ortiq kichraytira olmadik, lekin fayl hali ham 500 KB dan katta. Sahifalarni o'chirib yoki PDF'ni bo'lib ko'ring."
+      },
+      "howTo": {
+        "heading": "PDF'ni 500 KB gacha qanday siqish mumkin",
+        "steps": [
+          {
+            "title": "Yuklash",
+            "text": "Siqiladigan PDF faylni tanlang. Uni yuqoridagi katakchaga tortib tashlang yoki qurilmangizdan tanlang."
+          },
+          {
+            "title": "Qayta ishlashni boshlash",
+            "text": "Yengil siqishdan boshlaymiz va PDF 500 KB chegarasiga sig'gunicha kuchaytiramiz, shuning uchun sifat imkon qadar saqlanadi."
+          },
+          {
+            "title": "Yuklab olish",
+            "text": "Kichikroq PDF fayl darhol yuklab olishga tayyor bo'ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan o'chirib tashlanadi."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Maslahatlar va cheklovlar",
+        "items": [
+          {
+            "title": "500 KB qachon tanlanadi",
+            "text": "Sertifikatlar bilan rezyume kabi bitta PDF'dagi bir nechta hujjat yoki besh sahifali shartnoma uchun eng mos."
+          },
+          {
+            "title": "Fayl allaqachon kichikmi?",
+            "text": "PDF allaqachon 500 KB dan kichik bo'lsa, uni o'zgarishsiz qaytaramiz."
+          },
+          {
+            "title": "Fayl hajmi",
+            "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+          },
+          {
+            "title": "Fayllaringiz o'chiriladi",
+            "text": "Yuklangan fayllar uzatish vaqtida shifrlanadi va bir necha soat ichida serverlarimizdan avtomatik o'chiriladi."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Savol-javob",
+        "items": [
+          {
+            "q": "Har qanday PDF'ni 500 KB gacha siqish mumkinmi?",
+            "a": "Yo'q. Fotosuratlar va skanerlangan sahifalar ancha kichrayadi, matn, shriftlar va chizmalar esa deyarli kichraymaydi. PDF 500 KB chegarasiga sig'masa, buni aytamiz va chiqqan eng kichik variantni beramiz."
+          },
+          {
+            "q": "500 KB hajmga nechta sahifa sig'adi?",
+            "a": "Odatda taxminan beshta, ba'zan yettita skanerlangan sahifa. Word yoki shunga o'xshash dasturda yaratilgan PDF'ga ko'pincha o'nlab sahifa sig'adi."
+          },
+          {
+            "q": "Sifat pasayadimi?",
+            "a": "Beshtagacha skanerlangan sahifa oson o'qiladi. Bitta sahifa yoki fotosurat deyarli avvalgidek ko'rinadi."
+          },
+          {
+            "q": "PDF hali ham 500 KB dan katta bo'lsa-chi?",
+            "a": "Keraksiz sahifalarni o'chiring yoki PDF'ni bo'lib, qismlarini alohida yuklang. Oq-qora yoki 150 DPI skanerlash ham faylni ancha kichraytiradi."
+          },
+          {
+            "q": "PDF kompressori bepulmi?",
+            "a": "Ha. PDFConvertMe ro'yxatdan o'tish, obuna va yashirin to'lovlarsiz foydalanish uchun mutlaqo bepul."
+          },
+          {
+            "q": "Fayllarim xavfsiz va maxfiymi?",
+            "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o'chirib tashlanadi."
+          },
+          {
+            "q": "Fayl hajmi chegarasi bormi?",
+            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+          },
+          {
+            "q": "Siqish asl faylimni o'zgartiradimi?",
+            "a": "Yo'q. Asl nusxa sizda qoladi — siqish faqat siz yuklab oladigan yangi nusxaga ta'sir qiladi, shuning uchun bekor qiladigan narsa yo'q."
+          }
+        ]
+      }
+    },
+    "compressTo2mb": {
+      "slug": "compress-pdf-to-2mb",
+      "title": "PDF'ni 2 MB gacha siqish — Bepul onlayn",
+      "metaDescription": "PDF'ni 2 MB yoki undan kichik hajmgacha onlayn bepul siqing. Fayl sig'ishi bilan to'xtaymiz, shuning uchun aniqlik saqlanadi. O'rnatish shart emas.",
+      "h1": "PDF'ni 2 MB gacha siqish",
+      "subtitle": "Yuklash shakllari va elektron pochta uchun PDF hajmini sifatni imkon qadar saqlab 2 MB gacha kamaytiring.",
+      "uploader": {
+        "dropText": "PDF faylni shu yerga tashlang yoki yuklash uchun bosing",
+        "hint": "Maksimal fayl hajmi: 20 MB · Faylingiz xavfsiz qayta ishlanadi",
+        "button": "PDF faylni siqish",
+        "converting": "PDF faylingiz siqilmoqda…",
+        "downloadReady": "Tayyor! Siqilgan PDF faylingiz tayyor.",
+        "download": "PDF yuklab olish",
+        "errorGeneric": "Siqish vaqtida xatolik yuz berdi. Iltimos, qaytadan urinib ko'ring.",
+        "errorFileType": "PDF faylni tanlang.",
+        "errorTooLarge": "Bu fayl juda katta. Maksimal hajmi 20 MB.",
+        "missed": "Bundan ortiq kichraytira olmadik, lekin fayl hali ham 2 MB dan katta. Sahifalarni o'chirib yoki PDF'ni bo'lib ko'ring."
+      },
+      "howTo": {
+        "heading": "PDF'ni 2 MB gacha qanday siqish mumkin",
+        "steps": [
+          {
+            "title": "Yuklash",
+            "text": "Siqiladigan PDF faylni tanlang. Uni yuqoridagi katakchaga tortib tashlang yoki qurilmangizdan tanlang."
+          },
+          {
+            "title": "Qayta ishlashni boshlash",
+            "text": "Yengil siqishdan boshlaymiz va PDF 2 MB chegarasiga sig'gunicha kuchaytiramiz, shuning uchun sifat imkon qadar saqlanadi."
+          },
+          {
+            "title": "Yuklab olish",
+            "text": "Kichikroq PDF fayl darhol yuklab olishga tayyor bo'ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan o'chirib tashlanadi."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Maslahatlar va cheklovlar",
+        "items": [
+          {
+            "title": "2 MB qachon tanlanadi",
+            "text": "Uzun skanerlar, rasmli hisobotlar va katta ekranda aniq ko'rinishi kerak bo'lgan portfoliolar uchun eng mos."
+          },
+          {
+            "title": "Fayl allaqachon kichikmi?",
+            "text": "PDF allaqachon 2 MB dan kichik bo'lsa, uni o'zgarishsiz qaytaramiz."
+          },
+          {
+            "title": "Fayl hajmi",
+            "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+          },
+          {
+            "title": "Fayllaringiz o'chiriladi",
+            "text": "Yuklangan fayllar uzatish vaqtida shifrlanadi va bir necha soat ichida serverlarimizdan avtomatik o'chiriladi."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Savol-javob",
+        "items": [
+          {
+            "q": "Har qanday PDF'ni 2 MB gacha siqish mumkinmi?",
+            "a": "Yo'q. Fotosuratlar va skanerlangan sahifalar ancha kichrayadi, matn, shriftlar va chizmalar esa deyarli kichraymaydi. PDF 2 MB chegarasiga sig'masa, buni aytamiz va chiqqan eng kichik variantni beramiz."
+          },
+          {
+            "q": "2 MB hajmga nechta sahifa sig'adi?",
+            "a": "Odatda taxminan yigirmata skanerlangan sahifa, sezilarli yaxshi sifatda esa o'ntacha."
+          },
+          {
+            "q": "Sifat pasayadimi?",
+            "a": "O'n sahifagacha skanerlar deyarli avvalgidek ko'rinadi. Yigirma sahifada mayda matn biroz xiraroq ko'rinishi mumkin."
+          },
+          {
+            "q": "PDF hali ham 2 MB dan katta bo'lsa-chi?",
             "a": "Keraksiz sahifalarni o'chiring yoki PDF'ni bo'lib, qismlarini alohida yuklang. Oq-qora yoki 150 DPI skanerlash ham faylni ancha kichraytiradi."
           },
           {

@@ -53,9 +53,13 @@ const config = {
     { id: "compressPdf", template: "converter.html", type: "converter", category: "edit", endpoint: "/api/edit?op=compress", ext: "pdf", downloadEvent: "compress_pdf_download", inputAccept: "application/pdf,.pdf", acceptExt: "pdf", locales: ["en", "ru", "tr", "kk", "uz", "es", "pt", "fr", "de", "pl", "id", "vi", "it", "nl", "ro", "sv", "zh-hans", "zh-hant"] },
     // Landing pages for one exact size: linked from the homepage and from each
     // other, but left out of menus, footer and "related tools".
+    { id: "compressTo50kb", template: "converter.html", type: "converter", category: "edit", inMenus: false, targetKb: 50, endpoint: "/api/edit?op=compress&target=50", ext: "pdf", downloadEvent: "compress_pdf_50kb_download", inputAccept: "application/pdf,.pdf", acceptExt: "pdf" },
     { id: "compressTo100kb", template: "converter.html", type: "converter", category: "edit", inMenus: false, targetKb: 100, endpoint: "/api/edit?op=compress&target=100", ext: "pdf", downloadEvent: "compress_pdf_100kb_download", inputAccept: "application/pdf,.pdf", acceptExt: "pdf" },
     { id: "compressTo200kb", template: "converter.html", type: "converter", category: "edit", inMenus: false, targetKb: 200, endpoint: "/api/edit?op=compress&target=200", ext: "pdf", downloadEvent: "compress_pdf_200kb_download", inputAccept: "application/pdf,.pdf", acceptExt: "pdf" },
+    { id: "compressTo300kb", template: "converter.html", type: "converter", category: "edit", inMenus: false, targetKb: 300, endpoint: "/api/edit?op=compress&target=300", ext: "pdf", downloadEvent: "compress_pdf_300kb_download", inputAccept: "application/pdf,.pdf", acceptExt: "pdf" },
+    { id: "compressTo500kb", template: "converter.html", type: "converter", category: "edit", inMenus: false, targetKb: 500, endpoint: "/api/edit?op=compress&target=500", ext: "pdf", downloadEvent: "compress_pdf_500kb_download", inputAccept: "application/pdf,.pdf", acceptExt: "pdf" },
     { id: "compressTo1mb", template: "converter.html", type: "converter", category: "edit", inMenus: false, targetKb: 1000, endpoint: "/api/edit?op=compress&target=1000", ext: "pdf", downloadEvent: "compress_pdf_1mb_download", inputAccept: "application/pdf,.pdf", acceptExt: "pdf" },
+    { id: "compressTo2mb", template: "converter.html", type: "converter", category: "edit", inMenus: false, targetKb: 2000, endpoint: "/api/edit?op=compress&target=2000", ext: "pdf", downloadEvent: "compress_pdf_2mb_download", inputAccept: "application/pdf,.pdf", acceptExt: "pdf" },
     { id: "rotatePdf", template: "converter.html", type: "converter", category: "edit", endpoint: "/api/edit?op=rotate", ext: "pdf", downloadEvent: "rotate_pdf_download", inputAccept: "application/pdf,.pdf", acceptExt: "pdf", param: "angle", locales: ["en", "ru", "tr", "kk", "uz", "es", "pt", "fr", "de", "pl", "id", "vi", "it", "nl", "ro", "sv", "zh-hans", "zh-hant"] },
     { id: "flattenPdf", template: "converter.html", type: "converter", category: "edit", endpoint: "/api/edit?op=flatten", ext: "pdf", downloadEvent: "flatten_pdf_download", inputAccept: "application/pdf,.pdf", acceptExt: "pdf", locales: ["en", "ru", "tr", "kk", "uz", "es", "pt", "fr", "de", "pl", "id", "vi", "it", "nl", "ro", "sv", "zh-hans", "zh-hant"] },
     { id: "extractPages", template: "converter.html", type: "converter", category: "edit", endpoint: "/api/edit?op=extract", ext: "pdf", downloadEvent: "extract_pages_download", inputAccept: "application/pdf,.pdf", acceptExt: "pdf", param: "pages", locales: ["en", "ru", "tr", "kk", "uz", "es", "pt", "fr", "de", "pl", "id", "vi", "it", "nl", "ro", "sv", "zh-hans", "zh-hant"] },
@@ -143,7 +147,7 @@ const toolGroups = [
   { key: "convertFrom", ids: ["pdfToExcel", "pdfToWord", "pdfToPpt", "pdfToText", "pdfToAutocad", "pdfToJpg", "pdfToPng", "extractImages"] },
   { key: "convertTo", ids: ["jpgToPdf", "pngToPdf", "mdToPdf", "textToPdf"] },
   { key: "organize", ids: ["mergePdf", "splitPdf", "deletePdfPages", "extractPages", "addPageNumbers", "rotatePdf"] },
-  { key: "optimize", ids: ["compressPdf", "compressTo100kb", "compressTo200kb", "compressTo1mb"] },
+  { key: "optimize", ids: ["compressPdf", "compressTo50kb", "compressTo100kb", "compressTo200kb", "compressTo300kb", "compressTo500kb", "compressTo1mb", "compressTo2mb"] },
   { key: "edit", ids: ["watermarkPdf", "flattenPdf"] },
   { key: "security", ids: ["protectPdf", "unlockPdf"] }
 ];
@@ -254,7 +258,7 @@ function sizeLinks(locale, t, currentId) {
   if (currentId !== "compressPdf" && !sizePages.some((p) => p.id === currentId)) return "";
   const links = ["compressPdf", ...sizePages.map((p) => p.id)]
     .filter((id) => id !== currentId)
-    .map((id) => `<a class="chip" href="${toolHref(locale, id)}">${t.nav[id]}</a>`);
+    .map((id) => `<a class="chip" href="${toolHref(locale, id)}">${t.common.sizes[id] || t.nav[id]}</a>`);
   return `<nav class="size-links" aria-label="${t.common.exactSizes}">
       <h2>${t.common.exactSizes}</h2>
       ${links.join("\n      ")}
