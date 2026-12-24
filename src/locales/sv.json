@@ -33,7 +33,10 @@
     "pdfToPng": "PDF till PNG",
     "extractImages": "Extrahera bilder",
     "protectPdf": "Skydda PDF",
-    "unlockPdf": "Lås upp PDF"
+    "unlockPdf": "Lås upp PDF",
+    "compressTo100kb": "Komprimera PDF till 100 KB",
+    "compressTo200kb": "Komprimera PDF till 200 KB",
+    "compressTo1mb": "Komprimera PDF till 1 MB"
   },
   "footer": {
     "rights": "Med ensamrätt.",
@@ -61,7 +64,8 @@
       "badPages": "De sidorna finns inte i den här PDF:en. Kontrollera sidnumren.",
       "allPages": "Då skulle alla sidor tas bort. Behåll minst en.",
       "tooLarge": "Filen är för stor för vår server. Prova en mindre fil."
-    }
+    },
+    "exactSizes": "Komprimera till en exakt storlek"
   },
   "meta": {
     "manifestDescription": "Konvertera PDF till Excel gratis – snabbt, online och säkert.",
@@ -155,6 +159,24 @@
           "id": "compressPdf",
           "name": "Komprimera PDF",
           "description": "Minska filstorleken på ett PDF-dokument.",
+          "badge": ""
+        },
+        {
+          "id": "compressTo100kb",
+          "name": "Komprimera PDF till 100 KB",
+          "description": "För formulär med en gräns på 100 KB.",
+          "badge": ""
+        },
+        {
+          "id": "compressTo200kb",
+          "name": "Komprimera PDF till 200 KB",
+          "description": "För formulär med en gräns på 200 KB.",
+          "badge": ""
+        },
+        {
+          "id": "compressTo1mb",
+          "name": "Komprimera PDF till 1 MB",
+          "description": "För formulär med en gräns på 1 MB.",
           "badge": ""
         },
         {
@@ -3727,6 +3749,288 @@
           {
             "title": "Dina filer raderas",
             "text": "Uppladdade filer krypteras under överföringen och raderas automatiskt från våra servrar inom några timmar."
+          }
+        ]
+      }
+    },
+    "compressTo100kb": {
+      "slug": "compress-pdf-to-100kb",
+      "title": "Komprimera PDF till 100 KB — Gratis online",
+      "metaDescription": "Komprimera en PDF till 100 KB eller mindre online, helt gratis. Vi slutar så snart filen ryms, så att den förblir så skarp som möjligt. Ingen installation.",
+      "h1": "Komprimera PDF till 100 KB",
+      "subtitle": "Få din PDF under 100 KB för formulär och e-post, med så liten kvalitetsförlust som möjligt.",
+      "uploader": {
+        "dropText": "Släpp din PDF här eller klicka för att ladda upp",
+        "hint": "Maximal filstorlek: 20 MB · Din fil behandlas säkert",
+        "button": "Komprimera PDF",
+        "converting": "Komprimerar din PDF…",
+        "downloadReady": "Klart! Din komprimerade PDF är redo.",
+        "download": "Ladda ner PDF",
+        "errorGeneric": "Något gick fel under komprimeringen. Försök igen.",
+        "errorFileType": "Välj en PDF-fil.",
+        "errorTooLarge": "Den filen är för stor. Maxstorleken är 20 MB.",
+        "missed": "Mindre än så här gick det inte att göra filen, men den är fortfarande över 100 KB. Prova att ta bort sidor eller dela upp PDF-filen."
+      },
+      "howTo": {
+        "heading": "Så komprimerar du en PDF till 100 KB",
+        "steps": [
+          {
+            "title": "Ladda upp",
+            "text": "Välj PDF-filen du vill komprimera. Dra och släpp den i rutan ovan eller bläddra från din enhet."
+          },
+          {
+            "title": "Starta bearbetningen",
+            "text": "Vi börjar försiktigt och komprimerar mer bara tills din PDF ryms i 100 KB, så att den behåller så mycket kvalitet som möjligt."
+          },
+          {
+            "title": "Ladda ner",
+            "text": "Din mindre PDF är redo att laddas ner direkt. När nedladdningen är klar raderas eventuella kvarvarande filer du laddat upp från vår server."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips och begränsningar",
+        "items": [
+          {
+            "title": "När ska du välja 100 KB",
+            "text": "Bäst för ett enda dokument, till exempel en id-handling, ett intyg eller ett formulär på en sida, när uppladdningsgränsen är mycket sträng."
+          },
+          {
+            "title": "Redan tillräckligt liten?",
+            "text": "Om din PDF redan är under 100 KB får du tillbaka den oförändrad."
+          },
+          {
+            "title": "Filstorlek",
+            "text": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
+          },
+          {
+            "title": "Dina filer raderas",
+            "text": "Uppladdade filer krypteras under överföringen och raderas automatiskt från våra servrar inom några timmar."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Vanliga frågor",
+        "items": [
+          {
+            "q": "Kan alla PDF-filer komprimeras till 100 KB?",
+            "a": "Nej. Foton och skannade sidor kan krympa mycket, men text, typsnitt och ritningar går knappt att minska mer. Om din PDF inte kan komma under 100 KB säger vi till och ger dig den minsta versionen vi kunde skapa."
+          },
+          {
+            "q": "Hur många sidor ryms i 100 KB?",
+            "a": "Oftast en skannad sida, ibland två. I PDF-filer från Word eller liknande program ryms ofta flera sidor, eftersom text tar liten plats."
+          },
+          {
+            "q": "Försämras kvaliteten?",
+            "a": "En skannad sida går fortfarande att läsa, men foton och liten text blir mindre skarpa. Kontrollera resultatet innan du skickar det."
+          },
+          {
+            "q": "Vad gör jag om min PDF fortfarande är större än 100 KB?",
+            "a": "Ta bort sidor du inte behöver, eller dela upp PDF-filen och ladda upp delarna var för sig. Att skanna i svartvitt eller i 150 DPI ger också en mycket mindre fil."
+          },
+          {
+            "q": "Är PDF-komprimeraren gratis?",
+            "a": "Ja. PDFConvertMe är helt gratis att använda, utan registrering, utan abonnemang och utan dolda avgifter."
+          },
+          {
+            "q": "Är mina filer säkra och privata?",
+            "a": "Din fil skickas via en krypterad (SSL) anslutning och behandlas automatiskt utan att någon granskar den. Uppladdade filer raderas automatiskt från våra servrar inom några timmar."
+          },
+          {
+            "q": "Finns det en gräns för filstorleken?",
+            "a": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
+          },
+          {
+            "q": "Ändrar komprimeringen min originalfil?",
+            "a": "Nej. Du behåller originalet — komprimeringen påverkar bara den nya kopian du laddar ner, så det finns inget att ångra."
+          }
+        ]
+      }
+    },
+    "compressTo200kb": {
+      "slug": "compress-pdf-to-200kb",
+      "title": "Komprimera PDF till 200 KB — Gratis online",
+      "metaDescription": "Komprimera en PDF till 200 KB eller mindre online, helt gratis. Vi slutar så snart filen ryms, så att den förblir så skarp som möjligt. Ingen installation.",
+      "h1": "Komprimera PDF till 200 KB",
+      "subtitle": "Få din PDF under 200 KB för formulär och e-post, med så liten kvalitetsförlust som möjligt.",
+      "uploader": {
+        "dropText": "Släpp din PDF här eller klicka för att ladda upp",
+        "hint": "Maximal filstorlek: 20 MB · Din fil behandlas säkert",
+        "button": "Komprimera PDF",
+        "converting": "Komprimerar din PDF…",
+        "downloadReady": "Klart! Din komprimerade PDF är redo.",
+        "download": "Ladda ner PDF",
+        "errorGeneric": "Något gick fel under komprimeringen. Försök igen.",
+        "errorFileType": "Välj en PDF-fil.",
+        "errorTooLarge": "Den filen är för stor. Maxstorleken är 20 MB.",
+        "missed": "Mindre än så här gick det inte att göra filen, men den är fortfarande över 200 KB. Prova att ta bort sidor eller dela upp PDF-filen."
+      },
+      "howTo": {
+        "heading": "Så komprimerar du en PDF till 200 KB",
+        "steps": [
+          {
+            "title": "Ladda upp",
+            "text": "Välj PDF-filen du vill komprimera. Dra och släpp den i rutan ovan eller bläddra från din enhet."
+          },
+          {
+            "title": "Starta bearbetningen",
+            "text": "Vi börjar försiktigt och komprimerar mer bara tills din PDF ryms i 200 KB, så att den behåller så mycket kvalitet som möjligt."
+          },
+          {
+            "title": "Ladda ner",
+            "text": "Din mindre PDF är redo att laddas ner direkt. När nedladdningen är klar raderas eventuella kvarvarande filer du laddat upp från vår server."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips och begränsningar",
+        "items": [
+          {
+            "title": "När ska du välja 200 KB",
+            "text": "Bäst för en eller två sidor, till exempel ett CV, ett examensbevis eller ett undertecknat formulär. Välj detta i stället för 100 KB om formuläret tillåter det."
+          },
+          {
+            "title": "Redan tillräckligt liten?",
+            "text": "Om din PDF redan är under 200 KB får du tillbaka den oförändrad."
+          },
+          {
+            "title": "Filstorlek",
+            "text": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
+          },
+          {
+            "title": "Dina filer raderas",
+            "text": "Uppladdade filer krypteras under överföringen och raderas automatiskt från våra servrar inom några timmar."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Vanliga frågor",
+        "items": [
+          {
+            "q": "Kan alla PDF-filer komprimeras till 200 KB?",
+            "a": "Nej. Foton och skannade sidor kan krympa mycket, men text, typsnitt och ritningar går knappt att minska mer. Om din PDF inte kan komma under 200 KB säger vi till och ger dig den minsta versionen vi kunde skapa."
+          },
+          {
+            "q": "Hur många sidor ryms i 200 KB?",
+            "a": "Oftast ungefär två skannade sidor, eller tre med lite text. I PDF-filer från Word eller liknande program ryms ofta många fler."
+          },
+          {
+            "q": "Försämras kvaliteten?",
+            "a": "En eller två skannade sidor är fortfarande lätta att läsa. Mycket liten text och foton kan se något mindre skarpa ut."
+          },
+          {
+            "q": "Vad gör jag om min PDF fortfarande är större än 200 KB?",
+            "a": "Ta bort sidor du inte behöver, eller dela upp PDF-filen och ladda upp delarna var för sig. Att skanna i svartvitt eller i 150 DPI ger också en mycket mindre fil."
+          },
+          {
+            "q": "Är PDF-komprimeraren gratis?",
+            "a": "Ja. PDFConvertMe är helt gratis att använda, utan registrering, utan abonnemang och utan dolda avgifter."
+          },
+          {
+            "q": "Är mina filer säkra och privata?",
+            "a": "Din fil skickas via en krypterad (SSL) anslutning och behandlas automatiskt utan att någon granskar den. Uppladdade filer raderas automatiskt från våra servrar inom några timmar."
+          },
+          {
+            "q": "Finns det en gräns för filstorleken?",
+            "a": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
+          },
+          {
+            "q": "Ändrar komprimeringen min originalfil?",
+            "a": "Nej. Du behåller originalet — komprimeringen påverkar bara den nya kopian du laddar ner, så det finns inget att ångra."
+          }
+        ]
+      }
+    },
+    "compressTo1mb": {
+      "slug": "compress-pdf-to-1mb",
+      "title": "Komprimera PDF till 1 MB — Gratis online",
+      "metaDescription": "Komprimera en PDF till 1 MB eller mindre online, helt gratis. Vi slutar så snart filen ryms, så att den förblir så skarp som möjligt. Ingen installation.",
+      "h1": "Komprimera PDF till 1 MB",
+      "subtitle": "Få din PDF under 1 MB för formulär och e-post, med så liten kvalitetsförlust som möjligt.",
+      "uploader": {
+        "dropText": "Släpp din PDF här eller klicka för att ladda upp",
+        "hint": "Maximal filstorlek: 20 MB · Din fil behandlas säkert",
+        "button": "Komprimera PDF",
+        "converting": "Komprimerar din PDF…",
+        "downloadReady": "Klart! Din komprimerade PDF är redo.",
+        "download": "Ladda ner PDF",
+        "errorGeneric": "Något gick fel under komprimeringen. Försök igen.",
+        "errorFileType": "Välj en PDF-fil.",
+        "errorTooLarge": "Den filen är för stor. Maxstorleken är 20 MB.",
+        "missed": "Mindre än så här gick det inte att göra filen, men den är fortfarande över 1 MB. Prova att ta bort sidor eller dela upp PDF-filen."
+      },
+      "howTo": {
+        "heading": "Så komprimerar du en PDF till 1 MB",
+        "steps": [
+          {
+            "title": "Ladda upp",
+            "text": "Välj PDF-filen du vill komprimera. Dra och släpp den i rutan ovan eller bläddra från din enhet."
+          },
+          {
+            "title": "Starta bearbetningen",
+            "text": "Vi börjar försiktigt och komprimerar mer bara tills din PDF ryms i 1 MB, så att den behåller så mycket kvalitet som möjligt."
+          },
+          {
+            "title": "Ladda ner",
+            "text": "Din mindre PDF är redo att laddas ner direkt. När nedladdningen är klar raderas eventuella kvarvarande filer du laddat upp från vår server."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips och begränsningar",
+        "items": [
+          {
+            "title": "När ska du välja 1 MB",
+            "text": "Bäst för avtal, rapporter och skanningar med flera sidor, och för bilagor som ska öppnas snabbt i mobilen."
+          },
+          {
+            "title": "Redan tillräckligt liten?",
+            "text": "Om din PDF redan är under 1 MB får du tillbaka den oförändrad."
+          },
+          {
+            "title": "Filstorlek",
+            "text": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
+          },
+          {
+            "title": "Dina filer raderas",
+            "text": "Uppladdade filer krypteras under överföringen och raderas automatiskt från våra servrar inom några timmar."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Vanliga frågor",
+        "items": [
+          {
+            "q": "Kan alla PDF-filer komprimeras till 1 MB?",
+            "a": "Nej. Foton och skannade sidor kan krympa mycket, men text, typsnitt och ritningar går knappt att minska mer. Om din PDF inte kan komma under 1 MB säger vi till och ger dig den minsta versionen vi kunde skapa."
+          },
+          {
+            "q": "Hur många sidor ryms i 1 MB?",
+            "a": "Oftast ungefär tio skannade sidor, eller runt fem med klart bättre kvalitet. I PDF-filer från Word eller liknande program ryms ofta dussintals."
+          },
+          {
+            "q": "Försämras kvaliteten?",
+            "a": "Korta skanningar ser nästan likadana ut som förut. Vid tio sidor eller fler kan liten text se något mindre skarp ut."
+          },
+          {
+            "q": "Vad gör jag om min PDF fortfarande är större än 1 MB?",
+            "a": "Ta bort sidor du inte behöver, eller dela upp PDF-filen och ladda upp delarna var för sig. Att skanna i svartvitt eller i 150 DPI ger också en mycket mindre fil."
+          },
+          {
+            "q": "Är PDF-komprimeraren gratis?",
+            "a": "Ja. PDFConvertMe är helt gratis att använda, utan registrering, utan abonnemang och utan dolda avgifter."
+          },
+          {
+            "q": "Är mina filer säkra och privata?",
+            "a": "Din fil skickas via en krypterad (SSL) anslutning och behandlas automatiskt utan att någon granskar den. Uppladdade filer raderas automatiskt från våra servrar inom några timmar."
+          },
+          {
+            "q": "Finns det en gräns för filstorleken?",
+            "a": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
+          },
+          {
+            "q": "Ändrar komprimeringen min originalfil?",
+            "a": "Nej. Du behåller originalet — komprimeringen påverkar bara den nya kopian du laddar ner, så det finns inget att ångra."
           }
         ]
       }

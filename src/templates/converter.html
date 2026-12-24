@@ -33,7 +33,7 @@
             data-msg-filetype="{{uploaderErrorFileType}}"
             data-msg-toolarge="{{uploaderErrorTooLarge}}"
             data-msg-min="{{uploaderErrorMin}}"
-            data-msg-another="{{uploaderConvertAnother}}">
+            data-msg-another="{{uploaderConvertAnother}}"{{targetAttrs}}>
         <label id="dropZone" class="drop-zone" for="fileInput">
           <span class="drop-icon" aria-hidden="true">⬆️</span>
           <span class="drop-text">{{uploaderDropText}}</span>
@@ -51,6 +51,8 @@
       <script type="application/json" id="errorCopy">{{errorCopy}}</script>
       <p class="trust-note">{{trustNote}}</p>
     </section>
+
+    {{sizeLinks}}
 
     <section class="how-to">
       <h2>{{howToHeading}}</h2>

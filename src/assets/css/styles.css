@@ -648,3 +648,9 @@ input:focus-visible, .drop-zone:focus-within {
   .nav-dropbtn, .main-nav > a, .lang-btn { min-height: 44px; }
   .nav-menu a, .lang-mega a, .nav-mega a { min-height: 44px; align-items: center; white-space: normal; }
 }
+
+/* Links between the exact-size compression pages */
+.size-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.6rem; margin: 1.5rem 0 0; }
+.size-links h2 { flex-basis: 100%; margin: 0; font-size: 1rem; text-align: center; }
+.chip { padding: 0.65rem 1rem; border: 1px solid var(--border); border-radius: 999px; background: #fff; color: inherit; font-size: 0.95rem; text-decoration: none; }
+.chip:hover, .chip:focus-visible { border-color: currentColor; }

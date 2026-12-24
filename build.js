@@ -51,6 +51,11 @@ const config = {
     { id: "splitPdf", template: "converter.html", type: "converter", category: "edit", endpoint: "/api/split-pdf", ext: "zip", downloadEvent: "split_pdf_download", inputAccept: "application/pdf,.pdf", acceptExt: "pdf", locales: ["en", "ru", "tr", "kk", "uz", "es", "pt", "fr", "de", "pl", "id", "vi", "it", "nl", "ro", "sv", "zh-hans", "zh-hant"] },
     { id: "deletePdfPages", template: "converter.html", type: "converter", category: "edit", endpoint: "/api/edit?op=delete", ext: "pdf", downloadEvent: "delete_pages_download", inputAccept: "application/pdf,.pdf", acceptExt: "pdf", param: "pages", locales: ["en", "ru", "tr", "kk", "uz", "es", "pt", "fr", "de", "pl", "id", "vi", "it", "nl", "ro", "sv", "zh-hans", "zh-hant"] },
     { id: "compressPdf", template: "converter.html", type: "converter", category: "edit", endpoint: "/api/edit?op=compress", ext: "pdf", downloadEvent: "compress_pdf_download", inputAccept: "application/pdf,.pdf", acceptExt: "pdf", locales: ["en", "ru", "tr", "kk", "uz", "es", "pt", "fr", "de", "pl", "id", "vi", "it", "nl", "ro", "sv", "zh-hans", "zh-hant"] },
+    // Landing pages for one exact size: linked from the homepage and from each
+    // other, but left out of menus, footer and "related tools".
+    { id: "compressTo100kb", template: "converter.html", type: "converter", category: "edit", inMenus: false, targetKb: 100, endpoint: "/api/edit?op=compress&target=100", ext: "pdf", downloadEvent: "compress_pdf_100kb_download", inputAccept: "application/pdf,.pdf", acceptExt: "pdf" },
+    { id: "compressTo200kb", template: "converter.html", type: "converter", category: "edit", inMenus: false, targetKb: 200, endpoint: "/api/edit?op=compress&target=200", ext: "pdf", downloadEvent: "compress_pdf_200kb_download", inputAccept: "application/pdf,.pdf", acceptExt: "pdf" },
+    { id: "compressTo1mb", template: "converter.html", type: "converter", category: "edit", inMenus: false, targetKb: 1000, endpoint: "/api/edit?op=compress&target=1000", ext: "pdf", downloadEvent: "compress_pdf_1mb_download", inputAccept: "application/pdf,.pdf", acceptExt: "pdf" },
     { id: "rotatePdf", template: "converter.html", type: "converter", category: "edit", endpoint: "/api/edit?op=rotate", ext: "pdf", downloadEvent: "rotate_pdf_download", inputAccept: "application/pdf,.pdf", acceptExt: "pdf", param: "angle", locales: ["en", "ru", "tr", "kk", "uz", "es", "pt", "fr", "de", "pl", "id", "vi", "it", "nl", "ro", "sv", "zh-hans", "zh-hant"] },
     { id: "flattenPdf", template: "converter.html", type: "converter", category: "edit", endpoint: "/api/edit?op=flatten", ext: "pdf", downloadEvent: "flatten_pdf_download", inputAccept: "application/pdf,.pdf", acceptExt: "pdf", locales: ["en", "ru", "tr", "kk", "uz", "es", "pt", "fr", "de", "pl", "id", "vi", "it", "nl", "ro", "sv", "zh-hans", "zh-hant"] },
     { id: "extractPages", template: "converter.html", type: "converter", category: "edit", endpoint: "/api/edit?op=extract", ext: "pdf", downloadEvent: "extract_pages_download", inputAccept: "application/pdf,.pdf", acceptExt: "pdf", param: "pages", locales: ["en", "ru", "tr", "kk", "uz", "es", "pt", "fr", "de", "pl", "id", "vi", "it", "nl", "ro", "sv", "zh-hans", "zh-hant"] },
@@ -120,9 +125,10 @@ function toolHref(locale, pageId) {
   return urlPath(config.defaultLocale, d.pages[pageId].slug || "");
 }
 
-// All converter pages, in config order.
+// All converter pages, in config order, and the ones listed in menus.
 const toolPages = config.pages.filter((p) => p.type === "converter");
-const toolIcons = { pdfToExcel: "📊", pdfToWord: "📝", pdfToPpt: "📽️", jpgToPdf: "🖼️", pngToPdf: "🖼️", mdToPdf: "📑", textToPdf: "📄", pdfToText: "🔤", pdfToAutocad: "📐", mergePdf: "🔗", splitPdf: "✂️", deletePdfPages: "🗑️", compressPdf: "🗜️", rotatePdf: "🔄", flattenPdf: "📃", extractPages: "🔖", watermarkPdf: "💧", addPageNumbers: "#️⃣", pdfToJpg: "🖼️", pdfToPng: "🖼️", extractImages: "🏞️", protectPdf: "🔒", unlockPdf: "🔓" };
+const menuPages = toolPages.filter((p) => p.inMenus !== false);
+const toolIcons = { pdfToExcel: "📊", pdfToWord: "📝", pdfToPpt: "📽️", jpgToPdf: "🖼️", pngToPdf: "🖼️", mdToPdf: "📑", textToPdf: "📄", pdfToText: "🔤", pdfToAutocad: "📐", mergePdf: "🔗", splitPdf: "✂️", deletePdfPages: "🗑️", compressPdf: "🗜️", compressTo100kb: "🗜️", compressTo200kb: "🗜️", compressTo1mb: "🗜️", rotatePdf: "🔄", flattenPdf: "📃", extractPages: "🔖", watermarkPdf: "💧", addPageNumbers: "#️⃣", pdfToJpg: "🖼️", pdfToPng: "🖼️", extractImages: "🏞️", protectPdf: "🔒", unlockPdf: "🔓" };
 // Category of a tool id ("convert" | "edit" | "security"), used to colour-code icon tiles.
 const categoryOf = (id) => { const c = config.pages.find((p) => p.id === id); return (c && c.category) || "convert"; };
 
@@ -131,7 +137,7 @@ const toolGroups = [
   { key: "convertFrom", ids: ["pdfToExcel", "pdfToWord", "pdfToPpt", "pdfToText", "pdfToAutocad", "pdfToJpg", "pdfToPng", "extractImages"] },
   { key: "convertTo", ids: ["jpgToPdf", "pngToPdf", "mdToPdf", "textToPdf"] },
   { key: "organize", ids: ["mergePdf", "splitPdf", "deletePdfPages", "extractPages", "addPageNumbers", "rotatePdf"] },
-  { key: "optimize", ids: ["compressPdf"] },
+  { key: "optimize", ids: ["compressPdf", "compressTo100kb", "compressTo200kb", "compressTo1mb"] },
   { key: "edit", ids: ["watermarkPdf", "flattenPdf"] },
   { key: "security", ids: ["protectPdf", "unlockPdf"] }
 ];
@@ -143,7 +149,7 @@ const suggestByExt = {
 };
 // <a> links to the tools in `category` available in `locale` (labelled locally).
 function toolLinksFor(locale, t, category) {
-  return toolPages
+  return menuPages
     .filter((p) => (p.category || "convert") === category && pageLocales(p).includes(locale))
     .map(
       (p) =>
@@ -152,7 +158,7 @@ function toolLinksFor(locale, t, category) {
 }
 // Same, but each link is prefixed with the tool's icon (for header dropdowns).
 function navLinksFor(locale, t, category) {
-  return toolPages
+  return menuPages
     .filter((p) => (p.category || "convert") === category && pageLocales(p).includes(locale))
     .map(
       (p) =>
@@ -166,7 +172,7 @@ const flags = { en: "🇬🇧", ru: "🇷🇺", tr: "🇹🇷", kk: "🇰🇿", 
 // each listing its tools (with icons) that exist in this locale.
 function allToolsMenu(locale, t) {
   const section = ([cat, label]) => {
-    const items = toolPages
+    const items = menuPages
       .filter((p) => (p.category || "convert") === cat && pageLocales(p).includes(locale))
       .map(
         (p) =>
@@ -235,12 +241,25 @@ function navGroup(locale, t, category, label) {
   };
 }
 
+// Links between Compress PDF and its exact-size pages.
+const sizePages = toolPages.filter((p) => p.targetKb);
+function sizeLinks(locale, t, currentId) {
+  if (currentId !== "compressPdf" && !sizePages.some((p) => p.id === currentId)) return "";
+  const links = ["compressPdf", ...sizePages.map((p) => p.id)]
+    .filter((id) => id !== currentId)
+    .map((id) => `<a class="chip" href="${toolHref(locale, id)}">${t.nav[id]}</a>`);
+  return `<nav class="size-links" aria-label="${t.common.exactSizes}">
+      <h2>${t.common.exactSizes}</h2>
+      ${links.join("\n      ")}
+    </nav>`;
+}
+
 // "Related tools" section: 3 other tools (cyclic from the current one),
 // localized, linking to the same-language pages. Card text reuses the hub's
 // localized tool names/descriptions. Returns "" if none are available.
 function relatedSection(locale, t, currentId) {
-  const order = toolPages.map((p) => p.id);
-  const idx = order.indexOf(currentId);
+  const order = menuPages.map((p) => p.id);
+  const idx = order.indexOf(order.includes(currentId) ? currentId : "compressPdf");
   const cards = [];
   for (let i = 1; i < order.length && cards.length < 6; i++) {
     const id = order[(idx + i) % order.length];
@@ -519,6 +538,10 @@ for (const locale of config.locales) {
       ctx.relatedSection = relatedSection(locale, t, page.id);
       ctx.endpoint = page.endpoint;
       ctx.localToolsHref = localToolsHref;
+      ctx.targetAttrs = page.targetKb
+        ? `\n            data-target-bytes="${page.targetKb * 1000}"\n            data-msg-missed="${pdata.uploader.missed}"`
+        : "";
+      ctx.sizeLinks = sizeLinks(locale, t, page.id);
       ctx.downloadExt = page.ext;
       ctx.downloadEvent = page.downloadEvent;
       ctx.inputAccept = page.inputAccept;
@@ -580,7 +603,7 @@ for (const locale of config.locales) {
         ? `<section class="tips">
       <h2>${pdata.tips.heading}</h2>
       <ul class="tips-list">
-        ${pdata.tips.items.map((u) => `<li>${u.title ? `<strong>${u.title}:</strong> ` : ""}${u.text}</li>`).join("\n        ")}
+        ${pdata.tips.items.map((u) => `<li>${u.title ? `<strong>${u.title}${/[?？]$/.test(u.title) ? "" : ":"}</strong> ` : ""}${u.text}</li>`).join("\n        ")}
       </ul>
     </section>`
         : "";

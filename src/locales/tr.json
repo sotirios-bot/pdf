@@ -33,7 +33,10 @@
     "pdfToPng": "PDF'ten PNG'ye",
     "extractImages": "Görsel Çıkarma",
     "protectPdf": "PDF Koru",
-    "unlockPdf": "PDF Kilidini Aç"
+    "unlockPdf": "PDF Kilidini Aç",
+    "compressTo100kb": "PDF'i 100 KB Boyutuna Sıkıştır",
+    "compressTo200kb": "PDF'i 200 KB Boyutuna Sıkıştır",
+    "compressTo1mb": "PDF'i 1 MB Boyutuna Sıkıştır"
   },
   "footer": {
     "rights": "Tüm hakları saklıdır.",
@@ -61,7 +64,8 @@
       "badPages": "Bu sayfalar PDF'te yok. Lütfen numaraları kontrol edin.",
       "allPages": "Bu işlem tüm sayfaları silerdi. En az bir sayfa bırakın.",
       "tooLarge": "Bu dosya sunucumuz için çok büyük. Daha küçük bir dosya deneyin."
-    }
+    },
+    "exactSizes": "Belirli bir boyuta sıkıştır"
   },
   "meta": {
     "manifestDescription": "PDF'yi ücretsiz Excel'e dönüştürün — hızlı, çevrimiçi ve güvenli.",
@@ -155,6 +159,24 @@
           "id": "compressPdf",
           "name": "PDF Sıkıştır",
           "description": "Bir PDF belgesinin dosya boyutunu küçültün.",
+          "badge": ""
+        },
+        {
+          "id": "compressTo100kb",
+          "name": "PDF'i 100 KB Boyutuna Sıkıştır",
+          "description": "100 KB sınırı olan yükleme formları için.",
+          "badge": ""
+        },
+        {
+          "id": "compressTo200kb",
+          "name": "PDF'i 200 KB Boyutuna Sıkıştır",
+          "description": "200 KB sınırı olan yükleme formları için.",
+          "badge": ""
+        },
+        {
+          "id": "compressTo1mb",
+          "name": "PDF'i 1 MB Boyutuna Sıkıştır",
+          "description": "1 MB sınırı olan yükleme formları için.",
           "badge": ""
         },
         {
@@ -3897,6 +3919,288 @@
           {
             "title": "Dosyalarınız silinir",
             "text": "Yüklenen dosyalar aktarım sırasında şifrelenir ve birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+          }
+        ]
+      }
+    },
+    "compressTo100kb": {
+      "slug": "compress-pdf-to-100kb",
+      "title": "PDF'i 100 KB Boyutuna Sıkıştır — Ücretsiz Çevrimiçi",
+      "metaDescription": "PDF'i çevrimiçi ve ücretsiz olarak 100 KB veya altına sıkıştırın. Dosya sığdığı anda dururuz, böylece netlik korunur. Kurulum ve kayıt gerekmez.",
+      "h1": "PDF'i 100 KB Boyutuna Sıkıştır",
+      "subtitle": "Yükleme formları ve e-posta için PDF'inizi en az kalite kaybıyla 100 KB altına indirin.",
+      "uploader": {
+        "dropText": "PDF'i buraya bırakın veya yüklemek için tıklayın",
+        "hint": "Maksimum dosya boyutu: 20 MB · Dosyanız güvenli bir şekilde işlenir",
+        "button": "PDF'i Sıkıştır",
+        "converting": "PDF'iniz sıkıştırılıyor…",
+        "downloadReady": "Tamamlandı! Sıkıştırılan PDF'iniz hazır.",
+        "download": "PDF İndir",
+        "errorGeneric": "Sıkıştırma sırasında bir hata oluştu. Lütfen tekrar deneyin.",
+        "errorFileType": "Lütfen bir PDF dosyası seçin.",
+        "errorTooLarge": "Bu dosya çok büyük. Maksimum boyut 20 MB'dir.",
+        "missed": "Dosyayı bundan daha fazla küçültemedik, ancak hâlâ 100 KB üzerinde. Sayfa silmeyi veya PDF'i bölmeyi deneyin."
+      },
+      "howTo": {
+        "heading": "PDF 100 KB boyutuna nasıl sıkıştırılır",
+        "steps": [
+          {
+            "title": "Yükleyin",
+            "text": "Sıkıştırmak istediğiniz PDF dosyasını seçin. Onu yukarıdaki kutuya sürükleyip bırakın veya cihazınızdan göz atın."
+          },
+          {
+            "title": "İşlemeye başlayın",
+            "text": "Hafif sıkıştırmayla başlar, yalnızca PDF 100 KB sınırına sığana kadar artırırız. Böylece kalite olabildiğince korunur."
+          },
+          {
+            "title": "İndirin",
+            "text": "Daha küçük PDF'iniz hemen indirilmeye hazır olacak. İndirme tamamlandıktan sonra, yüklediğiniz kalan tüm dosyalar sunucumuzdan silinecektir."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "İpuçları ve sınırlamalar",
+        "items": [
+          {
+            "title": "100 KB ne zaman seçilmeli",
+            "text": "Yükleme sınırı çok katı olduğunda kimlik, sertifika veya tek sayfalık form gibi tek bir belge için en uygunudur."
+          },
+          {
+            "title": "Dosya zaten yeterince küçük mü?",
+            "text": "PDF'iniz zaten 100 KB altındaysa size değişmeden geri verilir."
+          },
+          {
+            "title": "Dosya boyutu",
+            "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+          },
+          {
+            "title": "Dosyalarınız silinir",
+            "text": "Yüklenen dosyalar aktarım sırasında şifrelenir ve birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Sıkça Sorulan Sorular",
+        "items": [
+          {
+            "q": "Her PDF 100 KB boyutuna sıkıştırılabilir mi?",
+            "a": "Hayır. Fotoğraflar ve taranmış sayfalar çok küçülebilir, ancak metin, yazı tipleri ve çizimler pek küçülmez. PDF'iniz 100 KB altına inemezse bunu size söyler ve elde edebildiğimiz en küçük sürümü veririz."
+          },
+          {
+            "q": "100 KB içine kaç sayfa sığar?",
+            "a": "Genellikle bir, bazen iki taranmış sayfa. Word veya benzeri bir programda hazırlanan PDF'lere çoğu zaman birkaç sayfa sığar, çünkü metin az yer kaplar."
+          },
+          {
+            "q": "Kalite düşer mi?",
+            "a": "Taranmış bir sayfa okunaklı kalır, ancak fotoğraflar ve küçük yazılar yumuşar. Göndermeden önce sonucu kontrol edin."
+          },
+          {
+            "q": "PDF'im hâlâ 100 KB üzerindeyse ne yapmalıyım?",
+            "a": "Gereksiz sayfaları silin veya PDF'i bölüp parçaları ayrı ayrı yükleyin. Siyah beyaz ya da 150 DPI taramak da çok daha küçük bir dosya sağlar."
+          },
+          {
+            "q": "PDF sıkıştırıcı ücretsiz mi?",
+            "a": "Evet. PDFConvertMe, kayıt yaptırmadan, abonelik yapmadan ve gizli ücret almadan tamamen ücretsizdir."
+          },
+          {
+            "q": "Dosyalarım güvenli ve özel mi?",
+            "a": "Dosyanız şifrelenmiş (SSL) bağlantı üzerinden gönderilir ve kimse tarafından gözden geçirilmeden otomatik olarak işlenir. Yüklenen dosyalar birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+          },
+          {
+            "q": "Dosya boyutu sınırı var mı?",
+            "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+          },
+          {
+            "q": "Sıkıştırmak orijinal dosyamı değiştirir mi?",
+            "a": "Hayır. Orijinaliniz sizde kalır — sıkıştırma yalnızca indirdiğiniz yeni kopyayı etkiler, yani geri alınacak bir şey yoktur."
+          }
+        ]
+      }
+    },
+    "compressTo200kb": {
+      "slug": "compress-pdf-to-200kb",
+      "title": "PDF'i 200 KB Boyutuna Sıkıştır — Ücretsiz Çevrimiçi",
+      "metaDescription": "PDF'i çevrimiçi ve ücretsiz olarak 200 KB veya altına sıkıştırın. Dosya sığdığı anda dururuz, böylece netlik korunur. Kurulum ve kayıt gerekmez.",
+      "h1": "PDF'i 200 KB Boyutuna Sıkıştır",
+      "subtitle": "Yükleme formları ve e-posta için PDF'inizi en az kalite kaybıyla 200 KB altına indirin.",
+      "uploader": {
+        "dropText": "PDF'i buraya bırakın veya yüklemek için tıklayın",
+        "hint": "Maksimum dosya boyutu: 20 MB · Dosyanız güvenli bir şekilde işlenir",
+        "button": "PDF'i Sıkıştır",
+        "converting": "PDF'iniz sıkıştırılıyor…",
+        "downloadReady": "Tamamlandı! Sıkıştırılan PDF'iniz hazır.",
+        "download": "PDF İndir",
+        "errorGeneric": "Sıkıştırma sırasında bir hata oluştu. Lütfen tekrar deneyin.",
+        "errorFileType": "Lütfen bir PDF dosyası seçin.",
+        "errorTooLarge": "Bu dosya çok büyük. Maksimum boyut 20 MB'dir.",
+        "missed": "Dosyayı bundan daha fazla küçültemedik, ancak hâlâ 200 KB üzerinde. Sayfa silmeyi veya PDF'i bölmeyi deneyin."
+      },
+      "howTo": {
+        "heading": "PDF 200 KB boyutuna nasıl sıkıştırılır",
+        "steps": [
+          {
+            "title": "Yükleyin",
+            "text": "Sıkıştırmak istediğiniz PDF dosyasını seçin. Onu yukarıdaki kutuya sürükleyip bırakın veya cihazınızdan göz atın."
+          },
+          {
+            "title": "İşlemeye başlayın",
+            "text": "Hafif sıkıştırmayla başlar, yalnızca PDF 200 KB sınırına sığana kadar artırırız. Böylece kalite olabildiğince korunur."
+          },
+          {
+            "title": "İndirin",
+            "text": "Daha küçük PDF'iniz hemen indirilmeye hazır olacak. İndirme tamamlandıktan sonra, yüklediğiniz kalan tüm dosyalar sunucumuzdan silinecektir."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "İpuçları ve sınırlamalar",
+        "items": [
+          {
+            "title": "200 KB ne zaman seçilmeli",
+            "text": "Özgeçmiş, diploma veya imzalı form gibi bir iki sayfa için en uygunudur. Form izin veriyorsa 100 KB yerine bunu seçin."
+          },
+          {
+            "title": "Dosya zaten yeterince küçük mü?",
+            "text": "PDF'iniz zaten 200 KB altındaysa size değişmeden geri verilir."
+          },
+          {
+            "title": "Dosya boyutu",
+            "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+          },
+          {
+            "title": "Dosyalarınız silinir",
+            "text": "Yüklenen dosyalar aktarım sırasında şifrelenir ve birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Sıkça Sorulan Sorular",
+        "items": [
+          {
+            "q": "Her PDF 200 KB boyutuna sıkıştırılabilir mi?",
+            "a": "Hayır. Fotoğraflar ve taranmış sayfalar çok küçülebilir, ancak metin, yazı tipleri ve çizimler pek küçülmez. PDF'iniz 200 KB altına inemezse bunu size söyler ve elde edebildiğimiz en küçük sürümü veririz."
+          },
+          {
+            "q": "200 KB içine kaç sayfa sığar?",
+            "a": "Genellikle yaklaşık iki taranmış sayfa, metin azsa üç sayfa. Word veya benzeri bir programda hazırlanan PDF'lere çoğu zaman çok daha fazlası sığar."
+          },
+          {
+            "q": "Kalite düşer mi?",
+            "a": "Bir iki taranmış sayfa kolayca okunur. Çok küçük yazılar ve fotoğraflar biraz daha yumuşak görünebilir."
+          },
+          {
+            "q": "PDF'im hâlâ 200 KB üzerindeyse ne yapmalıyım?",
+            "a": "Gereksiz sayfaları silin veya PDF'i bölüp parçaları ayrı ayrı yükleyin. Siyah beyaz ya da 150 DPI taramak da çok daha küçük bir dosya sağlar."
+          },
+          {
+            "q": "PDF sıkıştırıcı ücretsiz mi?",
+            "a": "Evet. PDFConvertMe, kayıt yaptırmadan, abonelik yapmadan ve gizli ücret almadan tamamen ücretsizdir."
+          },
+          {
+            "q": "Dosyalarım güvenli ve özel mi?",
+            "a": "Dosyanız şifrelenmiş (SSL) bağlantı üzerinden gönderilir ve kimse tarafından gözden geçirilmeden otomatik olarak işlenir. Yüklenen dosyalar birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+          },
+          {
+            "q": "Dosya boyutu sınırı var mı?",
+            "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+          },
+          {
+            "q": "Sıkıştırmak orijinal dosyamı değiştirir mi?",
+            "a": "Hayır. Orijinaliniz sizde kalır — sıkıştırma yalnızca indirdiğiniz yeni kopyayı etkiler, yani geri alınacak bir şey yoktur."
+          }
+        ]
+      }
+    },
+    "compressTo1mb": {
+      "slug": "compress-pdf-to-1mb",
+      "title": "PDF'i 1 MB Boyutuna Sıkıştır — Ücretsiz Çevrimiçi",
+      "metaDescription": "PDF'i çevrimiçi ve ücretsiz olarak 1 MB veya altına sıkıştırın. Dosya sığdığı anda dururuz, böylece netlik korunur. Kurulum ve kayıt gerekmez.",
+      "h1": "PDF'i 1 MB Boyutuna Sıkıştır",
+      "subtitle": "Yükleme formları ve e-posta için PDF'inizi en az kalite kaybıyla 1 MB altına indirin.",
+      "uploader": {
+        "dropText": "PDF'i buraya bırakın veya yüklemek için tıklayın",
+        "hint": "Maksimum dosya boyutu: 20 MB · Dosyanız güvenli bir şekilde işlenir",
+        "button": "PDF'i Sıkıştır",
+        "converting": "PDF'iniz sıkıştırılıyor…",
+        "downloadReady": "Tamamlandı! Sıkıştırılan PDF'iniz hazır.",
+        "download": "PDF İndir",
+        "errorGeneric": "Sıkıştırma sırasında bir hata oluştu. Lütfen tekrar deneyin.",
+        "errorFileType": "Lütfen bir PDF dosyası seçin.",
+        "errorTooLarge": "Bu dosya çok büyük. Maksimum boyut 20 MB'dir.",
+        "missed": "Dosyayı bundan daha fazla küçültemedik, ancak hâlâ 1 MB üzerinde. Sayfa silmeyi veya PDF'i bölmeyi deneyin."
+      },
+      "howTo": {
+        "heading": "PDF 1 MB boyutuna nasıl sıkıştırılır",
+        "steps": [
+          {
+            "title": "Yükleyin",
+            "text": "Sıkıştırmak istediğiniz PDF dosyasını seçin. Onu yukarıdaki kutuya sürükleyip bırakın veya cihazınızdan göz atın."
+          },
+          {
+            "title": "İşlemeye başlayın",
+            "text": "Hafif sıkıştırmayla başlar, yalnızca PDF 1 MB sınırına sığana kadar artırırız. Böylece kalite olabildiğince korunur."
+          },
+          {
+            "title": "İndirin",
+            "text": "Daha küçük PDF'iniz hemen indirilmeye hazır olacak. İndirme tamamlandıktan sonra, yüklediğiniz kalan tüm dosyalar sunucumuzdan silinecektir."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "İpuçları ve sınırlamalar",
+        "items": [
+          {
+            "title": "1 MB ne zaman seçilmeli",
+            "text": "Sözleşmeler, raporlar ve çok sayfalı taramalar ile telefonda hızlı açılması gereken e-posta ekleri için en uygunudur."
+          },
+          {
+            "title": "Dosya zaten yeterince küçük mü?",
+            "text": "PDF'iniz zaten 1 MB altındaysa size değişmeden geri verilir."
+          },
+          {
+            "title": "Dosya boyutu",
+            "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+          },
+          {
+            "title": "Dosyalarınız silinir",
+            "text": "Yüklenen dosyalar aktarım sırasında şifrelenir ve birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Sıkça Sorulan Sorular",
+        "items": [
+          {
+            "q": "Her PDF 1 MB boyutuna sıkıştırılabilir mi?",
+            "a": "Hayır. Fotoğraflar ve taranmış sayfalar çok küçülebilir, ancak metin, yazı tipleri ve çizimler pek küçülmez. PDF'iniz 1 MB altına inemezse bunu size söyler ve elde edebildiğimiz en küçük sürümü veririz."
+          },
+          {
+            "q": "1 MB içine kaç sayfa sığar?",
+            "a": "Genellikle yaklaşık on taranmış sayfa, belirgin şekilde daha iyi kaliteyle beş sayfa kadar. Word veya benzeri bir programda hazırlanan PDF'lere çoğu zaman onlarca sayfa sığar."
+          },
+          {
+            "q": "Kalite düşer mi?",
+            "a": "Kısa taramalar neredeyse eskisi gibi görünür. On veya daha fazla sayfada küçük yazılar biraz daha yumuşak görünebilir."
+          },
+          {
+            "q": "PDF'im hâlâ 1 MB üzerindeyse ne yapmalıyım?",
+            "a": "Gereksiz sayfaları silin veya PDF'i bölüp parçaları ayrı ayrı yükleyin. Siyah beyaz ya da 150 DPI taramak da çok daha küçük bir dosya sağlar."
+          },
+          {
+            "q": "PDF sıkıştırıcı ücretsiz mi?",
+            "a": "Evet. PDFConvertMe, kayıt yaptırmadan, abonelik yapmadan ve gizli ücret almadan tamamen ücretsizdir."
+          },
+          {
+            "q": "Dosyalarım güvenli ve özel mi?",
+            "a": "Dosyanız şifrelenmiş (SSL) bağlantı üzerinden gönderilir ve kimse tarafından gözden geçirilmeden otomatik olarak işlenir. Yüklenen dosyalar birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+          },
+          {
+            "q": "Dosya boyutu sınırı var mı?",
+            "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+          },
+          {
+            "q": "Sıkıştırmak orijinal dosyamı değiştirir mi?",
+            "a": "Hayır. Orijinaliniz sizde kalır — sıkıştırma yalnızca indirdiğiniz yeni kopyayı etkiler, yani geri alınacak bir şey yoktur."
           }
         ]
       }

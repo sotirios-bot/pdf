@@ -33,7 +33,10 @@
     "pdfToPng": "PDF sang PNG",
     "extractImages": "Trích xuất ảnh",
     "protectPdf": "Bảo vệ PDF",
-    "unlockPdf": "Mở khóa PDF"
+    "unlockPdf": "Mở khóa PDF",
+    "compressTo100kb": "Nén PDF xuống 100 KB",
+    "compressTo200kb": "Nén PDF xuống 200 KB",
+    "compressTo1mb": "Nén PDF xuống 1 MB"
   },
   "footer": {
     "rights": "Bảo lưu mọi quyền.",
@@ -61,7 +64,8 @@
       "badPages": "Các trang đó không có trong PDF này. Vui lòng kiểm tra số trang.",
       "allPages": "Như vậy sẽ xóa hết các trang. Hãy giữ lại ít nhất một trang.",
       "tooLarge": "Tệp này quá lớn đối với máy chủ của chúng tôi. Vui lòng thử tệp nhỏ hơn."
-    }
+    },
+    "exactSizes": "Nén xuống dung lượng chính xác"
   },
   "meta": {
     "manifestDescription": "Chuyển đổi PDF sang Excel miễn phí – nhanh chóng, trực tuyến và an toàn.",
@@ -155,6 +159,24 @@
           "id": "compressPdf",
           "name": "Nén PDF",
           "description": "Giảm kích thước tệp của tài liệu PDF.",
+          "badge": ""
+        },
+        {
+          "id": "compressTo100kb",
+          "name": "Nén PDF xuống 100 KB",
+          "description": "Cho biểu mẫu giới hạn 100 KB.",
+          "badge": ""
+        },
+        {
+          "id": "compressTo200kb",
+          "name": "Nén PDF xuống 200 KB",
+          "description": "Cho biểu mẫu giới hạn 200 KB.",
+          "badge": ""
+        },
+        {
+          "id": "compressTo1mb",
+          "name": "Nén PDF xuống 1 MB",
+          "description": "Cho biểu mẫu giới hạn 1 MB.",
           "badge": ""
         },
         {
@@ -3727,6 +3749,288 @@
           {
             "title": "Tệp của bạn được xóa",
             "text": "Các tệp đã tải lên được mã hóa khi truyền và tự động xóa khỏi máy chủ của chúng tôi trong vài giờ."
+          }
+        ]
+      }
+    },
+    "compressTo100kb": {
+      "slug": "compress-pdf-to-100kb",
+      "title": "Nén PDF xuống 100 KB — Miễn phí trực tuyến",
+      "metaDescription": "Nén PDF xuống 100 KB hoặc nhỏ hơn, trực tuyến và miễn phí. Chúng tôi dừng ngay khi tệp đủ nhỏ để giữ độ rõ nét tối đa. Không cần cài đặt hay đăng ký.",
+      "h1": "Nén PDF xuống 100 KB",
+      "subtitle": "Đưa PDF xuống dưới 100 KB để gửi biểu mẫu và email, với chất lượng giảm ít nhất có thể.",
+      "uploader": {
+        "dropText": "Thả tệp PDF của bạn vào đây hoặc nhấp để tải lên",
+        "hint": "Kích thước tệp tối đa: 20 MB · Tệp của bạn được xử lý an toàn",
+        "button": "Nén PDF",
+        "converting": "Đang nén PDF của bạn…",
+        "downloadReady": "Xong! PDF đã nén của bạn đã sẵn sàng.",
+        "download": "Tải xuống PDF",
+        "errorGeneric": "Đã xảy ra lỗi khi nén. Vui lòng thử lại.",
+        "errorFileType": "Vui lòng chọn một tệp PDF.",
+        "errorTooLarge": "Tệp đó quá lớn. Kích thước tối đa là 20 MB.",
+        "missed": "Đây là mức nhỏ nhất chúng tôi có thể tạo, nhưng tệp vẫn lớn hơn 100 KB. Hãy thử xóa bớt trang hoặc tách PDF."
+      },
+      "howTo": {
+        "heading": "Cách nén PDF xuống 100 KB",
+        "steps": [
+          {
+            "title": "Tải lên",
+            "text": "Chọn tệp PDF bạn muốn nén. Kéo và thả vào ô bên trên hoặc duyệt từ thiết bị của bạn."
+          },
+          {
+            "title": "Bắt đầu xử lý",
+            "text": "Chúng tôi bắt đầu bằng mức nén nhẹ và chỉ tăng dần đến khi PDF vừa trong 100 KB, nhờ đó giữ được chất lượng tốt nhất có thể."
+          },
+          {
+            "title": "Tải xuống",
+            "text": "Tệp PDF nhỏ hơn của bạn sẽ sẵn sàng tải xuống ngay lập tức. Sau khi tải xuống hoàn tất, mọi tệp còn lại bạn đã tải lên sẽ bị xóa khỏi máy chủ của chúng tôi."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Mẹo và hạn chế",
+        "items": [
+          {
+            "title": "Khi nào nên chọn 100 KB",
+            "text": "Phù hợp nhất cho một tài liệu duy nhất như giấy tờ tùy thân, chứng chỉ hoặc biểu mẫu một trang, khi giới hạn tải lên rất chặt."
+          },
+          {
+            "title": "Tệp đã đủ nhỏ?",
+            "text": "Nếu PDF đã dưới 100 KB, bạn nhận lại tệp nguyên vẹn."
+          },
+          {
+            "title": "Kích thước tệp",
+            "text": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
+          },
+          {
+            "title": "Tệp của bạn được xóa",
+            "text": "Các tệp đã tải lên được mã hóa khi truyền và tự động xóa khỏi máy chủ của chúng tôi trong vài giờ."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Câu hỏi thường gặp",
+        "items": [
+          {
+            "q": "Có phải PDF nào cũng nén được xuống 100 KB không?",
+            "a": "Không. Ảnh và trang quét có thể giảm nhiều, nhưng chữ, phông chữ và hình vẽ hầu như không giảm thêm được. Nếu PDF không thể xuống dưới 100 KB, chúng tôi sẽ báo và đưa bạn bản nhỏ nhất có thể tạo."
+          },
+          {
+            "q": "100 KB chứa được bao nhiêu trang?",
+            "a": "Thường là một trang quét, đôi khi hai trang. PDF tạo từ Word hoặc phần mềm tương tự thường chứa được vài trang vì chữ chiếm ít dung lượng."
+          },
+          {
+            "q": "Chất lượng có giảm không?",
+            "a": "Một trang quét vẫn đọc được, nhưng ảnh và chữ nhỏ sẽ kém nét hơn. Hãy kiểm tra kết quả trước khi gửi."
+          },
+          {
+            "q": "Nếu PDF vẫn lớn hơn 100 KB thì sao?",
+            "a": "Hãy xóa những trang không cần, hoặc tách PDF và tải từng phần lên. Quét đen trắng hoặc ở 150 DPI cũng cho tệp nhỏ hơn nhiều."
+          },
+          {
+            "q": "Công cụ nén PDF có miễn phí không?",
+            "a": "Có. PDFConvertMe hoàn toàn miễn phí sử dụng, không cần đăng ký, không cần đăng ký thuê bao và không có phí ẩn."
+          },
+          {
+            "q": "Tệp của tôi có an toàn và riêng tư không?",
+            "a": "Tệp của bạn được gửi qua kết nối được mã hóa (SSL) và được xử lý tự động mà không có ai xem xét. Các tệp đã tải lên được tự động xóa khỏi máy chủ của chúng tôi trong vòng vài giờ."
+          },
+          {
+            "q": "Có giới hạn kích thước tệp không?",
+            "a": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
+          },
+          {
+            "q": "Nén có thay đổi tệp gốc của tôi không?",
+            "a": "Không. Bạn vẫn giữ bản gốc — việc nén chỉ ảnh hưởng đến bản sao mới bạn tải về, nên không có gì phải hoàn tác."
+          }
+        ]
+      }
+    },
+    "compressTo200kb": {
+      "slug": "compress-pdf-to-200kb",
+      "title": "Nén PDF xuống 200 KB — Miễn phí trực tuyến",
+      "metaDescription": "Nén PDF xuống 200 KB hoặc nhỏ hơn, trực tuyến và miễn phí. Chúng tôi dừng ngay khi tệp đủ nhỏ để giữ độ rõ nét tối đa. Không cần cài đặt hay đăng ký.",
+      "h1": "Nén PDF xuống 200 KB",
+      "subtitle": "Đưa PDF xuống dưới 200 KB để gửi biểu mẫu và email, với chất lượng giảm ít nhất có thể.",
+      "uploader": {
+        "dropText": "Thả tệp PDF của bạn vào đây hoặc nhấp để tải lên",
+        "hint": "Kích thước tệp tối đa: 20 MB · Tệp của bạn được xử lý an toàn",
+        "button": "Nén PDF",
+        "converting": "Đang nén PDF của bạn…",
+        "downloadReady": "Xong! PDF đã nén của bạn đã sẵn sàng.",
+        "download": "Tải xuống PDF",
+        "errorGeneric": "Đã xảy ra lỗi khi nén. Vui lòng thử lại.",
+        "errorFileType": "Vui lòng chọn một tệp PDF.",
+        "errorTooLarge": "Tệp đó quá lớn. Kích thước tối đa là 20 MB.",
+        "missed": "Đây là mức nhỏ nhất chúng tôi có thể tạo, nhưng tệp vẫn lớn hơn 200 KB. Hãy thử xóa bớt trang hoặc tách PDF."
+      },
+      "howTo": {
+        "heading": "Cách nén PDF xuống 200 KB",
+        "steps": [
+          {
+            "title": "Tải lên",
+            "text": "Chọn tệp PDF bạn muốn nén. Kéo và thả vào ô bên trên hoặc duyệt từ thiết bị của bạn."
+          },
+          {
+            "title": "Bắt đầu xử lý",
+            "text": "Chúng tôi bắt đầu bằng mức nén nhẹ và chỉ tăng dần đến khi PDF vừa trong 200 KB, nhờ đó giữ được chất lượng tốt nhất có thể."
+          },
+          {
+            "title": "Tải xuống",
+            "text": "Tệp PDF nhỏ hơn của bạn sẽ sẵn sàng tải xuống ngay lập tức. Sau khi tải xuống hoàn tất, mọi tệp còn lại bạn đã tải lên sẽ bị xóa khỏi máy chủ của chúng tôi."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Mẹo và hạn chế",
+        "items": [
+          {
+            "title": "Khi nào nên chọn 200 KB",
+            "text": "Phù hợp nhất cho một hoặc hai trang như CV, bằng cấp hoặc biểu mẫu đã ký. Hãy chọn mức này thay vì 100 KB nếu biểu mẫu cho phép."
+          },
+          {
+            "title": "Tệp đã đủ nhỏ?",
+            "text": "Nếu PDF đã dưới 200 KB, bạn nhận lại tệp nguyên vẹn."
+          },
+          {
+            "title": "Kích thước tệp",
+            "text": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
+          },
+          {
+            "title": "Tệp của bạn được xóa",
+            "text": "Các tệp đã tải lên được mã hóa khi truyền và tự động xóa khỏi máy chủ của chúng tôi trong vài giờ."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Câu hỏi thường gặp",
+        "items": [
+          {
+            "q": "Có phải PDF nào cũng nén được xuống 200 KB không?",
+            "a": "Không. Ảnh và trang quét có thể giảm nhiều, nhưng chữ, phông chữ và hình vẽ hầu như không giảm thêm được. Nếu PDF không thể xuống dưới 200 KB, chúng tôi sẽ báo và đưa bạn bản nhỏ nhất có thể tạo."
+          },
+          {
+            "q": "200 KB chứa được bao nhiêu trang?",
+            "a": "Thường khoảng hai trang quét, hoặc ba trang nếu ít chữ. PDF tạo từ Word hoặc phần mềm tương tự thường chứa được nhiều hơn hẳn."
+          },
+          {
+            "q": "Chất lượng có giảm không?",
+            "a": "Một hoặc hai trang quét vẫn dễ đọc. Chữ rất nhỏ và ảnh có thể kém nét hơn một chút."
+          },
+          {
+            "q": "Nếu PDF vẫn lớn hơn 200 KB thì sao?",
+            "a": "Hãy xóa những trang không cần, hoặc tách PDF và tải từng phần lên. Quét đen trắng hoặc ở 150 DPI cũng cho tệp nhỏ hơn nhiều."
+          },
+          {
+            "q": "Công cụ nén PDF có miễn phí không?",
+            "a": "Có. PDFConvertMe hoàn toàn miễn phí sử dụng, không cần đăng ký, không cần đăng ký thuê bao và không có phí ẩn."
+          },
+          {
+            "q": "Tệp của tôi có an toàn và riêng tư không?",
+            "a": "Tệp của bạn được gửi qua kết nối được mã hóa (SSL) và được xử lý tự động mà không có ai xem xét. Các tệp đã tải lên được tự động xóa khỏi máy chủ của chúng tôi trong vòng vài giờ."
+          },
+          {
+            "q": "Có giới hạn kích thước tệp không?",
+            "a": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
+          },
+          {
+            "q": "Nén có thay đổi tệp gốc của tôi không?",
+            "a": "Không. Bạn vẫn giữ bản gốc — việc nén chỉ ảnh hưởng đến bản sao mới bạn tải về, nên không có gì phải hoàn tác."
+          }
+        ]
+      }
+    },
+    "compressTo1mb": {
+      "slug": "compress-pdf-to-1mb",
+      "title": "Nén PDF xuống 1 MB — Miễn phí trực tuyến",
+      "metaDescription": "Nén PDF xuống 1 MB hoặc nhỏ hơn, trực tuyến và miễn phí. Chúng tôi dừng ngay khi tệp đủ nhỏ để giữ độ rõ nét tối đa. Không cần cài đặt hay đăng ký.",
+      "h1": "Nén PDF xuống 1 MB",
+      "subtitle": "Đưa PDF xuống dưới 1 MB để gửi biểu mẫu và email, với chất lượng giảm ít nhất có thể.",
+      "uploader": {
+        "dropText": "Thả tệp PDF của bạn vào đây hoặc nhấp để tải lên",
+        "hint": "Kích thước tệp tối đa: 20 MB · Tệp của bạn được xử lý an toàn",
+        "button": "Nén PDF",
+        "converting": "Đang nén PDF của bạn…",
+        "downloadReady": "Xong! PDF đã nén của bạn đã sẵn sàng.",
+        "download": "Tải xuống PDF",
+        "errorGeneric": "Đã xảy ra lỗi khi nén. Vui lòng thử lại.",
+        "errorFileType": "Vui lòng chọn một tệp PDF.",
+        "errorTooLarge": "Tệp đó quá lớn. Kích thước tối đa là 20 MB.",
+        "missed": "Đây là mức nhỏ nhất chúng tôi có thể tạo, nhưng tệp vẫn lớn hơn 1 MB. Hãy thử xóa bớt trang hoặc tách PDF."
+      },
+      "howTo": {
+        "heading": "Cách nén PDF xuống 1 MB",
+        "steps": [
+          {
+            "title": "Tải lên",
+            "text": "Chọn tệp PDF bạn muốn nén. Kéo và thả vào ô bên trên hoặc duyệt từ thiết bị của bạn."
+          },
+          {
+            "title": "Bắt đầu xử lý",
+            "text": "Chúng tôi bắt đầu bằng mức nén nhẹ và chỉ tăng dần đến khi PDF vừa trong 1 MB, nhờ đó giữ được chất lượng tốt nhất có thể."
+          },
+          {
+            "title": "Tải xuống",
+            "text": "Tệp PDF nhỏ hơn của bạn sẽ sẵn sàng tải xuống ngay lập tức. Sau khi tải xuống hoàn tất, mọi tệp còn lại bạn đã tải lên sẽ bị xóa khỏi máy chủ của chúng tôi."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Mẹo và hạn chế",
+        "items": [
+          {
+            "title": "Khi nào nên chọn 1 MB",
+            "text": "Phù hợp nhất cho hợp đồng, báo cáo và bản quét nhiều trang, cũng như tệp đính kèm cần mở nhanh trên điện thoại."
+          },
+          {
+            "title": "Tệp đã đủ nhỏ?",
+            "text": "Nếu PDF đã dưới 1 MB, bạn nhận lại tệp nguyên vẹn."
+          },
+          {
+            "title": "Kích thước tệp",
+            "text": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
+          },
+          {
+            "title": "Tệp của bạn được xóa",
+            "text": "Các tệp đã tải lên được mã hóa khi truyền và tự động xóa khỏi máy chủ của chúng tôi trong vài giờ."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Câu hỏi thường gặp",
+        "items": [
+          {
+            "q": "Có phải PDF nào cũng nén được xuống 1 MB không?",
+            "a": "Không. Ảnh và trang quét có thể giảm nhiều, nhưng chữ, phông chữ và hình vẽ hầu như không giảm thêm được. Nếu PDF không thể xuống dưới 1 MB, chúng tôi sẽ báo và đưa bạn bản nhỏ nhất có thể tạo."
+          },
+          {
+            "q": "1 MB chứa được bao nhiêu trang?",
+            "a": "Thường khoảng mười trang quét, hoặc khoảng năm trang với chất lượng tốt hơn rõ rệt. PDF tạo từ Word hoặc phần mềm tương tự thường chứa được hàng chục trang."
+          },
+          {
+            "q": "Chất lượng có giảm không?",
+            "a": "Bản quét ngắn trông gần như cũ. Từ mười trang trở lên, chữ nhỏ có thể kém nét hơn một chút."
+          },
+          {
+            "q": "Nếu PDF vẫn lớn hơn 1 MB thì sao?",
+            "a": "Hãy xóa những trang không cần, hoặc tách PDF và tải từng phần lên. Quét đen trắng hoặc ở 150 DPI cũng cho tệp nhỏ hơn nhiều."
+          },
+          {
+            "q": "Công cụ nén PDF có miễn phí không?",
+            "a": "Có. PDFConvertMe hoàn toàn miễn phí sử dụng, không cần đăng ký, không cần đăng ký thuê bao và không có phí ẩn."
+          },
+          {
+            "q": "Tệp của tôi có an toàn và riêng tư không?",
+            "a": "Tệp của bạn được gửi qua kết nối được mã hóa (SSL) và được xử lý tự động mà không có ai xem xét. Các tệp đã tải lên được tự động xóa khỏi máy chủ của chúng tôi trong vòng vài giờ."
+          },
+          {
+            "q": "Có giới hạn kích thước tệp không?",
+            "a": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
+          },
+          {
+            "q": "Nén có thay đổi tệp gốc của tôi không?",
+            "a": "Không. Bạn vẫn giữ bản gốc — việc nén chỉ ảnh hưởng đến bản sao mới bạn tải về, nên không có gì phải hoàn tác."
           }
         ]
       }

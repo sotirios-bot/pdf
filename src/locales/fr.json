@@ -33,7 +33,10 @@
     "pdfToPng": "PDF en PNG",
     "extractImages": "Extraire les images",
     "protectPdf": "Protéger un PDF",
-    "unlockPdf": "Déverrouiller un PDF"
+    "unlockPdf": "Déverrouiller un PDF",
+    "compressTo100kb": "Compresser un PDF à 100 Ko",
+    "compressTo200kb": "Compresser un PDF à 200 Ko",
+    "compressTo1mb": "Compresser un PDF à 1 Mo"
   },
   "footer": {
     "rights": "Tous droits réservés.",
@@ -61,7 +64,8 @@
       "badPages": "Ces pages n'existent pas dans ce PDF. Vérifiez les numéros.",
       "allPages": "Cela supprimerait toutes les pages. Gardez-en au moins une.",
       "tooLarge": "Ce fichier est trop volumineux pour notre serveur. Essayez un fichier plus petit."
-    }
+    },
+    "exactSizes": "Compresser à une taille précise"
   },
   "meta": {
     "manifestDescription": "Convertissez un PDF en Excel gratuitement : rapide, en ligne et sécurisé.",
@@ -155,6 +159,24 @@
           "id": "compressPdf",
           "name": "Compresser PDF",
           "description": "Réduisez la taille d’un document PDF.",
+          "badge": ""
+        },
+        {
+          "id": "compressTo100kb",
+          "name": "Compresser un PDF à 100 Ko",
+          "description": "Pour les formulaires limités à 100 Ko.",
+          "badge": ""
+        },
+        {
+          "id": "compressTo200kb",
+          "name": "Compresser un PDF à 200 Ko",
+          "description": "Pour les formulaires limités à 200 Ko.",
+          "badge": ""
+        },
+        {
+          "id": "compressTo1mb",
+          "name": "Compresser un PDF à 1 Mo",
+          "description": "Pour les formulaires limités à 1 Mo.",
           "badge": ""
         },
         {
@@ -3727,6 +3749,288 @@
           {
             "title": "Vos fichiers sont supprimés",
             "text": "Les fichiers importés sont chiffrés pendant le transfert et automatiquement supprimés de nos serveurs en quelques heures."
+          }
+        ]
+      }
+    },
+    "compressTo100kb": {
+      "slug": "compress-pdf-to-100kb",
+      "title": "Compresser un PDF à 100 Ko — Gratuit en ligne",
+      "metaDescription": "Compressez un PDF à 100 Ko ou moins, en ligne et gratuitement. Nous nous arrêtons dès que le fichier convient, pour garder un maximum de netteté. Sans installation.",
+      "h1": "Compresser un PDF à 100 Ko",
+      "subtitle": "Passez votre PDF sous 100 Ko pour les formulaires et les e-mails, avec le moins de perte de qualité possible.",
+      "uploader": {
+        "dropText": "Déposez votre PDF ici ou cliquez pour l’importer",
+        "hint": "Taille maximale du fichier : 20 Mo · Votre fichier est traité en toute sécurité",
+        "button": "Compresser PDF",
+        "converting": "Compression de votre PDF…",
+        "downloadReady": "Terminé ! Votre PDF compressé est prêt.",
+        "download": "Télécharger le PDF",
+        "errorGeneric": "Une erreur s’est produite lors de la compression. Veuillez réessayer.",
+        "errorFileType": "Veuillez choisir un fichier PDF.",
+        "errorTooLarge": "Ce fichier est trop volumineux. La taille maximale est de 20 Mo.",
+        "missed": "C'est la plus petite taille que nous ayons pu obtenir, mais le fichier dépasse encore 100 Ko. Essayez de supprimer des pages ou de diviser le PDF."
+      },
+      "howTo": {
+        "heading": "Comment compresser un PDF à 100 Ko",
+        "steps": [
+          {
+            "title": "Importez",
+            "text": "Sélectionnez le fichier PDF que vous souhaitez compresser. Glissez-déposez-le dans la zone ci-dessus ou parcourez votre appareil."
+          },
+          {
+            "title": "Lancez le traitement",
+            "text": "Nous commençons par une compression légère et ne l'augmentons que jusqu'à ce que le PDF tienne dans 100 Ko, afin de garder la meilleure qualité possible."
+          },
+          {
+            "title": "Téléchargez",
+            "text": "Votre PDF plus léger sera prêt à télécharger immédiatement. Une fois le téléchargement terminé, tous les fichiers restants que vous avez importés seront supprimés de notre serveur."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Conseils et limites",
+        "items": [
+          {
+            "title": "Quand choisir 100 Ko",
+            "text": "Idéal pour un seul document, comme une pièce d'identité, un certificat ou un formulaire d'une page, quand la limite d'envoi est très stricte."
+          },
+          {
+            "title": "Déjà assez petit ?",
+            "text": "Si votre PDF fait déjà moins de 100 Ko, vous le récupérez tel quel."
+          },
+          {
+            "title": "Taille du fichier",
+            "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+          },
+          {
+            "title": "Vos fichiers sont supprimés",
+            "text": "Les fichiers importés sont chiffrés pendant le transfert et automatiquement supprimés de nos serveurs en quelques heures."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Foire aux questions",
+        "items": [
+          {
+            "q": "Peut-on compresser n'importe quel PDF à 100 Ko ?",
+            "a": "Non. Les photos et les pages scannées peuvent beaucoup diminuer, mais le texte, les polices et les dessins ne se réduisent presque pas. Si votre PDF ne peut pas passer sous 100 Ko, nous vous le disons et vous donnons la plus petite version obtenue."
+          },
+          {
+            "q": "Combien de pages tiennent dans 100 Ko ?",
+            "a": "En général une page scannée, parfois deux. Les PDF créés avec Word ou un logiciel similaire en contiennent souvent plusieurs, car le texte prend peu de place."
+          },
+          {
+            "q": "La qualité va-t-elle baisser ?",
+            "a": "Une page scannée reste lisible, mais les photos et les petits caractères deviennent plus flous. Vérifiez le résultat avant de l'envoyer."
+          },
+          {
+            "q": "Et si mon PDF dépasse toujours 100 Ko ?",
+            "a": "Supprimez les pages inutiles, ou divisez le PDF et envoyez les parties séparément. Numériser en noir et blanc ou à 150 DPI donne aussi un fichier bien plus petit."
+          },
+          {
+            "q": "Le compresseur de PDF est-il gratuit ?",
+            "a": "Oui. PDFConvertMe est entièrement gratuit, sans inscription, sans abonnement et sans frais cachés."
+          },
+          {
+            "q": "Mes fichiers sont-ils sécurisés et confidentiels ?",
+            "a": "Votre fichier est envoyé via une connexion chiffrée (SSL) et traité automatiquement sans que personne ne le consulte. Les fichiers importés sont supprimés de nos serveurs automatiquement en quelques heures."
+          },
+          {
+            "q": "Y a-t-il une limite de taille de fichier ?",
+            "a": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+          },
+          {
+            "q": "La compression modifie-t-elle mon fichier d'origine ?",
+            "a": "Non. Vous gardez votre original — la compression ne touche que la nouvelle copie que vous téléchargez, il n'y a donc rien à annuler."
+          }
+        ]
+      }
+    },
+    "compressTo200kb": {
+      "slug": "compress-pdf-to-200kb",
+      "title": "Compresser un PDF à 200 Ko — Gratuit en ligne",
+      "metaDescription": "Compressez un PDF à 200 Ko ou moins, en ligne et gratuitement. Nous nous arrêtons dès que le fichier convient, pour garder un maximum de netteté. Sans installation.",
+      "h1": "Compresser un PDF à 200 Ko",
+      "subtitle": "Passez votre PDF sous 200 Ko pour les formulaires et les e-mails, avec le moins de perte de qualité possible.",
+      "uploader": {
+        "dropText": "Déposez votre PDF ici ou cliquez pour l’importer",
+        "hint": "Taille maximale du fichier : 20 Mo · Votre fichier est traité en toute sécurité",
+        "button": "Compresser PDF",
+        "converting": "Compression de votre PDF…",
+        "downloadReady": "Terminé ! Votre PDF compressé est prêt.",
+        "download": "Télécharger le PDF",
+        "errorGeneric": "Une erreur s’est produite lors de la compression. Veuillez réessayer.",
+        "errorFileType": "Veuillez choisir un fichier PDF.",
+        "errorTooLarge": "Ce fichier est trop volumineux. La taille maximale est de 20 Mo.",
+        "missed": "C'est la plus petite taille que nous ayons pu obtenir, mais le fichier dépasse encore 200 Ko. Essayez de supprimer des pages ou de diviser le PDF."
+      },
+      "howTo": {
+        "heading": "Comment compresser un PDF à 200 Ko",
+        "steps": [
+          {
+            "title": "Importez",
+            "text": "Sélectionnez le fichier PDF que vous souhaitez compresser. Glissez-déposez-le dans la zone ci-dessus ou parcourez votre appareil."
+          },
+          {
+            "title": "Lancez le traitement",
+            "text": "Nous commençons par une compression légère et ne l'augmentons que jusqu'à ce que le PDF tienne dans 200 Ko, afin de garder la meilleure qualité possible."
+          },
+          {
+            "title": "Téléchargez",
+            "text": "Votre PDF plus léger sera prêt à télécharger immédiatement. Une fois le téléchargement terminé, tous les fichiers restants que vous avez importés seront supprimés de notre serveur."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Conseils et limites",
+        "items": [
+          {
+            "title": "Quand choisir 200 Ko",
+            "text": "Idéal pour une ou deux pages, comme un CV, un diplôme ou un formulaire signé. Préférez cette taille à 100 Ko dès que le formulaire le permet."
+          },
+          {
+            "title": "Déjà assez petit ?",
+            "text": "Si votre PDF fait déjà moins de 200 Ko, vous le récupérez tel quel."
+          },
+          {
+            "title": "Taille du fichier",
+            "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+          },
+          {
+            "title": "Vos fichiers sont supprimés",
+            "text": "Les fichiers importés sont chiffrés pendant le transfert et automatiquement supprimés de nos serveurs en quelques heures."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Foire aux questions",
+        "items": [
+          {
+            "q": "Peut-on compresser n'importe quel PDF à 200 Ko ?",
+            "a": "Non. Les photos et les pages scannées peuvent beaucoup diminuer, mais le texte, les polices et les dessins ne se réduisent presque pas. Si votre PDF ne peut pas passer sous 200 Ko, nous vous le disons et vous donnons la plus petite version obtenue."
+          },
+          {
+            "q": "Combien de pages tiennent dans 200 Ko ?",
+            "a": "En général environ deux pages scannées, ou trois avec peu de texte. Les PDF créés avec Word ou un logiciel similaire en contiennent souvent bien plus."
+          },
+          {
+            "q": "La qualité va-t-elle baisser ?",
+            "a": "Une ou deux pages scannées restent faciles à lire. Les très petits caractères et les photos peuvent être légèrement moins nets."
+          },
+          {
+            "q": "Et si mon PDF dépasse toujours 200 Ko ?",
+            "a": "Supprimez les pages inutiles, ou divisez le PDF et envoyez les parties séparément. Numériser en noir et blanc ou à 150 DPI donne aussi un fichier bien plus petit."
+          },
+          {
+            "q": "Le compresseur de PDF est-il gratuit ?",
+            "a": "Oui. PDFConvertMe est entièrement gratuit, sans inscription, sans abonnement et sans frais cachés."
+          },
+          {
+            "q": "Mes fichiers sont-ils sécurisés et confidentiels ?",
+            "a": "Votre fichier est envoyé via une connexion chiffrée (SSL) et traité automatiquement sans que personne ne le consulte. Les fichiers importés sont supprimés de nos serveurs automatiquement en quelques heures."
+          },
+          {
+            "q": "Y a-t-il une limite de taille de fichier ?",
+            "a": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+          },
+          {
+            "q": "La compression modifie-t-elle mon fichier d'origine ?",
+            "a": "Non. Vous gardez votre original — la compression ne touche que la nouvelle copie que vous téléchargez, il n'y a donc rien à annuler."
+          }
+        ]
+      }
+    },
+    "compressTo1mb": {
+      "slug": "compress-pdf-to-1mb",
+      "title": "Compresser un PDF à 1 Mo — Gratuit en ligne",
+      "metaDescription": "Compressez un PDF à 1 Mo ou moins, en ligne et gratuitement. Nous nous arrêtons dès que le fichier convient, pour garder un maximum de netteté. Sans installation.",
+      "h1": "Compresser un PDF à 1 Mo",
+      "subtitle": "Passez votre PDF sous 1 Mo pour les formulaires et les e-mails, avec le moins de perte de qualité possible.",
+      "uploader": {
+        "dropText": "Déposez votre PDF ici ou cliquez pour l’importer",
+        "hint": "Taille maximale du fichier : 20 Mo · Votre fichier est traité en toute sécurité",
+        "button": "Compresser PDF",
+        "converting": "Compression de votre PDF…",
+        "downloadReady": "Terminé ! Votre PDF compressé est prêt.",
+        "download": "Télécharger le PDF",
+        "errorGeneric": "Une erreur s’est produite lors de la compression. Veuillez réessayer.",
+        "errorFileType": "Veuillez choisir un fichier PDF.",
+        "errorTooLarge": "Ce fichier est trop volumineux. La taille maximale est de 20 Mo.",
+        "missed": "C'est la plus petite taille que nous ayons pu obtenir, mais le fichier dépasse encore 1 Mo. Essayez de supprimer des pages ou de diviser le PDF."
+      },
+      "howTo": {
+        "heading": "Comment compresser un PDF à 1 Mo",
+        "steps": [
+          {
+            "title": "Importez",
+            "text": "Sélectionnez le fichier PDF que vous souhaitez compresser. Glissez-déposez-le dans la zone ci-dessus ou parcourez votre appareil."
+          },
+          {
+            "title": "Lancez le traitement",
+            "text": "Nous commençons par une compression légère et ne l'augmentons que jusqu'à ce que le PDF tienne dans 1 Mo, afin de garder la meilleure qualité possible."
+          },
+          {
+            "title": "Téléchargez",
+            "text": "Votre PDF plus léger sera prêt à télécharger immédiatement. Une fois le téléchargement terminé, tous les fichiers restants que vous avez importés seront supprimés de notre serveur."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Conseils et limites",
+        "items": [
+          {
+            "title": "Quand choisir 1 Mo",
+            "text": "Idéal pour les contrats, les rapports et les scans de plusieurs pages, et pour les pièces jointes à ouvrir vite sur un téléphone."
+          },
+          {
+            "title": "Déjà assez petit ?",
+            "text": "Si votre PDF fait déjà moins de 1 Mo, vous le récupérez tel quel."
+          },
+          {
+            "title": "Taille du fichier",
+            "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+          },
+          {
+            "title": "Vos fichiers sont supprimés",
+            "text": "Les fichiers importés sont chiffrés pendant le transfert et automatiquement supprimés de nos serveurs en quelques heures."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Foire aux questions",
+        "items": [
+          {
+            "q": "Peut-on compresser n'importe quel PDF à 1 Mo ?",
+            "a": "Non. Les photos et les pages scannées peuvent beaucoup diminuer, mais le texte, les polices et les dessins ne se réduisent presque pas. Si votre PDF ne peut pas passer sous 1 Mo, nous vous le disons et vous donnons la plus petite version obtenue."
+          },
+          {
+            "q": "Combien de pages tiennent dans 1 Mo ?",
+            "a": "En général une dizaine de pages scannées, ou environ cinq avec une qualité nettement meilleure. Les PDF créés avec Word ou un logiciel similaire en contiennent souvent des dizaines."
+          },
+          {
+            "q": "La qualité va-t-elle baisser ?",
+            "a": "Les scans courts restent presque identiques. À partir de dix pages, les petits caractères peuvent être légèrement moins nets."
+          },
+          {
+            "q": "Et si mon PDF dépasse toujours 1 Mo ?",
+            "a": "Supprimez les pages inutiles, ou divisez le PDF et envoyez les parties séparément. Numériser en noir et blanc ou à 150 DPI donne aussi un fichier bien plus petit."
+          },
+          {
+            "q": "Le compresseur de PDF est-il gratuit ?",
+            "a": "Oui. PDFConvertMe est entièrement gratuit, sans inscription, sans abonnement et sans frais cachés."
+          },
+          {
+            "q": "Mes fichiers sont-ils sécurisés et confidentiels ?",
+            "a": "Votre fichier est envoyé via une connexion chiffrée (SSL) et traité automatiquement sans que personne ne le consulte. Les fichiers importés sont supprimés de nos serveurs automatiquement en quelques heures."
+          },
+          {
+            "q": "Y a-t-il une limite de taille de fichier ?",
+            "a": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+          },
+          {
+            "q": "La compression modifie-t-elle mon fichier d'origine ?",
+            "a": "Non. Vous gardez votre original — la compression ne touche que la nouvelle copie que vous téléchargez, il n'y a donc rien à annuler."
           }
         ]
       }

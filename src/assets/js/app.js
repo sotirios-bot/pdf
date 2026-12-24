@@ -162,6 +162,7 @@
   var endpoint = form.dataset.endpoint || "/api/convert";
   var outputExt = form.dataset.ext || "pdf";
   var acceptRe = new RegExp("\\.(" + (form.dataset.acceptExt || "pdf") + ")$", "i");
+  var targetBytes = Number(form.dataset.targetBytes) || 0;
   var multiple = fileInput.multiple;
   var paramInput = document.getElementById("paramInput");
   var selectedFiles = [];
@@ -331,7 +332,9 @@
           resultInfo.hidden = false;
         }
         if (againBtn) againBtn.hidden = false;
-        setStatus(msg.ready);
+        // Exact-size pages: say so when the file can't get that small.
+        var missed = targetBytes && blob.size > targetBytes;
+        setStatus(missed ? form.dataset.msgMissed : msg.ready, missed);
         showProgress(false);
         convertBtn.disabled = false;
       })

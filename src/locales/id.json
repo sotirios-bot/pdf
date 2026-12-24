@@ -33,7 +33,10 @@
     "pdfToPng": "PDF ke PNG",
     "extractImages": "Ekstrak Gambar",
     "protectPdf": "Lindungi PDF",
-    "unlockPdf": "Buka Kunci PDF"
+    "unlockPdf": "Buka Kunci PDF",
+    "compressTo100kb": "Kompres PDF ke 100 KB",
+    "compressTo200kb": "Kompres PDF ke 200 KB",
+    "compressTo1mb": "Kompres PDF ke 1 MB"
   },
   "footer": {
     "rights": "Semua hak dilindungi.",
@@ -61,7 +64,8 @@
       "badPages": "Halaman itu tidak ada di PDF ini. Periksa nomornya.",
       "allPages": "Itu akan menghapus semua halaman. Sisakan setidaknya satu.",
       "tooLarge": "Berkas ini terlalu besar untuk server kami. Coba berkas yang lebih kecil."
-    }
+    },
+    "exactSizes": "Kompres ke ukuran tertentu"
   },
   "meta": {
     "manifestDescription": "Konversi PDF ke Excel secara gratis – cepat, online, dan aman.",
@@ -155,6 +159,24 @@
           "id": "compressPdf",
           "name": "Kompres PDF",
           "description": "Kurangi ukuran file dokumen PDF.",
+          "badge": ""
+        },
+        {
+          "id": "compressTo100kb",
+          "name": "Kompres PDF ke 100 KB",
+          "description": "Untuk formulir dengan batas 100 KB.",
+          "badge": ""
+        },
+        {
+          "id": "compressTo200kb",
+          "name": "Kompres PDF ke 200 KB",
+          "description": "Untuk formulir dengan batas 200 KB.",
+          "badge": ""
+        },
+        {
+          "id": "compressTo1mb",
+          "name": "Kompres PDF ke 1 MB",
+          "description": "Untuk formulir dengan batas 1 MB.",
           "badge": ""
         },
         {
@@ -3727,6 +3749,288 @@
           {
             "title": "Berkas Anda dihapus",
             "text": "Berkas yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+          }
+        ]
+      }
+    },
+    "compressTo100kb": {
+      "slug": "compress-pdf-to-100kb",
+      "title": "Kompres PDF ke 100 KB — Gratis Online",
+      "metaDescription": "Kompres PDF ke 100 KB atau kurang secara online dan gratis. Kami berhenti begitu ukurannya pas agar hasilnya tetap sejelas mungkin. Tanpa instalasi atau pendaftaran.",
+      "h1": "Kompres PDF ke 100 KB",
+      "subtitle": "Perkecil PDF Anda di bawah 100 KB untuk formulir dan email, dengan penurunan kualitas sesedikit mungkin.",
+      "uploader": {
+        "dropText": "Letakkan PDF Anda di sini atau klik untuk mengunggah",
+        "hint": "Ukuran file maksimum: 20 MB · File Anda diproses dengan aman",
+        "button": "Kompres PDF",
+        "converting": "Mengompres PDF Anda…",
+        "downloadReady": "Selesai! PDF terkompresi Anda sudah siap.",
+        "download": "Unduh PDF",
+        "errorGeneric": "Terjadi kesalahan saat mengompres. Silakan coba lagi.",
+        "errorFileType": "Silakan pilih file PDF.",
+        "errorTooLarge": "File itu terlalu besar. Ukuran maksimum adalah 20 MB.",
+        "missed": "Ini ukuran terkecil yang bisa kami buat, tetapi masih lebih dari 100 KB. Coba hapus halaman atau pisahkan PDF."
+      },
+      "howTo": {
+        "heading": "Cara mengompres PDF ke 100 KB",
+        "steps": [
+          {
+            "title": "Unggah",
+            "text": "Pilih file PDF yang ingin Anda kompres. Seret dan letakkan ke dalam kotak di atas atau telusuri dari perangkat Anda."
+          },
+          {
+            "title": "Mulai proses",
+            "text": "Kami mulai dengan kompresi ringan dan menambahnya hanya sampai PDF muat dalam 100 KB, sehingga kualitasnya terjaga sebaik mungkin."
+          },
+          {
+            "title": "Unduh",
+            "text": "PDF Anda yang lebih kecil akan siap diunduh segera. Setelah unduhan selesai, semua file tersisa yang Anda unggah akan dihapus dari server kami."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips dan batasan",
+        "items": [
+          {
+            "title": "Kapan memilih 100 KB",
+            "text": "Paling cocok untuk satu dokumen, seperti kartu identitas, sertifikat, atau formulir satu halaman, saat batas unggah sangat ketat."
+          },
+          {
+            "title": "Sudah cukup kecil?",
+            "text": "Jika PDF Anda sudah di bawah 100 KB, Anda menerimanya kembali tanpa perubahan."
+          },
+          {
+            "title": "Ukuran berkas",
+            "text": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+          },
+          {
+            "title": "Berkas Anda dihapus",
+            "text": "Berkas yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Pertanyaan yang Sering Diajukan",
+        "items": [
+          {
+            "q": "Apakah semua PDF bisa dikompres ke 100 KB?",
+            "a": "Tidak. Foto dan halaman pindaian bisa mengecil banyak, tetapi teks, font, dan gambar garis hampir tidak bisa diperkecil lagi. Jika PDF Anda tidak bisa di bawah 100 KB, kami memberi tahu Anda dan memberikan versi terkecil yang berhasil dibuat."
+          },
+          {
+            "q": "Berapa halaman yang muat dalam 100 KB?",
+            "a": "Biasanya satu halaman pindaian, kadang dua. PDF yang dibuat di Word atau program serupa sering memuat beberapa halaman karena teks hanya butuh sedikit ruang."
+          },
+          {
+            "q": "Apakah kualitas menurun?",
+            "a": "Satu halaman pindaian tetap terbaca, tetapi foto dan tulisan kecil menjadi kurang tajam. Periksa hasilnya sebelum dikirim."
+          },
+          {
+            "q": "Bagaimana jika PDF saya masih lebih dari 100 KB?",
+            "a": "Hapus halaman yang tidak diperlukan, atau pisahkan PDF dan unggah bagiannya satu per satu. Memindai hitam putih atau pada 150 DPI juga menghasilkan berkas yang jauh lebih kecil."
+          },
+          {
+            "q": "Apakah kompresor PDF gratis?",
+            "a": "Ya. PDFConvertMe sepenuhnya gratis digunakan, tanpa pendaftaran, tanpa langganan, dan tanpa biaya tersembunyi."
+          },
+          {
+            "q": "Apakah file saya aman dan privat?",
+            "a": "File Anda dikirim melalui koneksi terenkripsi (SSL) dan diproses secara otomatis tanpa ditinjau oleh siapa pun. File yang diunggah dihapus dari server kami secara otomatis dalam beberapa jam."
+          },
+          {
+            "q": "Apakah ada batas ukuran berkas?",
+            "a": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+          },
+          {
+            "q": "Apakah kompresi mengubah berkas asli saya?",
+            "a": "Tidak. Anda tetap punya aslinya — kompresi hanya memengaruhi salinan baru yang Anda unduh, jadi tidak ada yang perlu dibatalkan."
+          }
+        ]
+      }
+    },
+    "compressTo200kb": {
+      "slug": "compress-pdf-to-200kb",
+      "title": "Kompres PDF ke 200 KB — Gratis Online",
+      "metaDescription": "Kompres PDF ke 200 KB atau kurang secara online dan gratis. Kami berhenti begitu ukurannya pas agar hasilnya tetap sejelas mungkin. Tanpa instalasi atau pendaftaran.",
+      "h1": "Kompres PDF ke 200 KB",
+      "subtitle": "Perkecil PDF Anda di bawah 200 KB untuk formulir dan email, dengan penurunan kualitas sesedikit mungkin.",
+      "uploader": {
+        "dropText": "Letakkan PDF Anda di sini atau klik untuk mengunggah",
+        "hint": "Ukuran file maksimum: 20 MB · File Anda diproses dengan aman",
+        "button": "Kompres PDF",
+        "converting": "Mengompres PDF Anda…",
+        "downloadReady": "Selesai! PDF terkompresi Anda sudah siap.",
+        "download": "Unduh PDF",
+        "errorGeneric": "Terjadi kesalahan saat mengompres. Silakan coba lagi.",
+        "errorFileType": "Silakan pilih file PDF.",
+        "errorTooLarge": "File itu terlalu besar. Ukuran maksimum adalah 20 MB.",
+        "missed": "Ini ukuran terkecil yang bisa kami buat, tetapi masih lebih dari 200 KB. Coba hapus halaman atau pisahkan PDF."
+      },
+      "howTo": {
+        "heading": "Cara mengompres PDF ke 200 KB",
+        "steps": [
+          {
+            "title": "Unggah",
+            "text": "Pilih file PDF yang ingin Anda kompres. Seret dan letakkan ke dalam kotak di atas atau telusuri dari perangkat Anda."
+          },
+          {
+            "title": "Mulai proses",
+            "text": "Kami mulai dengan kompresi ringan dan menambahnya hanya sampai PDF muat dalam 200 KB, sehingga kualitasnya terjaga sebaik mungkin."
+          },
+          {
+            "title": "Unduh",
+            "text": "PDF Anda yang lebih kecil akan siap diunduh segera. Setelah unduhan selesai, semua file tersisa yang Anda unggah akan dihapus dari server kami."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips dan batasan",
+        "items": [
+          {
+            "title": "Kapan memilih 200 KB",
+            "text": "Paling cocok untuk satu atau dua halaman, seperti CV, ijazah, atau formulir bertanda tangan. Pilih ini daripada 100 KB jika formulir mengizinkannya."
+          },
+          {
+            "title": "Sudah cukup kecil?",
+            "text": "Jika PDF Anda sudah di bawah 200 KB, Anda menerimanya kembali tanpa perubahan."
+          },
+          {
+            "title": "Ukuran berkas",
+            "text": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+          },
+          {
+            "title": "Berkas Anda dihapus",
+            "text": "Berkas yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Pertanyaan yang Sering Diajukan",
+        "items": [
+          {
+            "q": "Apakah semua PDF bisa dikompres ke 200 KB?",
+            "a": "Tidak. Foto dan halaman pindaian bisa mengecil banyak, tetapi teks, font, dan gambar garis hampir tidak bisa diperkecil lagi. Jika PDF Anda tidak bisa di bawah 200 KB, kami memberi tahu Anda dan memberikan versi terkecil yang berhasil dibuat."
+          },
+          {
+            "q": "Berapa halaman yang muat dalam 200 KB?",
+            "a": "Biasanya sekitar dua halaman pindaian, atau tiga jika teksnya sedikit. PDF yang dibuat di Word atau program serupa sering memuat jauh lebih banyak."
+          },
+          {
+            "q": "Apakah kualitas menurun?",
+            "a": "Satu atau dua halaman pindaian tetap mudah dibaca. Tulisan yang sangat kecil dan foto bisa terlihat sedikit kurang tajam."
+          },
+          {
+            "q": "Bagaimana jika PDF saya masih lebih dari 200 KB?",
+            "a": "Hapus halaman yang tidak diperlukan, atau pisahkan PDF dan unggah bagiannya satu per satu. Memindai hitam putih atau pada 150 DPI juga menghasilkan berkas yang jauh lebih kecil."
+          },
+          {
+            "q": "Apakah kompresor PDF gratis?",
+            "a": "Ya. PDFConvertMe sepenuhnya gratis digunakan, tanpa pendaftaran, tanpa langganan, dan tanpa biaya tersembunyi."
+          },
+          {
+            "q": "Apakah file saya aman dan privat?",
+            "a": "File Anda dikirim melalui koneksi terenkripsi (SSL) dan diproses secara otomatis tanpa ditinjau oleh siapa pun. File yang diunggah dihapus dari server kami secara otomatis dalam beberapa jam."
+          },
+          {
+            "q": "Apakah ada batas ukuran berkas?",
+            "a": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+          },
+          {
+            "q": "Apakah kompresi mengubah berkas asli saya?",
+            "a": "Tidak. Anda tetap punya aslinya — kompresi hanya memengaruhi salinan baru yang Anda unduh, jadi tidak ada yang perlu dibatalkan."
+          }
+        ]
+      }
+    },
+    "compressTo1mb": {
+      "slug": "compress-pdf-to-1mb",
+      "title": "Kompres PDF ke 1 MB — Gratis Online",
+      "metaDescription": "Kompres PDF ke 1 MB atau kurang secara online dan gratis. Kami berhenti begitu ukurannya pas agar hasilnya tetap sejelas mungkin. Tanpa instalasi atau pendaftaran.",
+      "h1": "Kompres PDF ke 1 MB",
+      "subtitle": "Perkecil PDF Anda di bawah 1 MB untuk formulir dan email, dengan penurunan kualitas sesedikit mungkin.",
+      "uploader": {
+        "dropText": "Letakkan PDF Anda di sini atau klik untuk mengunggah",
+        "hint": "Ukuran file maksimum: 20 MB · File Anda diproses dengan aman",
+        "button": "Kompres PDF",
+        "converting": "Mengompres PDF Anda…",
+        "downloadReady": "Selesai! PDF terkompresi Anda sudah siap.",
+        "download": "Unduh PDF",
+        "errorGeneric": "Terjadi kesalahan saat mengompres. Silakan coba lagi.",
+        "errorFileType": "Silakan pilih file PDF.",
+        "errorTooLarge": "File itu terlalu besar. Ukuran maksimum adalah 20 MB.",
+        "missed": "Ini ukuran terkecil yang bisa kami buat, tetapi masih lebih dari 1 MB. Coba hapus halaman atau pisahkan PDF."
+      },
+      "howTo": {
+        "heading": "Cara mengompres PDF ke 1 MB",
+        "steps": [
+          {
+            "title": "Unggah",
+            "text": "Pilih file PDF yang ingin Anda kompres. Seret dan letakkan ke dalam kotak di atas atau telusuri dari perangkat Anda."
+          },
+          {
+            "title": "Mulai proses",
+            "text": "Kami mulai dengan kompresi ringan dan menambahnya hanya sampai PDF muat dalam 1 MB, sehingga kualitasnya terjaga sebaik mungkin."
+          },
+          {
+            "title": "Unduh",
+            "text": "PDF Anda yang lebih kecil akan siap diunduh segera. Setelah unduhan selesai, semua file tersisa yang Anda unggah akan dihapus dari server kami."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips dan batasan",
+        "items": [
+          {
+            "title": "Kapan memilih 1 MB",
+            "text": "Paling cocok untuk kontrak, laporan, dan pindaian beberapa halaman, serta lampiran email yang harus cepat terbuka di ponsel."
+          },
+          {
+            "title": "Sudah cukup kecil?",
+            "text": "Jika PDF Anda sudah di bawah 1 MB, Anda menerimanya kembali tanpa perubahan."
+          },
+          {
+            "title": "Ukuran berkas",
+            "text": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+          },
+          {
+            "title": "Berkas Anda dihapus",
+            "text": "Berkas yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Pertanyaan yang Sering Diajukan",
+        "items": [
+          {
+            "q": "Apakah semua PDF bisa dikompres ke 1 MB?",
+            "a": "Tidak. Foto dan halaman pindaian bisa mengecil banyak, tetapi teks, font, dan gambar garis hampir tidak bisa diperkecil lagi. Jika PDF Anda tidak bisa di bawah 1 MB, kami memberi tahu Anda dan memberikan versi terkecil yang berhasil dibuat."
+          },
+          {
+            "q": "Berapa halaman yang muat dalam 1 MB?",
+            "a": "Biasanya sekitar sepuluh halaman pindaian, atau sekitar lima dengan kualitas yang jelas lebih baik. PDF yang dibuat di Word atau program serupa sering memuat puluhan halaman."
+          },
+          {
+            "q": "Apakah kualitas menurun?",
+            "a": "Pindaian pendek terlihat hampir sama seperti sebelumnya. Untuk sepuluh halaman atau lebih, tulisan kecil bisa terlihat sedikit kurang tajam."
+          },
+          {
+            "q": "Bagaimana jika PDF saya masih lebih dari 1 MB?",
+            "a": "Hapus halaman yang tidak diperlukan, atau pisahkan PDF dan unggah bagiannya satu per satu. Memindai hitam putih atau pada 150 DPI juga menghasilkan berkas yang jauh lebih kecil."
+          },
+          {
+            "q": "Apakah kompresor PDF gratis?",
+            "a": "Ya. PDFConvertMe sepenuhnya gratis digunakan, tanpa pendaftaran, tanpa langganan, dan tanpa biaya tersembunyi."
+          },
+          {
+            "q": "Apakah file saya aman dan privat?",
+            "a": "File Anda dikirim melalui koneksi terenkripsi (SSL) dan diproses secara otomatis tanpa ditinjau oleh siapa pun. File yang diunggah dihapus dari server kami secara otomatis dalam beberapa jam."
+          },
+          {
+            "q": "Apakah ada batas ukuran berkas?",
+            "a": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+          },
+          {
+            "q": "Apakah kompresi mengubah berkas asli saya?",
+            "a": "Tidak. Anda tetap punya aslinya — kompresi hanya memengaruhi salinan baru yang Anda unduh, jadi tidak ada yang perlu dibatalkan."
           }
         ]
       }

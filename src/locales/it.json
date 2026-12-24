@@ -33,7 +33,10 @@
     "pdfToPng": "PDF in PNG",
     "extractImages": "Estrai immagini",
     "protectPdf": "Proteggi PDF",
-    "unlockPdf": "Sblocca PDF"
+    "unlockPdf": "Sblocca PDF",
+    "compressTo100kb": "Comprimi PDF a 100 KB",
+    "compressTo200kb": "Comprimi PDF a 200 KB",
+    "compressTo1mb": "Comprimi PDF a 1 MB"
   },
   "footer": {
     "rights": "Tutti i diritti riservati.",
@@ -61,7 +64,8 @@
       "badPages": "Queste pagine non esistono in questo PDF. Controlla i numeri.",
       "allPages": "Così elimineresti tutte le pagine. Conservane almeno una.",
       "tooLarge": "Questo file è troppo grande per il nostro server. Prova con un file più piccolo."
-    }
+    },
+    "exactSizes": "Comprimi a una dimensione esatta"
   },
   "meta": {
     "manifestDescription": "Converti PDF in Excel gratis: veloce, online e sicuro.",
@@ -155,6 +159,24 @@
           "id": "compressPdf",
           "name": "Comprimi PDF",
           "description": "Riduci le dimensioni di un documento PDF.",
+          "badge": ""
+        },
+        {
+          "id": "compressTo100kb",
+          "name": "Comprimi PDF a 100 KB",
+          "description": "Per moduli con limite di 100 KB.",
+          "badge": ""
+        },
+        {
+          "id": "compressTo200kb",
+          "name": "Comprimi PDF a 200 KB",
+          "description": "Per moduli con limite di 200 KB.",
+          "badge": ""
+        },
+        {
+          "id": "compressTo1mb",
+          "name": "Comprimi PDF a 1 MB",
+          "description": "Per moduli con limite di 1 MB.",
           "badge": ""
         },
         {
@@ -3727,6 +3749,288 @@
           {
             "title": "I tuoi file vengono eliminati",
             "text": "I file caricati sono cifrati durante il trasferimento ed eliminati automaticamente dai nostri server entro poche ore."
+          }
+        ]
+      }
+    },
+    "compressTo100kb": {
+      "slug": "compress-pdf-to-100kb",
+      "title": "Comprimi PDF a 100 KB — Gratis online",
+      "metaDescription": "Comprimi un PDF a 100 KB o meno, online e gratis. Ci fermiamo appena il file rientra nel limite, così resta il più nitido possibile. Senza installazione.",
+      "h1": "Comprimi PDF a 100 KB",
+      "subtitle": "Porta il tuo PDF sotto 100 KB per moduli ed email, con la minima perdita di qualità possibile.",
+      "uploader": {
+        "dropText": "Trascina qui il tuo PDF o fai clic per caricarlo",
+        "hint": "Dimensione massima del file: 20 MB · Il tuo file viene elaborato in modo sicuro",
+        "button": "Comprimi PDF",
+        "converting": "Compressione del tuo PDF…",
+        "downloadReady": "Fatto! Il tuo PDF compresso è pronto.",
+        "download": "Scarica PDF",
+        "errorGeneric": "Si è verificato un errore durante la compressione. Riprova.",
+        "errorFileType": "Scegli un file PDF.",
+        "errorTooLarge": "Questo file è troppo grande. La dimensione massima è 20 MB.",
+        "missed": "È la dimensione minima che siamo riusciti a ottenere, ma supera ancora 100 KB. Prova a eliminare pagine o a dividere il PDF."
+      },
+      "howTo": {
+        "heading": "Come comprimere un PDF a 100 KB",
+        "steps": [
+          {
+            "title": "Carica",
+            "text": "Seleziona il file PDF che desideri comprimere. Trascinalo nel riquadro sopra o cercalo sul tuo dispositivo."
+          },
+          {
+            "title": "Avvia l'elaborazione",
+            "text": "Partiamo da una compressione leggera e la aumentiamo solo finché il PDF rientra in 100 KB, così mantiene la migliore qualità possibile."
+          },
+          {
+            "title": "Scarica",
+            "text": "Il tuo PDF più piccolo sarà pronto per il download immediatamente. Una volta completato il download, gli eventuali file residui che hai caricato verranno eliminati dal nostro server."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Consigli e limiti",
+        "items": [
+          {
+            "title": "Quando scegliere 100 KB",
+            "text": "Ideale per un solo documento, come una carta d'identità, un certificato o un modulo di una pagina, quando il limite di caricamento è molto rigido."
+          },
+          {
+            "title": "È già abbastanza piccolo?",
+            "text": "Se il tuo PDF è già sotto 100 KB, lo riavrai invariato."
+          },
+          {
+            "title": "Dimensione del file",
+            "text": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
+          },
+          {
+            "title": "I tuoi file vengono eliminati",
+            "text": "I file caricati sono cifrati durante il trasferimento ed eliminati automaticamente dai nostri server entro poche ore."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Domande frequenti",
+        "items": [
+          {
+            "q": "Si può comprimere qualsiasi PDF a 100 KB?",
+            "a": "No. Foto e pagine scansionate possono ridursi molto, ma testo, font e disegni non si riducono quasi più. Se il tuo PDF non può scendere sotto 100 KB, te lo diciamo e ti diamo la versione più piccola ottenuta."
+          },
+          {
+            "q": "Quante pagine entrano in 100 KB?",
+            "a": "Di solito una pagina scansionata, a volte due. Nei PDF creati con Word o programmi simili spesso ne entrano diverse, perché il testo occupa poco spazio."
+          },
+          {
+            "q": "La qualità peggiora?",
+            "a": "Una pagina scansionata resta leggibile, ma foto e caratteri piccoli diventano meno nitidi. Controlla il risultato prima di inviarlo."
+          },
+          {
+            "q": "E se il mio PDF supera ancora 100 KB?",
+            "a": "Elimina le pagine che non ti servono, oppure dividi il PDF e carica le parti separatamente. Anche scansionare in bianco e nero o a 150 DPI produce un file molto più piccolo."
+          },
+          {
+            "q": "Il compressore PDF è gratuito?",
+            "a": "Sì. PDFConvertMe è completamente gratuito, senza registrazione, senza abbonamento e senza costi nascosti."
+          },
+          {
+            "q": "I miei file sono sicuri e privati?",
+            "a": "Il tuo file viene inviato tramite una connessione crittografata (SSL) ed elaborato automaticamente senza che nessuno lo esamini. I file caricati vengono eliminati dai nostri server automaticamente entro poche ore."
+          },
+          {
+            "q": "C'è un limite di dimensione del file?",
+            "a": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
+          },
+          {
+            "q": "La compressione modifica il mio file originale?",
+            "a": "No. Mantieni l'originale: la compressione riguarda solo la nuova copia che scarichi, quindi non c'è nulla da annullare."
+          }
+        ]
+      }
+    },
+    "compressTo200kb": {
+      "slug": "compress-pdf-to-200kb",
+      "title": "Comprimi PDF a 200 KB — Gratis online",
+      "metaDescription": "Comprimi un PDF a 200 KB o meno, online e gratis. Ci fermiamo appena il file rientra nel limite, così resta il più nitido possibile. Senza installazione.",
+      "h1": "Comprimi PDF a 200 KB",
+      "subtitle": "Porta il tuo PDF sotto 200 KB per moduli ed email, con la minima perdita di qualità possibile.",
+      "uploader": {
+        "dropText": "Trascina qui il tuo PDF o fai clic per caricarlo",
+        "hint": "Dimensione massima del file: 20 MB · Il tuo file viene elaborato in modo sicuro",
+        "button": "Comprimi PDF",
+        "converting": "Compressione del tuo PDF…",
+        "downloadReady": "Fatto! Il tuo PDF compresso è pronto.",
+        "download": "Scarica PDF",
+        "errorGeneric": "Si è verificato un errore durante la compressione. Riprova.",
+        "errorFileType": "Scegli un file PDF.",
+        "errorTooLarge": "Questo file è troppo grande. La dimensione massima è 20 MB.",
+        "missed": "È la dimensione minima che siamo riusciti a ottenere, ma supera ancora 200 KB. Prova a eliminare pagine o a dividere il PDF."
+      },
+      "howTo": {
+        "heading": "Come comprimere un PDF a 200 KB",
+        "steps": [
+          {
+            "title": "Carica",
+            "text": "Seleziona il file PDF che desideri comprimere. Trascinalo nel riquadro sopra o cercalo sul tuo dispositivo."
+          },
+          {
+            "title": "Avvia l'elaborazione",
+            "text": "Partiamo da una compressione leggera e la aumentiamo solo finché il PDF rientra in 200 KB, così mantiene la migliore qualità possibile."
+          },
+          {
+            "title": "Scarica",
+            "text": "Il tuo PDF più piccolo sarà pronto per il download immediatamente. Una volta completato il download, gli eventuali file residui che hai caricato verranno eliminati dal nostro server."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Consigli e limiti",
+        "items": [
+          {
+            "title": "Quando scegliere 200 KB",
+            "text": "Ideale per una o due pagine, come un CV, un diploma o un modulo firmato. Sceglilo al posto di 100 KB se il modulo lo consente."
+          },
+          {
+            "title": "È già abbastanza piccolo?",
+            "text": "Se il tuo PDF è già sotto 200 KB, lo riavrai invariato."
+          },
+          {
+            "title": "Dimensione del file",
+            "text": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
+          },
+          {
+            "title": "I tuoi file vengono eliminati",
+            "text": "I file caricati sono cifrati durante il trasferimento ed eliminati automaticamente dai nostri server entro poche ore."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Domande frequenti",
+        "items": [
+          {
+            "q": "Si può comprimere qualsiasi PDF a 200 KB?",
+            "a": "No. Foto e pagine scansionate possono ridursi molto, ma testo, font e disegni non si riducono quasi più. Se il tuo PDF non può scendere sotto 200 KB, te lo diciamo e ti diamo la versione più piccola ottenuta."
+          },
+          {
+            "q": "Quante pagine entrano in 200 KB?",
+            "a": "Di solito circa due pagine scansionate, o tre con poco testo. Nei PDF creati con Word o programmi simili spesso ne entrano molte di più."
+          },
+          {
+            "q": "La qualità peggiora?",
+            "a": "Una o due pagine scansionate restano facili da leggere. Caratteri molto piccoli e foto possono apparire un po' meno nitidi."
+          },
+          {
+            "q": "E se il mio PDF supera ancora 200 KB?",
+            "a": "Elimina le pagine che non ti servono, oppure dividi il PDF e carica le parti separatamente. Anche scansionare in bianco e nero o a 150 DPI produce un file molto più piccolo."
+          },
+          {
+            "q": "Il compressore PDF è gratuito?",
+            "a": "Sì. PDFConvertMe è completamente gratuito, senza registrazione, senza abbonamento e senza costi nascosti."
+          },
+          {
+            "q": "I miei file sono sicuri e privati?",
+            "a": "Il tuo file viene inviato tramite una connessione crittografata (SSL) ed elaborato automaticamente senza che nessuno lo esamini. I file caricati vengono eliminati dai nostri server automaticamente entro poche ore."
+          },
+          {
+            "q": "C'è un limite di dimensione del file?",
+            "a": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
+          },
+          {
+            "q": "La compressione modifica il mio file originale?",
+            "a": "No. Mantieni l'originale: la compressione riguarda solo la nuova copia che scarichi, quindi non c'è nulla da annullare."
+          }
+        ]
+      }
+    },
+    "compressTo1mb": {
+      "slug": "compress-pdf-to-1mb",
+      "title": "Comprimi PDF a 1 MB — Gratis online",
+      "metaDescription": "Comprimi un PDF a 1 MB o meno, online e gratis. Ci fermiamo appena il file rientra nel limite, così resta il più nitido possibile. Senza installazione.",
+      "h1": "Comprimi PDF a 1 MB",
+      "subtitle": "Porta il tuo PDF sotto 1 MB per moduli ed email, con la minima perdita di qualità possibile.",
+      "uploader": {
+        "dropText": "Trascina qui il tuo PDF o fai clic per caricarlo",
+        "hint": "Dimensione massima del file: 20 MB · Il tuo file viene elaborato in modo sicuro",
+        "button": "Comprimi PDF",
+        "converting": "Compressione del tuo PDF…",
+        "downloadReady": "Fatto! Il tuo PDF compresso è pronto.",
+        "download": "Scarica PDF",
+        "errorGeneric": "Si è verificato un errore durante la compressione. Riprova.",
+        "errorFileType": "Scegli un file PDF.",
+        "errorTooLarge": "Questo file è troppo grande. La dimensione massima è 20 MB.",
+        "missed": "È la dimensione minima che siamo riusciti a ottenere, ma supera ancora 1 MB. Prova a eliminare pagine o a dividere il PDF."
+      },
+      "howTo": {
+        "heading": "Come comprimere un PDF a 1 MB",
+        "steps": [
+          {
+            "title": "Carica",
+            "text": "Seleziona il file PDF che desideri comprimere. Trascinalo nel riquadro sopra o cercalo sul tuo dispositivo."
+          },
+          {
+            "title": "Avvia l'elaborazione",
+            "text": "Partiamo da una compressione leggera e la aumentiamo solo finché il PDF rientra in 1 MB, così mantiene la migliore qualità possibile."
+          },
+          {
+            "title": "Scarica",
+            "text": "Il tuo PDF più piccolo sarà pronto per il download immediatamente. Una volta completato il download, gli eventuali file residui che hai caricato verranno eliminati dal nostro server."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Consigli e limiti",
+        "items": [
+          {
+            "title": "Quando scegliere 1 MB",
+            "text": "Ideale per contratti, relazioni e scansioni di più pagine, e per allegati che devono aprirsi in fretta sul telefono."
+          },
+          {
+            "title": "È già abbastanza piccolo?",
+            "text": "Se il tuo PDF è già sotto 1 MB, lo riavrai invariato."
+          },
+          {
+            "title": "Dimensione del file",
+            "text": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
+          },
+          {
+            "title": "I tuoi file vengono eliminati",
+            "text": "I file caricati sono cifrati durante il trasferimento ed eliminati automaticamente dai nostri server entro poche ore."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Domande frequenti",
+        "items": [
+          {
+            "q": "Si può comprimere qualsiasi PDF a 1 MB?",
+            "a": "No. Foto e pagine scansionate possono ridursi molto, ma testo, font e disegni non si riducono quasi più. Se il tuo PDF non può scendere sotto 1 MB, te lo diciamo e ti diamo la versione più piccola ottenuta."
+          },
+          {
+            "q": "Quante pagine entrano in 1 MB?",
+            "a": "Di solito circa dieci pagine scansionate, o circa cinque con una qualità nettamente migliore. Nei PDF creati con Word o programmi simili spesso ne entrano decine."
+          },
+          {
+            "q": "La qualità peggiora?",
+            "a": "Le scansioni brevi restano quasi identiche. Da dieci pagine in su, i caratteri piccoli possono apparire un po' meno nitidi."
+          },
+          {
+            "q": "E se il mio PDF supera ancora 1 MB?",
+            "a": "Elimina le pagine che non ti servono, oppure dividi il PDF e carica le parti separatamente. Anche scansionare in bianco e nero o a 150 DPI produce un file molto più piccolo."
+          },
+          {
+            "q": "Il compressore PDF è gratuito?",
+            "a": "Sì. PDFConvertMe è completamente gratuito, senza registrazione, senza abbonamento e senza costi nascosti."
+          },
+          {
+            "q": "I miei file sono sicuri e privati?",
+            "a": "Il tuo file viene inviato tramite una connessione crittografata (SSL) ed elaborato automaticamente senza che nessuno lo esamini. I file caricati vengono eliminati dai nostri server automaticamente entro poche ore."
+          },
+          {
+            "q": "C'è un limite di dimensione del file?",
+            "a": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
+          },
+          {
+            "q": "La compressione modifica il mio file originale?",
+            "a": "No. Mantieni l'originale: la compressione riguarda solo la nuova copia che scarichi, quindi non c'è nulla da annullare."
           }
         ]
       }

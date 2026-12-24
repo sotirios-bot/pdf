@@ -8,12 +8,12 @@
 //   /api/edit?op=extract&pages=1,4,8-10
 //   /api/edit?op=watermark&text=CONFIDENTIAL
 //   /api/edit?op=flatten
-//   /api/edit?op=compress
+//   /api/edit?op=compress[&target=100]   (target size in KB)
 //   /api/edit?op=pagenum
 
 import { PDFDocument, degrees, radians, rgb } from "pdf-lib";
 import { AppError, openPdf, sendError, sendFile } from "./_common.js";
-import { compressImages } from "./_compress.js";
+import { compressImages, compressToSize } from "./_compress.js";
 import { clean, embedFaces } from "./_text.js";
 
 export const config = { api: { bodyParser: false } };
@@ -68,7 +68,10 @@ export async function flattenPdf(buffer) {
 }
 
 // ----- compress -----
-export async function compressPdf(buffer) {
+export async function compressPdf(buffer, target) {
+  const kb = Number(target);
+  // KB as 1000 bytes, so the result passes upload forms that count either way.
+  if (kb >= 10) return compressToSize(buffer, kb * 1000);
   const out = await compressImages(buffer);
   return out.length < buffer.length ? out : buffer;
 }
@@ -188,7 +191,7 @@ export async function addPageNumbers(buffer) {
 const OPS = {
   rotate: { param: "angle", file: "rotated", run: rotatePdf },
   flatten: { file: "flattened", run: flattenPdf },
-  compress: { file: "compressed", run: compressPdf },
+  compress: { param: "target", file: "compressed", run: compressPdf },
   delete: { param: "pages", file: "edited", run: deletePages },
   extract: { param: "pages", file: "extracted", run: extractPages },
   watermark: { param: "text", file: "watermarked", run: watermarkPdf },

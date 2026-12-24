@@ -148,6 +148,36 @@ tests["compress shrinks photos and scans, keeps text, never grows a file"] = asy
     assert.ok(diff / x.length < 4, `${kind}: picture changed by ${(diff / x.length).toFixed(1)}`);
   }
 };
+tests["compress to an exact size: gets under it, stays gentle, admits defeat"] = async () => {
+  const pic = createCanvas(1800, 1800);
+  const g = pic.getContext("2d");
+  for (let i = 0; i < 5000; i++) { g.fillStyle = `hsl(${i * 7},60%,55%)`; g.fillRect((i * 337) % 1800, (i * 193) % 1800, 50, 50); }
+  const make = async (pages) => {
+    const d = await PDFDocument.create();
+    const font = await d.embedFont(StandardFonts.Helvetica);
+    for (let i = 0; i < pages; i++) {
+      const p = d.addPage([595, 842]);
+      p.drawText(`Marker${i + 1}`, { x: 50, y: 760, size: 20, font });
+      p.drawImage(await d.embedJpg(pic.toBuffer("image/jpeg", 96)), { x: 50, y: 200, width: 480, height: 480 });
+    }
+    return Buffer.from(await d.save());
+  };
+  const src = await make(1);
+  const sizes = [];
+  for (const kb of [1000, 400, 200]) {
+    const { buf } = await call(`edit?op=compress&target=${kb}`, src);
+    assert.ok(buf.length <= kb * 1000, `${kb} KB: got ${buf.length}`);
+    assert.match(await textOf(buf), /Marker1/);
+    sizes.push(buf.length);
+  }
+  assert.ok(sizes[0] > sizes[1] && sizes[1] > sizes[2], `a looser target keeps more quality: ${sizes}`);
+  const small = (await call("edit?op=compress&target=200", src)).buf;
+  assert.deepEqual((await call("edit?op=compress&target=1000", small)).buf, small); // already fits: untouched
+  const many = await make(12);
+  const least = (await call("edit?op=compress&target=100", many)).buf;
+  assert.ok(least.length > 100000 && least.length < many.length / 3); // can't fit: smallest version
+  assert.match(await textOf(least), /Marker12/);
+};
 tests["split and merge"] = async () => {
   const parts = await filesOf((await call("split-pdf", pdf)).buf);
   assert.equal(parts.length, 3);

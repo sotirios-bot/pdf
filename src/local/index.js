@@ -19,6 +19,6 @@ const TOOLS = {
 export async function run(endpoint, files, param) {
   const url = new URL(endpoint, location.origin);
   const inputs = await Promise.all(files.map(async (f) => new Uint8Array(await f.arrayBuffer())));
-  const out = await TOOLS[url.pathname.replace(/\/$/, "")](inputs, url.searchParams.get("op"), param);
+  const out = await TOOLS[url.pathname.replace(/\/$/, "")](inputs, url.searchParams.get("op"), param || url.searchParams.get("target"));
   return new Blob([out]);
 }

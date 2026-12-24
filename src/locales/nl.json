@@ -33,7 +33,10 @@
     "pdfToPng": "PDF naar PNG",
     "extractImages": "Afbeeldingen halen",
     "protectPdf": "PDF beveiligen",
-    "unlockPdf": "PDF ontgrendelen"
+    "unlockPdf": "PDF ontgrendelen",
+    "compressTo100kb": "PDF comprimeren naar 100 KB",
+    "compressTo200kb": "PDF comprimeren naar 200 KB",
+    "compressTo1mb": "PDF comprimeren naar 1 MB"
   },
   "footer": {
     "rights": "Alle rechten voorbehouden.",
@@ -61,7 +64,8 @@
       "badPages": "Die pagina's bestaan niet in deze PDF. Controleer de nummers.",
       "allPages": "Daarmee verwijder je alle pagina's. Houd er minstens één over.",
       "tooLarge": "Dit bestand is te groot voor onze server. Probeer een kleiner bestand."
-    }
+    },
+    "exactSizes": "Comprimeren naar een exacte grootte"
   },
   "meta": {
     "manifestDescription": "Converteer PDF gratis naar Excel – snel, online en veilig.",
@@ -155,6 +159,24 @@
           "id": "compressPdf",
           "name": "PDF comprimeren",
           "description": "Verklein de bestandsgrootte van een PDF-document.",
+          "badge": ""
+        },
+        {
+          "id": "compressTo100kb",
+          "name": "PDF comprimeren naar 100 KB",
+          "description": "Voor formulieren met een limiet van 100 KB.",
+          "badge": ""
+        },
+        {
+          "id": "compressTo200kb",
+          "name": "PDF comprimeren naar 200 KB",
+          "description": "Voor formulieren met een limiet van 200 KB.",
+          "badge": ""
+        },
+        {
+          "id": "compressTo1mb",
+          "name": "PDF comprimeren naar 1 MB",
+          "description": "Voor formulieren met een limiet van 1 MB.",
           "badge": ""
         },
         {
@@ -3727,6 +3749,288 @@
           {
             "title": "Je bestanden worden verwijderd",
             "text": "Geüploade bestanden worden tijdens het versturen versleuteld en binnen enkele uren automatisch van onze servers verwijderd."
+          }
+        ]
+      }
+    },
+    "compressTo100kb": {
+      "slug": "compress-pdf-to-100kb",
+      "title": "PDF comprimeren naar 100 KB — Gratis online",
+      "metaDescription": "Comprimeer een PDF online gratis naar 100 KB of minder. We stoppen zodra het bestand past, zodat het zo scherp mogelijk blijft. Zonder installatie of registratie.",
+      "h1": "PDF comprimeren naar 100 KB",
+      "subtitle": "Krijg je PDF onder 100 KB voor formulieren en e-mail, met zo min mogelijk kwaliteitsverlies.",
+      "uploader": {
+        "dropText": "Sleep je PDF hierheen of klik om te uploaden",
+        "hint": "Maximale bestandsgrootte: 20 MB · Je bestand wordt veilig verwerkt",
+        "button": "PDF comprimeren",
+        "converting": "Je PDF comprimeren…",
+        "downloadReady": "Klaar! Je gecomprimeerde PDF is gereed.",
+        "download": "PDF downloaden",
+        "errorGeneric": "Er is iets misgegaan tijdens het comprimeren. Probeer het opnieuw.",
+        "errorFileType": "Kies een PDF-bestand.",
+        "errorTooLarge": "Dat bestand is te groot. De maximale grootte is 20 MB.",
+        "missed": "Kleiner lukte niet, maar het bestand is nog groter dan 100 KB. Probeer pagina's te verwijderen of de PDF te splitsen."
+      },
+      "howTo": {
+        "heading": "Zo comprimeer je een PDF naar 100 KB",
+        "steps": [
+          {
+            "title": "Uploaden",
+            "text": "Selecteer het PDF-bestand dat je wilt comprimeren. Sleep het naar het vak hierboven of blader op je apparaat."
+          },
+          {
+            "title": "Start de verwerking",
+            "text": "We beginnen met lichte compressie en verhogen die alleen tot je PDF in 100 KB past, zodat zo veel mogelijk kwaliteit behouden blijft."
+          },
+          {
+            "title": "Downloaden",
+            "text": "Je kleinere PDF is meteen klaar om te downloaden. Zodra het downloaden is voltooid, worden eventuele resterende bestanden die je hebt geüpload van onze server verwijderd."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips en beperkingen",
+        "items": [
+          {
+            "title": "Wanneer kies je 100 KB",
+            "text": "Het beste voor één document, zoals een identiteitsbewijs, certificaat of formulier van één pagina, als de uploadlimiet erg streng is."
+          },
+          {
+            "title": "Al klein genoeg?",
+            "text": "Is je PDF al kleiner dan 100 KB, dan krijg je hem ongewijzigd terug."
+          },
+          {
+            "title": "Bestandsgrootte",
+            "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+          },
+          {
+            "title": "Je bestanden worden verwijderd",
+            "text": "Geüploade bestanden worden tijdens het versturen versleuteld en binnen enkele uren automatisch van onze servers verwijderd."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Veelgestelde vragen",
+        "items": [
+          {
+            "q": "Kan elke PDF naar 100 KB worden gecomprimeerd?",
+            "a": "Nee. Foto's en gescande pagina's kunnen flink krimpen, maar tekst, lettertypen en tekeningen nauwelijks. Komt je PDF niet onder 100 KB, dan melden we dat en krijg je de kleinste versie die we konden maken."
+          },
+          {
+            "q": "Hoeveel pagina's passen er in 100 KB?",
+            "a": "Meestal één gescande pagina, soms twee. In PDF's uit Word of een vergelijkbaar programma passen vaak meerdere pagina's, omdat tekst weinig ruimte inneemt."
+          },
+          {
+            "q": "Gaat de kwaliteit achteruit?",
+            "a": "Eén gescande pagina blijft leesbaar, maar foto's en kleine letters worden minder scherp. Controleer het resultaat voordat je het verstuurt."
+          },
+          {
+            "q": "Wat als mijn PDF nog steeds groter is dan 100 KB?",
+            "a": "Verwijder pagina's die je niet nodig hebt, of splits de PDF en upload de delen apart. Scannen in zwart-wit of op 150 DPI geeft ook een veel kleiner bestand."
+          },
+          {
+            "q": "Is de PDF-compressor gratis?",
+            "a": "Ja. PDFConvertMe is volledig gratis te gebruiken, zonder registratie, zonder abonnement en zonder verborgen kosten."
+          },
+          {
+            "q": "Zijn mijn bestanden veilig en privé?",
+            "a": "Je bestand wordt verzonden via een versleutelde (SSL) verbinding en automatisch verwerkt zonder dat iemand het bekijkt. Geüploade bestanden worden automatisch binnen enkele uren van onze servers verwijderd."
+          },
+          {
+            "q": "Is er een limiet voor de bestandsgrootte?",
+            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+          },
+          {
+            "q": "Verandert comprimeren mijn originele bestand?",
+            "a": "Nee. Je houdt je origineel — compressie treft alleen de nieuwe kopie die je downloadt, dus er valt niets ongedaan te maken."
+          }
+        ]
+      }
+    },
+    "compressTo200kb": {
+      "slug": "compress-pdf-to-200kb",
+      "title": "PDF comprimeren naar 200 KB — Gratis online",
+      "metaDescription": "Comprimeer een PDF online gratis naar 200 KB of minder. We stoppen zodra het bestand past, zodat het zo scherp mogelijk blijft. Zonder installatie of registratie.",
+      "h1": "PDF comprimeren naar 200 KB",
+      "subtitle": "Krijg je PDF onder 200 KB voor formulieren en e-mail, met zo min mogelijk kwaliteitsverlies.",
+      "uploader": {
+        "dropText": "Sleep je PDF hierheen of klik om te uploaden",
+        "hint": "Maximale bestandsgrootte: 20 MB · Je bestand wordt veilig verwerkt",
+        "button": "PDF comprimeren",
+        "converting": "Je PDF comprimeren…",
+        "downloadReady": "Klaar! Je gecomprimeerde PDF is gereed.",
+        "download": "PDF downloaden",
+        "errorGeneric": "Er is iets misgegaan tijdens het comprimeren. Probeer het opnieuw.",
+        "errorFileType": "Kies een PDF-bestand.",
+        "errorTooLarge": "Dat bestand is te groot. De maximale grootte is 20 MB.",
+        "missed": "Kleiner lukte niet, maar het bestand is nog groter dan 200 KB. Probeer pagina's te verwijderen of de PDF te splitsen."
+      },
+      "howTo": {
+        "heading": "Zo comprimeer je een PDF naar 200 KB",
+        "steps": [
+          {
+            "title": "Uploaden",
+            "text": "Selecteer het PDF-bestand dat je wilt comprimeren. Sleep het naar het vak hierboven of blader op je apparaat."
+          },
+          {
+            "title": "Start de verwerking",
+            "text": "We beginnen met lichte compressie en verhogen die alleen tot je PDF in 200 KB past, zodat zo veel mogelijk kwaliteit behouden blijft."
+          },
+          {
+            "title": "Downloaden",
+            "text": "Je kleinere PDF is meteen klaar om te downloaden. Zodra het downloaden is voltooid, worden eventuele resterende bestanden die je hebt geüpload van onze server verwijderd."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips en beperkingen",
+        "items": [
+          {
+            "title": "Wanneer kies je 200 KB",
+            "text": "Het beste voor één of twee pagina's, zoals een cv, diploma of ondertekend formulier. Kies dit in plaats van 100 KB als het formulier dat toelaat."
+          },
+          {
+            "title": "Al klein genoeg?",
+            "text": "Is je PDF al kleiner dan 200 KB, dan krijg je hem ongewijzigd terug."
+          },
+          {
+            "title": "Bestandsgrootte",
+            "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+          },
+          {
+            "title": "Je bestanden worden verwijderd",
+            "text": "Geüploade bestanden worden tijdens het versturen versleuteld en binnen enkele uren automatisch van onze servers verwijderd."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Veelgestelde vragen",
+        "items": [
+          {
+            "q": "Kan elke PDF naar 200 KB worden gecomprimeerd?",
+            "a": "Nee. Foto's en gescande pagina's kunnen flink krimpen, maar tekst, lettertypen en tekeningen nauwelijks. Komt je PDF niet onder 200 KB, dan melden we dat en krijg je de kleinste versie die we konden maken."
+          },
+          {
+            "q": "Hoeveel pagina's passen er in 200 KB?",
+            "a": "Meestal ongeveer twee gescande pagina's, of drie met weinig tekst. In PDF's uit Word of een vergelijkbaar programma passen er vaak veel meer."
+          },
+          {
+            "q": "Gaat de kwaliteit achteruit?",
+            "a": "Eén of twee gescande pagina's blijven goed leesbaar. Zeer kleine letters en foto's kunnen iets minder scherp zijn."
+          },
+          {
+            "q": "Wat als mijn PDF nog steeds groter is dan 200 KB?",
+            "a": "Verwijder pagina's die je niet nodig hebt, of splits de PDF en upload de delen apart. Scannen in zwart-wit of op 150 DPI geeft ook een veel kleiner bestand."
+          },
+          {
+            "q": "Is de PDF-compressor gratis?",
+            "a": "Ja. PDFConvertMe is volledig gratis te gebruiken, zonder registratie, zonder abonnement en zonder verborgen kosten."
+          },
+          {
+            "q": "Zijn mijn bestanden veilig en privé?",
+            "a": "Je bestand wordt verzonden via een versleutelde (SSL) verbinding en automatisch verwerkt zonder dat iemand het bekijkt. Geüploade bestanden worden automatisch binnen enkele uren van onze servers verwijderd."
+          },
+          {
+            "q": "Is er een limiet voor de bestandsgrootte?",
+            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+          },
+          {
+            "q": "Verandert comprimeren mijn originele bestand?",
+            "a": "Nee. Je houdt je origineel — compressie treft alleen de nieuwe kopie die je downloadt, dus er valt niets ongedaan te maken."
+          }
+        ]
+      }
+    },
+    "compressTo1mb": {
+      "slug": "compress-pdf-to-1mb",
+      "title": "PDF comprimeren naar 1 MB — Gratis online",
+      "metaDescription": "Comprimeer een PDF online gratis naar 1 MB of minder. We stoppen zodra het bestand past, zodat het zo scherp mogelijk blijft. Zonder installatie of registratie.",
+      "h1": "PDF comprimeren naar 1 MB",
+      "subtitle": "Krijg je PDF onder 1 MB voor formulieren en e-mail, met zo min mogelijk kwaliteitsverlies.",
+      "uploader": {
+        "dropText": "Sleep je PDF hierheen of klik om te uploaden",
+        "hint": "Maximale bestandsgrootte: 20 MB · Je bestand wordt veilig verwerkt",
+        "button": "PDF comprimeren",
+        "converting": "Je PDF comprimeren…",
+        "downloadReady": "Klaar! Je gecomprimeerde PDF is gereed.",
+        "download": "PDF downloaden",
+        "errorGeneric": "Er is iets misgegaan tijdens het comprimeren. Probeer het opnieuw.",
+        "errorFileType": "Kies een PDF-bestand.",
+        "errorTooLarge": "Dat bestand is te groot. De maximale grootte is 20 MB.",
+        "missed": "Kleiner lukte niet, maar het bestand is nog groter dan 1 MB. Probeer pagina's te verwijderen of de PDF te splitsen."
+      },
+      "howTo": {
+        "heading": "Zo comprimeer je een PDF naar 1 MB",
+        "steps": [
+          {
+            "title": "Uploaden",
+            "text": "Selecteer het PDF-bestand dat je wilt comprimeren. Sleep het naar het vak hierboven of blader op je apparaat."
+          },
+          {
+            "title": "Start de verwerking",
+            "text": "We beginnen met lichte compressie en verhogen die alleen tot je PDF in 1 MB past, zodat zo veel mogelijk kwaliteit behouden blijft."
+          },
+          {
+            "title": "Downloaden",
+            "text": "Je kleinere PDF is meteen klaar om te downloaden. Zodra het downloaden is voltooid, worden eventuele resterende bestanden die je hebt geüpload van onze server verwijderd."
+          }
+        ]
+      },
+      "tips": {
+        "heading": "Tips en beperkingen",
+        "items": [
+          {
+            "title": "Wanneer kies je 1 MB",
+            "text": "Het beste voor contracten, rapporten en scans van meerdere pagina's, en voor bijlagen die snel moeten openen op een telefoon."
+          },
+          {
+            "title": "Al klein genoeg?",
+            "text": "Is je PDF al kleiner dan 1 MB, dan krijg je hem ongewijzigd terug."
+          },
+          {
+            "title": "Bestandsgrootte",
+            "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+          },
+          {
+            "title": "Je bestanden worden verwijderd",
+            "text": "Geüploade bestanden worden tijdens het versturen versleuteld en binnen enkele uren automatisch van onze servers verwijderd."
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Veelgestelde vragen",
+        "items": [
+          {
+            "q": "Kan elke PDF naar 1 MB worden gecomprimeerd?",
+            "a": "Nee. Foto's en gescande pagina's kunnen flink krimpen, maar tekst, lettertypen en tekeningen nauwelijks. Komt je PDF niet onder 1 MB, dan melden we dat en krijg je de kleinste versie die we konden maken."
+          },
+          {
+            "q": "Hoeveel pagina's passen er in 1 MB?",
+            "a": "Meestal ongeveer tien gescande pagina's, of een stuk of vijf met duidelijk betere kwaliteit. In PDF's uit Word of een vergelijkbaar programma passen er vaak tientallen."
+          },
+          {
+            "q": "Gaat de kwaliteit achteruit?",
+            "a": "Korte scans zien er bijna hetzelfde uit als eerst. Bij tien pagina's of meer kunnen kleine letters iets minder scherp zijn."
+          },
+          {
+            "q": "Wat als mijn PDF nog steeds groter is dan 1 MB?",
+            "a": "Verwijder pagina's die je niet nodig hebt, of splits de PDF en upload de delen apart. Scannen in zwart-wit of op 150 DPI geeft ook een veel kleiner bestand."
+          },
+          {
+            "q": "Is de PDF-compressor gratis?",
+            "a": "Ja. PDFConvertMe is volledig gratis te gebruiken, zonder registratie, zonder abonnement en zonder verborgen kosten."
+          },
+          {
+            "q": "Zijn mijn bestanden veilig en privé?",
+            "a": "Je bestand wordt verzonden via een versleutelde (SSL) verbinding en automatisch verwerkt zonder dat iemand het bekijkt. Geüploade bestanden worden automatisch binnen enkele uren van onze servers verwijderd."
+          },
+          {
+            "q": "Is er een limiet voor de bestandsgrootte?",
+            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+          },
+          {
+            "q": "Verandert comprimeren mijn originele bestand?",
+            "a": "Nee. Je houdt je origineel — compressie treft alleen de nieuwe kopie die je downloadt, dus er valt niets ongedaan te maken."
           }
         ]
       }
