@@ -283,6 +283,7 @@ function relatedSection(locale, t, currentId) {
     </section>`;
 }
 const ogImageAbs = `${config.baseUrl}${config.ogImage}`;
+const footerYear = Math.max(2027, new Date().getFullYear());
 const buildDate = new Date().toISOString().slice(0, 10);
 
 // Content-hash the CSS/JS into the URL (?v=hash) so browsers/CDN always fetch
@@ -502,7 +503,7 @@ for (const locale of config.locales) {
       ogLocale: config.ogLocaleMap[locale],
       ogLocaleAlternates,
       jsonLd,
-      year: new Date().getFullYear(),
+      year: footerYear,
       siteName: t.site.name,
       cssHref,
       jsHref,
@@ -775,7 +776,7 @@ for (const locale of config.locales) {
     ogLocale: config.ogLocaleMap[t.lang],
     ogLocaleAlternates: "",
     jsonLd: "",
-    year: new Date().getFullYear(),
+    year: footerYear,
     siteName: t.site.name,
     cssHref,
     jsHref,
