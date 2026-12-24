@@ -50,7 +50,7 @@
   "common": {
     "languageLabel": "Dil",
     "relatedTools": "İlgili Araçlar",
-    "trustNote": "🔒 {type} dosyaları SSL üzerinden işlenir ve saat içinde silinir - kayıt yaptırmak gerekmez",
+    "trustNote": "🔒 {type} dosyaları SSL üzerinden işlenir ve birkaç saat içinde silinir — kayıt gerekmez",
     "convertAnother": "Başka birini dönüştür",
     "errors": {
       "locked": "Bu PDF parola korumalı. Önce PDF Kilidini Aç aracıyla parolayı kaldırın.",
@@ -242,7 +242,7 @@
       ],
       "heroUploader": {
         "dropText": "PDF veya resmi buraya bırakın ya da seçmek için tıklayın",
-        "hint": "PDF, JPG, PNG, Markdown veya TXT · en fazla 20 MB",
+        "hint": "PDF, JPG, PNG, Markdown veya TXT · en fazla 20 MB",
         "urlLabel": "veya bir URL'den içe aktarın",
         "urlPlaceholder": "Dosya URL'sini yapıştırın",
         "urlButton": "İçe aktar",
@@ -325,7 +325,7 @@
           },
           {
             "q": "Dosya boyutu sınırı var mı?",
-            "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+            "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
             "q": "Windows, Mac ve mobil cihazlarda çalışır mı?",
@@ -346,14 +346,14 @@
       "subtitle": "PDF dosyalarını saniyeler içinde tamamen düzenlenebilir Excel (XLSX) elektronik tablolarına dönüştürün — ücretsiz, çevrimiçi ve güvenli.",
       "uploader": {
         "dropText": "PDF'nizi buraya bırakın veya yüklemek için tıklayın",
-        "hint": "Maksimum dosya boyutu: 20 MB · Dosyanız güvenli bir şekilde işlenir",
+        "hint": "Maksimum dosya boyutu: 20 MB · Dosyanız güvenli bir şekilde işlenir",
         "button": "Excel'e Dönüştür",
         "converting": "PDF'niz dönüştürülüyor…",
         "downloadReady": "Tamamlandı! Excel elektronik tablonuz hazır.",
         "download": "XLSX İndir",
         "errorGeneric": "Dönüştürme sırasında bir hata oluştu. Lütfen tekrar deneyin.",
         "errorFileType": "Lütfen bir PDF dosyası seçin.",
-        "errorTooLarge": "Bu dosya çok büyük. Maksimum boyut 20 MB'dir."
+        "errorTooLarge": "Bu dosya çok büyük. Maksimum boyut 20 MB'dir."
       },
       "howTo": {
         "heading": "Dosyalar PDF'ye ve PDF'den Nasıl Ücretsiz Dönüştürülür",
@@ -417,7 +417,7 @@
           },
           {
             "q": "Dosya boyutu sınırı var mı?",
-            "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+            "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
             "q": "Dönüştürebileceğim PDF sayısında bir sınır var mı?",
@@ -427,7 +427,7 @@
       },
       "benefits": {
         "heading": "Neden PDFConvertMe",
-        "intro": "Ücretsiz PDF'ten Excel'e dönüştürücümüz tablolarınızı gerçek, düzenlenebilir elektronik tablolara yeniden oluşturur — doğru biçimde, saniyeler içinde ve verilerinizi kimseye göndermeden.",
+        "intro": "Ücretsiz PDF'ten Excel'e dönüştürücümüz tablolarınızı gerçek, düzenlenebilir elektronik tablolara yeniden oluşturur — doğru biçimde, saniyeler içinde ve kayıt gerektirmeden.",
         "items": [
           {
             "title": "Gizli ve güvenli",
@@ -485,7 +485,7 @@
           },
           {
             "title": "Dosya boyutu",
-            "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+            "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
             "title": "Dosyalarınız silinir",
@@ -502,14 +502,14 @@
       "subtitle": "PDF dosyalarını saniyeler içinde tamamen düzenlenebilir Word (DOCX) belgelerine dönüştürün — ücretsiz, çevrimiçi ve güvenli.",
       "uploader": {
         "dropText": "PDF'nizi buraya bırakın veya yüklemek için tıklayın",
-        "hint": "Maksimum dosya boyutu: 20 MB · Dosyanız güvenli bir şekilde işlenir",
+        "hint": "Maksimum dosya boyutu: 20 MB · Dosyanız güvenli bir şekilde işlenir",
         "button": "Word'e Dönüştür",
         "converting": "PDF'niz dönüştürülüyor…",
         "downloadReady": "Tamamlandı! Word belgeniz hazır.",
         "download": "DOCX İndir",
         "errorGeneric": "Dönüştürme sırasında bir hata oluştu. Lütfen tekrar deneyin.",
         "errorFileType": "Lütfen bir PDF dosyası seçin.",
-        "errorTooLarge": "Bu dosya çok büyük. Maksimum boyut 20 MB'dir."
+        "errorTooLarge": "Bu dosya çok büyük. Maksimum boyut 20 MB'dir."
       },
       "howTo": {
         "heading": "PDF'yi Word'e Nasıl Ücretsiz Dönüştürülür",
@@ -561,7 +561,7 @@
           },
           {
             "q": "Dosya boyutu sınırı var mı?",
-            "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+            "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
             "q": "Düzen ve biçimlendirme korunur mu?",
@@ -641,7 +641,7 @@
           },
           {
             "title": "Dosya boyutu",
-            "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+            "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
             "title": "Dosyalarınız silinir",
@@ -658,14 +658,14 @@
       "subtitle": "PDF dosyalarını saniyeler içinde düzenlenebilir PowerPoint sunumlarına (PPTX) dönüştürün - ücretsiz, çevrimiçi ve güvenli.",
       "uploader": {
         "dropText": "PDF'i buraya bırakın veya yüklemek için tıklayın",
-        "hint": "Maksimum dosya boyutu: 20 MB · Dosyanız güvenli bir şekilde işleniyor",
+        "hint": "Maksimum dosya boyutu: 20 MB · Dosyanız güvenli bir şekilde işleniyor",
         "button": "PowerPoint'e dönüştür",
         "converting": "PDF'niz dönüştürülüyor…",
         "downloadReady": "Tamamlandı! PowerPoint sunumunuz hazır.",
         "download": "PPTX İndir",
         "errorGeneric": "Dönüştürme sırasında bir hata oluştu. Lütfen tekrar deneyin.",
         "errorFileType": "Lütfen bir PDF dosyası seçin.",
-        "errorTooLarge": "Bu dosya çok büyük. Maksimum boyut 20 MB'dir."
+        "errorTooLarge": "Bu dosya çok büyük. Maksimum boyut 20 MB'dir."
       },
       "howTo": {
         "heading": "PDF'yi PowerPoint'e Nasıl Ücretsiz Dönüştürülür",
@@ -717,7 +717,7 @@
           },
           {
             "q": "Dosya boyutu sınırı var mı?",
-            "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+            "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
             "q": "Hangi biçimi alırım?",
@@ -797,7 +797,7 @@
           },
           {
             "title": "Dosya boyutu",
-            "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+            "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
             "title": "Dosyalarınız silinir",
@@ -814,14 +814,14 @@
       "subtitle": "JPG resimlerinizi saniyeler içinde PDF belgesine dönüştürün - ücretsiz, çevrimiçi ve güvenli bir şekilde.",
       "uploader": {
         "dropText": "JPG'yi buraya bırakın veya yüklemek için tıklayın",
-        "hint": "Maksimum dosya boyutu: 20 MB · Dosyanız güvenli bir şekilde işleniyor",
+        "hint": "Maksimum dosya boyutu: 20 MB · Dosyanız güvenli bir şekilde işleniyor",
         "button": "PDF'e dönüştür",
         "converting": "Resminiz dönüştürülüyor…",
         "downloadReady": "Tamamlandı! PDF'iniz hazır.",
         "download": "PDF İndir",
         "errorGeneric": "Dönüştürme sırasında bir hata oluştu. Lütfen tekrar deneyin.",
         "errorFileType": "Lütfen bir JPG resmi seçin.",
-        "errorTooLarge": "Bu dosya çok büyük. Maksimum boyut 20 MB'dir."
+        "errorTooLarge": "Bu dosya çok büyük. Maksimum boyut 20 MB'dir."
       },
       "howTo": {
         "heading": "JPG'yi PDF'e Nasıl Ücretsiz Dönüştürülür",
@@ -869,7 +869,7 @@
           },
           {
             "q": "Dosya boyutu sınırı var mı?",
-            "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+            "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
             "q": "Hangi görsel biçimlerini kullanabilirim?",
@@ -945,7 +945,7 @@
           },
           {
             "title": "Dosya boyutu",
-            "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+            "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
             "title": "Dosyalarınız silinir",
@@ -962,14 +962,14 @@
       "subtitle": "PNG resimlerinizi saniyeler içinde PDF belgesine dönüştürün — ücretsiz, çevrimiçi ve güvenli.",
       "uploader": {
         "dropText": "PNG'nizi buraya bırakın veya yüklemek için tıklayın",
-        "hint": "Maksimum dosya boyutu: 20 MB · Dosyanız güvenli bir şekilde işleniyor",
+        "hint": "Maksimum dosya boyutu: 20 MB · Dosyanız güvenli bir şekilde işleniyor",
         "button": "PDF'e dönüştür",
         "converting": "Resminiz dönüştürülüyor…",
         "downloadReady": "Tamamlandı! PDF'iniz hazır.",
         "download": "PDF İndir",
         "errorGeneric": "Dönüştürme sırasında bir hata oluştu. Lütfen tekrar deneyin.",
         "errorFileType": "Lütfen bir PNG resmi seçin.",
-        "errorTooLarge": "Bu dosya çok büyük. Maksimum boyut 20 MB'dir."
+        "errorTooLarge": "Bu dosya çok büyük. Maksimum boyut 20 MB'dir."
       },
       "howTo": {
         "heading": "PNG'yi PDF'e Nasıl Ücretsiz Dönüştürülür",
@@ -1017,7 +1017,7 @@
           },
           {
             "q": "Dosya boyutu sınırı var mı?",
-            "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+            "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
             "q": "Hangi görsel biçimlerini kullanabilirim?",
@@ -1093,7 +1093,7 @@
           },
           {
             "title": "Dosya boyutu",
-            "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+            "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
             "title": "Dosyalarınız silinir",
@@ -1110,14 +1110,14 @@
       "subtitle": "Birkaç PDF dosyasını saniyeler içinde tek bir belgeye birleştirin - ücretsiz, çevrimiçi ve güvenli bir şekilde.",
       "uploader": {
         "dropText": "PDF'lerinizi buraya bırakın veya yüklemek için tıklayın",
-        "hint": "2 veya daha fazla PDF seçin · Maksimum toplam 40 MB · Güvenli bir şekilde işlenir",
+        "hint": "2 veya daha fazla PDF seçin · Maksimum toplam 40 MB · Güvenli bir şekilde işlenir",
         "button": "PDF'leri birleştir",
         "converting": "PDF'leriniz birleştiriliyor…",
         "downloadReady": "Tamamlandı! Birleştirilmiş PDF'iniz hazır.",
         "download": "PDF İndir",
         "errorGeneric": "Birleştirme sırasında bir hata oluştu. Lütfen tekrar deneyin.",
         "errorFileType": "Lütfen PDF dosyaları seçin.",
-        "errorTooLarge": "Bu dosyalar çok büyük. Maksimum toplam 40 MB'dir.",
+        "errorTooLarge": "Bu dosyalar çok büyük. Maksimum toplam 40 MB'dir.",
         "errorMin": "Lütfen en az iki PDF dosyası seçin."
       },
       "howTo": {
@@ -1166,11 +1166,11 @@
           },
           {
             "q": "Dosya boyutu sınırı var mı?",
-            "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+            "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
             "q": "Aynı anda kaç PDF birleştirebilirim?",
-            "a": "Aynı anda birkaç PDF seçebilirsiniz; birleşik toplam 40 MB'ın altında kaldığı sürece dosya sayısında sabit bir sınır yoktur."
+            "a": "Aynı anda birkaç PDF seçebilirsiniz; birleşik toplam 40 MB'ın altında kaldığı sürece dosya sayısında sabit bir sınır yoktur."
           },
           {
             "q": "Sayfaların sırasını seçebilir miyim?",
@@ -1242,7 +1242,7 @@
           },
           {
             "title": "Dosya boyutu",
-            "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+            "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
             "title": "Dosyalarınız silinir",
@@ -1259,14 +1259,14 @@
       "subtitle": "Bir PDF'i saniyeler içinde ayrı bir sayfalık dosyalara ayırın - ücretsiz, çevrimiçi ve güvenli bir şekilde.",
       "uploader": {
         "dropText": "PDF'i buraya bırakın veya yüklemek için tıklayın",
-        "hint": "Maksimum dosya boyutu: 20 MB · Dosyanız güvenli bir şekilde işlenir",
+        "hint": "Maksimum dosya boyutu: 20 MB · Dosyanız güvenli bir şekilde işlenir",
         "button": "PDF'i böl",
         "converting": "PDF'iniz bölünüyor…",
         "downloadReady": "Tamamlandı! Sayfalarınız (ZIP) hazır.",
         "download": "ZIP İndir",
         "errorGeneric": "Bölme sırasında bir hata oluştu. Lütfen tekrar deneyin.",
         "errorFileType": "Lütfen bir PDF dosyası seçin.",
-        "errorTooLarge": "Bu dosya çok büyük. Maksimum boyut 20 MB'dir."
+        "errorTooLarge": "Bu dosya çok büyük. Maksimum boyut 20 MB'dir."
       },
       "howTo": {
         "heading": "PDF Nasıl Ücretsiz Bölünür",
@@ -1314,7 +1314,7 @@
           },
           {
             "q": "Dosya boyutu sınırı var mı?",
-            "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+            "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
             "q": "Bölünen sayfalar nasıl adlandırılır?",
@@ -1390,7 +1390,7 @@
           },
           {
             "title": "Dosya boyutu",
-            "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+            "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
             "title": "Dosyalarınız silinir",
@@ -1408,14 +1408,14 @@
       "paramPlaceholder": "Silinecek sayfalar, örn. 2, 5-7",
       "uploader": {
         "dropText": "PDF'i buraya bırakın veya yüklemek için tıklayın",
-        "hint": "Maksimum dosya boyutu: 20 MB · Dosyanız güvenli bir şekilde işlenir",
+        "hint": "Maksimum dosya boyutu: 20 MB · Dosyanız güvenli bir şekilde işlenir",
         "button": "Sayfaları Sil",
         "converting": "Sayfalar kaldırılıyor…",
         "downloadReady": "Tamamlandı! Düzenlenen PDF'iniz hazır.",
         "download": "PDF İndir",
         "errorGeneric": "Sayfalar silinirken bir hata oluştu. Lütfen tekrar deneyin.",
         "errorFileType": "Lütfen bir PDF dosyası seçin.",
-        "errorTooLarge": "Bu dosya çok büyük. Maksimum boyut 20 MB'dir."
+        "errorTooLarge": "Bu dosya çok büyük. Maksimum boyut 20 MB'dir."
       },
       "howTo": {
         "heading": "PDF'ten Sayfalar Nasıl Ücretsiz Silinir",
@@ -1463,7 +1463,7 @@
           },
           {
             "q": "Dosya boyutu sınırı var mı?",
-            "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+            "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
             "q": "Bir sayfa aralığını silebilir miyim?",
@@ -1539,7 +1539,7 @@
           },
           {
             "title": "Dosya boyutu",
-            "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+            "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
             "title": "Dosyalarınız silinir",
@@ -1556,14 +1556,14 @@
       "subtitle": "PDF dosya boyutunu saniyeler içinde küçültün — ücretsiz, çevrimiçi ve güvenli bir şekilde.",
       "uploader": {
         "dropText": "PDF'i buraya bırakın veya yüklemek için tıklayın",
-        "hint": "Maksimum dosya boyutu: 20 MB · Dosyanız güvenli bir şekilde işlenir",
+        "hint": "Maksimum dosya boyutu: 20 MB · Dosyanız güvenli bir şekilde işlenir",
         "button": "PDF'i Sıkıştır",
         "converting": "PDF'iniz sıkıştırılıyor…",
         "downloadReady": "Tamamlandı! Sıkıştırılan PDF'iniz hazır.",
         "download": "PDF İndir",
         "errorGeneric": "Sıkıştırma sırasında bir hata oluştu. Lütfen tekrar deneyin.",
         "errorFileType": "Lütfen bir PDF dosyası seçin.",
-        "errorTooLarge": "Bu dosya çok büyük. Maksimum boyut 20 MB'dir."
+        "errorTooLarge": "Bu dosya çok büyük. Maksimum boyut 20 MB'dir."
       },
       "howTo": {
         "heading": "Bir PDF Nasıl Ücretsiz Sıkıştırılır",
@@ -1611,7 +1611,7 @@
           },
           {
             "q": "Dosya boyutu sınırı var mı?",
-            "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+            "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
             "q": "Kalite düşer mi?",
@@ -1691,7 +1691,7 @@
           },
           {
             "title": "Dosya boyutu",
-            "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+            "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
             "title": "Dosyalarınız silinir",
@@ -1708,14 +1708,14 @@
       "subtitle": "Markdown (.md) dosyalarınızı saniyeler içinde temiz, formatlı bir PDF'e dönüştürün — ücretsiz, çevrimiçi ve güvenli.",
       "uploader": {
         "dropText": "Markdown dosyanızı buraya bırakın veya yüklemek için tıklayın",
-        "hint": "Maksimum dosya boyutu: 20 MB · Dosyanız güvenli bir şekilde işlenir",
+        "hint": "Maksimum dosya boyutu: 20 MB · Dosyanız güvenli bir şekilde işlenir",
         "button": "PDF'e Dönüştür",
         "converting": "Markdown'unuz dönüştürülüyor…",
         "downloadReady": "Tamamlandı! PDF'iniz hazır.",
         "download": "PDF İndir",
         "errorGeneric": "Dönüştürme sırasında bir hata oluştu. Lütfen tekrar deneyin.",
         "errorFileType": "Lütfen bir Markdown (.md) dosyası seçin.",
-        "errorTooLarge": "Bu dosya çok büyük. Maksimum boyut 20 MB'dir."
+        "errorTooLarge": "Bu dosya çok büyük. Maksimum boyut 20 MB'dir."
       },
       "howTo": {
         "heading": "Markdown PDF'e Nasıl Ücretsiz Dönüştürülür",
@@ -1763,7 +1763,7 @@
           },
           {
             "q": "Dosya boyutu sınırı var mı?",
-            "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+            "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
             "q": "Kod bloklarını destekler mi?",
@@ -1839,7 +1839,7 @@
           },
           {
             "title": "Dosya boyutu",
-            "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+            "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
             "title": "Dosyalarınız silinir",
@@ -1856,14 +1856,14 @@
       "subtitle": "Sıradan metin (.txt) dosyalarını saniyeler içinde temiz, sayfalı bir PDF'e dönüştürün — ücretsiz, çevrimiçi ve güvenli.",
       "uploader": {
         "dropText": "Metin dosyanızı buraya bırakın veya yüklemek için tıklayın",
-        "hint": "Maksimum dosya boyutu: 20 MB · Dosyanız güvenli bir şekilde işlenir",
+        "hint": "Maksimum dosya boyutu: 20 MB · Dosyanız güvenli bir şekilde işlenir",
         "button": "PDF'e Dönüştür",
         "converting": "Metniniz dönüştürülüyor…",
         "downloadReady": "Tamamlandı! PDF'iniz hazır.",
         "download": "PDF İndir",
         "errorGeneric": "Dönüştürme sırasında bir hata oluştu. Lütfen tekrar deneyin.",
         "errorFileType": "Lütfen bir metin (.txt) dosyası seçin.",
-        "errorTooLarge": "Bu dosya çok büyük. Maksimum boyut 20 MB'dir."
+        "errorTooLarge": "Bu dosya çok büyük. Maksimum boyut 20 MB'dir."
       },
       "howTo": {
         "heading": "TXT PDF'e Nasıl Ücretsiz Dönüştürülür",
@@ -1911,7 +1911,7 @@
           },
           {
             "q": "Dosya boyutu sınırı var mı?",
-            "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+            "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
             "q": "Uzun satırlar kaydırılır mı?",
@@ -1987,7 +1987,7 @@
           },
           {
             "title": "Dosya boyutu",
-            "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+            "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
             "title": "Dosyalarınız silinir",
@@ -2004,14 +2004,14 @@
       "subtitle": "Bir PDF'ten metni saniyeler içinde basit bir .txt dosyasına çıkarın — ücretsiz, çevrimiçi ve güvenli.",
       "uploader": {
         "dropText": "PDF'i buraya bırakın veya yüklemek için tıklayın",
-        "hint": "Maksimum dosya boyutu: 20 MB · Dosyanız güvenli bir şekilde işlenir",
+        "hint": "Maksimum dosya boyutu: 20 MB · Dosyanız güvenli bir şekilde işlenir",
         "button": "Metne Dönüştür",
         "converting": "Metniniz çıkarılıyor…",
         "downloadReady": "Tamamlandı! Metin dosyanız hazır.",
         "download": "TXT İndir",
         "errorGeneric": "Dönüştürme sırasında bir hata oluştu. Lütfen tekrar deneyin.",
         "errorFileType": "Lütfen bir PDF dosyası seçin.",
-        "errorTooLarge": "Bu dosya çok büyük. Maksimum boyut 20 MB'dir."
+        "errorTooLarge": "Bu dosya çok büyük. Maksimum boyut 20 MB'dir."
       },
       "howTo": {
         "heading": "PDF Metne Nasıl Ücretsiz Dönüştürülür",
@@ -2059,7 +2059,7 @@
           },
           {
             "q": "Dosya boyutu sınırı var mı?",
-            "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+            "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
             "q": "Hangi biçimi alırım?",
@@ -2139,7 +2139,7 @@
           },
           {
             "title": "Dosya boyutu",
-            "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+            "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
             "title": "Dosyalarınız silinir",
@@ -2156,14 +2156,14 @@
       "subtitle": "Vektör PDF'leri saniyeler içinde düzenlenebilir AutoCAD DXF çizimlerine dönüştürün — ücretsiz, çevrimiçi ve güvenli.",
       "uploader": {
         "dropText": "PDF'i buraya bırakın veya yüklemek için tıklayın",
-        "hint": "Maksimum dosya boyutu: 20 MB · Dosyanız güvenli bir şekilde işlenir",
+        "hint": "Maksimum dosya boyutu: 20 MB · Dosyanız güvenli bir şekilde işlenir",
         "button": "DXF'e Dönüştür",
         "converting": "PDF'iniz dönüştürülüyor…",
         "downloadReady": "Tamamlandı! DXF çiziminiz hazır.",
         "download": "DXF İndir",
         "errorGeneric": "Dönüştürme sırasında bir hata oluştu. Lütfen tekrar deneyin.",
         "errorFileType": "Lütfen bir PDF dosyası seçin.",
-        "errorTooLarge": "Bu dosya çok büyük. Maksimum boyut 20 MB'dir."
+        "errorTooLarge": "Bu dosya çok büyük. Maksimum boyut 20 MB'dir."
       },
       "howTo": {
         "heading": "PDF AutoCAD'a Nasıl Ücretsiz Dönüştürülür",
@@ -2215,7 +2215,7 @@
           },
           {
             "q": "Dosya boyutu sınırı var mı?",
-            "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+            "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
             "q": "DXF'i hangi CAD uygulamaları açar?",
@@ -2287,7 +2287,7 @@
           },
           {
             "title": "Dosya boyutu",
-            "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+            "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
             "title": "Dosyalarınız silinir",
@@ -2305,14 +2305,14 @@
       "paramPlaceholder": "Döndürme açısı: 90, 180 veya 270",
       "uploader": {
         "dropText": "PDF'i buraya bırakın veya yüklemek için tıklayın",
-        "hint": "Maksimum dosya boyutu: 20 MB · Dosyanız güvenli bir şekilde işlenir",
+        "hint": "Maksimum dosya boyutu: 20 MB · Dosyanız güvenli bir şekilde işlenir",
         "button": "PDF Döndür",
         "converting": "PDF'niz döndürülüyor…",
         "downloadReady": "Tamamlandı! Döndürülen PDF'iniz hazır.",
         "download": "PDF İndir",
         "errorGeneric": "Sayfalar silinirken bir hata oluştu. Lütfen tekrar deneyin.",
         "errorFileType": "Lütfen bir PDF dosyası seçin.",
-        "errorTooLarge": "Bu dosya çok büyük. Maksimum boyut 20 MB'dir."
+        "errorTooLarge": "Bu dosya çok büyük. Maksimum boyut 20 MB'dir."
       },
       "howTo": {
         "heading": "PDF Nasıl Ücretsiz Döndürülür",
@@ -2360,7 +2360,7 @@
           },
           {
             "q": "Dosya boyutu sınırı var mı?",
-            "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+            "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
             "q": "Her sayfayı mı yoksa yalnızca birini mi döndürür?",
@@ -2436,7 +2436,7 @@
           },
           {
             "title": "Dosya boyutu",
-            "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+            "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
             "title": "Dosyalarınız silinir",
@@ -2453,14 +2453,14 @@
       "subtitle": "Form alanlarını ve ek açıklamaları sayfayla birleştirin, böylece PDF'niz düzenlenemez — saniyeler içinde, ücretsiz, çevrimiçi ve güvenli.",
       "uploader": {
         "dropText": "PDF'i buraya bırakın veya yüklemek için tıklayın",
-        "hint": "Maksimum dosya boyutu: 20 MB · Dosyanız güvenli bir şekilde işlenir",
+        "hint": "Maksimum dosya boyutu: 20 MB · Dosyanız güvenli bir şekilde işlenir",
         "button": "PDF Düzleştir",
         "converting": "PDF'niz düzleştiriliyor…",
         "downloadReady": "Tamamlandı! Düzleştirilen PDF'iniz hazır.",
         "download": "PDF İndir",
         "errorGeneric": "Sayfalar silinirken bir hata oluştu. Lütfen tekrar deneyin.",
         "errorFileType": "Lütfen bir PDF dosyası seçin.",
-        "errorTooLarge": "Bu dosya çok büyük. Maksimum boyut 20 MB'dir."
+        "errorTooLarge": "Bu dosya çok büyük. Maksimum boyut 20 MB'dir."
       },
       "howTo": {
         "heading": "PDF Nasıl Ücretsiz Düzleştirilir",
@@ -2508,7 +2508,7 @@
           },
           {
             "q": "Dosya boyutu sınırı var mı?",
-            "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+            "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
             "q": "Sonrasında formu yine düzenleyebilir miyim?",
@@ -2580,7 +2580,7 @@
           },
           {
             "title": "Dosya boyutu",
-            "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+            "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
             "title": "Dosyalarınız silinir",
@@ -2598,14 +2598,14 @@
       "paramPlaceholder": "Tutulacak sayfalar, örn. 1, 4, 8-10",
       "uploader": {
         "dropText": "PDF'i buraya bırakın veya yüklemek için tıklayın",
-        "hint": "Maksimum dosya boyutu: 20 MB · Dosyanız güvenli bir şekilde işlenir",
+        "hint": "Maksimum dosya boyutu: 20 MB · Dosyanız güvenli bir şekilde işlenir",
         "button": "Sayfaları Çıkar",
         "converting": "Sayfalar çıkarılıyor…",
         "downloadReady": "Tamamlandı! Düzenlenen PDF'iniz hazır.",
         "download": "PDF İndir",
         "errorGeneric": "Sayfalar silinirken bir hata oluştu. Lütfen tekrar deneyin.",
         "errorFileType": "Lütfen bir PDF dosyası seçin.",
-        "errorTooLarge": "Bu dosya çok büyük. Maksimum boyut 20 MB'dir."
+        "errorTooLarge": "Bu dosya çok büyük. Maksimum boyut 20 MB'dir."
       },
       "howTo": {
         "heading": "PDF Sayfaları Nasıl Ücretsiz Çıkarılır",
@@ -2653,7 +2653,7 @@
           },
           {
             "q": "Dosya boyutu sınırı var mı?",
-            "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+            "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
             "q": "Ya bunun yerine sayfa kaldırmak istersem?",
@@ -2725,7 +2725,7 @@
           },
           {
             "title": "Dosya boyutu",
-            "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+            "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
             "title": "Dosyalarınız silinir",
@@ -2743,14 +2743,14 @@
       "paramPlaceholder": "Filigran metni, örn. GİZLİ",
       "uploader": {
         "dropText": "PDF'i buraya bırakın veya yüklemek için tıklayın",
-        "hint": "Maksimum dosya boyutu: 20 MB · Dosyanız güvenli bir şekilde işlenir",
+        "hint": "Maksimum dosya boyutu: 20 MB · Dosyanız güvenli bir şekilde işlenir",
         "button": "Filigran Ekle",
         "converting": "Filigran ekleniyor…",
         "downloadReady": "Tamamlandı! Filigranlı PDF'iniz hazır.",
         "download": "PDF İndir",
         "errorGeneric": "Sayfalar silinirken bir hata oluştu. Lütfen tekrar deneyin.",
         "errorFileType": "Lütfen bir PDF dosyası seçin.",
-        "errorTooLarge": "Bu dosya çok büyük. Maksimum boyut 20 MB'dir."
+        "errorTooLarge": "Bu dosya çok büyük. Maksimum boyut 20 MB'dir."
       },
       "howTo": {
         "heading": "Bir PDF'e Nasıl Ücretsiz Filigran Eklenir",
@@ -2798,7 +2798,7 @@
           },
           {
             "q": "Dosya boyutu sınırı var mı?",
-            "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+            "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
             "q": "Filigran metnini seçebilir miyim?",
@@ -2874,7 +2874,7 @@
           },
           {
             "title": "Dosya boyutu",
-            "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+            "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
             "title": "Dosyalarınız silinir",
@@ -2891,14 +2891,14 @@
       "subtitle": "Bir PDF'in her sayfasının alt kısmına saniyeler içinde bir sayfa numarası ekleyin — ücretsiz, çevrimiçi ve güvenli.",
       "uploader": {
         "dropText": "PDF'i buraya bırakın veya yüklemek için tıklayın",
-        "hint": "Maksimum dosya boyutu: 20 MB · Dosyanız güvenli bir şekilde işlenir",
+        "hint": "Maksimum dosya boyutu: 20 MB · Dosyanız güvenli bir şekilde işlenir",
         "button": "Sayfa Numarası Ekle",
         "converting": "Sayfa numaraları ekleniyor…",
         "downloadReady": "Tamamlandı! Numaralandırılmış PDF'iniz hazır.",
         "download": "PDF İndir",
         "errorGeneric": "Sayfalar silinirken bir hata oluştu. Lütfen tekrar deneyin.",
         "errorFileType": "Lütfen bir PDF dosyası seçin.",
-        "errorTooLarge": "Bu dosya çok büyük. Maksimum boyut 20 MB'dir."
+        "errorTooLarge": "Bu dosya çok büyük. Maksimum boyut 20 MB'dir."
       },
       "howTo": {
         "heading": "Bir PDF'e Nasıl Ücretsiz Sayfa Numarası Eklenir",
@@ -2946,7 +2946,7 @@
           },
           {
             "q": "Dosya boyutu sınırı var mı?",
-            "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+            "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
             "q": "Sayfa numaraları nasıl görünür?",
@@ -3022,7 +3022,7 @@
           },
           {
             "title": "Dosya boyutu",
-            "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+            "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
             "title": "Dosyalarınız silinir",
@@ -3209,14 +3209,14 @@
       "subtitle": "PDF'inizin her sayfasını saniyeler içinde yüksek kaliteli bir JPG görseline dönüştürün: ücretsiz, çevrimiçi ve güvenli.",
       "uploader": {
         "dropText": "PDF'i buraya bırakın veya yüklemek için tıklayın",
-        "hint": "Maksimum dosya boyutu: 20 MB · Dosyanız güvenli bir şekilde işlenir",
+        "hint": "Maksimum dosya boyutu: 20 MB · Dosyanız güvenli bir şekilde işlenir",
         "button": "JPG'ye dönüştür",
         "converting": "PDF'iniz JPG'ye dönüştürülüyor…",
         "downloadReady": "Bitti! JPG görselleriniz (ZIP) hazır.",
         "download": "ZIP indir",
         "errorGeneric": "Bir şeyler ters gitti. Lütfen tekrar deneyin.",
         "errorFileType": "Lütfen bir PDF dosyası seçin.",
-        "errorTooLarge": "Bu dosya çok büyük. Maksimum boyut 20 MB'dir."
+        "errorTooLarge": "Bu dosya çok büyük. Maksimum boyut 20 MB'dir."
       },
       "howTo": {
         "heading": "PDF'i ücretsiz JPG'ye nasıl dönüştürürsünüz",
@@ -3268,7 +3268,7 @@
           },
           {
             "q": "Dosya boyutu sınırı var mı?",
-            "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+            "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           }
         ]
       },
@@ -3336,7 +3336,7 @@
           },
           {
             "title": "Dosya boyutu",
-            "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+            "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
             "title": "Dosyalarınız silinir",
@@ -3353,14 +3353,14 @@
       "subtitle": "PDF'inizin her sayfasını saniyeler içinde net, kayıpsız bir PNG görseline dönüştürün: ücretsiz, çevrimiçi ve güvenli.",
       "uploader": {
         "dropText": "PDF'i buraya bırakın veya yüklemek için tıklayın",
-        "hint": "Maksimum dosya boyutu: 20 MB · Dosyanız güvenli bir şekilde işlenir",
+        "hint": "Maksimum dosya boyutu: 20 MB · Dosyanız güvenli bir şekilde işlenir",
         "button": "PNG'ye dönüştür",
         "converting": "PDF'iniz PNG'ye dönüştürülüyor…",
         "downloadReady": "Bitti! PNG görselleriniz (ZIP) hazır.",
         "download": "ZIP indir",
         "errorGeneric": "Bir şeyler ters gitti. Lütfen tekrar deneyin.",
         "errorFileType": "Lütfen bir PDF dosyası seçin.",
-        "errorTooLarge": "Bu dosya çok büyük. Maksimum boyut 20 MB'dir."
+        "errorTooLarge": "Bu dosya çok büyük. Maksimum boyut 20 MB'dir."
       },
       "howTo": {
         "heading": "PDF'i ücretsiz PNG'ye nasıl dönüştürürsünüz",
@@ -3412,7 +3412,7 @@
           },
           {
             "q": "Dosya boyutu sınırı var mı?",
-            "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+            "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           }
         ]
       },
@@ -3480,7 +3480,7 @@
           },
           {
             "title": "Dosya boyutu",
-            "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+            "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
             "title": "Dosyalarınız silinir",
@@ -3497,14 +3497,14 @@
       "subtitle": "Bir PDF'e gömülü orijinal fotoğraf ve grafikleri saniyeler içinde çıkarın: ücretsiz, çevrimiçi ve güvenli.",
       "uploader": {
         "dropText": "PDF'i buraya bırakın veya yüklemek için tıklayın",
-        "hint": "Maksimum dosya boyutu: 20 MB · Dosyanız güvenli bir şekilde işlenir",
+        "hint": "Maksimum dosya boyutu: 20 MB · Dosyanız güvenli bir şekilde işlenir",
         "button": "Görselleri çıkar",
         "converting": "Görseller çıkarılıyor…",
         "downloadReady": "Bitti! Çıkarılan görselleriniz (ZIP) hazır.",
         "download": "ZIP indir",
         "errorGeneric": "Bir şeyler ters gitti. Lütfen tekrar deneyin.",
         "errorFileType": "Lütfen bir PDF dosyası seçin.",
-        "errorTooLarge": "Bu dosya çok büyük. Maksimum boyut 20 MB'dir."
+        "errorTooLarge": "Bu dosya çok büyük. Maksimum boyut 20 MB'dir."
       },
       "howTo": {
         "heading": "PDF'ten görseller ücretsiz nasıl çıkarılır",
@@ -3556,7 +3556,7 @@
           },
           {
             "q": "Dosya boyutu sınırı var mı?",
-            "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+            "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           }
         ]
       },
@@ -3624,7 +3624,7 @@
           },
           {
             "title": "Dosya boyutu",
-            "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+            "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
             "title": "Dosyalarınız silinir",
@@ -3642,14 +3642,14 @@
       "paramPlaceholder": "Bir parola seçin",
       "uploader": {
         "dropText": "PDF'i buraya bırakın veya yüklemek için tıklayın",
-        "hint": "Maksimum dosya boyutu: 20 MB · Dosyanız güvenli bir şekilde işlenir",
+        "hint": "Maksimum dosya boyutu: 20 MB · Dosyanız güvenli bir şekilde işlenir",
         "button": "PDF Koru",
         "converting": "PDF'iniz korunuyor…",
         "downloadReady": "Bitti! Parolayla korunan PDF'iniz hazır.",
         "download": "PDF indir",
         "errorGeneric": "Bir şeyler ters gitti. Lütfen tekrar deneyin.",
         "errorFileType": "Lütfen bir PDF dosyası seçin.",
-        "errorTooLarge": "Bu dosya çok büyük. Maksimum boyut 20 MB'dir."
+        "errorTooLarge": "Bu dosya çok büyük. Maksimum boyut 20 MB'dir."
       },
       "howTo": {
         "heading": "Bir PDF'i ücretsiz parolayla nasıl korursunuz",
@@ -3701,7 +3701,7 @@
           },
           {
             "q": "Dosya boyutu sınırı var mı?",
-            "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+            "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           }
         ]
       },
@@ -3769,7 +3769,7 @@
           },
           {
             "title": "Dosya boyutu",
-            "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+            "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
             "title": "Dosyalarınız silinir",
@@ -3787,14 +3787,14 @@
       "paramPlaceholder": "PDF'in parolasını girin",
       "uploader": {
         "dropText": "PDF'i buraya bırakın veya yüklemek için tıklayın",
-        "hint": "Maksimum dosya boyutu: 20 MB · Dosyanız güvenli bir şekilde işlenir",
+        "hint": "Maksimum dosya boyutu: 20 MB · Dosyanız güvenli bir şekilde işlenir",
         "button": "PDF Kilidini Aç",
         "converting": "PDF'inizin kilidi açılıyor…",
         "downloadReady": "Bitti! Kilidi açılmış PDF'iniz hazır.",
         "download": "PDF indir",
         "errorGeneric": "Bir şeyler ters gitti. Lütfen tekrar deneyin.",
         "errorFileType": "Lütfen bir PDF dosyası seçin.",
-        "errorTooLarge": "Bu dosya çok büyük. Maksimum boyut 20 MB'dir."
+        "errorTooLarge": "Bu dosya çok büyük. Maksimum boyut 20 MB'dir."
       },
       "howTo": {
         "heading": "Bir PDF'in kilidi ücretsiz nasıl açılır",
@@ -3846,7 +3846,7 @@
           },
           {
             "q": "Dosya boyutu sınırı var mı?",
-            "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+            "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           }
         ]
       },
@@ -3914,7 +3914,7 @@
           },
           {
             "title": "Dosya boyutu",
-            "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+            "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
             "title": "Dosyalarınız silinir",
@@ -3931,14 +3931,14 @@
       "subtitle": "Yükleme formları ve e-posta için PDF'inizi en az kalite kaybıyla 100 KB altına indirin.",
       "uploader": {
         "dropText": "PDF'i buraya bırakın veya yüklemek için tıklayın",
-        "hint": "Maksimum dosya boyutu: 20 MB · Dosyanız güvenli bir şekilde işlenir",
+        "hint": "Maksimum dosya boyutu: 20 MB · Dosyanız güvenli bir şekilde işlenir",
         "button": "PDF'i Sıkıştır",
         "converting": "PDF'iniz sıkıştırılıyor…",
         "downloadReady": "Tamamlandı! Sıkıştırılan PDF'iniz hazır.",
         "download": "PDF İndir",
         "errorGeneric": "Sıkıştırma sırasında bir hata oluştu. Lütfen tekrar deneyin.",
         "errorFileType": "Lütfen bir PDF dosyası seçin.",
-        "errorTooLarge": "Bu dosya çok büyük. Maksimum boyut 20 MB'dir.",
+        "errorTooLarge": "Bu dosya çok büyük. Maksimum boyut 20 MB'dir.",
         "missed": "Dosyayı bundan daha fazla küçültemedik, ancak hâlâ 100 KB üzerinde. Sayfa silmeyi veya PDF'i bölmeyi deneyin."
       },
       "howTo": {
@@ -3971,7 +3971,7 @@
           },
           {
             "title": "Dosya boyutu",
-            "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+            "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
             "title": "Dosyalarınız silinir",
@@ -4008,7 +4008,7 @@
           },
           {
             "q": "Dosya boyutu sınırı var mı?",
-            "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+            "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
             "q": "Sıkıştırmak orijinal dosyamı değiştirir mi?",
@@ -4025,14 +4025,14 @@
       "subtitle": "Yükleme formları ve e-posta için PDF'inizi en az kalite kaybıyla 200 KB altına indirin.",
       "uploader": {
         "dropText": "PDF'i buraya bırakın veya yüklemek için tıklayın",
-        "hint": "Maksimum dosya boyutu: 20 MB · Dosyanız güvenli bir şekilde işlenir",
+        "hint": "Maksimum dosya boyutu: 20 MB · Dosyanız güvenli bir şekilde işlenir",
         "button": "PDF'i Sıkıştır",
         "converting": "PDF'iniz sıkıştırılıyor…",
         "downloadReady": "Tamamlandı! Sıkıştırılan PDF'iniz hazır.",
         "download": "PDF İndir",
         "errorGeneric": "Sıkıştırma sırasında bir hata oluştu. Lütfen tekrar deneyin.",
         "errorFileType": "Lütfen bir PDF dosyası seçin.",
-        "errorTooLarge": "Bu dosya çok büyük. Maksimum boyut 20 MB'dir.",
+        "errorTooLarge": "Bu dosya çok büyük. Maksimum boyut 20 MB'dir.",
         "missed": "Dosyayı bundan daha fazla küçültemedik, ancak hâlâ 200 KB üzerinde. Sayfa silmeyi veya PDF'i bölmeyi deneyin."
       },
       "howTo": {
@@ -4057,7 +4057,7 @@
         "items": [
           {
             "title": "200 KB ne zaman seçilmeli",
-            "text": "Özgeçmiş, diploma veya imzalı form gibi bir iki sayfa için en uygunudur. Form izin veriyorsa 100 KB yerine bunu seçin."
+            "text": "Özgeçmiş, diploma veya imzalı form gibi bir iki sayfa için en uygunudur. Form izin veriyorsa 100 KB yerine bunu seçin."
           },
           {
             "title": "Dosya zaten yeterince küçük mü?",
@@ -4065,7 +4065,7 @@
           },
           {
             "title": "Dosya boyutu",
-            "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+            "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
             "title": "Dosyalarınız silinir",
@@ -4102,7 +4102,7 @@
           },
           {
             "q": "Dosya boyutu sınırı var mı?",
-            "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+            "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
             "q": "Sıkıştırmak orijinal dosyamı değiştirir mi?",
@@ -4119,14 +4119,14 @@
       "subtitle": "Yükleme formları ve e-posta için PDF'inizi en az kalite kaybıyla 1 MB altına indirin.",
       "uploader": {
         "dropText": "PDF'i buraya bırakın veya yüklemek için tıklayın",
-        "hint": "Maksimum dosya boyutu: 20 MB · Dosyanız güvenli bir şekilde işlenir",
+        "hint": "Maksimum dosya boyutu: 20 MB · Dosyanız güvenli bir şekilde işlenir",
         "button": "PDF'i Sıkıştır",
         "converting": "PDF'iniz sıkıştırılıyor…",
         "downloadReady": "Tamamlandı! Sıkıştırılan PDF'iniz hazır.",
         "download": "PDF İndir",
         "errorGeneric": "Sıkıştırma sırasında bir hata oluştu. Lütfen tekrar deneyin.",
         "errorFileType": "Lütfen bir PDF dosyası seçin.",
-        "errorTooLarge": "Bu dosya çok büyük. Maksimum boyut 20 MB'dir.",
+        "errorTooLarge": "Bu dosya çok büyük. Maksimum boyut 20 MB'dir.",
         "missed": "Dosyayı bundan daha fazla küçültemedik, ancak hâlâ 1 MB üzerinde. Sayfa silmeyi veya PDF'i bölmeyi deneyin."
       },
       "howTo": {
@@ -4159,7 +4159,7 @@
           },
           {
             "title": "Dosya boyutu",
-            "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+            "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
             "title": "Dosyalarınız silinir",
@@ -4196,7 +4196,7 @@
           },
           {
             "q": "Dosya boyutu sınırı var mı?",
-            "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
+            "a": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
             "q": "Sıkıştırmak orijinal dosyamı değiştirir mi?",

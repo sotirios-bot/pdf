@@ -11,7 +11,10 @@
 //   /api/edit?op=compress[&target=100]   (target size in KB)
 //   /api/edit?op=pagenum
 
-import { PDFDocument, degrees, radians, rgb } from "pdf-lib";
+import {
+  PDFArray, PDFDict, PDFDocument, PDFName, PDFNumber, PDFStream, concatTransformationMatrix, degrees, drawObject,
+  popGraphicsState, pushGraphicsState, radians, rgb
+} from "pdf-lib";
 import { AppError, openPdf, sendError, sendFile } from "./_common.js";
 import { compressImages, compressToSize } from "./_compress.js";
 import { clean, embedFaces } from "./_text.js";
@@ -64,7 +67,72 @@ export async function flattenPdf(buffer) {
   } catch (_) {
     /* no AcroForm (or an unflattenable one) — return the document re-saved */
   }
+  for (const page of doc.getPages()) flattenAnnotations(page);
   return await doc.save();
+}
+
+// Draws highlights, stamps, drawings etc. into the page and removes the
+// annotation. Left alone: links, form fields that couldn't be flattened, notes
+// and attachments (their content would be lost), and anything without a
+// ready-made appearance to draw.
+const KEEP = ["Link", "Widget", "Text", "FileAttachment", "Popup"].map((n) => PDFName.of(n));
+function flattenAnnotations(page) {
+  const annots = page.node.Annots();
+  if (!annots) return;
+  const name = (n) => PDFName.of(n);
+  const numbers = (arr) => arr.asArray().map((_, i) => arr.lookup(i, PDFNumber).asNumber());
+  const drawn = [];
+  const gone = new Set();
+  for (let i = 0; i < annots.size(); i++) {
+    try {
+      const annot = annots.lookup(i, PDFDict);
+      const flags = annot.lookup(name("F"));
+      if (KEEP.includes(annot.lookup(name("Subtype"))) || (flags instanceof PDFNumber && flags.asNumber() & 0x22)) continue;
+      const states = annot.lookup(name("AP"), PDFDict);
+      let ref = states.get(name("N"));
+      let form = states.lookup(name("N"));
+      if (form instanceof PDFDict) {
+        const state = annot.lookup(name("AS"), PDFName);
+        ref = form.get(state);
+        form = form.lookup(state);
+      }
+      if (!(form instanceof PDFStream)) continue;
+      // PDF spec 12.5.5: fit the appearance's transformed box into the rectangle.
+      const [bx0, by0, bx1, by1] = numbers(form.dict.lookup(name("BBox"), PDFArray));
+      const matrix = form.dict.lookup(name("Matrix"));
+      const [a, b, c, d, e, f] = matrix instanceof PDFArray ? numbers(matrix) : [1, 0, 0, 1, 0, 0];
+      const corners = [[bx0, by0], [bx1, by0], [bx0, by1], [bx1, by1]].map(([x, y]) => [a * x + c * y + e, b * x + d * y + f]);
+      const [xs, ys] = [corners.map((p) => p[0]), corners.map((p) => p[1])];
+      const [x0, y0] = [Math.min(...xs), Math.min(...ys)];
+      const [w, h] = [Math.max(...xs) - x0, Math.max(...ys) - y0];
+      const [rx0, ry0, rx1, ry1] = numbers(annot.lookup(name("Rect"), PDFArray));
+      const sx = w ? Math.abs(rx1 - rx0) / w : 1;
+      const sy = h ? Math.abs(ry1 - ry0) / h : 1;
+      form.dict.set(name("Type"), name("XObject"));
+      form.dict.set(name("Subtype"), name("Form"));
+      const key = page.node.newXObject("Annot", ref);
+      drawn.push(
+        pushGraphicsState(),
+        concatTransformationMatrix(sx, 0, 0, sy, Math.min(rx0, rx1) - x0 * sx, Math.min(ry0, ry1) - y0 * sy),
+        drawObject(key),
+        popGraphicsState()
+      );
+      gone.add(annots.get(i));
+      if (annot.has(name("Popup"))) gone.add(annot.get(name("Popup")));
+    } catch (_) {
+      /* malformed annotation: leave it as it is */
+    }
+  }
+  if (!drawn.length) return;
+  // Undo whatever the page's own content did to the coordinate system first.
+  const { context } = page.doc;
+  page.node.wrapContentStreams(
+    context.register(context.contentStream([pushGraphicsState()])),
+    context.register(context.contentStream([popGraphicsState()]))
+  );
+  page.pushOperators(...drawn);
+  const kept = annots.asArray().filter((r) => !gone.has(r));
+  page.node.set(name("Annots"), context.obj(kept));
 }
 
 // ----- compress -----

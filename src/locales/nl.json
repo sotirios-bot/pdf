@@ -242,7 +242,7 @@
       ],
       "heroUploader": {
         "dropText": "Zet hier een PDF of afbeelding neer, of klik om te kiezen",
-        "hint": "PDF, JPG, PNG, Markdown of TXT · tot 20 MB",
+        "hint": "PDF, JPG, PNG, Markdown of TXT · tot 20 MB",
         "urlLabel": "of importeer vanaf een URL",
         "urlPlaceholder": "Plak een bestands-URL",
         "urlButton": "Importeren",
@@ -325,7 +325,7 @@
           },
           {
             "q": "Is er een limiet voor de bestandsgrootte?",
-            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
             "q": "Werkt het op Windows, Mac en mobiel?",
@@ -346,14 +346,14 @@
       "subtitle": "Zet PDF-bestanden in enkele seconden om in volledig bewerkbare Excel-spreadsheets (XLSX) – gratis, online en veilig.",
       "uploader": {
         "dropText": "Sleep je PDF hierheen of klik om te uploaden",
-        "hint": "Maximale bestandsgrootte: 20 MB · Je bestand wordt veilig verwerkt",
+        "hint": "Maximale bestandsgrootte: 20 MB · Je bestand wordt veilig verwerkt",
         "button": "Converteren naar Excel",
         "converting": "Je PDF converteren…",
         "downloadReady": "Klaar! Je Excel-spreadsheet is gereed.",
         "download": "XLSX downloaden",
         "errorGeneric": "Er is iets misgegaan tijdens de conversie. Probeer het opnieuw.",
         "errorFileType": "Kies een PDF-bestand.",
-        "errorTooLarge": "Dat bestand is te groot. De maximale grootte is 20 MB."
+        "errorTooLarge": "Dat bestand is te groot. De maximale grootte is 20 MB."
       },
       "howTo": {
         "heading": "Hoe je bestanden gratis naar en van PDF converteert",
@@ -421,13 +421,13 @@
           },
           {
             "q": "Is er een limiet voor de bestandsgrootte?",
-            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           }
         ]
       },
       "benefits": {
         "heading": "Waarom PDFConvertMe",
-        "intro": "Onze gratis PDF-naar-Excel-converter bouwt je tabellen opnieuw op tot echte, bewerkbare spreadsheets — nauwkeurig, in enkele seconden en zonder je gegevens naar iemand te sturen.",
+        "intro": "Onze gratis PDF-naar-Excel-converter bouwt je tabellen opnieuw op tot echte, bewerkbare spreadsheets — nauwkeurig, in enkele seconden en zonder registratie.",
         "items": [
           {
             "title": "Privé en veilig",
@@ -485,7 +485,7 @@
           },
           {
             "title": "Bestandsgrootte",
-            "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+            "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
             "title": "Je bestanden worden verwijderd",
@@ -502,14 +502,14 @@
       "subtitle": "Zet PDF-bestanden in enkele seconden om in volledig bewerkbare Word-documenten (DOCX) – gratis, online en veilig.",
       "uploader": {
         "dropText": "Sleep je PDF hierheen of klik om te uploaden",
-        "hint": "Maximale bestandsgrootte: 20 MB · Je bestand wordt veilig verwerkt",
+        "hint": "Maximale bestandsgrootte: 20 MB · Je bestand wordt veilig verwerkt",
         "button": "Converteren naar Word",
         "converting": "Je PDF converteren…",
         "downloadReady": "Klaar! Je Word-document is gereed.",
         "download": "DOCX downloaden",
         "errorGeneric": "Er is iets misgegaan tijdens de conversie. Probeer het opnieuw.",
         "errorFileType": "Kies een PDF-bestand.",
-        "errorTooLarge": "Dat bestand is te groot. De maximale grootte is 20 MB."
+        "errorTooLarge": "Dat bestand is te groot. De maximale grootte is 20 MB."
       },
       "howTo": {
         "heading": "Hoe je PDF gratis naar Word converteert",
@@ -561,7 +561,7 @@
           },
           {
             "q": "Is er een limiet voor de bestandsgrootte?",
-            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
             "q": "Blijven de lay-out en opmaak behouden?",
@@ -641,7 +641,7 @@
           },
           {
             "title": "Bestandsgrootte",
-            "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+            "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
             "title": "Je bestanden worden verwijderd",
@@ -658,14 +658,14 @@
       "subtitle": "Zet PDF-bestanden in enkele seconden om in bewerkbare PowerPoint-presentaties (PPTX) – gratis, online en veilig.",
       "uploader": {
         "dropText": "Sleep je PDF hierheen of klik om te uploaden",
-        "hint": "Maximale bestandsgrootte: 20 MB · Je bestand wordt veilig verwerkt",
+        "hint": "Maximale bestandsgrootte: 20 MB · Je bestand wordt veilig verwerkt",
         "button": "Converteren naar PowerPoint",
         "converting": "Je PDF converteren…",
         "downloadReady": "Klaar! Je PowerPoint-presentatie is gereed.",
         "download": "PPTX downloaden",
         "errorGeneric": "Er is iets misgegaan tijdens de conversie. Probeer het opnieuw.",
         "errorFileType": "Kies een PDF-bestand.",
-        "errorTooLarge": "Dat bestand is te groot. De maximale grootte is 20 MB."
+        "errorTooLarge": "Dat bestand is te groot. De maximale grootte is 20 MB."
       },
       "howTo": {
         "heading": "Hoe je PDF gratis naar PowerPoint converteert",
@@ -717,7 +717,7 @@
           },
           {
             "q": "Is er een limiet voor de bestandsgrootte?",
-            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
             "q": "Welk formaat krijg ik?",
@@ -797,7 +797,7 @@
           },
           {
             "title": "Bestandsgrootte",
-            "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+            "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
             "title": "Je bestanden worden verwijderd",
@@ -814,14 +814,14 @@
       "subtitle": "Zet je JPG-afbeeldingen in enkele seconden om in een PDF-document – gratis, online en veilig.",
       "uploader": {
         "dropText": "Sleep je JPG hierheen of klik om te uploaden",
-        "hint": "Maximale bestandsgrootte: 20 MB · Je bestand wordt veilig verwerkt",
+        "hint": "Maximale bestandsgrootte: 20 MB · Je bestand wordt veilig verwerkt",
         "button": "Converteren naar PDF",
         "converting": "Je afbeelding converteren…",
         "downloadReady": "Klaar! Je PDF is gereed.",
         "download": "PDF downloaden",
         "errorGeneric": "Er is iets misgegaan tijdens de conversie. Probeer het opnieuw.",
         "errorFileType": "Kies een JPG-afbeelding.",
-        "errorTooLarge": "Dat bestand is te groot. De maximale grootte is 20 MB."
+        "errorTooLarge": "Dat bestand is te groot. De maximale grootte is 20 MB."
       },
       "howTo": {
         "heading": "Hoe je JPG gratis naar PDF converteert",
@@ -869,7 +869,7 @@
           },
           {
             "q": "Is er een limiet voor de bestandsgrootte?",
-            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
             "q": "Welke beeldformaten kan ik gebruiken?",
@@ -945,7 +945,7 @@
           },
           {
             "title": "Bestandsgrootte",
-            "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+            "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
             "title": "Je bestanden worden verwijderd",
@@ -962,14 +962,14 @@
       "subtitle": "Zet je PNG-afbeeldingen in enkele seconden om in een PDF-document – gratis, online en veilig.",
       "uploader": {
         "dropText": "Sleep je PNG hierheen of klik om te uploaden",
-        "hint": "Maximale bestandsgrootte: 20 MB · Je bestand wordt veilig verwerkt",
+        "hint": "Maximale bestandsgrootte: 20 MB · Je bestand wordt veilig verwerkt",
         "button": "Converteren naar PDF",
         "converting": "Je afbeelding converteren…",
         "downloadReady": "Klaar! Je PDF is gereed.",
         "download": "PDF downloaden",
         "errorGeneric": "Er is iets misgegaan tijdens de conversie. Probeer het opnieuw.",
         "errorFileType": "Kies een PNG-afbeelding.",
-        "errorTooLarge": "Dat bestand is te groot. De maximale grootte is 20 MB."
+        "errorTooLarge": "Dat bestand is te groot. De maximale grootte is 20 MB."
       },
       "howTo": {
         "heading": "Hoe je PNG gratis naar PDF converteert",
@@ -1017,7 +1017,7 @@
           },
           {
             "q": "Is er een limiet voor de bestandsgrootte?",
-            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
             "q": "Welke beeldformaten kan ik gebruiken?",
@@ -1093,7 +1093,7 @@
           },
           {
             "title": "Bestandsgrootte",
-            "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+            "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
             "title": "Je bestanden worden verwijderd",
@@ -1110,14 +1110,14 @@
       "subtitle": "Combineer meerdere PDF-bestanden in enkele seconden tot één document – gratis, online en veilig.",
       "uploader": {
         "dropText": "Sleep je PDF's hierheen of klik om te uploaden",
-        "hint": "Selecteer 2 of meer PDF's · Maximaal 40 MB totaal · Veilig verwerkt",
+        "hint": "Selecteer 2 of meer PDF's · Maximaal 40 MB totaal · Veilig verwerkt",
         "button": "PDF's samenvoegen",
         "converting": "Je PDF's samenvoegen…",
         "downloadReady": "Klaar! Je samengevoegde PDF is gereed.",
         "download": "PDF downloaden",
         "errorGeneric": "Er is iets misgegaan tijdens het samenvoegen. Probeer het opnieuw.",
         "errorFileType": "Kies PDF-bestanden.",
-        "errorTooLarge": "Die bestanden zijn te groot. Het maximale totaal is 40 MB.",
+        "errorTooLarge": "Die bestanden zijn te groot. Het maximale totaal is 40 MB.",
         "errorMin": "Selecteer minstens twee PDF-bestanden."
       },
       "howTo": {
@@ -1166,11 +1166,11 @@
           },
           {
             "q": "Is er een limiet voor de bestandsgrootte?",
-            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
             "q": "Hoeveel PDF's kan ik tegelijk samenvoegen?",
-            "a": "Je kunt meerdere PDF's tegelijk selecteren; zolang het totaal onder 40 MB blijft, is er geen vast maximum aantal bestanden."
+            "a": "Je kunt meerdere PDF's tegelijk selecteren; zolang het totaal onder 40 MB blijft, is er geen vast maximum aantal bestanden."
           },
           {
             "q": "Kan ik de volgorde van de pagina's kiezen?",
@@ -1242,7 +1242,7 @@
           },
           {
             "title": "Bestandsgrootte",
-            "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+            "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
             "title": "Je bestanden worden verwijderd",
@@ -1259,14 +1259,14 @@
       "subtitle": "Splits een PDF in enkele seconden in afzonderlijke bestanden van één pagina – gratis, online en veilig.",
       "uploader": {
         "dropText": "Sleep je PDF hierheen of klik om te uploaden",
-        "hint": "Maximale bestandsgrootte: 20 MB · Je bestand wordt veilig verwerkt",
+        "hint": "Maximale bestandsgrootte: 20 MB · Je bestand wordt veilig verwerkt",
         "button": "PDF splitsen",
         "converting": "Je PDF splitsen…",
         "downloadReady": "Klaar! Je gesplitste pagina's (ZIP) zijn gereed.",
         "download": "ZIP downloaden",
         "errorGeneric": "Er is iets misgegaan tijdens het splitsen. Probeer het opnieuw.",
         "errorFileType": "Kies een PDF-bestand.",
-        "errorTooLarge": "Dat bestand is te groot. De maximale grootte is 20 MB."
+        "errorTooLarge": "Dat bestand is te groot. De maximale grootte is 20 MB."
       },
       "howTo": {
         "heading": "Hoe je een PDF gratis splitst",
@@ -1314,7 +1314,7 @@
           },
           {
             "q": "Is er een limiet voor de bestandsgrootte?",
-            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
             "q": "Hoe worden de gesplitste pagina's genoemd?",
@@ -1390,7 +1390,7 @@
           },
           {
             "title": "Bestandsgrootte",
-            "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+            "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
             "title": "Je bestanden worden verwijderd",
@@ -1408,14 +1408,14 @@
       "paramPlaceholder": "Te verwijderen pagina's, bijv. 2, 5-7",
       "uploader": {
         "dropText": "Sleep je PDF hierheen of klik om te uploaden",
-        "hint": "Maximale bestandsgrootte: 20 MB · Je bestand wordt veilig verwerkt",
+        "hint": "Maximale bestandsgrootte: 20 MB · Je bestand wordt veilig verwerkt",
         "button": "Pagina's verwijderen",
         "converting": "Pagina's verwijderen…",
         "downloadReady": "Klaar! Je bewerkte PDF is gereed.",
         "download": "PDF downloaden",
         "errorGeneric": "Er is iets misgegaan. Probeer het opnieuw.",
         "errorFileType": "Kies een PDF-bestand.",
-        "errorTooLarge": "Dat bestand is te groot. De maximale grootte is 20 MB."
+        "errorTooLarge": "Dat bestand is te groot. De maximale grootte is 20 MB."
       },
       "howTo": {
         "heading": "Hoe je pagina's gratis uit een PDF verwijdert",
@@ -1463,7 +1463,7 @@
           },
           {
             "q": "Is er een limiet voor de bestandsgrootte?",
-            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
             "q": "Kan ik een paginabereik verwijderen?",
@@ -1539,7 +1539,7 @@
           },
           {
             "title": "Bestandsgrootte",
-            "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+            "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
             "title": "Je bestanden worden verwijderd",
@@ -1556,14 +1556,14 @@
       "subtitle": "Verklein de grootte van je PDF in enkele seconden – gratis, online en veilig.",
       "uploader": {
         "dropText": "Sleep je PDF hierheen of klik om te uploaden",
-        "hint": "Maximale bestandsgrootte: 20 MB · Je bestand wordt veilig verwerkt",
+        "hint": "Maximale bestandsgrootte: 20 MB · Je bestand wordt veilig verwerkt",
         "button": "PDF comprimeren",
         "converting": "Je PDF comprimeren…",
         "downloadReady": "Klaar! Je gecomprimeerde PDF is gereed.",
         "download": "PDF downloaden",
         "errorGeneric": "Er is iets misgegaan tijdens het comprimeren. Probeer het opnieuw.",
         "errorFileType": "Kies een PDF-bestand.",
-        "errorTooLarge": "Dat bestand is te groot. De maximale grootte is 20 MB."
+        "errorTooLarge": "Dat bestand is te groot. De maximale grootte is 20 MB."
       },
       "howTo": {
         "heading": "Hoe je een PDF gratis comprimeert",
@@ -1611,7 +1611,7 @@
           },
           {
             "q": "Is er een limiet voor de bestandsgrootte?",
-            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
             "q": "Gaat de kwaliteit achteruit?",
@@ -1691,7 +1691,7 @@
           },
           {
             "title": "Bestandsgrootte",
-            "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+            "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
             "title": "Je bestanden worden verwijderd",
@@ -1708,14 +1708,14 @@
       "subtitle": "Zet je Markdown-bestanden (.md) in enkele seconden om in een nette, opgemaakte PDF – gratis, online en veilig.",
       "uploader": {
         "dropText": "Sleep je Markdown-bestand hierheen of klik om te uploaden",
-        "hint": "Maximale bestandsgrootte: 20 MB · Je bestand wordt veilig verwerkt",
+        "hint": "Maximale bestandsgrootte: 20 MB · Je bestand wordt veilig verwerkt",
         "button": "Converteren naar PDF",
         "converting": "Je Markdown converteren…",
         "downloadReady": "Klaar! Je PDF is gereed.",
         "download": "PDF downloaden",
         "errorGeneric": "Er is iets misgegaan tijdens de conversie. Probeer het opnieuw.",
         "errorFileType": "Kies een Markdown-bestand (.md).",
-        "errorTooLarge": "Dat bestand is te groot. De maximale grootte is 20 MB."
+        "errorTooLarge": "Dat bestand is te groot. De maximale grootte is 20 MB."
       },
       "howTo": {
         "heading": "Hoe je Markdown gratis naar PDF converteert",
@@ -1763,7 +1763,7 @@
           },
           {
             "q": "Is er een limiet voor de bestandsgrootte?",
-            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
             "q": "Ondersteunt het codeblokken?",
@@ -1839,7 +1839,7 @@
           },
           {
             "title": "Bestandsgrootte",
-            "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+            "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
             "title": "Je bestanden worden verwijderd",
@@ -1856,14 +1856,14 @@
       "subtitle": "Zet tekstbestanden (.txt) in enkele seconden om in een nette, gepagineerde PDF – gratis, online en veilig.",
       "uploader": {
         "dropText": "Sleep je tekstbestand hierheen of klik om te uploaden",
-        "hint": "Maximale bestandsgrootte: 20 MB · Je bestand wordt veilig verwerkt",
+        "hint": "Maximale bestandsgrootte: 20 MB · Je bestand wordt veilig verwerkt",
         "button": "Converteren naar PDF",
         "converting": "Je tekst converteren…",
         "downloadReady": "Klaar! Je PDF is gereed.",
         "download": "PDF downloaden",
         "errorGeneric": "Er is iets misgegaan tijdens de conversie. Probeer het opnieuw.",
         "errorFileType": "Kies een tekstbestand (.txt).",
-        "errorTooLarge": "Dat bestand is te groot. De maximale grootte is 20 MB."
+        "errorTooLarge": "Dat bestand is te groot. De maximale grootte is 20 MB."
       },
       "howTo": {
         "heading": "Hoe je TXT gratis naar PDF converteert",
@@ -1911,7 +1911,7 @@
           },
           {
             "q": "Is er een limiet voor de bestandsgrootte?",
-            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
             "q": "Lopen lange regels door?",
@@ -1987,7 +1987,7 @@
           },
           {
             "title": "Bestandsgrootte",
-            "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+            "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
             "title": "Je bestanden worden verwijderd",
@@ -2004,14 +2004,14 @@
       "subtitle": "Haal de tekst uit een PDF in enkele seconden naar een .txt-bestand – gratis, online en veilig.",
       "uploader": {
         "dropText": "Sleep je PDF hierheen of klik om te uploaden",
-        "hint": "Maximale bestandsgrootte: 20 MB · Je bestand wordt veilig verwerkt",
+        "hint": "Maximale bestandsgrootte: 20 MB · Je bestand wordt veilig verwerkt",
         "button": "Converteren naar tekst",
         "converting": "Je tekst extraheren…",
         "downloadReady": "Klaar! Je tekstbestand is gereed.",
         "download": "TXT downloaden",
         "errorGeneric": "Er is iets misgegaan tijdens de conversie. Probeer het opnieuw.",
         "errorFileType": "Kies een PDF-bestand.",
-        "errorTooLarge": "Dat bestand is te groot. De maximale grootte is 20 MB."
+        "errorTooLarge": "Dat bestand is te groot. De maximale grootte is 20 MB."
       },
       "howTo": {
         "heading": "Hoe je PDF gratis naar tekst converteert",
@@ -2059,7 +2059,7 @@
           },
           {
             "q": "Is er een limiet voor de bestandsgrootte?",
-            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
             "q": "Welk formaat krijg ik?",
@@ -2139,7 +2139,7 @@
           },
           {
             "title": "Bestandsgrootte",
-            "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+            "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
             "title": "Je bestanden worden verwijderd",
@@ -2156,14 +2156,14 @@
       "subtitle": "Zet vector-PDF's in enkele seconden om in bewerkbare AutoCAD DXF-tekeningen – gratis, online en veilig.",
       "uploader": {
         "dropText": "Sleep je PDF hierheen of klik om te uploaden",
-        "hint": "Maximale bestandsgrootte: 20 MB · Je bestand wordt veilig verwerkt",
+        "hint": "Maximale bestandsgrootte: 20 MB · Je bestand wordt veilig verwerkt",
         "button": "Converteren naar DXF",
         "converting": "Je PDF converteren…",
         "downloadReady": "Klaar! Je DXF-tekening is gereed.",
         "download": "DXF downloaden",
         "errorGeneric": "Er is iets misgegaan tijdens de conversie. Probeer het opnieuw.",
         "errorFileType": "Kies een PDF-bestand.",
-        "errorTooLarge": "Dat bestand is te groot. De maximale grootte is 20 MB."
+        "errorTooLarge": "Dat bestand is te groot. De maximale grootte is 20 MB."
       },
       "howTo": {
         "heading": "Hoe je PDF gratis naar AutoCAD converteert",
@@ -2215,7 +2215,7 @@
           },
           {
             "q": "Is er een limiet voor de bestandsgrootte?",
-            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
             "q": "Welke CAD-apps openen de DXF?",
@@ -2287,7 +2287,7 @@
           },
           {
             "title": "Bestandsgrootte",
-            "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+            "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
             "title": "Je bestanden worden verwijderd",
@@ -2305,14 +2305,14 @@
       "paramPlaceholder": "Rotatiehoek: 90, 180 of 270",
       "uploader": {
         "dropText": "Sleep je PDF hierheen of klik om te uploaden",
-        "hint": "Maximale bestandsgrootte: 20 MB · Je bestand wordt veilig verwerkt",
+        "hint": "Maximale bestandsgrootte: 20 MB · Je bestand wordt veilig verwerkt",
         "button": "PDF roteren",
         "converting": "Je PDF roteren…",
         "downloadReady": "Klaar! Je geroteerde PDF is gereed.",
         "download": "PDF downloaden",
         "errorGeneric": "Er is iets misgegaan. Probeer het opnieuw.",
         "errorFileType": "Kies een PDF-bestand.",
-        "errorTooLarge": "Dat bestand is te groot. De maximale grootte is 20 MB."
+        "errorTooLarge": "Dat bestand is te groot. De maximale grootte is 20 MB."
       },
       "howTo": {
         "heading": "Hoe je een PDF gratis roteert",
@@ -2360,7 +2360,7 @@
           },
           {
             "q": "Is er een limiet voor de bestandsgrootte?",
-            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
             "q": "Draait het elke pagina of maar één?",
@@ -2436,7 +2436,7 @@
           },
           {
             "title": "Bestandsgrootte",
-            "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+            "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
             "title": "Je bestanden worden verwijderd",
@@ -2453,14 +2453,14 @@
       "subtitle": "Voeg formuliervelden en annotaties samen met de pagina zodat je PDF niet kan worden bewerkt – in enkele seconden, gratis, online en veilig.",
       "uploader": {
         "dropText": "Sleep je PDF hierheen of klik om te uploaden",
-        "hint": "Maximale bestandsgrootte: 20 MB · Je bestand wordt veilig verwerkt",
+        "hint": "Maximale bestandsgrootte: 20 MB · Je bestand wordt veilig verwerkt",
         "button": "PDF afvlakken",
         "converting": "Je PDF afvlakken…",
         "downloadReady": "Klaar! Je afgevlakte PDF is gereed.",
         "download": "PDF downloaden",
         "errorGeneric": "Er is iets misgegaan. Probeer het opnieuw.",
         "errorFileType": "Kies een PDF-bestand.",
-        "errorTooLarge": "Dat bestand is te groot. De maximale grootte is 20 MB."
+        "errorTooLarge": "Dat bestand is te groot. De maximale grootte is 20 MB."
       },
       "howTo": {
         "heading": "Hoe je een PDF gratis afvlakt",
@@ -2508,7 +2508,7 @@
           },
           {
             "q": "Is er een limiet voor de bestandsgrootte?",
-            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
             "q": "Kan ik het formulier daarna nog bewerken?",
@@ -2580,7 +2580,7 @@
           },
           {
             "title": "Bestandsgrootte",
-            "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+            "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
             "title": "Je bestanden worden verwijderd",
@@ -2598,14 +2598,14 @@
       "paramPlaceholder": "Te behouden pagina's, bijv. 1, 4, 8-10",
       "uploader": {
         "dropText": "Sleep je PDF hierheen of klik om te uploaden",
-        "hint": "Maximale bestandsgrootte: 20 MB · Je bestand wordt veilig verwerkt",
+        "hint": "Maximale bestandsgrootte: 20 MB · Je bestand wordt veilig verwerkt",
         "button": "Pagina's extraheren",
         "converting": "Pagina's extraheren…",
         "downloadReady": "Klaar! Je bewerkte PDF is gereed.",
         "download": "PDF downloaden",
         "errorGeneric": "Er is iets misgegaan. Probeer het opnieuw.",
         "errorFileType": "Kies een PDF-bestand.",
-        "errorTooLarge": "Dat bestand is te groot. De maximale grootte is 20 MB."
+        "errorTooLarge": "Dat bestand is te groot. De maximale grootte is 20 MB."
       },
       "howTo": {
         "heading": "Hoe je pagina's uit een PDF gratis extraheert",
@@ -2653,7 +2653,7 @@
           },
           {
             "q": "Is er een limiet voor de bestandsgrootte?",
-            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
             "q": "En als ik juist pagina's wil verwijderen?",
@@ -2725,7 +2725,7 @@
           },
           {
             "title": "Bestandsgrootte",
-            "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+            "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
             "title": "Je bestanden worden verwijderd",
@@ -2743,14 +2743,14 @@
       "paramPlaceholder": "Watermerktekst, bijv. VERTROUWELIJK",
       "uploader": {
         "dropText": "Sleep je PDF hierheen of klik om te uploaden",
-        "hint": "Maximale bestandsgrootte: 20 MB · Je bestand wordt veilig verwerkt",
+        "hint": "Maximale bestandsgrootte: 20 MB · Je bestand wordt veilig verwerkt",
         "button": "Watermerk toevoegen",
         "converting": "Watermerk toevoegen…",
         "downloadReady": "Klaar! Je PDF met watermerk is klaar.",
         "download": "PDF downloaden",
         "errorGeneric": "Er is iets misgegaan. Probeer het opnieuw.",
         "errorFileType": "Kies een PDF-bestand.",
-        "errorTooLarge": "Dat bestand is te groot. De maximale grootte is 20 MB."
+        "errorTooLarge": "Dat bestand is te groot. De maximale grootte is 20 MB."
       },
       "howTo": {
         "heading": "Hoe je een PDF gratis van een watermerk voorziet",
@@ -2798,7 +2798,7 @@
           },
           {
             "q": "Is er een limiet voor de bestandsgrootte?",
-            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
             "q": "Kan ik de watermerktekst kiezen?",
@@ -2874,7 +2874,7 @@
           },
           {
             "title": "Bestandsgrootte",
-            "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+            "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
             "title": "Je bestanden worden verwijderd",
@@ -2891,14 +2891,14 @@
       "subtitle": "Voeg in enkele seconden onderaan elke pagina van een PDF een paginanummer toe – gratis, online en veilig.",
       "uploader": {
         "dropText": "Sleep je PDF hierheen of klik om te uploaden",
-        "hint": "Maximale bestandsgrootte: 20 MB · Je bestand wordt veilig verwerkt",
+        "hint": "Maximale bestandsgrootte: 20 MB · Je bestand wordt veilig verwerkt",
         "button": "Paginanummers toevoegen",
         "converting": "Paginanummers toevoegen…",
         "downloadReady": "Klaar! Je genummerde PDF is klaar.",
         "download": "PDF downloaden",
         "errorGeneric": "Er is iets misgegaan. Probeer het opnieuw.",
         "errorFileType": "Kies een PDF-bestand.",
-        "errorTooLarge": "Dat bestand is te groot. De maximale grootte is 20 MB."
+        "errorTooLarge": "Dat bestand is te groot. De maximale grootte is 20 MB."
       },
       "howTo": {
         "heading": "Hoe je paginanummers gratis aan een PDF toevoegt",
@@ -2946,7 +2946,7 @@
           },
           {
             "q": "Is er een limiet voor de bestandsgrootte?",
-            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
             "q": "Hoe zien de paginanummers eruit?",
@@ -3022,7 +3022,7 @@
           },
           {
             "title": "Bestandsgrootte",
-            "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+            "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
             "title": "Je bestanden worden verwijderd",
@@ -3039,14 +3039,14 @@
       "subtitle": "Maak van elke pagina van je PDF in enkele seconden een JPG-afbeelding van hoge kwaliteit: gratis, online en veilig.",
       "uploader": {
         "dropText": "Sleep je PDF hierheen of klik om te uploaden",
-        "hint": "Maximale bestandsgrootte: 20 MB · Je bestand wordt veilig verwerkt",
+        "hint": "Maximale bestandsgrootte: 20 MB · Je bestand wordt veilig verwerkt",
         "button": "Omzetten naar JPG",
         "converting": "Je PDF wordt omgezet naar JPG…",
         "downloadReady": "Klaar! Je JPG-afbeeldingen (ZIP) staan klaar.",
         "download": "ZIP downloaden",
         "errorGeneric": "Er ging iets mis. Probeer het opnieuw.",
         "errorFileType": "Kies een PDF-bestand.",
-        "errorTooLarge": "Dat bestand is te groot. De maximale grootte is 20 MB."
+        "errorTooLarge": "Dat bestand is te groot. De maximale grootte is 20 MB."
       },
       "howTo": {
         "heading": "Hoe zet je een PDF gratis om naar JPG",
@@ -3098,7 +3098,7 @@
           },
           {
             "q": "Is er een limiet voor de bestandsgrootte?",
-            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           }
         ]
       },
@@ -3166,7 +3166,7 @@
           },
           {
             "title": "Bestandsgrootte",
-            "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+            "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
             "title": "Je bestanden worden verwijderd",
@@ -3183,14 +3183,14 @@
       "subtitle": "Maak van elke pagina van je PDF in enkele seconden een scherpe, verliesvrije PNG-afbeelding: gratis, online en veilig.",
       "uploader": {
         "dropText": "Sleep je PDF hierheen of klik om te uploaden",
-        "hint": "Maximale bestandsgrootte: 20 MB · Je bestand wordt veilig verwerkt",
+        "hint": "Maximale bestandsgrootte: 20 MB · Je bestand wordt veilig verwerkt",
         "button": "Omzetten naar PNG",
         "converting": "Je PDF wordt omgezet naar PNG…",
         "downloadReady": "Klaar! Je PNG-afbeeldingen (ZIP) staan klaar.",
         "download": "ZIP downloaden",
         "errorGeneric": "Er ging iets mis. Probeer het opnieuw.",
         "errorFileType": "Kies een PDF-bestand.",
-        "errorTooLarge": "Dat bestand is te groot. De maximale grootte is 20 MB."
+        "errorTooLarge": "Dat bestand is te groot. De maximale grootte is 20 MB."
       },
       "howTo": {
         "heading": "Hoe zet je een PDF gratis om naar PNG",
@@ -3242,7 +3242,7 @@
           },
           {
             "q": "Is er een limiet voor de bestandsgrootte?",
-            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           }
         ]
       },
@@ -3310,7 +3310,7 @@
           },
           {
             "title": "Bestandsgrootte",
-            "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+            "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
             "title": "Je bestanden worden verwijderd",
@@ -3327,14 +3327,14 @@
       "subtitle": "Haal de originele ingesloten foto's en graphics in enkele seconden uit een PDF: gratis, online en veilig.",
       "uploader": {
         "dropText": "Sleep je PDF hierheen of klik om te uploaden",
-        "hint": "Maximale bestandsgrootte: 20 MB · Je bestand wordt veilig verwerkt",
+        "hint": "Maximale bestandsgrootte: 20 MB · Je bestand wordt veilig verwerkt",
         "button": "Afbeeldingen halen",
         "converting": "Afbeeldingen worden gehaald…",
         "downloadReady": "Klaar! Je opgehaalde afbeeldingen (ZIP) staan klaar.",
         "download": "ZIP downloaden",
         "errorGeneric": "Er ging iets mis. Probeer het opnieuw.",
         "errorFileType": "Kies een PDF-bestand.",
-        "errorTooLarge": "Dat bestand is te groot. De maximale grootte is 20 MB."
+        "errorTooLarge": "Dat bestand is te groot. De maximale grootte is 20 MB."
       },
       "howTo": {
         "heading": "Hoe haal je afbeeldingen gratis uit een PDF",
@@ -3386,7 +3386,7 @@
           },
           {
             "q": "Is er een limiet voor de bestandsgrootte?",
-            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           }
         ]
       },
@@ -3454,7 +3454,7 @@
           },
           {
             "title": "Bestandsgrootte",
-            "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+            "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
             "title": "Je bestanden worden verwijderd",
@@ -3472,14 +3472,14 @@
       "paramPlaceholder": "Kies een wachtwoord",
       "uploader": {
         "dropText": "Sleep je PDF hierheen of klik om te uploaden",
-        "hint": "Maximale bestandsgrootte: 20 MB · Je bestand wordt veilig verwerkt",
+        "hint": "Maximale bestandsgrootte: 20 MB · Je bestand wordt veilig verwerkt",
         "button": "PDF beveiligen",
         "converting": "Je PDF wordt beveiligd…",
         "downloadReady": "Klaar! Je met een wachtwoord beveiligde PDF staat klaar.",
         "download": "PDF downloaden",
         "errorGeneric": "Er ging iets mis. Probeer het opnieuw.",
         "errorFileType": "Kies een PDF-bestand.",
-        "errorTooLarge": "Dat bestand is te groot. De maximale grootte is 20 MB."
+        "errorTooLarge": "Dat bestand is te groot. De maximale grootte is 20 MB."
       },
       "howTo": {
         "heading": "Hoe beveilig je een PDF gratis met een wachtwoord",
@@ -3531,7 +3531,7 @@
           },
           {
             "q": "Is er een limiet voor de bestandsgrootte?",
-            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           }
         ]
       },
@@ -3599,7 +3599,7 @@
           },
           {
             "title": "Bestandsgrootte",
-            "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+            "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
             "title": "Je bestanden worden verwijderd",
@@ -3617,14 +3617,14 @@
       "paramPlaceholder": "Voer het wachtwoord van de PDF in",
       "uploader": {
         "dropText": "Sleep je PDF hierheen of klik om te uploaden",
-        "hint": "Maximale bestandsgrootte: 20 MB · Je bestand wordt veilig verwerkt",
+        "hint": "Maximale bestandsgrootte: 20 MB · Je bestand wordt veilig verwerkt",
         "button": "PDF ontgrendelen",
         "converting": "Je PDF wordt ontgrendeld…",
         "downloadReady": "Klaar! Je ontgrendelde PDF staat klaar.",
         "download": "PDF downloaden",
         "errorGeneric": "Er ging iets mis. Probeer het opnieuw.",
         "errorFileType": "Kies een PDF-bestand.",
-        "errorTooLarge": "Dat bestand is te groot. De maximale grootte is 20 MB."
+        "errorTooLarge": "Dat bestand is te groot. De maximale grootte is 20 MB."
       },
       "howTo": {
         "heading": "Hoe ontgrendel je een PDF gratis",
@@ -3676,7 +3676,7 @@
           },
           {
             "q": "Is er een limiet voor de bestandsgrootte?",
-            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           }
         ]
       },
@@ -3744,7 +3744,7 @@
           },
           {
             "title": "Bestandsgrootte",
-            "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+            "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
             "title": "Je bestanden worden verwijderd",
@@ -3761,14 +3761,14 @@
       "subtitle": "Krijg je PDF onder 100 KB voor formulieren en e-mail, met zo min mogelijk kwaliteitsverlies.",
       "uploader": {
         "dropText": "Sleep je PDF hierheen of klik om te uploaden",
-        "hint": "Maximale bestandsgrootte: 20 MB · Je bestand wordt veilig verwerkt",
+        "hint": "Maximale bestandsgrootte: 20 MB · Je bestand wordt veilig verwerkt",
         "button": "PDF comprimeren",
         "converting": "Je PDF comprimeren…",
         "downloadReady": "Klaar! Je gecomprimeerde PDF is gereed.",
         "download": "PDF downloaden",
         "errorGeneric": "Er is iets misgegaan tijdens het comprimeren. Probeer het opnieuw.",
         "errorFileType": "Kies een PDF-bestand.",
-        "errorTooLarge": "Dat bestand is te groot. De maximale grootte is 20 MB.",
+        "errorTooLarge": "Dat bestand is te groot. De maximale grootte is 20 MB.",
         "missed": "Kleiner lukte niet, maar het bestand is nog groter dan 100 KB. Probeer pagina's te verwijderen of de PDF te splitsen."
       },
       "howTo": {
@@ -3801,7 +3801,7 @@
           },
           {
             "title": "Bestandsgrootte",
-            "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+            "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
             "title": "Je bestanden worden verwijderd",
@@ -3838,7 +3838,7 @@
           },
           {
             "q": "Is er een limiet voor de bestandsgrootte?",
-            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
             "q": "Verandert comprimeren mijn originele bestand?",
@@ -3855,14 +3855,14 @@
       "subtitle": "Krijg je PDF onder 200 KB voor formulieren en e-mail, met zo min mogelijk kwaliteitsverlies.",
       "uploader": {
         "dropText": "Sleep je PDF hierheen of klik om te uploaden",
-        "hint": "Maximale bestandsgrootte: 20 MB · Je bestand wordt veilig verwerkt",
+        "hint": "Maximale bestandsgrootte: 20 MB · Je bestand wordt veilig verwerkt",
         "button": "PDF comprimeren",
         "converting": "Je PDF comprimeren…",
         "downloadReady": "Klaar! Je gecomprimeerde PDF is gereed.",
         "download": "PDF downloaden",
         "errorGeneric": "Er is iets misgegaan tijdens het comprimeren. Probeer het opnieuw.",
         "errorFileType": "Kies een PDF-bestand.",
-        "errorTooLarge": "Dat bestand is te groot. De maximale grootte is 20 MB.",
+        "errorTooLarge": "Dat bestand is te groot. De maximale grootte is 20 MB.",
         "missed": "Kleiner lukte niet, maar het bestand is nog groter dan 200 KB. Probeer pagina's te verwijderen of de PDF te splitsen."
       },
       "howTo": {
@@ -3887,7 +3887,7 @@
         "items": [
           {
             "title": "Wanneer kies je 200 KB",
-            "text": "Het beste voor één of twee pagina's, zoals een cv, diploma of ondertekend formulier. Kies dit in plaats van 100 KB als het formulier dat toelaat."
+            "text": "Het beste voor één of twee pagina's, zoals een cv, diploma of ondertekend formulier. Kies dit in plaats van 100 KB als het formulier dat toelaat."
           },
           {
             "title": "Al klein genoeg?",
@@ -3895,7 +3895,7 @@
           },
           {
             "title": "Bestandsgrootte",
-            "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+            "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
             "title": "Je bestanden worden verwijderd",
@@ -3932,7 +3932,7 @@
           },
           {
             "q": "Is er een limiet voor de bestandsgrootte?",
-            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
             "q": "Verandert comprimeren mijn originele bestand?",
@@ -3949,14 +3949,14 @@
       "subtitle": "Krijg je PDF onder 1 MB voor formulieren en e-mail, met zo min mogelijk kwaliteitsverlies.",
       "uploader": {
         "dropText": "Sleep je PDF hierheen of klik om te uploaden",
-        "hint": "Maximale bestandsgrootte: 20 MB · Je bestand wordt veilig verwerkt",
+        "hint": "Maximale bestandsgrootte: 20 MB · Je bestand wordt veilig verwerkt",
         "button": "PDF comprimeren",
         "converting": "Je PDF comprimeren…",
         "downloadReady": "Klaar! Je gecomprimeerde PDF is gereed.",
         "download": "PDF downloaden",
         "errorGeneric": "Er is iets misgegaan tijdens het comprimeren. Probeer het opnieuw.",
         "errorFileType": "Kies een PDF-bestand.",
-        "errorTooLarge": "Dat bestand is te groot. De maximale grootte is 20 MB.",
+        "errorTooLarge": "Dat bestand is te groot. De maximale grootte is 20 MB.",
         "missed": "Kleiner lukte niet, maar het bestand is nog groter dan 1 MB. Probeer pagina's te verwijderen of de PDF te splitsen."
       },
       "howTo": {
@@ -3989,7 +3989,7 @@
           },
           {
             "title": "Bestandsgrootte",
-            "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+            "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
             "title": "Je bestanden worden verwijderd",
@@ -4026,7 +4026,7 @@
           },
           {
             "q": "Is er een limiet voor de bestandsgrootte?",
-            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
+            "a": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
             "q": "Verandert comprimeren mijn originele bestand?",

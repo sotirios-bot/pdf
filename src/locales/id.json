@@ -57,13 +57,13 @@
       "wrongPassword": "Kata sandi salah. Periksa lalu coba lagi.",
       "notEncrypted": "PDF ini tidak memiliki kata sandi, jadi tidak ada yang perlu dibuka.",
       "passwordChars": "Gunakan hanya huruf Latin, angka, dan simbol untuk kata sandi (maks. 32).",
-      "notPdf": "Berkas ini bukan PDF yang valid atau rusak.",
+      "notPdf": "File ini bukan PDF yang valid atau rusak.",
       "noText": "Tidak ada teks yang ditemukan. PDF ini tampaknya hasil pindaian atau hanya gambar, yang belum didukung.",
       "noImages": "Tidak ada gambar yang ditemukan di PDF ini.",
       "noContent": "Tidak ada gambar vektor yang ditemukan. PDF ini tampaknya hasil pindaian atau hanya gambar.",
       "badPages": "Halaman itu tidak ada di PDF ini. Periksa nomornya.",
       "allPages": "Itu akan menghapus semua halaman. Sisakan setidaknya satu.",
-      "tooLarge": "Berkas ini terlalu besar untuk server kami. Coba berkas yang lebih kecil."
+      "tooLarge": "File ini terlalu besar untuk server kami. Coba file yang lebih kecil."
     },
     "exactSizes": "Kompres ke ukuran tertentu"
   },
@@ -242,12 +242,12 @@
       ],
       "heroUploader": {
         "dropText": "Letakkan PDF atau gambar di sini, atau klik untuk memilih",
-        "hint": "PDF, JPG, PNG, Markdown, atau TXT · hingga 20 MB",
+        "hint": "PDF, JPG, PNG, Markdown, atau TXT · hingga 20 MB",
         "urlLabel": "atau impor dari URL",
-        "urlPlaceholder": "Tempel URL berkas",
+        "urlPlaceholder": "Tempel URL file",
         "urlButton": "Impor",
         "suggestHeading": "Apa yang ingin Anda lakukan?",
-        "suggestNone": "Kami belum memiliki alat untuk jenis berkas itu. Jelajahi semua alat di bawah.",
+        "suggestNone": "Kami belum memiliki alat untuk jenis file itu. Jelajahi semua alat di bawah.",
         "orBrowse": "atau pilih alat di bawah"
       },
       "groups": {
@@ -262,7 +262,7 @@
         "heading": "Cara kerja PDFConvertMe",
         "steps": [
           {
-            "title": "Unggah berkas Anda",
+            "title": "Unggah file Anda",
             "text": "Seret dan letakkan PDF, gambar, atau dokumen Anda ke kotak di atas, atau pilih dari perangkat Anda. Tidak ada yang perlu dipasang."
           },
           {
@@ -271,7 +271,7 @@
           },
           {
             "title": "Unduh hasilnya",
-            "text": "Berkas baru Anda siap dalam hitungan detik. Berkas yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+            "text": "File baru Anda siap dalam hitungan detik. File yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
           }
         ]
       },
@@ -280,7 +280,7 @@
         "items": [
           {
             "title": "Privat dan aman",
-            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau berkas Anda."
+            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau file Anda."
           },
           {
             "title": "Cepat dan akurat",
@@ -320,12 +320,12 @@
             "a": "Tidak. PDFConvertMe berjalan di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
           },
           {
-            "q": "Jenis berkas apa yang bisa saya konversi?",
-            "a": "Anda dapat mengonversi PDF ke Word, Excel, PowerPoint, teks, dan gambar; mengubah gambar, Markdown, dan berkas teks menjadi PDF; serta menggabungkan, memisah, mengompres, memutar, memberi tanda air, mengekstrak, dan menomori halaman PDF."
+            "q": "Jenis file apa yang bisa saya konversi?",
+            "a": "Anda dapat mengonversi PDF ke Word, Excel, PowerPoint, teks, dan gambar; mengubah gambar, Markdown, dan file teks menjadi PDF; serta menggabungkan, memisah, mengompres, memutar, memberi tanda air, mengekstrak, dan menomori halaman PDF."
           },
           {
-            "q": "Apakah ada batas ukuran berkas?",
-            "a": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+            "q": "Apakah ada batas ukuran file?",
+            "a": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
             "q": "Apakah berfungsi di Windows, Mac, dan ponsel?",
@@ -346,14 +346,14 @@
       "subtitle": "Ubah file PDF menjadi spreadsheet Excel (XLSX) yang sepenuhnya dapat diedit dalam hitungan detik – gratis, online, dan aman.",
       "uploader": {
         "dropText": "Letakkan PDF Anda di sini atau klik untuk mengunggah",
-        "hint": "Ukuran file maksimum: 20 MB · File Anda diproses dengan aman",
+        "hint": "Ukuran file maksimum: 20 MB · File Anda diproses dengan aman",
         "button": "Konversi ke Excel",
         "converting": "Mengonversi PDF Anda…",
         "downloadReady": "Selesai! Spreadsheet Excel Anda sudah siap.",
         "download": "Unduh XLSX",
         "errorGeneric": "Terjadi kesalahan saat konversi. Silakan coba lagi.",
         "errorFileType": "Silakan pilih file PDF.",
-        "errorTooLarge": "File itu terlalu besar. Ukuran maksimum adalah 20 MB."
+        "errorTooLarge": "File itu terlalu besar. Ukuran maksimum adalah 20 MB."
       },
       "howTo": {
         "heading": "Cara Mengonversi File ke dan dari PDF secara Gratis",
@@ -413,25 +413,25 @@
           },
           {
             "q": "Format spreadsheet apa yang saya dapat?",
-            "a": "Anda mendapat berkas .xlsx standar yang bisa dibuka di Microsoft Excel, Google Sheets, LibreOffice Calc, Apple Numbers, dan aplikasi spreadsheet modern lainnya."
+            "a": "Anda mendapat file .xlsx standar yang bisa dibuka di Microsoft Excel, Google Sheets, LibreOffice Calc, Apple Numbers, dan aplikasi spreadsheet modern lainnya."
           },
           {
             "q": "Apakah ada batasan berapa banyak PDF yang bisa saya konversi?",
             "a": "Tidak. Anda bisa mengonversi sebanyak mungkin PDF, satu demi satu, sepenuhnya gratis dan tanpa membuat akun."
           },
           {
-            "q": "Apakah ada batas ukuran berkas?",
-            "a": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+            "q": "Apakah ada batas ukuran file?",
+            "a": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           }
         ]
       },
       "benefits": {
         "heading": "Mengapa memakai PDFConvertMe",
-        "intro": "Konverter PDF ke Excel gratis kami menyusun ulang tabel Anda menjadi spreadsheet nyata yang bisa diedit — akurat, dalam hitungan detik, dan tanpa mengirim data Anda ke siapa pun.",
+        "intro": "Konverter PDF ke Excel gratis kami menyusun ulang tabel Anda menjadi spreadsheet nyata yang bisa diedit — akurat, dalam hitungan detik, dan tanpa pendaftaran.",
         "items": [
           {
             "title": "Privat dan aman",
-            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau berkas Anda."
+            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau file Anda."
           },
           {
             "title": "Cepat dan akurat",
@@ -468,7 +468,7 @@
           },
           {
             "title": "Hukum dan arsip",
-            "text": "Tarik tabel angka, tanggal, dan referensi dari kontrak, berkas, dan dokumen perkara ke spreadsheet yang bisa dikerjakan."
+            "text": "Tarik tabel angka, tanggal, dan referensi dari kontrak, file, dan dokumen perkara ke spreadsheet yang bisa dikerjakan."
           }
         ]
       },
@@ -484,12 +484,12 @@
             "text": "Tabel yang sangat kompleks dengan sel yang digabung atau header bertingkat mungkin perlu sedikit dirapikan setelah konversi."
           },
           {
-            "title": "Ukuran berkas",
-            "text": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+            "title": "Ukuran file",
+            "text": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
-            "title": "Berkas Anda dihapus",
-            "text": "Berkas yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+            "title": "File Anda dihapus",
+            "text": "File yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
           }
         ]
       }
@@ -502,14 +502,14 @@
       "subtitle": "Ubah file PDF menjadi dokumen Word (DOCX) yang sepenuhnya dapat diedit dalam hitungan detik – gratis, online, dan aman.",
       "uploader": {
         "dropText": "Letakkan PDF Anda di sini atau klik untuk mengunggah",
-        "hint": "Ukuran file maksimum: 20 MB · File Anda diproses dengan aman",
+        "hint": "Ukuran file maksimum: 20 MB · File Anda diproses dengan aman",
         "button": "Konversi ke Word",
         "converting": "Mengonversi PDF Anda…",
         "downloadReady": "Selesai! Dokumen Word Anda sudah siap.",
         "download": "Unduh DOCX",
         "errorGeneric": "Terjadi kesalahan saat konversi. Silakan coba lagi.",
         "errorFileType": "Silakan pilih file PDF.",
-        "errorTooLarge": "File itu terlalu besar. Ukuran maksimum adalah 20 MB."
+        "errorTooLarge": "File itu terlalu besar. Ukuran maksimum adalah 20 MB."
       },
       "howTo": {
         "heading": "Cara Mengonversi PDF ke Word secara Gratis",
@@ -560,16 +560,16 @@
             "a": "Tidak. PDFConvertMe berjalan di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
           },
           {
-            "q": "Apakah ada batas ukuran berkas?",
-            "a": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+            "q": "Apakah ada batas ukuran file?",
+            "a": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
             "q": "Apakah tata letak dan format dipertahankan?",
             "a": "Kami mempertahankan teks, urutan bacanya, dan gaya dasar seperti judul dan tebal. Tata letak halaman yang sangat kompleks mungkin terlihat sedikit berbeda di Word dan bisa disesuaikan dalam semenit."
           },
           {
-            "q": "Aplikasi apa yang bisa membuka berkas Word?",
-            "a": "Anda mendapat berkas .docx standar yang bisa dibuka di Microsoft Word, Google Docs, LibreOffice Writer, Apple Pages, dan pengolah kata modern lainnya."
+            "q": "Aplikasi apa yang bisa membuka file Word?",
+            "a": "Anda mendapat file .docx standar yang bisa dibuka di Microsoft Word, Google Docs, LibreOffice Writer, Apple Pages, dan pengolah kata modern lainnya."
           },
           {
             "q": "Apakah gambar di PDF ikut terbawa?",
@@ -579,11 +579,11 @@
       },
       "benefits": {
         "heading": "Mengapa memakai PDFConvertMe",
-        "intro": "Konverter PDF ke Word gratis kami menyusun ulang dokumen Anda menjadi teks yang sepenuhnya bisa diedit — judul, paragraf, dan daftar — dalam hitungan detik, tanpa memasang apa pun dan tanpa membagikan berkas Anda.",
+        "intro": "Konverter PDF ke Word gratis kami menyusun ulang dokumen Anda menjadi teks yang sepenuhnya bisa diedit — judul, paragraf, dan daftar — dalam hitungan detik, tanpa memasang apa pun dan tanpa membagikan file Anda.",
         "items": [
           {
             "title": "Privat dan aman",
-            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau berkas Anda."
+            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau file Anda."
           },
           {
             "title": "Cepat dan akurat",
@@ -604,7 +604,7 @@
         "items": [
           {
             "title": "Pengeditan dan revisi",
-            "text": "Buka kembali PDF yang berkas sumbernya sudah lama hilang dan edit kata-katanya, perbaiki salah ketik, atau perbarui angka langsung di Word."
+            "text": "Buka kembali PDF yang file sumbernya sudah lama hilang dan edit kata-katanya, perbaiki salah ketik, atau perbarui angka langsung di Word."
           },
           {
             "title": "Menggunakan ulang konten",
@@ -640,12 +640,12 @@
             "text": "Dokumen sederhana dikonversi dengan sangat rapi. Tata letak padat berkolom banyak, kotak teks, dan font tidak biasa mungkin sedikit bergeser dan perlu dirapikan sedikit setelahnya."
           },
           {
-            "title": "Ukuran berkas",
-            "text": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+            "title": "Ukuran file",
+            "text": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
-            "title": "Berkas Anda dihapus",
-            "text": "Berkas yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+            "title": "File Anda dihapus",
+            "text": "File yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
           }
         ]
       }
@@ -658,14 +658,14 @@
       "subtitle": "Ubah file PDF menjadi presentasi PowerPoint (PPTX) yang dapat diedit dalam hitungan detik – gratis, online, dan aman.",
       "uploader": {
         "dropText": "Letakkan PDF Anda di sini atau klik untuk mengunggah",
-        "hint": "Ukuran file maksimum: 20 MB · File Anda diproses dengan aman",
+        "hint": "Ukuran file maksimum: 20 MB · File Anda diproses dengan aman",
         "button": "Konversi ke PowerPoint",
         "converting": "Mengonversi PDF Anda…",
         "downloadReady": "Selesai! Presentasi PowerPoint Anda sudah siap.",
         "download": "Unduh PPTX",
         "errorGeneric": "Terjadi kesalahan saat konversi. Silakan coba lagi.",
         "errorFileType": "Silakan pilih file PDF.",
-        "errorTooLarge": "File itu terlalu besar. Ukuran maksimum adalah 20 MB."
+        "errorTooLarge": "File itu terlalu besar. Ukuran maksimum adalah 20 MB."
       },
       "howTo": {
         "heading": "Cara Mengonversi PDF ke PowerPoint secara Gratis",
@@ -716,12 +716,12 @@
             "a": "Tidak. PDFConvertMe berjalan di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
           },
           {
-            "q": "Apakah ada batas ukuran berkas?",
-            "a": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+            "q": "Apakah ada batas ukuran file?",
+            "a": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
             "q": "Format apa yang saya dapat?",
-            "a": "Anda mendapat berkas .pptx standar yang bisa dibuka di Microsoft PowerPoint, Google Slides, Apple Keynote, dan LibreOffice Impress."
+            "a": "Anda mendapat file .pptx standar yang bisa dibuka di Microsoft PowerPoint, Google Slides, Apple Keynote, dan LibreOffice Impress."
           },
           {
             "q": "Apakah gambar dan tata letak ikut terbawa?",
@@ -735,11 +735,11 @@
       },
       "benefits": {
         "heading": "Mengapa memakai PDFConvertMe",
-        "intro": "Konverter PDF ke PowerPoint gratis kami mengubah setiap halaman PDF Anda menjadi slide yang bisa diedit — dalam hitungan detik, langsung di peramban, tanpa memasang apa pun dan tanpa membagikan berkas Anda.",
+        "intro": "Konverter PDF ke PowerPoint gratis kami mengubah setiap halaman PDF Anda menjadi slide yang bisa diedit — dalam hitungan detik, langsung di peramban, tanpa memasang apa pun dan tanpa membagikan file Anda.",
         "items": [
           {
             "title": "Privat dan aman",
-            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau berkas Anda."
+            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau file Anda."
           },
           {
             "title": "Cepat dan akurat",
@@ -796,12 +796,12 @@
             "text": "Teks dari tiap halaman ditempatkan di slide-nya sendiri yang bisa diedit. Grafik kompleks dan posisi presisi mungkin perlu sedikit disesuaikan setelahnya."
           },
           {
-            "title": "Ukuran berkas",
-            "text": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+            "title": "Ukuran file",
+            "text": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
-            "title": "Berkas Anda dihapus",
-            "text": "Berkas yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+            "title": "File Anda dihapus",
+            "text": "File yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
           }
         ]
       }
@@ -814,14 +814,14 @@
       "subtitle": "Ubah gambar JPG Anda menjadi dokumen PDF dalam hitungan detik – gratis, online, dan aman.",
       "uploader": {
         "dropText": "Letakkan JPG Anda di sini atau klik untuk mengunggah",
-        "hint": "Ukuran file maksimum: 20 MB · File Anda diproses dengan aman",
+        "hint": "Ukuran file maksimum: 20 MB · File Anda diproses dengan aman",
         "button": "Konversi ke PDF",
         "converting": "Mengonversi gambar Anda…",
         "downloadReady": "Selesai! PDF Anda sudah siap.",
         "download": "Unduh PDF",
         "errorGeneric": "Terjadi kesalahan saat konversi. Silakan coba lagi.",
         "errorFileType": "Silakan pilih gambar JPG.",
-        "errorTooLarge": "File itu terlalu besar. Ukuran maksimum adalah 20 MB."
+        "errorTooLarge": "File itu terlalu besar. Ukuran maksimum adalah 20 MB."
       },
       "howTo": {
         "heading": "Cara Mengonversi JPG ke PDF secara Gratis",
@@ -868,8 +868,8 @@
             "a": "Tidak. PDFConvertMe berjalan di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
           },
           {
-            "q": "Apakah ada batas ukuran berkas?",
-            "a": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+            "q": "Apakah ada batas ukuran file?",
+            "a": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
             "q": "Format gambar apa yang bisa saya pakai?",
@@ -891,7 +891,7 @@
         "items": [
           {
             "title": "Privat dan aman",
-            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau berkas Anda."
+            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau file Anda."
           },
           {
             "title": "Cepat dan akurat",
@@ -944,12 +944,12 @@
             "text": "Gambar Anda disematkan dengan kualitas penuh dan diskalakan agar pas di halaman tanpa distorsi."
           },
           {
-            "title": "Ukuran berkas",
-            "text": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+            "title": "Ukuran file",
+            "text": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
-            "title": "Berkas Anda dihapus",
-            "text": "Berkas yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+            "title": "File Anda dihapus",
+            "text": "File yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
           }
         ]
       }
@@ -962,14 +962,14 @@
       "subtitle": "Ubah gambar PNG Anda menjadi dokumen PDF dalam hitungan detik – gratis, online, dan aman.",
       "uploader": {
         "dropText": "Letakkan PNG Anda di sini atau klik untuk mengunggah",
-        "hint": "Ukuran file maksimum: 20 MB · File Anda diproses dengan aman",
+        "hint": "Ukuran file maksimum: 20 MB · File Anda diproses dengan aman",
         "button": "Konversi ke PDF",
         "converting": "Mengonversi gambar Anda…",
         "downloadReady": "Selesai! PDF Anda sudah siap.",
         "download": "Unduh PDF",
         "errorGeneric": "Terjadi kesalahan saat konversi. Silakan coba lagi.",
         "errorFileType": "Silakan pilih gambar PNG.",
-        "errorTooLarge": "File itu terlalu besar. Ukuran maksimum adalah 20 MB."
+        "errorTooLarge": "File itu terlalu besar. Ukuran maksimum adalah 20 MB."
       },
       "howTo": {
         "heading": "Cara Mengonversi PNG ke PDF secara Gratis",
@@ -1016,8 +1016,8 @@
             "a": "Tidak. PDFConvertMe berjalan di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
           },
           {
-            "q": "Apakah ada batas ukuran berkas?",
-            "a": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+            "q": "Apakah ada batas ukuran file?",
+            "a": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
             "q": "Format gambar apa yang bisa saya pakai?",
@@ -1039,7 +1039,7 @@
         "items": [
           {
             "title": "Privat dan aman",
-            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau berkas Anda."
+            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau file Anda."
           },
           {
             "title": "Cepat dan akurat",
@@ -1092,12 +1092,12 @@
             "text": "Transparansi PNG didukung — area transparan muncul di atas latar halaman putih bersih dalam PDF."
           },
           {
-            "title": "Ukuran berkas",
-            "text": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+            "title": "Ukuran file",
+            "text": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
-            "title": "Berkas Anda dihapus",
-            "text": "Berkas yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+            "title": "File Anda dihapus",
+            "text": "File yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
           }
         ]
       }
@@ -1110,14 +1110,14 @@
       "subtitle": "Gabungkan beberapa file PDF menjadi satu dokumen dalam hitungan detik – gratis, online, dan aman.",
       "uploader": {
         "dropText": "Letakkan file-file PDF Anda di sini atau klik untuk mengunggah",
-        "hint": "Pilih 2 PDF atau lebih · Maksimum 40 MB total · Diproses dengan aman",
+        "hint": "Pilih 2 PDF atau lebih · Maksimum 40 MB total · Diproses dengan aman",
         "button": "Gabungkan PDF",
         "converting": "Menggabungkan PDF Anda…",
         "downloadReady": "Selesai! PDF gabungan Anda sudah siap.",
         "download": "Unduh PDF",
         "errorGeneric": "Terjadi kesalahan saat menggabungkan. Silakan coba lagi.",
         "errorFileType": "Silakan pilih file-file PDF.",
-        "errorTooLarge": "File-file itu terlalu besar. Total maksimum adalah 40 MB.",
+        "errorTooLarge": "File-file itu terlalu besar. Total maksimum adalah 40 MB.",
         "errorMin": "Silakan pilih setidaknya dua file PDF."
       },
       "howTo": {
@@ -1165,30 +1165,30 @@
             "a": "Tidak. PDFConvertMe berjalan di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
           },
           {
-            "q": "Apakah ada batas ukuran berkas?",
-            "a": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+            "q": "Apakah ada batas ukuran file?",
+            "a": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
             "q": "Berapa banyak PDF yang bisa saya gabung sekaligus?",
-            "a": "Anda bisa memilih beberapa PDF sekaligus; selama total gabungannya di bawah 40 MB, tidak ada batas tetap jumlah berkas."
+            "a": "Anda bisa memilih beberapa PDF sekaligus; selama total gabungannya di bawah 40 MB, tidak ada batas tetap jumlah file."
           },
           {
             "q": "Bisakah saya memilih urutan halaman?",
-            "a": "Ya. Berkas digabung sesuai urutan Anda memilihnya, jadi pilih dalam urutan yang Anda inginkan untuk PDF akhir."
+            "a": "Ya. File digabung sesuai urutan Anda memilihnya, jadi pilih dalam urutan yang Anda inginkan untuk PDF akhir."
           },
           {
-            "q": "Apakah berkas asli saya berubah?",
-            "a": "Tidak. Penggabungan membuat PDF gabungan baru untuk diunduh, dan berkas asli Anda tetap persis seperti semula."
+            "q": "Apakah file asli saya berubah?",
+            "a": "Tidak. Penggabungan membuat PDF gabungan baru untuk diunduh, dan file asli Anda tetap persis seperti semula."
           }
         ]
       },
       "benefits": {
         "heading": "Mengapa memakai PDFConvertMe",
-        "intro": "Alat penggabung PDF gratis kami menyatukan beberapa PDF menjadi satu dokumen rapi, dalam urutan yang Anda pilih — dalam hitungan detik, langsung di peramban, tanpa memasang apa pun dan tanpa membagikan berkas Anda.",
+        "intro": "Alat penggabung PDF gratis kami menyatukan beberapa PDF menjadi satu dokumen rapi, dalam urutan yang Anda pilih — dalam hitungan detik, langsung di peramban, tanpa memasang apa pun dan tanpa membagikan file Anda.",
         "items": [
           {
             "title": "Privat dan aman",
-            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau berkas Anda."
+            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau file Anda."
           },
           {
             "title": "Cepat dan akurat",
@@ -1209,7 +1209,7 @@
         "items": [
           {
             "title": "Laporan dan pengiriman",
-            "text": "Gabungkan surat lamaran, CV, dan sertifikat, atau laporan dan lampirannya, menjadi satu berkas untuk dikirim atau diunggah."
+            "text": "Gabungkan surat lamaran, CV, dan sertifikat, atau laporan dan lampirannya, menjadi satu file untuk dikirim atau diunggah."
           },
           {
             "title": "Halaman pindaian",
@@ -1229,7 +1229,7 @@
           },
           {
             "title": "Hukum dan administrasi",
-            "text": "Himpun bukti, lampiran, dan dokumen pendukung menjadi satu berkas untuk pengarsipan atau pengajuan."
+            "text": "Himpun bukti, lampiran, dan dokumen pendukung menjadi satu file untuk pengarsipan atau pengajuan."
           }
         ]
       },
@@ -1238,15 +1238,15 @@
         "items": [
           {
             "title": "Urutan penting",
-            "text": "Berkas digabung sesuai urutan Anda memilihnya, jadi pilihlah dalam urutan yang Anda inginkan agar tampil."
+            "text": "File digabung sesuai urutan Anda memilihnya, jadi pilihlah dalam urutan yang Anda inginkan agar tampil."
           },
           {
-            "title": "Ukuran berkas",
-            "text": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+            "title": "Ukuran file",
+            "text": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
-            "title": "Berkas Anda dihapus",
-            "text": "Berkas yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+            "title": "File Anda dihapus",
+            "text": "File yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
           }
         ]
       }
@@ -1259,14 +1259,14 @@
       "subtitle": "Pisahkan PDF menjadi file satu halaman terpisah dalam hitungan detik – gratis, online, dan aman.",
       "uploader": {
         "dropText": "Letakkan PDF Anda di sini atau klik untuk mengunggah",
-        "hint": "Ukuran file maksimum: 20 MB · File Anda diproses dengan aman",
+        "hint": "Ukuran file maksimum: 20 MB · File Anda diproses dengan aman",
         "button": "Pisahkan PDF",
         "converting": "Memisahkan PDF Anda…",
         "downloadReady": "Selesai! Halaman terpisah Anda (ZIP) sudah siap.",
         "download": "Unduh ZIP",
         "errorGeneric": "Terjadi kesalahan saat memisahkan. Silakan coba lagi.",
         "errorFileType": "Silakan pilih file PDF.",
-        "errorTooLarge": "File itu terlalu besar. Ukuran maksimum adalah 20 MB."
+        "errorTooLarge": "File itu terlalu besar. Ukuran maksimum adalah 20 MB."
       },
       "howTo": {
         "heading": "Cara Memisahkan PDF secara Gratis",
@@ -1313,8 +1313,8 @@
             "a": "Tidak. PDFConvertMe berjalan di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
           },
           {
-            "q": "Apakah ada batas ukuran berkas?",
-            "a": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+            "q": "Apakah ada batas ukuran file?",
+            "a": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
             "q": "Bagaimana penamaan halaman hasil pemisahan?",
@@ -1322,7 +1322,7 @@
           },
           {
             "q": "Bisakah saya mengambil hanya satu halaman atau rentang?",
-            "a": "Alat ini memisahkan tiap halaman menjadi berkasnya sendiri. Untuk menyimpan hanya halaman tertentu, gunakan alat Ekstrak Halaman; untuk menghapus, gunakan Hapus Halaman PDF."
+            "a": "Alat ini memisahkan tiap halaman menjadi filenya sendiri. Untuk menyimpan hanya halaman tertentu, gunakan alat Ekstrak Halaman; untuk menghapus, gunakan Hapus Halaman PDF."
           },
           {
             "q": "Apakah kualitas halaman tetap terjaga?",
@@ -1332,11 +1332,11 @@
       },
       "benefits": {
         "heading": "Mengapa memakai PDFConvertMe",
-        "intro": "Pemisah PDF gratis kami memecah PDF menjadi berkas satu halaman terpisah dan mengembalikannya sebagai ZIP — dalam hitungan detik, langsung di peramban, tanpa memasang apa pun dan tanpa membagikan berkas Anda.",
+        "intro": "Pemisah PDF gratis kami memecah PDF menjadi file satu halaman terpisah dan mengembalikannya sebagai ZIP — dalam hitungan detik, langsung di peramban, tanpa memasang apa pun dan tanpa membagikan file Anda.",
         "items": [
           {
             "title": "Privat dan aman",
-            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau berkas Anda."
+            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau file Anda."
           },
           {
             "title": "Cepat dan akurat",
@@ -1365,7 +1365,7 @@
           },
           {
             "title": "Batch pindaian",
-            "text": "Pecah pindaian batch menjadi berkas terpisah — satu per formulir, struk, atau catatan."
+            "text": "Pecah pindaian batch menjadi file terpisah — satu per formulir, struk, atau catatan."
           },
           {
             "title": "Olah ulang",
@@ -1377,7 +1377,7 @@
           },
           {
             "title": "Pengarsipan",
-            "text": "Simpan tiap halaman atau bagian sebagai berkas sendiri agar mudah ditemukan dan dirujuk nanti."
+            "text": "Simpan tiap halaman atau bagian sebagai file sendiri agar mudah ditemukan dan dirujuk nanti."
           }
         ]
       },
@@ -1386,15 +1386,15 @@
         "items": [
           {
             "title": "Yang Anda terima",
-            "text": "Anda menerima berkas ZIP berisi satu PDF satu halaman per halaman (page-1.pdf, page-2.pdf, dan seterusnya)."
+            "text": "Anda menerima file ZIP berisi satu PDF satu halaman per halaman (page-1.pdf, page-2.pdf, dan seterusnya)."
           },
           {
-            "title": "Ukuran berkas",
-            "text": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+            "title": "Ukuran file",
+            "text": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
-            "title": "Berkas Anda dihapus",
-            "text": "Berkas yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+            "title": "File Anda dihapus",
+            "text": "File yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
           }
         ]
       }
@@ -1408,14 +1408,14 @@
       "paramPlaceholder": "Halaman yang akan dihapus, mis. 2, 5-7",
       "uploader": {
         "dropText": "Letakkan PDF Anda di sini atau klik untuk mengunggah",
-        "hint": "Ukuran file maksimum: 20 MB · File Anda diproses dengan aman",
+        "hint": "Ukuran file maksimum: 20 MB · File Anda diproses dengan aman",
         "button": "Hapus Halaman",
         "converting": "Menghapus halaman…",
         "downloadReady": "Selesai! PDF yang telah diedit sudah siap.",
         "download": "Unduh PDF",
         "errorGeneric": "Terjadi kesalahan. Silakan coba lagi.",
         "errorFileType": "Silakan pilih file PDF.",
-        "errorTooLarge": "File itu terlalu besar. Ukuran maksimum adalah 20 MB."
+        "errorTooLarge": "File itu terlalu besar. Ukuran maksimum adalah 20 MB."
       },
       "howTo": {
         "heading": "Cara Menghapus Halaman dari PDF secara Gratis",
@@ -1462,8 +1462,8 @@
             "a": "Tidak. PDFConvertMe berjalan di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
           },
           {
-            "q": "Apakah ada batas ukuran berkas?",
-            "a": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+            "q": "Apakah ada batas ukuran file?",
+            "a": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
             "q": "Bisakah saya menghapus rentang halaman?",
@@ -1474,8 +1474,8 @@
             "a": "Jika lebih mudah menyebut halaman yang disimpan ketimbang dihapus, gunakan alat Ekstrak Halaman kami — fungsinya kebalikannya."
           },
           {
-            "q": "Apakah berkas asli saya berubah?",
-            "a": "Tidak. Kami membuat PDF baru tanpa halaman yang dipilih untuk Anda unduh; berkas asli Anda tetap utuh."
+            "q": "Apakah file asli saya berubah?",
+            "a": "Tidak. Kami membuat PDF baru tanpa halaman yang dipilih untuk Anda unduh; file asli Anda tetap utuh."
           }
         ]
       },
@@ -1485,7 +1485,7 @@
         "items": [
           {
             "title": "Privat dan aman",
-            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau berkas Anda."
+            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau file Anda."
           },
           {
             "title": "Cepat dan akurat",
@@ -1526,7 +1526,7 @@
           },
           {
             "title": "Siapkan untuk dibagikan",
-            "text": "Kirim hanya halaman yang penting, bukan seluruh berkas."
+            "text": "Kirim hanya halaman yang penting, bukan seluruh file."
           }
         ]
       },
@@ -1538,12 +1538,12 @@
             "text": "Masukkan nomor halaman mulai dari 1, dipisah koma. Anda bisa mencampur halaman tunggal dan rentang, misalnya 2, 5-7."
           },
           {
-            "title": "Ukuran berkas",
-            "text": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+            "title": "Ukuran file",
+            "text": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
-            "title": "Berkas Anda dihapus",
-            "text": "Berkas yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+            "title": "File Anda dihapus",
+            "text": "File yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
           }
         ]
       }
@@ -1556,14 +1556,14 @@
       "subtitle": "Kurangi ukuran file PDF Anda dalam hitungan detik – gratis, online, dan aman.",
       "uploader": {
         "dropText": "Letakkan PDF Anda di sini atau klik untuk mengunggah",
-        "hint": "Ukuran file maksimum: 20 MB · File Anda diproses dengan aman",
+        "hint": "Ukuran file maksimum: 20 MB · File Anda diproses dengan aman",
         "button": "Kompres PDF",
         "converting": "Mengompres PDF Anda…",
         "downloadReady": "Selesai! PDF terkompresi Anda sudah siap.",
         "download": "Unduh PDF",
         "errorGeneric": "Terjadi kesalahan saat mengompres. Silakan coba lagi.",
         "errorFileType": "Silakan pilih file PDF.",
-        "errorTooLarge": "File itu terlalu besar. Ukuran maksimum adalah 20 MB."
+        "errorTooLarge": "File itu terlalu besar. Ukuran maksimum adalah 20 MB."
       },
       "howTo": {
         "heading": "Cara Mengompres PDF secara Gratis",
@@ -1574,7 +1574,7 @@
           },
           {
             "title": "Mulai proses",
-            "text": "Alat gratis kami mengompresi gambar di PDF Anda dan merapikan struktur internalnya untuk memperkecil ukuran berkas dalam hitungan detik."
+            "text": "Alat gratis kami mengompresi gambar di PDF Anda dan merapikan struktur internalnya untuk memperkecil ukuran file dalam hitungan detik."
           },
           {
             "title": "Unduh",
@@ -1591,7 +1591,7 @@
           },
           {
             "q": "Seberapa kecil PDF saya akan menjadi?",
-            "a": "Tergantung isinya. PDF berisi foto atau halaman pindaian biasanya mengecil banyak, sering lebih dari separuh. PDF yang sebagian besar teks sudah kecil, jadi hanya mengecil sedikit. Kami tidak pernah mengembalikan berkas yang lebih besar dari aslinya."
+            "a": "Tergantung isinya. PDF berisi foto atau halaman pindaian biasanya mengecil banyak, sering lebih dari separuh. PDF yang sebagian besar teks sudah kecil, jadi hanya mengecil sedikit. Kami tidak pernah mengembalikan file yang lebih besar dari aslinya."
           },
           {
             "q": "Apakah kompresor PDF gratis?",
@@ -1610,8 +1610,8 @@
             "a": "Tidak. PDFConvertMe berjalan di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
           },
           {
-            "q": "Apakah ada batas ukuran berkas?",
-            "a": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+            "q": "Apakah ada batas ukuran file?",
+            "a": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
             "q": "Apakah kualitas menurun?",
@@ -1619,25 +1619,25 @@
           },
           {
             "q": "Mengapa PDF saya tidak banyak mengecil?",
-            "a": "Berkas yang sebagian besar teks, atau yang gambarnya sudah terkompresi, hanya menyisakan sedikit untuk dikurangi. Jika tidak bisa diperkecil, Anda menerima berkas asli tanpa perubahan."
+            "a": "File yang sebagian besar teks, atau yang gambarnya sudah terkompresi, hanya menyisakan sedikit untuk dikurangi. Jika tidak bisa diperkecil, Anda menerima file asli tanpa perubahan."
           },
           {
-            "q": "Apakah kompresi mengubah berkas asli saya?",
+            "q": "Apakah kompresi mengubah file asli saya?",
             "a": "Tidak. Anda tetap punya aslinya — kompresi hanya memengaruhi salinan baru yang Anda unduh, jadi tidak ada yang perlu dibatalkan."
           },
           {
             "q": "Bisakah saya mengompres beberapa PDF sekaligus?",
-            "a": "Anda mengompres satu PDF dalam satu waktu. Jika ingin satu berkas lebih kecil dari beberapa PDF, gabungkan dulu dengan alat Gabungkan PDF kami lalu kompres hasilnya."
+            "a": "Anda mengompres satu PDF dalam satu waktu. Jika ingin satu file lebih kecil dari beberapa PDF, gabungkan dulu dengan alat Gabungkan PDF kami lalu kompres hasilnya."
           }
         ]
       },
       "benefits": {
         "heading": "Mengapa memakai PDFConvertMe",
-        "intro": "Kompresor PDF gratis kami memperkecil berkas Anda agar lebih mudah dikirim lewat email, diunggah, dan disimpan — dalam hitungan detik, langsung di peramban — dan kami tidak pernah mengembalikan berkas yang lebih besar dari aslinya.",
+        "intro": "Kompresor PDF gratis kami memperkecil file Anda agar lebih mudah dikirim lewat email, diunggah, dan disimpan — dalam hitungan detik, langsung di peramban — dan kami tidak pernah mengembalikan file yang lebih besar dari aslinya.",
         "items": [
           {
             "title": "Privat dan aman",
-            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau berkas Anda."
+            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau file Anda."
           },
           {
             "title": "Cepat dan akurat",
@@ -1690,12 +1690,12 @@
             "text": "PDF berisi foto dan pindaian paling banyak mengecil. PDF teks saja sudah kecil, jadi hampir tidak berubah."
           },
           {
-            "title": "Ukuran berkas",
-            "text": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+            "title": "Ukuran file",
+            "text": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
-            "title": "Berkas Anda dihapus",
-            "text": "Berkas yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+            "title": "File Anda dihapus",
+            "text": "File yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
           }
         ]
       }
@@ -1708,14 +1708,14 @@
       "subtitle": "Ubah file Markdown (.md) Anda menjadi PDF yang bersih dan terformat dalam hitungan detik – gratis, online, dan aman.",
       "uploader": {
         "dropText": "Letakkan file Markdown Anda di sini atau klik untuk mengunggah",
-        "hint": "Ukuran file maksimum: 20 MB · File Anda diproses dengan aman",
+        "hint": "Ukuran file maksimum: 20 MB · File Anda diproses dengan aman",
         "button": "Konversi ke PDF",
         "converting": "Mengonversi Markdown Anda…",
         "downloadReady": "Selesai! PDF Anda sudah siap.",
         "download": "Unduh PDF",
         "errorGeneric": "Terjadi kesalahan saat konversi. Silakan coba lagi.",
         "errorFileType": "Silakan pilih file Markdown (.md).",
-        "errorTooLarge": "File itu terlalu besar. Ukuran maksimum adalah 20 MB."
+        "errorTooLarge": "File itu terlalu besar. Ukuran maksimum adalah 20 MB."
       },
       "howTo": {
         "heading": "Cara Mengonversi Markdown ke PDF secara Gratis",
@@ -1762,8 +1762,8 @@
             "a": "Tidak. PDFConvertMe berjalan di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
           },
           {
-            "q": "Apakah ada batas ukuran berkas?",
-            "a": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+            "q": "Apakah ada batas ukuran file?",
+            "a": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
             "q": "Apakah mendukung blok kode?",
@@ -1774,18 +1774,18 @@
             "a": "Gambar dan tabel tertanam disederhanakan agar tata letak rapi dan terbaca. Untuk tabel padat data, alat spreadsheet mungkin lebih cocok."
           },
           {
-            "q": "Jenis berkas apa yang diterima?",
-            "a": "Unggah berkas .md atau .markdown. Teks dirender menjadi PDF standar yang bisa Anda buka di mana saja."
+            "q": "Jenis file apa yang diterima?",
+            "a": "Unggah file .md atau .markdown. Teks dirender menjadi PDF standar yang bisa Anda buka di mana saja."
           }
         ]
       },
       "benefits": {
         "heading": "Mengapa memakai PDFConvertMe",
-        "intro": "Konverter Markdown ke PDF gratis kami merender berkas .md Anda —judul, daftar, blok kode, dan lainnya— menjadi PDF rapi dan terformat dalam hitungan detik, langsung di peramban, tanpa memasang apa pun dan tanpa membagikan berkas Anda.",
+        "intro": "Konverter Markdown ke PDF gratis kami merender file .md Anda —judul, daftar, blok kode, dan lainnya— menjadi PDF rapi dan terformat dalam hitungan detik, langsung di peramban, tanpa memasang apa pun dan tanpa membagikan file Anda.",
         "items": [
           {
             "title": "Privat dan aman",
-            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau berkas Anda."
+            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau file Anda."
           },
           {
             "title": "Cepat dan akurat",
@@ -1806,7 +1806,7 @@
         "items": [
           {
             "title": "README dan dokumentasi",
-            "text": "Ubah README atau berkas dokumentasi menjadi PDF rapi untuk dibagikan atau dilampirkan."
+            "text": "Ubah README atau file dokumentasi menjadi PDF rapi untuk dibagikan atau dilampirkan."
           },
           {
             "title": "Catatan dan tulisan",
@@ -1822,7 +1822,7 @@
           },
           {
             "title": "Pengarsipan",
-            "text": "Simpan snapshot tetap yang bisa dibagikan dari berkas Markdown sebagai PDF."
+            "text": "Simpan snapshot tetap yang bisa dibagikan dari file Markdown sebagai PDF."
           },
           {
             "title": "Handout",
@@ -1838,12 +1838,12 @@
             "text": "Judul, tebal dan miring, kode sebaris dan blok kode, daftar, kutipan, garis, dan tautan semuanya dirender. Gambar dan tabel tertanam disederhanakan agar tata letak tetap rapi."
           },
           {
-            "title": "Ukuran berkas",
-            "text": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+            "title": "Ukuran file",
+            "text": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
-            "title": "Berkas Anda dihapus",
-            "text": "Berkas yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+            "title": "File Anda dihapus",
+            "text": "File yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
           }
         ]
       }
@@ -1856,14 +1856,14 @@
       "subtitle": "Ubah file teks biasa (.txt) menjadi PDF yang bersih dan berhalaman dalam hitungan detik – gratis, online, dan aman.",
       "uploader": {
         "dropText": "Letakkan file teks Anda di sini atau klik untuk mengunggah",
-        "hint": "Ukuran file maksimum: 20 MB · File Anda diproses dengan aman",
+        "hint": "Ukuran file maksimum: 20 MB · File Anda diproses dengan aman",
         "button": "Konversi ke PDF",
         "converting": "Mengonversi teks Anda…",
         "downloadReady": "Selesai! PDF Anda sudah siap.",
         "download": "Unduh PDF",
         "errorGeneric": "Terjadi kesalahan saat konversi. Silakan coba lagi.",
         "errorFileType": "Silakan pilih file teks (.txt).",
-        "errorTooLarge": "File itu terlalu besar. Ukuran maksimum adalah 20 MB."
+        "errorTooLarge": "File itu terlalu besar. Ukuran maksimum adalah 20 MB."
       },
       "howTo": {
         "heading": "Cara Mengonversi TXT ke PDF secara Gratis",
@@ -1910,8 +1910,8 @@
             "a": "Tidak. PDFConvertMe berjalan di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
           },
           {
-            "q": "Apakah ada batas ukuran berkas?",
-            "a": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+            "q": "Apakah ada batas ukuran file?",
+            "a": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
             "q": "Apakah baris panjang dibungkus?",
@@ -1922,18 +1922,18 @@
             "a": "PDF memakai satu font bersih yang mudah dibaca di halaman A4, jadi tampak rapi dan tercetak konsisten."
           },
           {
-            "q": "Jenis berkas apa yang diterima?",
-            "a": "Unggah berkas .txt polos. Teks ditata di halaman PDF yang bisa Anda buka dan cetak di mana saja."
+            "q": "Jenis file apa yang diterima?",
+            "a": "Unggah file .txt polos. Teks ditata di halaman PDF yang bisa Anda buka dan cetak di mana saja."
           }
         ]
       },
       "benefits": {
         "heading": "Mengapa memakai PDFConvertMe",
-        "intro": "Konverter TXT ke PDF gratis kami mengubah berkas teks polos menjadi PDF rapi yang terbagi halaman — dalam hitungan detik, langsung di peramban, tanpa memasang apa pun dan tanpa membagikan berkas Anda.",
+        "intro": "Konverter TXT ke PDF gratis kami mengubah file teks polos menjadi PDF rapi yang terbagi halaman — dalam hitungan detik, langsung di peramban, tanpa memasang apa pun dan tanpa membagikan file Anda.",
         "items": [
           {
             "title": "Privat dan aman",
-            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau berkas Anda."
+            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau file Anda."
           },
           {
             "title": "Cepat dan akurat",
@@ -1958,7 +1958,7 @@
           },
           {
             "title": "Log dan ekspor",
-            "text": "Buat PDF terbaca yang terbagi halaman dari berkas log, ekspor data, atau transkrip."
+            "text": "Buat PDF terbaca yang terbagi halaman dari file log, ekspor data, atau transkrip."
           },
           {
             "title": "Menulis dan draf",
@@ -1966,11 +1966,11 @@
           },
           {
             "title": "Keluaran siap cetak",
-            "text": "Dapatkan PDF siap cetak dari berkas teks tanpa repot dengan pengolah kata."
+            "text": "Dapatkan PDF siap cetak dari file teks tanpa repot dengan pengolah kata."
           },
           {
             "title": "Pengarsipan",
-            "text": "Simpan salinan PDF tetap dari berkas teks untuk catatan atau lampiran."
+            "text": "Simpan salinan PDF tetap dari file teks untuk catatan atau lampiran."
           },
           {
             "title": "Kode dan konfigurasi",
@@ -1986,12 +1986,12 @@
             "text": "Pemutus baris dan paragraf dipertahankan, dan baris panjang dibungkus agar pas di halaman. Teks polos tidak punya font atau gaya, jadi PDF memakai satu font bersih yang mudah dibaca."
           },
           {
-            "title": "Ukuran berkas",
-            "text": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+            "title": "Ukuran file",
+            "text": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
-            "title": "Berkas Anda dihapus",
-            "text": "Berkas yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+            "title": "File Anda dihapus",
+            "text": "File yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
           }
         ]
       }
@@ -2004,14 +2004,14 @@
       "subtitle": "Ekstrak teks dari PDF ke file .txt biasa dalam hitungan detik – gratis, online, dan aman.",
       "uploader": {
         "dropText": "Letakkan PDF Anda di sini atau klik untuk mengunggah",
-        "hint": "Ukuran file maksimum: 20 MB · File Anda diproses dengan aman",
+        "hint": "Ukuran file maksimum: 20 MB · File Anda diproses dengan aman",
         "button": "Konversi ke Teks",
         "converting": "Mengekstrak teks Anda…",
         "downloadReady": "Selesai! File teks Anda sudah siap.",
         "download": "Unduh TXT",
         "errorGeneric": "Terjadi kesalahan saat konversi. Silakan coba lagi.",
         "errorFileType": "Silakan pilih file PDF.",
-        "errorTooLarge": "File itu terlalu besar. Ukuran maksimum adalah 20 MB."
+        "errorTooLarge": "File itu terlalu besar. Ukuran maksimum adalah 20 MB."
       },
       "howTo": {
         "heading": "Cara Mengonversi PDF ke Teks secara Gratis",
@@ -2058,12 +2058,12 @@
             "a": "Tidak. PDFConvertMe berjalan di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
           },
           {
-            "q": "Apakah ada batas ukuran berkas?",
-            "a": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+            "q": "Apakah ada batas ukuran file?",
+            "a": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
             "q": "Format apa yang saya dapat?",
-            "a": "Anda mendapat berkas .txt polos dalam UTF-8 yang terbuka di editor teks mana pun, di perangkat apa pun."
+            "a": "Anda mendapat file .txt polos dalam UTF-8 yang terbuka di editor teks mana pun, di perangkat apa pun."
           },
           {
             "q": "Apakah tabel dan kolom dipertahankan?",
@@ -2071,17 +2071,17 @@
           },
           {
             "q": "Apakah tebal, judul, dan format lain dipertahankan?",
-            "a": "Tidak. Berkas .txt tidak punya font atau gaya, jadi Anda hanya mendapat kata-katanya. Jika butuh format, gunakan alat PDF ke Word kami."
+            "a": "Tidak. File .txt tidak punya font atau gaya, jadi Anda hanya mendapat kata-katanya. Jika butuh format, gunakan alat PDF ke Word kami."
           }
         ]
       },
       "benefits": {
         "heading": "Mengapa memakai PDFConvertMe",
-        "intro": "Konverter PDF ke teks gratis kami menarik teks terbaca dari PDF Anda ke berkas .txt polos — dalam hitungan detik, langsung di peramban, tanpa memasang apa pun dan tanpa membagikan berkas Anda.",
+        "intro": "Konverter PDF ke teks gratis kami menarik teks terbaca dari PDF Anda ke file .txt polos — dalam hitungan detik, langsung di peramban, tanpa memasang apa pun dan tanpa membagikan file Anda.",
         "items": [
           {
             "title": "Privat dan aman",
-            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau berkas Anda."
+            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau file Anda."
           },
           {
             "title": "Cepat dan akurat",
@@ -2138,12 +2138,12 @@
             "text": "Anda mendapat teks terbaca dalam urutan baca. Kolom, tabel, dan gaya tidak bisa dipertahankan dalam .txt, jadi tata letak kompleks diratakan menjadi baris."
           },
           {
-            "title": "Ukuran berkas",
-            "text": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+            "title": "Ukuran file",
+            "text": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
-            "title": "Berkas Anda dihapus",
-            "text": "Berkas yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+            "title": "File Anda dihapus",
+            "text": "File yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
           }
         ]
       }
@@ -2156,14 +2156,14 @@
       "subtitle": "Ubah PDF vektor menjadi gambar DXF AutoCAD yang dapat diedit dalam hitungan detik – gratis, online, dan aman.",
       "uploader": {
         "dropText": "Letakkan PDF Anda di sini atau klik untuk mengunggah",
-        "hint": "Ukuran file maksimum: 20 MB · File Anda diproses dengan aman",
+        "hint": "Ukuran file maksimum: 20 MB · File Anda diproses dengan aman",
         "button": "Konversi ke DXF",
         "converting": "Mengonversi PDF Anda…",
         "downloadReady": "Selesai! Gambar DXF Anda sudah siap.",
         "download": "Unduh DXF",
         "errorGeneric": "Terjadi kesalahan saat konversi. Silakan coba lagi.",
         "errorFileType": "Silakan pilih file PDF.",
-        "errorTooLarge": "File itu terlalu besar. Ukuran maksimum adalah 20 MB."
+        "errorTooLarge": "File itu terlalu besar. Ukuran maksimum adalah 20 MB."
       },
       "howTo": {
         "heading": "Cara Mengonversi PDF ke AutoCAD secara Gratis",
@@ -2214,8 +2214,8 @@
             "a": "Tidak. PDFConvertMe berjalan di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
           },
           {
-            "q": "Apakah ada batas ukuran berkas?",
-            "a": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+            "q": "Apakah ada batas ukuran file?",
+            "a": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
             "q": "Aplikasi CAD apa yang bisa membuka DXF?",
@@ -2229,11 +2229,11 @@
       },
       "benefits": {
         "heading": "Mengapa memakai PDFConvertMe",
-        "intro": "Konverter PDF ke AutoCAD gratis kami mengubah PDF vektor menjadi gambar DXF yang bisa diedit dan dibuka di AutoCAD serta hampir semua aplikasi CAD — dalam hitungan detik, langsung di peramban, tanpa memasang apa pun dan tanpa membagikan berkas Anda.",
+        "intro": "Konverter PDF ke AutoCAD gratis kami mengubah PDF vektor menjadi gambar DXF yang bisa diedit dan dibuka di AutoCAD serta hampir semua aplikasi CAD — dalam hitungan detik, langsung di peramban, tanpa memasang apa pun dan tanpa membagikan file Anda.",
         "items": [
           {
             "title": "Privat dan aman",
-            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau berkas Anda."
+            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau file Anda."
           },
           {
             "title": "Cepat dan akurat",
@@ -2254,7 +2254,7 @@
         "items": [
           {
             "title": "Gunakan ulang gambar",
-            "text": "Dapatkan kembali berkas CAD yang bisa diedit dari gambar PDF untuk mengukur, mengedit, dan mengembangkannya."
+            "text": "Dapatkan kembali file CAD yang bisa diedit dari gambar PDF untuk mengukur, mengedit, dan mengembangkannya."
           },
           {
             "title": "Markup dan revisi",
@@ -2286,12 +2286,12 @@
             "text": "Bekerja dengan PDF vektor yang diekspor dari perangkat lunak CAD atau desain. PDF hasil pindaian atau hanya gambar adalah gambar raster tanpa garis untuk diekstrak."
           },
           {
-            "title": "Ukuran berkas",
-            "text": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+            "title": "Ukuran file",
+            "text": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
-            "title": "Berkas Anda dihapus",
-            "text": "Berkas yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+            "title": "File Anda dihapus",
+            "text": "File yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
           }
         ]
       }
@@ -2305,14 +2305,14 @@
       "paramPlaceholder": "Sudut putar: 90, 180, atau 270",
       "uploader": {
         "dropText": "Letakkan PDF Anda di sini atau klik untuk mengunggah",
-        "hint": "Ukuran file maksimum: 20 MB · File Anda diproses dengan aman",
+        "hint": "Ukuran file maksimum: 20 MB · File Anda diproses dengan aman",
         "button": "Putar PDF",
         "converting": "Memutar PDF Anda…",
         "downloadReady": "Selesai! PDF Anda yang telah diputar sudah siap.",
         "download": "Unduh PDF",
         "errorGeneric": "Terjadi kesalahan. Silakan coba lagi.",
         "errorFileType": "Silakan pilih file PDF.",
-        "errorTooLarge": "File itu terlalu besar. Ukuran maksimum adalah 20 MB."
+        "errorTooLarge": "File itu terlalu besar. Ukuran maksimum adalah 20 MB."
       },
       "howTo": {
         "heading": "Cara Memutar PDF secara Gratis",
@@ -2359,8 +2359,8 @@
             "a": "Tidak. PDFConvertMe berjalan di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
           },
           {
-            "q": "Apakah ada batas ukuran berkas?",
-            "a": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+            "q": "Apakah ada batas ukuran file?",
+            "a": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
             "q": "Apakah memutar semua halaman atau cuma satu?",
@@ -2378,11 +2378,11 @@
       },
       "benefits": {
         "heading": "Mengapa memakai PDFConvertMe",
-        "intro": "Pemutar PDF gratis kami memutar setiap halaman PDF Anda 90, 180, atau 270 derajat agar menghadap benar — dalam hitungan detik, langsung di peramban, tanpa memasang apa pun dan tanpa membagikan berkas Anda.",
+        "intro": "Pemutar PDF gratis kami memutar setiap halaman PDF Anda 90, 180, atau 270 derajat agar menghadap benar — dalam hitungan detik, langsung di peramban, tanpa memasang apa pun dan tanpa membagikan file Anda.",
         "items": [
           {
             "title": "Privat dan aman",
-            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau berkas Anda."
+            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau file Anda."
           },
           {
             "title": "Cepat dan akurat",
@@ -2435,12 +2435,12 @@
             "text": "Rotasi yang Anda pilih diterapkan ke semua halaman dokumen. Masukkan 90, 180, atau 270 derajat searah jarum jam."
           },
           {
-            "title": "Ukuran berkas",
-            "text": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+            "title": "Ukuran file",
+            "text": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
-            "title": "Berkas Anda dihapus",
-            "text": "Berkas yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+            "title": "File Anda dihapus",
+            "text": "File yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
           }
         ]
       }
@@ -2453,14 +2453,14 @@
       "subtitle": "Gabungkan bidang formulir dan anotasi ke dalam halaman sehingga PDF Anda tidak dapat diedit – dalam hitungan detik, gratis, online, dan aman.",
       "uploader": {
         "dropText": "Letakkan PDF Anda di sini atau klik untuk mengunggah",
-        "hint": "Ukuran file maksimum: 20 MB · File Anda diproses dengan aman",
+        "hint": "Ukuran file maksimum: 20 MB · File Anda diproses dengan aman",
         "button": "Ratakan PDF",
         "converting": "Meratakan PDF Anda…",
         "downloadReady": "Selesai! PDF Anda yang telah diratakan sudah siap.",
         "download": "Unduh PDF",
         "errorGeneric": "Terjadi kesalahan. Silakan coba lagi.",
         "errorFileType": "Silakan pilih file PDF.",
-        "errorTooLarge": "File itu terlalu besar. Ukuran maksimum adalah 20 MB."
+        "errorTooLarge": "File itu terlalu besar. Ukuran maksimum adalah 20 MB."
       },
       "howTo": {
         "heading": "Cara Meratakan PDF secara Gratis",
@@ -2507,8 +2507,8 @@
             "a": "Tidak. PDFConvertMe berjalan di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
           },
           {
-            "q": "Apakah ada batas ukuran berkas?",
-            "a": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+            "q": "Apakah ada batas ukuran file?",
+            "a": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
             "q": "Apakah saya masih bisa mengedit formulir setelahnya?",
@@ -2522,11 +2522,11 @@
       },
       "benefits": {
         "heading": "Mengapa memakai PDFConvertMe",
-        "intro": "Alat gratis Ratakan PDF kami memadukan kolom formulir interaktif ke dalam halaman agar PDF Anda tampak sama di mana saja dan tidak bisa lagi diedit atau diisi — dalam hitungan detik, langsung di peramban, tanpa memasang apa pun dan tanpa membagikan berkas Anda.",
+        "intro": "Alat gratis Ratakan PDF kami memadukan kolom formulir interaktif ke dalam halaman agar PDF Anda tampak sama di mana saja dan tidak bisa lagi diedit atau diisi — dalam hitungan detik, langsung di peramban, tanpa memasang apa pun dan tanpa membagikan file Anda.",
         "items": [
           {
             "title": "Privat dan aman",
-            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau berkas Anda."
+            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau file Anda."
           },
           {
             "title": "Cepat dan akurat",
@@ -2579,12 +2579,12 @@
             "text": "Kolom formulir interaktif dipadukan ke dalam konten halaman, jadi nilai yang Anda lihat tetap tampak tapi tidak bisa lagi diubah atau diisi."
           },
           {
-            "title": "Ukuran berkas",
-            "text": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+            "title": "Ukuran file",
+            "text": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
-            "title": "Berkas Anda dihapus",
-            "text": "Berkas yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+            "title": "File Anda dihapus",
+            "text": "File yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
           }
         ]
       }
@@ -2598,14 +2598,14 @@
       "paramPlaceholder": "Halaman yang disimpan, mis. 1, 4, 8-10",
       "uploader": {
         "dropText": "Letakkan PDF Anda di sini atau klik untuk mengunggah",
-        "hint": "Ukuran file maksimum: 20 MB · File Anda diproses dengan aman",
+        "hint": "Ukuran file maksimum: 20 MB · File Anda diproses dengan aman",
         "button": "Ekstrak Halaman",
         "converting": "Mengekstrak halaman…",
         "downloadReady": "Selesai! PDF yang telah diedit sudah siap.",
         "download": "Unduh PDF",
         "errorGeneric": "Terjadi kesalahan. Silakan coba lagi.",
         "errorFileType": "Silakan pilih file PDF.",
-        "errorTooLarge": "File itu terlalu besar. Ukuran maksimum adalah 20 MB."
+        "errorTooLarge": "File itu terlalu besar. Ukuran maksimum adalah 20 MB."
       },
       "howTo": {
         "heading": "Cara Mengekstrak Halaman dari PDF secara Gratis",
@@ -2652,26 +2652,26 @@
             "a": "Tidak. PDFConvertMe berjalan di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
           },
           {
-            "q": "Apakah ada batas ukuran berkas?",
-            "a": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+            "q": "Apakah ada batas ukuran file?",
+            "a": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
             "q": "Bagaimana jika saya ingin menghapus halaman?",
             "a": "Jika lebih mudah menyebut halaman yang dihapus ketimbang disimpan, gunakan alat Hapus Halaman PDF — fungsinya kebalikannya."
           },
           {
-            "q": "Apakah berkas asli saya berubah?",
-            "a": "Tidak. Kami membuat PDF baru hanya dengan halaman yang Anda pilih untuk diunduh; berkas asli Anda tetap utuh."
+            "q": "Apakah file asli saya berubah?",
+            "a": "Tidak. Kami membuat PDF baru hanya dengan halaman yang Anda pilih untuk diunduh; file asli Anda tetap utuh."
           }
         ]
       },
       "benefits": {
         "heading": "Mengapa memakai PDFConvertMe",
-        "intro": "Alat gratis Ekstrak Halaman kami menyimpan hanya halaman yang Anda pilih dari PDF dan memberi Anda berkas baru yang rapi — dalam hitungan detik, langsung di peramban, tanpa memasang apa pun dan tanpa membagikan berkas Anda.",
+        "intro": "Alat gratis Ekstrak Halaman kami menyimpan hanya halaman yang Anda pilih dari PDF dan memberi Anda file baru yang rapi — dalam hitungan detik, langsung di peramban, tanpa memasang apa pun dan tanpa membagikan file Anda.",
         "items": [
           {
             "title": "Privat dan aman",
-            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau berkas Anda."
+            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau file Anda."
           },
           {
             "title": "Cepat dan akurat",
@@ -2700,7 +2700,7 @@
           },
           {
             "title": "Halaman yang Anda butuhkan",
-            "text": "Ekstrak satu faktur, sertifikat, atau formulir dari berkas yang lebih besar."
+            "text": "Ekstrak satu faktur, sertifikat, atau formulir dari file yang lebih besar."
           },
           {
             "title": "Pisah berdasarkan topik",
@@ -2708,7 +2708,7 @@
           },
           {
             "title": "Pangkas sebelum mengirim",
-            "text": "Simpan hanya yang penting agar berkas lebih kecil dan cepat dibuka."
+            "text": "Simpan hanya yang penting agar file lebih kecil dan cepat dibuka."
           },
           {
             "title": "Olah ulang",
@@ -2724,12 +2724,12 @@
             "text": "Masukkan nomor halaman yang akan disimpan, mulai dari 1, dipisah koma. Anda bisa mencampur halaman tunggal dan rentang, misalnya 1, 4, 8-10."
           },
           {
-            "title": "Ukuran berkas",
-            "text": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+            "title": "Ukuran file",
+            "text": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
-            "title": "Berkas Anda dihapus",
-            "text": "Berkas yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+            "title": "File Anda dihapus",
+            "text": "File yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
           }
         ]
       }
@@ -2743,14 +2743,14 @@
       "paramPlaceholder": "Teks tanda air, mis. RAHASIA",
       "uploader": {
         "dropText": "Letakkan PDF Anda di sini atau klik untuk mengunggah",
-        "hint": "Ukuran file maksimum: 20 MB · File Anda diproses dengan aman",
+        "hint": "Ukuran file maksimum: 20 MB · File Anda diproses dengan aman",
         "button": "Tambah Tanda Air",
         "converting": "Menambahkan tanda air…",
         "downloadReady": "Selesai! PDF bertanda air Anda sudah siap.",
         "download": "Unduh PDF",
         "errorGeneric": "Terjadi kesalahan. Silakan coba lagi.",
         "errorFileType": "Silakan pilih file PDF.",
-        "errorTooLarge": "File itu terlalu besar. Ukuran maksimum adalah 20 MB."
+        "errorTooLarge": "File itu terlalu besar. Ukuran maksimum adalah 20 MB."
       },
       "howTo": {
         "heading": "Cara Menambahkan Tanda Air ke PDF secara Gratis",
@@ -2797,8 +2797,8 @@
             "a": "Tidak. PDFConvertMe berjalan di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
           },
           {
-            "q": "Apakah ada batas ukuran berkas?",
-            "a": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+            "q": "Apakah ada batas ukuran file?",
+            "a": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
             "q": "Bisakah saya memilih teks tanda air?",
@@ -2816,11 +2816,11 @@
       },
       "benefits": {
         "heading": "Mengapa memakai PDFConvertMe",
-        "intro": "Alat gratis Tanda Air PDF kami membubuhkan tanda air teks diagonal di setiap halaman PDF Anda — dalam hitungan detik, langsung di peramban, tanpa memasang apa pun dan tanpa membagikan berkas Anda.",
+        "intro": "Alat gratis Tanda Air PDF kami membubuhkan tanda air teks diagonal di setiap halaman PDF Anda — dalam hitungan detik, langsung di peramban, tanpa memasang apa pun dan tanpa membagikan file Anda.",
         "items": [
           {
             "title": "Privat dan aman",
-            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau berkas Anda."
+            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau file Anda."
           },
           {
             "title": "Cepat dan akurat",
@@ -2853,7 +2853,7 @@
           },
           {
             "title": "Status dan versi",
-            "text": "Tandai berkas sebagai DRAF, FINAL, atau DISETUJUI, atau dengan tanggal, agar tidak membingungkan."
+            "text": "Tandai file sebagai DRAF, FINAL, atau DISETUJUI, atau dengan tanggal, agar tidak membingungkan."
           },
           {
             "title": "Hak cipta dan kepemilikan",
@@ -2873,12 +2873,12 @@
             "text": "Teks ditempatkan secara diagonal di tengah setiap halaman, dengan warna abu-abu muda dan semitransparan, agar konten di bawahnya tetap terbaca."
           },
           {
-            "title": "Ukuran berkas",
-            "text": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+            "title": "Ukuran file",
+            "text": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
-            "title": "Berkas Anda dihapus",
-            "text": "Berkas yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+            "title": "File Anda dihapus",
+            "text": "File yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
           }
         ]
       }
@@ -2891,14 +2891,14 @@
       "subtitle": "Tambahkan nomor halaman di bagian bawah setiap halaman PDF dalam hitungan detik – gratis, online, dan aman.",
       "uploader": {
         "dropText": "Letakkan PDF Anda di sini atau klik untuk mengunggah",
-        "hint": "Ukuran file maksimum: 20 MB · File Anda diproses dengan aman",
+        "hint": "Ukuran file maksimum: 20 MB · File Anda diproses dengan aman",
         "button": "Tambah Nomor Halaman",
         "converting": "Menambahkan nomor halaman…",
         "downloadReady": "Selesai! PDF bernomor Anda sudah siap.",
         "download": "Unduh PDF",
         "errorGeneric": "Terjadi kesalahan. Silakan coba lagi.",
         "errorFileType": "Silakan pilih file PDF.",
-        "errorTooLarge": "File itu terlalu besar. Ukuran maksimum adalah 20 MB."
+        "errorTooLarge": "File itu terlalu besar. Ukuran maksimum adalah 20 MB."
       },
       "howTo": {
         "heading": "Cara Menambahkan Nomor Halaman ke PDF secara Gratis",
@@ -2945,8 +2945,8 @@
             "a": "Tidak. PDFConvertMe berjalan di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
           },
           {
-            "q": "Apakah ada batas ukuran berkas?",
-            "a": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+            "q": "Apakah ada batas ukuran file?",
+            "a": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
             "q": "Seperti apa nomor halamannya?",
@@ -2964,11 +2964,11 @@
       },
       "benefits": {
         "heading": "Mengapa memakai PDFConvertMe",
-        "intro": "Alat gratis Tambah Nomor Halaman kami menaruh nomor halaman rapi di bagian bawah setiap halaman PDF Anda — dalam hitungan detik, langsung di peramban, tanpa memasang apa pun dan tanpa membagikan berkas Anda.",
+        "intro": "Alat gratis Tambah Nomor Halaman kami menaruh nomor halaman rapi di bagian bawah setiap halaman PDF Anda — dalam hitungan detik, langsung di peramban, tanpa memasang apa pun dan tanpa membagikan file Anda.",
         "items": [
           {
             "title": "Privat dan aman",
-            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau berkas Anda."
+            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau file Anda."
           },
           {
             "title": "Cepat dan akurat",
@@ -3021,12 +3021,12 @@
             "text": "Tiap halaman mendapat nomor di tengah bagian bawah, ditampilkan sebagai posisi halaman dari total — misalnya 3 / 12."
           },
           {
-            "title": "Ukuran berkas",
-            "text": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+            "title": "Ukuran file",
+            "text": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
-            "title": "Berkas Anda dihapus",
-            "text": "Berkas yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+            "title": "File Anda dihapus",
+            "text": "File yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
           }
         ]
       }
@@ -3039,14 +3039,14 @@
       "subtitle": "Ubah setiap halaman PDF Anda menjadi gambar JPG berkualitas tinggi dalam hitungan detik: gratis, online, dan aman.",
       "uploader": {
         "dropText": "Letakkan PDF Anda di sini atau klik untuk mengunggah",
-        "hint": "Ukuran file maksimum: 20 MB · File Anda diproses dengan aman",
+        "hint": "Ukuran file maksimum: 20 MB · File Anda diproses dengan aman",
         "button": "Konversi ke JPG",
         "converting": "Mengonversi PDF Anda ke JPG…",
         "downloadReady": "Selesai! Gambar JPG Anda (ZIP) sudah siap.",
         "download": "Unduh ZIP",
         "errorGeneric": "Terjadi kesalahan. Silakan coba lagi.",
         "errorFileType": "Silakan pilih file PDF.",
-        "errorTooLarge": "File itu terlalu besar. Ukuran maksimum adalah 20 MB."
+        "errorTooLarge": "File itu terlalu besar. Ukuran maksimum adalah 20 MB."
       },
       "howTo": {
         "heading": "Cara Mengonversi PDF ke JPG Gratis",
@@ -3074,7 +3074,7 @@
           },
           {
             "q": "Format dan struktur apa yang saya dapat?",
-            "a": "Anda mendapat berkas ZIP dengan satu JPG per halaman, dinamai dalam urutan halaman (page-1.jpg, page-2.jpg, dan seterusnya)."
+            "a": "Anda mendapat file ZIP dengan satu JPG per halaman, dinamai dalam urutan halaman (page-1.jpg, page-2.jpg, dan seterusnya)."
           },
           {
             "q": "Apakah satu gambar per halaman?",
@@ -3097,18 +3097,18 @@
             "a": "Tidak. PDFConvertMe berjalan di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
           },
           {
-            "q": "Apakah ada batas ukuran berkas?",
-            "a": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+            "q": "Apakah ada batas ukuran file?",
+            "a": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           }
         ]
       },
       "benefits": {
         "heading": "Mengapa memakai PDFConvertMe",
-        "intro": "Konverter PDF ke JPG gratis kami merender setiap halaman PDF Anda menjadi gambar JPG yang tajam dan mengembalikannya sebagai ZIP, dalam hitungan detik, langsung di peramban, tanpa memasang apa pun dan tanpa membagikan berkas Anda.",
+        "intro": "Konverter PDF ke JPG gratis kami merender setiap halaman PDF Anda menjadi gambar JPG yang tajam dan mengembalikannya sebagai ZIP, dalam hitungan detik, langsung di peramban, tanpa memasang apa pun dan tanpa membagikan file Anda.",
         "items": [
           {
             "title": "Privat dan aman",
-            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau berkas Anda."
+            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau file Anda."
           },
           {
             "title": "Cepat dan akurat",
@@ -3162,15 +3162,15 @@
           },
           {
             "title": "Satu gambar per halaman",
-            "text": "Setiap halaman menjadi JPG tersendiri, dikirim bersama dalam satu berkas ZIP."
+            "text": "Setiap halaman menjadi JPG tersendiri, dikirim bersama dalam satu file ZIP."
           },
           {
-            "title": "Ukuran berkas",
-            "text": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+            "title": "Ukuran file",
+            "text": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
-            "title": "Berkas Anda dihapus",
-            "text": "Berkas yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+            "title": "File Anda dihapus",
+            "text": "File yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
           }
         ]
       }
@@ -3183,14 +3183,14 @@
       "subtitle": "Ubah setiap halaman PDF Anda menjadi gambar PNG tajam tanpa kehilangan kualitas dalam hitungan detik: gratis, online, dan aman.",
       "uploader": {
         "dropText": "Letakkan PDF Anda di sini atau klik untuk mengunggah",
-        "hint": "Ukuran file maksimum: 20 MB · File Anda diproses dengan aman",
+        "hint": "Ukuran file maksimum: 20 MB · File Anda diproses dengan aman",
         "button": "Konversi ke PNG",
         "converting": "Mengonversi PDF Anda ke PNG…",
         "downloadReady": "Selesai! Gambar PNG Anda (ZIP) sudah siap.",
         "download": "Unduh ZIP",
         "errorGeneric": "Terjadi kesalahan. Silakan coba lagi.",
         "errorFileType": "Silakan pilih file PDF.",
-        "errorTooLarge": "File itu terlalu besar. Ukuran maksimum adalah 20 MB."
+        "errorTooLarge": "File itu terlalu besar. Ukuran maksimum adalah 20 MB."
       },
       "howTo": {
         "heading": "Cara Mengonversi PDF ke PNG Gratis",
@@ -3218,7 +3218,7 @@
           },
           {
             "q": "Format dan struktur apa yang saya dapat?",
-            "a": "Anda mendapat berkas ZIP dengan satu PNG per halaman, dinamai dalam urutan halaman (page-1.png, page-2.png, dan seterusnya)."
+            "a": "Anda mendapat file ZIP dengan satu PNG per halaman, dinamai dalam urutan halaman (page-1.png, page-2.png, dan seterusnya)."
           },
           {
             "q": "Apakah satu gambar per halaman?",
@@ -3241,18 +3241,18 @@
             "a": "Tidak. PDFConvertMe berjalan di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
           },
           {
-            "q": "Apakah ada batas ukuran berkas?",
-            "a": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+            "q": "Apakah ada batas ukuran file?",
+            "a": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           }
         ]
       },
       "benefits": {
         "heading": "Mengapa memakai PDFConvertMe",
-        "intro": "Konverter PDF ke PNG gratis kami merender setiap halaman PDF Anda menjadi gambar PNG tajam tanpa kehilangan kualitas dan mengembalikannya sebagai ZIP, dalam hitungan detik, langsung di peramban, tanpa memasang apa pun dan tanpa membagikan berkas Anda.",
+        "intro": "Konverter PDF ke PNG gratis kami merender setiap halaman PDF Anda menjadi gambar PNG tajam tanpa kehilangan kualitas dan mengembalikannya sebagai ZIP, dalam hitungan detik, langsung di peramban, tanpa memasang apa pun dan tanpa membagikan file Anda.",
         "items": [
           {
             "title": "Privat dan aman",
-            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau berkas Anda."
+            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau file Anda."
           },
           {
             "title": "Cepat dan akurat",
@@ -3302,19 +3302,19 @@
         "items": [
           {
             "title": "Kualitas tanpa kehilangan",
-            "text": "PNG tanpa kehilangan kualitas, jadi teks dan garis tetap tajam. Berkasnya lebih besar dari JPG — untuk halaman penuh foto, PDF ke JPG bisa lebih kecil."
+            "text": "PNG tanpa kehilangan kualitas, jadi teks dan garis tetap tajam. Filenya lebih besar dari JPG — untuk halaman penuh foto, PDF ke JPG bisa lebih kecil."
           },
           {
             "title": "Satu gambar per halaman",
-            "text": "Setiap halaman menjadi PNG tersendiri, dikirim bersama dalam satu berkas ZIP."
+            "text": "Setiap halaman menjadi PNG tersendiri, dikirim bersama dalam satu file ZIP."
           },
           {
-            "title": "Ukuran berkas",
-            "text": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+            "title": "Ukuran file",
+            "text": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
-            "title": "Berkas Anda dihapus",
-            "text": "Berkas yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+            "title": "File Anda dihapus",
+            "text": "File yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
           }
         ]
       }
@@ -3327,14 +3327,14 @@
       "subtitle": "Tarik foto dan grafik asli yang tertanam di PDF dalam hitungan detik: gratis, online, dan aman.",
       "uploader": {
         "dropText": "Letakkan PDF Anda di sini atau klik untuk mengunggah",
-        "hint": "Ukuran file maksimum: 20 MB · File Anda diproses dengan aman",
+        "hint": "Ukuran file maksimum: 20 MB · File Anda diproses dengan aman",
         "button": "Ekstrak gambar",
         "converting": "Mengekstrak gambar…",
         "downloadReady": "Selesai! Gambar hasil ekstrak Anda (ZIP) sudah siap.",
         "download": "Unduh ZIP",
         "errorGeneric": "Terjadi kesalahan. Silakan coba lagi.",
         "errorFileType": "Silakan pilih file PDF.",
-        "errorTooLarge": "File itu terlalu besar. Ukuran maksimum adalah 20 MB."
+        "errorTooLarge": "File itu terlalu besar. Ukuran maksimum adalah 20 MB."
       },
       "howTo": {
         "heading": "Cara Mengekstrak Gambar dari PDF Gratis",
@@ -3358,7 +3358,7 @@
         "items": [
           {
             "q": "Bagaimana cara mengekstrak gambar dari PDF?",
-            "a": "Unggah PDF Anda di atas, klik “Ekstrak gambar”, dan unduh ZIP: berisi gambar yang tertanam di berkas. Seluruh proses hanya beberapa detik."
+            "a": "Unggah PDF Anda di atas, klik “Ekstrak gambar”, dan unduh ZIP: berisi gambar yang tertanam di file. Seluruh proses hanya beberapa detik."
           },
           {
             "q": "Apa bedanya dengan PDF ke JPG?",
@@ -3385,18 +3385,18 @@
             "a": "Tidak. PDFConvertMe berjalan di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
           },
           {
-            "q": "Apakah ada batas ukuran berkas?",
-            "a": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+            "q": "Apakah ada batas ukuran file?",
+            "a": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           }
         ]
       },
       "benefits": {
         "heading": "Mengapa memakai PDFConvertMe",
-        "intro": "Ekstraktor gambar gratis kami menarik foto dan grafik asli yang tertanam di PDF Anda — bukan tangkapan halaman, melainkan gambar aslinya — dan mengembalikannya sebagai ZIP, dalam hitungan detik, langsung di peramban, tanpa memasang apa pun dan tanpa membagikan berkas Anda.",
+        "intro": "Ekstraktor gambar gratis kami menarik foto dan grafik asli yang tertanam di PDF Anda — bukan tangkapan halaman, melainkan gambar aslinya — dan mengembalikannya sebagai ZIP, dalam hitungan detik, langsung di peramban, tanpa memasang apa pun dan tanpa membagikan file Anda.",
         "items": [
           {
             "title": "Privat dan aman",
-            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau berkas Anda."
+            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau file Anda."
           },
           {
             "title": "Cepat dan akurat",
@@ -3450,15 +3450,15 @@
           },
           {
             "title": "Format asli",
-            "text": "Foto biasanya keluar sebagai JPG dan grafik sebagai PNG, sesuai cara penyimpanannya di berkas."
+            "text": "Foto biasanya keluar sebagai JPG dan grafik sebagai PNG, sesuai cara penyimpanannya di file."
           },
           {
-            "title": "Ukuran berkas",
-            "text": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+            "title": "Ukuran file",
+            "text": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
-            "title": "Berkas Anda dihapus",
-            "text": "Berkas yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+            "title": "File Anda dihapus",
+            "text": "File yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
           }
         ]
       }
@@ -3472,14 +3472,14 @@
       "paramPlaceholder": "Pilih kata sandi",
       "uploader": {
         "dropText": "Letakkan PDF Anda di sini atau klik untuk mengunggah",
-        "hint": "Ukuran file maksimum: 20 MB · File Anda diproses dengan aman",
+        "hint": "Ukuran file maksimum: 20 MB · File Anda diproses dengan aman",
         "button": "Lindungi PDF",
         "converting": "Melindungi PDF Anda…",
         "downloadReady": "Selesai! PDF Anda yang dilindungi kata sandi sudah siap.",
         "download": "Unduh PDF",
         "errorGeneric": "Terjadi kesalahan. Silakan coba lagi.",
         "errorFileType": "Silakan pilih file PDF.",
-        "errorTooLarge": "File itu terlalu besar. Ukuran maksimum adalah 20 MB."
+        "errorTooLarge": "File itu terlalu besar. Ukuran maksimum adalah 20 MB."
       },
       "howTo": {
         "heading": "Cara Melindungi PDF dengan Kata Sandi Gratis",
@@ -3490,7 +3490,7 @@
           },
           {
             "title": "Atur kata sandi",
-            "text": "Ketik kata sandi yang ingin Anda pakai, lalu klik “Lindungi PDF”. Berkas Anda dienkripsi dalam hitungan detik."
+            "text": "Ketik kata sandi yang ingin Anda pakai, lalu klik “Lindungi PDF”. File Anda dienkripsi dalam hitungan detik."
           },
           {
             "title": "Unduh",
@@ -3503,7 +3503,7 @@
         "items": [
           {
             "q": "Bagaimana cara melindungi PDF dengan kata sandi?",
-            "a": "Unggah PDF Anda di atas, ketik kata sandi yang ingin dipakai, klik “Lindungi PDF”, dan unduh berkas terenkripsi. Seluruh proses hanya beberapa detik."
+            "a": "Unggah PDF Anda di atas, ketik kata sandi yang ingin dipakai, klik “Lindungi PDF”, dan unduh file terenkripsi. Seluruh proses hanya beberapa detik."
           },
           {
             "q": "Apa fungsi kata sandi?",
@@ -3511,11 +3511,11 @@
           },
           {
             "q": "Bagaimana jika saya lupa kata sandi?",
-            "a": "Kami tidak menyimpan kata sandi Anda, jadi kata sandi yang lupa tidak bisa dipulihkan dan berkas tidak bisa dibuka. Selalu simpan salinannya di tempat aman."
+            "a": "Kami tidak menyimpan kata sandi Anda, jadi kata sandi yang lupa tidak bisa dipulihkan dan file tidak bisa dibuka. Selalu simpan salinannya di tempat aman."
           },
           {
             "q": "Apakah kata sandi saya dikirim dengan aman?",
-            "a": "Ya. Kata sandi dikirim lewat koneksi terenkripsi dan hanya dipakai untuk melindungi berkas Anda: tidak pernah disimpan atau dicatat."
+            "a": "Ya. Kata sandi dikirim lewat koneksi terenkripsi dan hanya dipakai untuk melindungi file Anda: tidak pernah disimpan atau dicatat."
           },
           {
             "q": "Bisakah saya melindungi PDF yang sudah berkata sandi?",
@@ -3523,15 +3523,15 @@
           },
           {
             "q": "Apakah melindungi PDF mengubah isinya?",
-            "a": "Tidak. Halaman, teks, dan gambar tetap persis sama: satu-satunya perubahan adalah kini dibutuhkan kata sandi untuk membuka berkas."
+            "a": "Tidak. Halaman, teks, dan gambar tetap persis sama: satu-satunya perubahan adalah kini dibutuhkan kata sandi untuk membuka file."
           },
           {
             "q": "Apakah saya perlu memasang sesuatu atau mendaftar?",
             "a": "Tidak. PDFConvertMe berjalan di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
           },
           {
-            "q": "Apakah ada batas ukuran berkas?",
-            "a": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+            "q": "Apakah ada batas ukuran file?",
+            "a": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           }
         ]
       },
@@ -3541,7 +3541,7 @@
         "items": [
           {
             "title": "Privat dan aman",
-            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau berkas Anda."
+            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau file Anda."
           },
           {
             "title": "Cepat dan akurat",
@@ -3562,15 +3562,15 @@
         "items": [
           {
             "title": "Dokumen rahasia",
-            "text": "Kunci kontrak, laporan, atau berkas internal agar hanya orang berwenang yang bisa membukanya."
+            "text": "Kunci kontrak, laporan, atau file internal agar hanya orang berwenang yang bisa membukanya."
           },
           {
-            "title": "Berkas pribadi dan keuangan",
+            "title": "File pribadi dan keuangan",
             "text": "Lindungi rekening koran, slip gaji, identitas, atau catatan medis sebelum disimpan atau dikirim."
           },
           {
             "title": "Berbagi lewat email",
-            "text": "Tambahkan kata sandi sebelum mengirim berkas sensitif lewat email, lalu bagikan kata sandinya terpisah."
+            "text": "Tambahkan kata sandi sebelum mengirim file sensitif lewat email, lalu bagikan kata sandinya terpisah."
           },
           {
             "title": "Privasi dan kepatuhan",
@@ -3582,7 +3582,7 @@
           },
           {
             "title": "Perangkat bersama",
-            "text": "Jaga berkas tetap privat bahkan di komputer yang bisa diakses orang lain."
+            "text": "Jaga file tetap privat bahkan di komputer yang bisa diakses orang lain."
           }
         ]
       },
@@ -3591,19 +3591,19 @@
         "items": [
           {
             "title": "Ingat kata sandi Anda",
-            "text": "Kami tidak pernah menyimpan kata sandi Anda, jadi jika lupa, berkas tidak bisa dibuka atau dipulihkan. Simpan di tempat aman."
+            "text": "Kami tidak pernah menyimpan kata sandi Anda, jadi jika lupa, file tidak bisa dibuka atau dipulihkan. Simpan di tempat aman."
           },
           {
             "title": "Bagikan kata sandi terpisah",
-            "text": "Untuk proteksi nyata, kirim kata sandi lewat jalur berbeda dari berkasnya."
+            "text": "Untuk proteksi nyata, kirim kata sandi lewat jalur berbeda dari filenya."
           },
           {
-            "title": "Ukuran berkas",
-            "text": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+            "title": "Ukuran file",
+            "text": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
-            "title": "Berkas Anda dihapus",
-            "text": "Berkas yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+            "title": "File Anda dihapus",
+            "text": "File yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
           }
         ]
       }
@@ -3617,14 +3617,14 @@
       "paramPlaceholder": "Masukkan kata sandi PDF",
       "uploader": {
         "dropText": "Letakkan PDF Anda di sini atau klik untuk mengunggah",
-        "hint": "Ukuran file maksimum: 20 MB · File Anda diproses dengan aman",
+        "hint": "Ukuran file maksimum: 20 MB · File Anda diproses dengan aman",
         "button": "Buka Kunci PDF",
         "converting": "Membuka kunci PDF Anda…",
         "downloadReady": "Selesai! PDF Anda yang sudah terbuka kuncinya sudah siap.",
         "download": "Unduh PDF",
         "errorGeneric": "Terjadi kesalahan. Silakan coba lagi.",
         "errorFileType": "Silakan pilih file PDF.",
-        "errorTooLarge": "File itu terlalu besar. Ukuran maksimum adalah 20 MB."
+        "errorTooLarge": "File itu terlalu besar. Ukuran maksimum adalah 20 MB."
       },
       "howTo": {
         "heading": "Cara Membuka Kunci PDF Gratis",
@@ -3648,23 +3648,23 @@
         "items": [
           {
             "q": "Bagaimana cara membuka kunci PDF?",
-            "a": "Unggah PDF terlindungi di atas, masukkan kata sandinya saat ini, klik “Buka Kunci PDF”, dan unduh berkas yang sudah terbuka. Seluruh proses hanya beberapa detik."
+            "a": "Unggah PDF terlindungi di atas, masukkan kata sandinya saat ini, klik “Buka Kunci PDF”, dan unduh file yang sudah terbuka. Seluruh proses hanya beberapa detik."
           },
           {
             "q": "Apakah saya perlu tahu kata sandinya?",
-            "a": "Ya. Anda harus memasukkan kata sandi PDF saat ini. Alat ini menghapus kata sandi yang sudah Anda miliki: alat ini tidak bisa membuka berkas yang tak bisa Anda akses."
+            "a": "Ya. Anda harus memasukkan kata sandi PDF saat ini. Alat ini menghapus kata sandi yang sudah Anda miliki: alat ini tidak bisa membuka file yang tak bisa Anda akses."
           },
           {
             "q": "Bisakah Anda menghapus kata sandi yang tidak saya ketahui?",
-            "a": "Tidak. Kami tidak membobol, menebak, atau melewati kata sandi. Jika Anda sendiri tak bisa membuka berkasnya, berkas itu tak bisa dibuka kuncinya di sini."
+            "a": "Tidak. Kami tidak membobol, menebak, atau melewati kata sandi. Jika Anda sendiri tak bisa membuka filenya, file itu tak bisa dibuka kuncinya di sini."
           },
           {
             "q": "Apa sebenarnya yang dilakukan buka kunci?",
-            "a": "Ia mendekripsi PDF dengan kata sandi Anda dan menyimpan salinan baru tanpa enkripsi, sehingga berkas selanjutnya terbuka tanpa kata sandi apa pun."
+            "a": "Ia mendekripsi PDF dengan kata sandi Anda dan menyimpan salinan baru tanpa enkripsi, sehingga file selanjutnya terbuka tanpa kata sandi apa pun."
           },
           {
             "q": "Apakah aman dan legal?",
-            "a": "Membuka kunci aman untuk berkas yang Anda miliki atau boleh Anda akses. Hapus proteksi hanya dari dokumen yang menjadi hak Anda."
+            "a": "Membuka kunci aman untuk file yang Anda miliki atau boleh Anda akses. Hapus proteksi hanya dari dokumen yang menjadi hak Anda."
           },
           {
             "q": "Apakah buka kunci mengubah isinya?",
@@ -3675,18 +3675,18 @@
             "a": "Tidak. PDFConvertMe berjalan di peramban Anda — tidak ada yang perlu diunduh atau dipasang, dan tidak perlu akun atau pendaftaran."
           },
           {
-            "q": "Apakah ada batas ukuran berkas?",
-            "a": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+            "q": "Apakah ada batas ukuran file?",
+            "a": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           }
         ]
       },
       "benefits": {
         "heading": "Mengapa memakai PDFConvertMe",
-        "intro": "Alat gratis Buka Kunci PDF kami menghapus kata sandi dari dokumen yang sudah bisa Anda buka, agar tak perlu mengetiknya setiap kali, dalam hitungan detik, langsung di peramban, tanpa memasang apa pun dan tanpa membagikan berkas Anda.",
+        "intro": "Alat gratis Buka Kunci PDF kami menghapus kata sandi dari dokumen yang sudah bisa Anda buka, agar tak perlu mengetiknya setiap kali, dalam hitungan detik, langsung di peramban, tanpa memasang apa pun dan tanpa membagikan file Anda.",
         "items": [
           {
             "title": "Privat dan aman",
-            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau berkas Anda."
+            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau file Anda."
           },
           {
             "title": "Cepat dan akurat",
@@ -3707,7 +3707,7 @@
         "items": [
           {
             "title": "Berhenti mengetik ulang kata sandi",
-            "text": "Hapus kata sandi dari berkas yang sering Anda buka agar tak perlu mengetiknya tiap kali."
+            "text": "Hapus kata sandi dari file yang sering Anda buka agar tak perlu mengetiknya tiap kali."
           },
           {
             "title": "Sebelum mengedit atau menggabungkan",
@@ -3715,7 +3715,7 @@
           },
           {
             "title": "Mencetak",
-            "text": "Hapus kata sandi agar berkas tercetak tanpa prompt tiap kali."
+            "text": "Hapus kata sandi agar file tercetak tanpa prompt tiap kali."
           },
           {
             "title": "Pengarsipan",
@@ -3723,7 +3723,7 @@
           },
           {
             "title": "Berbagi dengan tim",
-            "text": "Lepas kata sandi dari berkas yang memang boleh dilihat seluruh tim Anda."
+            "text": "Lepas kata sandi dari file yang memang boleh dilihat seluruh tim Anda."
           },
           {
             "title": "Merapikan unduhan",
@@ -3736,19 +3736,19 @@
         "items": [
           {
             "title": "Anda perlu kata sandinya",
-            "text": "Alat ini menghapus kata sandi yang sudah Anda ketahui. Alat ini tidak membobol atau melewati kata sandi pada berkas yang tak bisa Anda buka."
+            "text": "Alat ini menghapus kata sandi yang sudah Anda ketahui. Alat ini tidak membobol atau melewati kata sandi pada file yang tak bisa Anda buka."
           },
           {
-            "title": "Hanya berkas milik Anda",
+            "title": "Hanya file milik Anda",
             "text": "Hapus proteksi hanya dari dokumen yang Anda miliki atau yang boleh Anda buka kuncinya."
           },
           {
-            "title": "Ukuran berkas",
-            "text": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+            "title": "Ukuran file",
+            "text": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
-            "title": "Berkas Anda dihapus",
-            "text": "Berkas yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+            "title": "File Anda dihapus",
+            "text": "File yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
           }
         ]
       }
@@ -3761,14 +3761,14 @@
       "subtitle": "Perkecil PDF Anda di bawah 100 KB untuk formulir dan email, dengan penurunan kualitas sesedikit mungkin.",
       "uploader": {
         "dropText": "Letakkan PDF Anda di sini atau klik untuk mengunggah",
-        "hint": "Ukuran file maksimum: 20 MB · File Anda diproses dengan aman",
+        "hint": "Ukuran file maksimum: 20 MB · File Anda diproses dengan aman",
         "button": "Kompres PDF",
         "converting": "Mengompres PDF Anda…",
         "downloadReady": "Selesai! PDF terkompresi Anda sudah siap.",
         "download": "Unduh PDF",
         "errorGeneric": "Terjadi kesalahan saat mengompres. Silakan coba lagi.",
         "errorFileType": "Silakan pilih file PDF.",
-        "errorTooLarge": "File itu terlalu besar. Ukuran maksimum adalah 20 MB.",
+        "errorTooLarge": "File itu terlalu besar. Ukuran maksimum adalah 20 MB.",
         "missed": "Ini ukuran terkecil yang bisa kami buat, tetapi masih lebih dari 100 KB. Coba hapus halaman atau pisahkan PDF."
       },
       "howTo": {
@@ -3800,12 +3800,12 @@
             "text": "Jika PDF Anda sudah di bawah 100 KB, Anda menerimanya kembali tanpa perubahan."
           },
           {
-            "title": "Ukuran berkas",
-            "text": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+            "title": "Ukuran file",
+            "text": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
-            "title": "Berkas Anda dihapus",
-            "text": "Berkas yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+            "title": "File Anda dihapus",
+            "text": "File yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
           }
         ]
       },
@@ -3826,7 +3826,7 @@
           },
           {
             "q": "Bagaimana jika PDF saya masih lebih dari 100 KB?",
-            "a": "Hapus halaman yang tidak diperlukan, atau pisahkan PDF dan unggah bagiannya satu per satu. Memindai hitam putih atau pada 150 DPI juga menghasilkan berkas yang jauh lebih kecil."
+            "a": "Hapus halaman yang tidak diperlukan, atau pisahkan PDF dan unggah bagiannya satu per satu. Memindai hitam putih atau pada 150 DPI juga menghasilkan file yang jauh lebih kecil."
           },
           {
             "q": "Apakah kompresor PDF gratis?",
@@ -3837,11 +3837,11 @@
             "a": "File Anda dikirim melalui koneksi terenkripsi (SSL) dan diproses secara otomatis tanpa ditinjau oleh siapa pun. File yang diunggah dihapus dari server kami secara otomatis dalam beberapa jam."
           },
           {
-            "q": "Apakah ada batas ukuran berkas?",
-            "a": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+            "q": "Apakah ada batas ukuran file?",
+            "a": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
-            "q": "Apakah kompresi mengubah berkas asli saya?",
+            "q": "Apakah kompresi mengubah file asli saya?",
             "a": "Tidak. Anda tetap punya aslinya — kompresi hanya memengaruhi salinan baru yang Anda unduh, jadi tidak ada yang perlu dibatalkan."
           }
         ]
@@ -3855,14 +3855,14 @@
       "subtitle": "Perkecil PDF Anda di bawah 200 KB untuk formulir dan email, dengan penurunan kualitas sesedikit mungkin.",
       "uploader": {
         "dropText": "Letakkan PDF Anda di sini atau klik untuk mengunggah",
-        "hint": "Ukuran file maksimum: 20 MB · File Anda diproses dengan aman",
+        "hint": "Ukuran file maksimum: 20 MB · File Anda diproses dengan aman",
         "button": "Kompres PDF",
         "converting": "Mengompres PDF Anda…",
         "downloadReady": "Selesai! PDF terkompresi Anda sudah siap.",
         "download": "Unduh PDF",
         "errorGeneric": "Terjadi kesalahan saat mengompres. Silakan coba lagi.",
         "errorFileType": "Silakan pilih file PDF.",
-        "errorTooLarge": "File itu terlalu besar. Ukuran maksimum adalah 20 MB.",
+        "errorTooLarge": "File itu terlalu besar. Ukuran maksimum adalah 20 MB.",
         "missed": "Ini ukuran terkecil yang bisa kami buat, tetapi masih lebih dari 200 KB. Coba hapus halaman atau pisahkan PDF."
       },
       "howTo": {
@@ -3887,19 +3887,19 @@
         "items": [
           {
             "title": "Kapan memilih 200 KB",
-            "text": "Paling cocok untuk satu atau dua halaman, seperti CV, ijazah, atau formulir bertanda tangan. Pilih ini daripada 100 KB jika formulir mengizinkannya."
+            "text": "Paling cocok untuk satu atau dua halaman, seperti CV, ijazah, atau formulir bertanda tangan. Pilih ini daripada 100 KB jika formulir mengizinkannya."
           },
           {
             "title": "Sudah cukup kecil?",
             "text": "Jika PDF Anda sudah di bawah 200 KB, Anda menerimanya kembali tanpa perubahan."
           },
           {
-            "title": "Ukuran berkas",
-            "text": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+            "title": "Ukuran file",
+            "text": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
-            "title": "Berkas Anda dihapus",
-            "text": "Berkas yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+            "title": "File Anda dihapus",
+            "text": "File yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
           }
         ]
       },
@@ -3920,7 +3920,7 @@
           },
           {
             "q": "Bagaimana jika PDF saya masih lebih dari 200 KB?",
-            "a": "Hapus halaman yang tidak diperlukan, atau pisahkan PDF dan unggah bagiannya satu per satu. Memindai hitam putih atau pada 150 DPI juga menghasilkan berkas yang jauh lebih kecil."
+            "a": "Hapus halaman yang tidak diperlukan, atau pisahkan PDF dan unggah bagiannya satu per satu. Memindai hitam putih atau pada 150 DPI juga menghasilkan file yang jauh lebih kecil."
           },
           {
             "q": "Apakah kompresor PDF gratis?",
@@ -3931,11 +3931,11 @@
             "a": "File Anda dikirim melalui koneksi terenkripsi (SSL) dan diproses secara otomatis tanpa ditinjau oleh siapa pun. File yang diunggah dihapus dari server kami secara otomatis dalam beberapa jam."
           },
           {
-            "q": "Apakah ada batas ukuran berkas?",
-            "a": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+            "q": "Apakah ada batas ukuran file?",
+            "a": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
-            "q": "Apakah kompresi mengubah berkas asli saya?",
+            "q": "Apakah kompresi mengubah file asli saya?",
             "a": "Tidak. Anda tetap punya aslinya — kompresi hanya memengaruhi salinan baru yang Anda unduh, jadi tidak ada yang perlu dibatalkan."
           }
         ]
@@ -3949,14 +3949,14 @@
       "subtitle": "Perkecil PDF Anda di bawah 1 MB untuk formulir dan email, dengan penurunan kualitas sesedikit mungkin.",
       "uploader": {
         "dropText": "Letakkan PDF Anda di sini atau klik untuk mengunggah",
-        "hint": "Ukuran file maksimum: 20 MB · File Anda diproses dengan aman",
+        "hint": "Ukuran file maksimum: 20 MB · File Anda diproses dengan aman",
         "button": "Kompres PDF",
         "converting": "Mengompres PDF Anda…",
         "downloadReady": "Selesai! PDF terkompresi Anda sudah siap.",
         "download": "Unduh PDF",
         "errorGeneric": "Terjadi kesalahan saat mengompres. Silakan coba lagi.",
         "errorFileType": "Silakan pilih file PDF.",
-        "errorTooLarge": "File itu terlalu besar. Ukuran maksimum adalah 20 MB.",
+        "errorTooLarge": "File itu terlalu besar. Ukuran maksimum adalah 20 MB.",
         "missed": "Ini ukuran terkecil yang bisa kami buat, tetapi masih lebih dari 1 MB. Coba hapus halaman atau pisahkan PDF."
       },
       "howTo": {
@@ -3988,12 +3988,12 @@
             "text": "Jika PDF Anda sudah di bawah 1 MB, Anda menerimanya kembali tanpa perubahan."
           },
           {
-            "title": "Ukuran berkas",
-            "text": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+            "title": "Ukuran file",
+            "text": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
-            "title": "Berkas Anda dihapus",
-            "text": "Berkas yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+            "title": "File Anda dihapus",
+            "text": "File yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
           }
         ]
       },
@@ -4014,7 +4014,7 @@
           },
           {
             "q": "Bagaimana jika PDF saya masih lebih dari 1 MB?",
-            "a": "Hapus halaman yang tidak diperlukan, atau pisahkan PDF dan unggah bagiannya satu per satu. Memindai hitam putih atau pada 150 DPI juga menghasilkan berkas yang jauh lebih kecil."
+            "a": "Hapus halaman yang tidak diperlukan, atau pisahkan PDF dan unggah bagiannya satu per satu. Memindai hitam putih atau pada 150 DPI juga menghasilkan file yang jauh lebih kecil."
           },
           {
             "q": "Apakah kompresor PDF gratis?",
@@ -4025,11 +4025,11 @@
             "a": "File Anda dikirim melalui koneksi terenkripsi (SSL) dan diproses secara otomatis tanpa ditinjau oleh siapa pun. File yang diunggah dihapus dari server kami secara otomatis dalam beberapa jam."
           },
           {
-            "q": "Apakah ada batas ukuran berkas?",
-            "a": "Setiap berkas bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
+            "q": "Apakah ada batas ukuran file?",
+            "a": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
-            "q": "Apakah kompresi mengubah berkas asli saya?",
+            "q": "Apakah kompresi mengubah file asli saya?",
             "a": "Tidak. Anda tetap punya aslinya — kompresi hanya memengaruhi salinan baru yang Anda unduh, jadi tidak ada yang perlu dibatalkan."
           }
         ]

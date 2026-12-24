@@ -242,7 +242,7 @@
       ],
       "heroUploader": {
         "dropText": "Upuść tutaj plik PDF lub obraz albo kliknij, aby wybrać",
-        "hint": "PDF, JPG, PNG, Markdown lub TXT · do 20 MB",
+        "hint": "PDF, JPG, PNG, Markdown lub TXT · do 20 MB",
         "urlLabel": "lub zaimportuj z adresu URL",
         "urlPlaceholder": "Wklej adres URL pliku",
         "urlButton": "Importuj",
@@ -325,7 +325,7 @@
           },
           {
             "q": "Czy jest limit rozmiaru pliku?",
-            "a": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+            "a": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
           },
           {
             "q": "Czy działa na Windows, Mac i urządzeniach mobilnych?",
@@ -346,14 +346,14 @@
       "subtitle": "Zamień pliki PDF na w pełni edytowalne arkusze Excel (XLSX) w kilka sekund – za darmo, online i bezpiecznie.",
       "uploader": {
         "dropText": "Upuść tutaj plik PDF lub kliknij, aby przesłać",
-        "hint": "Maksymalny rozmiar pliku: 20 MB · Twój plik jest przetwarzany bezpiecznie",
+        "hint": "Maksymalny rozmiar pliku: 20 MB · Twój plik jest przetwarzany bezpiecznie",
         "button": "Konwertuj na Excel",
         "converting": "Konwertowanie pliku PDF…",
         "downloadReady": "Gotowe! Twój arkusz Excel jest gotowy.",
         "download": "Pobierz XLSX",
         "errorGeneric": "Coś poszło nie tak podczas konwersji. Spróbuj ponownie.",
         "errorFileType": "Wybierz plik PDF.",
-        "errorTooLarge": "Ten plik jest za duży. Maksymalny rozmiar to 20 MB."
+        "errorTooLarge": "Ten plik jest za duży. Maksymalny rozmiar to 20 MB."
       },
       "howTo": {
         "heading": "Jak konwertować pliki do i z PDF za darmo",
@@ -421,13 +421,13 @@
           },
           {
             "q": "Czy jest limit rozmiaru pliku?",
-            "a": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+            "a": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
           }
         ]
       },
       "benefits": {
         "heading": "Dlaczego warto wybrać PDFConvertMe",
-        "intro": "Nasz darmowy konwerter PDF na Excel odtwarza Twoje tabele w prawdziwe, edytowalne arkusze — dokładnie, w kilka sekund i bez wysyłania Twoich danych komukolwiek.",
+        "intro": "Nasz darmowy konwerter PDF na Excel odtwarza Twoje tabele w prawdziwe, edytowalne arkusze — dokładnie, w kilka sekund i bez rejestracji.",
         "items": [
           {
             "title": "Prywatnie i bezpiecznie",
@@ -485,7 +485,7 @@
           },
           {
             "title": "Rozmiar pliku",
-            "text": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+            "text": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
           },
           {
             "title": "Twoje pliki są usuwane",
@@ -502,14 +502,14 @@
       "subtitle": "Zamień pliki PDF na w pełni edytowalne dokumenty Word (DOCX) w kilka sekund – za darmo, online i bezpiecznie.",
       "uploader": {
         "dropText": "Upuść tutaj plik PDF lub kliknij, aby przesłać",
-        "hint": "Maksymalny rozmiar pliku: 20 MB · Twój plik jest przetwarzany bezpiecznie",
+        "hint": "Maksymalny rozmiar pliku: 20 MB · Twój plik jest przetwarzany bezpiecznie",
         "button": "Konwertuj na Word",
         "converting": "Konwertowanie pliku PDF…",
         "downloadReady": "Gotowe! Twój dokument Word jest gotowy.",
         "download": "Pobierz DOCX",
         "errorGeneric": "Coś poszło nie tak podczas konwersji. Spróbuj ponownie.",
         "errorFileType": "Wybierz plik PDF.",
-        "errorTooLarge": "Ten plik jest za duży. Maksymalny rozmiar to 20 MB."
+        "errorTooLarge": "Ten plik jest za duży. Maksymalny rozmiar to 20 MB."
       },
       "howTo": {
         "heading": "Jak konwertować PDF na Word za darmo",
@@ -561,7 +561,7 @@
           },
           {
             "q": "Czy jest limit rozmiaru pliku?",
-            "a": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+            "a": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
           },
           {
             "q": "Czy układ i formatowanie zostaną zachowane?",
@@ -641,7 +641,7 @@
           },
           {
             "title": "Rozmiar pliku",
-            "text": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+            "text": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
           },
           {
             "title": "Twoje pliki są usuwane",
@@ -658,14 +658,14 @@
       "subtitle": "Zamień pliki PDF na edytowalne prezentacje PowerPoint (PPTX) w kilka sekund – za darmo, online i bezpiecznie.",
       "uploader": {
         "dropText": "Upuść tutaj plik PDF lub kliknij, aby przesłać",
-        "hint": "Maksymalny rozmiar pliku: 20 MB · Twój plik jest przetwarzany bezpiecznie",
+        "hint": "Maksymalny rozmiar pliku: 20 MB · Twój plik jest przetwarzany bezpiecznie",
         "button": "Konwertuj na PowerPoint",
         "converting": "Konwertowanie pliku PDF…",
         "downloadReady": "Gotowe! Twoja prezentacja PowerPoint jest gotowa.",
         "download": "Pobierz PPTX",
         "errorGeneric": "Coś poszło nie tak podczas konwersji. Spróbuj ponownie.",
         "errorFileType": "Wybierz plik PDF.",
-        "errorTooLarge": "Ten plik jest za duży. Maksymalny rozmiar to 20 MB."
+        "errorTooLarge": "Ten plik jest za duży. Maksymalny rozmiar to 20 MB."
       },
       "howTo": {
         "heading": "Jak konwertować PDF na PowerPoint za darmo",
@@ -717,7 +717,7 @@
           },
           {
             "q": "Czy jest limit rozmiaru pliku?",
-            "a": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+            "a": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
           },
           {
             "q": "Jaki format otrzymam?",
@@ -797,7 +797,7 @@
           },
           {
             "title": "Rozmiar pliku",
-            "text": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+            "text": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
           },
           {
             "title": "Twoje pliki są usuwane",
@@ -814,14 +814,14 @@
       "subtitle": "Zamień swoje obrazy JPG na dokument PDF w kilka sekund – za darmo, online i bezpiecznie.",
       "uploader": {
         "dropText": "Upuść tutaj plik JPG lub kliknij, aby przesłać",
-        "hint": "Maksymalny rozmiar pliku: 20 MB · Twój plik jest przetwarzany bezpiecznie",
+        "hint": "Maksymalny rozmiar pliku: 20 MB · Twój plik jest przetwarzany bezpiecznie",
         "button": "Konwertuj na PDF",
         "converting": "Konwertowanie obrazu…",
         "downloadReady": "Gotowe! Twój plik PDF jest gotowy.",
         "download": "Pobierz PDF",
         "errorGeneric": "Coś poszło nie tak podczas konwersji. Spróbuj ponownie.",
         "errorFileType": "Wybierz obraz JPG.",
-        "errorTooLarge": "Ten plik jest za duży. Maksymalny rozmiar to 20 MB."
+        "errorTooLarge": "Ten plik jest za duży. Maksymalny rozmiar to 20 MB."
       },
       "howTo": {
         "heading": "Jak konwertować JPG na PDF za darmo",
@@ -869,7 +869,7 @@
           },
           {
             "q": "Czy jest limit rozmiaru pliku?",
-            "a": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+            "a": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
           },
           {
             "q": "Jakich formatów obrazów mogę używać?",
@@ -945,7 +945,7 @@
           },
           {
             "title": "Rozmiar pliku",
-            "text": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+            "text": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
           },
           {
             "title": "Twoje pliki są usuwane",
@@ -962,14 +962,14 @@
       "subtitle": "Zamień swoje obrazy PNG na dokument PDF w kilka sekund – za darmo, online i bezpiecznie.",
       "uploader": {
         "dropText": "Upuść tutaj plik PNG lub kliknij, aby przesłać",
-        "hint": "Maksymalny rozmiar pliku: 20 MB · Twój plik jest przetwarzany bezpiecznie",
+        "hint": "Maksymalny rozmiar pliku: 20 MB · Twój plik jest przetwarzany bezpiecznie",
         "button": "Konwertuj na PDF",
         "converting": "Konwertowanie obrazu…",
         "downloadReady": "Gotowe! Twój plik PDF jest gotowy.",
         "download": "Pobierz PDF",
         "errorGeneric": "Coś poszło nie tak podczas konwersji. Spróbuj ponownie.",
         "errorFileType": "Wybierz obraz PNG.",
-        "errorTooLarge": "Ten plik jest za duży. Maksymalny rozmiar to 20 MB."
+        "errorTooLarge": "Ten plik jest za duży. Maksymalny rozmiar to 20 MB."
       },
       "howTo": {
         "heading": "Jak konwertować PNG na PDF za darmo",
@@ -1017,7 +1017,7 @@
           },
           {
             "q": "Czy jest limit rozmiaru pliku?",
-            "a": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+            "a": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
           },
           {
             "q": "Jakich formatów obrazów mogę używać?",
@@ -1093,7 +1093,7 @@
           },
           {
             "title": "Rozmiar pliku",
-            "text": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+            "text": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
           },
           {
             "title": "Twoje pliki są usuwane",
@@ -1110,14 +1110,14 @@
       "subtitle": "Scal kilka plików PDF w jeden dokument w kilka sekund – za darmo, online i bezpiecznie.",
       "uploader": {
         "dropText": "Upuść tutaj pliki PDF lub kliknij, aby przesłać",
-        "hint": "Wybierz 2 lub więcej plików PDF · Maksymalnie 40 MB łącznie · Przetwarzane bezpiecznie",
+        "hint": "Wybierz 2 lub więcej plików PDF · Maksymalnie 40 MB łącznie · Przetwarzane bezpiecznie",
         "button": "Połącz pliki PDF",
         "converting": "Łączenie plików PDF…",
         "downloadReady": "Gotowe! Twój połączony plik PDF jest gotowy.",
         "download": "Pobierz PDF",
         "errorGeneric": "Coś poszło nie tak podczas łączenia. Spróbuj ponownie.",
         "errorFileType": "Wybierz pliki PDF.",
-        "errorTooLarge": "Te pliki są za duże. Maksymalnie łącznie 40 MB.",
+        "errorTooLarge": "Te pliki są za duże. Maksymalnie łącznie 40 MB.",
         "errorMin": "Wybierz co najmniej dwa pliki PDF."
       },
       "howTo": {
@@ -1166,11 +1166,11 @@
           },
           {
             "q": "Czy jest limit rozmiaru pliku?",
-            "a": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+            "a": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
           },
           {
             "q": "Ile plików PDF mogę połączyć naraz?",
-            "a": "Możesz zaznaczyć kilka plików PDF naraz; dopóki łączny rozmiar nie przekracza 40 MB, nie ma stałego limitu liczby plików."
+            "a": "Możesz zaznaczyć kilka plików PDF naraz; dopóki łączny rozmiar nie przekracza 40 MB, nie ma stałego limitu liczby plików."
           },
           {
             "q": "Czy mogę wybrać kolejność stron?",
@@ -1242,7 +1242,7 @@
           },
           {
             "title": "Rozmiar pliku",
-            "text": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+            "text": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
           },
           {
             "title": "Twoje pliki są usuwane",
@@ -1259,14 +1259,14 @@
       "subtitle": "Podziel plik PDF na osobne jednostronicowe pliki w kilka sekund – za darmo, online i bezpiecznie.",
       "uploader": {
         "dropText": "Upuść tutaj plik PDF lub kliknij, aby przesłać",
-        "hint": "Maksymalny rozmiar pliku: 20 MB · Twój plik jest przetwarzany bezpiecznie",
+        "hint": "Maksymalny rozmiar pliku: 20 MB · Twój plik jest przetwarzany bezpiecznie",
         "button": "Podziel PDF",
         "converting": "Dzielenie pliku PDF…",
         "downloadReady": "Gotowe! Twoje podzielone strony (ZIP) są gotowe.",
         "download": "Pobierz ZIP",
         "errorGeneric": "Coś poszło nie tak podczas dzielenia. Spróbuj ponownie.",
         "errorFileType": "Wybierz plik PDF.",
-        "errorTooLarge": "Ten plik jest za duży. Maksymalny rozmiar to 20 MB."
+        "errorTooLarge": "Ten plik jest za duży. Maksymalny rozmiar to 20 MB."
       },
       "howTo": {
         "heading": "Jak podzielić PDF za darmo",
@@ -1314,7 +1314,7 @@
           },
           {
             "q": "Czy jest limit rozmiaru pliku?",
-            "a": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+            "a": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
           },
           {
             "q": "Jak nazywane są podzielone strony?",
@@ -1390,7 +1390,7 @@
           },
           {
             "title": "Rozmiar pliku",
-            "text": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+            "text": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
           },
           {
             "title": "Twoje pliki są usuwane",
@@ -1408,14 +1408,14 @@
       "paramPlaceholder": "Strony do usunięcia, np. 2, 5-7",
       "uploader": {
         "dropText": "Upuść tutaj plik PDF lub kliknij, aby przesłać",
-        "hint": "Maksymalny rozmiar pliku: 20 MB · Twój plik jest przetwarzany bezpiecznie",
+        "hint": "Maksymalny rozmiar pliku: 20 MB · Twój plik jest przetwarzany bezpiecznie",
         "button": "Usuń strony",
         "converting": "Usuwanie stron…",
         "downloadReady": "Gotowe! Twój edytowany plik PDF jest gotowy.",
         "download": "Pobierz PDF",
         "errorGeneric": "Coś poszło nie tak. Spróbuj ponownie.",
         "errorFileType": "Wybierz plik PDF.",
-        "errorTooLarge": "Ten plik jest za duży. Maksymalny rozmiar to 20 MB."
+        "errorTooLarge": "Ten plik jest za duży. Maksymalny rozmiar to 20 MB."
       },
       "howTo": {
         "heading": "Jak usunąć strony z PDF za darmo",
@@ -1463,7 +1463,7 @@
           },
           {
             "q": "Czy jest limit rozmiaru pliku?",
-            "a": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+            "a": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
           },
           {
             "q": "Czy mogę usunąć zakres stron?",
@@ -1539,7 +1539,7 @@
           },
           {
             "title": "Rozmiar pliku",
-            "text": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+            "text": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
           },
           {
             "title": "Twoje pliki są usuwane",
@@ -1556,14 +1556,14 @@
       "subtitle": "Zmniejsz rozmiar swojego pliku PDF w kilka sekund – za darmo, online i bezpiecznie.",
       "uploader": {
         "dropText": "Upuść tutaj plik PDF lub kliknij, aby przesłać",
-        "hint": "Maksymalny rozmiar pliku: 20 MB · Twój plik jest przetwarzany bezpiecznie",
+        "hint": "Maksymalny rozmiar pliku: 20 MB · Twój plik jest przetwarzany bezpiecznie",
         "button": "Kompresuj PDF",
         "converting": "Kompresowanie pliku PDF…",
         "downloadReady": "Gotowe! Twój skompresowany plik PDF jest gotowy.",
         "download": "Pobierz PDF",
         "errorGeneric": "Coś poszło nie tak podczas kompresji. Spróbuj ponownie.",
         "errorFileType": "Wybierz plik PDF.",
-        "errorTooLarge": "Ten plik jest za duży. Maksymalny rozmiar to 20 MB."
+        "errorTooLarge": "Ten plik jest za duży. Maksymalny rozmiar to 20 MB."
       },
       "howTo": {
         "heading": "Jak skompresować PDF za darmo",
@@ -1611,7 +1611,7 @@
           },
           {
             "q": "Czy jest limit rozmiaru pliku?",
-            "a": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+            "a": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
           },
           {
             "q": "Czy jakość spadnie?",
@@ -1691,7 +1691,7 @@
           },
           {
             "title": "Rozmiar pliku",
-            "text": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+            "text": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
           },
           {
             "title": "Twoje pliki są usuwane",
@@ -1708,14 +1708,14 @@
       "subtitle": "Zamień swoje pliki Markdown (.md) na czysty, sformatowany PDF w kilka sekund – za darmo, online i bezpiecznie.",
       "uploader": {
         "dropText": "Upuść tutaj plik Markdown lub kliknij, aby przesłać",
-        "hint": "Maksymalny rozmiar pliku: 20 MB · Twój plik jest przetwarzany bezpiecznie",
+        "hint": "Maksymalny rozmiar pliku: 20 MB · Twój plik jest przetwarzany bezpiecznie",
         "button": "Konwertuj na PDF",
         "converting": "Konwertowanie pliku Markdown…",
         "downloadReady": "Gotowe! Twój plik PDF jest gotowy.",
         "download": "Pobierz PDF",
         "errorGeneric": "Coś poszło nie tak podczas konwersji. Spróbuj ponownie.",
         "errorFileType": "Wybierz plik Markdown (.md).",
-        "errorTooLarge": "Ten plik jest za duży. Maksymalny rozmiar to 20 MB."
+        "errorTooLarge": "Ten plik jest za duży. Maksymalny rozmiar to 20 MB."
       },
       "howTo": {
         "heading": "Jak konwertować Markdown na PDF za darmo",
@@ -1763,7 +1763,7 @@
           },
           {
             "q": "Czy jest limit rozmiaru pliku?",
-            "a": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+            "a": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
           },
           {
             "q": "Czy obsługuje bloki kodu?",
@@ -1839,7 +1839,7 @@
           },
           {
             "title": "Rozmiar pliku",
-            "text": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+            "text": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
           },
           {
             "title": "Twoje pliki są usuwane",
@@ -1856,14 +1856,14 @@
       "subtitle": "Zamień pliki tekstowe (.txt) na czysty, podzielony na strony PDF w kilka sekund – za darmo, online i bezpiecznie.",
       "uploader": {
         "dropText": "Upuść tutaj plik tekstowy lub kliknij, aby przesłać",
-        "hint": "Maksymalny rozmiar pliku: 20 MB · Twój plik jest przetwarzany bezpiecznie",
+        "hint": "Maksymalny rozmiar pliku: 20 MB · Twój plik jest przetwarzany bezpiecznie",
         "button": "Konwertuj na PDF",
         "converting": "Konwertowanie tekstu…",
         "downloadReady": "Gotowe! Twój plik PDF jest gotowy.",
         "download": "Pobierz PDF",
         "errorGeneric": "Coś poszło nie tak podczas konwersji. Spróbuj ponownie.",
         "errorFileType": "Wybierz plik tekstowy (.txt).",
-        "errorTooLarge": "Ten plik jest za duży. Maksymalny rozmiar to 20 MB."
+        "errorTooLarge": "Ten plik jest za duży. Maksymalny rozmiar to 20 MB."
       },
       "howTo": {
         "heading": "Jak konwertować TXT na PDF za darmo",
@@ -1911,7 +1911,7 @@
           },
           {
             "q": "Czy jest limit rozmiaru pliku?",
-            "a": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+            "a": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
           },
           {
             "q": "Czy długie wiersze są zawijane?",
@@ -1987,7 +1987,7 @@
           },
           {
             "title": "Rozmiar pliku",
-            "text": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+            "text": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
           },
           {
             "title": "Twoje pliki są usuwane",
@@ -2004,14 +2004,14 @@
       "subtitle": "Wyodrębnij tekst z pliku PDF do pliku .txt w kilka sekund – za darmo, online i bezpiecznie.",
       "uploader": {
         "dropText": "Upuść tutaj plik PDF lub kliknij, aby przesłać",
-        "hint": "Maksymalny rozmiar pliku: 20 MB · Twój plik jest przetwarzany bezpiecznie",
+        "hint": "Maksymalny rozmiar pliku: 20 MB · Twój plik jest przetwarzany bezpiecznie",
         "button": "Konwertuj na tekst",
         "converting": "Wyodrębnianie tekstu…",
         "downloadReady": "Gotowe! Twój plik tekstowy jest gotowy.",
         "download": "Pobierz TXT",
         "errorGeneric": "Coś poszło nie tak podczas konwersji. Spróbuj ponownie.",
         "errorFileType": "Wybierz plik PDF.",
-        "errorTooLarge": "Ten plik jest za duży. Maksymalny rozmiar to 20 MB."
+        "errorTooLarge": "Ten plik jest za duży. Maksymalny rozmiar to 20 MB."
       },
       "howTo": {
         "heading": "Jak konwertować PDF na tekst za darmo",
@@ -2059,7 +2059,7 @@
           },
           {
             "q": "Czy jest limit rozmiaru pliku?",
-            "a": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+            "a": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
           },
           {
             "q": "Jaki format otrzymam?",
@@ -2139,7 +2139,7 @@
           },
           {
             "title": "Rozmiar pliku",
-            "text": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+            "text": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
           },
           {
             "title": "Twoje pliki są usuwane",
@@ -2156,14 +2156,14 @@
       "subtitle": "Zamień wektorowe pliki PDF na edytowalne rysunki DXF programu AutoCAD w kilka sekund – za darmo, online i bezpiecznie.",
       "uploader": {
         "dropText": "Upuść tutaj plik PDF lub kliknij, aby przesłać",
-        "hint": "Maksymalny rozmiar pliku: 20 MB · Twój plik jest przetwarzany bezpiecznie",
+        "hint": "Maksymalny rozmiar pliku: 20 MB · Twój plik jest przetwarzany bezpiecznie",
         "button": "Konwertuj na DXF",
         "converting": "Konwertowanie pliku PDF…",
         "downloadReady": "Gotowe! Twój rysunek DXF jest gotowy.",
         "download": "Pobierz DXF",
         "errorGeneric": "Coś poszło nie tak podczas konwersji. Spróbuj ponownie.",
         "errorFileType": "Wybierz plik PDF.",
-        "errorTooLarge": "Ten plik jest za duży. Maksymalny rozmiar to 20 MB."
+        "errorTooLarge": "Ten plik jest za duży. Maksymalny rozmiar to 20 MB."
       },
       "howTo": {
         "heading": "Jak konwertować PDF na AutoCAD za darmo",
@@ -2215,7 +2215,7 @@
           },
           {
             "q": "Czy jest limit rozmiaru pliku?",
-            "a": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+            "a": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
           },
           {
             "q": "Jakie programy CAD otworzą DXF?",
@@ -2287,7 +2287,7 @@
           },
           {
             "title": "Rozmiar pliku",
-            "text": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+            "text": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
           },
           {
             "title": "Twoje pliki są usuwane",
@@ -2305,14 +2305,14 @@
       "paramPlaceholder": "Kąt obrotu: 90, 180 lub 270",
       "uploader": {
         "dropText": "Upuść tutaj plik PDF lub kliknij, aby przesłać",
-        "hint": "Maksymalny rozmiar pliku: 20 MB · Twój plik jest przetwarzany bezpiecznie",
+        "hint": "Maksymalny rozmiar pliku: 20 MB · Twój plik jest przetwarzany bezpiecznie",
         "button": "Obróć PDF",
         "converting": "Obracanie pliku PDF…",
         "downloadReady": "Gotowe! Twój obrócony plik PDF jest gotowy.",
         "download": "Pobierz PDF",
         "errorGeneric": "Coś poszło nie tak. Spróbuj ponownie.",
         "errorFileType": "Wybierz plik PDF.",
-        "errorTooLarge": "Ten plik jest za duży. Maksymalny rozmiar to 20 MB."
+        "errorTooLarge": "Ten plik jest za duży. Maksymalny rozmiar to 20 MB."
       },
       "howTo": {
         "heading": "Jak obrócić PDF za darmo",
@@ -2360,7 +2360,7 @@
           },
           {
             "q": "Czy jest limit rozmiaru pliku?",
-            "a": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+            "a": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
           },
           {
             "q": "Czy obraca każdą stronę, czy tylko jedną?",
@@ -2436,7 +2436,7 @@
           },
           {
             "title": "Rozmiar pliku",
-            "text": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+            "text": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
           },
           {
             "title": "Twoje pliki są usuwane",
@@ -2453,14 +2453,14 @@
       "subtitle": "Scal pola formularza i adnotacje ze stroną, aby Twojego pliku PDF nie można było edytować – w kilka sekund, za darmo, online i bezpiecznie.",
       "uploader": {
         "dropText": "Upuść tutaj plik PDF lub kliknij, aby przesłać",
-        "hint": "Maksymalny rozmiar pliku: 20 MB · Twój plik jest przetwarzany bezpiecznie",
+        "hint": "Maksymalny rozmiar pliku: 20 MB · Twój plik jest przetwarzany bezpiecznie",
         "button": "Spłaszcz PDF",
         "converting": "Spłaszczanie pliku PDF…",
         "downloadReady": "Gotowe! Twój spłaszczony plik PDF jest gotowy.",
         "download": "Pobierz PDF",
         "errorGeneric": "Coś poszło nie tak. Spróbuj ponownie.",
         "errorFileType": "Wybierz plik PDF.",
-        "errorTooLarge": "Ten plik jest za duży. Maksymalny rozmiar to 20 MB."
+        "errorTooLarge": "Ten plik jest za duży. Maksymalny rozmiar to 20 MB."
       },
       "howTo": {
         "heading": "Jak spłaszczyć PDF za darmo",
@@ -2508,7 +2508,7 @@
           },
           {
             "q": "Czy jest limit rozmiaru pliku?",
-            "a": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+            "a": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
           },
           {
             "q": "Czy mogę potem nadal edytować formularz?",
@@ -2580,7 +2580,7 @@
           },
           {
             "title": "Rozmiar pliku",
-            "text": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+            "text": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
           },
           {
             "title": "Twoje pliki są usuwane",
@@ -2598,14 +2598,14 @@
       "paramPlaceholder": "Strony do zachowania, np. 1, 4, 8-10",
       "uploader": {
         "dropText": "Upuść tutaj plik PDF lub kliknij, aby przesłać",
-        "hint": "Maksymalny rozmiar pliku: 20 MB · Twój plik jest przetwarzany bezpiecznie",
+        "hint": "Maksymalny rozmiar pliku: 20 MB · Twój plik jest przetwarzany bezpiecznie",
         "button": "Wyodrębnij strony",
         "converting": "Wyodrębnianie stron…",
         "downloadReady": "Gotowe! Twój edytowany plik PDF jest gotowy.",
         "download": "Pobierz PDF",
         "errorGeneric": "Coś poszło nie tak. Spróbuj ponownie.",
         "errorFileType": "Wybierz plik PDF.",
-        "errorTooLarge": "Ten plik jest za duży. Maksymalny rozmiar to 20 MB."
+        "errorTooLarge": "Ten plik jest za duży. Maksymalny rozmiar to 20 MB."
       },
       "howTo": {
         "heading": "Jak wyodrębnić strony z PDF za darmo",
@@ -2653,7 +2653,7 @@
           },
           {
             "q": "Czy jest limit rozmiaru pliku?",
-            "a": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+            "a": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
           },
           {
             "q": "A jeśli wolę usunąć strony?",
@@ -2725,7 +2725,7 @@
           },
           {
             "title": "Rozmiar pliku",
-            "text": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+            "text": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
           },
           {
             "title": "Twoje pliki są usuwane",
@@ -2743,14 +2743,14 @@
       "paramPlaceholder": "Tekst znaku wodnego, np. POUFNE",
       "uploader": {
         "dropText": "Upuść tutaj plik PDF lub kliknij, aby przesłać",
-        "hint": "Maksymalny rozmiar pliku: 20 MB · Twój plik jest przetwarzany bezpiecznie",
+        "hint": "Maksymalny rozmiar pliku: 20 MB · Twój plik jest przetwarzany bezpiecznie",
         "button": "Dodaj znak wodny",
         "converting": "Dodawanie znaku wodnego…",
         "downloadReady": "Gotowe! Twój plik PDF ze znakiem wodnym jest gotowy.",
         "download": "Pobierz PDF",
         "errorGeneric": "Coś poszło nie tak. Spróbuj ponownie.",
         "errorFileType": "Wybierz plik PDF.",
-        "errorTooLarge": "Ten plik jest za duży. Maksymalny rozmiar to 20 MB."
+        "errorTooLarge": "Ten plik jest za duży. Maksymalny rozmiar to 20 MB."
       },
       "howTo": {
         "heading": "Jak dodać znak wodny do PDF za darmo",
@@ -2798,7 +2798,7 @@
           },
           {
             "q": "Czy jest limit rozmiaru pliku?",
-            "a": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+            "a": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
           },
           {
             "q": "Czy mogę wybrać tekst znaku wodnego?",
@@ -2874,7 +2874,7 @@
           },
           {
             "title": "Rozmiar pliku",
-            "text": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+            "text": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
           },
           {
             "title": "Twoje pliki są usuwane",
@@ -2891,14 +2891,14 @@
       "subtitle": "Dodaj numer strony na dole każdej strony pliku PDF w kilka sekund – za darmo, online i bezpiecznie.",
       "uploader": {
         "dropText": "Upuść tutaj plik PDF lub kliknij, aby przesłać",
-        "hint": "Maksymalny rozmiar pliku: 20 MB · Twój plik jest przetwarzany bezpiecznie",
+        "hint": "Maksymalny rozmiar pliku: 20 MB · Twój plik jest przetwarzany bezpiecznie",
         "button": "Dodaj numery stron",
         "converting": "Dodawanie numerów stron…",
         "downloadReady": "Gotowe! Twój ponumerowany plik PDF jest gotowy.",
         "download": "Pobierz PDF",
         "errorGeneric": "Coś poszło nie tak. Spróbuj ponownie.",
         "errorFileType": "Wybierz plik PDF.",
-        "errorTooLarge": "Ten plik jest za duży. Maksymalny rozmiar to 20 MB."
+        "errorTooLarge": "Ten plik jest za duży. Maksymalny rozmiar to 20 MB."
       },
       "howTo": {
         "heading": "Jak dodać numery stron do PDF za darmo",
@@ -2946,7 +2946,7 @@
           },
           {
             "q": "Czy jest limit rozmiaru pliku?",
-            "a": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+            "a": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
           },
           {
             "q": "Jak wyglądają numery stron?",
@@ -3022,7 +3022,7 @@
           },
           {
             "title": "Rozmiar pliku",
-            "text": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+            "text": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
           },
           {
             "title": "Twoje pliki są usuwane",
@@ -3039,14 +3039,14 @@
       "subtitle": "Zamień każdą stronę PDF w wysokiej jakości obraz JPG w kilka sekund: za darmo, online i bezpiecznie.",
       "uploader": {
         "dropText": "Upuść tutaj plik PDF lub kliknij, aby przesłać",
-        "hint": "Maksymalny rozmiar pliku: 20 MB · Twój plik jest przetwarzany bezpiecznie",
+        "hint": "Maksymalny rozmiar pliku: 20 MB · Twój plik jest przetwarzany bezpiecznie",
         "button": "Konwertuj na JPG",
         "converting": "Konwertowanie PDF na JPG…",
         "downloadReady": "Gotowe! Twoje obrazy JPG (ZIP) są gotowe.",
         "download": "Pobierz ZIP",
         "errorGeneric": "Coś poszło nie tak. Spróbuj ponownie.",
         "errorFileType": "Wybierz plik PDF.",
-        "errorTooLarge": "Ten plik jest za duży. Maksymalny rozmiar to 20 MB."
+        "errorTooLarge": "Ten plik jest za duży. Maksymalny rozmiar to 20 MB."
       },
       "howTo": {
         "heading": "Jak przekonwertować PDF na JPG za darmo",
@@ -3098,7 +3098,7 @@
           },
           {
             "q": "Czy jest limit rozmiaru pliku?",
-            "a": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+            "a": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
           }
         ]
       },
@@ -3166,7 +3166,7 @@
           },
           {
             "title": "Rozmiar pliku",
-            "text": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+            "text": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
           },
           {
             "title": "Twoje pliki są usuwane",
@@ -3183,14 +3183,14 @@
       "subtitle": "Zamień każdą stronę PDF w ostry, bezstratny obraz PNG w kilka sekund: za darmo, online i bezpiecznie.",
       "uploader": {
         "dropText": "Upuść tutaj plik PDF lub kliknij, aby przesłać",
-        "hint": "Maksymalny rozmiar pliku: 20 MB · Twój plik jest przetwarzany bezpiecznie",
+        "hint": "Maksymalny rozmiar pliku: 20 MB · Twój plik jest przetwarzany bezpiecznie",
         "button": "Konwertuj na PNG",
         "converting": "Konwertowanie PDF na PNG…",
         "downloadReady": "Gotowe! Twoje obrazy PNG (ZIP) są gotowe.",
         "download": "Pobierz ZIP",
         "errorGeneric": "Coś poszło nie tak. Spróbuj ponownie.",
         "errorFileType": "Wybierz plik PDF.",
-        "errorTooLarge": "Ten plik jest za duży. Maksymalny rozmiar to 20 MB."
+        "errorTooLarge": "Ten plik jest za duży. Maksymalny rozmiar to 20 MB."
       },
       "howTo": {
         "heading": "Jak przekonwertować PDF na PNG za darmo",
@@ -3242,7 +3242,7 @@
           },
           {
             "q": "Czy jest limit rozmiaru pliku?",
-            "a": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+            "a": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
           }
         ]
       },
@@ -3310,7 +3310,7 @@
           },
           {
             "title": "Rozmiar pliku",
-            "text": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+            "text": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
           },
           {
             "title": "Twoje pliki są usuwane",
@@ -3327,14 +3327,14 @@
       "subtitle": "Wyciągnij oryginalne zdjęcia i grafiki osadzone w PDF w kilka sekund: za darmo, online i bezpiecznie.",
       "uploader": {
         "dropText": "Upuść tutaj plik PDF lub kliknij, aby przesłać",
-        "hint": "Maksymalny rozmiar pliku: 20 MB · Twój plik jest przetwarzany bezpiecznie",
+        "hint": "Maksymalny rozmiar pliku: 20 MB · Twój plik jest przetwarzany bezpiecznie",
         "button": "Wyodrębnij obrazy",
         "converting": "Wyodrębnianie obrazów…",
         "downloadReady": "Gotowe! Twoje wyodrębnione obrazy (ZIP) są gotowe.",
         "download": "Pobierz ZIP",
         "errorGeneric": "Coś poszło nie tak. Spróbuj ponownie.",
         "errorFileType": "Wybierz plik PDF.",
-        "errorTooLarge": "Ten plik jest za duży. Maksymalny rozmiar to 20 MB."
+        "errorTooLarge": "Ten plik jest za duży. Maksymalny rozmiar to 20 MB."
       },
       "howTo": {
         "heading": "Jak wyodrębnić obrazy z PDF za darmo",
@@ -3386,7 +3386,7 @@
           },
           {
             "q": "Czy jest limit rozmiaru pliku?",
-            "a": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+            "a": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
           }
         ]
       },
@@ -3454,7 +3454,7 @@
           },
           {
             "title": "Rozmiar pliku",
-            "text": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+            "text": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
           },
           {
             "title": "Twoje pliki są usuwane",
@@ -3472,14 +3472,14 @@
       "paramPlaceholder": "Wybierz hasło",
       "uploader": {
         "dropText": "Upuść tutaj plik PDF lub kliknij, aby przesłać",
-        "hint": "Maksymalny rozmiar pliku: 20 MB · Twój plik jest przetwarzany bezpiecznie",
+        "hint": "Maksymalny rozmiar pliku: 20 MB · Twój plik jest przetwarzany bezpiecznie",
         "button": "Zabezpiecz PDF",
         "converting": "Zabezpieczanie PDF…",
         "downloadReady": "Gotowe! Twój PDF zabezpieczony hasłem jest gotowy.",
         "download": "Pobierz PDF",
         "errorGeneric": "Coś poszło nie tak. Spróbuj ponownie.",
         "errorFileType": "Wybierz plik PDF.",
-        "errorTooLarge": "Ten plik jest za duży. Maksymalny rozmiar to 20 MB."
+        "errorTooLarge": "Ten plik jest za duży. Maksymalny rozmiar to 20 MB."
       },
       "howTo": {
         "heading": "Jak zabezpieczyć PDF hasłem za darmo",
@@ -3531,7 +3531,7 @@
           },
           {
             "q": "Czy jest limit rozmiaru pliku?",
-            "a": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+            "a": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
           }
         ]
       },
@@ -3599,7 +3599,7 @@
           },
           {
             "title": "Rozmiar pliku",
-            "text": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+            "text": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
           },
           {
             "title": "Twoje pliki są usuwane",
@@ -3617,14 +3617,14 @@
       "paramPlaceholder": "Wpisz hasło do PDF",
       "uploader": {
         "dropText": "Upuść tutaj plik PDF lub kliknij, aby przesłać",
-        "hint": "Maksymalny rozmiar pliku: 20 MB · Twój plik jest przetwarzany bezpiecznie",
+        "hint": "Maksymalny rozmiar pliku: 20 MB · Twój plik jest przetwarzany bezpiecznie",
         "button": "Odblokuj PDF",
         "converting": "Odblokowywanie PDF…",
         "downloadReady": "Gotowe! Twój odblokowany PDF jest gotowy.",
         "download": "Pobierz PDF",
         "errorGeneric": "Coś poszło nie tak. Spróbuj ponownie.",
         "errorFileType": "Wybierz plik PDF.",
-        "errorTooLarge": "Ten plik jest za duży. Maksymalny rozmiar to 20 MB."
+        "errorTooLarge": "Ten plik jest za duży. Maksymalny rozmiar to 20 MB."
       },
       "howTo": {
         "heading": "Jak odblokować PDF za darmo",
@@ -3676,7 +3676,7 @@
           },
           {
             "q": "Czy jest limit rozmiaru pliku?",
-            "a": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+            "a": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
           }
         ]
       },
@@ -3744,7 +3744,7 @@
           },
           {
             "title": "Rozmiar pliku",
-            "text": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+            "text": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
           },
           {
             "title": "Twoje pliki są usuwane",
@@ -3761,14 +3761,14 @@
       "subtitle": "Zmniejsz PDF poniżej 100 KB do formularzy i e-maili, z możliwie najmniejszą utratą jakości.",
       "uploader": {
         "dropText": "Upuść tutaj plik PDF lub kliknij, aby przesłać",
-        "hint": "Maksymalny rozmiar pliku: 20 MB · Twój plik jest przetwarzany bezpiecznie",
+        "hint": "Maksymalny rozmiar pliku: 20 MB · Twój plik jest przetwarzany bezpiecznie",
         "button": "Kompresuj PDF",
         "converting": "Kompresowanie pliku PDF…",
         "downloadReady": "Gotowe! Twój skompresowany plik PDF jest gotowy.",
         "download": "Pobierz PDF",
         "errorGeneric": "Coś poszło nie tak podczas kompresji. Spróbuj ponownie.",
         "errorFileType": "Wybierz plik PDF.",
-        "errorTooLarge": "Ten plik jest za duży. Maksymalny rozmiar to 20 MB.",
+        "errorTooLarge": "Ten plik jest za duży. Maksymalny rozmiar to 20 MB.",
         "missed": "Mniejszego pliku nie udało się uzyskać, ale nadal przekracza 100 KB. Spróbuj usunąć strony lub podzielić PDF."
       },
       "howTo": {
@@ -3801,7 +3801,7 @@
           },
           {
             "title": "Rozmiar pliku",
-            "text": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+            "text": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
           },
           {
             "title": "Twoje pliki są usuwane",
@@ -3838,7 +3838,7 @@
           },
           {
             "q": "Czy jest limit rozmiaru pliku?",
-            "a": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+            "a": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
           },
           {
             "q": "Czy kompresja zmienia mój oryginalny plik?",
@@ -3855,14 +3855,14 @@
       "subtitle": "Zmniejsz PDF poniżej 200 KB do formularzy i e-maili, z możliwie najmniejszą utratą jakości.",
       "uploader": {
         "dropText": "Upuść tutaj plik PDF lub kliknij, aby przesłać",
-        "hint": "Maksymalny rozmiar pliku: 20 MB · Twój plik jest przetwarzany bezpiecznie",
+        "hint": "Maksymalny rozmiar pliku: 20 MB · Twój plik jest przetwarzany bezpiecznie",
         "button": "Kompresuj PDF",
         "converting": "Kompresowanie pliku PDF…",
         "downloadReady": "Gotowe! Twój skompresowany plik PDF jest gotowy.",
         "download": "Pobierz PDF",
         "errorGeneric": "Coś poszło nie tak podczas kompresji. Spróbuj ponownie.",
         "errorFileType": "Wybierz plik PDF.",
-        "errorTooLarge": "Ten plik jest za duży. Maksymalny rozmiar to 20 MB.",
+        "errorTooLarge": "Ten plik jest za duży. Maksymalny rozmiar to 20 MB.",
         "missed": "Mniejszego pliku nie udało się uzyskać, ale nadal przekracza 200 KB. Spróbuj usunąć strony lub podzielić PDF."
       },
       "howTo": {
@@ -3887,7 +3887,7 @@
         "items": [
           {
             "title": "Kiedy wybrać 200 KB",
-            "text": "Najlepsze dla jednej lub dwóch stron, takich jak CV, dyplom lub podpisany formularz. Wybierz ten rozmiar zamiast 100 KB, jeśli formularz na to pozwala."
+            "text": "Najlepsze dla jednej lub dwóch stron, takich jak CV, dyplom lub podpisany formularz. Wybierz ten rozmiar zamiast 100 KB, jeśli formularz na to pozwala."
           },
           {
             "title": "Plik jest już wystarczająco mały?",
@@ -3895,7 +3895,7 @@
           },
           {
             "title": "Rozmiar pliku",
-            "text": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+            "text": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
           },
           {
             "title": "Twoje pliki są usuwane",
@@ -3932,7 +3932,7 @@
           },
           {
             "q": "Czy jest limit rozmiaru pliku?",
-            "a": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+            "a": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
           },
           {
             "q": "Czy kompresja zmienia mój oryginalny plik?",
@@ -3949,14 +3949,14 @@
       "subtitle": "Zmniejsz PDF poniżej 1 MB do formularzy i e-maili, z możliwie najmniejszą utratą jakości.",
       "uploader": {
         "dropText": "Upuść tutaj plik PDF lub kliknij, aby przesłać",
-        "hint": "Maksymalny rozmiar pliku: 20 MB · Twój plik jest przetwarzany bezpiecznie",
+        "hint": "Maksymalny rozmiar pliku: 20 MB · Twój plik jest przetwarzany bezpiecznie",
         "button": "Kompresuj PDF",
         "converting": "Kompresowanie pliku PDF…",
         "downloadReady": "Gotowe! Twój skompresowany plik PDF jest gotowy.",
         "download": "Pobierz PDF",
         "errorGeneric": "Coś poszło nie tak podczas kompresji. Spróbuj ponownie.",
         "errorFileType": "Wybierz plik PDF.",
-        "errorTooLarge": "Ten plik jest za duży. Maksymalny rozmiar to 20 MB.",
+        "errorTooLarge": "Ten plik jest za duży. Maksymalny rozmiar to 20 MB.",
         "missed": "Mniejszego pliku nie udało się uzyskać, ale nadal przekracza 1 MB. Spróbuj usunąć strony lub podzielić PDF."
       },
       "howTo": {
@@ -3989,7 +3989,7 @@
           },
           {
             "title": "Rozmiar pliku",
-            "text": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+            "text": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
           },
           {
             "title": "Twoje pliki są usuwane",
@@ -4026,7 +4026,7 @@
           },
           {
             "q": "Czy jest limit rozmiaru pliku?",
-            "a": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
+            "a": "Każdy plik może mieć do 20 MB. Przy łączeniu kilku plików PDF łączny rozmiar może wynosić do 40 MB."
           },
           {
             "q": "Czy kompresja zmienia mój oryginalny plik?",

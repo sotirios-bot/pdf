@@ -50,7 +50,7 @@
   "common": {
     "languageLabel": "Language",
     "relatedTools": "Related tools",
-    "trustNote": "🔒 {type} Files processed over SSL and deleted within hours — no sign-up",
+    "trustNote": "🔒 {type} files are processed over SSL and deleted within a few hours — no sign-up",
     "convertAnother": "Convert another",
     "errors": {
       "locked": "This PDF is password-protected. Remove the password with Unlock PDF first.",
@@ -242,7 +242,7 @@
       ],
       "heroUploader": {
         "dropText": "Drop a PDF or image here, or click to choose",
-        "hint": "PDF, JPG, PNG, Markdown or TXT · up to 20 MB",
+        "hint": "PDF, JPG, PNG, Markdown or TXT · up to 20 MB",
         "urlLabel": "or import from a URL",
         "urlPlaceholder": "Paste a file URL",
         "urlButton": "Import",
@@ -325,7 +325,7 @@
           },
           {
             "q": "Is there a file size limit?",
-            "a": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
+            "a": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
             "q": "Does it work on Windows, Mac, and mobile?",
@@ -346,14 +346,14 @@
       "subtitle": "Turn PDF files into fully editable Excel spreadsheets (XLSX) in seconds — free, online, and secure.",
       "uploader": {
         "dropText": "Drop your PDF here or click to upload",
-        "hint": "Maximum file size: 20 MB · Your file is processed securely",
+        "hint": "Maximum file size: 20 MB · Your file is processed securely",
         "button": "Convert to Excel",
         "converting": "Converting your PDF…",
         "downloadReady": "Done! Your Excel spreadsheet is ready.",
         "download": "Download XLSX",
         "errorGeneric": "Something went wrong during conversion. Please try again.",
         "errorFileType": "Please choose a PDF file.",
-        "errorTooLarge": "That file is too large. The maximum size is 20 MB."
+        "errorTooLarge": "That file is too large. The maximum size is 20 MB."
       },
       "howTo": {
         "heading": "How to Convert Files to and from PDF Free",
@@ -421,13 +421,13 @@
           },
           {
             "q": "Is there a file size limit?",
-            "a": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
+            "a": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           }
         ]
       },
       "benefits": {
         "heading": "Why use PDFConvertMe",
-        "intro": "Our free PDF to Excel converter rebuilds your tables into real, editable spreadsheets — accurately, in seconds, and without sending your data to anyone.",
+        "intro": "Our free PDF to Excel converter rebuilds your tables into real, editable spreadsheets — accurately, in seconds, and with no sign-up.",
         "items": [
           {
             "title": "Private and secure",
@@ -485,7 +485,7 @@
           },
           {
             "title": "File size",
-            "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
+            "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
             "title": "Your files are deleted",
@@ -502,14 +502,14 @@
       "subtitle": "Turn PDF files into fully editable Word documents (DOCX) in seconds — free, online, and secure.",
       "uploader": {
         "dropText": "Drop your PDF here or click to upload",
-        "hint": "Maximum file size: 20 MB · Your file is processed securely",
+        "hint": "Maximum file size: 20 MB · Your file is processed securely",
         "button": "Convert to Word",
         "converting": "Converting your PDF…",
         "downloadReady": "Done! Your Word document is ready.",
         "download": "Download DOCX",
         "errorGeneric": "Something went wrong during conversion. Please try again.",
         "errorFileType": "Please choose a PDF file.",
-        "errorTooLarge": "That file is too large. The maximum size is 20 MB."
+        "errorTooLarge": "That file is too large. The maximum size is 20 MB."
       },
       "howTo": {
         "heading": "How to Convert PDF to Word Free",
@@ -561,7 +561,7 @@
           },
           {
             "q": "Is there a file size limit?",
-            "a": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
+            "a": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
             "q": "Will the layout and formatting be kept?",
@@ -641,7 +641,7 @@
           },
           {
             "title": "File size",
-            "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
+            "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
             "title": "Your files are deleted",
@@ -658,14 +658,14 @@
       "subtitle": "Turn PDF files into editable PowerPoint presentations (PPTX) in seconds — free, online, and secure.",
       "uploader": {
         "dropText": "Drop your PDF here or click to upload",
-        "hint": "Maximum file size: 20 MB · Your file is processed securely",
+        "hint": "Maximum file size: 20 MB · Your file is processed securely",
         "button": "Convert to PowerPoint",
         "converting": "Converting your PDF…",
         "downloadReady": "Done! Your PowerPoint presentation is ready.",
         "download": "Download PPTX",
         "errorGeneric": "Something went wrong during conversion. Please try again.",
         "errorFileType": "Please choose a PDF file.",
-        "errorTooLarge": "That file is too large. The maximum size is 20 MB."
+        "errorTooLarge": "That file is too large. The maximum size is 20 MB."
       },
       "howTo": {
         "heading": "How to Convert PDF to PowerPoint Free",
@@ -717,7 +717,7 @@
           },
           {
             "q": "Is there a file size limit?",
-            "a": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
+            "a": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
             "q": "What format do I get?",
@@ -797,7 +797,7 @@
           },
           {
             "title": "File size",
-            "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
+            "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
             "title": "Your files are deleted",
@@ -814,14 +814,14 @@
       "subtitle": "Turn your JPG images into a PDF document in seconds — free, online, and secure.",
       "uploader": {
         "dropText": "Drop your JPG here or click to upload",
-        "hint": "Maximum file size: 20 MB · Your file is processed securely",
+        "hint": "Maximum file size: 20 MB · Your file is processed securely",
         "button": "Convert to PDF",
         "converting": "Converting your image…",
         "downloadReady": "Done! Your PDF is ready.",
         "download": "Download PDF",
         "errorGeneric": "Something went wrong during conversion. Please try again.",
         "errorFileType": "Please choose a JPG image.",
-        "errorTooLarge": "That file is too large. The maximum size is 20 MB."
+        "errorTooLarge": "That file is too large. The maximum size is 20 MB."
       },
       "howTo": {
         "heading": "How to Convert JPG to PDF Free",
@@ -869,7 +869,7 @@
           },
           {
             "q": "Is there a file size limit?",
-            "a": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
+            "a": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
             "q": "What image formats can I use?",
@@ -949,7 +949,7 @@
           },
           {
             "title": "File size",
-            "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
+            "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
             "title": "Your files are deleted",
@@ -966,14 +966,14 @@
       "subtitle": "Turn your PNG images into a PDF document in seconds — free, online, and secure.",
       "uploader": {
         "dropText": "Drop your PNG here or click to upload",
-        "hint": "Maximum file size: 20 MB · Your file is processed securely",
+        "hint": "Maximum file size: 20 MB · Your file is processed securely",
         "button": "Convert to PDF",
         "converting": "Converting your image…",
         "downloadReady": "Done! Your PDF is ready.",
         "download": "Download PDF",
         "errorGeneric": "Something went wrong during conversion. Please try again.",
         "errorFileType": "Please choose a PNG image.",
-        "errorTooLarge": "That file is too large. The maximum size is 20 MB."
+        "errorTooLarge": "That file is too large. The maximum size is 20 MB."
       },
       "howTo": {
         "heading": "How to Convert PNG to PDF Free",
@@ -1021,7 +1021,7 @@
           },
           {
             "q": "Is there a file size limit?",
-            "a": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
+            "a": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
             "q": "What image formats can I use?",
@@ -1101,7 +1101,7 @@
           },
           {
             "title": "File size",
-            "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
+            "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
             "title": "Your files are deleted",
@@ -1118,14 +1118,14 @@
       "subtitle": "Combine several PDF files into one document in seconds — free, online, and secure.",
       "uploader": {
         "dropText": "Drop your PDFs here or click to upload",
-        "hint": "Select 2 or more PDFs · Maximum 40 MB total · Processed securely",
+        "hint": "Select 2 or more PDFs · Maximum 40 MB total · Processed securely",
         "button": "Merge PDFs",
         "converting": "Merging your PDFs…",
         "downloadReady": "Done! Your merged PDF is ready.",
         "download": "Download PDF",
         "errorGeneric": "Something went wrong while merging. Please try again.",
         "errorFileType": "Please choose PDF files.",
-        "errorTooLarge": "Those files are too large. The maximum total is 40 MB.",
+        "errorTooLarge": "Those files are too large. The maximum total is 40 MB.",
         "errorMin": "Please select at least two PDF files."
       },
       "howTo": {
@@ -1174,11 +1174,11 @@
           },
           {
             "q": "Is there a file size limit?",
-            "a": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
+            "a": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
             "q": "How many PDFs can I merge at once?",
-            "a": "You can select several PDFs at once; as long as the combined total stays under 40 MB there is no fixed limit on the number of files."
+            "a": "You can select several PDFs at once; as long as the combined total stays under 40 MB there is no fixed limit on the number of files."
           },
           {
             "q": "Can I choose the order of the pages?",
@@ -1254,7 +1254,7 @@
           },
           {
             "title": "File size",
-            "text": "Each file can be up to 20 MB and the combined total can be up to 40 MB, which covers most everyday documents."
+            "text": "Each file can be up to 20 MB and the combined total can be up to 40 MB, which covers most everyday documents."
           },
           {
             "title": "Your files are deleted",
@@ -1271,14 +1271,14 @@
       "subtitle": "Split a PDF into separate one-page files in seconds — free, online, and secure.",
       "uploader": {
         "dropText": "Drop your PDF here or click to upload",
-        "hint": "Maximum file size: 20 MB · Your file is processed securely",
+        "hint": "Maximum file size: 20 MB · Your file is processed securely",
         "button": "Split PDF",
         "converting": "Splitting your PDF…",
         "downloadReady": "Done! Your split pages (ZIP) are ready.",
         "download": "Download ZIP",
         "errorGeneric": "Something went wrong while splitting. Please try again.",
         "errorFileType": "Please choose a PDF file.",
-        "errorTooLarge": "That file is too large. The maximum size is 20 MB."
+        "errorTooLarge": "That file is too large. The maximum size is 20 MB."
       },
       "howTo": {
         "heading": "How to Split a PDF Free",
@@ -1326,7 +1326,7 @@
           },
           {
             "q": "Is there a file size limit?",
-            "a": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
+            "a": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
             "q": "How are the split pages named?",
@@ -1406,7 +1406,7 @@
           },
           {
             "title": "File size",
-            "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
+            "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
             "title": "Your files are deleted",
@@ -1424,14 +1424,14 @@
       "paramPlaceholder": "Pages to delete, e.g. 2, 5-7",
       "uploader": {
         "dropText": "Drop your PDF here or click to upload",
-        "hint": "Maximum file size: 20 MB · Your file is processed securely",
+        "hint": "Maximum file size: 20 MB · Your file is processed securely",
         "button": "Delete Pages",
         "converting": "Removing pages…",
         "downloadReady": "Done! Your edited PDF is ready.",
         "download": "Download PDF",
         "errorGeneric": "Something went wrong. Please try again.",
         "errorFileType": "Please choose a PDF file.",
-        "errorTooLarge": "That file is too large. The maximum size is 20 MB."
+        "errorTooLarge": "That file is too large. The maximum size is 20 MB."
       },
       "howTo": {
         "heading": "How to Delete Pages from a PDF Free",
@@ -1479,7 +1479,7 @@
           },
           {
             "q": "Is there a file size limit?",
-            "a": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
+            "a": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
             "q": "Can I delete a range of pages?",
@@ -1559,7 +1559,7 @@
           },
           {
             "title": "File size",
-            "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
+            "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
             "title": "Your files are deleted",
@@ -1576,14 +1576,14 @@
       "subtitle": "Reduce your PDF file size in seconds — free, online, and secure.",
       "uploader": {
         "dropText": "Drop your PDF here or click to upload",
-        "hint": "Maximum file size: 20 MB · Your file is processed securely",
+        "hint": "Maximum file size: 20 MB · Your file is processed securely",
         "button": "Compress PDF",
         "converting": "Compressing your PDF…",
         "downloadReady": "Done! Your compressed PDF is ready.",
         "download": "Download PDF",
         "errorGeneric": "Something went wrong while compressing. Please try again.",
         "errorFileType": "Please choose a PDF file.",
-        "errorTooLarge": "That file is too large. The maximum size is 20 MB."
+        "errorTooLarge": "That file is too large. The maximum size is 20 MB."
       },
       "howTo": {
         "heading": "How to Compress a PDF Free",
@@ -1631,7 +1631,7 @@
           },
           {
             "q": "Is there a file size limit?",
-            "a": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
+            "a": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
             "q": "Will the quality drop?",
@@ -1715,7 +1715,7 @@
           },
           {
             "title": "File size",
-            "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
+            "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
             "title": "Your files are deleted",
@@ -1732,14 +1732,14 @@
       "subtitle": "Turn your Markdown (.md) files into a clean, formatted PDF in seconds — free, online, and secure.",
       "uploader": {
         "dropText": "Drop your Markdown file here or click to upload",
-        "hint": "Maximum file size: 20 MB · Your file is processed securely",
+        "hint": "Maximum file size: 20 MB · Your file is processed securely",
         "button": "Convert to PDF",
         "converting": "Converting your Markdown…",
         "downloadReady": "Done! Your PDF is ready.",
         "download": "Download PDF",
         "errorGeneric": "Something went wrong during conversion. Please try again.",
         "errorFileType": "Please choose a Markdown (.md) file.",
-        "errorTooLarge": "That file is too large. The maximum size is 20 MB."
+        "errorTooLarge": "That file is too large. The maximum size is 20 MB."
       },
       "howTo": {
         "heading": "How to Convert Markdown to PDF Free",
@@ -1787,7 +1787,7 @@
           },
           {
             "q": "Is there a file size limit?",
-            "a": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
+            "a": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
             "q": "Does it support code blocks?",
@@ -1867,7 +1867,7 @@
           },
           {
             "title": "File size",
-            "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
+            "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
             "title": "Your files are deleted",
@@ -1884,14 +1884,14 @@
       "subtitle": "Turn plain text (.txt) files into a clean, paginated PDF in seconds — free, online, and secure.",
       "uploader": {
         "dropText": "Drop your text file here or click to upload",
-        "hint": "Maximum file size: 20 MB · Your file is processed securely",
+        "hint": "Maximum file size: 20 MB · Your file is processed securely",
         "button": "Convert to PDF",
         "converting": "Converting your text…",
         "downloadReady": "Done! Your PDF is ready.",
         "download": "Download PDF",
         "errorGeneric": "Something went wrong during conversion. Please try again.",
         "errorFileType": "Please choose a text (.txt) file.",
-        "errorTooLarge": "That file is too large. The maximum size is 20 MB."
+        "errorTooLarge": "That file is too large. The maximum size is 20 MB."
       },
       "howTo": {
         "heading": "How to Convert TXT to PDF Free",
@@ -1939,7 +1939,7 @@
           },
           {
             "q": "Is there a file size limit?",
-            "a": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
+            "a": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
             "q": "Will long lines wrap?",
@@ -2019,7 +2019,7 @@
           },
           {
             "title": "File size",
-            "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
+            "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
             "title": "Your files are deleted",
@@ -2036,14 +2036,14 @@
       "subtitle": "Extract the text from a PDF into a plain .txt file in seconds — free, online, and secure.",
       "uploader": {
         "dropText": "Drop your PDF here or click to upload",
-        "hint": "Maximum file size: 20 MB · Your file is processed securely",
+        "hint": "Maximum file size: 20 MB · Your file is processed securely",
         "button": "Convert to Text",
         "converting": "Extracting your text…",
         "downloadReady": "Done! Your text file is ready.",
         "download": "Download TXT",
         "errorGeneric": "Something went wrong during conversion. Please try again.",
         "errorFileType": "Please choose a PDF file.",
-        "errorTooLarge": "That file is too large. The maximum size is 20 MB."
+        "errorTooLarge": "That file is too large. The maximum size is 20 MB."
       },
       "howTo": {
         "heading": "How to Convert PDF to Text Free",
@@ -2091,7 +2091,7 @@
           },
           {
             "q": "Is there a file size limit?",
-            "a": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
+            "a": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
             "q": "What format do I get?",
@@ -2171,7 +2171,7 @@
           },
           {
             "title": "File size",
-            "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
+            "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
             "title": "Your files are deleted",
@@ -2188,14 +2188,14 @@
       "subtitle": "Turn vector PDFs into editable AutoCAD DXF drawings in seconds — free, online, and secure.",
       "uploader": {
         "dropText": "Drop your PDF here or click to upload",
-        "hint": "Maximum file size: 20 MB · Your file is processed securely",
+        "hint": "Maximum file size: 20 MB · Your file is processed securely",
         "button": "Convert to DXF",
         "converting": "Converting your PDF…",
         "downloadReady": "Done! Your DXF drawing is ready.",
         "download": "Download DXF",
         "errorGeneric": "Something went wrong during conversion. Please try again.",
         "errorFileType": "Please choose a PDF file.",
-        "errorTooLarge": "That file is too large. The maximum size is 20 MB."
+        "errorTooLarge": "That file is too large. The maximum size is 20 MB."
       },
       "howTo": {
         "heading": "How to Convert PDF to AutoCAD Free",
@@ -2247,7 +2247,7 @@
           },
           {
             "q": "Is there a file size limit?",
-            "a": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
+            "a": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
             "q": "Which CAD apps can open the DXF?",
@@ -2323,7 +2323,7 @@
           },
           {
             "title": "File size",
-            "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
+            "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
             "title": "Your files are deleted",
@@ -2341,14 +2341,14 @@
       "paramPlaceholder": "Rotation angle: 90, 180, or 270",
       "uploader": {
         "dropText": "Drop your PDF here or click to upload",
-        "hint": "Maximum file size: 20 MB · Your file is processed securely",
+        "hint": "Maximum file size: 20 MB · Your file is processed securely",
         "button": "Rotate PDF",
         "converting": "Rotating your PDF…",
         "downloadReady": "Done! Your rotated PDF is ready.",
         "download": "Download PDF",
         "errorGeneric": "Something went wrong. Please try again.",
         "errorFileType": "Please choose a PDF file.",
-        "errorTooLarge": "That file is too large. The maximum size is 20 MB."
+        "errorTooLarge": "That file is too large. The maximum size is 20 MB."
       },
       "howTo": {
         "heading": "How to Rotate a PDF Free",
@@ -2396,7 +2396,7 @@
           },
           {
             "q": "Is there a file size limit?",
-            "a": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
+            "a": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
             "q": "Does it rotate every page or just one?",
@@ -2476,7 +2476,7 @@
           },
           {
             "title": "File size",
-            "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
+            "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
             "title": "Your files are deleted",
@@ -2493,14 +2493,14 @@
       "subtitle": "Merge form fields and annotations into the page so your PDF can't be edited — in seconds, free, online, and secure.",
       "uploader": {
         "dropText": "Drop your PDF here or click to upload",
-        "hint": "Maximum file size: 20 MB · Your file is processed securely",
+        "hint": "Maximum file size: 20 MB · Your file is processed securely",
         "button": "Flatten PDF",
         "converting": "Flattening your PDF…",
         "downloadReady": "Done! Your flattened PDF is ready.",
         "download": "Download PDF",
         "errorGeneric": "Something went wrong. Please try again.",
         "errorFileType": "Please choose a PDF file.",
-        "errorTooLarge": "That file is too large. The maximum size is 20 MB."
+        "errorTooLarge": "That file is too large. The maximum size is 20 MB."
       },
       "howTo": {
         "heading": "How to Flatten a PDF Free",
@@ -2548,7 +2548,7 @@
           },
           {
             "q": "Is there a file size limit?",
-            "a": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
+            "a": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
             "q": "Can I still edit the form afterwards?",
@@ -2624,7 +2624,7 @@
           },
           {
             "title": "File size",
-            "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
+            "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
             "title": "Your files are deleted",
@@ -2642,14 +2642,14 @@
       "paramPlaceholder": "Pages to keep, e.g. 1, 4, 8-10",
       "uploader": {
         "dropText": "Drop your PDF here or click to upload",
-        "hint": "Maximum file size: 20 MB · Your file is processed securely",
+        "hint": "Maximum file size: 20 MB · Your file is processed securely",
         "button": "Extract Pages",
         "converting": "Extracting pages…",
         "downloadReady": "Done! Your edited PDF is ready.",
         "download": "Download PDF",
         "errorGeneric": "Something went wrong. Please try again.",
         "errorFileType": "Please choose a PDF file.",
-        "errorTooLarge": "That file is too large. The maximum size is 20 MB."
+        "errorTooLarge": "That file is too large. The maximum size is 20 MB."
       },
       "howTo": {
         "heading": "How to Extract Pages from a PDF Free",
@@ -2697,7 +2697,7 @@
           },
           {
             "q": "Is there a file size limit?",
-            "a": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
+            "a": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
             "q": "What if I want to remove pages instead?",
@@ -2773,7 +2773,7 @@
           },
           {
             "title": "File size",
-            "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
+            "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
             "title": "Your files are deleted",
@@ -2791,14 +2791,14 @@
       "paramPlaceholder": "Watermark text, e.g. CONFIDENTIAL",
       "uploader": {
         "dropText": "Drop your PDF here or click to upload",
-        "hint": "Maximum file size: 20 MB · Your file is processed securely",
+        "hint": "Maximum file size: 20 MB · Your file is processed securely",
         "button": "Add Watermark",
         "converting": "Adding watermark…",
         "downloadReady": "Done! Your watermarked PDF is ready.",
         "download": "Download PDF",
         "errorGeneric": "Something went wrong. Please try again.",
         "errorFileType": "Please choose a PDF file.",
-        "errorTooLarge": "That file is too large. The maximum size is 20 MB."
+        "errorTooLarge": "That file is too large. The maximum size is 20 MB."
       },
       "howTo": {
         "heading": "How to Watermark a PDF Free",
@@ -2846,7 +2846,7 @@
           },
           {
             "q": "Is there a file size limit?",
-            "a": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
+            "a": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
             "q": "Can I choose the watermark text?",
@@ -2854,7 +2854,7 @@
           },
           {
             "q": "Will the content underneath still be readable?",
-            "a": "Yes. The watermark is light grey and semi-transparent and placed diagonally, so the text and images beneath it stay legible."
+            "a": "Yes. The watermark is light gray and semi-transparent and placed diagonally, so the text and images beneath it stay legible."
           },
           {
             "q": "Does it support other languages?",
@@ -2918,7 +2918,7 @@
         "items": [
           {
             "title": "How it looks",
-            "text": "The text is placed diagonally across the centre of every page in light grey and semi-transparent, so the content underneath stays readable."
+            "text": "The text is placed diagonally across the center of every page in light gray and semi-transparent, so the content underneath stays readable."
           },
           {
             "title": "Applies to every page",
@@ -2926,7 +2926,7 @@
           },
           {
             "title": "File size",
-            "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
+            "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
             "title": "Your files are deleted",
@@ -2943,14 +2943,14 @@
       "subtitle": "Add a page number to the bottom of every page of a PDF in seconds — free, online, and secure.",
       "uploader": {
         "dropText": "Drop your PDF here or click to upload",
-        "hint": "Maximum file size: 20 MB · Your file is processed securely",
+        "hint": "Maximum file size: 20 MB · Your file is processed securely",
         "button": "Add Page Numbers",
         "converting": "Adding page numbers…",
         "downloadReady": "Done! Your numbered PDF is ready.",
         "download": "Download PDF",
         "errorGeneric": "Something went wrong. Please try again.",
         "errorFileType": "Please choose a PDF file.",
-        "errorTooLarge": "That file is too large. The maximum size is 20 MB."
+        "errorTooLarge": "That file is too large. The maximum size is 20 MB."
       },
       "howTo": {
         "heading": "How to Add Page Numbers to a PDF Free",
@@ -2998,11 +2998,11 @@
           },
           {
             "q": "Is there a file size limit?",
-            "a": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
+            "a": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
             "q": "What do the page numbers look like?",
-            "a": "Each page gets a centred number at the bottom, shown as its position out of the total, like 3 / 12, in a clean, readable style."
+            "a": "Each page gets a centered number at the bottom, shown as its position out of the total, like 3 / 12, in a clean, readable style."
           },
           {
             "q": "Does it number every page?",
@@ -3010,7 +3010,7 @@
           },
           {
             "q": "Will the numbers cover my content?",
-            "a": "No. The number sits in the bottom margin in small grey text, so it does not overlap the content of your pages."
+            "a": "No. The number sits in the bottom margin in small gray text, so it does not overlap the content of your pages."
           }
         ]
       },
@@ -3070,15 +3070,15 @@
         "items": [
           {
             "title": "Where numbers go",
-            "text": "Each page gets a number centred at the bottom, shown as the page's position out of the total — for example 3 / 12."
+            "text": "Each page gets a number centered at the bottom, shown as the page's position out of the total — for example 3 / 12."
           },
           {
             "title": "It won't cover your content",
-            "text": "The number sits in the bottom margin in small grey text, so it does not overlap the content of your pages."
+            "text": "The number sits in the bottom margin in small gray text, so it does not overlap the content of your pages."
           },
           {
             "title": "File size",
-            "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
+            "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
             "title": "Your files are deleted",
@@ -3265,14 +3265,14 @@
       "subtitle": "Turn every page of your PDF into a high-quality JPG image in seconds — free, online, and secure.",
       "uploader": {
         "dropText": "Drop your PDF here or click to upload",
-        "hint": "Maximum file size: 20 MB · Your file is processed securely",
+        "hint": "Maximum file size: 20 MB · Your file is processed securely",
         "button": "Convert to JPG",
         "converting": "Converting your PDF to JPG…",
         "downloadReady": "Done! Your JPG images (ZIP) are ready.",
         "download": "Download ZIP",
         "errorGeneric": "Something went wrong. Please try again.",
         "errorFileType": "Please choose a PDF file.",
-        "errorTooLarge": "That file is too large. The maximum size is 20 MB."
+        "errorTooLarge": "That file is too large. The maximum size is 20 MB."
       },
       "howTo": {
         "heading": "How to Convert PDF to JPG Free",
@@ -3283,7 +3283,7 @@
           },
           {
             "title": "Convert",
-            "text": "Click “Convert to JPG” and our free online tool renders every page to a high-quality JPG image in seconds."
+            "text": "Click \"Convert to JPG\" and our free online tool renders every page to a high-quality JPG image in seconds."
           },
           {
             "title": "Download",
@@ -3355,7 +3355,7 @@
           },
           {
             "title": "File size",
-            "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
+            "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
             "title": "Your files are deleted",
@@ -3368,7 +3368,7 @@
         "items": [
           {
             "q": "How do I convert a PDF to JPG?",
-            "a": "Upload your PDF above, click “Convert to JPG”, and download the ZIP — it contains one JPG image per page. The whole process takes just a few seconds."
+            "a": "Upload your PDF above, click \"Convert to JPG\", and download the ZIP — it contains one JPG image per page. The whole process takes just a few seconds."
           },
           {
             "q": "What format and structure do I get?",
@@ -3396,7 +3396,7 @@
           },
           {
             "q": "Is there a file size limit?",
-            "a": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
+            "a": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           }
         ]
       }
@@ -3409,14 +3409,14 @@
       "subtitle": "Turn every page of your PDF into a sharp, lossless PNG image in seconds — free, online, and secure.",
       "uploader": {
         "dropText": "Drop your PDF here or click to upload",
-        "hint": "Maximum file size: 20 MB · Your file is processed securely",
+        "hint": "Maximum file size: 20 MB · Your file is processed securely",
         "button": "Convert to PNG",
         "converting": "Converting your PDF to PNG…",
         "downloadReady": "Done! Your PNG images (ZIP) are ready.",
         "download": "Download ZIP",
         "errorGeneric": "Something went wrong. Please try again.",
         "errorFileType": "Please choose a PDF file.",
-        "errorTooLarge": "That file is too large. The maximum size is 20 MB."
+        "errorTooLarge": "That file is too large. The maximum size is 20 MB."
       },
       "howTo": {
         "heading": "How to Convert PDF to PNG Free",
@@ -3427,7 +3427,7 @@
           },
           {
             "title": "Convert",
-            "text": "Click “Convert to PNG” and our free online tool renders every page to a sharp, lossless PNG in seconds."
+            "text": "Click \"Convert to PNG\" and our free online tool renders every page to a sharp, lossless PNG in seconds."
           },
           {
             "title": "Download",
@@ -3499,7 +3499,7 @@
           },
           {
             "title": "File size",
-            "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
+            "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
             "title": "Your files are deleted",
@@ -3512,7 +3512,7 @@
         "items": [
           {
             "q": "How do I convert a PDF to PNG?",
-            "a": "Upload your PDF above, click “Convert to PNG”, and download the ZIP — it contains one PNG image per page. The whole process takes just a few seconds."
+            "a": "Upload your PDF above, click \"Convert to PNG\", and download the ZIP — it contains one PNG image per page. The whole process takes just a few seconds."
           },
           {
             "q": "What format and structure do I get?",
@@ -3540,7 +3540,7 @@
           },
           {
             "q": "Is there a file size limit?",
-            "a": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
+            "a": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           }
         ]
       }
@@ -3553,14 +3553,14 @@
       "subtitle": "Pull the original embedded photos and graphics out of a PDF in seconds — free, online, and secure.",
       "uploader": {
         "dropText": "Drop your PDF here or click to upload",
-        "hint": "Maximum file size: 20 MB · Your file is processed securely",
+        "hint": "Maximum file size: 20 MB · Your file is processed securely",
         "button": "Extract images",
         "converting": "Extracting images…",
         "downloadReady": "Done! Your extracted images (ZIP) are ready.",
         "download": "Download ZIP",
         "errorGeneric": "Something went wrong. Please try again.",
         "errorFileType": "Please choose a PDF file.",
-        "errorTooLarge": "That file is too large. The maximum size is 20 MB."
+        "errorTooLarge": "That file is too large. The maximum size is 20 MB."
       },
       "howTo": {
         "heading": "How to Extract Images from a PDF Free",
@@ -3571,7 +3571,7 @@
           },
           {
             "title": "Extract",
-            "text": "Click “Extract images” and our free online tool finds the embedded images and pulls them out in seconds."
+            "text": "Click \"Extract images\" and our free online tool finds the embedded images and pulls them out in seconds."
           },
           {
             "title": "Download",
@@ -3643,7 +3643,7 @@
           },
           {
             "title": "File size",
-            "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
+            "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
             "title": "Your files are deleted",
@@ -3656,7 +3656,7 @@
         "items": [
           {
             "q": "How do I extract images from a PDF?",
-            "a": "Upload your PDF above, click “Extract images”, and download the ZIP — it contains the images that were embedded in the file. The whole process takes just a few seconds."
+            "a": "Upload your PDF above, click \"Extract images\", and download the ZIP — it contains the images that were embedded in the file. The whole process takes just a few seconds."
           },
           {
             "q": "How is this different from PDF to JPG?",
@@ -3668,7 +3668,7 @@
           },
           {
             "q": "What if the PDF has no images?",
-            "a": "If the document is all text, or its “images” are really vector drawings, there may be nothing to extract and the tool will tell you so."
+            "a": "If the document is all text, or its \"images\" are really vector drawings, there may be nothing to extract and the tool will tell you so."
           },
           {
             "q": "Will the quality be reduced?",
@@ -3684,7 +3684,7 @@
           },
           {
             "q": "Is there a file size limit?",
-            "a": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
+            "a": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           }
         ]
       }
@@ -3698,14 +3698,14 @@
       "paramPlaceholder": "Choose a password",
       "uploader": {
         "dropText": "Drop your PDF here or click to upload",
-        "hint": "Maximum file size: 20 MB · Your file is processed securely",
+        "hint": "Maximum file size: 20 MB · Your file is processed securely",
         "button": "Protect PDF",
         "converting": "Protecting your PDF…",
         "downloadReady": "Done! Your password-protected PDF is ready.",
         "download": "Download PDF",
         "errorGeneric": "Something went wrong. Please try again.",
         "errorFileType": "Please choose a PDF file.",
-        "errorTooLarge": "That file is too large. The maximum size is 20 MB."
+        "errorTooLarge": "That file is too large. The maximum size is 20 MB."
       },
       "howTo": {
         "heading": "How to Password-Protect a PDF Free",
@@ -3716,7 +3716,7 @@
           },
           {
             "title": "Set a password",
-            "text": "Type the password you want to use, then click “Protect PDF”. Your file is encrypted in seconds."
+            "text": "Type the password you want to use, then click \"Protect PDF\". Your file is encrypted in seconds."
           },
           {
             "title": "Download",
@@ -3788,7 +3788,7 @@
           },
           {
             "title": "File size",
-            "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
+            "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
             "title": "Your files are deleted",
@@ -3801,7 +3801,7 @@
         "items": [
           {
             "q": "How do I password-protect a PDF?",
-            "a": "Upload your PDF above, type the password you want to use, click “Protect PDF”, and download the encrypted file. The whole process takes just a few seconds."
+            "a": "Upload your PDF above, type the password you want to use, click \"Protect PDF\", and download the encrypted file. The whole process takes just a few seconds."
           },
           {
             "q": "What does the password do?",
@@ -3829,7 +3829,7 @@
           },
           {
             "q": "Is there a file size limit?",
-            "a": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
+            "a": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           }
         ]
       }
@@ -3843,14 +3843,14 @@
       "paramPlaceholder": "Enter the PDF's password",
       "uploader": {
         "dropText": "Drop your PDF here or click to upload",
-        "hint": "Maximum file size: 20 MB · Your file is processed securely",
+        "hint": "Maximum file size: 20 MB · Your file is processed securely",
         "button": "Unlock PDF",
         "converting": "Unlocking your PDF…",
         "downloadReady": "Done! Your unlocked PDF is ready.",
         "download": "Download PDF",
         "errorGeneric": "Something went wrong. Please try again.",
         "errorFileType": "Please choose a PDF file.",
-        "errorTooLarge": "That file is too large. The maximum size is 20 MB."
+        "errorTooLarge": "That file is too large. The maximum size is 20 MB."
       },
       "howTo": {
         "heading": "How to Unlock a PDF Free",
@@ -3861,7 +3861,7 @@
           },
           {
             "title": "Enter the password",
-            "text": "Type the PDF's current password, then click “Unlock PDF”. The password is removed in seconds."
+            "text": "Type the PDF's current password, then click \"Unlock PDF\". The password is removed in seconds."
           },
           {
             "title": "Download",
@@ -3933,7 +3933,7 @@
           },
           {
             "title": "File size",
-            "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
+            "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
             "title": "Your files are deleted",
@@ -3946,7 +3946,7 @@
         "items": [
           {
             "q": "How do I unlock a PDF?",
-            "a": "Upload the protected PDF above, enter its current password, click “Unlock PDF”, and download the unlocked file. The whole process takes just a few seconds."
+            "a": "Upload the protected PDF above, enter its current password, click \"Unlock PDF\", and download the unlocked file. The whole process takes just a few seconds."
           },
           {
             "q": "Do I need to know the password?",
@@ -3974,7 +3974,7 @@
           },
           {
             "q": "Is there a file size limit?",
-            "a": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
+            "a": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           }
         ]
       }
@@ -3987,14 +3987,14 @@
       "subtitle": "Get your PDF under 100 KB for upload forms and email, with as little quality loss as possible.",
       "uploader": {
         "dropText": "Drop your PDF here or click to upload",
-        "hint": "Maximum file size: 20 MB · Your file is processed securely",
+        "hint": "Maximum file size: 20 MB · Your file is processed securely",
         "button": "Compress PDF",
         "converting": "Compressing your PDF…",
         "downloadReady": "Done! Your compressed PDF is ready.",
         "download": "Download PDF",
         "errorGeneric": "Something went wrong while compressing. Please try again.",
         "errorFileType": "Please choose a PDF file.",
-        "errorTooLarge": "That file is too large. The maximum size is 20 MB.",
+        "errorTooLarge": "That file is too large. The maximum size is 20 MB.",
         "missed": "This is the smallest we could make it, but it is still over 100 KB. Try removing pages or splitting the PDF."
       },
       "howTo": {
@@ -4027,7 +4027,7 @@
           },
           {
             "title": "File size",
-            "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
+            "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
             "title": "Your files are deleted",
@@ -4064,7 +4064,7 @@
           },
           {
             "q": "Is there a file size limit?",
-            "a": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
+            "a": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
             "q": "Does compressing change my original file?",
@@ -4081,14 +4081,14 @@
       "subtitle": "Get your PDF under 200 KB for upload forms and email, with as little quality loss as possible.",
       "uploader": {
         "dropText": "Drop your PDF here or click to upload",
-        "hint": "Maximum file size: 20 MB · Your file is processed securely",
+        "hint": "Maximum file size: 20 MB · Your file is processed securely",
         "button": "Compress PDF",
         "converting": "Compressing your PDF…",
         "downloadReady": "Done! Your compressed PDF is ready.",
         "download": "Download PDF",
         "errorGeneric": "Something went wrong while compressing. Please try again.",
         "errorFileType": "Please choose a PDF file.",
-        "errorTooLarge": "That file is too large. The maximum size is 20 MB.",
+        "errorTooLarge": "That file is too large. The maximum size is 20 MB.",
         "missed": "This is the smallest we could make it, but it is still over 200 KB. Try removing pages or splitting the PDF."
       },
       "howTo": {
@@ -4113,7 +4113,7 @@
         "items": [
           {
             "title": "When to choose 200 KB",
-            "text": "Best for one or two pages, such as a CV, a diploma or a signed form. Choose it over 100 KB whenever the form allows it."
+            "text": "Best for one or two pages, such as a CV, a diploma or a signed form. Choose it over 100 KB whenever the form allows it."
           },
           {
             "title": "Already small enough?",
@@ -4121,7 +4121,7 @@
           },
           {
             "title": "File size",
-            "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
+            "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
             "title": "Your files are deleted",
@@ -4158,7 +4158,7 @@
           },
           {
             "q": "Is there a file size limit?",
-            "a": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
+            "a": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
             "q": "Does compressing change my original file?",
@@ -4175,14 +4175,14 @@
       "subtitle": "Get your PDF under 1 MB for upload forms and email, with as little quality loss as possible.",
       "uploader": {
         "dropText": "Drop your PDF here or click to upload",
-        "hint": "Maximum file size: 20 MB · Your file is processed securely",
+        "hint": "Maximum file size: 20 MB · Your file is processed securely",
         "button": "Compress PDF",
         "converting": "Compressing your PDF…",
         "downloadReady": "Done! Your compressed PDF is ready.",
         "download": "Download PDF",
         "errorGeneric": "Something went wrong while compressing. Please try again.",
         "errorFileType": "Please choose a PDF file.",
-        "errorTooLarge": "That file is too large. The maximum size is 20 MB.",
+        "errorTooLarge": "That file is too large. The maximum size is 20 MB.",
         "missed": "This is the smallest we could make it, but it is still over 1 MB. Try removing pages or splitting the PDF."
       },
       "howTo": {
@@ -4215,7 +4215,7 @@
           },
           {
             "title": "File size",
-            "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
+            "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
             "title": "Your files are deleted",
@@ -4252,7 +4252,7 @@
           },
           {
             "q": "Is there a file size limit?",
-            "a": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
+            "a": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
             "q": "Does compressing change my original file?",

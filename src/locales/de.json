@@ -242,7 +242,7 @@
       ],
       "heroUploader": {
         "dropText": "PDF oder Bild hier ablegen oder zum Auswählen klicken",
-        "hint": "PDF, JPG, PNG, Markdown oder TXT · bis zu 20 MB",
+        "hint": "PDF, JPG, PNG, Markdown oder TXT · bis zu 20 MB",
         "urlLabel": "oder von einer URL importieren",
         "urlPlaceholder": "Datei-URL einfügen",
         "urlButton": "Importieren",
@@ -325,7 +325,7 @@
           },
           {
             "q": "Gibt es eine Dateigrößenbeschränkung?",
-            "a": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
+            "a": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
             "q": "Funktioniert es auf Windows, Mac und Mobilgeräten?",
@@ -346,14 +346,14 @@
       "subtitle": "Verwandeln Sie PDF-Dateien in Sekunden in vollständig bearbeitbare Excel-Tabellen (XLSX) – kostenlos, online und sicher.",
       "uploader": {
         "dropText": "PDF hier ablegen oder zum Hochladen klicken",
-        "hint": "Maximale Dateigröße: 20 MB · Ihre Datei wird sicher verarbeitet",
+        "hint": "Maximale Dateigröße: 20 MB · Ihre Datei wird sicher verarbeitet",
         "button": "In Excel umwandeln",
         "converting": "Ihr PDF wird umgewandelt…",
         "downloadReady": "Fertig! Ihre Excel-Tabelle ist bereit.",
         "download": "XLSX herunterladen",
         "errorGeneric": "Bei der Umwandlung ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut.",
         "errorFileType": "Bitte wählen Sie eine PDF-Datei.",
-        "errorTooLarge": "Diese Datei ist zu groß. Die maximale Größe beträgt 20 MB."
+        "errorTooLarge": "Diese Datei ist zu groß. Die maximale Größe beträgt 20 MB."
       },
       "howTo": {
         "heading": "So wandeln Sie Dateien kostenlos in und aus PDF um",
@@ -421,13 +421,13 @@
           },
           {
             "q": "Gibt es eine Dateigrößenbeschränkung?",
-            "a": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
+            "a": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           }
         ]
       },
       "benefits": {
         "heading": "Warum PDFConvertMe",
-        "intro": "Unser kostenloser PDF-zu-Excel-Konverter baut Ihre Tabellen in echte, bearbeitbare Tabellenblätter um – präzise, in Sekunden und ohne Ihre Daten an irgendjemanden zu senden.",
+        "intro": "Unser kostenloser PDF-zu-Excel-Konverter baut Ihre Tabellen in echte, bearbeitbare Tabellenblätter um – präzise, in Sekunden und ohne Registrierung.",
         "items": [
           {
             "title": "Privat und sicher",
@@ -485,7 +485,7 @@
           },
           {
             "title": "Dateigröße",
-            "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
+            "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
             "title": "Ihre Dateien werden gelöscht",
@@ -502,14 +502,14 @@
       "subtitle": "Verwandeln Sie PDF-Dateien in Sekunden in vollständig bearbeitbare Word-Dokumente (DOCX) – kostenlos, online und sicher.",
       "uploader": {
         "dropText": "PDF hier ablegen oder zum Hochladen klicken",
-        "hint": "Maximale Dateigröße: 20 MB · Ihre Datei wird sicher verarbeitet",
+        "hint": "Maximale Dateigröße: 20 MB · Ihre Datei wird sicher verarbeitet",
         "button": "In Word umwandeln",
         "converting": "Ihr PDF wird umgewandelt…",
         "downloadReady": "Fertig! Ihr Word-Dokument ist bereit.",
         "download": "DOCX herunterladen",
         "errorGeneric": "Bei der Umwandlung ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut.",
         "errorFileType": "Bitte wählen Sie eine PDF-Datei.",
-        "errorTooLarge": "Diese Datei ist zu groß. Die maximale Größe beträgt 20 MB."
+        "errorTooLarge": "Diese Datei ist zu groß. Die maximale Größe beträgt 20 MB."
       },
       "howTo": {
         "heading": "So wandeln Sie PDF kostenlos in Word um",
@@ -561,7 +561,7 @@
           },
           {
             "q": "Gibt es eine Dateigrößenbeschränkung?",
-            "a": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
+            "a": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
             "q": "Bleiben Layout und Formatierung erhalten?",
@@ -641,7 +641,7 @@
           },
           {
             "title": "Dateigröße",
-            "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
+            "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
             "title": "Ihre Dateien werden gelöscht",
@@ -658,14 +658,14 @@
       "subtitle": "Verwandeln Sie PDF-Dateien in Sekunden in bearbeitbare PowerPoint-Präsentationen (PPTX) – kostenlos, online und sicher.",
       "uploader": {
         "dropText": "PDF hier ablegen oder zum Hochladen klicken",
-        "hint": "Maximale Dateigröße: 20 MB · Ihre Datei wird sicher verarbeitet",
+        "hint": "Maximale Dateigröße: 20 MB · Ihre Datei wird sicher verarbeitet",
         "button": "In PowerPoint umwandeln",
         "converting": "Ihr PDF wird umgewandelt…",
         "downloadReady": "Fertig! Ihre PowerPoint-Präsentation ist bereit.",
         "download": "PPTX herunterladen",
         "errorGeneric": "Bei der Umwandlung ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut.",
         "errorFileType": "Bitte wählen Sie eine PDF-Datei.",
-        "errorTooLarge": "Diese Datei ist zu groß. Die maximale Größe beträgt 20 MB."
+        "errorTooLarge": "Diese Datei ist zu groß. Die maximale Größe beträgt 20 MB."
       },
       "howTo": {
         "heading": "So wandeln Sie PDF kostenlos in PowerPoint um",
@@ -717,7 +717,7 @@
           },
           {
             "q": "Gibt es eine Dateigrößenbeschränkung?",
-            "a": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
+            "a": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
             "q": "Welches Format erhalte ich?",
@@ -797,7 +797,7 @@
           },
           {
             "title": "Dateigröße",
-            "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
+            "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
             "title": "Ihre Dateien werden gelöscht",
@@ -814,14 +814,14 @@
       "subtitle": "Verwandeln Sie Ihre JPG-Bilder in Sekunden in ein PDF-Dokument – kostenlos, online und sicher.",
       "uploader": {
         "dropText": "JPG hier ablegen oder zum Hochladen klicken",
-        "hint": "Maximale Dateigröße: 20 MB · Ihre Datei wird sicher verarbeitet",
+        "hint": "Maximale Dateigröße: 20 MB · Ihre Datei wird sicher verarbeitet",
         "button": "In PDF umwandeln",
         "converting": "Ihr Bild wird umgewandelt…",
         "downloadReady": "Fertig! Ihr PDF ist bereit.",
         "download": "PDF herunterladen",
         "errorGeneric": "Bei der Umwandlung ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut.",
         "errorFileType": "Bitte wählen Sie ein JPG-Bild.",
-        "errorTooLarge": "Diese Datei ist zu groß. Die maximale Größe beträgt 20 MB."
+        "errorTooLarge": "Diese Datei ist zu groß. Die maximale Größe beträgt 20 MB."
       },
       "howTo": {
         "heading": "So wandeln Sie JPG kostenlos in PDF um",
@@ -869,7 +869,7 @@
           },
           {
             "q": "Gibt es eine Dateigrößenbeschränkung?",
-            "a": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
+            "a": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
             "q": "Welche Bildformate kann ich verwenden?",
@@ -945,7 +945,7 @@
           },
           {
             "title": "Dateigröße",
-            "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
+            "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
             "title": "Ihre Dateien werden gelöscht",
@@ -962,14 +962,14 @@
       "subtitle": "Verwandeln Sie Ihre PNG-Bilder in Sekunden in ein PDF-Dokument – kostenlos, online und sicher.",
       "uploader": {
         "dropText": "PNG hier ablegen oder zum Hochladen klicken",
-        "hint": "Maximale Dateigröße: 20 MB · Ihre Datei wird sicher verarbeitet",
+        "hint": "Maximale Dateigröße: 20 MB · Ihre Datei wird sicher verarbeitet",
         "button": "In PDF umwandeln",
         "converting": "Ihr Bild wird umgewandelt…",
         "downloadReady": "Fertig! Ihr PDF ist bereit.",
         "download": "PDF herunterladen",
         "errorGeneric": "Bei der Umwandlung ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut.",
         "errorFileType": "Bitte wählen Sie ein PNG-Bild.",
-        "errorTooLarge": "Diese Datei ist zu groß. Die maximale Größe beträgt 20 MB."
+        "errorTooLarge": "Diese Datei ist zu groß. Die maximale Größe beträgt 20 MB."
       },
       "howTo": {
         "heading": "So wandeln Sie PNG kostenlos in PDF um",
@@ -1017,7 +1017,7 @@
           },
           {
             "q": "Gibt es eine Dateigrößenbeschränkung?",
-            "a": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
+            "a": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
             "q": "Welche Bildformate kann ich verwenden?",
@@ -1093,7 +1093,7 @@
           },
           {
             "title": "Dateigröße",
-            "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
+            "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
             "title": "Ihre Dateien werden gelöscht",
@@ -1110,14 +1110,14 @@
       "subtitle": "Fügen Sie mehrere PDF-Dateien in Sekunden zu einem Dokument zusammen – kostenlos, online und sicher.",
       "uploader": {
         "dropText": "PDFs hier ablegen oder zum Hochladen klicken",
-        "hint": "Wählen Sie 2 oder mehr PDFs · Maximal 40 MB insgesamt · Sicher verarbeitet",
+        "hint": "Wählen Sie 2 oder mehr PDFs · Maximal 40 MB insgesamt · Sicher verarbeitet",
         "button": "PDFs zusammenführen",
         "converting": "Ihre PDFs werden zusammengeführt…",
         "downloadReady": "Fertig! Ihr zusammengeführtes PDF ist bereit.",
         "download": "PDF herunterladen",
         "errorGeneric": "Beim Zusammenführen ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut.",
         "errorFileType": "Bitte wählen Sie PDF-Dateien.",
-        "errorTooLarge": "Diese Dateien sind zu groß. Maximal 40 MB insgesamt.",
+        "errorTooLarge": "Diese Dateien sind zu groß. Maximal 40 MB insgesamt.",
         "errorMin": "Bitte wählen Sie mindestens zwei PDF-Dateien."
       },
       "howTo": {
@@ -1166,11 +1166,11 @@
           },
           {
             "q": "Gibt es eine Dateigrößenbeschränkung?",
-            "a": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
+            "a": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
             "q": "Wie viele PDFs kann ich auf einmal zusammenführen?",
-            "a": "Sie können mehrere PDFs auf einmal auswählen; solange die Gesamtgröße unter 40 MB bleibt, gibt es keine feste Grenze für die Anzahl der Dateien."
+            "a": "Sie können mehrere PDFs auf einmal auswählen; solange die Gesamtgröße unter 40 MB bleibt, gibt es keine feste Grenze für die Anzahl der Dateien."
           },
           {
             "q": "Kann ich die Reihenfolge der Seiten wählen?",
@@ -1242,7 +1242,7 @@
           },
           {
             "title": "Dateigröße",
-            "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
+            "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
             "title": "Ihre Dateien werden gelöscht",
@@ -1259,14 +1259,14 @@
       "subtitle": "Teilen Sie ein PDF in Sekunden in einzelne einseitige Dateien auf – kostenlos, online und sicher.",
       "uploader": {
         "dropText": "PDF hier ablegen oder zum Hochladen klicken",
-        "hint": "Maximale Dateigröße: 20 MB · Ihre Datei wird sicher verarbeitet",
+        "hint": "Maximale Dateigröße: 20 MB · Ihre Datei wird sicher verarbeitet",
         "button": "PDF teilen",
         "converting": "Ihr PDF wird geteilt…",
         "downloadReady": "Fertig! Ihre geteilten Seiten (ZIP) sind bereit.",
         "download": "ZIP herunterladen",
         "errorGeneric": "Beim Teilen ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut.",
         "errorFileType": "Bitte wählen Sie eine PDF-Datei.",
-        "errorTooLarge": "Diese Datei ist zu groß. Die maximale Größe beträgt 20 MB."
+        "errorTooLarge": "Diese Datei ist zu groß. Die maximale Größe beträgt 20 MB."
       },
       "howTo": {
         "heading": "So teilen Sie ein PDF kostenlos",
@@ -1314,7 +1314,7 @@
           },
           {
             "q": "Gibt es eine Dateigrößenbeschränkung?",
-            "a": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
+            "a": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
             "q": "Wie werden die geteilten Seiten benannt?",
@@ -1390,7 +1390,7 @@
           },
           {
             "title": "Dateigröße",
-            "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
+            "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
             "title": "Ihre Dateien werden gelöscht",
@@ -1408,14 +1408,14 @@
       "paramPlaceholder": "Zu löschende Seiten, z. B. 2, 5-7",
       "uploader": {
         "dropText": "PDF hier ablegen oder zum Hochladen klicken",
-        "hint": "Maximale Dateigröße: 20 MB · Ihre Datei wird sicher verarbeitet",
+        "hint": "Maximale Dateigröße: 20 MB · Ihre Datei wird sicher verarbeitet",
         "button": "Seiten löschen",
         "converting": "Seiten werden entfernt…",
         "downloadReady": "Fertig! Ihr bearbeitetes PDF ist bereit.",
         "download": "PDF herunterladen",
         "errorGeneric": "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut.",
         "errorFileType": "Bitte wählen Sie eine PDF-Datei.",
-        "errorTooLarge": "Diese Datei ist zu groß. Die maximale Größe beträgt 20 MB."
+        "errorTooLarge": "Diese Datei ist zu groß. Die maximale Größe beträgt 20 MB."
       },
       "howTo": {
         "heading": "So löschen Sie Seiten aus einem PDF kostenlos",
@@ -1463,7 +1463,7 @@
           },
           {
             "q": "Gibt es eine Dateigrößenbeschränkung?",
-            "a": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
+            "a": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
             "q": "Kann ich einen Seitenbereich löschen?",
@@ -1539,7 +1539,7 @@
           },
           {
             "title": "Dateigröße",
-            "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
+            "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
             "title": "Ihre Dateien werden gelöscht",
@@ -1556,14 +1556,14 @@
       "subtitle": "Reduzieren Sie die Größe Ihres PDFs in Sekunden – kostenlos, online und sicher.",
       "uploader": {
         "dropText": "PDF hier ablegen oder zum Hochladen klicken",
-        "hint": "Maximale Dateigröße: 20 MB · Ihre Datei wird sicher verarbeitet",
+        "hint": "Maximale Dateigröße: 20 MB · Ihre Datei wird sicher verarbeitet",
         "button": "PDF komprimieren",
         "converting": "Ihr PDF wird komprimiert…",
         "downloadReady": "Fertig! Ihr komprimiertes PDF ist bereit.",
         "download": "PDF herunterladen",
         "errorGeneric": "Beim Komprimieren ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut.",
         "errorFileType": "Bitte wählen Sie eine PDF-Datei.",
-        "errorTooLarge": "Diese Datei ist zu groß. Die maximale Größe beträgt 20 MB."
+        "errorTooLarge": "Diese Datei ist zu groß. Die maximale Größe beträgt 20 MB."
       },
       "howTo": {
         "heading": "So komprimieren Sie ein PDF kostenlos",
@@ -1611,7 +1611,7 @@
           },
           {
             "q": "Gibt es eine Dateigrößenbeschränkung?",
-            "a": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
+            "a": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
             "q": "Leidet die Qualität?",
@@ -1691,7 +1691,7 @@
           },
           {
             "title": "Dateigröße",
-            "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
+            "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
             "title": "Ihre Dateien werden gelöscht",
@@ -1708,14 +1708,14 @@
       "subtitle": "Verwandeln Sie Ihre Markdown-Dateien (.md) in Sekunden in ein sauberes, formatiertes PDF – kostenlos, online und sicher.",
       "uploader": {
         "dropText": "Markdown-Datei hier ablegen oder zum Hochladen klicken",
-        "hint": "Maximale Dateigröße: 20 MB · Ihre Datei wird sicher verarbeitet",
+        "hint": "Maximale Dateigröße: 20 MB · Ihre Datei wird sicher verarbeitet",
         "button": "In PDF umwandeln",
         "converting": "Ihr Markdown wird umgewandelt…",
         "downloadReady": "Fertig! Ihr PDF ist bereit.",
         "download": "PDF herunterladen",
         "errorGeneric": "Bei der Umwandlung ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut.",
         "errorFileType": "Bitte wählen Sie eine Markdown-Datei (.md).",
-        "errorTooLarge": "Diese Datei ist zu groß. Die maximale Größe beträgt 20 MB."
+        "errorTooLarge": "Diese Datei ist zu groß. Die maximale Größe beträgt 20 MB."
       },
       "howTo": {
         "heading": "So wandeln Sie Markdown kostenlos in PDF um",
@@ -1763,7 +1763,7 @@
           },
           {
             "q": "Gibt es eine Dateigrößenbeschränkung?",
-            "a": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
+            "a": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
             "q": "Werden Codeblöcke unterstützt?",
@@ -1839,7 +1839,7 @@
           },
           {
             "title": "Dateigröße",
-            "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
+            "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
             "title": "Ihre Dateien werden gelöscht",
@@ -1856,14 +1856,14 @@
       "subtitle": "Verwandeln Sie Textdateien (.txt) in Sekunden in ein sauberes, paginiertes PDF – kostenlos, online und sicher.",
       "uploader": {
         "dropText": "Textdatei hier ablegen oder zum Hochladen klicken",
-        "hint": "Maximale Dateigröße: 20 MB · Ihre Datei wird sicher verarbeitet",
+        "hint": "Maximale Dateigröße: 20 MB · Ihre Datei wird sicher verarbeitet",
         "button": "In PDF umwandeln",
         "converting": "Ihr Text wird umgewandelt…",
         "downloadReady": "Fertig! Ihr PDF ist bereit.",
         "download": "PDF herunterladen",
         "errorGeneric": "Bei der Umwandlung ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut.",
         "errorFileType": "Bitte wählen Sie eine Textdatei (.txt).",
-        "errorTooLarge": "Diese Datei ist zu groß. Die maximale Größe beträgt 20 MB."
+        "errorTooLarge": "Diese Datei ist zu groß. Die maximale Größe beträgt 20 MB."
       },
       "howTo": {
         "heading": "So wandeln Sie TXT kostenlos in PDF um",
@@ -1911,7 +1911,7 @@
           },
           {
             "q": "Gibt es eine Dateigrößenbeschränkung?",
-            "a": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
+            "a": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
             "q": "Werden lange Zeilen umbrochen?",
@@ -1987,7 +1987,7 @@
           },
           {
             "title": "Dateigröße",
-            "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
+            "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
             "title": "Ihre Dateien werden gelöscht",
@@ -2004,14 +2004,14 @@
       "subtitle": "Extrahieren Sie den Text aus einem PDF in Sekunden in eine .txt-Datei – kostenlos, online und sicher.",
       "uploader": {
         "dropText": "PDF hier ablegen oder zum Hochladen klicken",
-        "hint": "Maximale Dateigröße: 20 MB · Ihre Datei wird sicher verarbeitet",
+        "hint": "Maximale Dateigröße: 20 MB · Ihre Datei wird sicher verarbeitet",
         "button": "In Text umwandeln",
         "converting": "Ihr Text wird extrahiert…",
         "downloadReady": "Fertig! Ihre Textdatei ist bereit.",
         "download": "TXT herunterladen",
         "errorGeneric": "Bei der Umwandlung ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut.",
         "errorFileType": "Bitte wählen Sie eine PDF-Datei.",
-        "errorTooLarge": "Diese Datei ist zu groß. Die maximale Größe beträgt 20 MB."
+        "errorTooLarge": "Diese Datei ist zu groß. Die maximale Größe beträgt 20 MB."
       },
       "howTo": {
         "heading": "So wandeln Sie PDF kostenlos in Text um",
@@ -2059,7 +2059,7 @@
           },
           {
             "q": "Gibt es eine Dateigrößenbeschränkung?",
-            "a": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
+            "a": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
             "q": "Welches Format erhalte ich?",
@@ -2139,7 +2139,7 @@
           },
           {
             "title": "Dateigröße",
-            "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
+            "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
             "title": "Ihre Dateien werden gelöscht",
@@ -2156,14 +2156,14 @@
       "subtitle": "Verwandeln Sie Vektor-PDFs in Sekunden in bearbeitbare AutoCAD-DXF-Zeichnungen – kostenlos, online und sicher.",
       "uploader": {
         "dropText": "PDF hier ablegen oder zum Hochladen klicken",
-        "hint": "Maximale Dateigröße: 20 MB · Ihre Datei wird sicher verarbeitet",
+        "hint": "Maximale Dateigröße: 20 MB · Ihre Datei wird sicher verarbeitet",
         "button": "In DXF umwandeln",
         "converting": "Ihr PDF wird umgewandelt…",
         "downloadReady": "Fertig! Ihre DXF-Zeichnung ist bereit.",
         "download": "DXF herunterladen",
         "errorGeneric": "Bei der Umwandlung ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut.",
         "errorFileType": "Bitte wählen Sie eine PDF-Datei.",
-        "errorTooLarge": "Diese Datei ist zu groß. Die maximale Größe beträgt 20 MB."
+        "errorTooLarge": "Diese Datei ist zu groß. Die maximale Größe beträgt 20 MB."
       },
       "howTo": {
         "heading": "So wandeln Sie PDF kostenlos in AutoCAD um",
@@ -2215,7 +2215,7 @@
           },
           {
             "q": "Gibt es eine Dateigrößenbeschränkung?",
-            "a": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
+            "a": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
             "q": "Welche CAD-Programme öffnen das DXF?",
@@ -2287,7 +2287,7 @@
           },
           {
             "title": "Dateigröße",
-            "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
+            "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
             "title": "Ihre Dateien werden gelöscht",
@@ -2305,14 +2305,14 @@
       "paramPlaceholder": "Drehwinkel: 90, 180 oder 270",
       "uploader": {
         "dropText": "PDF hier ablegen oder zum Hochladen klicken",
-        "hint": "Maximale Dateigröße: 20 MB · Ihre Datei wird sicher verarbeitet",
+        "hint": "Maximale Dateigröße: 20 MB · Ihre Datei wird sicher verarbeitet",
         "button": "PDF drehen",
         "converting": "Ihr PDF wird gedreht…",
         "downloadReady": "Fertig! Ihr gedrehtes PDF ist bereit.",
         "download": "PDF herunterladen",
         "errorGeneric": "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut.",
         "errorFileType": "Bitte wählen Sie eine PDF-Datei.",
-        "errorTooLarge": "Diese Datei ist zu groß. Die maximale Größe beträgt 20 MB."
+        "errorTooLarge": "Diese Datei ist zu groß. Die maximale Größe beträgt 20 MB."
       },
       "howTo": {
         "heading": "So drehen Sie ein PDF kostenlos",
@@ -2360,7 +2360,7 @@
           },
           {
             "q": "Gibt es eine Dateigrößenbeschränkung?",
-            "a": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
+            "a": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
             "q": "Dreht es jede Seite oder nur eine?",
@@ -2436,7 +2436,7 @@
           },
           {
             "title": "Dateigröße",
-            "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
+            "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
             "title": "Ihre Dateien werden gelöscht",
@@ -2453,14 +2453,14 @@
       "subtitle": "Führen Sie Formularfelder und Anmerkungen in die Seite ein, sodass Ihr PDF nicht bearbeitet werden kann – in Sekunden, kostenlos, online und sicher.",
       "uploader": {
         "dropText": "PDF hier ablegen oder zum Hochladen klicken",
-        "hint": "Maximale Dateigröße: 20 MB · Ihre Datei wird sicher verarbeitet",
+        "hint": "Maximale Dateigröße: 20 MB · Ihre Datei wird sicher verarbeitet",
         "button": "PDF glätten",
         "converting": "Ihr PDF wird geglättet…",
         "downloadReady": "Fertig! Ihr geglättetes PDF ist bereit.",
         "download": "PDF herunterladen",
         "errorGeneric": "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut.",
         "errorFileType": "Bitte wählen Sie eine PDF-Datei.",
-        "errorTooLarge": "Diese Datei ist zu groß. Die maximale Größe beträgt 20 MB."
+        "errorTooLarge": "Diese Datei ist zu groß. Die maximale Größe beträgt 20 MB."
       },
       "howTo": {
         "heading": "So glätten Sie ein PDF kostenlos",
@@ -2508,7 +2508,7 @@
           },
           {
             "q": "Gibt es eine Dateigrößenbeschränkung?",
-            "a": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
+            "a": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
             "q": "Kann ich das Formular danach noch bearbeiten?",
@@ -2580,7 +2580,7 @@
           },
           {
             "title": "Dateigröße",
-            "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
+            "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
             "title": "Ihre Dateien werden gelöscht",
@@ -2598,14 +2598,14 @@
       "paramPlaceholder": "Zu behaltende Seiten, z. B. 1, 4, 8-10",
       "uploader": {
         "dropText": "PDF hier ablegen oder zum Hochladen klicken",
-        "hint": "Maximale Dateigröße: 20 MB · Ihre Datei wird sicher verarbeitet",
+        "hint": "Maximale Dateigröße: 20 MB · Ihre Datei wird sicher verarbeitet",
         "button": "Seiten extrahieren",
         "converting": "Seiten werden extrahiert…",
         "downloadReady": "Fertig! Ihr bearbeitetes PDF ist bereit.",
         "download": "PDF herunterladen",
         "errorGeneric": "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut.",
         "errorFileType": "Bitte wählen Sie eine PDF-Datei.",
-        "errorTooLarge": "Diese Datei ist zu groß. Die maximale Größe beträgt 20 MB."
+        "errorTooLarge": "Diese Datei ist zu groß. Die maximale Größe beträgt 20 MB."
       },
       "howTo": {
         "heading": "So extrahieren Sie Seiten aus einem PDF kostenlos",
@@ -2653,7 +2653,7 @@
           },
           {
             "q": "Gibt es eine Dateigrößenbeschränkung?",
-            "a": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
+            "a": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
             "q": "Was, wenn ich stattdessen Seiten entfernen will?",
@@ -2725,7 +2725,7 @@
           },
           {
             "title": "Dateigröße",
-            "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
+            "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
             "title": "Ihre Dateien werden gelöscht",
@@ -2743,14 +2743,14 @@
       "paramPlaceholder": "Wasserzeichen-Text, z. B. VERTRAULICH",
       "uploader": {
         "dropText": "PDF hier ablegen oder zum Hochladen klicken",
-        "hint": "Maximale Dateigröße: 20 MB · Ihre Datei wird sicher verarbeitet",
+        "hint": "Maximale Dateigröße: 20 MB · Ihre Datei wird sicher verarbeitet",
         "button": "Wasserzeichen hinzufügen",
         "converting": "Wasserzeichen wird hinzugefügt…",
         "downloadReady": "Fertig! Ihr PDF mit Wasserzeichen ist bereit.",
         "download": "PDF herunterladen",
         "errorGeneric": "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut.",
         "errorFileType": "Bitte wählen Sie eine PDF-Datei.",
-        "errorTooLarge": "Diese Datei ist zu groß. Die maximale Größe beträgt 20 MB."
+        "errorTooLarge": "Diese Datei ist zu groß. Die maximale Größe beträgt 20 MB."
       },
       "howTo": {
         "heading": "So versehen Sie ein PDF kostenlos mit einem Wasserzeichen",
@@ -2798,7 +2798,7 @@
           },
           {
             "q": "Gibt es eine Dateigrößenbeschränkung?",
-            "a": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
+            "a": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
             "q": "Kann ich den Wasserzeichen-Text wählen?",
@@ -2874,7 +2874,7 @@
           },
           {
             "title": "Dateigröße",
-            "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
+            "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
             "title": "Ihre Dateien werden gelöscht",
@@ -2891,14 +2891,14 @@
       "subtitle": "Fügen Sie in Sekunden unten auf jeder Seite eines PDFs eine Seitenzahl hinzu – kostenlos, online und sicher.",
       "uploader": {
         "dropText": "PDF hier ablegen oder zum Hochladen klicken",
-        "hint": "Maximale Dateigröße: 20 MB · Ihre Datei wird sicher verarbeitet",
+        "hint": "Maximale Dateigröße: 20 MB · Ihre Datei wird sicher verarbeitet",
         "button": "Seitenzahlen hinzufügen",
         "converting": "Seitenzahlen werden hinzugefügt…",
         "downloadReady": "Fertig! Ihr nummeriertes PDF ist bereit.",
         "download": "PDF herunterladen",
         "errorGeneric": "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut.",
         "errorFileType": "Bitte wählen Sie eine PDF-Datei.",
-        "errorTooLarge": "Diese Datei ist zu groß. Die maximale Größe beträgt 20 MB."
+        "errorTooLarge": "Diese Datei ist zu groß. Die maximale Größe beträgt 20 MB."
       },
       "howTo": {
         "heading": "So fügen Sie einem PDF kostenlos Seitenzahlen hinzu",
@@ -2946,7 +2946,7 @@
           },
           {
             "q": "Gibt es eine Dateigrößenbeschränkung?",
-            "a": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
+            "a": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
             "q": "Wie sehen die Seitenzahlen aus?",
@@ -3022,7 +3022,7 @@
           },
           {
             "title": "Dateigröße",
-            "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
+            "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
             "title": "Ihre Dateien werden gelöscht",
@@ -3039,14 +3039,14 @@
       "subtitle": "Verwandeln Sie jede Seite Ihres PDFs in Sekunden in ein hochwertiges JPG-Bild: kostenlos, online und sicher.",
       "uploader": {
         "dropText": "PDF hier ablegen oder zum Hochladen klicken",
-        "hint": "Maximale Dateigröße: 20 MB · Ihre Datei wird sicher verarbeitet",
+        "hint": "Maximale Dateigröße: 20 MB · Ihre Datei wird sicher verarbeitet",
         "button": "In JPG umwandeln",
         "converting": "Ihr PDF wird in JPG umgewandelt…",
         "downloadReady": "Fertig! Ihre JPG-Bilder (ZIP) sind bereit.",
         "download": "ZIP herunterladen",
         "errorGeneric": "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut.",
         "errorFileType": "Bitte wählen Sie eine PDF-Datei.",
-        "errorTooLarge": "Diese Datei ist zu groß. Die maximale Größe beträgt 20 MB."
+        "errorTooLarge": "Diese Datei ist zu groß. Die maximale Größe beträgt 20 MB."
       },
       "howTo": {
         "heading": "PDF kostenlos in JPG umwandeln",
@@ -3098,7 +3098,7 @@
           },
           {
             "q": "Gibt es eine Dateigrößenbeschränkung?",
-            "a": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
+            "a": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           }
         ]
       },
@@ -3166,7 +3166,7 @@
           },
           {
             "title": "Dateigröße",
-            "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
+            "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
             "title": "Ihre Dateien werden gelöscht",
@@ -3183,14 +3183,14 @@
       "subtitle": "Verwandeln Sie jede Seite Ihres PDFs in Sekunden in ein scharfes, verlustfreies PNG-Bild: kostenlos, online und sicher.",
       "uploader": {
         "dropText": "PDF hier ablegen oder zum Hochladen klicken",
-        "hint": "Maximale Dateigröße: 20 MB · Ihre Datei wird sicher verarbeitet",
+        "hint": "Maximale Dateigröße: 20 MB · Ihre Datei wird sicher verarbeitet",
         "button": "In PNG umwandeln",
         "converting": "Ihr PDF wird in PNG umgewandelt…",
         "downloadReady": "Fertig! Ihre PNG-Bilder (ZIP) sind bereit.",
         "download": "ZIP herunterladen",
         "errorGeneric": "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut.",
         "errorFileType": "Bitte wählen Sie eine PDF-Datei.",
-        "errorTooLarge": "Diese Datei ist zu groß. Die maximale Größe beträgt 20 MB."
+        "errorTooLarge": "Diese Datei ist zu groß. Die maximale Größe beträgt 20 MB."
       },
       "howTo": {
         "heading": "PDF kostenlos in PNG umwandeln",
@@ -3242,7 +3242,7 @@
           },
           {
             "q": "Gibt es eine Dateigrößenbeschränkung?",
-            "a": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
+            "a": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           }
         ]
       },
@@ -3310,7 +3310,7 @@
           },
           {
             "title": "Dateigröße",
-            "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
+            "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
             "title": "Ihre Dateien werden gelöscht",
@@ -3327,14 +3327,14 @@
       "subtitle": "Holen Sie die originalen eingebetteten Fotos und Grafiken aus einem PDF in Sekunden: kostenlos, online und sicher.",
       "uploader": {
         "dropText": "PDF hier ablegen oder zum Hochladen klicken",
-        "hint": "Maximale Dateigröße: 20 MB · Ihre Datei wird sicher verarbeitet",
+        "hint": "Maximale Dateigröße: 20 MB · Ihre Datei wird sicher verarbeitet",
         "button": "Bilder extrahieren",
         "converting": "Bilder werden extrahiert…",
         "downloadReady": "Fertig! Ihre extrahierten Bilder (ZIP) sind bereit.",
         "download": "ZIP herunterladen",
         "errorGeneric": "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut.",
         "errorFileType": "Bitte wählen Sie eine PDF-Datei.",
-        "errorTooLarge": "Diese Datei ist zu groß. Die maximale Größe beträgt 20 MB."
+        "errorTooLarge": "Diese Datei ist zu groß. Die maximale Größe beträgt 20 MB."
       },
       "howTo": {
         "heading": "Bilder aus einem PDF kostenlos extrahieren",
@@ -3386,7 +3386,7 @@
           },
           {
             "q": "Gibt es eine Dateigrößenbeschränkung?",
-            "a": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
+            "a": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           }
         ]
       },
@@ -3454,7 +3454,7 @@
           },
           {
             "title": "Dateigröße",
-            "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
+            "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
             "title": "Ihre Dateien werden gelöscht",
@@ -3472,14 +3472,14 @@
       "paramPlaceholder": "Passwort wählen",
       "uploader": {
         "dropText": "PDF hier ablegen oder zum Hochladen klicken",
-        "hint": "Maximale Dateigröße: 20 MB · Ihre Datei wird sicher verarbeitet",
+        "hint": "Maximale Dateigröße: 20 MB · Ihre Datei wird sicher verarbeitet",
         "button": "PDF schützen",
         "converting": "Ihr PDF wird geschützt…",
         "downloadReady": "Fertig! Ihr passwortgeschütztes PDF ist bereit.",
         "download": "PDF herunterladen",
         "errorGeneric": "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut.",
         "errorFileType": "Bitte wählen Sie eine PDF-Datei.",
-        "errorTooLarge": "Diese Datei ist zu groß. Die maximale Größe beträgt 20 MB."
+        "errorTooLarge": "Diese Datei ist zu groß. Die maximale Größe beträgt 20 MB."
       },
       "howTo": {
         "heading": "PDF kostenlos mit Passwort schützen",
@@ -3531,7 +3531,7 @@
           },
           {
             "q": "Gibt es eine Dateigrößenbeschränkung?",
-            "a": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
+            "a": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           }
         ]
       },
@@ -3599,7 +3599,7 @@
           },
           {
             "title": "Dateigröße",
-            "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
+            "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
             "title": "Ihre Dateien werden gelöscht",
@@ -3617,14 +3617,14 @@
       "paramPlaceholder": "Passwort des PDFs eingeben",
       "uploader": {
         "dropText": "PDF hier ablegen oder zum Hochladen klicken",
-        "hint": "Maximale Dateigröße: 20 MB · Ihre Datei wird sicher verarbeitet",
+        "hint": "Maximale Dateigröße: 20 MB · Ihre Datei wird sicher verarbeitet",
         "button": "PDF entsperren",
         "converting": "Ihr PDF wird entsperrt…",
         "downloadReady": "Fertig! Ihr entsperrtes PDF ist bereit.",
         "download": "PDF herunterladen",
         "errorGeneric": "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut.",
         "errorFileType": "Bitte wählen Sie eine PDF-Datei.",
-        "errorTooLarge": "Diese Datei ist zu groß. Die maximale Größe beträgt 20 MB."
+        "errorTooLarge": "Diese Datei ist zu groß. Die maximale Größe beträgt 20 MB."
       },
       "howTo": {
         "heading": "PDF kostenlos entsperren",
@@ -3676,7 +3676,7 @@
           },
           {
             "q": "Gibt es eine Dateigrößenbeschränkung?",
-            "a": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
+            "a": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           }
         ]
       },
@@ -3744,7 +3744,7 @@
           },
           {
             "title": "Dateigröße",
-            "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
+            "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
             "title": "Ihre Dateien werden gelöscht",
@@ -3761,14 +3761,14 @@
       "subtitle": "Bringen Sie Ihr PDF für Formulare und E-Mails unter 100 KB, mit möglichst wenig Qualitätsverlust.",
       "uploader": {
         "dropText": "PDF hier ablegen oder zum Hochladen klicken",
-        "hint": "Maximale Dateigröße: 20 MB · Ihre Datei wird sicher verarbeitet",
+        "hint": "Maximale Dateigröße: 20 MB · Ihre Datei wird sicher verarbeitet",
         "button": "PDF komprimieren",
         "converting": "Ihr PDF wird komprimiert…",
         "downloadReady": "Fertig! Ihr komprimiertes PDF ist bereit.",
         "download": "PDF herunterladen",
         "errorGeneric": "Beim Komprimieren ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut.",
         "errorFileType": "Bitte wählen Sie eine PDF-Datei.",
-        "errorTooLarge": "Diese Datei ist zu groß. Die maximale Größe beträgt 20 MB.",
+        "errorTooLarge": "Diese Datei ist zu groß. Die maximale Größe beträgt 20 MB.",
         "missed": "Kleiner ging es leider nicht, die Datei liegt noch über 100 KB. Entfernen Sie Seiten oder teilen Sie das PDF."
       },
       "howTo": {
@@ -3801,7 +3801,7 @@
           },
           {
             "title": "Dateigröße",
-            "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
+            "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
             "title": "Ihre Dateien werden gelöscht",
@@ -3838,7 +3838,7 @@
           },
           {
             "q": "Gibt es eine Dateigrößenbeschränkung?",
-            "a": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
+            "a": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
             "q": "Ändert das Komprimieren meine Originaldatei?",
@@ -3855,14 +3855,14 @@
       "subtitle": "Bringen Sie Ihr PDF für Formulare und E-Mails unter 200 KB, mit möglichst wenig Qualitätsverlust.",
       "uploader": {
         "dropText": "PDF hier ablegen oder zum Hochladen klicken",
-        "hint": "Maximale Dateigröße: 20 MB · Ihre Datei wird sicher verarbeitet",
+        "hint": "Maximale Dateigröße: 20 MB · Ihre Datei wird sicher verarbeitet",
         "button": "PDF komprimieren",
         "converting": "Ihr PDF wird komprimiert…",
         "downloadReady": "Fertig! Ihr komprimiertes PDF ist bereit.",
         "download": "PDF herunterladen",
         "errorGeneric": "Beim Komprimieren ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut.",
         "errorFileType": "Bitte wählen Sie eine PDF-Datei.",
-        "errorTooLarge": "Diese Datei ist zu groß. Die maximale Größe beträgt 20 MB.",
+        "errorTooLarge": "Diese Datei ist zu groß. Die maximale Größe beträgt 20 MB.",
         "missed": "Kleiner ging es leider nicht, die Datei liegt noch über 200 KB. Entfernen Sie Seiten oder teilen Sie das PDF."
       },
       "howTo": {
@@ -3887,7 +3887,7 @@
         "items": [
           {
             "title": "Wann 200 KB die richtige Wahl ist",
-            "text": "Ideal für ein oder zwei Seiten wie Lebenslauf, Zeugnis oder unterschriebenes Formular. Nehmen Sie diese Größe statt 100 KB, wenn das Formular es erlaubt."
+            "text": "Ideal für ein oder zwei Seiten wie Lebenslauf, Zeugnis oder unterschriebenes Formular. Nehmen Sie diese Größe statt 100 KB, wenn das Formular es erlaubt."
           },
           {
             "title": "Schon klein genug?",
@@ -3895,7 +3895,7 @@
           },
           {
             "title": "Dateigröße",
-            "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
+            "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
             "title": "Ihre Dateien werden gelöscht",
@@ -3932,7 +3932,7 @@
           },
           {
             "q": "Gibt es eine Dateigrößenbeschränkung?",
-            "a": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
+            "a": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
             "q": "Ändert das Komprimieren meine Originaldatei?",
@@ -3949,14 +3949,14 @@
       "subtitle": "Bringen Sie Ihr PDF für Formulare und E-Mails unter 1 MB, mit möglichst wenig Qualitätsverlust.",
       "uploader": {
         "dropText": "PDF hier ablegen oder zum Hochladen klicken",
-        "hint": "Maximale Dateigröße: 20 MB · Ihre Datei wird sicher verarbeitet",
+        "hint": "Maximale Dateigröße: 20 MB · Ihre Datei wird sicher verarbeitet",
         "button": "PDF komprimieren",
         "converting": "Ihr PDF wird komprimiert…",
         "downloadReady": "Fertig! Ihr komprimiertes PDF ist bereit.",
         "download": "PDF herunterladen",
         "errorGeneric": "Beim Komprimieren ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut.",
         "errorFileType": "Bitte wählen Sie eine PDF-Datei.",
-        "errorTooLarge": "Diese Datei ist zu groß. Die maximale Größe beträgt 20 MB.",
+        "errorTooLarge": "Diese Datei ist zu groß. Die maximale Größe beträgt 20 MB.",
         "missed": "Kleiner ging es leider nicht, die Datei liegt noch über 1 MB. Entfernen Sie Seiten oder teilen Sie das PDF."
       },
       "howTo": {
@@ -3989,7 +3989,7 @@
           },
           {
             "title": "Dateigröße",
-            "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
+            "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
             "title": "Ihre Dateien werden gelöscht",
@@ -4026,7 +4026,7 @@
           },
           {
             "q": "Gibt es eine Dateigrößenbeschränkung?",
-            "a": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
+            "a": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
             "q": "Ändert das Komprimieren meine Originaldatei?",

@@ -123,6 +123,7 @@ input:focus-visible, .drop-zone:focus-within {
 .main-nav > a:hover,
 .nav-dropbtn:hover { color: var(--primary); }
 .caret { font-size: 0.7rem; }
+.menu-ico, .lang-code { display: none; }
 /* The box reaches down to the menu, so the menu stays open while the cursor
    travels to it. */
 .nav-dropdown, .lang-dropdown { position: relative; padding: 0.6rem 0; margin-block: -0.6rem; }
@@ -142,8 +143,8 @@ input:focus-visible, .drop-zone:focus-within {
   display: none;
   z-index: 30;
 }
-.nav-dropdown:hover .nav-menu,
-.nav-dropdown:focus-within .nav-menu { display: block; }
+.nav-dropdown.open .nav-menu,
+html:not(.js) .nav-dropdown:is(:hover, :focus-within) .nav-menu { display: block; }
 .nav-menu a {
   display: flex;
   align-items: center;
@@ -196,8 +197,8 @@ input:focus-visible, .drop-zone:focus-within {
   grid-template-columns: 1fr 1fr;
   gap: 0.1rem;
 }
-.lang-dropdown:hover .lang-mega,
-.lang-dropdown:focus-within .lang-mega { display: grid; }
+.lang-dropdown.open .lang-mega,
+html:not(.js) .lang-dropdown:is(:hover, :focus-within) .lang-mega { display: grid; }
 .lang-mega a {
   display: flex;
   align-items: center;
@@ -270,6 +271,7 @@ input:focus-visible, .drop-zone:focus-within {
 .drop-zone:hover .drop-icon .ico, .drop-zone.dragover .drop-icon .ico { transform: translateY(-4px); }
 @media (prefers-reduced-motion: reduce) { .drop-icon .ico { transition: none; } }
 .drop-text { font-weight: 700; font-size: 1.1rem; }
+.drop-text, .drop-hint { text-wrap: balance; }
 .drop-hint { color: var(--muted); font-size: 0.9rem; }
 .file-name { font-weight: 600; margin: 1rem 0 0; overflow-wrap: anywhere; }
 .param-label { display: block; margin: 1rem 0 0; text-align: left; font-size: 0.92rem; font-weight: 600; }
@@ -470,7 +472,7 @@ input:focus-visible, .drop-zone:focus-within {
 .tool-icon--security { background: var(--mint-soft); }
 .tool-icon--file { background: none; font-size: 3rem; }
 .tool-icon--lg { width: 4rem; height: 4rem; margin: 0 auto 1rem; font-size: 2.5rem; background: var(--card); border-radius: 20px; box-shadow: var(--shadow-md); }
-.tool-icon--file.tool-icon--lg { font-size: 4.25rem; background: none; box-shadow: none; }
+.tool-icon--file.tool-icon--lg { font-size: 4rem; background: none; box-shadow: none; }
 .tool-name { display: flex; flex-wrap: wrap; align-items: center; gap: 0.1rem 0.5rem; min-width: 0; font-weight: 700; font-size: 1.05rem; line-height: 1.35; overflow-wrap: anywhere; }
 .tool-desc { color: var(--muted); font-size: 0.92rem; line-height: 1.45; }
 .tool-badge {
@@ -591,7 +593,7 @@ input:focus-visible, .drop-zone:focus-within {
   /* The closing delay gives the cursor time to reach a menu that isn't directly
      under its button. */
   .nav-menu { left: auto; right: 1rem; transition: display 0.3s allow-discrete; }
-  .nav-dropdown:hover .nav-menu, .lang-dropdown:hover .nav-menu { z-index: 31; }
+  .nav-dropdown.open .nav-menu, .lang-dropdown.open .nav-menu { z-index: 31; }
 }
 
 @media (max-width: 720px) {
@@ -602,25 +604,28 @@ input:focus-visible, .drop-zone:focus-within {
   .hero--home { padding-top: 1.75rem; }
   .hero-points { font-size: 0.92rem; }
   .how-to, .benefits, .use-cases, .tips, .faq, .related { margin-block: 3.25rem; }
-  /* The header takes two or three rows here, so let it scroll away. */
-  .site-header { position: relative; }
-  /* Header: brand + language on the first row, nav centered on the second */
-  .header-inner { gap: 0 1rem; padding-block: 0.4rem 0.2rem; }
-  .main-nav { order: 3; width: 100%; margin-left: 0; justify-content: center; flex-wrap: wrap; gap: 0 1.25rem; }
-  .nav-dropbtn { font-size: 0.9rem; line-height: 1.25; }
-  /* Menus span the screen below the header and scroll on their own; opened
-     inline they made the sticky header taller than the screen, leaving the last
-     tools out of reach. */
+  /* One row in every language: logo, language code, menu button. "All Tools"
+     already lists everything in the other two menus. */
+  .header-inner { flex-wrap: nowrap; gap: 0.4rem; padding-block: 0.4rem; }
+  .main-nav { order: 3; margin-left: 0; }
+  .main-nav > .nav-dropdown:not(.nav-dropdown--mega), .main-nav .caret, .lang-cur { display: none; }
+  .lang-code { display: inline; font-weight: 600; }
+  .menu-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .menu-ico { display: block; font-size: 1.9rem; }
+  .main-nav .nav-dropbtn { min-width: 44px; justify-content: center; }
+  /* Menus span the screen below the header and scroll on their own. */
   .nav-dropdown, .lang-dropdown { padding: 0; margin-block: 0; }
   .lang-dropdown { margin-left: auto; }
   .nav-menu, .nav-mega, .lang-mega {
     left: 1rem;
     right: 1rem;
     min-width: 0;
-    max-height: calc(100vh - 10rem);
-    max-height: calc(100dvh - 10rem);
+    max-height: calc(100vh - 5.5rem);
+    max-height: calc(100dvh - 5.5rem);
   }
   .nav-mega .mega-grid { flex-direction: column; gap: 0.75rem; }
+  .footer-col a { padding: 0.55rem 0; margin: 0; }
+  .breadcrumb a { display: inline-block; padding: 0.35rem 0; }
   /* Tap targets ≥ 44px (WCAG 2.5.5). */
   .nav-dropbtn, .main-nav > a, .lang-btn { min-height: 44px; }
   .nav-menu a, .lang-mega a, .nav-mega a { min-height: 44px; align-items: center; white-space: normal; }

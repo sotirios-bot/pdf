@@ -242,7 +242,7 @@
       ],
       "heroUploader": {
         "dropText": "将 PDF 或图片拖放到此处，或点击选择",
-        "hint": "PDF、JPG、PNG、Markdown 或 TXT · 最大 20 MB",
+        "hint": "PDF、JPG、PNG、Markdown 或 TXT · 最大 20 MB",
         "urlLabel": "或从网址导入",
         "urlPlaceholder": "粘贴文件网址",
         "urlButton": "导入",
@@ -325,7 +325,7 @@
           },
           {
             "q": "有文件大小限制吗？",
-            "a": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
+            "a": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
           },
           {
             "q": "它能在 Windows、Mac 和移动设备上使用吗？",
@@ -346,14 +346,14 @@
       "subtitle": "几秒钟内将 PDF 文件转换为完全可编辑的 Excel 电子表格 (XLSX) — 免费、在线、安全。",
       "uploader": {
         "dropText": "将 PDF 拖放到此处，或点击上传",
-        "hint": "最大文件大小：20 MB · 您的文件将被安全处理",
+        "hint": "最大文件大小：20 MB · 您的文件将被安全处理",
         "button": "转换为 Excel",
         "converting": "正在转换您的 PDF…",
         "downloadReady": "完成！您的 Excel 电子表格已就绪。",
         "download": "下载 XLSX",
         "errorGeneric": "转换过程中出现错误。请重试。",
         "errorFileType": "请选择一个 PDF 文件。",
-        "errorTooLarge": "该文件太大。最大大小为 20 MB。"
+        "errorTooLarge": "该文件太大。最大大小为 20 MB。"
       },
       "howTo": {
         "heading": "如何免费将文件与 PDF 相互转换",
@@ -421,13 +421,13 @@
           },
           {
             "q": "有文件大小限制吗？",
-            "a": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
+            "a": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
           }
         ]
       },
       "benefits": {
         "heading": "为什么选择 PDFConvertMe",
-        "intro": "我们的免费 PDF 转 Excel 转换器会将您的表格重建为真正可编辑的电子表格——准确、只需几秒，而且不会把您的数据发送给任何人。",
+        "intro": "我们的免费 PDF 转 Excel 转换器会将您的表格重建为真正可编辑的电子表格——准确、只需几秒，而且无需注册。",
         "items": [
           {
             "title": "私密且安全",
@@ -485,7 +485,7 @@
           },
           {
             "title": "文件大小",
-            "text": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
+            "text": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
           },
           {
             "title": "您的文件会被删除",
@@ -502,14 +502,14 @@
       "subtitle": "几秒钟内将 PDF 文件转换为完全可编辑的 Word 文档 (DOCX) — 免费、在线、安全。",
       "uploader": {
         "dropText": "将 PDF 拖放到此处，或点击上传",
-        "hint": "最大文件大小：20 MB · 您的文件将被安全处理",
+        "hint": "最大文件大小：20 MB · 您的文件将被安全处理",
         "button": "转换为 Word",
         "converting": "正在转换您的 PDF…",
         "downloadReady": "完成！您的 Word 文档已就绪。",
         "download": "下载 DOCX",
         "errorGeneric": "转换过程中出现错误。请重试。",
         "errorFileType": "请选择一个 PDF 文件。",
-        "errorTooLarge": "该文件太大。最大大小为 20 MB。"
+        "errorTooLarge": "该文件太大。最大大小为 20 MB。"
       },
       "howTo": {
         "heading": "如何免费将 PDF 转换为 Word",
@@ -561,7 +561,7 @@
           },
           {
             "q": "有文件大小限制吗？",
-            "a": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
+            "a": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
           },
           {
             "q": "版式和格式会保留吗？",
@@ -641,7 +641,7 @@
           },
           {
             "title": "文件大小",
-            "text": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
+            "text": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
           },
           {
             "title": "您的文件会被删除",
@@ -658,14 +658,14 @@
       "subtitle": "几秒钟内将 PDF 文件转换为可编辑的 PowerPoint 演示文稿 (PPTX) — 免费、在线、安全。",
       "uploader": {
         "dropText": "将 PDF 拖放到此处，或点击上传",
-        "hint": "最大文件大小：20 MB · 您的文件将被安全处理",
+        "hint": "最大文件大小：20 MB · 您的文件将被安全处理",
         "button": "转换为 PowerPoint",
         "converting": "正在转换您的 PDF…",
         "downloadReady": "完成！您的 PowerPoint 演示文稿已就绪。",
         "download": "下载 PPTX",
         "errorGeneric": "转换过程中出现错误。请重试。",
         "errorFileType": "请选择一个 PDF 文件。",
-        "errorTooLarge": "该文件太大。最大大小为 20 MB。"
+        "errorTooLarge": "该文件太大。最大大小为 20 MB。"
       },
       "howTo": {
         "heading": "如何免费将 PDF 转换为 PowerPoint",
@@ -717,7 +717,7 @@
           },
           {
             "q": "有文件大小限制吗？",
-            "a": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
+            "a": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
           },
           {
             "q": "我会得到哪种格式？",
@@ -797,7 +797,7 @@
           },
           {
             "title": "文件大小",
-            "text": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
+            "text": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
           },
           {
             "title": "您的文件会被删除",
@@ -814,14 +814,14 @@
       "subtitle": "几秒钟内将您的 JPG 图片转换为 PDF 文档 — 免费、在线、安全。",
       "uploader": {
         "dropText": "将 JPG 拖放到此处，或点击上传",
-        "hint": "最大文件大小：20 MB · 您的文件将被安全处理",
+        "hint": "最大文件大小：20 MB · 您的文件将被安全处理",
         "button": "转换为 PDF",
         "converting": "正在转换您的图片…",
         "downloadReady": "完成！您的 PDF 已就绪。",
         "download": "下载 PDF",
         "errorGeneric": "转换过程中出现错误。请重试。",
         "errorFileType": "请选择一张 JPG 图片。",
-        "errorTooLarge": "该文件太大。最大大小为 20 MB。"
+        "errorTooLarge": "该文件太大。最大大小为 20 MB。"
       },
       "howTo": {
         "heading": "如何免费将 JPG 转换为 PDF",
@@ -869,7 +869,7 @@
           },
           {
             "q": "有文件大小限制吗？",
-            "a": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
+            "a": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
           },
           {
             "q": "我可以使用哪些图片格式？",
@@ -945,7 +945,7 @@
           },
           {
             "title": "文件大小",
-            "text": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
+            "text": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
           },
           {
             "title": "您的文件会被删除",
@@ -962,14 +962,14 @@
       "subtitle": "几秒钟内将您的 PNG 图片转换为 PDF 文档 — 免费、在线、安全。",
       "uploader": {
         "dropText": "将 PNG 拖放到此处，或点击上传",
-        "hint": "最大文件大小：20 MB · 您的文件将被安全处理",
+        "hint": "最大文件大小：20 MB · 您的文件将被安全处理",
         "button": "转换为 PDF",
         "converting": "正在转换您的图片…",
         "downloadReady": "完成！您的 PDF 已就绪。",
         "download": "下载 PDF",
         "errorGeneric": "转换过程中出现错误。请重试。",
         "errorFileType": "请选择一张 PNG 图片。",
-        "errorTooLarge": "该文件太大。最大大小为 20 MB。"
+        "errorTooLarge": "该文件太大。最大大小为 20 MB。"
       },
       "howTo": {
         "heading": "如何免费将 PNG 转换为 PDF",
@@ -1017,7 +1017,7 @@
           },
           {
             "q": "有文件大小限制吗？",
-            "a": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
+            "a": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
           },
           {
             "q": "我可以使用哪些图片格式？",
@@ -1093,7 +1093,7 @@
           },
           {
             "title": "文件大小",
-            "text": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
+            "text": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
           },
           {
             "title": "您的文件会被删除",
@@ -1110,14 +1110,14 @@
       "subtitle": "几秒钟内将多个 PDF 文件合并为一个文档 — 免费、在线、安全。",
       "uploader": {
         "dropText": "将多个 PDF 拖放到此处，或点击上传",
-        "hint": "选择 2 个或更多 PDF · 总共最多 40 MB · 安全处理",
+        "hint": "选择 2 个或更多 PDF · 总共最多 40 MB · 安全处理",
         "button": "合并 PDF",
         "converting": "正在合并您的 PDF…",
         "downloadReady": "完成！您合并后的 PDF 已就绪。",
         "download": "下载 PDF",
         "errorGeneric": "合并过程中出现错误。请重试。",
         "errorFileType": "请选择 PDF 文件。",
-        "errorTooLarge": "这些文件太大。总共最多 40 MB。",
+        "errorTooLarge": "这些文件太大。总共最多 40 MB。",
         "errorMin": "请至少选择两个 PDF 文件。"
       },
       "howTo": {
@@ -1166,11 +1166,11 @@
           },
           {
             "q": "有文件大小限制吗？",
-            "a": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
+            "a": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
           },
           {
             "q": "我一次可以合并多少个 PDF？",
-            "a": "您可以一次选择多个 PDF；只要合并后的总大小不超过 40 MB，文件数量就没有固定上限。"
+            "a": "您可以一次选择多个 PDF；只要合并后的总大小不超过 40 MB，文件数量就没有固定上限。"
           },
           {
             "q": "我可以选择页面的顺序吗？",
@@ -1242,7 +1242,7 @@
           },
           {
             "title": "文件大小",
-            "text": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
+            "text": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
           },
           {
             "title": "您的文件会被删除",
@@ -1259,14 +1259,14 @@
       "subtitle": "几秒钟内将 PDF 拆分为单独的单页文件 — 免费、在线、安全。",
       "uploader": {
         "dropText": "将 PDF 拖放到此处，或点击上传",
-        "hint": "最大文件大小：20 MB · 您的文件将被安全处理",
+        "hint": "最大文件大小：20 MB · 您的文件将被安全处理",
         "button": "拆分 PDF",
         "converting": "正在拆分您的 PDF…",
         "downloadReady": "完成！您拆分后的页面 (ZIP) 已就绪。",
         "download": "下载 ZIP",
         "errorGeneric": "拆分过程中出现错误。请重试。",
         "errorFileType": "请选择一个 PDF 文件。",
-        "errorTooLarge": "该文件太大。最大大小为 20 MB。"
+        "errorTooLarge": "该文件太大。最大大小为 20 MB。"
       },
       "howTo": {
         "heading": "如何免费拆分 PDF",
@@ -1314,7 +1314,7 @@
           },
           {
             "q": "有文件大小限制吗？",
-            "a": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
+            "a": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
           },
           {
             "q": "拆分后的页面如何命名？",
@@ -1390,7 +1390,7 @@
           },
           {
             "title": "文件大小",
-            "text": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
+            "text": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
           },
           {
             "title": "您的文件会被删除",
@@ -1408,14 +1408,14 @@
       "paramPlaceholder": "要删除的页面，例如 2, 5-7",
       "uploader": {
         "dropText": "将 PDF 拖放到此处，或点击上传",
-        "hint": "最大文件大小：20 MB · 您的文件将被安全处理",
+        "hint": "最大文件大小：20 MB · 您的文件将被安全处理",
         "button": "删除页面",
         "converting": "正在删除页面…",
         "downloadReady": "完成！您编辑后的 PDF 已就绪。",
         "download": "下载 PDF",
         "errorGeneric": "出现错误。请重试。",
         "errorFileType": "请选择一个 PDF 文件。",
-        "errorTooLarge": "该文件太大。最大大小为 20 MB。"
+        "errorTooLarge": "该文件太大。最大大小为 20 MB。"
       },
       "howTo": {
         "heading": "如何免费从 PDF 中删除页面",
@@ -1463,7 +1463,7 @@
           },
           {
             "q": "有文件大小限制吗？",
-            "a": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
+            "a": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
           },
           {
             "q": "我可以删除一个页码范围吗？",
@@ -1539,7 +1539,7 @@
           },
           {
             "title": "文件大小",
-            "text": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
+            "text": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
           },
           {
             "title": "您的文件会被删除",
@@ -1556,14 +1556,14 @@
       "subtitle": "几秒钟内减小您的 PDF 文件大小 — 免费、在线、安全。",
       "uploader": {
         "dropText": "将 PDF 拖放到此处，或点击上传",
-        "hint": "最大文件大小：20 MB · 您的文件将被安全处理",
+        "hint": "最大文件大小：20 MB · 您的文件将被安全处理",
         "button": "压缩 PDF",
         "converting": "正在压缩您的 PDF…",
         "downloadReady": "完成！您压缩后的 PDF 已就绪。",
         "download": "下载 PDF",
         "errorGeneric": "压缩过程中出现错误。请重试。",
         "errorFileType": "请选择一个 PDF 文件。",
-        "errorTooLarge": "该文件太大。最大大小为 20 MB。"
+        "errorTooLarge": "该文件太大。最大大小为 20 MB。"
       },
       "howTo": {
         "heading": "如何免费压缩 PDF",
@@ -1611,7 +1611,7 @@
           },
           {
             "q": "有文件大小限制吗？",
-            "a": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
+            "a": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
           },
           {
             "q": "质量会下降吗？",
@@ -1691,7 +1691,7 @@
           },
           {
             "title": "文件大小",
-            "text": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
+            "text": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
           },
           {
             "title": "您的文件会被删除",
@@ -1708,14 +1708,14 @@
       "subtitle": "几秒钟内将您的 Markdown (.md) 文件转换为干净、格式化的 PDF — 免费、在线、安全。",
       "uploader": {
         "dropText": "将 Markdown 文件拖放到此处，或点击上传",
-        "hint": "最大文件大小：20 MB · 您的文件将被安全处理",
+        "hint": "最大文件大小：20 MB · 您的文件将被安全处理",
         "button": "转换为 PDF",
         "converting": "正在转换您的 Markdown…",
         "downloadReady": "完成！您的 PDF 已就绪。",
         "download": "下载 PDF",
         "errorGeneric": "转换过程中出现错误。请重试。",
         "errorFileType": "请选择一个 Markdown (.md) 文件。",
-        "errorTooLarge": "该文件太大。最大大小为 20 MB。"
+        "errorTooLarge": "该文件太大。最大大小为 20 MB。"
       },
       "howTo": {
         "heading": "如何免费将 Markdown 转换为 PDF",
@@ -1763,7 +1763,7 @@
           },
           {
             "q": "有文件大小限制吗？",
-            "a": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
+            "a": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
           },
           {
             "q": "支持代码块吗？",
@@ -1839,7 +1839,7 @@
           },
           {
             "title": "文件大小",
-            "text": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
+            "text": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
           },
           {
             "title": "您的文件会被删除",
@@ -1856,14 +1856,14 @@
       "subtitle": "几秒钟内将纯文本 (.txt) 文件转换为干净、分页的 PDF — 免费、在线、安全。",
       "uploader": {
         "dropText": "将文本文件拖放到此处，或点击上传",
-        "hint": "最大文件大小：20 MB · 您的文件将被安全处理",
+        "hint": "最大文件大小：20 MB · 您的文件将被安全处理",
         "button": "转换为 PDF",
         "converting": "正在转换您的文本…",
         "downloadReady": "完成！您的 PDF 已就绪。",
         "download": "下载 PDF",
         "errorGeneric": "转换过程中出现错误。请重试。",
         "errorFileType": "请选择一个文本 (.txt) 文件。",
-        "errorTooLarge": "该文件太大。最大大小为 20 MB。"
+        "errorTooLarge": "该文件太大。最大大小为 20 MB。"
       },
       "howTo": {
         "heading": "如何免费将 TXT 转换为 PDF",
@@ -1911,7 +1911,7 @@
           },
           {
             "q": "有文件大小限制吗？",
-            "a": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
+            "a": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
           },
           {
             "q": "过长的行会自动换行吗？",
@@ -1987,7 +1987,7 @@
           },
           {
             "title": "文件大小",
-            "text": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
+            "text": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
           },
           {
             "title": "您的文件会被删除",
@@ -2004,14 +2004,14 @@
       "subtitle": "几秒钟内将 PDF 中的文本提取为纯 .txt 文件 — 免费、在线、安全。",
       "uploader": {
         "dropText": "将 PDF 拖放到此处，或点击上传",
-        "hint": "最大文件大小：20 MB · 您的文件将被安全处理",
+        "hint": "最大文件大小：20 MB · 您的文件将被安全处理",
         "button": "转换为文本",
         "converting": "正在提取您的文本…",
         "downloadReady": "完成！您的文本文件已就绪。",
         "download": "下载 TXT",
         "errorGeneric": "转换过程中出现错误。请重试。",
         "errorFileType": "请选择一个 PDF 文件。",
-        "errorTooLarge": "该文件太大。最大大小为 20 MB。"
+        "errorTooLarge": "该文件太大。最大大小为 20 MB。"
       },
       "howTo": {
         "heading": "如何免费将 PDF 转换为文本",
@@ -2059,7 +2059,7 @@
           },
           {
             "q": "有文件大小限制吗？",
-            "a": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
+            "a": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
           },
           {
             "q": "我会得到哪种格式？",
@@ -2139,7 +2139,7 @@
           },
           {
             "title": "文件大小",
-            "text": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
+            "text": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
           },
           {
             "title": "您的文件会被删除",
@@ -2156,14 +2156,14 @@
       "subtitle": "几秒钟内将矢量 PDF 转换为可编辑的 AutoCAD DXF 图纸 — 免费、在线、安全。",
       "uploader": {
         "dropText": "将 PDF 拖放到此处，或点击上传",
-        "hint": "最大文件大小：20 MB · 您的文件将被安全处理",
+        "hint": "最大文件大小：20 MB · 您的文件将被安全处理",
         "button": "转换为 DXF",
         "converting": "正在转换您的 PDF…",
         "downloadReady": "完成！您的 DXF 图纸已就绪。",
         "download": "下载 DXF",
         "errorGeneric": "转换过程中出现错误。请重试。",
         "errorFileType": "请选择一个 PDF 文件。",
-        "errorTooLarge": "该文件太大。最大大小为 20 MB。"
+        "errorTooLarge": "该文件太大。最大大小为 20 MB。"
       },
       "howTo": {
         "heading": "如何免费将 PDF 转换为 AutoCAD",
@@ -2215,7 +2215,7 @@
           },
           {
             "q": "有文件大小限制吗？",
-            "a": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
+            "a": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
           },
           {
             "q": "哪些 CAD 应用能打开 DXF？",
@@ -2287,7 +2287,7 @@
           },
           {
             "title": "文件大小",
-            "text": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
+            "text": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
           },
           {
             "title": "您的文件会被删除",
@@ -2305,14 +2305,14 @@
       "paramPlaceholder": "旋转角度：90、180 或 270",
       "uploader": {
         "dropText": "将 PDF 拖放到此处，或点击上传",
-        "hint": "最大文件大小：20 MB · 您的文件将被安全处理",
+        "hint": "最大文件大小：20 MB · 您的文件将被安全处理",
         "button": "旋转 PDF",
         "converting": "正在旋转您的 PDF…",
         "downloadReady": "完成！您旋转后的 PDF 已就绪。",
         "download": "下载 PDF",
         "errorGeneric": "出现错误。请重试。",
         "errorFileType": "请选择一个 PDF 文件。",
-        "errorTooLarge": "该文件太大。最大大小为 20 MB。"
+        "errorTooLarge": "该文件太大。最大大小为 20 MB。"
       },
       "howTo": {
         "heading": "如何免费旋转 PDF",
@@ -2360,7 +2360,7 @@
           },
           {
             "q": "有文件大小限制吗？",
-            "a": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
+            "a": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
           },
           {
             "q": "它是旋转每一页还是只旋转一页？",
@@ -2436,7 +2436,7 @@
           },
           {
             "title": "文件大小",
-            "text": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
+            "text": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
           },
           {
             "title": "您的文件会被删除",
@@ -2453,14 +2453,14 @@
       "subtitle": "将表单字段和注释合并到页面中，使您的 PDF 无法被编辑 — 几秒钟内完成，免费、在线、安全。",
       "uploader": {
         "dropText": "将 PDF 拖放到此处，或点击上传",
-        "hint": "最大文件大小：20 MB · 您的文件将被安全处理",
+        "hint": "最大文件大小：20 MB · 您的文件将被安全处理",
         "button": "展平 PDF",
         "converting": "正在展平您的 PDF…",
         "downloadReady": "完成！您展平后的 PDF 已就绪。",
         "download": "下载 PDF",
         "errorGeneric": "出现错误。请重试。",
         "errorFileType": "请选择一个 PDF 文件。",
-        "errorTooLarge": "该文件太大。最大大小为 20 MB。"
+        "errorTooLarge": "该文件太大。最大大小为 20 MB。"
       },
       "howTo": {
         "heading": "如何免费展平 PDF",
@@ -2508,7 +2508,7 @@
           },
           {
             "q": "有文件大小限制吗？",
-            "a": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
+            "a": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
           },
           {
             "q": "之后我还能编辑表单吗？",
@@ -2580,7 +2580,7 @@
           },
           {
             "title": "文件大小",
-            "text": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
+            "text": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
           },
           {
             "title": "您的文件会被删除",
@@ -2598,14 +2598,14 @@
       "paramPlaceholder": "要保留的页面，例如 1, 4, 8-10",
       "uploader": {
         "dropText": "将 PDF 拖放到此处，或点击上传",
-        "hint": "最大文件大小：20 MB · 您的文件将被安全处理",
+        "hint": "最大文件大小：20 MB · 您的文件将被安全处理",
         "button": "提取页面",
         "converting": "正在提取页面…",
         "downloadReady": "完成！您编辑后的 PDF 已就绪。",
         "download": "下载 PDF",
         "errorGeneric": "出现错误。请重试。",
         "errorFileType": "请选择一个 PDF 文件。",
-        "errorTooLarge": "该文件太大。最大大小为 20 MB。"
+        "errorTooLarge": "该文件太大。最大大小为 20 MB。"
       },
       "howTo": {
         "heading": "如何免费提取 PDF 页面",
@@ -2653,7 +2653,7 @@
           },
           {
             "q": "有文件大小限制吗？",
-            "a": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
+            "a": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
           },
           {
             "q": "如果我想删除页面怎么办？",
@@ -2725,7 +2725,7 @@
           },
           {
             "title": "文件大小",
-            "text": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
+            "text": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
           },
           {
             "title": "您的文件会被删除",
@@ -2743,14 +2743,14 @@
       "paramPlaceholder": "水印文字，例如 机密",
       "uploader": {
         "dropText": "将 PDF 拖放到此处，或点击上传",
-        "hint": "最大文件大小：20 MB · 您的文件将被安全处理",
+        "hint": "最大文件大小：20 MB · 您的文件将被安全处理",
         "button": "添加水印",
         "converting": "正在添加水印…",
         "downloadReady": "完成！您的水印 PDF 已就绪。",
         "download": "下载 PDF",
         "errorGeneric": "出现错误。请重试。",
         "errorFileType": "请选择一个 PDF 文件。",
-        "errorTooLarge": "该文件太大。最大大小为 20 MB。"
+        "errorTooLarge": "该文件太大。最大大小为 20 MB。"
       },
       "howTo": {
         "heading": "如何免费为 PDF 添加水印",
@@ -2798,7 +2798,7 @@
           },
           {
             "q": "有文件大小限制吗？",
-            "a": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
+            "a": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
           },
           {
             "q": "我可以选择水印文字吗？",
@@ -2874,7 +2874,7 @@
           },
           {
             "title": "文件大小",
-            "text": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
+            "text": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
           },
           {
             "title": "您的文件会被删除",
@@ -2891,14 +2891,14 @@
       "subtitle": "几秒钟内在 PDF 的每一页底部添加页码 — 免费、在线、安全。",
       "uploader": {
         "dropText": "将 PDF 拖放到此处，或点击上传",
-        "hint": "最大文件大小：20 MB · 您的文件将被安全处理",
+        "hint": "最大文件大小：20 MB · 您的文件将被安全处理",
         "button": "添加页码",
         "converting": "正在添加页码…",
         "downloadReady": "完成！您已编号的 PDF 已就绪。",
         "download": "下载 PDF",
         "errorGeneric": "出现错误。请重试。",
         "errorFileType": "请选择一个 PDF 文件。",
-        "errorTooLarge": "该文件太大。最大大小为 20 MB。"
+        "errorTooLarge": "该文件太大。最大大小为 20 MB。"
       },
       "howTo": {
         "heading": "如何免费为 PDF 添加页码",
@@ -2946,7 +2946,7 @@
           },
           {
             "q": "有文件大小限制吗？",
-            "a": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
+            "a": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
           },
           {
             "q": "页码是什么样子的？",
@@ -3022,7 +3022,7 @@
           },
           {
             "title": "文件大小",
-            "text": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
+            "text": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
           },
           {
             "title": "您的文件会被删除",
@@ -3039,14 +3039,14 @@
       "subtitle": "几秒内把 PDF 的每一页转换为高质量 JPG 图片：免费、在线、安全。",
       "uploader": {
         "dropText": "将 PDF 拖放到此处，或点击上传",
-        "hint": "最大文件大小：20 MB · 您的文件将被安全处理",
+        "hint": "最大文件大小：20 MB · 您的文件将被安全处理",
         "button": "转换为 JPG",
         "converting": "正在将您的 PDF 转换为 JPG…",
         "downloadReady": "完成！您的 JPG 图片（ZIP）已就绪。",
         "download": "下载 ZIP",
         "errorGeneric": "出了点问题，请重试。",
         "errorFileType": "请选择一个 PDF 文件。",
-        "errorTooLarge": "该文件太大。最大大小为 20 MB。"
+        "errorTooLarge": "该文件太大。最大大小为 20 MB。"
       },
       "howTo": {
         "heading": "如何免费将 PDF 转换为 JPG",
@@ -3098,7 +3098,7 @@
           },
           {
             "q": "有文件大小限制吗？",
-            "a": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
+            "a": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
           }
         ]
       },
@@ -3166,7 +3166,7 @@
           },
           {
             "title": "文件大小",
-            "text": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
+            "text": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
           },
           {
             "title": "您的文件会被删除",
@@ -3183,14 +3183,14 @@
       "subtitle": "几秒内把 PDF 的每一页转换为清晰、无损的 PNG 图片：免费、在线、安全。",
       "uploader": {
         "dropText": "将 PDF 拖放到此处，或点击上传",
-        "hint": "最大文件大小：20 MB · 您的文件将被安全处理",
+        "hint": "最大文件大小：20 MB · 您的文件将被安全处理",
         "button": "转换为 PNG",
         "converting": "正在将您的 PDF 转换为 PNG…",
         "downloadReady": "完成！您的 PNG 图片（ZIP）已就绪。",
         "download": "下载 ZIP",
         "errorGeneric": "出了点问题，请重试。",
         "errorFileType": "请选择一个 PDF 文件。",
-        "errorTooLarge": "该文件太大。最大大小为 20 MB。"
+        "errorTooLarge": "该文件太大。最大大小为 20 MB。"
       },
       "howTo": {
         "heading": "如何免费将 PDF 转换为 PNG",
@@ -3242,7 +3242,7 @@
           },
           {
             "q": "有文件大小限制吗？",
-            "a": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
+            "a": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
           }
         ]
       },
@@ -3310,7 +3310,7 @@
           },
           {
             "title": "文件大小",
-            "text": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
+            "text": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
           },
           {
             "title": "您的文件会被删除",
@@ -3327,14 +3327,14 @@
       "subtitle": "几秒内取出 PDF 中嵌入的原始照片和图形：免费、在线、安全。",
       "uploader": {
         "dropText": "将 PDF 拖放到此处，或点击上传",
-        "hint": "最大文件大小：20 MB · 您的文件将被安全处理",
+        "hint": "最大文件大小：20 MB · 您的文件将被安全处理",
         "button": "提取图片",
         "converting": "正在提取图片…",
         "downloadReady": "完成！您提取的图片（ZIP）已就绪。",
         "download": "下载 ZIP",
         "errorGeneric": "出了点问题，请重试。",
         "errorFileType": "请选择一个 PDF 文件。",
-        "errorTooLarge": "该文件太大。最大大小为 20 MB。"
+        "errorTooLarge": "该文件太大。最大大小为 20 MB。"
       },
       "howTo": {
         "heading": "如何免费从 PDF 提取图片",
@@ -3386,7 +3386,7 @@
           },
           {
             "q": "有文件大小限制吗？",
-            "a": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
+            "a": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
           }
         ]
       },
@@ -3454,7 +3454,7 @@
           },
           {
             "title": "文件大小",
-            "text": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
+            "text": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
           },
           {
             "title": "您的文件会被删除",
@@ -3472,14 +3472,14 @@
       "paramPlaceholder": "设置一个密码",
       "uploader": {
         "dropText": "将 PDF 拖放到此处，或点击上传",
-        "hint": "最大文件大小：20 MB · 您的文件将被安全处理",
+        "hint": "最大文件大小：20 MB · 您的文件将被安全处理",
         "button": "保护 PDF",
         "converting": "正在保护您的 PDF…",
         "downloadReady": "完成！您的密码保护 PDF 已就绪。",
         "download": "下载 PDF",
         "errorGeneric": "出了点问题，请重试。",
         "errorFileType": "请选择一个 PDF 文件。",
-        "errorTooLarge": "该文件太大。最大大小为 20 MB。"
+        "errorTooLarge": "该文件太大。最大大小为 20 MB。"
       },
       "howTo": {
         "heading": "如何免费为 PDF 添加密码保护",
@@ -3531,7 +3531,7 @@
           },
           {
             "q": "有文件大小限制吗？",
-            "a": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
+            "a": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
           }
         ]
       },
@@ -3599,7 +3599,7 @@
           },
           {
             "title": "文件大小",
-            "text": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
+            "text": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
           },
           {
             "title": "您的文件会被删除",
@@ -3617,14 +3617,14 @@
       "paramPlaceholder": "输入该 PDF 的密码",
       "uploader": {
         "dropText": "将 PDF 拖放到此处，或点击上传",
-        "hint": "最大文件大小：20 MB · 您的文件将被安全处理",
+        "hint": "最大文件大小：20 MB · 您的文件将被安全处理",
         "button": "解锁 PDF",
         "converting": "正在解锁您的 PDF…",
         "downloadReady": "完成！您已解锁的 PDF 已就绪。",
         "download": "下载 PDF",
         "errorGeneric": "出了点问题，请重试。",
         "errorFileType": "请选择一个 PDF 文件。",
-        "errorTooLarge": "该文件太大。最大大小为 20 MB。"
+        "errorTooLarge": "该文件太大。最大大小为 20 MB。"
       },
       "howTo": {
         "heading": "如何免费解锁 PDF",
@@ -3676,7 +3676,7 @@
           },
           {
             "q": "有文件大小限制吗？",
-            "a": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
+            "a": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
           }
         ]
       },
@@ -3744,7 +3744,7 @@
           },
           {
             "title": "文件大小",
-            "text": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
+            "text": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
           },
           {
             "title": "您的文件会被删除",
@@ -3761,14 +3761,14 @@
       "subtitle": "将 PDF 压缩到 100 KB 以内，方便上传表单和发送邮件，并尽量减少画质损失。",
       "uploader": {
         "dropText": "将 PDF 拖放到此处，或点击上传",
-        "hint": "最大文件大小：20 MB · 您的文件将被安全处理",
+        "hint": "最大文件大小：20 MB · 您的文件将被安全处理",
         "button": "压缩 PDF",
         "converting": "正在压缩您的 PDF…",
         "downloadReady": "完成！您压缩后的 PDF 已就绪。",
         "download": "下载 PDF",
         "errorGeneric": "压缩过程中出现错误。请重试。",
         "errorFileType": "请选择一个 PDF 文件。",
-        "errorTooLarge": "该文件太大。最大大小为 20 MB。",
+        "errorTooLarge": "该文件太大。最大大小为 20 MB。",
         "missed": "这是我们能压缩到的最小大小，但仍超过 100 KB。请尝试删除部分页面或拆分 PDF。"
       },
       "howTo": {
@@ -3801,7 +3801,7 @@
           },
           {
             "title": "文件大小",
-            "text": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
+            "text": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
           },
           {
             "title": "您的文件会被删除",
@@ -3838,7 +3838,7 @@
           },
           {
             "q": "有文件大小限制吗？",
-            "a": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
+            "a": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
           },
           {
             "q": "压缩会改变我的原始文件吗？",
@@ -3855,14 +3855,14 @@
       "subtitle": "将 PDF 压缩到 200 KB 以内，方便上传表单和发送邮件，并尽量减少画质损失。",
       "uploader": {
         "dropText": "将 PDF 拖放到此处，或点击上传",
-        "hint": "最大文件大小：20 MB · 您的文件将被安全处理",
+        "hint": "最大文件大小：20 MB · 您的文件将被安全处理",
         "button": "压缩 PDF",
         "converting": "正在压缩您的 PDF…",
         "downloadReady": "完成！您压缩后的 PDF 已就绪。",
         "download": "下载 PDF",
         "errorGeneric": "压缩过程中出现错误。请重试。",
         "errorFileType": "请选择一个 PDF 文件。",
-        "errorTooLarge": "该文件太大。最大大小为 20 MB。",
+        "errorTooLarge": "该文件太大。最大大小为 20 MB。",
         "missed": "这是我们能压缩到的最小大小，但仍超过 200 KB。请尝试删除部分页面或拆分 PDF。"
       },
       "howTo": {
@@ -3887,7 +3887,7 @@
         "items": [
           {
             "title": "何时选择 200 KB",
-            "text": "最适合一到两页的文件，例如简历、学历证书或已签名的表格。只要表单允许，请优先选择此大小而不是 100 KB。"
+            "text": "最适合一到两页的文件，例如简历、学历证书或已签名的表格。只要表单允许，请优先选择此大小而不是 100 KB。"
           },
           {
             "title": "文件已经够小了？",
@@ -3895,7 +3895,7 @@
           },
           {
             "title": "文件大小",
-            "text": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
+            "text": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
           },
           {
             "title": "您的文件会被删除",
@@ -3932,7 +3932,7 @@
           },
           {
             "q": "有文件大小限制吗？",
-            "a": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
+            "a": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
           },
           {
             "q": "压缩会改变我的原始文件吗？",
@@ -3949,14 +3949,14 @@
       "subtitle": "将 PDF 压缩到 1 MB 以内，方便上传表单和发送邮件，并尽量减少画质损失。",
       "uploader": {
         "dropText": "将 PDF 拖放到此处，或点击上传",
-        "hint": "最大文件大小：20 MB · 您的文件将被安全处理",
+        "hint": "最大文件大小：20 MB · 您的文件将被安全处理",
         "button": "压缩 PDF",
         "converting": "正在压缩您的 PDF…",
         "downloadReady": "完成！您压缩后的 PDF 已就绪。",
         "download": "下载 PDF",
         "errorGeneric": "压缩过程中出现错误。请重试。",
         "errorFileType": "请选择一个 PDF 文件。",
-        "errorTooLarge": "该文件太大。最大大小为 20 MB。",
+        "errorTooLarge": "该文件太大。最大大小为 20 MB。",
         "missed": "这是我们能压缩到的最小大小，但仍超过 1 MB。请尝试删除部分页面或拆分 PDF。"
       },
       "howTo": {
@@ -3989,7 +3989,7 @@
           },
           {
             "title": "文件大小",
-            "text": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
+            "text": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
           },
           {
             "title": "您的文件会被删除",
@@ -4026,7 +4026,7 @@
           },
           {
             "q": "有文件大小限制吗？",
-            "a": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
+            "a": "每个文件最大 20 MB。合并多个 PDF 时，合并后的总大小最大可达 40 MB。"
           },
           {
             "q": "压缩会改变我的原始文件吗？",

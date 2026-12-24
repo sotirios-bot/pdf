@@ -198,7 +198,7 @@ function allToolsMenu(locale, t) {
             </div>`)
     .join("\n            ");
   return `<div class="nav-dropdown nav-dropdown--mega">
-        <button type="button" class="nav-dropbtn" aria-haspopup="true">${t.nav.allTools}<span class="caret" aria-hidden="true">▾</span></button>
+        <button type="button" class="nav-dropbtn" aria-haspopup="true"><span class="menu-label">${t.nav.allTools}</span><span class="caret" aria-hidden="true">▾</span><span class="menu-ico">${icon("menu")}</span></button>
         <div class="nav-menu nav-mega">
           <div class="mega-grid">
             ${cols}
@@ -211,6 +211,7 @@ function allToolsMenu(locale, t) {
 // { code, href, current }. Shows the current language on the button.
 function langMenu(locale, label, items) {
   const cur = getLocale(locale);
+  const code = { "zh-hans": "简", "zh-hant": "繁" }[locale] || locale.toUpperCase();
   const links = items
     .map(
       (it) =>
@@ -218,8 +219,8 @@ function langMenu(locale, label, items) {
     )
     .join("\n        ");
   return `<div class="lang-dropdown">
-      <button type="button" class="lang-btn" aria-haspopup="true" aria-label="${label}: ${cur.localeName}">
-        <span class="flag" aria-hidden="true">${flags[locale]}</span><span class="lang-cur">${cur.localeName}</span><span class="caret" aria-hidden="true">▾</span>
+      <button type="button" class="lang-btn" aria-haspopup="true"><span class="visually-hidden">${label}: </span>
+        <span class="flag" aria-hidden="true">${flags[locale]}</span><span class="lang-cur">${cur.localeName}</span><span class="lang-code">${code}</span><span class="caret" aria-hidden="true">▾</span>
       </button>
       <div class="nav-menu lang-mega">
         ${links}
@@ -935,7 +936,7 @@ const altLangsWithPrefix = oxford(config.locales
 
 > Free online PDF tools to convert, edit, merge, split, compress, and extract PDFs. Fast and secure, with no sign-up — available in ${config.locales.length} languages: ${langNamesProse}.
 
-${config.org.name} is operated by ${config.org.legalName} (${config.org.locality}, ${config.org.country}). Every tool runs in the browser over an encrypted (SSL) connection; uploaded files are processed automatically without review and deleted from the servers within a few hours. No registration, subscription, or hidden fees, and a 20 MB per-file limit.
+${config.org.name} is operated by ${config.org.legalName} (${config.org.locality}, ${config.org.country}). Tools are used from the browser, with nothing to install. Files up to about 4 MB are sent over an encrypted (SSL) connection, processed automatically without review, and deleted from the servers within a few hours; larger files are processed on the visitor's own device and are not uploaded. No registration, subscription, or hidden fees, and a 20 MB per-file limit.
 
 ## Convert PDF
 ${convertLinks.join("\n")}
@@ -968,7 +969,7 @@ Every tool page is available in ${langNamesWithPrefix}. Add the tool slug after 
     "",
     `> Free online PDF tools to convert, edit, merge, split, compress, and extract PDFs. Fast and secure, with no sign-up. Available in ${config.locales.length} languages: ${langNamesProse}.`,
     "",
-    `${config.org.name} is operated by ${config.org.legalName} (${config.org.locality}, ${config.org.country}). Every tool runs in the browser over an encrypted (SSL) connection; uploaded files are processed automatically without review and deleted from the servers within a few hours. No registration, subscription, or hidden fees, and a 20 MB per-file limit. This file contains the full English content of every tool; each tool is also available in ${altLangsWithPrefix} by adding the language prefix before the slug.`
+    `${config.org.name} is operated by ${config.org.legalName} (${config.org.locality}, ${config.org.country}). Tools are used from the browser, with nothing to install. Files up to about 4 MB are sent over an encrypted (SSL) connection, processed automatically without review, and deleted from the servers within a few hours; larger files are processed on the visitor's own device and are not uploaded. No registration, subscription, or hidden fees, and a 20 MB per-file limit. This file contains the full English content of every tool; each tool is also available in ${altLangsWithPrefix} by adding the language prefix before the slug.`
   ];
   for (const p of toolPages) {
     const pd = t.pages[p.id];

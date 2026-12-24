@@ -3,7 +3,7 @@
 // Run with: npm test
 import assert from "node:assert/strict";
 import { Readable, Writable } from "node:stream";
-import { PDFDocument, StandardFonts, degrees } from "pdf-lib";
+import { PDFName, PDFDocument, StandardFonts, degrees } from "pdf-lib";
 import { createCanvas, loadImage } from "@napi-rs/canvas";
 import JSZip from "jszip";
 import { openPdfjs } from "../api/_common.js";
@@ -177,6 +177,37 @@ tests["compress to an exact size: gets under it, stays gentle, admits defeat"] =
   const least = (await call("edit?op=compress&target=100", many)).buf;
   assert.ok(least.length > 100000 && least.length < many.length / 3); // can't fit: smallest version
   assert.match(await textOf(least), /Marker12/);
+};
+tests["flatten draws annotations into the page, keeps links and notes"] = async () => {
+  const d = await PDFDocument.create();
+  const p = d.addPage([300, 300]);
+  p.drawText("Body", { x: 20, y: 270, size: 12, font: await d.embedFont(StandardFonts.Helvetica) });
+  const cx = d.context;
+  // A red box: its appearance is 10x10 and must be stretched to the 100x50 rect.
+  const box = cx.register(cx.stream("1 0 0 rg 0 0 10 10 re f", { Type: "XObject", Subtype: "Form", BBox: [0, 0, 10, 10] }));
+  const annots = [
+    { Type: "Annot", Subtype: "Square", Rect: [100, 100, 200, 150], AP: { N: box } },
+    { Type: "Annot", Subtype: "Link", Rect: [0, 0, 20, 20], Border: [0, 0, 0] },
+    { Type: "Annot", Subtype: "Text", Rect: [250, 250, 270, 270] }
+  ].map((a) => cx.register(cx.obj(a)));
+  p.node.set(PDFName.of("Annots"), cx.obj(annots));
+  // Page content that leaves a scaled coordinate system behind.
+  p.node.addContentStream(cx.register(cx.stream("0.5 0 0 0.5 0 0 cm")));
+  const { buf } = await call("edit?op=flatten", Buffer.from(await d.save()));
+  const out = await PDFDocument.load(buf);
+  const left = out.getPage(0).node.Annots();
+  assert.deepEqual(left.asArray().map((_, i) => String(left.lookup(i).get(PDFName.of("Subtype")))), ["/Link", "/Text"]);
+  assert.match(await textOf(buf), /Body/);
+  const [[, png]] = await filesOf((await call("transform?op=pdf-to-png", buf)).buf);
+  const im = await loadImage(await png.async("nodebuffer"));
+  const c = createCanvas(im.width, im.height);
+  const g = c.getContext("2d");
+  g.drawImage(im, 0, 0);
+  const at = (x, y) => [...g.getImageData(Math.round((x * im.width) / 300), Math.round(((300 - y) * im.height) / 300), 1, 1).data.slice(0, 3)].join();
+  assert.equal(at(105, 105), "255,0,0");
+  assert.equal(at(195, 145), "255,0,0");
+  assert.equal(at(95, 95), "255,255,255");
+  assert.equal(at(205, 155), "255,255,255");
 };
 tests["split and merge"] = async () => {
   const parts = await filesOf((await call("split-pdf", pdf)).buf);

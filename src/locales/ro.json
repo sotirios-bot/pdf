@@ -242,7 +242,7 @@
       ],
       "heroUploader": {
         "dropText": "Trage aici un PDF sau o imagine, ori fă clic pentru a alege",
-        "hint": "PDF, JPG, PNG, Markdown sau TXT · până la 20 MB",
+        "hint": "PDF, JPG, PNG, Markdown sau TXT · până la 20 MB",
         "urlLabel": "sau importă de la un URL",
         "urlPlaceholder": "Lipește URL-ul unui fișier",
         "urlButton": "Importă",
@@ -325,7 +325,7 @@
           },
           {
             "q": "Există o limită de dimensiune a fișierului?",
-            "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+            "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
           },
           {
             "q": "Funcționează pe Windows, Mac și mobil?",
@@ -346,14 +346,14 @@
       "subtitle": "Transformă fișierele PDF în foi de calcul Excel (XLSX) complet editabile în câteva secunde – gratuit, online și sigur.",
       "uploader": {
         "dropText": "Trage PDF-ul aici sau fă clic pentru a încărca",
-        "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
+        "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
         "button": "Convertește în Excel",
         "converting": "Se convertește PDF-ul tău…",
         "downloadReady": "Gata! Foaia ta de calcul Excel este pregătită.",
         "download": "Descarcă XLSX",
         "errorGeneric": "A apărut o eroare în timpul conversiei. Încearcă din nou.",
         "errorFileType": "Alege un fișier PDF.",
-        "errorTooLarge": "Acest fișier este prea mare. Dimensiunea maximă este 20 MB."
+        "errorTooLarge": "Acest fișier este prea mare. Dimensiunea maximă este 20 MB."
       },
       "howTo": {
         "heading": "Cum convertești fișiere în și din PDF gratuit",
@@ -421,13 +421,13 @@
           },
           {
             "q": "Există o limită de dimensiune a fișierului?",
-            "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+            "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
           }
         ]
       },
       "benefits": {
         "heading": "De ce să folosești PDFConvertMe",
-        "intro": "Convertorul nostru gratuit PDF în Excel reconstruiește tabelele tale în foi de calcul reale, editabile — cu precizie, în câteva secunde și fără a trimite datele tale cuiva.",
+        "intro": "Convertorul nostru gratuit PDF în Excel reconstruiește tabelele tale în foi de calcul reale, editabile — cu precizie, în câteva secunde și fără înregistrare.",
         "items": [
           {
             "title": "Privat și sigur",
@@ -485,7 +485,7 @@
           },
           {
             "title": "Dimensiunea fișierului",
-            "text": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+            "text": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
           },
           {
             "title": "Fișierele tale sunt șterse",
@@ -502,14 +502,14 @@
       "subtitle": "Transformă fișierele PDF în documente Word (DOCX) complet editabile în câteva secunde – gratuit, online și sigur.",
       "uploader": {
         "dropText": "Trage PDF-ul aici sau fă clic pentru a încărca",
-        "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
+        "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
         "button": "Convertește în Word",
         "converting": "Se convertește PDF-ul tău…",
         "downloadReady": "Gata! Documentul tău Word este pregătit.",
         "download": "Descarcă DOCX",
         "errorGeneric": "A apărut o eroare în timpul conversiei. Încearcă din nou.",
         "errorFileType": "Alege un fișier PDF.",
-        "errorTooLarge": "Acest fișier este prea mare. Dimensiunea maximă este 20 MB."
+        "errorTooLarge": "Acest fișier este prea mare. Dimensiunea maximă este 20 MB."
       },
       "howTo": {
         "heading": "Cum convertești PDF în Word gratuit",
@@ -561,7 +561,7 @@
           },
           {
             "q": "Există o limită de dimensiune a fișierului?",
-            "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+            "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
           },
           {
             "q": "Se păstrează aspectul și formatarea?",
@@ -641,7 +641,7 @@
           },
           {
             "title": "Dimensiunea fișierului",
-            "text": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+            "text": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
           },
           {
             "title": "Fișierele tale sunt șterse",
@@ -658,14 +658,14 @@
       "subtitle": "Transformă fișierele PDF în prezentări PowerPoint (PPTX) editabile în câteva secunde – gratuit, online și sigur.",
       "uploader": {
         "dropText": "Trage PDF-ul aici sau fă clic pentru a încărca",
-        "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
+        "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
         "button": "Convertește în PowerPoint",
         "converting": "Se convertește PDF-ul tău…",
         "downloadReady": "Gata! Prezentarea ta PowerPoint este pregătită.",
         "download": "Descarcă PPTX",
         "errorGeneric": "A apărut o eroare în timpul conversiei. Încearcă din nou.",
         "errorFileType": "Alege un fișier PDF.",
-        "errorTooLarge": "Acest fișier este prea mare. Dimensiunea maximă este 20 MB."
+        "errorTooLarge": "Acest fișier este prea mare. Dimensiunea maximă este 20 MB."
       },
       "howTo": {
         "heading": "Cum convertești PDF în PowerPoint gratuit",
@@ -717,7 +717,7 @@
           },
           {
             "q": "Există o limită de dimensiune a fișierului?",
-            "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+            "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
           },
           {
             "q": "Ce format primesc?",
@@ -797,7 +797,7 @@
           },
           {
             "title": "Dimensiunea fișierului",
-            "text": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+            "text": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
           },
           {
             "title": "Fișierele tale sunt șterse",
@@ -814,14 +814,14 @@
       "subtitle": "Transformă imaginile JPG într-un document PDF în câteva secunde – gratuit, online și sigur.",
       "uploader": {
         "dropText": "Trage JPG-ul aici sau fă clic pentru a încărca",
-        "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
+        "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
         "button": "Convertește în PDF",
         "converting": "Se convertește imaginea ta…",
         "downloadReady": "Gata! PDF-ul tău este pregătit.",
         "download": "Descarcă PDF",
         "errorGeneric": "A apărut o eroare în timpul conversiei. Încearcă din nou.",
         "errorFileType": "Alege o imagine JPG.",
-        "errorTooLarge": "Acest fișier este prea mare. Dimensiunea maximă este 20 MB."
+        "errorTooLarge": "Acest fișier este prea mare. Dimensiunea maximă este 20 MB."
       },
       "howTo": {
         "heading": "Cum convertești JPG în PDF gratuit",
@@ -869,7 +869,7 @@
           },
           {
             "q": "Există o limită de dimensiune a fișierului?",
-            "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+            "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
           },
           {
             "q": "Ce formate de imagine pot folosi?",
@@ -945,7 +945,7 @@
           },
           {
             "title": "Dimensiunea fișierului",
-            "text": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+            "text": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
           },
           {
             "title": "Fișierele tale sunt șterse",
@@ -962,14 +962,14 @@
       "subtitle": "Transformă imaginile PNG într-un document PDF în câteva secunde – gratuit, online și sigur.",
       "uploader": {
         "dropText": "Trage PNG-ul aici sau fă clic pentru a încărca",
-        "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
+        "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
         "button": "Convertește în PDF",
         "converting": "Se convertește imaginea ta…",
         "downloadReady": "Gata! PDF-ul tău este pregătit.",
         "download": "Descarcă PDF",
         "errorGeneric": "A apărut o eroare în timpul conversiei. Încearcă din nou.",
         "errorFileType": "Alege o imagine PNG.",
-        "errorTooLarge": "Acest fișier este prea mare. Dimensiunea maximă este 20 MB."
+        "errorTooLarge": "Acest fișier este prea mare. Dimensiunea maximă este 20 MB."
       },
       "howTo": {
         "heading": "Cum convertești PNG în PDF gratuit",
@@ -1017,7 +1017,7 @@
           },
           {
             "q": "Există o limită de dimensiune a fișierului?",
-            "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+            "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
           },
           {
             "q": "Ce formate de imagine pot folosi?",
@@ -1093,7 +1093,7 @@
           },
           {
             "title": "Dimensiunea fișierului",
-            "text": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+            "text": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
           },
           {
             "title": "Fișierele tale sunt șterse",
@@ -1110,14 +1110,14 @@
       "subtitle": "Combină mai multe fișiere PDF într-un singur document în câteva secunde – gratuit, online și sigur.",
       "uploader": {
         "dropText": "Trage PDF-urile aici sau fă clic pentru a încărca",
-        "hint": "Selectează 2 sau mai multe PDF-uri · Maximum 40 MB în total · Procesat în siguranță",
+        "hint": "Selectează 2 sau mai multe PDF-uri · Maximum 40 MB în total · Procesat în siguranță",
         "button": "Îmbină PDF-urile",
         "converting": "Se îmbină PDF-urile tale…",
         "downloadReady": "Gata! PDF-ul tău îmbinat este pregătit.",
         "download": "Descarcă PDF",
         "errorGeneric": "A apărut o eroare în timpul îmbinării. Încearcă din nou.",
         "errorFileType": "Alege fișiere PDF.",
-        "errorTooLarge": "Aceste fișiere sunt prea mari. Totalul maxim este 40 MB.",
+        "errorTooLarge": "Aceste fișiere sunt prea mari. Totalul maxim este 40 MB.",
         "errorMin": "Selectează cel puțin două fișiere PDF."
       },
       "howTo": {
@@ -1166,11 +1166,11 @@
           },
           {
             "q": "Există o limită de dimensiune a fișierului?",
-            "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+            "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
           },
           {
             "q": "Câte PDF-uri pot îmbina deodată?",
-            "a": "Poți selecta mai multe PDF-uri deodată; atâta timp cât totalul combinat rămâne sub 40 MB, nu există o limită fixă a numărului de fișiere."
+            "a": "Poți selecta mai multe PDF-uri deodată; atâta timp cât totalul combinat rămâne sub 40 MB, nu există o limită fixă a numărului de fișiere."
           },
           {
             "q": "Pot alege ordinea paginilor?",
@@ -1242,7 +1242,7 @@
           },
           {
             "title": "Dimensiunea fișierului",
-            "text": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+            "text": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
           },
           {
             "title": "Fișierele tale sunt șterse",
@@ -1259,14 +1259,14 @@
       "subtitle": "Împarte un PDF în fișiere separate de o pagină în câteva secunde – gratuit, online și sigur.",
       "uploader": {
         "dropText": "Trage PDF-ul aici sau fă clic pentru a încărca",
-        "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
+        "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
         "button": "Împarte PDF",
         "converting": "Se împarte PDF-ul tău…",
         "downloadReady": "Gata! Paginile tale împărțite (ZIP) sunt pregătite.",
         "download": "Descarcă ZIP",
         "errorGeneric": "A apărut o eroare în timpul împărțirii. Încearcă din nou.",
         "errorFileType": "Alege un fișier PDF.",
-        "errorTooLarge": "Acest fișier este prea mare. Dimensiunea maximă este 20 MB."
+        "errorTooLarge": "Acest fișier este prea mare. Dimensiunea maximă este 20 MB."
       },
       "howTo": {
         "heading": "Cum împarți un PDF gratuit",
@@ -1314,7 +1314,7 @@
           },
           {
             "q": "Există o limită de dimensiune a fișierului?",
-            "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+            "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
           },
           {
             "q": "Cum sunt denumite paginile împărțite?",
@@ -1390,7 +1390,7 @@
           },
           {
             "title": "Dimensiunea fișierului",
-            "text": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+            "text": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
           },
           {
             "title": "Fișierele tale sunt șterse",
@@ -1408,14 +1408,14 @@
       "paramPlaceholder": "Pagini de șters, de ex. 2, 5-7",
       "uploader": {
         "dropText": "Trage PDF-ul aici sau fă clic pentru a încărca",
-        "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
+        "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
         "button": "Șterge paginile",
         "converting": "Se șterg paginile…",
         "downloadReady": "Gata! PDF-ul tău editat este pregătit.",
         "download": "Descarcă PDF",
         "errorGeneric": "A apărut o eroare. Încearcă din nou.",
         "errorFileType": "Alege un fișier PDF.",
-        "errorTooLarge": "Acest fișier este prea mare. Dimensiunea maximă este 20 MB."
+        "errorTooLarge": "Acest fișier este prea mare. Dimensiunea maximă este 20 MB."
       },
       "howTo": {
         "heading": "Cum ștergi pagini dintr-un PDF gratuit",
@@ -1463,7 +1463,7 @@
           },
           {
             "q": "Există o limită de dimensiune a fișierului?",
-            "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+            "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
           },
           {
             "q": "Pot șterge un interval de pagini?",
@@ -1539,7 +1539,7 @@
           },
           {
             "title": "Dimensiunea fișierului",
-            "text": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+            "text": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
           },
           {
             "title": "Fișierele tale sunt șterse",
@@ -1556,14 +1556,14 @@
       "subtitle": "Reduce dimensiunea PDF-ului tău în câteva secunde – gratuit, online și sigur.",
       "uploader": {
         "dropText": "Trage PDF-ul aici sau fă clic pentru a încărca",
-        "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
+        "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
         "button": "Comprimă PDF",
         "converting": "Se comprimă PDF-ul tău…",
         "downloadReady": "Gata! PDF-ul tău comprimat este pregătit.",
         "download": "Descarcă PDF",
         "errorGeneric": "A apărut o eroare în timpul comprimării. Încearcă din nou.",
         "errorFileType": "Alege un fișier PDF.",
-        "errorTooLarge": "Acest fișier este prea mare. Dimensiunea maximă este 20 MB."
+        "errorTooLarge": "Acest fișier este prea mare. Dimensiunea maximă este 20 MB."
       },
       "howTo": {
         "heading": "Cum comprimi un PDF gratuit",
@@ -1611,7 +1611,7 @@
           },
           {
             "q": "Există o limită de dimensiune a fișierului?",
-            "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+            "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
           },
           {
             "q": "Va scădea calitatea?",
@@ -1691,7 +1691,7 @@
           },
           {
             "title": "Dimensiunea fișierului",
-            "text": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+            "text": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
           },
           {
             "title": "Fișierele tale sunt șterse",
@@ -1708,14 +1708,14 @@
       "subtitle": "Transformă fișierele Markdown (.md) într-un PDF curat și formatat în câteva secunde – gratuit, online și sigur.",
       "uploader": {
         "dropText": "Trage fișierul Markdown aici sau fă clic pentru a încărca",
-        "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
+        "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
         "button": "Convertește în PDF",
         "converting": "Se convertește Markdown-ul tău…",
         "downloadReady": "Gata! PDF-ul tău este pregătit.",
         "download": "Descarcă PDF",
         "errorGeneric": "A apărut o eroare în timpul conversiei. Încearcă din nou.",
         "errorFileType": "Alege un fișier Markdown (.md).",
-        "errorTooLarge": "Acest fișier este prea mare. Dimensiunea maximă este 20 MB."
+        "errorTooLarge": "Acest fișier este prea mare. Dimensiunea maximă este 20 MB."
       },
       "howTo": {
         "heading": "Cum convertești Markdown în PDF gratuit",
@@ -1763,7 +1763,7 @@
           },
           {
             "q": "Există o limită de dimensiune a fișierului?",
-            "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+            "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
           },
           {
             "q": "Acceptă blocuri de cod?",
@@ -1839,7 +1839,7 @@
           },
           {
             "title": "Dimensiunea fișierului",
-            "text": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+            "text": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
           },
           {
             "title": "Fișierele tale sunt șterse",
@@ -1856,14 +1856,14 @@
       "subtitle": "Transformă fișierele text (.txt) într-un PDF curat și paginat în câteva secunde – gratuit, online și sigur.",
       "uploader": {
         "dropText": "Trage fișierul text aici sau fă clic pentru a încărca",
-        "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
+        "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
         "button": "Convertește în PDF",
         "converting": "Se convertește textul tău…",
         "downloadReady": "Gata! PDF-ul tău este pregătit.",
         "download": "Descarcă PDF",
         "errorGeneric": "A apărut o eroare în timpul conversiei. Încearcă din nou.",
         "errorFileType": "Alege un fișier text (.txt).",
-        "errorTooLarge": "Acest fișier este prea mare. Dimensiunea maximă este 20 MB."
+        "errorTooLarge": "Acest fișier este prea mare. Dimensiunea maximă este 20 MB."
       },
       "howTo": {
         "heading": "Cum convertești TXT în PDF gratuit",
@@ -1911,7 +1911,7 @@
           },
           {
             "q": "Există o limită de dimensiune a fișierului?",
-            "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+            "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
           },
           {
             "q": "Rândurile lungi se încadrează?",
@@ -1987,7 +1987,7 @@
           },
           {
             "title": "Dimensiunea fișierului",
-            "text": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+            "text": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
           },
           {
             "title": "Fișierele tale sunt șterse",
@@ -2004,14 +2004,14 @@
       "subtitle": "Extrage textul dintr-un PDF într-un fișier .txt în câteva secunde – gratuit, online și sigur.",
       "uploader": {
         "dropText": "Trage PDF-ul aici sau fă clic pentru a încărca",
-        "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
+        "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
         "button": "Convertește în text",
         "converting": "Se extrage textul tău…",
         "downloadReady": "Gata! Fișierul tău text este pregătit.",
         "download": "Descarcă TXT",
         "errorGeneric": "A apărut o eroare în timpul conversiei. Încearcă din nou.",
         "errorFileType": "Alege un fișier PDF.",
-        "errorTooLarge": "Acest fișier este prea mare. Dimensiunea maximă este 20 MB."
+        "errorTooLarge": "Acest fișier este prea mare. Dimensiunea maximă este 20 MB."
       },
       "howTo": {
         "heading": "Cum convertești PDF în text gratuit",
@@ -2059,7 +2059,7 @@
           },
           {
             "q": "Există o limită de dimensiune a fișierului?",
-            "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+            "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
           },
           {
             "q": "Ce format primesc?",
@@ -2139,7 +2139,7 @@
           },
           {
             "title": "Dimensiunea fișierului",
-            "text": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+            "text": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
           },
           {
             "title": "Fișierele tale sunt șterse",
@@ -2156,14 +2156,14 @@
       "subtitle": "Transformă PDF-urile vectoriale în desene DXF AutoCAD editabile în câteva secunde – gratuit, online și sigur.",
       "uploader": {
         "dropText": "Trage PDF-ul aici sau fă clic pentru a încărca",
-        "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
+        "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
         "button": "Convertește în DXF",
         "converting": "Se convertește PDF-ul tău…",
         "downloadReady": "Gata! Desenul tău DXF este pregătit.",
         "download": "Descarcă DXF",
         "errorGeneric": "A apărut o eroare în timpul conversiei. Încearcă din nou.",
         "errorFileType": "Alege un fișier PDF.",
-        "errorTooLarge": "Acest fișier este prea mare. Dimensiunea maximă este 20 MB."
+        "errorTooLarge": "Acest fișier este prea mare. Dimensiunea maximă este 20 MB."
       },
       "howTo": {
         "heading": "Cum convertești PDF în AutoCAD gratuit",
@@ -2215,7 +2215,7 @@
           },
           {
             "q": "Există o limită de dimensiune a fișierului?",
-            "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+            "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
           },
           {
             "q": "Ce aplicații CAD deschid DXF-ul?",
@@ -2287,7 +2287,7 @@
           },
           {
             "title": "Dimensiunea fișierului",
-            "text": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+            "text": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
           },
           {
             "title": "Fișierele tale sunt șterse",
@@ -2305,14 +2305,14 @@
       "paramPlaceholder": "Unghi de rotație: 90, 180 sau 270",
       "uploader": {
         "dropText": "Trage PDF-ul aici sau fă clic pentru a încărca",
-        "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
+        "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
         "button": "Rotește PDF",
         "converting": "Se rotește PDF-ul tău…",
         "downloadReady": "Gata! PDF-ul tău rotit este pregătit.",
         "download": "Descarcă PDF",
         "errorGeneric": "A apărut o eroare. Încearcă din nou.",
         "errorFileType": "Alege un fișier PDF.",
-        "errorTooLarge": "Acest fișier este prea mare. Dimensiunea maximă este 20 MB."
+        "errorTooLarge": "Acest fișier este prea mare. Dimensiunea maximă este 20 MB."
       },
       "howTo": {
         "heading": "Cum rotești un PDF gratuit",
@@ -2360,7 +2360,7 @@
           },
           {
             "q": "Există o limită de dimensiune a fișierului?",
-            "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+            "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
           },
           {
             "q": "Rotește fiecare pagină sau doar una?",
@@ -2436,7 +2436,7 @@
           },
           {
             "title": "Dimensiunea fișierului",
-            "text": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+            "text": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
           },
           {
             "title": "Fișierele tale sunt șterse",
@@ -2453,14 +2453,14 @@
       "subtitle": "Îmbină câmpurile de formular și adnotările în pagină astfel încât PDF-ul tău să nu poată fi editat – în câteva secunde, gratuit, online și sigur.",
       "uploader": {
         "dropText": "Trage PDF-ul aici sau fă clic pentru a încărca",
-        "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
+        "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
         "button": "Aplatizează PDF",
         "converting": "Se aplatizează PDF-ul tău…",
         "downloadReady": "Gata! PDF-ul tău aplatizat este pregătit.",
         "download": "Descarcă PDF",
         "errorGeneric": "A apărut o eroare. Încearcă din nou.",
         "errorFileType": "Alege un fișier PDF.",
-        "errorTooLarge": "Acest fișier este prea mare. Dimensiunea maximă este 20 MB."
+        "errorTooLarge": "Acest fișier este prea mare. Dimensiunea maximă este 20 MB."
       },
       "howTo": {
         "heading": "Cum aplatizezi un PDF gratuit",
@@ -2508,7 +2508,7 @@
           },
           {
             "q": "Există o limită de dimensiune a fișierului?",
-            "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+            "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
           },
           {
             "q": "Mai pot edita formularul după aceea?",
@@ -2580,7 +2580,7 @@
           },
           {
             "title": "Dimensiunea fișierului",
-            "text": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+            "text": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
           },
           {
             "title": "Fișierele tale sunt șterse",
@@ -2598,14 +2598,14 @@
       "paramPlaceholder": "Pagini de păstrat, de ex. 1, 4, 8-10",
       "uploader": {
         "dropText": "Trage PDF-ul aici sau fă clic pentru a încărca",
-        "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
+        "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
         "button": "Extrage pagini",
         "converting": "Se extrag paginile…",
         "downloadReady": "Gata! PDF-ul tău editat este pregătit.",
         "download": "Descarcă PDF",
         "errorGeneric": "A apărut o eroare. Încearcă din nou.",
         "errorFileType": "Alege un fișier PDF.",
-        "errorTooLarge": "Acest fișier este prea mare. Dimensiunea maximă este 20 MB."
+        "errorTooLarge": "Acest fișier este prea mare. Dimensiunea maximă este 20 MB."
       },
       "howTo": {
         "heading": "Cum extragi pagini dintr-un PDF gratuit",
@@ -2653,7 +2653,7 @@
           },
           {
             "q": "Există o limită de dimensiune a fișierului?",
-            "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+            "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
           },
           {
             "q": "Dacă vreau să elimin pagini?",
@@ -2725,7 +2725,7 @@
           },
           {
             "title": "Dimensiunea fișierului",
-            "text": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+            "text": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
           },
           {
             "title": "Fișierele tale sunt șterse",
@@ -2743,14 +2743,14 @@
       "paramPlaceholder": "Text filigran, de ex. CONFIDENȚIAL",
       "uploader": {
         "dropText": "Trage PDF-ul aici sau fă clic pentru a încărca",
-        "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
+        "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
         "button": "Adaugă filigran",
         "converting": "Se adaugă filigranul…",
         "downloadReady": "Gata! PDF-ul tău cu filigran este pregătit.",
         "download": "Descarcă PDF",
         "errorGeneric": "A apărut o eroare. Încearcă din nou.",
         "errorFileType": "Alege un fișier PDF.",
-        "errorTooLarge": "Acest fișier este prea mare. Dimensiunea maximă este 20 MB."
+        "errorTooLarge": "Acest fișier este prea mare. Dimensiunea maximă este 20 MB."
       },
       "howTo": {
         "heading": "Cum adaugi un filigran într-un PDF gratuit",
@@ -2798,7 +2798,7 @@
           },
           {
             "q": "Există o limită de dimensiune a fișierului?",
-            "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+            "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
           },
           {
             "q": "Pot alege textul filigranului?",
@@ -2874,7 +2874,7 @@
           },
           {
             "title": "Dimensiunea fișierului",
-            "text": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+            "text": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
           },
           {
             "title": "Fișierele tale sunt șterse",
@@ -2891,14 +2891,14 @@
       "subtitle": "Adaugă în câteva secunde un număr de pagină în partea de jos a fiecărei pagini a unui PDF – gratuit, online și sigur.",
       "uploader": {
         "dropText": "Trage PDF-ul aici sau fă clic pentru a încărca",
-        "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
+        "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
         "button": "Adaugă numere de pagină",
         "converting": "Se adaugă numerele de pagină…",
         "downloadReady": "Gata! PDF-ul tău numerotat este pregătit.",
         "download": "Descarcă PDF",
         "errorGeneric": "A apărut o eroare. Încearcă din nou.",
         "errorFileType": "Alege un fișier PDF.",
-        "errorTooLarge": "Acest fișier este prea mare. Dimensiunea maximă este 20 MB."
+        "errorTooLarge": "Acest fișier este prea mare. Dimensiunea maximă este 20 MB."
       },
       "howTo": {
         "heading": "Cum adaugi numere de pagină într-un PDF gratuit",
@@ -2946,7 +2946,7 @@
           },
           {
             "q": "Există o limită de dimensiune a fișierului?",
-            "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+            "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
           },
           {
             "q": "Cum arată numerele de pagină?",
@@ -3022,7 +3022,7 @@
           },
           {
             "title": "Dimensiunea fișierului",
-            "text": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+            "text": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
           },
           {
             "title": "Fișierele tale sunt șterse",
@@ -3039,14 +3039,14 @@
       "subtitle": "Transformă fiecare pagină a PDF-ului tău într-o imagine JPG de înaltă calitate în câteva secunde: gratuit, online și sigur.",
       "uploader": {
         "dropText": "Trage PDF-ul aici sau fă clic pentru a încărca",
-        "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
+        "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
         "button": "Convertește în JPG",
         "converting": "Se convertește PDF-ul în JPG…",
         "downloadReady": "Gata! Imaginile tale JPG (ZIP) sunt pregătite.",
         "download": "Descarcă ZIP",
         "errorGeneric": "Ceva nu a mers bine. Încearcă din nou.",
         "errorFileType": "Alege un fișier PDF.",
-        "errorTooLarge": "Acest fișier este prea mare. Dimensiunea maximă este 20 MB."
+        "errorTooLarge": "Acest fișier este prea mare. Dimensiunea maximă este 20 MB."
       },
       "howTo": {
         "heading": "Cum convertești un PDF în JPG gratuit",
@@ -3098,7 +3098,7 @@
           },
           {
             "q": "Există o limită de dimensiune a fișierului?",
-            "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+            "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
           }
         ]
       },
@@ -3166,7 +3166,7 @@
           },
           {
             "title": "Dimensiunea fișierului",
-            "text": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+            "text": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
           },
           {
             "title": "Fișierele tale sunt șterse",
@@ -3183,14 +3183,14 @@
       "subtitle": "Transformă fiecare pagină a PDF-ului tău într-o imagine PNG clară și fără pierderi în câteva secunde: gratuit, online și sigur.",
       "uploader": {
         "dropText": "Trage PDF-ul aici sau fă clic pentru a încărca",
-        "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
+        "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
         "button": "Convertește în PNG",
         "converting": "Se convertește PDF-ul în PNG…",
         "downloadReady": "Gata! Imaginile tale PNG (ZIP) sunt pregătite.",
         "download": "Descarcă ZIP",
         "errorGeneric": "Ceva nu a mers bine. Încearcă din nou.",
         "errorFileType": "Alege un fișier PDF.",
-        "errorTooLarge": "Acest fișier este prea mare. Dimensiunea maximă este 20 MB."
+        "errorTooLarge": "Acest fișier este prea mare. Dimensiunea maximă este 20 MB."
       },
       "howTo": {
         "heading": "Cum convertești un PDF în PNG gratuit",
@@ -3242,7 +3242,7 @@
           },
           {
             "q": "Există o limită de dimensiune a fișierului?",
-            "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+            "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
           }
         ]
       },
@@ -3310,7 +3310,7 @@
           },
           {
             "title": "Dimensiunea fișierului",
-            "text": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+            "text": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
           },
           {
             "title": "Fișierele tale sunt șterse",
@@ -3327,14 +3327,14 @@
       "subtitle": "Scoate fotografiile și graficele originale încorporate într-un PDF în câteva secunde: gratuit, online și sigur.",
       "uploader": {
         "dropText": "Trage PDF-ul aici sau fă clic pentru a încărca",
-        "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
+        "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
         "button": "Extrage imagini",
         "converting": "Se extrag imaginile…",
         "downloadReady": "Gata! Imaginile tale extrase (ZIP) sunt pregătite.",
         "download": "Descarcă ZIP",
         "errorGeneric": "Ceva nu a mers bine. Încearcă din nou.",
         "errorFileType": "Alege un fișier PDF.",
-        "errorTooLarge": "Acest fișier este prea mare. Dimensiunea maximă este 20 MB."
+        "errorTooLarge": "Acest fișier este prea mare. Dimensiunea maximă este 20 MB."
       },
       "howTo": {
         "heading": "Cum extragi imagini dintr-un PDF gratuit",
@@ -3386,7 +3386,7 @@
           },
           {
             "q": "Există o limită de dimensiune a fișierului?",
-            "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+            "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
           }
         ]
       },
@@ -3454,7 +3454,7 @@
           },
           {
             "title": "Dimensiunea fișierului",
-            "text": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+            "text": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
           },
           {
             "title": "Fișierele tale sunt șterse",
@@ -3472,14 +3472,14 @@
       "paramPlaceholder": "Alege o parolă",
       "uploader": {
         "dropText": "Trage PDF-ul aici sau fă clic pentru a încărca",
-        "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
+        "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
         "button": "Protejează PDF",
         "converting": "Se protejează PDF-ul…",
         "downloadReady": "Gata! PDF-ul tău protejat cu parolă este pregătit.",
         "download": "Descarcă PDF",
         "errorGeneric": "Ceva nu a mers bine. Încearcă din nou.",
         "errorFileType": "Alege un fișier PDF.",
-        "errorTooLarge": "Acest fișier este prea mare. Dimensiunea maximă este 20 MB."
+        "errorTooLarge": "Acest fișier este prea mare. Dimensiunea maximă este 20 MB."
       },
       "howTo": {
         "heading": "Cum protejezi un PDF cu parolă gratuit",
@@ -3531,7 +3531,7 @@
           },
           {
             "q": "Există o limită de dimensiune a fișierului?",
-            "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+            "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
           }
         ]
       },
@@ -3599,7 +3599,7 @@
           },
           {
             "title": "Dimensiunea fișierului",
-            "text": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+            "text": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
           },
           {
             "title": "Fișierele tale sunt șterse",
@@ -3617,14 +3617,14 @@
       "paramPlaceholder": "Introdu parola PDF-ului",
       "uploader": {
         "dropText": "Trage PDF-ul aici sau fă clic pentru a încărca",
-        "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
+        "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
         "button": "Deblochează PDF",
         "converting": "Se deblochează PDF-ul…",
         "downloadReady": "Gata! PDF-ul tău deblocat este pregătit.",
         "download": "Descarcă PDF",
         "errorGeneric": "Ceva nu a mers bine. Încearcă din nou.",
         "errorFileType": "Alege un fișier PDF.",
-        "errorTooLarge": "Acest fișier este prea mare. Dimensiunea maximă este 20 MB."
+        "errorTooLarge": "Acest fișier este prea mare. Dimensiunea maximă este 20 MB."
       },
       "howTo": {
         "heading": "Cum deblochezi un PDF gratuit",
@@ -3676,7 +3676,7 @@
           },
           {
             "q": "Există o limită de dimensiune a fișierului?",
-            "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+            "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
           }
         ]
       },
@@ -3744,7 +3744,7 @@
           },
           {
             "title": "Dimensiunea fișierului",
-            "text": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+            "text": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
           },
           {
             "title": "Fișierele tale sunt șterse",
@@ -3761,14 +3761,14 @@
       "subtitle": "Adu PDF-ul sub 100 KB pentru formulare și e-mail, cu cea mai mică pierdere de calitate posibilă.",
       "uploader": {
         "dropText": "Trage PDF-ul aici sau fă clic pentru a încărca",
-        "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
+        "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
         "button": "Comprimă PDF",
         "converting": "Se comprimă PDF-ul tău…",
         "downloadReady": "Gata! PDF-ul tău comprimat este pregătit.",
         "download": "Descarcă PDF",
         "errorGeneric": "A apărut o eroare în timpul comprimării. Încearcă din nou.",
         "errorFileType": "Alege un fișier PDF.",
-        "errorTooLarge": "Acest fișier este prea mare. Dimensiunea maximă este 20 MB.",
+        "errorTooLarge": "Acest fișier este prea mare. Dimensiunea maximă este 20 MB.",
         "missed": "Este cea mai mică dimensiune pe care am putut-o obține, dar depășește în continuare 100 KB. Încearcă să ștergi pagini sau să împarți PDF-ul."
       },
       "howTo": {
@@ -3801,7 +3801,7 @@
           },
           {
             "title": "Dimensiunea fișierului",
-            "text": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+            "text": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
           },
           {
             "title": "Fișierele tale sunt șterse",
@@ -3838,7 +3838,7 @@
           },
           {
             "q": "Există o limită de dimensiune a fișierului?",
-            "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+            "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
           },
           {
             "q": "Comprimarea îmi modifică fișierul original?",
@@ -3855,14 +3855,14 @@
       "subtitle": "Adu PDF-ul sub 200 KB pentru formulare și e-mail, cu cea mai mică pierdere de calitate posibilă.",
       "uploader": {
         "dropText": "Trage PDF-ul aici sau fă clic pentru a încărca",
-        "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
+        "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
         "button": "Comprimă PDF",
         "converting": "Se comprimă PDF-ul tău…",
         "downloadReady": "Gata! PDF-ul tău comprimat este pregătit.",
         "download": "Descarcă PDF",
         "errorGeneric": "A apărut o eroare în timpul comprimării. Încearcă din nou.",
         "errorFileType": "Alege un fișier PDF.",
-        "errorTooLarge": "Acest fișier este prea mare. Dimensiunea maximă este 20 MB.",
+        "errorTooLarge": "Acest fișier este prea mare. Dimensiunea maximă este 20 MB.",
         "missed": "Este cea mai mică dimensiune pe care am putut-o obține, dar depășește în continuare 200 KB. Încearcă să ștergi pagini sau să împarți PDF-ul."
       },
       "howTo": {
@@ -3887,7 +3887,7 @@
         "items": [
           {
             "title": "Când să alegi 200 KB",
-            "text": "Ideal pentru una sau două pagini, precum un CV, o diplomă sau un formular semnat. Alege-l în loc de 100 KB dacă formularul permite."
+            "text": "Ideal pentru una sau două pagini, precum un CV, o diplomă sau un formular semnat. Alege-l în loc de 100 KB dacă formularul permite."
           },
           {
             "title": "Este deja suficient de mic?",
@@ -3895,7 +3895,7 @@
           },
           {
             "title": "Dimensiunea fișierului",
-            "text": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+            "text": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
           },
           {
             "title": "Fișierele tale sunt șterse",
@@ -3932,7 +3932,7 @@
           },
           {
             "q": "Există o limită de dimensiune a fișierului?",
-            "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+            "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
           },
           {
             "q": "Comprimarea îmi modifică fișierul original?",
@@ -3949,14 +3949,14 @@
       "subtitle": "Adu PDF-ul sub 1 MB pentru formulare și e-mail, cu cea mai mică pierdere de calitate posibilă.",
       "uploader": {
         "dropText": "Trage PDF-ul aici sau fă clic pentru a încărca",
-        "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
+        "hint": "Dimensiunea maximă a fișierului: 20 MB · Fișierul tău este procesat în siguranță",
         "button": "Comprimă PDF",
         "converting": "Se comprimă PDF-ul tău…",
         "downloadReady": "Gata! PDF-ul tău comprimat este pregătit.",
         "download": "Descarcă PDF",
         "errorGeneric": "A apărut o eroare în timpul comprimării. Încearcă din nou.",
         "errorFileType": "Alege un fișier PDF.",
-        "errorTooLarge": "Acest fișier este prea mare. Dimensiunea maximă este 20 MB.",
+        "errorTooLarge": "Acest fișier este prea mare. Dimensiunea maximă este 20 MB.",
         "missed": "Este cea mai mică dimensiune pe care am putut-o obține, dar depășește în continuare 1 MB. Încearcă să ștergi pagini sau să împarți PDF-ul."
       },
       "howTo": {
@@ -3989,7 +3989,7 @@
           },
           {
             "title": "Dimensiunea fișierului",
-            "text": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+            "text": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
           },
           {
             "title": "Fișierele tale sunt șterse",
@@ -4026,7 +4026,7 @@
           },
           {
             "q": "Există o limită de dimensiune a fișierului?",
-            "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
+            "a": "Fiecare fișier poate avea până la 20 MB. La îmbinarea mai multor PDF-uri, totalul combinat poate fi de până la 40 MB."
           },
           {
             "q": "Comprimarea îmi modifică fișierul original?",

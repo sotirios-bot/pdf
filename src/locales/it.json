@@ -242,7 +242,7 @@
       ],
       "heroUploader": {
         "dropText": "Trascina qui un PDF o un'immagine, o fai clic per scegliere",
-        "hint": "PDF, JPG, PNG, Markdown o TXT · fino a 20 MB",
+        "hint": "PDF, JPG, PNG, Markdown o TXT · fino a 20 MB",
         "urlLabel": "oppure importa da un URL",
         "urlPlaceholder": "Incolla l'URL di un file",
         "urlButton": "Importa",
@@ -325,7 +325,7 @@
           },
           {
             "q": "C'è un limite di dimensione del file?",
-            "a": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
+            "a": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
           },
           {
             "q": "Funziona su Windows, Mac e dispositivi mobili?",
@@ -346,14 +346,14 @@
       "subtitle": "Trasforma i file PDF in fogli di calcolo Excel (XLSX) completamente modificabili in pochi secondi: gratis, online e sicuro.",
       "uploader": {
         "dropText": "Trascina qui il tuo PDF o fai clic per caricarlo",
-        "hint": "Dimensione massima del file: 20 MB · Il tuo file viene elaborato in modo sicuro",
+        "hint": "Dimensione massima del file: 20 MB · Il tuo file viene elaborato in modo sicuro",
         "button": "Converti in Excel",
         "converting": "Conversione del tuo PDF…",
         "downloadReady": "Fatto! Il tuo foglio di calcolo Excel è pronto.",
         "download": "Scarica XLSX",
         "errorGeneric": "Si è verificato un errore durante la conversione. Riprova.",
         "errorFileType": "Scegli un file PDF.",
-        "errorTooLarge": "Questo file è troppo grande. La dimensione massima è 20 MB."
+        "errorTooLarge": "Questo file è troppo grande. La dimensione massima è 20 MB."
       },
       "howTo": {
         "heading": "Come convertire file da e in PDF gratis",
@@ -421,13 +421,13 @@
           },
           {
             "q": "C'è un limite di dimensione del file?",
-            "a": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
+            "a": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
           }
         ]
       },
       "benefits": {
         "heading": "Perché usare PDFConvertMe",
-        "intro": "Il nostro convertitore gratuito da PDF a Excel ricostruisce le tue tabelle in veri fogli di calcolo modificabili — con precisione, in pochi secondi e senza inviare i tuoi dati a nessuno.",
+        "intro": "Il nostro convertitore gratuito da PDF a Excel ricostruisce le tue tabelle in veri fogli di calcolo modificabili — con precisione, in pochi secondi e senza registrazione.",
         "items": [
           {
             "title": "Privato e sicuro",
@@ -485,7 +485,7 @@
           },
           {
             "title": "Dimensione del file",
-            "text": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
+            "text": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
           },
           {
             "title": "I tuoi file vengono eliminati",
@@ -502,14 +502,14 @@
       "subtitle": "Trasforma i file PDF in documenti Word (DOCX) completamente modificabili in pochi secondi: gratis, online e sicuro.",
       "uploader": {
         "dropText": "Trascina qui il tuo PDF o fai clic per caricarlo",
-        "hint": "Dimensione massima del file: 20 MB · Il tuo file viene elaborato in modo sicuro",
+        "hint": "Dimensione massima del file: 20 MB · Il tuo file viene elaborato in modo sicuro",
         "button": "Converti in Word",
         "converting": "Conversione del tuo PDF…",
         "downloadReady": "Fatto! Il tuo documento Word è pronto.",
         "download": "Scarica DOCX",
         "errorGeneric": "Si è verificato un errore durante la conversione. Riprova.",
         "errorFileType": "Scegli un file PDF.",
-        "errorTooLarge": "Questo file è troppo grande. La dimensione massima è 20 MB."
+        "errorTooLarge": "Questo file è troppo grande. La dimensione massima è 20 MB."
       },
       "howTo": {
         "heading": "Come convertire PDF in Word gratis",
@@ -561,7 +561,7 @@
           },
           {
             "q": "C'è un limite di dimensione del file?",
-            "a": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
+            "a": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
           },
           {
             "q": "L'impaginazione e la formattazione verranno mantenute?",
@@ -641,7 +641,7 @@
           },
           {
             "title": "Dimensione del file",
-            "text": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
+            "text": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
           },
           {
             "title": "I tuoi file vengono eliminati",
@@ -658,14 +658,14 @@
       "subtitle": "Trasforma i file PDF in presentazioni PowerPoint (PPTX) modificabili in pochi secondi: gratis, online e sicuro.",
       "uploader": {
         "dropText": "Trascina qui il tuo PDF o fai clic per caricarlo",
-        "hint": "Dimensione massima del file: 20 MB · Il tuo file viene elaborato in modo sicuro",
+        "hint": "Dimensione massima del file: 20 MB · Il tuo file viene elaborato in modo sicuro",
         "button": "Converti in PowerPoint",
         "converting": "Conversione del tuo PDF…",
         "downloadReady": "Fatto! La tua presentazione PowerPoint è pronta.",
         "download": "Scarica PPTX",
         "errorGeneric": "Si è verificato un errore durante la conversione. Riprova.",
         "errorFileType": "Scegli un file PDF.",
-        "errorTooLarge": "Questo file è troppo grande. La dimensione massima è 20 MB."
+        "errorTooLarge": "Questo file è troppo grande. La dimensione massima è 20 MB."
       },
       "howTo": {
         "heading": "Come convertire PDF in PowerPoint gratis",
@@ -717,7 +717,7 @@
           },
           {
             "q": "C'è un limite di dimensione del file?",
-            "a": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
+            "a": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
           },
           {
             "q": "Che formato ottengo?",
@@ -797,7 +797,7 @@
           },
           {
             "title": "Dimensione del file",
-            "text": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
+            "text": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
           },
           {
             "title": "I tuoi file vengono eliminati",
@@ -814,14 +814,14 @@
       "subtitle": "Trasforma le tue immagini JPG in un documento PDF in pochi secondi: gratis, online e sicuro.",
       "uploader": {
         "dropText": "Trascina qui il tuo JPG o fai clic per caricarlo",
-        "hint": "Dimensione massima del file: 20 MB · Il tuo file viene elaborato in modo sicuro",
+        "hint": "Dimensione massima del file: 20 MB · Il tuo file viene elaborato in modo sicuro",
         "button": "Converti in PDF",
         "converting": "Conversione della tua immagine…",
         "downloadReady": "Fatto! Il tuo PDF è pronto.",
         "download": "Scarica PDF",
         "errorGeneric": "Si è verificato un errore durante la conversione. Riprova.",
         "errorFileType": "Scegli un'immagine JPG.",
-        "errorTooLarge": "Questo file è troppo grande. La dimensione massima è 20 MB."
+        "errorTooLarge": "Questo file è troppo grande. La dimensione massima è 20 MB."
       },
       "howTo": {
         "heading": "Come convertire JPG in PDF gratis",
@@ -869,7 +869,7 @@
           },
           {
             "q": "C'è un limite di dimensione del file?",
-            "a": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
+            "a": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
           },
           {
             "q": "Quali formati immagine posso usare?",
@@ -945,7 +945,7 @@
           },
           {
             "title": "Dimensione del file",
-            "text": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
+            "text": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
           },
           {
             "title": "I tuoi file vengono eliminati",
@@ -962,14 +962,14 @@
       "subtitle": "Trasforma le tue immagini PNG in un documento PDF in pochi secondi: gratis, online e sicuro.",
       "uploader": {
         "dropText": "Trascina qui il tuo PNG o fai clic per caricarlo",
-        "hint": "Dimensione massima del file: 20 MB · Il tuo file viene elaborato in modo sicuro",
+        "hint": "Dimensione massima del file: 20 MB · Il tuo file viene elaborato in modo sicuro",
         "button": "Converti in PDF",
         "converting": "Conversione della tua immagine…",
         "downloadReady": "Fatto! Il tuo PDF è pronto.",
         "download": "Scarica PDF",
         "errorGeneric": "Si è verificato un errore durante la conversione. Riprova.",
         "errorFileType": "Scegli un'immagine PNG.",
-        "errorTooLarge": "Questo file è troppo grande. La dimensione massima è 20 MB."
+        "errorTooLarge": "Questo file è troppo grande. La dimensione massima è 20 MB."
       },
       "howTo": {
         "heading": "Come convertire PNG in PDF gratis",
@@ -1017,7 +1017,7 @@
           },
           {
             "q": "C'è un limite di dimensione del file?",
-            "a": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
+            "a": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
           },
           {
             "q": "Quali formati immagine posso usare?",
@@ -1093,7 +1093,7 @@
           },
           {
             "title": "Dimensione del file",
-            "text": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
+            "text": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
           },
           {
             "title": "I tuoi file vengono eliminati",
@@ -1110,14 +1110,14 @@
       "subtitle": "Combina più file PDF in un unico documento in pochi secondi: gratis, online e sicuro.",
       "uploader": {
         "dropText": "Trascina qui i tuoi PDF o fai clic per caricarli",
-        "hint": "Seleziona 2 o più PDF · Massimo 40 MB totali · Elaborato in modo sicuro",
+        "hint": "Seleziona 2 o più PDF · Massimo 40 MB totali · Elaborato in modo sicuro",
         "button": "Unisci PDF",
         "converting": "Unione dei tuoi PDF…",
         "downloadReady": "Fatto! Il tuo PDF unito è pronto.",
         "download": "Scarica PDF",
         "errorGeneric": "Si è verificato un errore durante l'unione. Riprova.",
         "errorFileType": "Scegli file PDF.",
-        "errorTooLarge": "Questi file sono troppo grandi. Il totale massimo è 40 MB.",
+        "errorTooLarge": "Questi file sono troppo grandi. Il totale massimo è 40 MB.",
         "errorMin": "Seleziona almeno due file PDF."
       },
       "howTo": {
@@ -1166,11 +1166,11 @@
           },
           {
             "q": "C'è un limite di dimensione del file?",
-            "a": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
+            "a": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
           },
           {
             "q": "Quanti PDF posso unire alla volta?",
-            "a": "Puoi selezionare più PDF alla volta; finché il totale combinato resta sotto i 40 MB non c'è un limite fisso al numero di file."
+            "a": "Puoi selezionare più PDF alla volta; finché il totale combinato resta sotto i 40 MB non c'è un limite fisso al numero di file."
           },
           {
             "q": "Posso scegliere l'ordine delle pagine?",
@@ -1242,7 +1242,7 @@
           },
           {
             "title": "Dimensione del file",
-            "text": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
+            "text": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
           },
           {
             "title": "I tuoi file vengono eliminati",
@@ -1259,14 +1259,14 @@
       "subtitle": "Dividi un PDF in file separati di una pagina in pochi secondi: gratis, online e sicuro.",
       "uploader": {
         "dropText": "Trascina qui il tuo PDF o fai clic per caricarlo",
-        "hint": "Dimensione massima del file: 20 MB · Il tuo file viene elaborato in modo sicuro",
+        "hint": "Dimensione massima del file: 20 MB · Il tuo file viene elaborato in modo sicuro",
         "button": "Dividi PDF",
         "converting": "Divisione del tuo PDF…",
         "downloadReady": "Fatto! Le tue pagine divise (ZIP) sono pronte.",
         "download": "Scarica ZIP",
         "errorGeneric": "Si è verificato un errore durante la divisione. Riprova.",
         "errorFileType": "Scegli un file PDF.",
-        "errorTooLarge": "Questo file è troppo grande. La dimensione massima è 20 MB."
+        "errorTooLarge": "Questo file è troppo grande. La dimensione massima è 20 MB."
       },
       "howTo": {
         "heading": "Come dividere un PDF gratis",
@@ -1314,7 +1314,7 @@
           },
           {
             "q": "C'è un limite di dimensione del file?",
-            "a": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
+            "a": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
           },
           {
             "q": "Come vengono nominate le pagine divise?",
@@ -1390,7 +1390,7 @@
           },
           {
             "title": "Dimensione del file",
-            "text": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
+            "text": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
           },
           {
             "title": "I tuoi file vengono eliminati",
@@ -1408,14 +1408,14 @@
       "paramPlaceholder": "Pagine da eliminare, es. 2, 5-7",
       "uploader": {
         "dropText": "Trascina qui il tuo PDF o fai clic per caricarlo",
-        "hint": "Dimensione massima del file: 20 MB · Il tuo file viene elaborato in modo sicuro",
+        "hint": "Dimensione massima del file: 20 MB · Il tuo file viene elaborato in modo sicuro",
         "button": "Elimina pagine",
         "converting": "Rimozione delle pagine…",
         "downloadReady": "Fatto! Il tuo PDF modificato è pronto.",
         "download": "Scarica PDF",
         "errorGeneric": "Si è verificato un errore. Riprova.",
         "errorFileType": "Scegli un file PDF.",
-        "errorTooLarge": "Questo file è troppo grande. La dimensione massima è 20 MB."
+        "errorTooLarge": "Questo file è troppo grande. La dimensione massima è 20 MB."
       },
       "howTo": {
         "heading": "Come eliminare pagine da un PDF gratis",
@@ -1463,7 +1463,7 @@
           },
           {
             "q": "C'è un limite di dimensione del file?",
-            "a": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
+            "a": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
           },
           {
             "q": "Posso eliminare un intervallo di pagine?",
@@ -1539,7 +1539,7 @@
           },
           {
             "title": "Dimensione del file",
-            "text": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
+            "text": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
           },
           {
             "title": "I tuoi file vengono eliminati",
@@ -1556,14 +1556,14 @@
       "subtitle": "Riduci le dimensioni del tuo PDF in pochi secondi: gratis, online e sicuro.",
       "uploader": {
         "dropText": "Trascina qui il tuo PDF o fai clic per caricarlo",
-        "hint": "Dimensione massima del file: 20 MB · Il tuo file viene elaborato in modo sicuro",
+        "hint": "Dimensione massima del file: 20 MB · Il tuo file viene elaborato in modo sicuro",
         "button": "Comprimi PDF",
         "converting": "Compressione del tuo PDF…",
         "downloadReady": "Fatto! Il tuo PDF compresso è pronto.",
         "download": "Scarica PDF",
         "errorGeneric": "Si è verificato un errore durante la compressione. Riprova.",
         "errorFileType": "Scegli un file PDF.",
-        "errorTooLarge": "Questo file è troppo grande. La dimensione massima è 20 MB."
+        "errorTooLarge": "Questo file è troppo grande. La dimensione massima è 20 MB."
       },
       "howTo": {
         "heading": "Come comprimere un PDF gratis",
@@ -1611,7 +1611,7 @@
           },
           {
             "q": "C'è un limite di dimensione del file?",
-            "a": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
+            "a": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
           },
           {
             "q": "La qualità peggiora?",
@@ -1691,7 +1691,7 @@
           },
           {
             "title": "Dimensione del file",
-            "text": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
+            "text": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
           },
           {
             "title": "I tuoi file vengono eliminati",
@@ -1708,14 +1708,14 @@
       "subtitle": "Trasforma i tuoi file Markdown (.md) in un PDF pulito e formattato in pochi secondi: gratis, online e sicuro.",
       "uploader": {
         "dropText": "Trascina qui il tuo file Markdown o fai clic per caricarlo",
-        "hint": "Dimensione massima del file: 20 MB · Il tuo file viene elaborato in modo sicuro",
+        "hint": "Dimensione massima del file: 20 MB · Il tuo file viene elaborato in modo sicuro",
         "button": "Converti in PDF",
         "converting": "Conversione del tuo Markdown…",
         "downloadReady": "Fatto! Il tuo PDF è pronto.",
         "download": "Scarica PDF",
         "errorGeneric": "Si è verificato un errore durante la conversione. Riprova.",
         "errorFileType": "Scegli un file Markdown (.md).",
-        "errorTooLarge": "Questo file è troppo grande. La dimensione massima è 20 MB."
+        "errorTooLarge": "Questo file è troppo grande. La dimensione massima è 20 MB."
       },
       "howTo": {
         "heading": "Come convertire Markdown in PDF gratis",
@@ -1763,7 +1763,7 @@
           },
           {
             "q": "C'è un limite di dimensione del file?",
-            "a": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
+            "a": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
           },
           {
             "q": "Supporta i blocchi di codice?",
@@ -1839,7 +1839,7 @@
           },
           {
             "title": "Dimensione del file",
-            "text": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
+            "text": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
           },
           {
             "title": "I tuoi file vengono eliminati",
@@ -1856,14 +1856,14 @@
       "subtitle": "Trasforma i file di testo (.txt) in un PDF pulito e impaginato in pochi secondi: gratis, online e sicuro.",
       "uploader": {
         "dropText": "Trascina qui il tuo file di testo o fai clic per caricarlo",
-        "hint": "Dimensione massima del file: 20 MB · Il tuo file viene elaborato in modo sicuro",
+        "hint": "Dimensione massima del file: 20 MB · Il tuo file viene elaborato in modo sicuro",
         "button": "Converti in PDF",
         "converting": "Conversione del tuo testo…",
         "downloadReady": "Fatto! Il tuo PDF è pronto.",
         "download": "Scarica PDF",
         "errorGeneric": "Si è verificato un errore durante la conversione. Riprova.",
         "errorFileType": "Scegli un file di testo (.txt).",
-        "errorTooLarge": "Questo file è troppo grande. La dimensione massima è 20 MB."
+        "errorTooLarge": "Questo file è troppo grande. La dimensione massima è 20 MB."
       },
       "howTo": {
         "heading": "Come convertire TXT in PDF gratis",
@@ -1911,7 +1911,7 @@
           },
           {
             "q": "C'è un limite di dimensione del file?",
-            "a": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
+            "a": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
           },
           {
             "q": "Le righe lunghe vanno a capo?",
@@ -1987,7 +1987,7 @@
           },
           {
             "title": "Dimensione del file",
-            "text": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
+            "text": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
           },
           {
             "title": "I tuoi file vengono eliminati",
@@ -2004,14 +2004,14 @@
       "subtitle": "Estrai il testo da un PDF in un file .txt in pochi secondi: gratis, online e sicuro.",
       "uploader": {
         "dropText": "Trascina qui il tuo PDF o fai clic per caricarlo",
-        "hint": "Dimensione massima del file: 20 MB · Il tuo file viene elaborato in modo sicuro",
+        "hint": "Dimensione massima del file: 20 MB · Il tuo file viene elaborato in modo sicuro",
         "button": "Converti in testo",
         "converting": "Estrazione del tuo testo…",
         "downloadReady": "Fatto! Il tuo file di testo è pronto.",
         "download": "Scarica TXT",
         "errorGeneric": "Si è verificato un errore durante la conversione. Riprova.",
         "errorFileType": "Scegli un file PDF.",
-        "errorTooLarge": "Questo file è troppo grande. La dimensione massima è 20 MB."
+        "errorTooLarge": "Questo file è troppo grande. La dimensione massima è 20 MB."
       },
       "howTo": {
         "heading": "Come convertire PDF in testo gratis",
@@ -2059,7 +2059,7 @@
           },
           {
             "q": "C'è un limite di dimensione del file?",
-            "a": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
+            "a": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
           },
           {
             "q": "Che formato ottengo?",
@@ -2139,7 +2139,7 @@
           },
           {
             "title": "Dimensione del file",
-            "text": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
+            "text": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
           },
           {
             "title": "I tuoi file vengono eliminati",
@@ -2156,14 +2156,14 @@
       "subtitle": "Trasforma i PDF vettoriali in disegni DXF di AutoCAD modificabili in pochi secondi: gratis, online e sicuro.",
       "uploader": {
         "dropText": "Trascina qui il tuo PDF o fai clic per caricarlo",
-        "hint": "Dimensione massima del file: 20 MB · Il tuo file viene elaborato in modo sicuro",
+        "hint": "Dimensione massima del file: 20 MB · Il tuo file viene elaborato in modo sicuro",
         "button": "Converti in DXF",
         "converting": "Conversione del tuo PDF…",
         "downloadReady": "Fatto! Il tuo disegno DXF è pronto.",
         "download": "Scarica DXF",
         "errorGeneric": "Si è verificato un errore durante la conversione. Riprova.",
         "errorFileType": "Scegli un file PDF.",
-        "errorTooLarge": "Questo file è troppo grande. La dimensione massima è 20 MB."
+        "errorTooLarge": "Questo file è troppo grande. La dimensione massima è 20 MB."
       },
       "howTo": {
         "heading": "Come convertire PDF in AutoCAD gratis",
@@ -2215,7 +2215,7 @@
           },
           {
             "q": "C'è un limite di dimensione del file?",
-            "a": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
+            "a": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
           },
           {
             "q": "Quali app CAD aprono il DXF?",
@@ -2287,7 +2287,7 @@
           },
           {
             "title": "Dimensione del file",
-            "text": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
+            "text": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
           },
           {
             "title": "I tuoi file vengono eliminati",
@@ -2305,14 +2305,14 @@
       "paramPlaceholder": "Angolo di rotazione: 90, 180 o 270",
       "uploader": {
         "dropText": "Trascina qui il tuo PDF o fai clic per caricarlo",
-        "hint": "Dimensione massima del file: 20 MB · Il tuo file viene elaborato in modo sicuro",
+        "hint": "Dimensione massima del file: 20 MB · Il tuo file viene elaborato in modo sicuro",
         "button": "Ruota PDF",
         "converting": "Rotazione del tuo PDF…",
         "downloadReady": "Fatto! Il tuo PDF ruotato è pronto.",
         "download": "Scarica PDF",
         "errorGeneric": "Si è verificato un errore. Riprova.",
         "errorFileType": "Scegli un file PDF.",
-        "errorTooLarge": "Questo file è troppo grande. La dimensione massima è 20 MB."
+        "errorTooLarge": "Questo file è troppo grande. La dimensione massima è 20 MB."
       },
       "howTo": {
         "heading": "Come ruotare un PDF gratis",
@@ -2360,7 +2360,7 @@
           },
           {
             "q": "C'è un limite di dimensione del file?",
-            "a": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
+            "a": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
           },
           {
             "q": "Ruota ogni pagina o solo una?",
@@ -2436,7 +2436,7 @@
           },
           {
             "title": "Dimensione del file",
-            "text": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
+            "text": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
           },
           {
             "title": "I tuoi file vengono eliminati",
@@ -2453,14 +2453,14 @@
       "subtitle": "Unisci i campi modulo e le annotazioni alla pagina in modo che il tuo PDF non possa essere modificato: in pochi secondi, gratis, online e sicuro.",
       "uploader": {
         "dropText": "Trascina qui il tuo PDF o fai clic per caricarlo",
-        "hint": "Dimensione massima del file: 20 MB · Il tuo file viene elaborato in modo sicuro",
+        "hint": "Dimensione massima del file: 20 MB · Il tuo file viene elaborato in modo sicuro",
         "button": "Appiattisci PDF",
         "converting": "Appiattimento del tuo PDF…",
         "downloadReady": "Fatto! Il tuo PDF appiattito è pronto.",
         "download": "Scarica PDF",
         "errorGeneric": "Si è verificato un errore. Riprova.",
         "errorFileType": "Scegli un file PDF.",
-        "errorTooLarge": "Questo file è troppo grande. La dimensione massima è 20 MB."
+        "errorTooLarge": "Questo file è troppo grande. La dimensione massima è 20 MB."
       },
       "howTo": {
         "heading": "Come appiattire un PDF gratis",
@@ -2508,7 +2508,7 @@
           },
           {
             "q": "C'è un limite di dimensione del file?",
-            "a": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
+            "a": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
           },
           {
             "q": "Posso ancora modificare il modulo dopo?",
@@ -2580,7 +2580,7 @@
           },
           {
             "title": "Dimensione del file",
-            "text": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
+            "text": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
           },
           {
             "title": "I tuoi file vengono eliminati",
@@ -2598,14 +2598,14 @@
       "paramPlaceholder": "Pagine da mantenere, es. 1, 4, 8-10",
       "uploader": {
         "dropText": "Trascina qui il tuo PDF o fai clic per caricarlo",
-        "hint": "Dimensione massima del file: 20 MB · Il tuo file viene elaborato in modo sicuro",
+        "hint": "Dimensione massima del file: 20 MB · Il tuo file viene elaborato in modo sicuro",
         "button": "Estrai pagine",
         "converting": "Estrazione delle pagine…",
         "downloadReady": "Fatto! Il tuo PDF modificato è pronto.",
         "download": "Scarica PDF",
         "errorGeneric": "Si è verificato un errore. Riprova.",
         "errorFileType": "Scegli un file PDF.",
-        "errorTooLarge": "Questo file è troppo grande. La dimensione massima è 20 MB."
+        "errorTooLarge": "Questo file è troppo grande. La dimensione massima è 20 MB."
       },
       "howTo": {
         "heading": "Come estrarre pagine da un PDF gratis",
@@ -2653,7 +2653,7 @@
           },
           {
             "q": "C'è un limite di dimensione del file?",
-            "a": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
+            "a": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
           },
           {
             "q": "E se volessi rimuovere pagine?",
@@ -2725,7 +2725,7 @@
           },
           {
             "title": "Dimensione del file",
-            "text": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
+            "text": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
           },
           {
             "title": "I tuoi file vengono eliminati",
@@ -2743,14 +2743,14 @@
       "paramPlaceholder": "Testo della filigrana, es. RISERVATO",
       "uploader": {
         "dropText": "Trascina qui il tuo PDF o fai clic per caricarlo",
-        "hint": "Dimensione massima del file: 20 MB · Il tuo file viene elaborato in modo sicuro",
+        "hint": "Dimensione massima del file: 20 MB · Il tuo file viene elaborato in modo sicuro",
         "button": "Aggiungi filigrana",
         "converting": "Aggiunta della filigrana…",
         "downloadReady": "Fatto! Il tuo PDF con filigrana è pronto.",
         "download": "Scarica PDF",
         "errorGeneric": "Si è verificato un errore. Riprova.",
         "errorFileType": "Scegli un file PDF.",
-        "errorTooLarge": "Questo file è troppo grande. La dimensione massima è 20 MB."
+        "errorTooLarge": "Questo file è troppo grande. La dimensione massima è 20 MB."
       },
       "howTo": {
         "heading": "Come aggiungere una filigrana a un PDF gratis",
@@ -2798,7 +2798,7 @@
           },
           {
             "q": "C'è un limite di dimensione del file?",
-            "a": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
+            "a": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
           },
           {
             "q": "Posso scegliere il testo della filigrana?",
@@ -2874,7 +2874,7 @@
           },
           {
             "title": "Dimensione del file",
-            "text": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
+            "text": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
           },
           {
             "title": "I tuoi file vengono eliminati",
@@ -2891,14 +2891,14 @@
       "subtitle": "Aggiungi un numero di pagina in fondo a ogni pagina di un PDF in pochi secondi: gratis, online e sicuro.",
       "uploader": {
         "dropText": "Trascina qui il tuo PDF o fai clic per caricarlo",
-        "hint": "Dimensione massima del file: 20 MB · Il tuo file viene elaborato in modo sicuro",
+        "hint": "Dimensione massima del file: 20 MB · Il tuo file viene elaborato in modo sicuro",
         "button": "Aggiungi numeri di pagina",
         "converting": "Aggiunta dei numeri di pagina…",
         "downloadReady": "Fatto! Il tuo PDF numerato è pronto.",
         "download": "Scarica PDF",
         "errorGeneric": "Si è verificato un errore. Riprova.",
         "errorFileType": "Scegli un file PDF.",
-        "errorTooLarge": "Questo file è troppo grande. La dimensione massima è 20 MB."
+        "errorTooLarge": "Questo file è troppo grande. La dimensione massima è 20 MB."
       },
       "howTo": {
         "heading": "Come aggiungere numeri di pagina a un PDF gratis",
@@ -2946,7 +2946,7 @@
           },
           {
             "q": "C'è un limite di dimensione del file?",
-            "a": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
+            "a": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
           },
           {
             "q": "Come sono i numeri di pagina?",
@@ -3022,7 +3022,7 @@
           },
           {
             "title": "Dimensione del file",
-            "text": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
+            "text": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
           },
           {
             "title": "I tuoi file vengono eliminati",
@@ -3039,14 +3039,14 @@
       "subtitle": "Trasforma ogni pagina del tuo PDF in un'immagine JPG di alta qualità in pochi secondi: gratis, online e sicuro.",
       "uploader": {
         "dropText": "Trascina qui il tuo PDF o fai clic per caricarlo",
-        "hint": "Dimensione massima del file: 20 MB · Il tuo file viene elaborato in modo sicuro",
+        "hint": "Dimensione massima del file: 20 MB · Il tuo file viene elaborato in modo sicuro",
         "button": "Converti in JPG",
         "converting": "Conversione del tuo PDF in JPG…",
         "downloadReady": "Fatto! Le tue immagini JPG (ZIP) sono pronte.",
         "download": "Scarica ZIP",
         "errorGeneric": "Qualcosa è andato storto. Riprova.",
         "errorFileType": "Scegli un file PDF.",
-        "errorTooLarge": "Questo file è troppo grande. La dimensione massima è 20 MB."
+        "errorTooLarge": "Questo file è troppo grande. La dimensione massima è 20 MB."
       },
       "howTo": {
         "heading": "Come convertire un PDF in JPG gratis",
@@ -3098,7 +3098,7 @@
           },
           {
             "q": "C'è un limite di dimensione del file?",
-            "a": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
+            "a": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
           }
         ]
       },
@@ -3166,7 +3166,7 @@
           },
           {
             "title": "Dimensione del file",
-            "text": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
+            "text": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
           },
           {
             "title": "I tuoi file vengono eliminati",
@@ -3183,14 +3183,14 @@
       "subtitle": "Trasforma ogni pagina del tuo PDF in un'immagine PNG nitida e senza perdite in pochi secondi: gratis, online e sicuro.",
       "uploader": {
         "dropText": "Trascina qui il tuo PDF o fai clic per caricarlo",
-        "hint": "Dimensione massima del file: 20 MB · Il tuo file viene elaborato in modo sicuro",
+        "hint": "Dimensione massima del file: 20 MB · Il tuo file viene elaborato in modo sicuro",
         "button": "Converti in PNG",
         "converting": "Conversione del tuo PDF in PNG…",
         "downloadReady": "Fatto! Le tue immagini PNG (ZIP) sono pronte.",
         "download": "Scarica ZIP",
         "errorGeneric": "Qualcosa è andato storto. Riprova.",
         "errorFileType": "Scegli un file PDF.",
-        "errorTooLarge": "Questo file è troppo grande. La dimensione massima è 20 MB."
+        "errorTooLarge": "Questo file è troppo grande. La dimensione massima è 20 MB."
       },
       "howTo": {
         "heading": "Come convertire un PDF in PNG gratis",
@@ -3242,7 +3242,7 @@
           },
           {
             "q": "C'è un limite di dimensione del file?",
-            "a": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
+            "a": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
           }
         ]
       },
@@ -3310,7 +3310,7 @@
           },
           {
             "title": "Dimensione del file",
-            "text": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
+            "text": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
           },
           {
             "title": "I tuoi file vengono eliminati",
@@ -3327,14 +3327,14 @@
       "subtitle": "Tira fuori le foto e la grafica originali incorporate in un PDF in pochi secondi: gratis, online e sicuro.",
       "uploader": {
         "dropText": "Trascina qui il tuo PDF o fai clic per caricarlo",
-        "hint": "Dimensione massima del file: 20 MB · Il tuo file viene elaborato in modo sicuro",
+        "hint": "Dimensione massima del file: 20 MB · Il tuo file viene elaborato in modo sicuro",
         "button": "Estrai immagini",
         "converting": "Estrazione immagini…",
         "downloadReady": "Fatto! Le tue immagini estratte (ZIP) sono pronte.",
         "download": "Scarica ZIP",
         "errorGeneric": "Qualcosa è andato storto. Riprova.",
         "errorFileType": "Scegli un file PDF.",
-        "errorTooLarge": "Questo file è troppo grande. La dimensione massima è 20 MB."
+        "errorTooLarge": "Questo file è troppo grande. La dimensione massima è 20 MB."
       },
       "howTo": {
         "heading": "Come estrarre immagini da un PDF gratis",
@@ -3386,7 +3386,7 @@
           },
           {
             "q": "C'è un limite di dimensione del file?",
-            "a": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
+            "a": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
           }
         ]
       },
@@ -3454,7 +3454,7 @@
           },
           {
             "title": "Dimensione del file",
-            "text": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
+            "text": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
           },
           {
             "title": "I tuoi file vengono eliminati",
@@ -3472,14 +3472,14 @@
       "paramPlaceholder": "Scegli una password",
       "uploader": {
         "dropText": "Trascina qui il tuo PDF o fai clic per caricarlo",
-        "hint": "Dimensione massima del file: 20 MB · Il tuo file viene elaborato in modo sicuro",
+        "hint": "Dimensione massima del file: 20 MB · Il tuo file viene elaborato in modo sicuro",
         "button": "Proteggi PDF",
         "converting": "Protezione del tuo PDF…",
         "downloadReady": "Fatto! Il tuo PDF protetto da password è pronto.",
         "download": "Scarica PDF",
         "errorGeneric": "Qualcosa è andato storto. Riprova.",
         "errorFileType": "Scegli un file PDF.",
-        "errorTooLarge": "Questo file è troppo grande. La dimensione massima è 20 MB."
+        "errorTooLarge": "Questo file è troppo grande. La dimensione massima è 20 MB."
       },
       "howTo": {
         "heading": "Come proteggere un PDF con password gratis",
@@ -3531,7 +3531,7 @@
           },
           {
             "q": "C'è un limite di dimensione del file?",
-            "a": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
+            "a": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
           }
         ]
       },
@@ -3599,7 +3599,7 @@
           },
           {
             "title": "Dimensione del file",
-            "text": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
+            "text": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
           },
           {
             "title": "I tuoi file vengono eliminati",
@@ -3617,14 +3617,14 @@
       "paramPlaceholder": "Inserisci la password del PDF",
       "uploader": {
         "dropText": "Trascina qui il tuo PDF o fai clic per caricarlo",
-        "hint": "Dimensione massima del file: 20 MB · Il tuo file viene elaborato in modo sicuro",
+        "hint": "Dimensione massima del file: 20 MB · Il tuo file viene elaborato in modo sicuro",
         "button": "Sblocca PDF",
         "converting": "Sblocco del tuo PDF…",
         "downloadReady": "Fatto! Il tuo PDF sbloccato è pronto.",
         "download": "Scarica PDF",
         "errorGeneric": "Qualcosa è andato storto. Riprova.",
         "errorFileType": "Scegli un file PDF.",
-        "errorTooLarge": "Questo file è troppo grande. La dimensione massima è 20 MB."
+        "errorTooLarge": "Questo file è troppo grande. La dimensione massima è 20 MB."
       },
       "howTo": {
         "heading": "Come sbloccare un PDF gratis",
@@ -3676,7 +3676,7 @@
           },
           {
             "q": "C'è un limite di dimensione del file?",
-            "a": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
+            "a": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
           }
         ]
       },
@@ -3744,7 +3744,7 @@
           },
           {
             "title": "Dimensione del file",
-            "text": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
+            "text": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
           },
           {
             "title": "I tuoi file vengono eliminati",
@@ -3761,14 +3761,14 @@
       "subtitle": "Porta il tuo PDF sotto 100 KB per moduli ed email, con la minima perdita di qualità possibile.",
       "uploader": {
         "dropText": "Trascina qui il tuo PDF o fai clic per caricarlo",
-        "hint": "Dimensione massima del file: 20 MB · Il tuo file viene elaborato in modo sicuro",
+        "hint": "Dimensione massima del file: 20 MB · Il tuo file viene elaborato in modo sicuro",
         "button": "Comprimi PDF",
         "converting": "Compressione del tuo PDF…",
         "downloadReady": "Fatto! Il tuo PDF compresso è pronto.",
         "download": "Scarica PDF",
         "errorGeneric": "Si è verificato un errore durante la compressione. Riprova.",
         "errorFileType": "Scegli un file PDF.",
-        "errorTooLarge": "Questo file è troppo grande. La dimensione massima è 20 MB.",
+        "errorTooLarge": "Questo file è troppo grande. La dimensione massima è 20 MB.",
         "missed": "È la dimensione minima che siamo riusciti a ottenere, ma supera ancora 100 KB. Prova a eliminare pagine o a dividere il PDF."
       },
       "howTo": {
@@ -3801,7 +3801,7 @@
           },
           {
             "title": "Dimensione del file",
-            "text": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
+            "text": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
           },
           {
             "title": "I tuoi file vengono eliminati",
@@ -3838,7 +3838,7 @@
           },
           {
             "q": "C'è un limite di dimensione del file?",
-            "a": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
+            "a": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
           },
           {
             "q": "La compressione modifica il mio file originale?",
@@ -3855,14 +3855,14 @@
       "subtitle": "Porta il tuo PDF sotto 200 KB per moduli ed email, con la minima perdita di qualità possibile.",
       "uploader": {
         "dropText": "Trascina qui il tuo PDF o fai clic per caricarlo",
-        "hint": "Dimensione massima del file: 20 MB · Il tuo file viene elaborato in modo sicuro",
+        "hint": "Dimensione massima del file: 20 MB · Il tuo file viene elaborato in modo sicuro",
         "button": "Comprimi PDF",
         "converting": "Compressione del tuo PDF…",
         "downloadReady": "Fatto! Il tuo PDF compresso è pronto.",
         "download": "Scarica PDF",
         "errorGeneric": "Si è verificato un errore durante la compressione. Riprova.",
         "errorFileType": "Scegli un file PDF.",
-        "errorTooLarge": "Questo file è troppo grande. La dimensione massima è 20 MB.",
+        "errorTooLarge": "Questo file è troppo grande. La dimensione massima è 20 MB.",
         "missed": "È la dimensione minima che siamo riusciti a ottenere, ma supera ancora 200 KB. Prova a eliminare pagine o a dividere il PDF."
       },
       "howTo": {
@@ -3887,7 +3887,7 @@
         "items": [
           {
             "title": "Quando scegliere 200 KB",
-            "text": "Ideale per una o due pagine, come un CV, un diploma o un modulo firmato. Sceglilo al posto di 100 KB se il modulo lo consente."
+            "text": "Ideale per una o due pagine, come un CV, un diploma o un modulo firmato. Sceglilo al posto di 100 KB se il modulo lo consente."
           },
           {
             "title": "È già abbastanza piccolo?",
@@ -3895,7 +3895,7 @@
           },
           {
             "title": "Dimensione del file",
-            "text": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
+            "text": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
           },
           {
             "title": "I tuoi file vengono eliminati",
@@ -3932,7 +3932,7 @@
           },
           {
             "q": "C'è un limite di dimensione del file?",
-            "a": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
+            "a": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
           },
           {
             "q": "La compressione modifica il mio file originale?",
@@ -3949,14 +3949,14 @@
       "subtitle": "Porta il tuo PDF sotto 1 MB per moduli ed email, con la minima perdita di qualità possibile.",
       "uploader": {
         "dropText": "Trascina qui il tuo PDF o fai clic per caricarlo",
-        "hint": "Dimensione massima del file: 20 MB · Il tuo file viene elaborato in modo sicuro",
+        "hint": "Dimensione massima del file: 20 MB · Il tuo file viene elaborato in modo sicuro",
         "button": "Comprimi PDF",
         "converting": "Compressione del tuo PDF…",
         "downloadReady": "Fatto! Il tuo PDF compresso è pronto.",
         "download": "Scarica PDF",
         "errorGeneric": "Si è verificato un errore durante la compressione. Riprova.",
         "errorFileType": "Scegli un file PDF.",
-        "errorTooLarge": "Questo file è troppo grande. La dimensione massima è 20 MB.",
+        "errorTooLarge": "Questo file è troppo grande. La dimensione massima è 20 MB.",
         "missed": "È la dimensione minima che siamo riusciti a ottenere, ma supera ancora 1 MB. Prova a eliminare pagine o a dividere il PDF."
       },
       "howTo": {
@@ -3989,7 +3989,7 @@
           },
           {
             "title": "Dimensione del file",
-            "text": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
+            "text": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
           },
           {
             "title": "I tuoi file vengono eliminati",
@@ -4026,7 +4026,7 @@
           },
           {
             "q": "C'è un limite di dimensione del file?",
-            "a": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
+            "a": "Ogni file può arrivare a 20 MB. Quando unisci più PDF, il totale combinato può arrivare a 40 MB."
           },
           {
             "q": "La compressione modifica il mio file originale?",

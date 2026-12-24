@@ -71,8 +71,8 @@
     "manifestDescription": "Convertissez un PDF en Excel gratuitement : rapide, en ligne et sécurisé.",
     "notFoundTitle": "404 — Page introuvable | PDFConvertMe",
     "notFoundDescription": "La page que vous recherchez est introuvable.",
-    "notFoundText": "Désolé, la page que vous recherchez n’existe pas ou a été déplacée.",
-    "notFoundHome": "Retour à l’accueil"
+    "notFoundText": "Désolé, la page que vous recherchez n'existe pas ou a été déplacée.",
+    "notFoundHome": "Retour à l'accueil"
   },
   "pages": {
     "home": {
@@ -128,7 +128,7 @@
         {
           "id": "pdfToText",
           "name": "PDF en TXT",
-          "description": "Extrayez le texte d’un PDF vers un fichier .txt.",
+          "description": "Extrayez le texte d'un PDF vers un fichier .txt.",
           "badge": ""
         },
         {
@@ -146,19 +146,19 @@
         {
           "id": "splitPdf",
           "name": "Diviser PDF",
-          "description": "Divisez un PDF en fichiers d’une page distincts (ZIP).",
+          "description": "Divisez un PDF en fichiers d'une page distincts (ZIP).",
           "badge": ""
         },
         {
           "id": "deletePdfPages",
           "name": "Supprimer des pages PDF",
-          "description": "Supprimez des pages précises d’un document PDF.",
+          "description": "Supprimez des pages précises d'un document PDF.",
           "badge": ""
         },
         {
           "id": "compressPdf",
           "name": "Compresser PDF",
-          "description": "Réduisez la taille d’un document PDF.",
+          "description": "Réduisez la taille d'un document PDF.",
           "badge": ""
         },
         {
@@ -182,13 +182,13 @@
         {
           "id": "rotatePdf",
           "name": "Pivoter PDF",
-          "description": "Faites pivoter toutes les pages d’un PDF de 90, 180 ou 270 degrés.",
+          "description": "Faites pivoter toutes les pages d'un PDF de 90, 180 ou 270 degrés.",
           "badge": ""
         },
         {
           "id": "flattenPdf",
           "name": "Aplatir PDF",
-          "description": "Fusionnez les champs de formulaire dans la page afin qu’un PDF ne puisse plus être modifié.",
+          "description": "Fusionnez les champs de formulaire dans la page afin qu'un PDF ne puisse plus être modifié.",
           "badge": ""
         },
         {
@@ -242,7 +242,7 @@
       ],
       "heroUploader": {
         "dropText": "Déposez un PDF ou une image ici, ou cliquez pour choisir",
-        "hint": "PDF, JPG, PNG, Markdown ou TXT · jusqu'à 20 Mo",
+        "hint": "PDF, JPG, PNG, Markdown ou TXT · jusqu'à 20 Mo",
         "urlLabel": "ou importez depuis une URL",
         "urlPlaceholder": "Collez l'URL d'un fichier",
         "urlButton": "Importer",
@@ -325,15 +325,15 @@
           },
           {
             "q": "Y a-t-il une limite de taille de fichier ?",
-            "a": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+            "a": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           },
           {
             "q": "Fonctionne-t-il sur Windows, Mac et mobile ?",
-            "a": "Oui. PDFConvertMe fonctionne dans votre navigateur, il fonctionne donc sur n’importe quel système d’exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
+            "a": "Oui. PDFConvertMe fonctionne dans votre navigateur, il fonctionne donc sur n'importe quel système d'exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
           },
           {
             "q": "Puis-je convertir un PDF numérisé ?",
-            "a": "Le convertisseur fonctionne mieux avec des PDF numériques basés sur du texte. Les PDF numérisés ou composés uniquement d’images n’ont pas de couche de texte, ils ne se convertissent donc peut-être pas encore — la prise en charge de l’OCR est prévue."
+            "a": "Le convertisseur fonctionne mieux avec des PDF numériques basés sur du texte. Les PDF numérisés ou composés uniquement d'images n'ont pas de couche de texte, ils ne se convertissent donc peut-être pas encore — la prise en charge de l'OCR est prévue."
           }
         ]
       }
@@ -345,15 +345,15 @@
       "h1": "Convertissez un PDF en Excel GRATUITEMENT",
       "subtitle": "Transformez des fichiers PDF en feuilles de calcul Excel (XLSX) entièrement modifiables en quelques secondes : gratuit, en ligne et sécurisé.",
       "uploader": {
-        "dropText": "Déposez votre PDF ici ou cliquez pour l’importer",
-        "hint": "Taille maximale du fichier : 20 Mo · Votre fichier est traité en toute sécurité",
+        "dropText": "Déposez votre PDF ici ou cliquez pour l'importer",
+        "hint": "Taille maximale du fichier : 20 Mo · Votre fichier est traité en toute sécurité",
         "button": "Convertir en Excel",
         "converting": "Conversion de votre PDF…",
         "downloadReady": "Terminé ! Votre feuille de calcul Excel est prête.",
         "download": "Télécharger le XLSX",
-        "errorGeneric": "Une erreur s’est produite pendant la conversion. Veuillez réessayer.",
+        "errorGeneric": "Une erreur s'est produite pendant la conversion. Veuillez réessayer.",
         "errorFileType": "Veuillez choisir un fichier PDF.",
-        "errorTooLarge": "Ce fichier est trop volumineux. La taille maximale est de 20 Mo."
+        "errorTooLarge": "Ce fichier est trop volumineux. La taille maximale est de 20 Mo."
       },
       "howTo": {
         "heading": "Comment convertir des fichiers vers et depuis le PDF gratuitement",
@@ -377,7 +377,7 @@
         "items": [
           {
             "q": "Comment convertir un PDF en Excel ?",
-            "a": "Importez votre PDF dans la zone ci-dessus, cliquez sur « Convertir en Excel » et téléchargez la feuille de calcul XLSX obtenue. L’ensemble du processus ne prend que quelques secondes."
+            "a": "Importez votre PDF dans la zone ci-dessus, cliquez sur « Convertir en Excel » et téléchargez la feuille de calcul XLSX obtenue. L'ensemble du processus ne prend que quelques secondes."
           },
           {
             "q": "Le convertisseur PDF en Excel est-il gratuit ?",
@@ -393,11 +393,11 @@
           },
           {
             "q": "Puis-je convertir un PDF numérisé ?",
-            "a": "Le convertisseur fonctionne mieux avec des PDF numériques basés sur du texte. Les PDF numérisés ou composés uniquement d’images n’ont pas de couche de texte, ils ne se convertissent donc peut-être pas encore — la prise en charge de l’OCR est prévue."
+            "a": "Le convertisseur fonctionne mieux avec des PDF numériques basés sur du texte. Les PDF numérisés ou composés uniquement d'images n'ont pas de couche de texte, ils ne se convertissent donc peut-être pas encore — la prise en charge de l'OCR est prévue."
           },
           {
             "q": "Fonctionne-t-il sur Windows, Mac et mobile ?",
-            "a": "Oui. PDFConvertMe fonctionne dans votre navigateur, il fonctionne donc sur n’importe quel système d’exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
+            "a": "Oui. PDFConvertMe fonctionne dans votre navigateur, il fonctionne donc sur n'importe quel système d'exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
           },
           {
             "q": "Dois-je installer quelque chose ou m'inscrire ?",
@@ -421,13 +421,13 @@
           },
           {
             "q": "Y a-t-il une limite de taille de fichier ?",
-            "a": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+            "a": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           }
         ]
       },
       "benefits": {
         "heading": "Pourquoi utiliser PDFConvertMe",
-        "intro": "Notre convertisseur gratuit PDF vers Excel reconstruit vos tableaux en véritables feuilles de calcul modifiables — avec précision, en quelques secondes et sans envoyer vos données à qui que ce soit.",
+        "intro": "Notre convertisseur gratuit PDF vers Excel reconstruit vos tableaux en véritables feuilles de calcul modifiables — avec précision, en quelques secondes et sans inscription.",
         "items": [
           {
             "title": "Privé et sécurisé",
@@ -485,7 +485,7 @@
           },
           {
             "title": "Taille du fichier",
-            "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+            "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           },
           {
             "title": "Vos fichiers sont supprimés",
@@ -501,15 +501,15 @@
       "h1": "Convertissez un PDF en Word GRATUITEMENT",
       "subtitle": "Transformez des fichiers PDF en documents Word (DOCX) entièrement modifiables en quelques secondes : gratuit, en ligne et sécurisé.",
       "uploader": {
-        "dropText": "Déposez votre PDF ici ou cliquez pour l’importer",
-        "hint": "Taille maximale du fichier : 20 Mo · Votre fichier est traité en toute sécurité",
+        "dropText": "Déposez votre PDF ici ou cliquez pour l'importer",
+        "hint": "Taille maximale du fichier : 20 Mo · Votre fichier est traité en toute sécurité",
         "button": "Convertir en Word",
         "converting": "Conversion de votre PDF…",
         "downloadReady": "Terminé ! Votre document Word est prêt.",
         "download": "Télécharger le DOCX",
-        "errorGeneric": "Une erreur s’est produite pendant la conversion. Veuillez réessayer.",
+        "errorGeneric": "Une erreur s'est produite pendant la conversion. Veuillez réessayer.",
         "errorFileType": "Veuillez choisir un fichier PDF.",
-        "errorTooLarge": "Ce fichier est trop volumineux. La taille maximale est de 20 Mo."
+        "errorTooLarge": "Ce fichier est trop volumineux. La taille maximale est de 20 Mo."
       },
       "howTo": {
         "heading": "Comment convertir un PDF en Word gratuitement",
@@ -533,7 +533,7 @@
         "items": [
           {
             "q": "Comment convertir un PDF en Word ?",
-            "a": "Importez votre PDF dans la zone ci-dessus, cliquez sur « Convertir en Word » et téléchargez le document DOCX obtenu. L’ensemble du processus ne prend que quelques secondes."
+            "a": "Importez votre PDF dans la zone ci-dessus, cliquez sur « Convertir en Word » et téléchargez le document DOCX obtenu. L'ensemble du processus ne prend que quelques secondes."
           },
           {
             "q": "Le convertisseur PDF en Word est-il gratuit ?",
@@ -549,11 +549,11 @@
           },
           {
             "q": "Puis-je convertir un PDF numérisé ?",
-            "a": "Le convertisseur fonctionne mieux avec des PDF numériques basés sur du texte. Les PDF numérisés ou composés uniquement d’images n’ont pas de couche de texte, ils ne se convertissent donc peut-être pas encore — la prise en charge de l’OCR est prévue."
+            "a": "Le convertisseur fonctionne mieux avec des PDF numériques basés sur du texte. Les PDF numérisés ou composés uniquement d'images n'ont pas de couche de texte, ils ne se convertissent donc peut-être pas encore — la prise en charge de l'OCR est prévue."
           },
           {
             "q": "Fonctionne-t-il sur Windows, Mac et mobile ?",
-            "a": "Oui. PDFConvertMe fonctionne dans votre navigateur, il fonctionne donc sur n’importe quel système d’exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
+            "a": "Oui. PDFConvertMe fonctionne dans votre navigateur, il fonctionne donc sur n'importe quel système d'exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
           },
           {
             "q": "Dois-je installer quelque chose ou m'inscrire ?",
@@ -561,7 +561,7 @@
           },
           {
             "q": "Y a-t-il une limite de taille de fichier ?",
-            "a": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+            "a": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           },
           {
             "q": "La mise en page et la mise en forme seront-elles conservées ?",
@@ -641,7 +641,7 @@
           },
           {
             "title": "Taille du fichier",
-            "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+            "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           },
           {
             "title": "Vos fichiers sont supprimés",
@@ -657,15 +657,15 @@
       "h1": "Convertissez un PDF en PowerPoint GRATUITEMENT",
       "subtitle": "Transformez des fichiers PDF en présentations PowerPoint (PPTX) modifiables en quelques secondes : gratuit, en ligne et sécurisé.",
       "uploader": {
-        "dropText": "Déposez votre PDF ici ou cliquez pour l’importer",
-        "hint": "Taille maximale du fichier : 20 Mo · Votre fichier est traité en toute sécurité",
+        "dropText": "Déposez votre PDF ici ou cliquez pour l'importer",
+        "hint": "Taille maximale du fichier : 20 Mo · Votre fichier est traité en toute sécurité",
         "button": "Convertir en PowerPoint",
         "converting": "Conversion de votre PDF…",
         "downloadReady": "Terminé ! Votre présentation PowerPoint est prête.",
         "download": "Télécharger le PPTX",
-        "errorGeneric": "Une erreur s’est produite pendant la conversion. Veuillez réessayer.",
+        "errorGeneric": "Une erreur s'est produite pendant la conversion. Veuillez réessayer.",
         "errorFileType": "Veuillez choisir un fichier PDF.",
-        "errorTooLarge": "Ce fichier est trop volumineux. La taille maximale est de 20 Mo."
+        "errorTooLarge": "Ce fichier est trop volumineux. La taille maximale est de 20 Mo."
       },
       "howTo": {
         "heading": "Comment convertir un PDF en PowerPoint gratuitement",
@@ -689,7 +689,7 @@
         "items": [
           {
             "q": "Comment convertir un PDF en PowerPoint ?",
-            "a": "Importez votre PDF dans la zone ci-dessus, cliquez sur « Convertir en PowerPoint » et téléchargez la présentation PPTX obtenue. L’ensemble du processus ne prend que quelques secondes."
+            "a": "Importez votre PDF dans la zone ci-dessus, cliquez sur « Convertir en PowerPoint » et téléchargez la présentation PPTX obtenue. L'ensemble du processus ne prend que quelques secondes."
           },
           {
             "q": "Le convertisseur PDF en PowerPoint est-il gratuit ?",
@@ -705,11 +705,11 @@
           },
           {
             "q": "Puis-je convertir un PDF numérisé ?",
-            "a": "Le convertisseur fonctionne mieux avec des PDF numériques basés sur du texte. Les PDF numérisés ou composés uniquement d’images n’ont pas de couche de texte, ils ne se convertissent donc peut-être pas encore — la prise en charge de l’OCR est prévue."
+            "a": "Le convertisseur fonctionne mieux avec des PDF numériques basés sur du texte. Les PDF numérisés ou composés uniquement d'images n'ont pas de couche de texte, ils ne se convertissent donc peut-être pas encore — la prise en charge de l'OCR est prévue."
           },
           {
             "q": "Fonctionne-t-il sur Windows, Mac et mobile ?",
-            "a": "Oui. PDFConvertMe fonctionne dans votre navigateur, il fonctionne donc sur n’importe quel système d’exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
+            "a": "Oui. PDFConvertMe fonctionne dans votre navigateur, il fonctionne donc sur n'importe quel système d'exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
           },
           {
             "q": "Dois-je installer quelque chose ou m'inscrire ?",
@@ -717,7 +717,7 @@
           },
           {
             "q": "Y a-t-il une limite de taille de fichier ?",
-            "a": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+            "a": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           },
           {
             "q": "Quel format vais-je obtenir ?",
@@ -797,7 +797,7 @@
           },
           {
             "title": "Taille du fichier",
-            "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+            "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           },
           {
             "title": "Vos fichiers sont supprimés",
@@ -813,22 +813,22 @@
       "h1": "Convertissez un JPG en PDF GRATUITEMENT",
       "subtitle": "Transformez vos images JPG en document PDF en quelques secondes : gratuit, en ligne et sécurisé.",
       "uploader": {
-        "dropText": "Déposez votre JPG ici ou cliquez pour l’importer",
-        "hint": "Taille maximale du fichier : 20 Mo · Votre fichier est traité en toute sécurité",
+        "dropText": "Déposez votre JPG ici ou cliquez pour l'importer",
+        "hint": "Taille maximale du fichier : 20 Mo · Votre fichier est traité en toute sécurité",
         "button": "Convertir en PDF",
         "converting": "Conversion de votre image…",
         "downloadReady": "Terminé ! Votre PDF est prêt.",
         "download": "Télécharger le PDF",
-        "errorGeneric": "Une erreur s’est produite pendant la conversion. Veuillez réessayer.",
+        "errorGeneric": "Une erreur s'est produite pendant la conversion. Veuillez réessayer.",
         "errorFileType": "Veuillez choisir une image JPG.",
-        "errorTooLarge": "Ce fichier est trop volumineux. La taille maximale est de 20 Mo."
+        "errorTooLarge": "Ce fichier est trop volumineux. La taille maximale est de 20 Mo."
       },
       "howTo": {
         "heading": "Comment convertir un JPG en PDF gratuitement",
         "steps": [
           {
             "title": "Importez",
-            "text": "Sélectionnez l’image JPG que vous souhaitez convertir. Glissez-déposez-la dans la zone ci-dessus ou parcourez votre appareil."
+            "text": "Sélectionnez l'image JPG que vous souhaitez convertir. Glissez-déposez-la dans la zone ci-dessus ou parcourez votre appareil."
           },
           {
             "title": "Lancez le traitement",
@@ -845,7 +845,7 @@
         "items": [
           {
             "q": "Comment convertir un JPG en PDF ?",
-            "a": "Importez votre JPG dans la zone ci-dessus, cliquez sur « Convertir en PDF » et téléchargez le PDF obtenu. L’ensemble du processus ne prend que quelques secondes."
+            "a": "Importez votre JPG dans la zone ci-dessus, cliquez sur « Convertir en PDF » et téléchargez le PDF obtenu. L'ensemble du processus ne prend que quelques secondes."
           },
           {
             "q": "Le convertisseur JPG en PDF est-il gratuit ?",
@@ -853,7 +853,7 @@
           },
           {
             "q": "La qualité de mon image sera-t-elle conservée ?",
-            "a": "Oui. Votre image est intégrée au PDF en pleine qualité et redimensionnée pour s’adapter à la page sans distorsion."
+            "a": "Oui. Votre image est intégrée au PDF en pleine qualité et redimensionnée pour s'adapter à la page sans distorsion."
           },
           {
             "q": "Mes fichiers sont-ils sécurisés et confidentiels ?",
@@ -861,7 +861,7 @@
           },
           {
             "q": "Fonctionne-t-il sur Windows, Mac et mobile ?",
-            "a": "Oui. PDFConvertMe fonctionne dans votre navigateur, il fonctionne donc sur n’importe quel système d’exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
+            "a": "Oui. PDFConvertMe fonctionne dans votre navigateur, il fonctionne donc sur n'importe quel système d'exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
           },
           {
             "q": "Dois-je installer quelque chose ou m'inscrire ?",
@@ -869,7 +869,7 @@
           },
           {
             "q": "Y a-t-il une limite de taille de fichier ?",
-            "a": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+            "a": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           },
           {
             "q": "Quels formats d'image puis-je utiliser ?",
@@ -945,7 +945,7 @@
           },
           {
             "title": "Taille du fichier",
-            "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+            "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           },
           {
             "title": "Vos fichiers sont supprimés",
@@ -961,22 +961,22 @@
       "h1": "Convertissez un PNG en PDF GRATUITEMENT",
       "subtitle": "Transformez vos images PNG en document PDF en quelques secondes : gratuit, en ligne et sécurisé.",
       "uploader": {
-        "dropText": "Déposez votre PNG ici ou cliquez pour l’importer",
-        "hint": "Taille maximale du fichier : 20 Mo · Votre fichier est traité en toute sécurité",
+        "dropText": "Déposez votre PNG ici ou cliquez pour l'importer",
+        "hint": "Taille maximale du fichier : 20 Mo · Votre fichier est traité en toute sécurité",
         "button": "Convertir en PDF",
         "converting": "Conversion de votre image…",
         "downloadReady": "Terminé ! Votre PDF est prêt.",
         "download": "Télécharger le PDF",
-        "errorGeneric": "Une erreur s’est produite pendant la conversion. Veuillez réessayer.",
+        "errorGeneric": "Une erreur s'est produite pendant la conversion. Veuillez réessayer.",
         "errorFileType": "Veuillez choisir une image PNG.",
-        "errorTooLarge": "Ce fichier est trop volumineux. La taille maximale est de 20 Mo."
+        "errorTooLarge": "Ce fichier est trop volumineux. La taille maximale est de 20 Mo."
       },
       "howTo": {
         "heading": "Comment convertir un PNG en PDF gratuitement",
         "steps": [
           {
             "title": "Importez",
-            "text": "Sélectionnez l’image PNG que vous souhaitez convertir. Glissez-déposez-la dans la zone ci-dessus ou parcourez votre appareil."
+            "text": "Sélectionnez l'image PNG que vous souhaitez convertir. Glissez-déposez-la dans la zone ci-dessus ou parcourez votre appareil."
           },
           {
             "title": "Lancez le traitement",
@@ -993,7 +993,7 @@
         "items": [
           {
             "q": "Comment convertir un PNG en PDF ?",
-            "a": "Importez votre PNG dans la zone ci-dessus, cliquez sur « Convertir en PDF » et téléchargez le PDF obtenu. L’ensemble du processus ne prend que quelques secondes."
+            "a": "Importez votre PNG dans la zone ci-dessus, cliquez sur « Convertir en PDF » et téléchargez le PDF obtenu. L'ensemble du processus ne prend que quelques secondes."
           },
           {
             "q": "Le convertisseur PNG en PDF est-il gratuit ?",
@@ -1001,7 +1001,7 @@
           },
           {
             "q": "La transparence est-elle prise en charge ?",
-            "a": "Votre PNG est intégré au PDF et redimensionné pour s’adapter à la page ; les zones transparentes apparaissent sur un fond de page blanc."
+            "a": "Votre PNG est intégré au PDF et redimensionné pour s'adapter à la page ; les zones transparentes apparaissent sur un fond de page blanc."
           },
           {
             "q": "Mes fichiers sont-ils sécurisés et confidentiels ?",
@@ -1009,7 +1009,7 @@
           },
           {
             "q": "Fonctionne-t-il sur Windows, Mac et mobile ?",
-            "a": "Oui. PDFConvertMe fonctionne dans votre navigateur, il fonctionne donc sur n’importe quel système d’exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
+            "a": "Oui. PDFConvertMe fonctionne dans votre navigateur, il fonctionne donc sur n'importe quel système d'exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
           },
           {
             "q": "Dois-je installer quelque chose ou m'inscrire ?",
@@ -1017,7 +1017,7 @@
           },
           {
             "q": "Y a-t-il une limite de taille de fichier ?",
-            "a": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+            "a": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           },
           {
             "q": "Quels formats d'image puis-je utiliser ?",
@@ -1093,7 +1093,7 @@
           },
           {
             "title": "Taille du fichier",
-            "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+            "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           },
           {
             "title": "Vos fichiers sont supprimés",
@@ -1110,14 +1110,14 @@
       "subtitle": "Combinez plusieurs fichiers PDF en un seul document en quelques secondes : gratuit, en ligne et sécurisé.",
       "uploader": {
         "dropText": "Déposez vos PDF ici ou cliquez pour les importer",
-        "hint": "Sélectionnez 2 PDF ou plus · 40 Mo au maximum au total · Traité en toute sécurité",
+        "hint": "Sélectionnez 2 PDF ou plus · 40 Mo au maximum au total · Traité en toute sécurité",
         "button": "Fusionner les PDF",
         "converting": "Fusion de vos PDF…",
         "downloadReady": "Terminé ! Votre PDF fusionné est prêt.",
         "download": "Télécharger le PDF",
-        "errorGeneric": "Une erreur s’est produite lors de la fusion. Veuillez réessayer.",
+        "errorGeneric": "Une erreur s'est produite lors de la fusion. Veuillez réessayer.",
         "errorFileType": "Veuillez choisir des fichiers PDF.",
-        "errorTooLarge": "Ces fichiers sont trop volumineux. Le total maximal est de 40 Mo.",
+        "errorTooLarge": "Ces fichiers sont trop volumineux. Le total maximal est de 40 Mo.",
         "errorMin": "Veuillez sélectionner au moins deux fichiers PDF."
       },
       "howTo": {
@@ -1129,7 +1129,7 @@
           },
           {
             "title": "Lancez le traitement",
-            "text": "Notre outil en ligne gratuit assemble vos PDF, dans l’ordre que vous avez choisi, en un seul document en quelques secondes."
+            "text": "Notre outil en ligne gratuit assemble vos PDF, dans l'ordre que vous avez choisi, en un seul document en quelques secondes."
           },
           {
             "title": "Téléchargez",
@@ -1142,15 +1142,15 @@
         "items": [
           {
             "q": "Comment fusionner des fichiers PDF ?",
-            "a": "Importez deux PDF ou plus dans la zone ci-dessus, cliquez sur « Fusionner les PDF » et téléchargez le document combiné. L’ensemble du processus ne prend que quelques secondes."
+            "a": "Importez deux PDF ou plus dans la zone ci-dessus, cliquez sur « Fusionner les PDF » et téléchargez le document combiné. L'ensemble du processus ne prend que quelques secondes."
           },
           {
-            "q": "L’outil de fusion de PDF est-il gratuit ?",
+            "q": "L'outil de fusion de PDF est-il gratuit ?",
             "a": "Oui. PDFConvertMe est entièrement gratuit, sans inscription, sans abonnement et sans frais cachés."
           },
           {
             "q": "Dans quel ordre les PDF sont-ils combinés ?",
-            "a": "Ils sont fusionnés dans l’ordre dans lequel vous les sélectionnez, alors choisissez vos fichiers dans la séquence où vous voulez qu’ils apparaissent."
+            "a": "Ils sont fusionnés dans l'ordre dans lequel vous les sélectionnez, alors choisissez vos fichiers dans la séquence où vous voulez qu'ils apparaissent."
           },
           {
             "q": "Mes fichiers sont-ils sécurisés et confidentiels ?",
@@ -1158,7 +1158,7 @@
           },
           {
             "q": "Fonctionne-t-il sur Windows, Mac et mobile ?",
-            "a": "Oui. PDFConvertMe fonctionne dans votre navigateur, il fonctionne donc sur n’importe quel système d’exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
+            "a": "Oui. PDFConvertMe fonctionne dans votre navigateur, il fonctionne donc sur n'importe quel système d'exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
           },
           {
             "q": "Dois-je installer quelque chose ou m'inscrire ?",
@@ -1166,11 +1166,11 @@
           },
           {
             "q": "Y a-t-il une limite de taille de fichier ?",
-            "a": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+            "a": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           },
           {
             "q": "Combien de PDF puis-je fusionner à la fois ?",
-            "a": "Vous pouvez sélectionner plusieurs PDF à la fois ; tant que le total combiné reste sous 40 Mo, il n'y a pas de limite fixe au nombre de fichiers."
+            "a": "Vous pouvez sélectionner plusieurs PDF à la fois ; tant que le total combiné reste sous 40 Mo, il n'y a pas de limite fixe au nombre de fichiers."
           },
           {
             "q": "Puis-je choisir l'ordre des pages ?",
@@ -1242,7 +1242,7 @@
           },
           {
             "title": "Taille du fichier",
-            "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+            "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           },
           {
             "title": "Vos fichiers sont supprimés",
@@ -1254,19 +1254,19 @@
     "splitPdf": {
       "slug": "split-pdf",
       "title": "Diviser un PDF — Outil en ligne gratuit pour diviser des PDF",
-      "metaDescription": "Divisez des fichiers PDF en ligne gratuitement. Séparez un PDF en fichiers d’une page distincts en quelques secondes, sans installation ni inscription.",
+      "metaDescription": "Divisez des fichiers PDF en ligne gratuitement. Séparez un PDF en fichiers d'une page distincts en quelques secondes, sans installation ni inscription.",
       "h1": "Divisez un PDF GRATUITEMENT",
-      "subtitle": "Divisez un PDF en fichiers d’une page distincts en quelques secondes : gratuit, en ligne et sécurisé.",
+      "subtitle": "Divisez un PDF en fichiers d'une page distincts en quelques secondes : gratuit, en ligne et sécurisé.",
       "uploader": {
-        "dropText": "Déposez votre PDF ici ou cliquez pour l’importer",
-        "hint": "Taille maximale du fichier : 20 Mo · Votre fichier est traité en toute sécurité",
+        "dropText": "Déposez votre PDF ici ou cliquez pour l'importer",
+        "hint": "Taille maximale du fichier : 20 Mo · Votre fichier est traité en toute sécurité",
         "button": "Diviser PDF",
         "converting": "Division de votre PDF…",
         "downloadReady": "Terminé ! Vos pages divisées (ZIP) sont prêtes.",
         "download": "Télécharger le ZIP",
-        "errorGeneric": "Une erreur s’est produite lors de la division. Veuillez réessayer.",
+        "errorGeneric": "Une erreur s'est produite lors de la division. Veuillez réessayer.",
         "errorFileType": "Veuillez choisir un fichier PDF.",
-        "errorTooLarge": "Ce fichier est trop volumineux. La taille maximale est de 20 Mo."
+        "errorTooLarge": "Ce fichier est trop volumineux. La taille maximale est de 20 Mo."
       },
       "howTo": {
         "heading": "Comment diviser un PDF gratuitement",
@@ -1281,7 +1281,7 @@
           },
           {
             "title": "Téléchargez",
-            "text": "Votre ZIP de PDF d’une page sera prêt à télécharger immédiatement. Une fois le téléchargement terminé, tous les fichiers restants que vous avez importés seront supprimés de notre serveur."
+            "text": "Votre ZIP de PDF d'une page sera prêt à télécharger immédiatement. Une fois le téléchargement terminé, tous les fichiers restants que vous avez importés seront supprimés de notre serveur."
           }
         ]
       },
@@ -1290,15 +1290,15 @@
         "items": [
           {
             "q": "Comment diviser un PDF ?",
-            "a": "Importez votre PDF dans la zone ci-dessus, cliquez sur « Diviser PDF » et téléchargez le ZIP obtenu — il contient un PDF par page. L’ensemble du processus ne prend que quelques secondes."
+            "a": "Importez votre PDF dans la zone ci-dessus, cliquez sur « Diviser PDF » et téléchargez le ZIP obtenu — il contient un PDF par page. L'ensemble du processus ne prend que quelques secondes."
           },
           {
-            "q": "L’outil de division de PDF est-il gratuit ?",
+            "q": "L'outil de division de PDF est-il gratuit ?",
             "a": "Oui. PDFConvertMe est entièrement gratuit, sans inscription, sans abonnement et sans frais cachés."
           },
           {
-            "q": "Qu’est-ce que je récupère ?",
-            "a": "Un fichier ZIP contenant chaque page de votre PDF sous forme de PDF distinct d’une seule page (page-1.pdf, page-2.pdf, etc.)."
+            "q": "Qu'est-ce que je récupère ?",
+            "a": "Un fichier ZIP contenant chaque page de votre PDF sous forme de PDF distinct d'une seule page (page-1.pdf, page-2.pdf, etc.)."
           },
           {
             "q": "Mes fichiers sont-ils sécurisés et confidentiels ?",
@@ -1306,7 +1306,7 @@
           },
           {
             "q": "Fonctionne-t-il sur Windows, Mac et mobile ?",
-            "a": "Oui. PDFConvertMe fonctionne dans votre navigateur, il fonctionne donc sur n’importe quel système d’exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
+            "a": "Oui. PDFConvertMe fonctionne dans votre navigateur, il fonctionne donc sur n'importe quel système d'exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
           },
           {
             "q": "Dois-je installer quelque chose ou m'inscrire ?",
@@ -1314,7 +1314,7 @@
           },
           {
             "q": "Y a-t-il une limite de taille de fichier ?",
-            "a": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+            "a": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           },
           {
             "q": "Comment les pages divisées sont-elles nommées ?",
@@ -1390,7 +1390,7 @@
           },
           {
             "title": "Taille du fichier",
-            "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+            "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           },
           {
             "title": "Vos fichiers sont supprimés",
@@ -1402,23 +1402,23 @@
     "deletePdfPages": {
       "slug": "delete-pdf-pages",
       "title": "Supprimer des pages PDF — gratuit en ligne",
-      "metaDescription": "Supprimez des pages d’un PDF en ligne gratuitement. Retirez des pages précises de votre PDF en quelques secondes, sans installation ni inscription.",
+      "metaDescription": "Supprimez des pages d'un PDF en ligne gratuitement. Retirez des pages précises de votre PDF en quelques secondes, sans installation ni inscription.",
       "h1": "Supprimez des pages PDF GRATUITEMENT",
-      "subtitle": "Supprimez des pages précises d’un document PDF en quelques secondes : gratuit, en ligne et sécurisé.",
+      "subtitle": "Supprimez des pages précises d'un document PDF en quelques secondes : gratuit, en ligne et sécurisé.",
       "paramPlaceholder": "Pages à supprimer, p. ex. 2, 5-7",
       "uploader": {
-        "dropText": "Déposez votre PDF ici ou cliquez pour l’importer",
-        "hint": "Taille maximale du fichier : 20 Mo · Votre fichier est traité en toute sécurité",
+        "dropText": "Déposez votre PDF ici ou cliquez pour l'importer",
+        "hint": "Taille maximale du fichier : 20 Mo · Votre fichier est traité en toute sécurité",
         "button": "Supprimer les pages",
         "converting": "Suppression des pages…",
         "downloadReady": "Terminé ! Votre PDF modifié est prêt.",
         "download": "Télécharger le PDF",
-        "errorGeneric": "Une erreur s’est produite. Veuillez réessayer.",
+        "errorGeneric": "Une erreur s'est produite. Veuillez réessayer.",
         "errorFileType": "Veuillez choisir un fichier PDF.",
-        "errorTooLarge": "Ce fichier est trop volumineux. La taille maximale est de 20 Mo."
+        "errorTooLarge": "Ce fichier est trop volumineux. La taille maximale est de 20 Mo."
       },
       "howTo": {
-        "heading": "Comment supprimer des pages d’un PDF gratuitement",
+        "heading": "Comment supprimer des pages d'un PDF gratuitement",
         "steps": [
           {
             "title": "Importez",
@@ -1438,8 +1438,8 @@
         "heading": "Foire aux questions",
         "items": [
           {
-            "q": "Comment supprimer des pages d’un PDF ?",
-            "a": "Importez votre PDF, saisissez les pages à supprimer (p. ex. 2, 5-7), cliquez sur « Supprimer les pages » et téléchargez le PDF modifié. L’ensemble du processus ne prend que quelques secondes."
+            "q": "Comment supprimer des pages d'un PDF ?",
+            "a": "Importez votre PDF, saisissez les pages à supprimer (p. ex. 2, 5-7), cliquez sur « Supprimer les pages » et téléchargez le PDF modifié. L'ensemble du processus ne prend que quelques secondes."
           },
           {
             "q": "Comment indiquer les pages ?",
@@ -1455,7 +1455,7 @@
           },
           {
             "q": "Fonctionne-t-il sur Windows, Mac et mobile ?",
-            "a": "Oui. PDFConvertMe fonctionne dans votre navigateur, il fonctionne donc sur n’importe quel système d’exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
+            "a": "Oui. PDFConvertMe fonctionne dans votre navigateur, il fonctionne donc sur n'importe quel système d'exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
           },
           {
             "q": "Dois-je installer quelque chose ou m'inscrire ?",
@@ -1463,7 +1463,7 @@
           },
           {
             "q": "Y a-t-il une limite de taille de fichier ?",
-            "a": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+            "a": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           },
           {
             "q": "Puis-je supprimer une plage de pages ?",
@@ -1539,7 +1539,7 @@
           },
           {
             "title": "Taille du fichier",
-            "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+            "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           },
           {
             "title": "Vos fichiers sont supprimés",
@@ -1555,15 +1555,15 @@
       "h1": "Compressez un PDF GRATUITEMENT",
       "subtitle": "Réduisez la taille de votre PDF en quelques secondes : gratuit, en ligne et sécurisé.",
       "uploader": {
-        "dropText": "Déposez votre PDF ici ou cliquez pour l’importer",
-        "hint": "Taille maximale du fichier : 20 Mo · Votre fichier est traité en toute sécurité",
+        "dropText": "Déposez votre PDF ici ou cliquez pour l'importer",
+        "hint": "Taille maximale du fichier : 20 Mo · Votre fichier est traité en toute sécurité",
         "button": "Compresser PDF",
         "converting": "Compression de votre PDF…",
         "downloadReady": "Terminé ! Votre PDF compressé est prêt.",
         "download": "Télécharger le PDF",
-        "errorGeneric": "Une erreur s’est produite lors de la compression. Veuillez réessayer.",
+        "errorGeneric": "Une erreur s'est produite lors de la compression. Veuillez réessayer.",
         "errorFileType": "Veuillez choisir un fichier PDF.",
-        "errorTooLarge": "Ce fichier est trop volumineux. La taille maximale est de 20 Mo."
+        "errorTooLarge": "Ce fichier est trop volumineux. La taille maximale est de 20 Mo."
       },
       "howTo": {
         "heading": "Comment compresser un PDF gratuitement",
@@ -1587,7 +1587,7 @@
         "items": [
           {
             "q": "Comment compresser un PDF ?",
-            "a": "Importez votre PDF dans la zone ci-dessus, cliquez sur « Compresser PDF » et téléchargez le fichier plus léger. L’ensemble du processus ne prend que quelques secondes."
+            "a": "Importez votre PDF dans la zone ci-dessus, cliquez sur « Compresser PDF » et téléchargez le fichier plus léger. L'ensemble du processus ne prend que quelques secondes."
           },
           {
             "q": "De combien mon PDF sera-t-il réduit ?",
@@ -1603,7 +1603,7 @@
           },
           {
             "q": "Fonctionne-t-il sur Windows, Mac et mobile ?",
-            "a": "Oui. PDFConvertMe fonctionne dans votre navigateur, il fonctionne donc sur n’importe quel système d’exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
+            "a": "Oui. PDFConvertMe fonctionne dans votre navigateur, il fonctionne donc sur n'importe quel système d'exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
           },
           {
             "q": "Dois-je installer quelque chose ou m'inscrire ?",
@@ -1611,7 +1611,7 @@
           },
           {
             "q": "Y a-t-il une limite de taille de fichier ?",
-            "a": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+            "a": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           },
           {
             "q": "La qualité va-t-elle baisser ?",
@@ -1691,7 +1691,7 @@
           },
           {
             "title": "Taille du fichier",
-            "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+            "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           },
           {
             "title": "Vos fichiers sont supprimés",
@@ -1707,15 +1707,15 @@
       "h1": "Convertissez du Markdown en PDF GRATUITEMENT",
       "subtitle": "Transformez vos fichiers Markdown (.md) en PDF propre et mis en forme en quelques secondes : gratuit, en ligne et sécurisé.",
       "uploader": {
-        "dropText": "Déposez votre fichier Markdown ici ou cliquez pour l’importer",
-        "hint": "Taille maximale du fichier : 20 Mo · Votre fichier est traité en toute sécurité",
+        "dropText": "Déposez votre fichier Markdown ici ou cliquez pour l'importer",
+        "hint": "Taille maximale du fichier : 20 Mo · Votre fichier est traité en toute sécurité",
         "button": "Convertir en PDF",
         "converting": "Conversion de votre Markdown…",
         "downloadReady": "Terminé ! Votre PDF est prêt.",
         "download": "Télécharger le PDF",
-        "errorGeneric": "Une erreur s’est produite pendant la conversion. Veuillez réessayer.",
+        "errorGeneric": "Une erreur s'est produite pendant la conversion. Veuillez réessayer.",
         "errorFileType": "Veuillez choisir un fichier Markdown (.md).",
-        "errorTooLarge": "Ce fichier est trop volumineux. La taille maximale est de 20 Mo."
+        "errorTooLarge": "Ce fichier est trop volumineux. La taille maximale est de 20 Mo."
       },
       "howTo": {
         "heading": "Comment convertir du Markdown en PDF gratuitement",
@@ -1739,7 +1739,7 @@
         "items": [
           {
             "q": "Comment convertir du Markdown en PDF ?",
-            "a": "Importez votre fichier .md dans la zone ci-dessus, cliquez sur « Convertir en PDF » et téléchargez le PDF obtenu. L’ensemble du processus ne prend que quelques secondes."
+            "a": "Importez votre fichier .md dans la zone ci-dessus, cliquez sur « Convertir en PDF » et téléchargez le PDF obtenu. L'ensemble du processus ne prend que quelques secondes."
           },
           {
             "q": "Quelles fonctionnalités Markdown sont prises en charge ?",
@@ -1755,7 +1755,7 @@
           },
           {
             "q": "Fonctionne-t-il sur Windows, Mac et mobile ?",
-            "a": "Oui. PDFConvertMe fonctionne dans votre navigateur, il fonctionne donc sur n’importe quel système d’exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
+            "a": "Oui. PDFConvertMe fonctionne dans votre navigateur, il fonctionne donc sur n'importe quel système d'exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
           },
           {
             "q": "Dois-je installer quelque chose ou m'inscrire ?",
@@ -1763,7 +1763,7 @@
           },
           {
             "q": "Y a-t-il une limite de taille de fichier ?",
-            "a": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+            "a": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           },
           {
             "q": "Prend-il en charge les blocs de code ?",
@@ -1839,7 +1839,7 @@
           },
           {
             "title": "Taille du fichier",
-            "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+            "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           },
           {
             "title": "Vos fichiers sont supprimés",
@@ -1855,15 +1855,15 @@
       "h1": "Convertissez un TXT en PDF GRATUITEMENT",
       "subtitle": "Transformez des fichiers texte (.txt) en PDF propre et paginé en quelques secondes : gratuit, en ligne et sécurisé.",
       "uploader": {
-        "dropText": "Déposez votre fichier texte ici ou cliquez pour l’importer",
-        "hint": "Taille maximale du fichier : 20 Mo · Votre fichier est traité en toute sécurité",
+        "dropText": "Déposez votre fichier texte ici ou cliquez pour l'importer",
+        "hint": "Taille maximale du fichier : 20 Mo · Votre fichier est traité en toute sécurité",
         "button": "Convertir en PDF",
         "converting": "Conversion de votre texte…",
         "downloadReady": "Terminé ! Votre PDF est prêt.",
         "download": "Télécharger le PDF",
-        "errorGeneric": "Une erreur s’est produite pendant la conversion. Veuillez réessayer.",
+        "errorGeneric": "Une erreur s'est produite pendant la conversion. Veuillez réessayer.",
         "errorFileType": "Veuillez choisir un fichier texte (.txt).",
-        "errorTooLarge": "Ce fichier est trop volumineux. La taille maximale est de 20 Mo."
+        "errorTooLarge": "Ce fichier est trop volumineux. La taille maximale est de 20 Mo."
       },
       "howTo": {
         "heading": "Comment convertir un TXT en PDF gratuitement",
@@ -1887,11 +1887,11 @@
         "items": [
           {
             "q": "Comment convertir un fichier TXT en PDF ?",
-            "a": "Importez votre fichier .txt dans la zone ci-dessus, cliquez sur « Convertir en PDF » et téléchargez le PDF obtenu. L’ensemble du processus ne prend que quelques secondes."
+            "a": "Importez votre fichier .txt dans la zone ci-dessus, cliquez sur « Convertir en PDF » et téléchargez le PDF obtenu. L'ensemble du processus ne prend que quelques secondes."
           },
           {
             "q": "La mise en forme de mon texte est-elle conservée ?",
-            "a": "Les sauts de ligne et les paragraphes sont conservés, et les longues lignes sont ajustées pour tenir sur la page. Le texte brut n’a ni polices ni styles, le PDF utilise donc une seule police claire et lisible."
+            "a": "Les sauts de ligne et les paragraphes sont conservés, et les longues lignes sont ajustées pour tenir sur la page. Le texte brut n'a ni polices ni styles, le PDF utilise donc une seule police claire et lisible."
           },
           {
             "q": "Le convertisseur TXT en PDF est-il gratuit ?",
@@ -1903,7 +1903,7 @@
           },
           {
             "q": "Fonctionne-t-il sur Windows, Mac et mobile ?",
-            "a": "Oui. PDFConvertMe fonctionne dans votre navigateur, il fonctionne donc sur n’importe quel système d’exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
+            "a": "Oui. PDFConvertMe fonctionne dans votre navigateur, il fonctionne donc sur n'importe quel système d'exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
           },
           {
             "q": "Dois-je installer quelque chose ou m'inscrire ?",
@@ -1911,7 +1911,7 @@
           },
           {
             "q": "Y a-t-il une limite de taille de fichier ?",
-            "a": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+            "a": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           },
           {
             "q": "Les longues lignes sont-elles renvoyées à la ligne ?",
@@ -1987,7 +1987,7 @@
           },
           {
             "title": "Taille du fichier",
-            "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+            "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           },
           {
             "title": "Vos fichiers sont supprimés",
@@ -1999,19 +1999,19 @@
     "pdfToText": {
       "slug": "pdf-to-text",
       "title": "PDF en TXT — Convertisseur PDF en texte en ligne gratuit",
-      "metaDescription": "Convertissez un PDF en texte en ligne gratuitement. Extrayez le texte d’un PDF vers un fichier .txt en quelques secondes, sans installation ni inscription.",
+      "metaDescription": "Convertissez un PDF en texte en ligne gratuitement. Extrayez le texte d'un PDF vers un fichier .txt en quelques secondes, sans installation ni inscription.",
       "h1": "Convertissez un PDF en texte GRATUITEMENT",
-      "subtitle": "Extrayez le texte d’un PDF vers un fichier .txt en quelques secondes : gratuit, en ligne et sécurisé.",
+      "subtitle": "Extrayez le texte d'un PDF vers un fichier .txt en quelques secondes : gratuit, en ligne et sécurisé.",
       "uploader": {
-        "dropText": "Déposez votre PDF ici ou cliquez pour l’importer",
-        "hint": "Taille maximale du fichier : 20 Mo · Votre fichier est traité en toute sécurité",
+        "dropText": "Déposez votre PDF ici ou cliquez pour l'importer",
+        "hint": "Taille maximale du fichier : 20 Mo · Votre fichier est traité en toute sécurité",
         "button": "Convertir en texte",
         "converting": "Extraction de votre texte…",
         "downloadReady": "Terminé ! Votre fichier texte est prêt.",
         "download": "Télécharger le TXT",
-        "errorGeneric": "Une erreur s’est produite pendant la conversion. Veuillez réessayer.",
+        "errorGeneric": "Une erreur s'est produite pendant la conversion. Veuillez réessayer.",
         "errorFileType": "Veuillez choisir un fichier PDF.",
-        "errorTooLarge": "Ce fichier est trop volumineux. La taille maximale est de 20 Mo."
+        "errorTooLarge": "Ce fichier est trop volumineux. La taille maximale est de 20 Mo."
       },
       "howTo": {
         "heading": "Comment convertir un PDF en texte gratuitement",
@@ -2022,7 +2022,7 @@
           },
           {
             "title": "Lancez le traitement",
-            "text": "Notre convertisseur en ligne gratuit lit la couche de texte de votre PDF et l’extrait dans un fichier .txt propre en quelques secondes."
+            "text": "Notre convertisseur en ligne gratuit lit la couche de texte de votre PDF et l'extrait dans un fichier .txt propre en quelques secondes."
           },
           {
             "title": "Téléchargez",
@@ -2035,15 +2035,15 @@
         "items": [
           {
             "q": "Comment convertir un PDF en texte ?",
-            "a": "Importez votre PDF dans la zone ci-dessus, cliquez sur « Convertir en texte » et téléchargez le fichier .txt obtenu. L’ensemble du processus ne prend que quelques secondes."
+            "a": "Importez votre PDF dans la zone ci-dessus, cliquez sur « Convertir en texte » et téléchargez le fichier .txt obtenu. L'ensemble du processus ne prend que quelques secondes."
           },
           {
             "q": "La mise en page sera-t-elle conservée ?",
-            "a": "Nous extrayons le texte lisible dans l’ordre de lecture. Le texte brut ne peut pas contenir de colonnes, de tableaux ni de styles, les mises en page complexes sont donc aplaties en lignes de texte."
+            "a": "Nous extrayons le texte lisible dans l'ordre de lecture. Le texte brut ne peut pas contenir de colonnes, de tableaux ni de styles, les mises en page complexes sont donc aplaties en lignes de texte."
           },
           {
             "q": "Puis-je convertir un PDF numérisé ?",
-            "a": "Le convertisseur fonctionne mieux avec des PDF numériques basés sur du texte. Les PDF numérisés ou composés uniquement d’images n’ont pas de couche de texte, ils ne se convertissent donc peut-être pas encore — la prise en charge de l’OCR est prévue."
+            "a": "Le convertisseur fonctionne mieux avec des PDF numériques basés sur du texte. Les PDF numérisés ou composés uniquement d'images n'ont pas de couche de texte, ils ne se convertissent donc peut-être pas encore — la prise en charge de l'OCR est prévue."
           },
           {
             "q": "Mes fichiers sont-ils sécurisés et confidentiels ?",
@@ -2051,7 +2051,7 @@
           },
           {
             "q": "Fonctionne-t-il sur Windows, Mac et mobile ?",
-            "a": "Oui. PDFConvertMe fonctionne dans votre navigateur, il fonctionne donc sur n’importe quel système d’exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
+            "a": "Oui. PDFConvertMe fonctionne dans votre navigateur, il fonctionne donc sur n'importe quel système d'exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
           },
           {
             "q": "Dois-je installer quelque chose ou m'inscrire ?",
@@ -2059,7 +2059,7 @@
           },
           {
             "q": "Y a-t-il une limite de taille de fichier ?",
-            "a": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+            "a": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           },
           {
             "q": "Quel format vais-je obtenir ?",
@@ -2139,7 +2139,7 @@
           },
           {
             "title": "Taille du fichier",
-            "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+            "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           },
           {
             "title": "Vos fichiers sont supprimés",
@@ -2155,15 +2155,15 @@
       "h1": "Convertissez un PDF en AutoCAD GRATUITEMENT",
       "subtitle": "Transformez des PDF vectoriels en dessins DXF AutoCAD modifiables en quelques secondes : gratuit, en ligne et sécurisé.",
       "uploader": {
-        "dropText": "Déposez votre PDF ici ou cliquez pour l’importer",
-        "hint": "Taille maximale du fichier : 20 Mo · Votre fichier est traité en toute sécurité",
+        "dropText": "Déposez votre PDF ici ou cliquez pour l'importer",
+        "hint": "Taille maximale du fichier : 20 Mo · Votre fichier est traité en toute sécurité",
         "button": "Convertir en DXF",
         "converting": "Conversion de votre PDF…",
         "downloadReady": "Terminé ! Votre dessin DXF est prêt.",
         "download": "Télécharger le DXF",
-        "errorGeneric": "Une erreur s’est produite pendant la conversion. Veuillez réessayer.",
+        "errorGeneric": "Une erreur s'est produite pendant la conversion. Veuillez réessayer.",
         "errorFileType": "Veuillez choisir un fichier PDF.",
-        "errorTooLarge": "Ce fichier est trop volumineux. La taille maximale est de 20 Mo."
+        "errorTooLarge": "Ce fichier est trop volumineux. La taille maximale est de 20 Mo."
       },
       "howTo": {
         "heading": "Comment convertir un PDF en AutoCAD gratuitement",
@@ -2187,19 +2187,19 @@
         "items": [
           {
             "q": "Comment convertir un PDF en AutoCAD ?",
-            "a": "Importez votre PDF dans la zone ci-dessus, cliquez sur « Convertir en DXF » et téléchargez le fichier DXF obtenu. Ouvrez-le directement dans AutoCAD ou toute application de CAO. L’ensemble du processus ne prend que quelques secondes."
+            "a": "Importez votre PDF dans la zone ci-dessus, cliquez sur « Convertir en DXF » et téléchargez le fichier DXF obtenu. Ouvrez-le directement dans AutoCAD ou toute application de CAO. L'ensemble du processus ne prend que quelques secondes."
           },
           {
-            "q": "Est-ce que j’obtiens un fichier DWG ou DXF ?",
-            "a": "Vous obtenez un fichier DXF. Le DWG est le format binaire propriétaire d’Autodesk, tandis que le DXF est le format d’échange CAO ouvert que AutoCAD et pratiquement tous les autres logiciels de CAO ouvrent nativement. Vous pouvez le réenregistrer au format DWG depuis AutoCAD si nécessaire."
+            "q": "Est-ce que j'obtiens un fichier DWG ou DXF ?",
+            "a": "Vous obtenez un fichier DXF. Le DWG est le format binaire propriétaire d'Autodesk, tandis que le DXF est le format d'échange CAO ouvert que AutoCAD et pratiquement tous les autres logiciels de CAO ouvrent nativement. Vous pouvez le réenregistrer au format DWG depuis AutoCAD si nécessaire."
           },
           {
-            "q": "Qu’est-ce qui est converti ?",
-            "a": "La géométrie vectorielle — lignes, polylignes, rectangles et courbes — ainsi que le texte sont convertis en entités CAO modifiables placées à leurs coordonnées d’origine. Les couleurs, les calques, les épaisseurs de ligne et les hachures sont simplifiés."
+            "q": "Qu'est-ce qui est converti ?",
+            "a": "La géométrie vectorielle — lignes, polylignes, rectangles et courbes — ainsi que le texte sont convertis en entités CAO modifiables placées à leurs coordonnées d'origine. Les couleurs, les calques, les épaisseurs de ligne et les hachures sont simplifiés."
           },
           {
             "q": "Puis-je convertir un PDF numérisé ?",
-            "a": "Non. Les PDF numérisés ou composés uniquement d’images sont des images matricielles sans couche vectorielle, il n’y a donc aucune ligne à extraire. Cet outil fonctionne avec des PDF vectoriels exportés depuis un logiciel de CAO ou de conception."
+            "a": "Non. Les PDF numérisés ou composés uniquement d'images sont des images matricielles sans couche vectorielle, il n'y a donc aucune ligne à extraire. Cet outil fonctionne avec des PDF vectoriels exportés depuis un logiciel de CAO ou de conception."
           },
           {
             "q": "Mes fichiers sont-ils sécurisés et confidentiels ?",
@@ -2207,7 +2207,7 @@
           },
           {
             "q": "Fonctionne-t-il sur Windows, Mac et mobile ?",
-            "a": "Oui. PDFConvertMe fonctionne dans votre navigateur, il fonctionne donc sur n’importe quel système d’exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
+            "a": "Oui. PDFConvertMe fonctionne dans votre navigateur, il fonctionne donc sur n'importe quel système d'exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
           },
           {
             "q": "Dois-je installer quelque chose ou m'inscrire ?",
@@ -2215,7 +2215,7 @@
           },
           {
             "q": "Y a-t-il une limite de taille de fichier ?",
-            "a": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+            "a": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           },
           {
             "q": "Quels logiciels CAO ouvrent le DXF ?",
@@ -2287,7 +2287,7 @@
           },
           {
             "title": "Taille du fichier",
-            "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+            "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           },
           {
             "title": "Vos fichiers sont supprimés",
@@ -2299,20 +2299,20 @@
     "rotatePdf": {
       "slug": "rotate-pdf",
       "title": "Pivoter un PDF — Outil en ligne gratuit pour pivoter des PDF",
-      "metaDescription": "Faites pivoter les pages d’un PDF en ligne gratuitement. Tournez les pages d’un PDF de 90, 180 ou 270 degrés en quelques secondes, sans installation ni inscription.",
+      "metaDescription": "Faites pivoter les pages d'un PDF en ligne gratuitement. Tournez les pages d'un PDF de 90, 180 ou 270 degrés en quelques secondes, sans installation ni inscription.",
       "h1": "Faites pivoter un PDF GRATUITEMENT",
-      "subtitle": "Faites pivoter les pages d’un PDF de 90, 180 ou 270 degrés en quelques secondes : gratuit, en ligne et sécurisé.",
+      "subtitle": "Faites pivoter les pages d'un PDF de 90, 180 ou 270 degrés en quelques secondes : gratuit, en ligne et sécurisé.",
       "paramPlaceholder": "Angle de rotation : 90, 180 ou 270",
       "uploader": {
-        "dropText": "Déposez votre PDF ici ou cliquez pour l’importer",
-        "hint": "Taille maximale du fichier : 20 Mo · Votre fichier est traité en toute sécurité",
+        "dropText": "Déposez votre PDF ici ou cliquez pour l'importer",
+        "hint": "Taille maximale du fichier : 20 Mo · Votre fichier est traité en toute sécurité",
         "button": "Pivoter PDF",
         "converting": "Rotation de votre PDF…",
         "downloadReady": "Terminé ! Votre PDF pivoté est prêt.",
         "download": "Télécharger le PDF",
-        "errorGeneric": "Une erreur s’est produite. Veuillez réessayer.",
+        "errorGeneric": "Une erreur s'est produite. Veuillez réessayer.",
         "errorFileType": "Veuillez choisir un fichier PDF.",
-        "errorTooLarge": "Ce fichier est trop volumineux. La taille maximale est de 20 Mo."
+        "errorTooLarge": "Ce fichier est trop volumineux. La taille maximale est de 20 Mo."
       },
       "howTo": {
         "heading": "Comment faire pivoter un PDF gratuitement",
@@ -2323,7 +2323,7 @@
           },
           {
             "title": "Lancez le traitement",
-            "text": "Saisissez l’angle de rotation — 90, 180 ou 270 degrés dans le sens des aiguilles d’une montre — et notre outil en ligne gratuit fait pivoter chaque page pour vous en quelques secondes."
+            "text": "Saisissez l'angle de rotation — 90, 180 ou 270 degrés dans le sens des aiguilles d'une montre — et notre outil en ligne gratuit fait pivoter chaque page pour vous en quelques secondes."
           },
           {
             "title": "Téléchargez",
@@ -2336,14 +2336,14 @@
         "items": [
           {
             "q": "Comment faire pivoter un PDF ?",
-            "a": "Importez votre PDF, saisissez l’angle (90, 180 ou 270), cliquez sur « Pivoter PDF » et téléchargez le fichier pivoté. L’ensemble du processus ne prend que quelques secondes."
+            "a": "Importez votre PDF, saisissez l'angle (90, 180 ou 270), cliquez sur « Pivoter PDF » et téléchargez le fichier pivoté. L'ensemble du processus ne prend que quelques secondes."
           },
           {
             "q": "Quels angles puis-je utiliser ?",
-            "a": "Vous pouvez pivoter de 90, 180 ou 270 degrés dans le sens des aiguilles d’une montre. L’angle est appliqué à chaque page du document."
+            "a": "Vous pouvez pivoter de 90, 180 ou 270 degrés dans le sens des aiguilles d'une montre. L'angle est appliqué à chaque page du document."
           },
           {
-            "q": "L’outil de rotation de PDF est-il gratuit ?",
+            "q": "L'outil de rotation de PDF est-il gratuit ?",
             "a": "Oui. PDFConvertMe est entièrement gratuit, sans inscription, sans abonnement et sans frais cachés."
           },
           {
@@ -2352,7 +2352,7 @@
           },
           {
             "q": "Fonctionne-t-il sur Windows, Mac et mobile ?",
-            "a": "Oui. PDFConvertMe fonctionne dans votre navigateur, il fonctionne donc sur n’importe quel système d’exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
+            "a": "Oui. PDFConvertMe fonctionne dans votre navigateur, il fonctionne donc sur n'importe quel système d'exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
           },
           {
             "q": "Dois-je installer quelque chose ou m'inscrire ?",
@@ -2360,7 +2360,7 @@
           },
           {
             "q": "Y a-t-il une limite de taille de fichier ?",
-            "a": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+            "a": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           },
           {
             "q": "Fait-il pivoter toutes les pages ou une seule ?",
@@ -2436,7 +2436,7 @@
           },
           {
             "title": "Taille du fichier",
-            "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+            "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           },
           {
             "title": "Vos fichiers sont supprimés",
@@ -2452,15 +2452,15 @@
       "h1": "Aplatissez un PDF GRATUITEMENT",
       "subtitle": "Fusionnez les champs de formulaire et les annotations dans la page afin que votre PDF ne puisse pas être modifié : en quelques secondes, gratuit, en ligne et sécurisé.",
       "uploader": {
-        "dropText": "Déposez votre PDF ici ou cliquez pour l’importer",
-        "hint": "Taille maximale du fichier : 20 Mo · Votre fichier est traité en toute sécurité",
+        "dropText": "Déposez votre PDF ici ou cliquez pour l'importer",
+        "hint": "Taille maximale du fichier : 20 Mo · Votre fichier est traité en toute sécurité",
         "button": "Aplatir PDF",
         "converting": "Aplatissement de votre PDF…",
         "downloadReady": "Terminé ! Votre PDF aplati est prêt.",
         "download": "Télécharger le PDF",
-        "errorGeneric": "Une erreur s’est produite. Veuillez réessayer.",
+        "errorGeneric": "Une erreur s'est produite. Veuillez réessayer.",
         "errorFileType": "Veuillez choisir un fichier PDF.",
-        "errorTooLarge": "Ce fichier est trop volumineux. La taille maximale est de 20 Mo."
+        "errorTooLarge": "Ce fichier est trop volumineux. La taille maximale est de 20 Mo."
       },
       "howTo": {
         "heading": "Comment aplatir un PDF gratuitement",
@@ -2483,15 +2483,15 @@
         "heading": "Foire aux questions",
         "items": [
           {
-            "q": "À quoi sert l’aplatissement d’un PDF ?",
-            "a": "L’aplatissement fusionne les champs de formulaire interactifs avec la page elle-même, de sorte que le contenu est identique partout et ne peut plus être modifié ni rempli."
+            "q": "À quoi sert l'aplatissement d'un PDF ?",
+            "a": "L'aplatissement fusionne les champs de formulaire interactifs avec la page elle-même, de sorte que le contenu est identique partout et ne peut plus être modifié ni rempli."
           },
           {
-            "q": "Les données que j’ai saisies dans le formulaire seront-elles conservées ?",
+            "q": "Les données que j'ai saisies dans le formulaire seront-elles conservées ?",
             "a": "Oui. Les valeurs actuellement affichées dans les champs de formulaire sont intégrées à la page, elles restent donc visibles — elles ne peuvent simplement plus être modifiées."
           },
           {
-            "q": "L’outil d’aplatissement de PDF est-il gratuit ?",
+            "q": "L'outil d'aplatissement de PDF est-il gratuit ?",
             "a": "Oui. PDFConvertMe est entièrement gratuit, sans inscription, sans abonnement et sans frais cachés."
           },
           {
@@ -2500,7 +2500,7 @@
           },
           {
             "q": "Fonctionne-t-il sur Windows, Mac et mobile ?",
-            "a": "Oui. PDFConvertMe fonctionne dans votre navigateur, il fonctionne donc sur n’importe quel système d’exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
+            "a": "Oui. PDFConvertMe fonctionne dans votre navigateur, il fonctionne donc sur n'importe quel système d'exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
           },
           {
             "q": "Dois-je installer quelque chose ou m'inscrire ?",
@@ -2508,7 +2508,7 @@
           },
           {
             "q": "Y a-t-il une limite de taille de fichier ?",
-            "a": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+            "a": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           },
           {
             "q": "Puis-je encore modifier le formulaire ensuite ?",
@@ -2580,7 +2580,7 @@
           },
           {
             "title": "Taille du fichier",
-            "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+            "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           },
           {
             "title": "Vos fichiers sont supprimés",
@@ -2597,15 +2597,15 @@
       "subtitle": "Ne gardez que les pages que vous choisissez dans un document PDF en quelques secondes : gratuit, en ligne et sécurisé.",
       "paramPlaceholder": "Pages à conserver, p. ex. 1, 4, 8-10",
       "uploader": {
-        "dropText": "Déposez votre PDF ici ou cliquez pour l’importer",
-        "hint": "Taille maximale du fichier : 20 Mo · Votre fichier est traité en toute sécurité",
+        "dropText": "Déposez votre PDF ici ou cliquez pour l'importer",
+        "hint": "Taille maximale du fichier : 20 Mo · Votre fichier est traité en toute sécurité",
         "button": "Extraire les pages",
         "converting": "Extraction des pages…",
         "downloadReady": "Terminé ! Votre PDF modifié est prêt.",
         "download": "Télécharger le PDF",
-        "errorGeneric": "Une erreur s’est produite. Veuillez réessayer.",
+        "errorGeneric": "Une erreur s'est produite. Veuillez réessayer.",
         "errorFileType": "Veuillez choisir un fichier PDF.",
-        "errorTooLarge": "Ce fichier est trop volumineux. La taille maximale est de 20 Mo."
+        "errorTooLarge": "Ce fichier est trop volumineux. La taille maximale est de 20 Mo."
       },
       "howTo": {
         "heading": "Comment extraire des pages d'un PDF gratuitement",
@@ -2629,7 +2629,7 @@
         "items": [
           {
             "q": "Comment extraire des pages d'un PDF ?",
-            "a": "Importez votre PDF, saisissez les pages à conserver (p. ex. 1, 4, 8-10), cliquez sur « Extraire les pages» et téléchargez le nouveau PDF. L’ensemble du processus ne prend que quelques secondes."
+            "a": "Importez votre PDF, saisissez les pages à conserver (p. ex. 1, 4, 8-10), cliquez sur « Extraire les pages» et téléchargez le nouveau PDF. L'ensemble du processus ne prend que quelques secondes."
           },
           {
             "q": "Comment indiquer les pages ?",
@@ -2645,7 +2645,7 @@
           },
           {
             "q": "Fonctionne-t-il sur Windows, Mac et mobile ?",
-            "a": "Oui. PDFConvertMe fonctionne dans votre navigateur, il fonctionne donc sur n’importe quel système d’exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
+            "a": "Oui. PDFConvertMe fonctionne dans votre navigateur, il fonctionne donc sur n'importe quel système d'exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
           },
           {
             "q": "Dois-je installer quelque chose ou m'inscrire ?",
@@ -2653,7 +2653,7 @@
           },
           {
             "q": "Y a-t-il une limite de taille de fichier ?",
-            "a": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+            "a": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           },
           {
             "q": "Et si je veux plutôt supprimer des pages ?",
@@ -2725,7 +2725,7 @@
           },
           {
             "title": "Taille du fichier",
-            "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+            "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           },
           {
             "title": "Vos fichiers sont supprimés",
@@ -2742,15 +2742,15 @@
       "subtitle": "Apposez un filigrane de texte en diagonale sur chaque page d'un PDF en quelques secondes : gratuit, en ligne et sécurisé.",
       "paramPlaceholder": "Texte du filigrane, p. ex. CONFIDENTIEL",
       "uploader": {
-        "dropText": "Déposez votre PDF ici ou cliquez pour l’importer",
-        "hint": "Taille maximale du fichier : 20 Mo · Votre fichier est traité en toute sécurité",
+        "dropText": "Déposez votre PDF ici ou cliquez pour l'importer",
+        "hint": "Taille maximale du fichier : 20 Mo · Votre fichier est traité en toute sécurité",
         "button": "Ajouter un filigrane",
         "converting": "Ajout du filigrane…",
         "downloadReady": "Terminé ! Votre PDF filigrané est prêt.",
         "download": "Télécharger le PDF",
-        "errorGeneric": "Une erreur s’est produite. Veuillez réessayer.",
+        "errorGeneric": "Une erreur s'est produite. Veuillez réessayer.",
         "errorFileType": "Veuillez choisir un fichier PDF.",
-        "errorTooLarge": "Ce fichier est trop volumineux. La taille maximale est de 20 Mo."
+        "errorTooLarge": "Ce fichier est trop volumineux. La taille maximale est de 20 Mo."
       },
       "howTo": {
         "heading": "Comment ajouter un filigrane à un PDF gratuitement",
@@ -2774,7 +2774,7 @@
         "items": [
           {
             "q": "Comment ajouter un filigrane à un PDF ?",
-            "a": "Importez votre PDF, saisissez le texte du filigrane, cliquez sur « Ajouter un filigrane» et téléchargez le PDF filigrané. L’ensemble du processus ne prend que quelques secondes."
+            "a": "Importez votre PDF, saisissez le texte du filigrane, cliquez sur « Ajouter un filigrane» et téléchargez le PDF filigrané. L'ensemble du processus ne prend que quelques secondes."
           },
           {
             "q": "Où apparaît le filigrane ?",
@@ -2790,7 +2790,7 @@
           },
           {
             "q": "Fonctionne-t-il sur Windows, Mac et mobile ?",
-            "a": "Oui. PDFConvertMe fonctionne dans votre navigateur, il fonctionne donc sur n’importe quel système d’exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
+            "a": "Oui. PDFConvertMe fonctionne dans votre navigateur, il fonctionne donc sur n'importe quel système d'exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
           },
           {
             "q": "Dois-je installer quelque chose ou m'inscrire ?",
@@ -2798,7 +2798,7 @@
           },
           {
             "q": "Y a-t-il une limite de taille de fichier ?",
-            "a": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+            "a": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           },
           {
             "q": "Puis-je choisir le texte du filigrane ?",
@@ -2874,7 +2874,7 @@
           },
           {
             "title": "Taille du fichier",
-            "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+            "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           },
           {
             "title": "Vos fichiers sont supprimés",
@@ -2890,15 +2890,15 @@
       "h1": "Ajoutez des numéros de page à un PDF GRATUITEMENT",
       "subtitle": "Ajoutez un numéro de page en bas de chaque page d'un PDF en quelques secondes : gratuit, en ligne et sécurisé.",
       "uploader": {
-        "dropText": "Déposez votre PDF ici ou cliquez pour l’importer",
-        "hint": "Taille maximale du fichier : 20 Mo · Votre fichier est traité en toute sécurité",
+        "dropText": "Déposez votre PDF ici ou cliquez pour l'importer",
+        "hint": "Taille maximale du fichier : 20 Mo · Votre fichier est traité en toute sécurité",
         "button": "Ajouter des numéros de page",
         "converting": "Ajout des numéros de page…",
         "downloadReady": "Terminé ! Votre PDF numéroté est prêt.",
         "download": "Télécharger le PDF",
-        "errorGeneric": "Une erreur s’est produite. Veuillez réessayer.",
+        "errorGeneric": "Une erreur s'est produite. Veuillez réessayer.",
         "errorFileType": "Veuillez choisir un fichier PDF.",
-        "errorTooLarge": "Ce fichier est trop volumineux. La taille maximale est de 20 Mo."
+        "errorTooLarge": "Ce fichier est trop volumineux. La taille maximale est de 20 Mo."
       },
       "howTo": {
         "heading": "Comment ajouter des numéros de page à un PDF gratuitement",
@@ -2922,7 +2922,7 @@
         "items": [
           {
             "q": "Comment ajouter des numéros de page à un PDF ?",
-            "a": "Importez votre PDF, cliquez sur « Ajouter des numéros de page» et téléchargez le PDF numéroté. L’ensemble du processus ne prend que quelques secondes."
+            "a": "Importez votre PDF, cliquez sur « Ajouter des numéros de page» et téléchargez le PDF numéroté. L'ensemble du processus ne prend que quelques secondes."
           },
           {
             "q": "Où les numéros de page sont-ils placés ?",
@@ -2938,7 +2938,7 @@
           },
           {
             "q": "Fonctionne-t-il sur Windows, Mac et mobile ?",
-            "a": "Oui. PDFConvertMe fonctionne dans votre navigateur, il fonctionne donc sur n’importe quel système d’exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
+            "a": "Oui. PDFConvertMe fonctionne dans votre navigateur, il fonctionne donc sur n'importe quel système d'exploitation ou appareil — Windows, Mac, Linux, Android et iOS."
           },
           {
             "q": "Dois-je installer quelque chose ou m'inscrire ?",
@@ -2946,7 +2946,7 @@
           },
           {
             "q": "Y a-t-il une limite de taille de fichier ?",
-            "a": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+            "a": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           },
           {
             "q": "À quoi ressemblent les numéros de page ?",
@@ -3022,7 +3022,7 @@
           },
           {
             "title": "Taille du fichier",
-            "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+            "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           },
           {
             "title": "Vos fichiers sont supprimés",
@@ -3038,15 +3038,15 @@
       "h1": "PDF en JPG GRATUIT",
       "subtitle": "Transformez chaque page de votre PDF en image JPG de haute qualité en quelques secondes : gratuit, en ligne et sécurisé.",
       "uploader": {
-        "dropText": "Déposez votre PDF ici ou cliquez pour l’importer",
-        "hint": "Taille maximale du fichier : 20 Mo · Votre fichier est traité en toute sécurité",
+        "dropText": "Déposez votre PDF ici ou cliquez pour l'importer",
+        "hint": "Taille maximale du fichier : 20 Mo · Votre fichier est traité en toute sécurité",
         "button": "Convertir en JPG",
         "converting": "Conversion de votre PDF en JPG…",
         "downloadReady": "Terminé ! Vos images JPG (ZIP) sont prêtes.",
         "download": "Télécharger le ZIP",
         "errorGeneric": "Une erreur s'est produite. Veuillez réessayer.",
         "errorFileType": "Veuillez choisir un fichier PDF.",
-        "errorTooLarge": "Ce fichier est trop volumineux. La taille maximale est de 20 Mo."
+        "errorTooLarge": "Ce fichier est trop volumineux. La taille maximale est de 20 Mo."
       },
       "howTo": {
         "heading": "Comment convertir un PDF en JPG gratuitement",
@@ -3098,7 +3098,7 @@
           },
           {
             "q": "Y a-t-il une limite de taille de fichier ?",
-            "a": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+            "a": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           }
         ]
       },
@@ -3166,7 +3166,7 @@
           },
           {
             "title": "Taille du fichier",
-            "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+            "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           },
           {
             "title": "Vos fichiers sont supprimés",
@@ -3182,15 +3182,15 @@
       "h1": "PDF en PNG GRATUIT",
       "subtitle": "Transformez chaque page de votre PDF en image PNG nette et sans perte en quelques secondes : gratuit, en ligne et sécurisé.",
       "uploader": {
-        "dropText": "Déposez votre PDF ici ou cliquez pour l’importer",
-        "hint": "Taille maximale du fichier : 20 Mo · Votre fichier est traité en toute sécurité",
+        "dropText": "Déposez votre PDF ici ou cliquez pour l'importer",
+        "hint": "Taille maximale du fichier : 20 Mo · Votre fichier est traité en toute sécurité",
         "button": "Convertir en PNG",
         "converting": "Conversion de votre PDF en PNG…",
         "downloadReady": "Terminé ! Vos images PNG (ZIP) sont prêtes.",
         "download": "Télécharger le ZIP",
         "errorGeneric": "Une erreur s'est produite. Veuillez réessayer.",
         "errorFileType": "Veuillez choisir un fichier PDF.",
-        "errorTooLarge": "Ce fichier est trop volumineux. La taille maximale est de 20 Mo."
+        "errorTooLarge": "Ce fichier est trop volumineux. La taille maximale est de 20 Mo."
       },
       "howTo": {
         "heading": "Comment convertir un PDF en PNG gratuitement",
@@ -3242,7 +3242,7 @@
           },
           {
             "q": "Y a-t-il une limite de taille de fichier ?",
-            "a": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+            "a": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           }
         ]
       },
@@ -3310,7 +3310,7 @@
           },
           {
             "title": "Taille du fichier",
-            "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+            "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           },
           {
             "title": "Vos fichiers sont supprimés",
@@ -3326,15 +3326,15 @@
       "h1": "Extraire les images d'un PDF GRATUIT",
       "subtitle": "Récupérez les photos et graphiques d'origine intégrés dans un PDF en quelques secondes : gratuit, en ligne et sécurisé.",
       "uploader": {
-        "dropText": "Déposez votre PDF ici ou cliquez pour l’importer",
-        "hint": "Taille maximale du fichier : 20 Mo · Votre fichier est traité en toute sécurité",
+        "dropText": "Déposez votre PDF ici ou cliquez pour l'importer",
+        "hint": "Taille maximale du fichier : 20 Mo · Votre fichier est traité en toute sécurité",
         "button": "Extraire les images",
         "converting": "Extraction des images…",
         "downloadReady": "Terminé ! Vos images extraites (ZIP) sont prêtes.",
         "download": "Télécharger le ZIP",
         "errorGeneric": "Une erreur s'est produite. Veuillez réessayer.",
         "errorFileType": "Veuillez choisir un fichier PDF.",
-        "errorTooLarge": "Ce fichier est trop volumineux. La taille maximale est de 20 Mo."
+        "errorTooLarge": "Ce fichier est trop volumineux. La taille maximale est de 20 Mo."
       },
       "howTo": {
         "heading": "Comment extraire les images d'un PDF gratuitement",
@@ -3386,7 +3386,7 @@
           },
           {
             "q": "Y a-t-il une limite de taille de fichier ?",
-            "a": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+            "a": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           }
         ]
       },
@@ -3454,7 +3454,7 @@
           },
           {
             "title": "Taille du fichier",
-            "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+            "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           },
           {
             "title": "Vos fichiers sont supprimés",
@@ -3471,15 +3471,15 @@
       "subtitle": "Ajoutez un mot de passe pour que seules les personnes de confiance puissent ouvrir votre PDF : gratuit, en ligne et sécurisé.",
       "paramPlaceholder": "Choisissez un mot de passe",
       "uploader": {
-        "dropText": "Déposez votre PDF ici ou cliquez pour l’importer",
-        "hint": "Taille maximale du fichier : 20 Mo · Votre fichier est traité en toute sécurité",
+        "dropText": "Déposez votre PDF ici ou cliquez pour l'importer",
+        "hint": "Taille maximale du fichier : 20 Mo · Votre fichier est traité en toute sécurité",
         "button": "Protéger le PDF",
         "converting": "Protection de votre PDF…",
         "downloadReady": "Terminé ! Votre PDF protégé par mot de passe est prêt.",
         "download": "Télécharger le PDF",
         "errorGeneric": "Une erreur s'est produite. Veuillez réessayer.",
         "errorFileType": "Veuillez choisir un fichier PDF.",
-        "errorTooLarge": "Ce fichier est trop volumineux. La taille maximale est de 20 Mo."
+        "errorTooLarge": "Ce fichier est trop volumineux. La taille maximale est de 20 Mo."
       },
       "howTo": {
         "heading": "Comment protéger un PDF par mot de passe gratuitement",
@@ -3531,7 +3531,7 @@
           },
           {
             "q": "Y a-t-il une limite de taille de fichier ?",
-            "a": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+            "a": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           }
         ]
       },
@@ -3599,7 +3599,7 @@
           },
           {
             "title": "Taille du fichier",
-            "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+            "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           },
           {
             "title": "Vos fichiers sont supprimés",
@@ -3616,15 +3616,15 @@
       "subtitle": "Retirez le mot de passe d'un PDF que vous pouvez déjà ouvrir : gratuit, en ligne et sécurisé.",
       "paramPlaceholder": "Saisissez le mot de passe du PDF",
       "uploader": {
-        "dropText": "Déposez votre PDF ici ou cliquez pour l’importer",
-        "hint": "Taille maximale du fichier : 20 Mo · Votre fichier est traité en toute sécurité",
+        "dropText": "Déposez votre PDF ici ou cliquez pour l'importer",
+        "hint": "Taille maximale du fichier : 20 Mo · Votre fichier est traité en toute sécurité",
         "button": "Déverrouiller le PDF",
         "converting": "Déverrouillage de votre PDF…",
         "downloadReady": "Terminé ! Votre PDF déverrouillé est prêt.",
         "download": "Télécharger le PDF",
         "errorGeneric": "Une erreur s'est produite. Veuillez réessayer.",
         "errorFileType": "Veuillez choisir un fichier PDF.",
-        "errorTooLarge": "Ce fichier est trop volumineux. La taille maximale est de 20 Mo."
+        "errorTooLarge": "Ce fichier est trop volumineux. La taille maximale est de 20 Mo."
       },
       "howTo": {
         "heading": "Comment déverrouiller un PDF gratuitement",
@@ -3676,7 +3676,7 @@
           },
           {
             "q": "Y a-t-il une limite de taille de fichier ?",
-            "a": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+            "a": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           }
         ]
       },
@@ -3744,7 +3744,7 @@
           },
           {
             "title": "Taille du fichier",
-            "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+            "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           },
           {
             "title": "Vos fichiers sont supprimés",
@@ -3760,15 +3760,15 @@
       "h1": "Compresser un PDF à 100 Ko",
       "subtitle": "Passez votre PDF sous 100 Ko pour les formulaires et les e-mails, avec le moins de perte de qualité possible.",
       "uploader": {
-        "dropText": "Déposez votre PDF ici ou cliquez pour l’importer",
-        "hint": "Taille maximale du fichier : 20 Mo · Votre fichier est traité en toute sécurité",
+        "dropText": "Déposez votre PDF ici ou cliquez pour l'importer",
+        "hint": "Taille maximale du fichier : 20 Mo · Votre fichier est traité en toute sécurité",
         "button": "Compresser PDF",
         "converting": "Compression de votre PDF…",
         "downloadReady": "Terminé ! Votre PDF compressé est prêt.",
         "download": "Télécharger le PDF",
-        "errorGeneric": "Une erreur s’est produite lors de la compression. Veuillez réessayer.",
+        "errorGeneric": "Une erreur s'est produite lors de la compression. Veuillez réessayer.",
         "errorFileType": "Veuillez choisir un fichier PDF.",
-        "errorTooLarge": "Ce fichier est trop volumineux. La taille maximale est de 20 Mo.",
+        "errorTooLarge": "Ce fichier est trop volumineux. La taille maximale est de 20 Mo.",
         "missed": "C'est la plus petite taille que nous ayons pu obtenir, mais le fichier dépasse encore 100 Ko. Essayez de supprimer des pages ou de diviser le PDF."
       },
       "howTo": {
@@ -3801,7 +3801,7 @@
           },
           {
             "title": "Taille du fichier",
-            "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+            "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           },
           {
             "title": "Vos fichiers sont supprimés",
@@ -3838,7 +3838,7 @@
           },
           {
             "q": "Y a-t-il une limite de taille de fichier ?",
-            "a": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+            "a": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           },
           {
             "q": "La compression modifie-t-elle mon fichier d'origine ?",
@@ -3854,15 +3854,15 @@
       "h1": "Compresser un PDF à 200 Ko",
       "subtitle": "Passez votre PDF sous 200 Ko pour les formulaires et les e-mails, avec le moins de perte de qualité possible.",
       "uploader": {
-        "dropText": "Déposez votre PDF ici ou cliquez pour l’importer",
-        "hint": "Taille maximale du fichier : 20 Mo · Votre fichier est traité en toute sécurité",
+        "dropText": "Déposez votre PDF ici ou cliquez pour l'importer",
+        "hint": "Taille maximale du fichier : 20 Mo · Votre fichier est traité en toute sécurité",
         "button": "Compresser PDF",
         "converting": "Compression de votre PDF…",
         "downloadReady": "Terminé ! Votre PDF compressé est prêt.",
         "download": "Télécharger le PDF",
-        "errorGeneric": "Une erreur s’est produite lors de la compression. Veuillez réessayer.",
+        "errorGeneric": "Une erreur s'est produite lors de la compression. Veuillez réessayer.",
         "errorFileType": "Veuillez choisir un fichier PDF.",
-        "errorTooLarge": "Ce fichier est trop volumineux. La taille maximale est de 20 Mo.",
+        "errorTooLarge": "Ce fichier est trop volumineux. La taille maximale est de 20 Mo.",
         "missed": "C'est la plus petite taille que nous ayons pu obtenir, mais le fichier dépasse encore 200 Ko. Essayez de supprimer des pages ou de diviser le PDF."
       },
       "howTo": {
@@ -3887,7 +3887,7 @@
         "items": [
           {
             "title": "Quand choisir 200 Ko",
-            "text": "Idéal pour une ou deux pages, comme un CV, un diplôme ou un formulaire signé. Préférez cette taille à 100 Ko dès que le formulaire le permet."
+            "text": "Idéal pour une ou deux pages, comme un CV, un diplôme ou un formulaire signé. Préférez cette taille à 100 Ko dès que le formulaire le permet."
           },
           {
             "title": "Déjà assez petit ?",
@@ -3895,7 +3895,7 @@
           },
           {
             "title": "Taille du fichier",
-            "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+            "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           },
           {
             "title": "Vos fichiers sont supprimés",
@@ -3932,7 +3932,7 @@
           },
           {
             "q": "Y a-t-il une limite de taille de fichier ?",
-            "a": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+            "a": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           },
           {
             "q": "La compression modifie-t-elle mon fichier d'origine ?",
@@ -3948,15 +3948,15 @@
       "h1": "Compresser un PDF à 1 Mo",
       "subtitle": "Passez votre PDF sous 1 Mo pour les formulaires et les e-mails, avec le moins de perte de qualité possible.",
       "uploader": {
-        "dropText": "Déposez votre PDF ici ou cliquez pour l’importer",
-        "hint": "Taille maximale du fichier : 20 Mo · Votre fichier est traité en toute sécurité",
+        "dropText": "Déposez votre PDF ici ou cliquez pour l'importer",
+        "hint": "Taille maximale du fichier : 20 Mo · Votre fichier est traité en toute sécurité",
         "button": "Compresser PDF",
         "converting": "Compression de votre PDF…",
         "downloadReady": "Terminé ! Votre PDF compressé est prêt.",
         "download": "Télécharger le PDF",
-        "errorGeneric": "Une erreur s’est produite lors de la compression. Veuillez réessayer.",
+        "errorGeneric": "Une erreur s'est produite lors de la compression. Veuillez réessayer.",
         "errorFileType": "Veuillez choisir un fichier PDF.",
-        "errorTooLarge": "Ce fichier est trop volumineux. La taille maximale est de 20 Mo.",
+        "errorTooLarge": "Ce fichier est trop volumineux. La taille maximale est de 20 Mo.",
         "missed": "C'est la plus petite taille que nous ayons pu obtenir, mais le fichier dépasse encore 1 Mo. Essayez de supprimer des pages ou de diviser le PDF."
       },
       "howTo": {
@@ -3989,7 +3989,7 @@
           },
           {
             "title": "Taille du fichier",
-            "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+            "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           },
           {
             "title": "Vos fichiers sont supprimés",
@@ -4026,7 +4026,7 @@
           },
           {
             "q": "Y a-t-il une limite de taille de fichier ?",
-            "a": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
+            "a": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           },
           {
             "q": "La compression modifie-t-elle mon fichier d'origine ?",

@@ -12,6 +12,46 @@
     window.dataLayer.push(payload);
   }
 
+  // ----- Header menus: a mouse opens them by hovering, a tap or the keyboard
+  // toggles them. Without this script, plain CSS opens them. -----
+  document.documentElement.classList.add("js");
+  var dropdowns = [].slice.call(document.querySelectorAll(".nav-dropdown, .lang-dropdown"));
+  function openMenu(which) {
+    dropdowns.forEach(function (d) {
+      d.classList.toggle("open", d === which);
+      d.querySelector("button").setAttribute("aria-expanded", d === which);
+    });
+  }
+  openMenu(null);
+  dropdowns.forEach(function (d) {
+    var button = d.querySelector("button");
+    var pointer = "";
+    d.addEventListener("pointerenter", function (e) {
+      if (e.pointerType === "mouse") openMenu(d);
+    });
+    d.addEventListener("pointerleave", function (e) {
+      if (e.pointerType === "mouse") openMenu(null);
+    });
+    button.addEventListener("pointerdown", function (e) { pointer = e.pointerType; });
+    button.addEventListener("click", function () {
+      if (pointer !== "mouse") openMenu(d.classList.contains("open") ? null : d);
+      pointer = ""; // keyboard clicks have no pointerdown
+    });
+    d.addEventListener("focusout", function (e) {
+      if (e.relatedTarget && !d.contains(e.relatedTarget)) openMenu(null);
+    });
+  });
+  document.addEventListener("click", function (e) {
+    if (!e.target.closest(".nav-dropdown, .lang-dropdown")) openMenu(null);
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key !== "Escape") return;
+    dropdowns.forEach(function (d) {
+      if (d.classList.contains("open")) d.querySelector("button").focus();
+    });
+    openMenu(null);
+  });
+
   // ----- Hand a file picked on the homepage over to the tool page, through the
   // browser's own storage (IndexedDB), so nobody has to pick it twice. -----
   function handoffStore(mode, use) {

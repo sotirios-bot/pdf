@@ -9,7 +9,7 @@
   "nav": {
     "home": "Bosh sahifa",
     "allTools": "Barcha vositalar",
-    "convertPdf": "PDF o‘girish",
+    "convertPdf": "PDF o'girish",
     "pdfToExcel": "PDFdan Excelga",
     "pdfToWord": "PDFdan Wordga",
     "pdfToPpt": "PDFdan PowerPointga",
@@ -22,13 +22,13 @@
     "editPdf": "PDF tahrirlash",
     "mergePdf": "PDF birlashtirish",
     "splitPdf": "PDF ajratish",
-    "deletePdfPages": "PDF sahifalarni o‘chirish",
+    "deletePdfPages": "PDF sahifalarni o'chirish",
     "compressPdf": "PDF siqish",
     "rotatePdf": "PDF aylantirish",
     "flattenPdf": "PDF tekislash",
     "extractPages": "Sahifalarni ajratish",
     "watermarkPdf": "PDF suv belgisi",
-    "addPageNumbers": "Sahifa raqamlari qo‘shish",
+    "addPageNumbers": "Sahifa raqamlari qo'shish",
     "pdfToJpg": "PDF'dan JPG'ga",
     "pdfToPng": "PDF'dan PNG'ga",
     "extractImages": "Rasmlarni chiqarish",
@@ -40,7 +40,7 @@
   },
   "footer": {
     "rights": "Barcha huquqlar himoyalangan.",
-    "tagline": "PDF, Excel, Word, PowerPoint va rasm fayllari uchun bepul onlayn fayl konverteri. Yuklab olishsiz, ro‘yxatdan o‘tmasdan va cheklanmagan foydalanish bilan tezkor va xavfsiz hujjat konvertatsiyasi.",
+    "tagline": "PDF, Excel, Word, PowerPoint va rasm fayllari uchun bepul onlayn fayl konverteri. Yuklab olishsiz, ro'yxatdan o'tmasdan va cheklanmagan foydalanish bilan tezkor va xavfsiz hujjat konvertatsiyasi.",
     "legalHeading": "Huquqiy axborot",
     "privacy": "Maxfiylik siyosati",
     "terms": "Xizmat shartlari",
@@ -50,8 +50,8 @@
   "common": {
     "languageLabel": "Til",
     "relatedTools": "Aloqador vositalar",
-    "trustNote": "🔒 {type} fayllar SSL orqali qayta ishlanadi va soat ichida o‘chirib tashlanadi — ro‘yxatdan o‘tish shart emas",
-    "convertAnother": "Boshqasini o‘tkazish",
+    "trustNote": "🔒 {type} fayllar SSL orqali qayta ishlanadi va bir necha soat ichida o'chirib tashlanadi — ro'yxatdan o'tish shart emas",
+    "convertAnother": "Boshqasini o'tkazish",
     "errors": {
       "locked": "Bu PDF parol bilan himoyalangan. Avval «PDF qulfini ochish» vositasi bilan parolni olib tashlang.",
       "wrongPassword": "Parol noto'g'ri. Tekshirib, qayta urinib ko'ring.",
@@ -70,23 +70,23 @@
   "meta": {
     "manifestDescription": "PDFni bepul Excelga aylantiring - tez, onlayn va xavfsiz.",
     "notFoundTitle": "404 - Sahifa topilmadi | PDFConvertMe",
-    "notFoundDescription": "So‘ralgan sahifa topilmadi.",
-    "notFoundText": "Kechirasiz, so‘ralgan sahifa mavjud emas yoki boshqa joyga ko‘chirilgan.",
+    "notFoundDescription": "So'ralgan sahifa topilmadi.",
+    "notFoundText": "Kechirasiz, so'ralgan sahifa mavjud emas yoki boshqa joyga ko'chirilgan.",
     "notFoundHome": "Bosh sahifaga qaytish"
   },
   "pages": {
     "home": {
       "slug": "",
       "title": "PDFConvertMe — Bepul onlayn PDF konvertatsiya vositalari",
-      "metaDescription": "PDFConvertMe'dan bepul onlayn PDF vositalari. PDFni Excel, PDF Word va boshqalarga o‘giring — tez, aniq, xavfsiz va bepul, ro‘yxatdan o‘tmasdan.",
+      "metaDescription": "PDFConvertMe'dan bepul onlayn PDF vositalari. PDFni Excel, PDF Word va boshqalarga o'giring — tez, aniq, xavfsiz va bepul, ro'yxatdan o'tmasdan.",
       "h1": "Bepul onlayn PDF vositalari",
-      "subtitle": "PDF fayllarni bir necha soniyada o‘giring — bepul, onlayn va xavfsiz. Boshlash uchun vositani tanlang.",
+      "subtitle": "PDF fayllarni bir necha soniyada o'giring — bepul, onlayn va xavfsiz. Boshlash uchun vositani tanlang.",
       "toolsHeading": "Vosita tanlang",
       "tools": [
         {
           "id": "pdfToExcel",
           "name": "PDFdan Excelga",
-          "description": "PDF jadvallarni to‘liq tahrirlanadigan XLSX elektron jadvallariga aylantiring.",
+          "description": "PDF jadvallarni to'liq tahrirlanadigan XLSX elektron jadvallariga aylantiring.",
           "badge": ""
         },
         {
@@ -151,7 +151,7 @@
         },
         {
           "id": "deletePdfPages",
-          "name": "PDF sahifalarni o‘chirish",
+          "name": "PDF sahifalarni o'chirish",
           "description": "PDF hujjatdan muayyan sahifalarni olib tashlang.",
           "badge": ""
         },
@@ -188,7 +188,7 @@
         {
           "id": "flattenPdf",
           "name": "PDF tekislash",
-          "description": "Shakl maydonlarini sahifa bilan birlashtiring, shunda PDF endi tahrir qilib bo‘lmaydi.",
+          "description": "Shakl maydonlarini sahifa bilan birlashtiring, shunda PDF endi tahrir qilib bo'lmaydi.",
           "badge": ""
         },
         {
@@ -200,12 +200,12 @@
         {
           "id": "watermarkPdf",
           "name": "PDF suv belgisi",
-          "description": "Har bir sahifaga diagonal matnli suv belgisini qo‘yadi.",
+          "description": "Har bir sahifaga diagonal matnli suv belgisini qo'yadi.",
           "badge": ""
         },
         {
           "id": "addPageNumbers",
-          "name": "Sahifa raqamlari qo‘shish",
+          "name": "Sahifa raqamlari qo'shish",
           "description": "PDF'ingizning pastki qismida har bir sahifani raqamlaydi.",
           "badge": ""
         },
@@ -242,7 +242,7 @@
       ],
       "heroUploader": {
         "dropText": "PDF yoki rasmni shu yerga tashlang yoki tanlash uchun bosing",
-        "hint": "PDF, JPG, PNG, Markdown yoki TXT · 20 MB gacha",
+        "hint": "PDF, JPG, PNG, Markdown yoki TXT · 20 MB gacha",
         "urlLabel": "yoki URL'dan import qiling",
         "urlPlaceholder": "Fayl URL manzilini joylashtiring",
         "urlButton": "Import qilish",
@@ -309,11 +309,11 @@
         "items": [
           {
             "q": "PDFConvertMe bepulmi?",
-            "a": "Ha. PDFConvertMe ro‘yxatdan o‘tish, obuna va yashirin to‘lovlarsiz foydalanish uchun mutlaqo bepul."
+            "a": "Ha. PDFConvertMe ro'yxatdan o'tish, obuna va yashirin to'lovlarsiz foydalanish uchun mutlaqo bepul."
           },
           {
             "q": "Fayllarim xavfsiz va maxfiymi?",
-            "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o‘chirib tashlanadi."
+            "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o'chirib tashlanadi."
           },
           {
             "q": "Biror narsa o'rnatishim yoki ro'yxatdan o'tishim kerakmi?",
@@ -325,42 +325,42 @@
           },
           {
             "q": "Fayl hajmi chegarasi bormi?",
-            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
             "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?",
             "a": "Ha. PDFConvertMe brauzeringizda ishlaydi, shuning uchun u har qanday operatsion tizim yoki qurilmada - Windows, Mac, Linux, Android va iOS tizimlarida ishlaydi."
           },
           {
-            "q": "Skanerlangan PDF faylni o‘girish mumkinmi?",
-            "a": "Konvertor raqamli, matnli PDF fayllar bilan yaxshi ishlaydi. Skanerlangan yoki faqat rasmli PDF fayllarda matn qatlami mavjud emas, shuning uchun ular hali o‘girilmasligi mumkin — OCR qo‘llab-quvvatlanishi rejalashtirilgan."
+            "q": "Skanerlangan PDF faylni o'girish mumkinmi?",
+            "a": "Konvertor raqamli, matnli PDF fayllar bilan yaxshi ishlaydi. Skanerlangan yoki faqat rasmli PDF fayllarda matn qatlami mavjud emas, shuning uchun ular hali o'girilmasligi mumkin — OCR qo'llab-quvvatlanishi rejalashtirilgan."
           }
         ]
       }
     },
     "pdfToExcel": {
       "slug": "pdf-to-excel",
-      "title": "PDFni Excelga o‘girish — bepul onlayn",
-      "metaDescription": "PDF faylni bepul Excel formatiga aylantiring. O‘rnatish va ro‘yxatdan o‘tmasdan bir necha soniyada PDF fayllarni tahrirlanadigan XLSX jadvallariga aylantiring.",
-      "h1": "PDF faylni bepul Excel formatiga o‘girish",
-      "subtitle": "PDF fayllarni soniyalar ichida bepul, onlayn va xavfsiz tarzda to‘liq tahrirlanadigan Excel (XLSX) jadvallariga aylantiring.",
+      "title": "PDFni Excelga o'girish — bepul onlayn",
+      "metaDescription": "PDF faylni bepul Excel formatiga aylantiring. O'rnatish va ro'yxatdan o'tmasdan bir necha soniyada PDF fayllarni tahrirlanadigan XLSX jadvallariga aylantiring.",
+      "h1": "PDF faylni bepul Excel formatiga o'girish",
+      "subtitle": "PDF fayllarni soniyalar ichida bepul, onlayn va xavfsiz tarzda to'liq tahrirlanadigan Excel (XLSX) jadvallariga aylantiring.",
       "uploader": {
         "dropText": "PDF faylni bu yerga torting yoki yuklash uchun bosing",
-        "hint": "Maksimal fayl hajmi: 20 MB · Faylingiz xavfsiz qayta ishlanmoqda",
-        "button": "Excelga o‘girish",
-        "converting": "PDFingiz o‘girilmoqda…",
+        "hint": "Maksimal fayl hajmi: 20 MB · Faylingiz xavfsiz qayta ishlanmoqda",
+        "button": "Excelga o'girish",
+        "converting": "PDFingiz o'girilmoqda…",
         "downloadReady": "Tayyor! Excel jadvalingiz tayyor.",
         "download": "XLSX yuklab olish",
-        "errorGeneric": "O‘girish vaqtida xatolik yuz berdi. Iltimos, qaytadan urinib ko‘ring.",
+        "errorGeneric": "O'girish vaqtida xatolik yuz berdi. Iltimos, qaytadan urinib ko'ring.",
         "errorFileType": "PDF faylni tanlang.",
-        "errorTooLarge": "Bu fayl juda katta. Maksimal hajmi 20 MB."
+        "errorTooLarge": "Bu fayl juda katta. Maksimal hajmi 20 MB."
       },
       "howTo": {
-        "heading": "Fayllarni PDFga va PDFdan bepul qanday o‘girish mumkin",
+        "heading": "Fayllarni PDFga va PDFdan bepul qanday o'girish mumkin",
         "steps": [
           {
             "title": "Yuklash",
-            "text": "O‘girmoqchi bo‘lgan PDF faylingizni tanlang. Uni yuqoridagi maydonchaga torting yoki qurilmangizda tanlang."
+            "text": "O'girmoqchi bo'lgan PDF faylingizni tanlang. Uni yuqoridagi maydonchaga torting yoki qurilmangizda tanlang."
           },
           {
             "title": "Qayta ishlashni boshlash",
@@ -368,7 +368,7 @@
           },
           {
             "title": "Yuklab oling",
-            "text": "Yangi Excel hujjatingiz darhol yuklab olishga tayyor bo‘ladi. Yuklash yakunlangach, siz yuklagan barcha qolgan fayllar serverimizdan o‘chirib tashlanadi."
+            "text": "Yangi Excel hujjatingiz darhol yuklab olishga tayyor bo'ladi. Yuklash yakunlangach, siz yuklagan barcha qolgan fayllar serverimizdan o'chirib tashlanadi."
           }
         ]
       },
@@ -376,24 +376,24 @@
         "heading": "Savol-javob",
         "items": [
           {
-            "q": "PDFni Excelga qanday o‘tkazish mumkin?",
-            "a": "Yuqoridagi maydonga PDF yuklang, \"Excelga o‘girish\" tugmasini bosing va hosil bo‘lgan XLSX jadvalini yuklab oling. Butun jarayon bir necha soniya davom etadi."
+            "q": "PDFni Excelga qanday o'tkazish mumkin?",
+            "a": "Yuqoridagi maydonga PDF yuklang, \"Excelga o'girish\" tugmasini bosing va hosil bo'lgan XLSX jadvalini yuklab oling. Butun jarayon bir necha soniya davom etadi."
           },
           {
             "q": "PDFni Excelga konverterlash bepulmi?",
-            "a": "Ha. PDFConvertMe butunlay bepul - ro‘yxatdan o‘tmasdan, obuna bo‘lmasdan va yashirin to‘lovlarsiz."
+            "a": "Ha. PDFConvertMe butunlay bepul - ro'yxatdan o'tmasdan, obuna bo'lmasdan va yashirin to'lovlarsiz."
           },
           {
             "q": "Jadval, qator va ustunlarim saqlanib qoladimi?",
-            "a": "Ha. Biz matnning har bir bo‘lagining o‘rnini aniqlaymiz va satrlar hamda ustunlarni to‘liq jadval ko‘rinishida tiklaymiz, sonlar esa sonlar sifatida saqlanadi, shuning uchun ular bilan darhol hisoblash ishlarini bajarish mumkin."
+            "a": "Ha. Biz matnning har bir bo'lagining o'rnini aniqlaymiz va satrlar hamda ustunlarni to'liq jadval ko'rinishida tiklaymiz, sonlar esa sonlar sifatida saqlanadi, shuning uchun ular bilan darhol hisoblash ishlarini bajarish mumkin."
           },
           {
             "q": "Fayllarim xavfsiz va maxfiymi?",
-            "a": "Faylingiz shifrlangan (SSL) ulanish orqali uzatiladi va hech kim ko‘rmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar serverlarimizdan bir necha soat ichida avtomatik ravishda o‘chirib tashlanadi."
+            "a": "Faylingiz shifrlangan (SSL) ulanish orqali uzatiladi va hech kim ko'rmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar serverlarimizdan bir necha soat ichida avtomatik ravishda o'chirib tashlanadi."
           },
           {
-            "q": "Skanerlangan PDF faylni o‘girish mumkinmi?",
-            "a": "Konvertor raqamli matnli PDF fayllar bilan eng yaxshi ishlaydi. Skanerlangan PDF (rasmlar) matn qatlamiga ega emas, shuning uchun ular hozircha o‘girilmasligi mumkin - OCR qo‘llab-quvvatlanishi rejalashtirilgan."
+            "q": "Skanerlangan PDF faylni o'girish mumkinmi?",
+            "a": "Konvertor raqamli matnli PDF fayllar bilan eng yaxshi ishlaydi. Skanerlangan PDF (rasmlar) matn qatlamiga ega emas, shuning uchun ular hozircha o'girilmasligi mumkin - OCR qo'llab-quvvatlanishi rejalashtirilgan."
           },
           {
             "q": "Bu Windows, Mac va mobil qurilmalarda ishlaydimi?",
@@ -421,13 +421,13 @@
           },
           {
             "q": "Fayl hajmi chegarasi bormi?",
-            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           }
         ]
       },
       "benefits": {
         "heading": "Nega PDFConvertMe",
-        "intro": "Bizning bepul PDF'dan Excel'ga o'tkazgichimiz jadvallaringizni haqiqiy, tahrirlanadigan elektron jadvallarga qayta quradi — aniq, bir necha soniyada va ma'lumotlaringizni hech kimga yubormasdan.",
+        "intro": "Bizning bepul PDF'dan Excel'ga o'tkazgichimiz jadvallaringizni haqiqiy, tahrirlanadigan elektron jadvallarga qayta quradi — aniq, bir necha soniyada va ro'yxatdan o'tmasdan.",
         "items": [
           {
             "title": "Maxfiy va xavfsiz",
@@ -485,7 +485,7 @@
           },
           {
             "title": "Fayl hajmi",
-            "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+            "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
             "title": "Fayllaringiz o'chiriladi",
@@ -496,27 +496,27 @@
     },
     "pdfToWord": {
       "slug": "pdf-to-word",
-      "title": "PDFni Wordga o‘girish — bepul onlayn",
-      "metaDescription": "PDF faylni bepul Word formatiga aylantiring. O‘rnatish va ro‘yxatdan o‘tmasdan bir necha soniyada PDF fayllarni tahrirlanadigan Word (DOCX) hujjatlariga aylantiring.",
-      "h1": "PDFni Wordga bepul o‘giring",
-      "subtitle": "PDF fayllarni bir necha soniyada to‘liq tahrirlanadigan Word hujjatlariga (DOCX) aylantiring — bepul, onlayn va xavfsiz.",
+      "title": "PDFni Wordga o'girish — bepul onlayn",
+      "metaDescription": "PDF faylni bepul Word formatiga aylantiring. O'rnatish va ro'yxatdan o'tmasdan bir necha soniyada PDF fayllarni tahrirlanadigan Word (DOCX) hujjatlariga aylantiring.",
+      "h1": "PDFni Wordga bepul o'giring",
+      "subtitle": "PDF fayllarni bir necha soniyada to'liq tahrirlanadigan Word hujjatlariga (DOCX) aylantiring — bepul, onlayn va xavfsiz.",
       "uploader": {
         "dropText": "PDF faylni shu yerga tashlang yoki yuklash uchun bosing",
-        "hint": "Maksimal fayl hajmi: 20 MB · Faylingiz xavfsiz qayta ishlanadi",
-        "button": "Wordga o‘girish",
-        "converting": "PDFingiz o‘girilmoqda…",
+        "hint": "Maksimal fayl hajmi: 20 MB · Faylingiz xavfsiz qayta ishlanadi",
+        "button": "Wordga o'girish",
+        "converting": "PDFingiz o'girilmoqda…",
         "downloadReady": "Tayyor! Word hujjatingiz tayyor.",
         "download": "DOCX faylni yuklab olish",
-        "errorGeneric": "O‘girish vaqtida xatolik yuz berdi. Iltimos, qaytadan urinib ko‘ring.",
+        "errorGeneric": "O'girish vaqtida xatolik yuz berdi. Iltimos, qaytadan urinib ko'ring.",
         "errorFileType": "PDF faylni tanlang.",
-        "errorTooLarge": "Bu fayl juda katta. Maksimal hajmi 20 MB."
+        "errorTooLarge": "Bu fayl juda katta. Maksimal hajmi 20 MB."
       },
       "howTo": {
-        "heading": "PDFni Wordga bepul qanday o‘girish mumkin",
+        "heading": "PDFni Wordga bepul qanday o'girish mumkin",
         "steps": [
           {
             "title": "Yuklash",
-            "text": "O‘girmoqchi bo‘lgan PDF faylingizni tanlang. Uni yuqoridagi katakchaga tortib tashlang yoki qurilmangizdan kezing."
+            "text": "O'girmoqchi bo'lgan PDF faylingizni tanlang. Uni yuqoridagi katakchaga tortib tashlang yoki qurilmangizdan kezing."
           },
           {
             "title": "Qayta ishlashni boshlash",
@@ -524,7 +524,7 @@
           },
           {
             "title": "Yuklab olish",
-            "text": "Yangi Word hujjatingiz darhol yuklab olishga tayyor bo‘ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan tozalab tashlanadi."
+            "text": "Yangi Word hujjatingiz darhol yuklab olishga tayyor bo'ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan tozalab tashlanadi."
           }
         ]
       },
@@ -532,24 +532,24 @@
         "heading": "Savol-javob",
         "items": [
           {
-            "q": "PDFni Wordga qanday o‘tkazaman?",
-            "a": "Yuqoridagi katakchaga PDF faylingizni yuklang, \"Wordga o‘girish\" tugmasini bosing va hosil bo‘lgan DOCX hujjatini yuklab oling. Butun jarayon atigi bir necha soniya vaqt oladi."
+            "q": "PDFni Wordga qanday o'tkazaman?",
+            "a": "Yuqoridagi katakchaga PDF faylingizni yuklang, \"Wordga o'girish\" tugmasini bosing va hosil bo'lgan DOCX hujjatini yuklab oling. Butun jarayon atigi bir necha soniya vaqt oladi."
           },
           {
             "q": "PDFni Wordga aylantirish bepulmi?",
-            "a": "Ha. PDFConvertMe ro‘yxatdan o‘tish, obuna va yashirin to‘lovlarsiz foydalanish uchun mutlaqo bepul."
+            "a": "Ha. PDFConvertMe ro'yxatdan o'tish, obuna va yashirin to'lovlarsiz foydalanish uchun mutlaqo bepul."
           },
           {
-            "q": "Mening matnimni Wordda tahrirlash mumkin bo‘ladimi?",
-            "a": "Ha. PDF faylingizdan matnni ajratib olamiz va uni tahrirlash mumkin bo‘lgan Word hujjatiga joylashtiramiz, shunda siz uni erkin o‘zgartirish, nusxalash va qayta formatlashingiz mumkin."
+            "q": "Mening matnimni Wordda tahrirlash mumkin bo'ladimi?",
+            "a": "Ha. PDF faylingizdan matnni ajratib olamiz va uni tahrirlash mumkin bo'lgan Word hujjatiga joylashtiramiz, shunda siz uni erkin o'zgartirish, nusxalash va qayta formatlashingiz mumkin."
           },
           {
             "q": "Fayllarim xavfsiz va maxfiymi?",
-            "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o‘chirib tashlanadi."
+            "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o'chirib tashlanadi."
           },
           {
-            "q": "Skanerlangan PDF faylni o‘girish mumkinmi?",
-            "a": "Konvertor raqamli, matnli PDF fayllar bilan yaxshi ishlaydi. Skanerlangan yoki faqat rasmli PDF fayllarda matn qatlami mavjud emas, shuning uchun ular hali o‘girilmasligi mumkin — OCR qo‘llab-quvvatlanishi rejalashtirilgan."
+            "q": "Skanerlangan PDF faylni o'girish mumkinmi?",
+            "a": "Konvertor raqamli, matnli PDF fayllar bilan yaxshi ishlaydi. Skanerlangan yoki faqat rasmli PDF fayllarda matn qatlami mavjud emas, shuning uchun ular hali o'girilmasligi mumkin — OCR qo'llab-quvvatlanishi rejalashtirilgan."
           },
           {
             "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?",
@@ -561,7 +561,7 @@
           },
           {
             "q": "Fayl hajmi chegarasi bormi?",
-            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
             "q": "Joylashuv va format saqlanadimi?",
@@ -641,7 +641,7 @@
           },
           {
             "title": "Fayl hajmi",
-            "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+            "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
             "title": "Fayllaringiz o'chiriladi",
@@ -652,27 +652,27 @@
     },
     "pdfToPpt": {
       "slug": "pdf-to-ppt",
-      "title": "PDFni PowerPointga o‘girish — bepul onlayn",
-      "metaDescription": "PDF faylni bepul PowerPoint formatiga aylantiring. O‘rnatish va ro‘yxatdan o‘tmasdan bir necha soniyada PDF sahifalarini tahrirlanadigan PowerPoint (PPTX) slaydlariga aylantiring.",
+      "title": "PDFni PowerPointga o'girish — bepul onlayn",
+      "metaDescription": "PDF faylni bepul onlayn PowerPoint formatiga aylantiring. PDF sahifalari bir necha soniyada tahrirlanadigan PPTX slaydlariga aylanadi. Tez, aniq va xavfsiz.",
       "h1": "PDFni PowerPointga BEPUL aylantiring",
       "subtitle": "PDF fayllarni bir necha soniyada tahrirlanadigan PowerPoint taqdimotlariga (PPTX) aylantiring — bepul, onlayn va xavfsiz.",
       "uploader": {
         "dropText": "PDF faylni shu yerga tashlang yoki yuklash uchun bosing",
-        "hint": "Maksimal fayl hajmi: 20 MB · Faylingiz xavfsiz qayta ishlanadi",
-        "button": "PowerPointga o‘girish",
-        "converting": "PDFingiz o‘girilmoqda…",
+        "hint": "Maksimal fayl hajmi: 20 MB · Faylingiz xavfsiz qayta ishlanadi",
+        "button": "PowerPointga o'girish",
+        "converting": "PDFingiz o'girilmoqda…",
         "downloadReady": "Tayyor! PowerPoint taqdimotingiz tayyor.",
         "download": "PPTX faylni yuklab olish",
-        "errorGeneric": "O‘girish vaqtida xatolik yuz berdi. Iltimos, qaytadan urinib ko‘ring.",
+        "errorGeneric": "O'girish vaqtida xatolik yuz berdi. Iltimos, qaytadan urinib ko'ring.",
         "errorFileType": "PDF faylni tanlang.",
-        "errorTooLarge": "Bu fayl juda katta. Maksimal hajmi 20 MB."
+        "errorTooLarge": "Bu fayl juda katta. Maksimal hajmi 20 MB."
       },
       "howTo": {
-        "heading": "PDFni PowerPointga bepul qanday o‘girish mumkin",
+        "heading": "PDFni PowerPointga bepul qanday o'girish mumkin",
         "steps": [
           {
             "title": "Yuklash",
-            "text": "O‘girmoqchi bo‘lgan PDF faylingizni tanlang. Uni yuqoridagi katakchaga tortib tashlang yoki qurilmangizdan kezing."
+            "text": "O'girmoqchi bo'lgan PDF faylingizni tanlang. Uni yuqoridagi katakchaga tortib tashlang yoki qurilmangizdan kezing."
           },
           {
             "title": "Qayta ishlashni boshlash",
@@ -680,7 +680,7 @@
           },
           {
             "title": "Yuklab olish",
-            "text": "Yangi PowerPoint taqdimoti darhol yuklab olishga tayyor bo‘ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan tozalab tashlanadi."
+            "text": "Yangi PowerPoint taqdimoti darhol yuklab olishga tayyor bo'ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan tozalab tashlanadi."
           }
         ]
       },
@@ -688,24 +688,24 @@
         "heading": "Savol-javob",
         "items": [
           {
-            "q": "PDFni PowerPointga qanday o‘tkazaman?",
-            "a": "Yuqoridagi katakchaga PDF faylingizni yuklang, \"PowerPointga o‘girish\" tugmasini bosing va hosil bo‘lgan PPTX taqdimotini yuklab oling. Butun jarayon atigi bir necha soniya vaqt oladi."
+            "q": "PDFni PowerPointga qanday o'tkazaman?",
+            "a": "Yuqoridagi katakchaga PDF faylingizni yuklang, \"PowerPointga o'girish\" tugmasini bosing va hosil bo'lgan PPTX taqdimotini yuklab oling. Butun jarayon atigi bir necha soniya vaqt oladi."
           },
           {
             "q": "PDFni PowerPointga aylantirish bepulmi?",
-            "a": "Ha. PDFConvertMe ro‘yxatdan o‘tish, obuna va yashirin to‘lovlarsiz foydalanish uchun mutlaqo bepul."
+            "a": "Ha. PDFConvertMe ro'yxatdan o'tish, obuna va yashirin to'lovlarsiz foydalanish uchun mutlaqo bepul."
           },
           {
             "q": "Slaydlarni tahrirlash mumkinmi?",
-            "a": "Ha. Biz har bir PDF sahifasidagi matnni o‘zingizning tahrirlanadigan PowerPoint slaydingizga joylashtiramiz, shunda siz uni erkin qayta ishlashingiz mumkin."
+            "a": "Ha. Biz har bir PDF sahifasidagi matnni o'zingizning tahrirlanadigan PowerPoint slaydingizga joylashtiramiz, shunda siz uni erkin qayta ishlashingiz mumkin."
           },
           {
             "q": "Fayllarim xavfsiz va maxfiymi?",
-            "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o‘chirib tashlanadi."
+            "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o'chirib tashlanadi."
           },
           {
-            "q": "Skanerlangan PDF faylni o‘girish mumkinmi?",
-            "a": "Konvertor raqamli, matnli PDF fayllar bilan yaxshi ishlaydi. Skanerlangan yoki faqat rasmli PDF fayllarda matn qatlami mavjud emas, shuning uchun ular hali o‘girilmasligi mumkin — OCR qo‘llab-quvvatlanishi rejalashtirilgan."
+            "q": "Skanerlangan PDF faylni o'girish mumkinmi?",
+            "a": "Konvertor raqamli, matnli PDF fayllar bilan yaxshi ishlaydi. Skanerlangan yoki faqat rasmli PDF fayllarda matn qatlami mavjud emas, shuning uchun ular hali o'girilmasligi mumkin — OCR qo'llab-quvvatlanishi rejalashtirilgan."
           },
           {
             "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?",
@@ -717,7 +717,7 @@
           },
           {
             "q": "Fayl hajmi chegarasi bormi?",
-            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
             "q": "Qanday format olaman?",
@@ -797,7 +797,7 @@
           },
           {
             "title": "Fayl hajmi",
-            "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+            "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
             "title": "Fayllaringiz o'chiriladi",
@@ -808,35 +808,35 @@
     },
     "jpgToPdf": {
       "slug": "jpg-to-pdf",
-      "title": "JPGni PDFga o‘girish — bepul onlayn",
-      "metaDescription": "JPGni bepul PDFga aylantiring. JPG rasmlaringizni bir necha soniyada PDF hujjatiga aylantiring — o‘rnatish va ro‘yxatdan o‘tmasdan.",
+      "title": "JPGni PDFga o'girish — bepul onlayn",
+      "metaDescription": "JPGni bepul PDFga aylantiring. JPG rasmlaringizni bir necha soniyada PDF hujjatiga aylantiring — o'rnatish va ro'yxatdan o'tmasdan.",
       "h1": "JPG formatini PDFga BEPUL aylantiring",
       "subtitle": "JPG rasmlaringizni bir necha soniyada PDF hujjatiga aylantiring — bepul, onlayn va xavfsiz.",
       "uploader": {
         "dropText": "JPG faylni shu yerga tashlang yoki yuklash uchun bosing",
-        "hint": "Maksimal fayl hajmi: 20 MB · Faylingiz xavfsiz qayta ishlanadi",
-        "button": "PDFga o‘girish",
-        "converting": "Rasmingiz o‘girilmoqda…",
+        "hint": "Maksimal fayl hajmi: 20 MB · Faylingiz xavfsiz qayta ishlanadi",
+        "button": "PDFga o'girish",
+        "converting": "Rasmingiz o'girilmoqda…",
         "downloadReady": "Tayyor! PDF faylingiz tayyor.",
         "download": "PDF faylni yuklab olish",
-        "errorGeneric": "O‘girish vaqtida xatolik yuz berdi. Iltimos, qaytadan urinib ko‘ring.",
+        "errorGeneric": "O'girish vaqtida xatolik yuz berdi. Iltimos, qaytadan urinib ko'ring.",
         "errorFileType": "JPG rasmini tanlang.",
-        "errorTooLarge": "Bu fayl juda katta. Maksimal hajmi 20 MB."
+        "errorTooLarge": "Bu fayl juda katta. Maksimal hajmi 20 MB."
       },
       "howTo": {
-        "heading": "JPGni PDFga bepul qanday o‘girish mumkin",
+        "heading": "JPGni PDFga bepul qanday o'girish mumkin",
         "steps": [
           {
             "title": "Yuklash",
-            "text": "O‘girmoqchi bo‘lgan JPG tasvirni tanlang. Uni yuqoridagi katakchaga tortib tashlang yoki qurilmangizdan kezing."
+            "text": "O'girmoqchi bo'lgan JPG tasvirni tanlang. Uni yuqoridagi katakchaga tortib tashlang yoki qurilmangizdan kezing."
           },
           {
             "title": "Qayta ishlashni boshlash",
-            "text": "Bepul onlayn konvertorimiz rasmingizni bir necha soniya ichida toza, to‘g‘ri o‘lchamli PDF sahifasiga joylashtiradi."
+            "text": "Bepul onlayn konvertorimiz rasmingizni bir necha soniya ichida toza, to'g'ri o'lchamli PDF sahifasiga joylashtiradi."
           },
           {
             "title": "Yuklab olish",
-            "text": "Yangi PDF fayl darhol yuklab olishga tayyor bo‘ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan tozalab tashlanadi."
+            "text": "Yangi PDF fayl darhol yuklab olishga tayyor bo'ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan tozalab tashlanadi."
           }
         ]
       },
@@ -844,20 +844,20 @@
         "heading": "Savol-javob",
         "items": [
           {
-            "q": "JPGni PDFga qanday o‘girish mumkin?",
-            "a": "Yuqoridagi maydonga JPG faylni yuklang, \"PDFga o‘girish\" tugmasini bosing va hosil bo‘lgan PDF faylni yuklab oling. Butun jarayon atigi bir necha soniya vaqt oladi."
+            "q": "JPGni PDFga qanday o'girish mumkin?",
+            "a": "Yuqoridagi maydonga JPG faylni yuklang, \"PDFga o'girish\" tugmasini bosing va hosil bo'lgan PDF faylni yuklab oling. Butun jarayon atigi bir necha soniya vaqt oladi."
           },
           {
             "q": "JPG-PDF konverteri bepulmi?",
-            "a": "Ha. PDFConvertMe ro‘yxatdan o‘tish, obuna va yashirin to‘lovlarsiz foydalanish uchun mutlaqo bepul."
+            "a": "Ha. PDFConvertMe ro'yxatdan o'tish, obuna va yashirin to'lovlarsiz foydalanish uchun mutlaqo bepul."
           },
           {
             "q": "Rasm sifati saqlanib qoladimi?",
-            "a": "Ha. Rasmingiz PDF faylga to‘liq sifatda joylashtiriladi va sahifaga moslash uchun masshtablanadi."
+            "a": "Ha. Rasmingiz PDF faylga to'liq sifatda joylashtiriladi va sahifaga moslash uchun masshtablanadi."
           },
           {
             "q": "Fayllarim xavfsiz va maxfiymi?",
-            "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o‘chirib tashlanadi."
+            "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o'chirib tashlanadi."
           },
           {
             "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?",
@@ -869,7 +869,7 @@
           },
           {
             "q": "Fayl hajmi chegarasi bormi?",
-            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
             "q": "Qanday rasm formatlaridan foydalana olaman?",
@@ -945,7 +945,7 @@
           },
           {
             "title": "Fayl hajmi",
-            "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+            "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
             "title": "Fayllaringiz o'chiriladi",
@@ -956,35 +956,35 @@
     },
     "pngToPdf": {
       "slug": "png-to-pdf",
-      "title": "PNGni PDFga o‘girish — bepul onlayn",
-      "metaDescription": "PNGni bepul PDFga aylantiring. PNG rasmlaringizni bir necha soniyada PDF hujjatiga aylantiring — o‘rnatish va ro‘yxatdan o‘tmasdan.",
+      "title": "PNGni PDFga o'girish — bepul onlayn",
+      "metaDescription": "PNGni bepul PDFga aylantiring. PNG rasmlaringizni bir necha soniyada PDF hujjatiga aylantiring — o'rnatish va ro'yxatdan o'tmasdan.",
       "h1": "PNGni PDFga BEPUL aylantiring",
       "subtitle": "PNG rasmlaringizni bir necha soniyada PDF hujjatiga aylantiring — bepul, onlayn va xavfsiz.",
       "uploader": {
         "dropText": "PNG faylingizni shu yerga tashlang yoki yuklash uchun bosing",
-        "hint": "Maksimal fayl hajmi: 20 MB · Faylingiz xavfsiz qayta ishlanadi",
-        "button": "PDFga o‘girish",
-        "converting": "Rasmingiz o‘girilmoqda…",
+        "hint": "Maksimal fayl hajmi: 20 MB · Faylingiz xavfsiz qayta ishlanadi",
+        "button": "PDFga o'girish",
+        "converting": "Rasmingiz o'girilmoqda…",
         "downloadReady": "Tayyor! PDF faylingiz tayyor.",
         "download": "PDF faylni yuklab olish",
-        "errorGeneric": "O‘girish vaqtida xatolik yuz berdi. Iltimos, qaytadan urinib ko‘ring.",
+        "errorGeneric": "O'girish vaqtida xatolik yuz berdi. Iltimos, qaytadan urinib ko'ring.",
         "errorFileType": "PNG rasmini tanlang.",
-        "errorTooLarge": "Bu fayl juda katta. Maksimal hajmi 20 MB."
+        "errorTooLarge": "Bu fayl juda katta. Maksimal hajmi 20 MB."
       },
       "howTo": {
-        "heading": "PNGni PDFga bepul qanday o‘girish mumkin",
+        "heading": "PNGni PDFga bepul qanday o'girish mumkin",
         "steps": [
           {
             "title": "Yuklash",
-            "text": "O‘girmoqchi bo‘lgan PNG tasvirni tanlang. Uni yuqoridagi katakchaga tortib tashlang yoki qurilmangizdan kezing."
+            "text": "O'girmoqchi bo'lgan PNG tasvirni tanlang. Uni yuqoridagi katakchaga tortib tashlang yoki qurilmangizdan kezing."
           },
           {
             "title": "Qayta ishlashni boshlash",
-            "text": "Bepul onlayn konvertorimiz rasmingizni bir necha soniya ichida toza, to‘g‘ri o‘lchamli PDF sahifasiga joylashtiradi."
+            "text": "Bepul onlayn konvertorimiz rasmingizni bir necha soniya ichida toza, to'g'ri o'lchamli PDF sahifasiga joylashtiradi."
           },
           {
             "title": "Yuklab olish",
-            "text": "Yangi PDF fayl darhol yuklab olishga tayyor bo‘ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan tozalab tashlanadi."
+            "text": "Yangi PDF fayl darhol yuklab olishga tayyor bo'ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan tozalab tashlanadi."
           }
         ]
       },
@@ -992,20 +992,20 @@
         "heading": "Savol-javob",
         "items": [
           {
-            "q": "PNGni PDFga qanday o‘girish mumkin?",
-            "a": "Yuqoridagi katakchaga PNG faylingizni yuklang, \"PDFga o‘girish\" tugmasini bosing va hosil bo‘lgan PDF faylni yuklab oling. Butun jarayon atigi bir necha soniya vaqt oladi."
+            "q": "PNGni PDFga qanday o'girish mumkin?",
+            "a": "Yuqoridagi katakchaga PNG faylingizni yuklang, \"PDFga o'girish\" tugmasini bosing va hosil bo'lgan PDF faylni yuklab oling. Butun jarayon atigi bir necha soniya vaqt oladi."
           },
           {
             "q": "PNG-PDF konverteri bepulmi?",
-            "a": "Ha. PDFConvertMe ro‘yxatdan o‘tish, obuna va yashirin to‘lovlarsiz foydalanish uchun mutlaqo bepul."
+            "a": "Ha. PDFConvertMe ro'yxatdan o'tish, obuna va yashirin to'lovlarsiz foydalanish uchun mutlaqo bepul."
           },
           {
-            "q": "Oshkoralik ta’minlanadimi?",
-            "a": "PNG faylingiz PDF faylga joylangan va sahifaga moslash uchun masshtablangan; shaffof sohalar sahifaning oq fonida ko‘rinadi."
+            "q": "Oshkoralik ta'minlanadimi?",
+            "a": "PNG faylingiz PDF faylga joylangan va sahifaga moslash uchun masshtablangan; shaffof sohalar sahifaning oq fonida ko'rinadi."
           },
           {
             "q": "Fayllarim xavfsiz va maxfiymi?",
-            "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o‘chirib tashlanadi."
+            "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o'chirib tashlanadi."
           },
           {
             "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?",
@@ -1017,7 +1017,7 @@
           },
           {
             "q": "Fayl hajmi chegarasi bormi?",
-            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
             "q": "Qanday rasm formatlaridan foydalana olaman?",
@@ -1093,7 +1093,7 @@
           },
           {
             "title": "Fayl hajmi",
-            "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+            "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
             "title": "Fayllaringiz o'chiriladi",
@@ -1105,19 +1105,19 @@
     "mergePdf": {
       "slug": "merge-pdf",
       "title": "PDFni birlashtirish - Bepul onlayn PDF birlashtirish vositasi",
-      "metaDescription": "PDF fayllarni bepul onlayn birlashtiring. Bir nechta PDFni bitta hujjatga birlashtiring — o‘rnatish va ro‘yxatdan o‘tmasdan. Tez va xavfsiz.",
+      "metaDescription": "PDF fayllarni bepul onlayn birlashtiring. Bir nechta PDFni bitta hujjatga birlashtiring — o'rnatish va ro'yxatdan o'tmasdan. Tez va xavfsiz.",
       "h1": "PDF faylni BEPUL birlashtirish",
       "subtitle": "Bir nechta PDF fayllarni bir necha soniyada bitta hujjatga birlashtiring — bepul, onlayn va xavfsiz.",
       "uploader": {
         "dropText": "PDF fayllarni shu yerga tashlang yoki yuklash uchun bosing",
-        "hint": "2 yoki undan ortiq PDF faylni tanlang · Jami 40 MB gacha · Xavfsiz qayta ishlanadi",
+        "hint": "2 yoki undan ortiq PDF faylni tanlang · Jami 40 MB gacha · Xavfsiz qayta ishlanadi",
         "button": "PDF fayllarni birlashtirish",
         "converting": "PDF fayllaringiz birlashtirilmoqda…",
         "downloadReady": "Tayyor! Birlashtirilgan PDF faylingiz tayyor.",
         "download": "PDF faylni yuklab olish",
-        "errorGeneric": "Birlashtirish vaqtida xatolik yuz berdi. Iltimos, qaytadan urinib ko‘ring.",
+        "errorGeneric": "Birlashtirish vaqtida xatolik yuz berdi. Iltimos, qaytadan urinib ko'ring.",
         "errorFileType": "PDF fayllarni tanlang.",
-        "errorTooLarge": "Bu fayllar juda katta. Maksimal hajmi 40 MB.",
+        "errorTooLarge": "Bu fayllar juda katta. Maksimal hajmi 40 MB.",
         "errorMin": "Kamida ikkita PDF faylni tanlang."
       },
       "howTo": {
@@ -1125,7 +1125,7 @@
         "steps": [
           {
             "title": "Yuklash",
-            "text": "Birlashtirmoqchi bo‘lgan ikki yoki undan ortiq PDF faylni tanlang. Ularni yuqoridagi katakchaga tortib tashlang yoki qurilmangizdan kezing."
+            "text": "Birlashtirmoqchi bo'lgan ikki yoki undan ortiq PDF faylni tanlang. Ularni yuqoridagi katakchaga tortib tashlang yoki qurilmangizdan kezing."
           },
           {
             "title": "Qayta ishlashni boshlash",
@@ -1133,7 +1133,7 @@
           },
           {
             "title": "Yuklab olish",
-            "text": "Birlashtirilgan PDF fayl darhol yuklab olishga tayyor bo‘ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan tozalab tashlanadi."
+            "text": "Birlashtirilgan PDF fayl darhol yuklab olishga tayyor bo'ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan tozalab tashlanadi."
           }
         ]
       },
@@ -1146,7 +1146,7 @@
           },
           {
             "q": "PDF birlashtirish bepulmi?",
-            "a": "Ha. PDFConvertMe ro‘yxatdan o‘tish, obuna va yashirin to‘lovlarsiz foydalanish uchun mutlaqo bepul."
+            "a": "Ha. PDFConvertMe ro'yxatdan o'tish, obuna va yashirin to'lovlarsiz foydalanish uchun mutlaqo bepul."
           },
           {
             "q": "PDF fayllar qanday tartibda birlashtiriladi?",
@@ -1154,7 +1154,7 @@
           },
           {
             "q": "Fayllarim xavfsiz va maxfiymi?",
-            "a": "Fayllaringiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o‘chirib tashlanadi."
+            "a": "Fayllaringiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o'chirib tashlanadi."
           },
           {
             "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?",
@@ -1166,11 +1166,11 @@
           },
           {
             "q": "Fayl hajmi chegarasi bormi?",
-            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
             "q": "Bir vaqtda nechta PDF'ni birlashtira olaman?",
-            "a": "Bir vaqtda bir nechta PDF tanlashingiz mumkin; umumiy hajm 40 MB dan oshmas ekan, fayllar soniga belgilangan cheklov yo'q."
+            "a": "Bir vaqtda bir nechta PDF tanlashingiz mumkin; umumiy hajm 40 MB dan oshmas ekan, fayllar soniga belgilangan cheklov yo'q."
           },
           {
             "q": "Sahifalar tartibini tanlay olamanmi?",
@@ -1242,7 +1242,7 @@
           },
           {
             "title": "Fayl hajmi",
-            "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+            "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
             "title": "Fayllaringiz o'chiriladi",
@@ -1254,26 +1254,26 @@
     "splitPdf": {
       "slug": "split-pdf",
       "title": "PDFni ajratish - Bepul onlayn PDF ajratish vositasi",
-      "metaDescription": "PDF fayllarni bepul onlayn ajrating. PDFni alohida bir sahifali fayllarga ajrating — o‘rnatish va ro‘yxatdan o‘tmasdan. Tez va xavfsiz.",
+      "metaDescription": "PDF fayllarni bepul onlayn ajrating. PDFni alohida bir sahifali fayllarga ajrating — o'rnatish va ro'yxatdan o'tmasdan. Tez va xavfsiz.",
       "h1": "PDF faylni BEPUL ajratish",
       "subtitle": "PDF faylni bir necha soniyada alohida bir sahifali fayllarga ajrating — bepul, onlayn va xavfsiz.",
       "uploader": {
         "dropText": "PDF faylni shu yerga tashlang yoki yuklash uchun bosing",
-        "hint": "Maksimal fayl hajmi: 20 MB · Faylingiz xavfsiz qayta ishlanadi",
+        "hint": "Maksimal fayl hajmi: 20 MB · Faylingiz xavfsiz qayta ishlanadi",
         "button": "PDF faylni ajratish",
         "converting": "PDF faylingiz ajratilmoqda…",
         "downloadReady": "Tayyor! Sahifalaringiz (ZIP) tayyor.",
         "download": "ZIP yuklab olish",
-        "errorGeneric": "Ajratish vaqtida xatolik yuz berdi. Iltimos, qaytadan urinib ko‘ring.",
+        "errorGeneric": "Ajratish vaqtida xatolik yuz berdi. Iltimos, qaytadan urinib ko'ring.",
         "errorFileType": "PDF faylni tanlang.",
-        "errorTooLarge": "Bu fayl juda katta. Maksimal hajmi 20 MB."
+        "errorTooLarge": "Bu fayl juda katta. Maksimal hajmi 20 MB."
       },
       "howTo": {
         "heading": "PDF faylni bepul qanday ajratish mumkin",
         "steps": [
           {
             "title": "Yuklash",
-            "text": "Ajratmoqchi bo‘lgan PDF faylni tanlang. Uni yuqoridagi katakchaga tortib tashlang yoki qurilmangizdan kezing."
+            "text": "Ajratmoqchi bo'lgan PDF faylni tanlang. Uni yuqoridagi katakchaga tortib tashlang yoki qurilmangizdan kezing."
           },
           {
             "title": "Qayta ishlashni boshlash",
@@ -1281,7 +1281,7 @@
           },
           {
             "title": "Yuklab olish",
-            "text": "Bir sahifali PDF fayllarning ZIP fayli darhol yuklab olishga tayyor bo‘ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan tozalab tashlanadi."
+            "text": "Bir sahifali PDF fayllarning ZIP fayli darhol yuklab olishga tayyor bo'ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan tozalab tashlanadi."
           }
         ]
       },
@@ -1290,19 +1290,19 @@
         "items": [
           {
             "q": "PDF faylni qanday ajratish mumkin?",
-            "a": "PDF faylingizni yuqoridagi katakchaga yuklang, \"PDF faylni ajratish\" tugmasini bosing va hosil bo‘lgan ZIP faylni yuklab oling — u har bir sahifada bitta PDF fayldan iborat. Butun jarayon atigi bir necha soniya vaqt oladi."
+            "a": "PDF faylingizni yuqoridagi katakchaga yuklang, \"PDF faylni ajratish\" tugmasini bosing va hosil bo'lgan ZIP faylni yuklab oling — u har bir sahifada bitta PDF fayldan iborat. Butun jarayon atigi bir necha soniya vaqt oladi."
           },
           {
-            "q": "PDF bo‘lish bepulmi?",
-            "a": "Ha. PDFConvertMe ro‘yxatdan o‘tish, obuna va yashirin to‘lovlarsiz foydalanish uchun mutlaqo bepul."
+            "q": "PDF bo'lish bepulmi?",
+            "a": "Ha. PDFConvertMe ro'yxatdan o'tish, obuna va yashirin to'lovlarsiz foydalanish uchun mutlaqo bepul."
           },
           {
             "q": "Men nima olaman?",
-            "a": "PDF faylingizning har bir sahifasini alohida, bir sahifali PDF sifatida o‘z ichiga olgan ZIP fayl (sahifa-1.pdf, sahifa-2.pdf va hokazo)."
+            "a": "PDF faylingizning har bir sahifasini alohida, bir sahifali PDF sifatida o'z ichiga olgan ZIP fayl (sahifa-1.pdf, sahifa-2.pdf va hokazo)."
           },
           {
             "q": "Fayllarim xavfsiz va maxfiymi?",
-            "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o‘chirib tashlanadi."
+            "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o'chirib tashlanadi."
           },
           {
             "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?",
@@ -1314,7 +1314,7 @@
           },
           {
             "q": "Fayl hajmi chegarasi bormi?",
-            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
             "q": "Bo'lingan sahifalar qanday nomlanadi?",
@@ -1390,7 +1390,7 @@
           },
           {
             "title": "Fayl hajmi",
-            "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+            "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
             "title": "Fayllaringiz o'chiriladi",
@@ -1401,24 +1401,24 @@
     },
     "deletePdfPages": {
       "slug": "delete-pdf-pages",
-      "title": "PDF sahifalarni o‘chirish — Bepul onlayn PDF sahifa o‘chirgich",
-      "metaDescription": "PDF'dan sahifalarni bepul onlayn o‘chiring. Muayyan sahifalarni PDF'dan bir necha soniyada olib tashlang — o‘rnatish va ro‘yxatdan o‘tmasdan. Tez va xavfsiz.",
-      "h1": "PDF sahifalarni BEPUL o‘chirish",
+      "title": "PDF sahifalarni o'chirish — Bepul onlayn PDF sahifa o'chirgich",
+      "metaDescription": "PDF'dan sahifalarni bepul onlayn o'chiring. Muayyan sahifalarni PDF'dan bir necha soniyada olib tashlang — o'rnatish va ro'yxatdan o'tmasdan. Tez va xavfsiz.",
+      "h1": "PDF sahifalarni BEPUL o'chirish",
       "subtitle": "PDF hujjatdan muayyan sahifalarni bir necha soniyada olib tashlang — bepul, onlayn va xavfsiz.",
-      "paramPlaceholder": "O‘chiriladigan sahifalar, masalan: 2, 5-7",
+      "paramPlaceholder": "O'chiriladigan sahifalar, masalan: 2, 5-7",
       "uploader": {
         "dropText": "PDF faylni shu yerga tashlang yoki yuklash uchun bosing",
-        "hint": "Maksimal fayl hajmi: 20 MB · Faylingiz xavfsiz qayta ishlanadi",
-        "button": "Sahifalarni o‘chirish",
-        "converting": "Sahifalar o‘chirilmoqda…",
+        "hint": "Maksimal fayl hajmi: 20 MB · Faylingiz xavfsiz qayta ishlanadi",
+        "button": "Sahifalarni o'chirish",
+        "converting": "Sahifalar o'chirilmoqda…",
         "downloadReady": "Tayyor! Tahrirlangan PDF faylingiz tayyor.",
         "download": "PDF yuklab olish",
-        "errorGeneric": "Sahifalarni o‘chirishda xatolik yuz berdi. Iltimos, qaytadan urinib ko‘ring.",
+        "errorGeneric": "Sahifalarni o'chirishda xatolik yuz berdi. Iltimos, qaytadan urinib ko'ring.",
         "errorFileType": "PDF faylni tanlang.",
-        "errorTooLarge": "Bu fayl juda katta. Maksimal hajmi 20 MB."
+        "errorTooLarge": "Bu fayl juda katta. Maksimal hajmi 20 MB."
       },
       "howTo": {
-        "heading": "PDF fayldan sahifalarni qanday bepul o‘chirish mumkin",
+        "heading": "PDF fayldan sahifalarni qanday bepul o'chirish mumkin",
         "steps": [
           {
             "title": "Yuklash",
@@ -1430,7 +1430,7 @@
           },
           {
             "title": "Yuklab olish",
-            "text": "Bu sahifalarsiz yangi PDF darhol yuklab olishga tayyor bo‘ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan o‘chirib tashlanadi."
+            "text": "Bu sahifalarsiz yangi PDF darhol yuklab olishga tayyor bo'ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan o'chirib tashlanadi."
           }
         ]
       },
@@ -1438,20 +1438,20 @@
         "heading": "Savol-javob",
         "items": [
           {
-            "q": "PDFdan sahifalarni qanday o‘chirish mumkin?",
-            "a": "PDF faylingizni yuklang, olib tashlanadigan sahifalarni kiriting (masalan, 2, 5-7), «Sahifalarni o‘chirish» tugmasini bosing va tahrirlangan PDF faylni yuklab oling. Butun jarayon atigi bir necha soniya vaqt oladi."
+            "q": "PDFdan sahifalarni qanday o'chirish mumkin?",
+            "a": "PDF faylingizni yuklang, olib tashlanadigan sahifalarni kiriting (masalan, 2, 5-7), «Sahifalarni o'chirish» tugmasini bosing va tahrirlangan PDF faylni yuklab oling. Butun jarayon atigi bir necha soniya vaqt oladi."
           },
           {
-            "q": "Sahifalarni qanday ko‘rsatish mumkin?",
+            "q": "Sahifalarni qanday ko'rsatish mumkin?",
             "a": "Vergul bilan ajratilgan 1 raqamli sahifa raqamlaridan foydalaning. Siz bitta sahifa va oraliqlarni aralashtirishingiz mumkin, masalan: 1, 4, 8-10."
           },
           {
             "q": "PDF sahifalarni olib tashlash vositasi bepulmi?",
-            "a": "Ha. PDFConvertMe ro‘yxatdan o‘tish, obuna va yashirin to‘lovlarsiz foydalanish uchun mutlaqo bepul."
+            "a": "Ha. PDFConvertMe ro'yxatdan o'tish, obuna va yashirin to'lovlarsiz foydalanish uchun mutlaqo bepul."
           },
           {
             "q": "Fayllarim xavfsiz va maxfiymi?",
-            "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o‘chirib tashlanadi."
+            "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o'chirib tashlanadi."
           },
           {
             "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?",
@@ -1463,7 +1463,7 @@
           },
           {
             "q": "Fayl hajmi chegarasi bormi?",
-            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
             "q": "Sahifalar oralig'ini o'chira olamanmi?",
@@ -1539,7 +1539,7 @@
           },
           {
             "title": "Fayl hajmi",
-            "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+            "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
             "title": "Fayllaringiz o'chiriladi",
@@ -1551,19 +1551,19 @@
     "compressPdf": {
       "slug": "compress-pdf",
       "title": "PDF siqish — Bepul onlayn PDF siqqich",
-      "metaDescription": "PDF fayllarni bepul onlayn siqing. PDF fayl hajmini bir necha soniyada kichraytiring — o‘rnatish va ro‘yxatdan o‘tmasdan. Tez va xavfsiz.",
+      "metaDescription": "PDF fayllarni bepul onlayn siqing. PDF fayl hajmini bir necha soniyada kichraytiring — o'rnatish va ro'yxatdan o'tmasdan. Tez va xavfsiz.",
       "h1": "PDF faylni BEPUL siqish",
       "subtitle": "PDF fayl hajmini bir necha soniyada qisqartiring — bepul, onlayn va xavfsiz.",
       "uploader": {
         "dropText": "PDF faylni shu yerga tashlang yoki yuklash uchun bosing",
-        "hint": "Maksimal fayl hajmi: 20 MB · Faylingiz xavfsiz qayta ishlanadi",
+        "hint": "Maksimal fayl hajmi: 20 MB · Faylingiz xavfsiz qayta ishlanadi",
         "button": "PDF faylni siqish",
         "converting": "PDF faylingiz siqilmoqda…",
         "downloadReady": "Tayyor! Siqilgan PDF faylingiz tayyor.",
         "download": "PDF yuklab olish",
-        "errorGeneric": "Siqish vaqtida xatolik yuz berdi. Iltimos, qaytadan urinib ko‘ring.",
+        "errorGeneric": "Siqish vaqtida xatolik yuz berdi. Iltimos, qaytadan urinib ko'ring.",
         "errorFileType": "PDF faylni tanlang.",
-        "errorTooLarge": "Bu fayl juda katta. Maksimal hajmi 20 MB."
+        "errorTooLarge": "Bu fayl juda katta. Maksimal hajmi 20 MB."
       },
       "howTo": {
         "heading": "PDF faylni qanday qilib bepul siqish mumkin",
@@ -1578,7 +1578,7 @@
           },
           {
             "title": "Yuklab olish",
-            "text": "Kichikroq PDF fayl darhol yuklab olishga tayyor bo‘ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan o‘chirib tashlanadi."
+            "text": "Kichikroq PDF fayl darhol yuklab olishga tayyor bo'ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan o'chirib tashlanadi."
           }
         ]
       },
@@ -1595,11 +1595,11 @@
           },
           {
             "q": "PDF kompressori bepulmi?",
-            "a": "Ha. PDFConvertMe ro‘yxatdan o‘tish, obuna va yashirin to‘lovlarsiz foydalanish uchun mutlaqo bepul."
+            "a": "Ha. PDFConvertMe ro'yxatdan o'tish, obuna va yashirin to'lovlarsiz foydalanish uchun mutlaqo bepul."
           },
           {
             "q": "Fayllarim xavfsiz va maxfiymi?",
-            "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o‘chirib tashlanadi."
+            "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o'chirib tashlanadi."
           },
           {
             "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?",
@@ -1611,7 +1611,7 @@
           },
           {
             "q": "Fayl hajmi chegarasi bormi?",
-            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
             "q": "Sifat pasayadimi?",
@@ -1691,7 +1691,7 @@
           },
           {
             "title": "Fayl hajmi",
-            "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+            "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
             "title": "Fayllaringiz o'chiriladi",
@@ -1703,34 +1703,34 @@
     "mdToPdf": {
       "slug": "md-to-pdf",
       "title": "Markdown'ni PDFga aylantirish — bepul onlayn",
-      "metaDescription": "Markdown'ni bepul onlayn PDFga aylantiring. .md fayllarni bir necha soniyada toza, formatlangan PDFga aylantiring — o‘rnatish va ro‘yxatdan o‘tmasdan.",
+      "metaDescription": "Markdown'ni bepul onlayn PDFga aylantiring. .md fayllarni bir necha soniyada toza, formatlangan PDFga aylantiring — o'rnatish va ro'yxatdan o'tmasdan.",
       "h1": "Markdown faylini PDFga BEPUL aylantiring",
       "subtitle": "Markdown (.md) fayllaringizni bir necha soniyada toza, formatlangan PDFga aylantiring — bepul, onlayn va xavfsiz.",
       "uploader": {
         "dropText": "Markdown faylingizni shu yerga tashlang yoki yuklash uchun bosing",
-        "hint": "Maksimal fayl hajmi: 20 MB · Faylingiz xavfsiz qayta ishlanadi",
-        "button": "PDFga o‘girish",
+        "hint": "Maksimal fayl hajmi: 20 MB · Faylingiz xavfsiz qayta ishlanadi",
+        "button": "PDFga o'girish",
         "converting": "Markdown aylantirilmoqda…",
         "downloadReady": "Tayyor! PDF faylingiz tayyor.",
         "download": "PDF yuklab olish",
-        "errorGeneric": "Aylantirish vaqtida xatolik yuz berdi. Iltimos, qaytadan urinib ko‘ring.",
+        "errorGeneric": "Aylantirish vaqtida xatolik yuz berdi. Iltimos, qaytadan urinib ko'ring.",
         "errorFileType": "Markdown (.md) faylini tanlang.",
-        "errorTooLarge": "Bu fayl juda katta. Maksimal hajmi 20 MB."
+        "errorTooLarge": "Bu fayl juda katta. Maksimal hajmi 20 MB."
       },
       "howTo": {
         "heading": "Markdownni PDFga qanday qilib bepul aylantirish mumkin",
         "steps": [
           {
             "title": "Yuklash",
-            "text": "O‘girmoqchi bo‘lgan Markdown (.md) faylini tanlang. Uni yuqoridagi katakchaga tortib tashlang yoki qurilmangizdan tanlang."
+            "text": "O'girmoqchi bo'lgan Markdown (.md) faylini tanlang. Uni yuqoridagi katakchaga tortib tashlang yoki qurilmangizdan tanlang."
           },
           {
             "title": "Qayta ishlashni boshlash",
-            "text": "Bepul onlayn konvertorimiz sarlavhalar, ro‘yxatlar, qalin matn, kod bloklari va boshqalarni bir necha soniya ichida formatlangan PDFga aylantiradi."
+            "text": "Bepul onlayn konvertorimiz sarlavhalar, ro'yxatlar, qalin matn, kod bloklari va boshqalarni bir necha soniya ichida formatlangan PDFga aylantiradi."
           },
           {
             "title": "Yuklab olish",
-            "text": "Yangi PDF fayl darhol yuklab olishga tayyor bo‘ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan o‘chirib tashlanadi."
+            "text": "Yangi PDF fayl darhol yuklab olishga tayyor bo'ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan o'chirib tashlanadi."
           }
         ]
       },
@@ -1738,20 +1738,20 @@
         "heading": "Savol-javob",
         "items": [
           {
-            "q": "Markdownni PDFga qanday o‘girish mumkin?",
-            "a": "Yuqoridagi maydonga .md faylingizni yuklang, «PDFga o‘girish» tugmasini bosing va hosil bo‘lgan PDFni yuklab oling. Butun jarayon atigi bir necha soniya vaqt oladi."
+            "q": "Markdownni PDFga qanday o'girish mumkin?",
+            "a": "Yuqoridagi maydonga .md faylingizni yuklang, «PDFga o'girish» tugmasini bosing va hosil bo'lgan PDFni yuklab oling. Butun jarayon atigi bir necha soniya vaqt oladi."
           },
           {
-            "q": "Qaysi Markdown funksiyalari qo‘llab-quvvatlanadi?",
-            "a": "Sarlavhalar, qalin va kursiv matn, ichki kod va chegaralangan kod bloklari, tartiblangan va tartiblanmagan ro‘yxatlar, iqtiboslar, gorizontal chiziqlar va havolalarning barchasi aks ettiriladi. Joylashtirilgan rasmlar va jadvallar maketni toza saqlash uchun soddalashtiriladi."
+            "q": "Qaysi Markdown funksiyalari qo'llab-quvvatlanadi?",
+            "a": "Sarlavhalar, qalin va kursiv matn, ichki kod va chegaralangan kod bloklari, tartiblangan va tartiblanmagan ro'yxatlar, iqtiboslar, gorizontal chiziqlar va havolalarning barchasi aks ettiriladi. Joylashtirilgan rasmlar va jadvallar maketni toza saqlash uchun soddalashtiriladi."
           },
           {
             "q": "Markdown'dan PDFga konverter bepulmi?",
-            "a": "Ha. PDFConvertMe ro‘yxatdan o‘tish, obuna va yashirin to‘lovlarsiz foydalanish uchun mutlaqo bepul."
+            "a": "Ha. PDFConvertMe ro'yxatdan o'tish, obuna va yashirin to'lovlarsiz foydalanish uchun mutlaqo bepul."
           },
           {
             "q": "Fayllarim xavfsiz va maxfiymi?",
-            "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o‘chirib tashlanadi."
+            "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o'chirib tashlanadi."
           },
           {
             "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?",
@@ -1763,7 +1763,7 @@
           },
           {
             "q": "Fayl hajmi chegarasi bormi?",
-            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
             "q": "Kod bloklarini qo'llab-quvvatlaydimi?",
@@ -1839,7 +1839,7 @@
           },
           {
             "title": "Fayl hajmi",
-            "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+            "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
             "title": "Fayllaringiz o'chiriladi",
@@ -1851,26 +1851,26 @@
     "textToPdf": {
       "slug": "text-to-pdf",
       "title": "TXT'ni PDFga aylantirish — Bepul onlayn matndan PDFga konvertor",
-      "metaDescription": "TXT'ni bepul onlayn PDFga aylantiring. Oddiy matn (.txt) fayllarini bir necha soniyada toza, sahifali PDFga aylantiring — o‘rnatish va ro‘yxatdan o‘tmasdan.",
-      "h1": "TXT matnni PDFga BEPUL o‘girish",
+      "metaDescription": "TXT'ni bepul onlayn PDFga aylantiring. Oddiy matn (.txt) fayllarini bir necha soniyada toza, sahifali PDFga aylantiring — o'rnatish va ro'yxatdan o'tmasdan.",
+      "h1": "TXT matnni PDFga BEPUL o'girish",
       "subtitle": "Oddiy matn (.txt) fayllarini bir necha soniyada toza, sahifali PDFga aylantiring — bepul, onlayn va xavfsiz.",
       "uploader": {
         "dropText": "Matnli faylni shu yerga tashlang yoki yuklash uchun bosing",
-        "hint": "Maksimal fayl hajmi: 20 MB · Faylingiz xavfsiz qayta ishlanadi",
-        "button": "PDFga o‘girish",
+        "hint": "Maksimal fayl hajmi: 20 MB · Faylingiz xavfsiz qayta ishlanadi",
+        "button": "PDFga o'girish",
         "converting": "Matn aylantirilmoqda…",
         "downloadReady": "Tayyor! PDF faylingiz tayyor.",
         "download": "PDF yuklab olish",
-        "errorGeneric": "Aylantirish vaqtida xatolik yuz berdi. Iltimos, qaytadan urinib ko‘ring.",
+        "errorGeneric": "Aylantirish vaqtida xatolik yuz berdi. Iltimos, qaytadan urinib ko'ring.",
         "errorFileType": "Matn (.txt) faylini tanlang.",
-        "errorTooLarge": "Bu fayl juda katta. Maksimal hajmi 20 MB."
+        "errorTooLarge": "Bu fayl juda katta. Maksimal hajmi 20 MB."
       },
       "howTo": {
         "heading": "TXTni PDFga qanday qilib bepul aylantirish mumkin",
         "steps": [
           {
             "title": "Yuklash",
-            "text": "O‘girmoqchi bo‘lgan matn (.txt) faylini tanlang. Uni yuqoridagi katakchaga tortib tashlang yoki qurilmangizdan tanlang."
+            "text": "O'girmoqchi bo'lgan matn (.txt) faylini tanlang. Uni yuqoridagi katakchaga tortib tashlang yoki qurilmangizdan tanlang."
           },
           {
             "title": "Qayta ishlashni boshlash",
@@ -1878,7 +1878,7 @@
           },
           {
             "title": "Yuklab olish",
-            "text": "Yangi PDF fayl darhol yuklab olishga tayyor bo‘ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan o‘chirib tashlanadi."
+            "text": "Yangi PDF fayl darhol yuklab olishga tayyor bo'ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan o'chirib tashlanadi."
           }
         ]
       },
@@ -1886,20 +1886,20 @@
         "heading": "Savol-javob",
         "items": [
           {
-            "q": "TXT faylni PDFga qanday o‘girish mumkin?",
-            "a": "Yuqoridagi maydonga .txt faylingizni yuklang, «PDFga o‘girish» tugmasini bosing va hosil bo‘lgan PDFni yuklab oling. Butun jarayon atigi bir necha soniya vaqt oladi."
+            "q": "TXT faylni PDFga qanday o'girish mumkin?",
+            "a": "Yuqoridagi maydonga .txt faylingizni yuklang, «PDFga o'girish» tugmasini bosing va hosil bo'lgan PDFni yuklab oling. Butun jarayon atigi bir necha soniya vaqt oladi."
           },
           {
             "q": "Matn formati saqlanadimi?",
-            "a": "Satrlar va xatboshilar saqlanadi, uzun satrlar esa sahifaga moslashtiriladi. Oddiy matnda shrift yoki uslublar yo‘q, shuning uchun PDF bitta toza, o‘qiladigan shriftdan foydalanadi."
+            "a": "Satrlar va xatboshilar saqlanadi, uzun satrlar esa sahifaga moslashtiriladi. Oddiy matnda shrift yoki uslublar yo'q, shuning uchun PDF bitta toza, o'qiladigan shriftdan foydalanadi."
           },
           {
             "q": "TXT'dan PDFga konverter bepulmi?",
-            "a": "Ha. PDFConvertMe ro‘yxatdan o‘tish, obuna va yashirin to‘lovlarsiz foydalanish uchun mutlaqo bepul."
+            "a": "Ha. PDFConvertMe ro'yxatdan o'tish, obuna va yashirin to'lovlarsiz foydalanish uchun mutlaqo bepul."
           },
           {
             "q": "Fayllarim xavfsiz va maxfiymi?",
-            "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o‘chirib tashlanadi."
+            "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o'chirib tashlanadi."
           },
           {
             "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?",
@@ -1911,7 +1911,7 @@
           },
           {
             "q": "Fayl hajmi chegarasi bormi?",
-            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
             "q": "Uzun satrlar o'raladimi?",
@@ -1987,7 +1987,7 @@
           },
           {
             "title": "Fayl hajmi",
-            "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+            "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
             "title": "Fayllaringiz o'chiriladi",
@@ -1999,34 +1999,34 @@
     "pdfToText": {
       "slug": "pdf-to-text",
       "title": "PDF'ni matnga aylantirish — Bepul onlayn PDF'dan matnga konvertor",
-      "metaDescription": "PDF'ni bepul onlayn matnga aylantiring. Matnni PDF fayldan oddiy .txt fayliga bir necha soniyada ajratib oling — o‘rnatish va ro‘yxatdan o‘tmasdan. Tez va xavfsiz.",
+      "metaDescription": "PDF'ni bepul onlayn matnga aylantiring. Matnni PDF fayldan oddiy .txt fayliga bir necha soniyada ajratib oling — o'rnatish va ro'yxatdan o'tmasdan. Tez va xavfsiz.",
       "h1": "PDF faylni BEPUL matnga aylantiring",
       "subtitle": "Matnni PDF faylidan oddiy .txt fayliga bir necha soniyada ajratib oling — bepul, onlayn va xavfsiz.",
       "uploader": {
         "dropText": "PDF faylni shu yerga tashlang yoki yuklash uchun bosing",
-        "hint": "Maksimal fayl hajmi: 20 MB · Faylingiz xavfsiz qayta ishlanadi",
+        "hint": "Maksimal fayl hajmi: 20 MB · Faylingiz xavfsiz qayta ishlanadi",
         "button": "Matnga aylantirish",
         "converting": "Matn ajratib olinmoqda…",
         "downloadReady": "Tayyor! Matn faylingiz tayyor.",
         "download": "TXT yuklab olish",
-        "errorGeneric": "Aylantirish vaqtida xatolik yuz berdi. Iltimos, qaytadan urinib ko‘ring.",
+        "errorGeneric": "Aylantirish vaqtida xatolik yuz berdi. Iltimos, qaytadan urinib ko'ring.",
         "errorFileType": "PDF faylni tanlang.",
-        "errorTooLarge": "Bu fayl juda katta. Maksimal hajmi 20 MB."
+        "errorTooLarge": "Bu fayl juda katta. Maksimal hajmi 20 MB."
       },
       "howTo": {
         "heading": "PDF faylini qanday qilib bepul matnga aylantirish mumkin",
         "steps": [
           {
             "title": "Yuklash",
-            "text": "O‘girmoqchi bo‘lgan PDF faylingizni tanlang. Uni yuqoridagi katakchaga tortib tashlang yoki qurilmangizdan tanlang."
+            "text": "O'girmoqchi bo'lgan PDF faylingizni tanlang. Uni yuqoridagi katakchaga tortib tashlang yoki qurilmangizdan tanlang."
           },
           {
             "title": "Qayta ishlashni boshlash",
-            "text": "Bepul onlayn konvertorimiz PDF faylingizning matn qatlamini o‘qiydi va uni bir necha soniya ichida toza, oddiy .txt fayliga ajratadi."
+            "text": "Bepul onlayn konvertorimiz PDF faylingizning matn qatlamini o'qiydi va uni bir necha soniya ichida toza, oddiy .txt fayliga ajratadi."
           },
           {
             "title": "Yuklab olish",
-            "text": "Yangi matn fayli darhol yuklab olishga tayyor bo‘ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan o‘chirib tashlanadi."
+            "text": "Yangi matn fayli darhol yuklab olishga tayyor bo'ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan o'chirib tashlanadi."
           }
         ]
       },
@@ -2035,19 +2035,19 @@
         "items": [
           {
             "q": "PDF faylni qanday qilib matnga aylantirish mumkin?",
-            "a": "Yuqoridagi katakchaga PDF faylingizni yuklang, «Matnga aylantirish» tugmasini bosing va hosil bo‘lgan .txt faylni yuklab oling. Butun jarayon atigi bir necha soniya vaqt oladi."
+            "a": "Yuqoridagi katakchaga PDF faylingizni yuklang, «Matnga aylantirish» tugmasini bosing va hosil bo'lgan .txt faylni yuklab oling. Butun jarayon atigi bir necha soniya vaqt oladi."
           },
           {
             "q": "Maket saqlanib qoladimi?",
-            "a": "O‘qiladigan matnni o‘qish tartibida ajratib olamiz. Oddiy matn ustunlar, jadvallar yoki uslublarni sig‘dira olmaydi, shuning uchun murakkab maketlar matn satrlariga tekislanadi."
+            "a": "O'qiladigan matnni o'qish tartibida ajratib olamiz. Oddiy matn ustunlar, jadvallar yoki uslublarni sig'dira olmaydi, shuning uchun murakkab maketlar matn satrlariga tekislanadi."
           },
           {
-            "q": "Skanerlangan PDF faylni o‘girish mumkinmi?",
-            "a": "Konvertor raqamli, matnli PDF fayllar bilan yaxshi ishlaydi. Skanerlangan yoki faqat rasmli PDF fayllarda matn qatlami mavjud emas, shuning uchun ular hali o‘girilmasligi mumkin — OCR qo‘llab-quvvatlanishi rejalashtirilgan."
+            "q": "Skanerlangan PDF faylni o'girish mumkinmi?",
+            "a": "Konvertor raqamli, matnli PDF fayllar bilan yaxshi ishlaydi. Skanerlangan yoki faqat rasmli PDF fayllarda matn qatlami mavjud emas, shuning uchun ular hali o'girilmasligi mumkin — OCR qo'llab-quvvatlanishi rejalashtirilgan."
           },
           {
             "q": "Fayllarim xavfsiz va maxfiymi?",
-            "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o‘chirib tashlanadi."
+            "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o'chirib tashlanadi."
           },
           {
             "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?",
@@ -2059,7 +2059,7 @@
           },
           {
             "q": "Fayl hajmi chegarasi bormi?",
-            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
             "q": "Qanday format olaman?",
@@ -2139,7 +2139,7 @@
           },
           {
             "title": "Fayl hajmi",
-            "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+            "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
             "title": "Fayllaringiz o'chiriladi",
@@ -2156,21 +2156,21 @@
       "subtitle": "Vektorli PDF fayllarni bir necha soniyada tahrirlanadigan AutoCAD DXF chizmalariga aylantiring — bepul, onlayn va xavfsiz.",
       "uploader": {
         "dropText": "PDF faylni shu yerga tashlang yoki yuklash uchun bosing",
-        "hint": "Maksimal fayl hajmi: 20 MB · Faylingiz xavfsiz qayta ishlanadi",
-        "button": "DXFga o‘girish",
+        "hint": "Maksimal fayl hajmi: 20 MB · Faylingiz xavfsiz qayta ishlanadi",
+        "button": "DXFga o'girish",
         "converting": "PDF aylantirilmoqda…",
         "downloadReady": "Tayyor! DXF chizmangiz tayyor.",
         "download": "DXF yuklab olish",
-        "errorGeneric": "Aylantirish vaqtida xatolik yuz berdi. Iltimos, qaytadan urinib ko‘ring.",
+        "errorGeneric": "Aylantirish vaqtida xatolik yuz berdi. Iltimos, qaytadan urinib ko'ring.",
         "errorFileType": "PDF faylni tanlang.",
-        "errorTooLarge": "Bu fayl juda katta. Maksimal hajmi 20 MB."
+        "errorTooLarge": "Bu fayl juda katta. Maksimal hajmi 20 MB."
       },
       "howTo": {
         "heading": "PDFni AutoCADga qanday qilib bepul aylantirish mumkin",
         "steps": [
           {
             "title": "Yuklash",
-            "text": "O‘girmoqchi bo‘lgan PDF faylingizni tanlang. Uni yuqoridagi katakchaga tortib tashlang yoki qurilmangizdan tanlang."
+            "text": "O'girmoqchi bo'lgan PDF faylingizni tanlang. Uni yuqoridagi katakchaga tortib tashlang yoki qurilmangizdan tanlang."
           },
           {
             "title": "Qayta ishlashni boshlash",
@@ -2178,7 +2178,7 @@
           },
           {
             "title": "Yuklab olish",
-            "text": "Yangi DXF chizmangiz darhol yuklab olishga tayyor bo‘ladi — uni AutoCAD yoki istalgan CAD ilovasida oching. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan o‘chirib tashlanadi."
+            "text": "Yangi DXF chizmangiz darhol yuklab olishga tayyor bo'ladi — uni AutoCAD yoki istalgan CAD ilovasida oching. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan o'chirib tashlanadi."
           }
         ]
       },
@@ -2186,24 +2186,24 @@
         "heading": "Savol-javob",
         "items": [
           {
-            "q": "PDFni AutoCADga qanday o‘tkazaman?",
-            "a": "PDF faylingizni yuqoridagi katakchaga yuklang, «DXFga o‘girish» tugmasini bosing va hosil bo‘lgan DXF faylini yuklab oling. Uni bevosita AutoCAD yoki istalgan CAD dasturida oching. Butun jarayon atigi bir necha soniya vaqt oladi."
+            "q": "PDFni AutoCADga qanday o'tkazaman?",
+            "a": "PDF faylingizni yuqoridagi katakchaga yuklang, «DXFga o'girish» tugmasini bosing va hosil bo'lgan DXF faylini yuklab oling. Uni bevosita AutoCAD yoki istalgan CAD dasturida oching. Butun jarayon atigi bir necha soniya vaqt oladi."
           },
           {
             "q": "DWG yoki DXF faylini olamanmi?",
-            "a": "Siz DXF faylini olasiz. DWG — Autodesk’ning xususiy binar formati, DXF esa AutoCAD va deyarli har bir boshqa CAD dasturi nativ tarzda ochadigan ochiq CAD almashinuv formatidir. Agar kerak bo‘lsa, uni AutoCAD ichidan DWG sifatida qayta saqlashingiz mumkin."
+            "a": "Siz DXF faylini olasiz. DWG — Autodesk'ning xususiy binar formati, DXF esa AutoCAD va deyarli har bir boshqa CAD dasturi nativ tarzda ochadigan ochiq CAD almashinuv formatidir. Agar kerak bo'lsa, uni AutoCAD ichidan DWG sifatida qayta saqlashingiz mumkin."
           },
           {
             "q": "Nima aylantiriladi?",
-            "a": "Vektor geometriyasi — chiziqlar, polichiziqlar, to‘g‘ri to‘rtburchaklar va egri chiziqlar — matn bilan birga dastlabki koordinatalarida joylashtirilgan tahrirlanadigan CAD obyektlariga aylantiriladi. Ranglar, qatlamlar, chiziqlar qalinligi va shtrixlar soddalashtiriladi."
+            "a": "Vektor geometriyasi — chiziqlar, polichiziqlar, to'g'ri to'rtburchaklar va egri chiziqlar — matn bilan birga dastlabki koordinatalarida joylashtirilgan tahrirlanadigan CAD obyektlariga aylantiriladi. Ranglar, qatlamlar, chiziqlar qalinligi va shtrixlar soddalashtiriladi."
           },
           {
-            "q": "Skanerlangan PDF faylni o‘girish mumkinmi?",
-            "a": "Yo‘q. Skanerlangan yoki faqat rasmli PDF fayllar vektor qatlamiga ega bo‘lmagan rastrli rasmlardir, shuning uchun ajratib olish uchun hech narsa yo‘q. Bu vosita CAD yoki dizayn dasturidan eksport qilingan vektorli PDF fayllar bilan ishlaydi."
+            "q": "Skanerlangan PDF faylni o'girish mumkinmi?",
+            "a": "Yo'q. Skanerlangan yoki faqat rasmli PDF fayllar vektor qatlamiga ega bo'lmagan rastrli rasmlardir, shuning uchun ajratib olish uchun hech narsa yo'q. Bu vosita CAD yoki dizayn dasturidan eksport qilingan vektorli PDF fayllar bilan ishlaydi."
           },
           {
             "q": "Fayllarim xavfsiz va maxfiymi?",
-            "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o‘chirib tashlanadi."
+            "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o'chirib tashlanadi."
           },
           {
             "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?",
@@ -2215,7 +2215,7 @@
           },
           {
             "q": "Fayl hajmi chegarasi bormi?",
-            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
             "q": "DXF'ni qaysi CAD ilovalari ochadi?",
@@ -2287,7 +2287,7 @@
           },
           {
             "title": "Fayl hajmi",
-            "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+            "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
             "title": "Fayllaringiz o'chiriladi",
@@ -2299,20 +2299,20 @@
     "rotatePdf": {
       "slug": "rotate-pdf",
       "title": "PDF aylantirish — Bepul onlayn PDF aylantirgich",
-      "metaDescription": "PDF sahifalarini bepul onlayn aylantiring. PDF sahifalarini bir necha soniyada 90, 180 yoki 270 gradusga buring — o‘rnatish va ro‘yxatdan o‘tmasdan. Tez va xavfsiz.",
+      "metaDescription": "PDF sahifalarini bepul onlayn aylantiring. PDF sahifalarini bir necha soniyada 90, 180 yoki 270 gradusga buring — o'rnatish va ro'yxatdan o'tmasdan. Tez va xavfsiz.",
       "h1": "PDFni BEPUL aylantiring",
       "subtitle": "PDF sahifalarini bir necha soniyada 90, 180 yoki 270 gradusga aylantiring — bepul, onlayn va xavfsiz.",
       "paramPlaceholder": "Aylantirish burchagi: 90, 180 yoki 270",
       "uploader": {
         "dropText": "PDF faylni shu yerga tashlang yoki yuklash uchun bosing",
-        "hint": "Maksimal fayl hajmi: 20 MB · Faylingiz xavfsiz qayta ishlanadi",
+        "hint": "Maksimal fayl hajmi: 20 MB · Faylingiz xavfsiz qayta ishlanadi",
         "button": "PDF aylantirish",
         "converting": "PDF aylantirilmoqda…",
         "downloadReady": "Tayyor! Aylantirilgan PDF faylingiz tayyor.",
         "download": "PDF yuklab olish",
-        "errorGeneric": "Sahifalarni o‘chirishda xatolik yuz berdi. Iltimos, qaytadan urinib ko‘ring.",
+        "errorGeneric": "Sahifalarni o'chirishda xatolik yuz berdi. Iltimos, qaytadan urinib ko'ring.",
         "errorFileType": "PDF faylni tanlang.",
-        "errorTooLarge": "Bu fayl juda katta. Maksimal hajmi 20 MB."
+        "errorTooLarge": "Bu fayl juda katta. Maksimal hajmi 20 MB."
       },
       "howTo": {
         "heading": "PDFni qanday qilib bepul aylantirish mumkin",
@@ -2323,11 +2323,11 @@
           },
           {
             "title": "Qayta ishlashni boshlash",
-            "text": "Aylantirish burchagini kiriting — soat yo‘nalishi bo‘yicha 90, 180 yoki 270 gradus — va bepul onlayn vositamiz har bir sahifani bir necha soniyada siz uchun aylantiradi."
+            "text": "Aylantirish burchagini kiriting — soat yo'nalishi bo'yicha 90, 180 yoki 270 gradus — va bepul onlayn vositamiz har bir sahifani bir necha soniyada siz uchun aylantiradi."
           },
           {
             "title": "Yuklab olish",
-            "text": "Yangi PDF fayl darhol yuklab olishga tayyor bo‘ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan o‘chirib tashlanadi."
+            "text": "Yangi PDF fayl darhol yuklab olishga tayyor bo'ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan o'chirib tashlanadi."
           }
         ]
       },
@@ -2340,15 +2340,15 @@
           },
           {
             "q": "Qaysi burchaklardan foydalanishim mumkin?",
-            "a": "Siz soat yo‘nalishi bo‘yicha 90, 180 yoki 270 gradusga aylantirishingiz mumkin. Burchak hujjatning har bir sahifasiga qo‘llaniladi."
+            "a": "Siz soat yo'nalishi bo'yicha 90, 180 yoki 270 gradusga aylantirishingiz mumkin. Burchak hujjatning har bir sahifasiga qo'llaniladi."
           },
           {
             "q": "PDF aylantirgich bepulmi?",
-            "a": "Ha. PDFConvertMe ro‘yxatdan o‘tish, obuna va yashirin to‘lovlarsiz foydalanish uchun mutlaqo bepul."
+            "a": "Ha. PDFConvertMe ro'yxatdan o'tish, obuna va yashirin to'lovlarsiz foydalanish uchun mutlaqo bepul."
           },
           {
             "q": "Fayllarim xavfsiz va maxfiymi?",
-            "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o‘chirib tashlanadi."
+            "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o'chirib tashlanadi."
           },
           {
             "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?",
@@ -2360,7 +2360,7 @@
           },
           {
             "q": "Fayl hajmi chegarasi bormi?",
-            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
             "q": "Har bir sahifani aylantiradimi yoki faqat bittasini?",
@@ -2436,7 +2436,7 @@
           },
           {
             "title": "Fayl hajmi",
-            "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+            "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
             "title": "Fayllaringiz o'chiriladi",
@@ -2448,19 +2448,19 @@
     "flattenPdf": {
       "slug": "flatten-pdf",
       "title": "PDF tekislash — Bepul onlayn PDF tekislagich",
-      "metaDescription": "PDF fayllarni bepul onlayn tekislang. Shakl maydonlari va izohlarni bir necha soniyada sahifa bilan birlashtiring — o‘rnatish va ro‘yxatdan o‘tmasdan.",
+      "metaDescription": "PDF fayllarni bepul onlayn tekislang. Shakl maydonlari va izohlarni bir necha soniyada sahifa bilan birlashtiring — o'rnatish va ro'yxatdan o'tmasdan.",
       "h1": "PDFni BEPUL tekislang",
-      "subtitle": "Shakl maydonlari va izohlarni sahifa bilan birlashtiring, shunda PDFingizni tahrir qilib bo‘lmaydi — bir necha soniyada, bepul, onlayn va xavfsiz.",
+      "subtitle": "Shakl maydonlari va izohlarni sahifa bilan birlashtiring, shunda PDFingizni tahrir qilib bo'lmaydi — bir necha soniyada, bepul, onlayn va xavfsiz.",
       "uploader": {
         "dropText": "PDF faylni shu yerga tashlang yoki yuklash uchun bosing",
-        "hint": "Maksimal fayl hajmi: 20 MB · Faylingiz xavfsiz qayta ishlanadi",
+        "hint": "Maksimal fayl hajmi: 20 MB · Faylingiz xavfsiz qayta ishlanadi",
         "button": "PDF tekislash",
         "converting": "PDF tekislanmoqda…",
         "downloadReady": "Tayyor! Tekislangan PDF faylingiz tayyor.",
         "download": "PDF yuklab olish",
-        "errorGeneric": "Sahifalarni o‘chirishda xatolik yuz berdi. Iltimos, qaytadan urinib ko‘ring.",
+        "errorGeneric": "Sahifalarni o'chirishda xatolik yuz berdi. Iltimos, qaytadan urinib ko'ring.",
         "errorFileType": "PDF faylni tanlang.",
-        "errorTooLarge": "Bu fayl juda katta. Maksimal hajmi 20 MB."
+        "errorTooLarge": "Bu fayl juda katta. Maksimal hajmi 20 MB."
       },
       "howTo": {
         "heading": "PDFni qanday qilib bepul tekislash mumkin",
@@ -2471,11 +2471,11 @@
           },
           {
             "title": "Qayta ishlashni boshlash",
-            "text": "Bepul onlayn vositamiz shakl maydonlarini sahifa mazmuni bilan birlashtiradi, shunda PDF hamma joyda bir xil ko‘rinadi va endi tahrir qilib yoki to‘ldirib bo‘lmaydi."
+            "text": "Bepul onlayn vositamiz shakl maydonlarini sahifa mazmuni bilan birlashtiradi, shunda PDF hamma joyda bir xil ko'rinadi va endi tahrir qilib yoki to'ldirib bo'lmaydi."
           },
           {
             "title": "Yuklab olish",
-            "text": "Yangi PDF fayl darhol yuklab olishga tayyor bo‘ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan o‘chirib tashlanadi."
+            "text": "Yangi PDF fayl darhol yuklab olishga tayyor bo'ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan o'chirib tashlanadi."
           }
         ]
       },
@@ -2484,19 +2484,19 @@
         "items": [
           {
             "q": "PDFni tekislash nima qiladi?",
-            "a": "Tekislash interaktiv shakl maydonlarini sahifaning o‘ziga birlashtiradi, shunda mazmun hamma joyda bir xil ko‘rinadi va endi tahrir qilib yoki to‘ldirib bo‘lmaydi."
+            "a": "Tekislash interaktiv shakl maydonlarini sahifaning o'ziga birlashtiradi, shunda mazmun hamma joyda bir xil ko'rinadi va endi tahrir qilib yoki to'ldirib bo'lmaydi."
           },
           {
-            "q": "To‘ldirilgan shakl ma’lumotlarim saqlanadimi?",
-            "a": "Ha. Hozirda shakl maydonlarida ko‘rsatilgan qiymatlar sahifaga joylashtiriladi, shuning uchun ular ko‘rinib turadi — faqat endi ularni o‘zgartirib bo‘lmaydi."
+            "q": "To'ldirilgan shakl ma'lumotlarim saqlanadimi?",
+            "a": "Ha. Hozirda shakl maydonlarida ko'rsatilgan qiymatlar sahifaga joylashtiriladi, shuning uchun ular ko'rinib turadi — faqat endi ularni o'zgartirib bo'lmaydi."
           },
           {
             "q": "PDF tekislagich bepulmi?",
-            "a": "Ha. PDFConvertMe ro‘yxatdan o‘tish, obuna va yashirin to‘lovlarsiz foydalanish uchun mutlaqo bepul."
+            "a": "Ha. PDFConvertMe ro'yxatdan o'tish, obuna va yashirin to'lovlarsiz foydalanish uchun mutlaqo bepul."
           },
           {
             "q": "Fayllarim xavfsiz va maxfiymi?",
-            "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o‘chirib tashlanadi."
+            "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o'chirib tashlanadi."
           },
           {
             "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?",
@@ -2508,7 +2508,7 @@
           },
           {
             "q": "Fayl hajmi chegarasi bormi?",
-            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
             "q": "Keyin formani yana tahrirlay olamanmi?",
@@ -2580,7 +2580,7 @@
           },
           {
             "title": "Fayl hajmi",
-            "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+            "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
             "title": "Fayllaringiz o'chiriladi",
@@ -2592,20 +2592,20 @@
     "extractPages": {
       "slug": "extract-pages",
       "title": "PDF sahifalarini ajratish — Bepul onlayn PDF sahifa ajratgich",
-      "metaDescription": "PDF'dan sahifalarni bepul onlayn ajratib oling. Faqat kerakli sahifalarni bir necha soniyada qoldiring — o‘rnatish va ro‘yxatdan o‘tmasdan. Tez va xavfsiz.",
+      "metaDescription": "PDF'dan sahifalarni bepul onlayn ajratib oling. Faqat kerakli sahifalarni bir necha soniyada qoldiring — o'rnatish va ro'yxatdan o'tmasdan. Tez va xavfsiz.",
       "h1": "PDF sahifalarini BEPUL ajrating",
       "subtitle": "PDF hujjatidan faqat siz tanlagan sahifalarni bir necha soniyada qoldiring — bepul, onlayn va xavfsiz.",
       "paramPlaceholder": "Qoldiriladigan sahifalar, masalan 1, 4, 8-10",
       "uploader": {
         "dropText": "PDF faylni shu yerga tashlang yoki yuklash uchun bosing",
-        "hint": "Maksimal fayl hajmi: 20 MB · Faylingiz xavfsiz qayta ishlanadi",
+        "hint": "Maksimal fayl hajmi: 20 MB · Faylingiz xavfsiz qayta ishlanadi",
         "button": "Sahifalarni ajratish",
         "converting": "Sahifalar ajratilmoqda…",
         "downloadReady": "Tayyor! Tahrirlangan PDF faylingiz tayyor.",
         "download": "PDF yuklab olish",
-        "errorGeneric": "Sahifalarni o‘chirishda xatolik yuz berdi. Iltimos, qaytadan urinib ko‘ring.",
+        "errorGeneric": "Sahifalarni o'chirishda xatolik yuz berdi. Iltimos, qaytadan urinib ko'ring.",
         "errorFileType": "PDF faylni tanlang.",
-        "errorTooLarge": "Bu fayl juda katta. Maksimal hajmi 20 MB."
+        "errorTooLarge": "Bu fayl juda katta. Maksimal hajmi 20 MB."
       },
       "howTo": {
         "heading": "PDF'dan sahifalarni qanday qilib bepul ajratish mumkin",
@@ -2616,11 +2616,11 @@
           },
           {
             "title": "Sahifalarni tanlash",
-            "text": "Qoldirmoqchi bo‘lgan sahifalarni yozing — alohida sahifalar ham, oraliqlar ham ishlaydi, masalan 1, 4, 8-10."
+            "text": "Qoldirmoqchi bo'lgan sahifalarni yozing — alohida sahifalar ham, oraliqlar ham ishlaydi, masalan 1, 4, 8-10."
           },
           {
             "title": "Yuklab olish",
-            "text": "Faqat o‘sha sahifalardan iborat yangi PDF darhol yuklab olishga tayyor bo‘ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan o‘chirib tashlanadi."
+            "text": "Faqat o'sha sahifalardan iborat yangi PDF darhol yuklab olishga tayyor bo'ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan o'chirib tashlanadi."
           }
         ]
       },
@@ -2632,16 +2632,16 @@
             "a": "PDF faylingizni yuklang, qoldiriladigan sahifalarni kiriting (masalan, 1, 4, 8-10), «Sahifalarni ajratish» tugmasini bosing va yangi PDF faylni yuklab oling. Butun jarayon atigi bir necha soniya vaqt oladi."
           },
           {
-            "q": "Sahifalarni qanday ko‘rsatish mumkin?",
+            "q": "Sahifalarni qanday ko'rsatish mumkin?",
             "a": "Vergul bilan ajratilgan 1 raqamli sahifa raqamlaridan foydalaning. Siz bitta sahifa va oraliqlarni aralashtirishingiz mumkin, masalan: 1, 4, 8-10."
           },
           {
             "q": "PDF sahifa ajratgich bepulmi?",
-            "a": "Ha. PDFConvertMe ro‘yxatdan o‘tish, obuna va yashirin to‘lovlarsiz foydalanish uchun mutlaqo bepul."
+            "a": "Ha. PDFConvertMe ro'yxatdan o'tish, obuna va yashirin to'lovlarsiz foydalanish uchun mutlaqo bepul."
           },
           {
             "q": "Fayllarim xavfsiz va maxfiymi?",
-            "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o‘chirib tashlanadi."
+            "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o'chirib tashlanadi."
           },
           {
             "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?",
@@ -2653,7 +2653,7 @@
           },
           {
             "q": "Fayl hajmi chegarasi bormi?",
-            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
             "q": "Agar sahifalarni o'chirmoqchi bo'lsam-chi?",
@@ -2725,7 +2725,7 @@
           },
           {
             "title": "Fayl hajmi",
-            "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+            "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
             "title": "Fayllaringiz o'chiriladi",
@@ -2737,23 +2737,23 @@
     "watermarkPdf": {
       "slug": "watermark-pdf",
       "title": "PDF suv belgisi — Bepul onlayn PDF suv belgisi vositasi",
-      "metaDescription": "PDF'ga bepul onlayn suv belgisini qo‘shing. MAXFIY kabi matnni bir necha soniyada har bir sahifaga qo‘ying — o‘rnatish va ro‘yxatdan o‘tmasdan. Tez va xavfsiz.",
-      "h1": "PDF'ga BEPUL suv belgisi qo‘shing",
-      "subtitle": "PDF'ning har bir sahifasiga bir necha soniyada diagonal matnli suv belgisini qo‘ying — bepul, onlayn va xavfsiz.",
+      "metaDescription": "PDF'ga bepul onlayn suv belgisini qo'shing. MAXFIY kabi matnni bir necha soniyada har bir sahifaga qo'ying — o'rnatish va ro'yxatdan o'tmasdan. Tez va xavfsiz.",
+      "h1": "PDF'ga BEPUL suv belgisi qo'shing",
+      "subtitle": "PDF'ning har bir sahifasiga bir necha soniyada diagonal matnli suv belgisini qo'ying — bepul, onlayn va xavfsiz.",
       "paramPlaceholder": "Suv belgisi matni, masalan MAXFIY",
       "uploader": {
         "dropText": "PDF faylni shu yerga tashlang yoki yuklash uchun bosing",
-        "hint": "Maksimal fayl hajmi: 20 MB · Faylingiz xavfsiz qayta ishlanadi",
-        "button": "Suv belgisi qo‘shish",
-        "converting": "Suv belgisi qo‘shilmoqda…",
+        "hint": "Maksimal fayl hajmi: 20 MB · Faylingiz xavfsiz qayta ishlanadi",
+        "button": "Suv belgisi qo'shish",
+        "converting": "Suv belgisi qo'shilmoqda…",
         "downloadReady": "Tayyor! Suv belgili PDF faylingiz tayyor.",
         "download": "PDF yuklab olish",
-        "errorGeneric": "Sahifalarni o‘chirishda xatolik yuz berdi. Iltimos, qaytadan urinib ko‘ring.",
+        "errorGeneric": "Sahifalarni o'chirishda xatolik yuz berdi. Iltimos, qaytadan urinib ko'ring.",
         "errorFileType": "PDF faylni tanlang.",
-        "errorTooLarge": "Bu fayl juda katta. Maksimal hajmi 20 MB."
+        "errorTooLarge": "Bu fayl juda katta. Maksimal hajmi 20 MB."
       },
       "howTo": {
-        "heading": "PDF'ga suv belgisini qanday qilib bepul qo‘shish mumkin",
+        "heading": "PDF'ga suv belgisini qanday qilib bepul qo'shish mumkin",
         "steps": [
           {
             "title": "Yuklash",
@@ -2761,11 +2761,11 @@
           },
           {
             "title": "Matnni kiriting",
-            "text": "O‘zingiz xohlagan suv belgisi matnini yozing, masalan ismingizni, sanani yoki MAXFIY."
+            "text": "O'zingiz xohlagan suv belgisi matnini yozing, masalan ismingizni, sanani yoki MAXFIY."
           },
           {
             "title": "Yuklab olish",
-            "text": "Suv belgili PDF faylingiz darhol yuklab olishga tayyor bo‘ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan o‘chirib tashlanadi."
+            "text": "Suv belgili PDF faylingiz darhol yuklab olishga tayyor bo'ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan o'chirib tashlanadi."
           }
         ]
       },
@@ -2773,20 +2773,20 @@
         "heading": "Savol-javob",
         "items": [
           {
-            "q": "PDF'ga suv belgisini qanday qo‘shaman?",
-            "a": "PDF faylingizni yuklang, suv belgisi matnini yozing, «Suv belgisi qo‘shish» tugmasini bosing va suv belgili PDF faylni yuklab oling. Butun jarayon atigi bir necha soniya vaqt oladi."
+            "q": "PDF'ga suv belgisini qanday qo'shaman?",
+            "a": "PDF faylingizni yuklang, suv belgisi matnini yozing, «Suv belgisi qo'shish» tugmasini bosing va suv belgili PDF faylni yuklab oling. Butun jarayon atigi bir necha soniya vaqt oladi."
           },
           {
-            "q": "Suv belgisi qayerda ko‘rinadi?",
-            "a": "Matn har bir sahifaning markaziga diagonal ravishda, och kulrang va yarim shaffof qilib joylashtiriladi, shuning uchun ostidagi tarkib o‘qilishi mumkin bo‘lib qoladi."
+            "q": "Suv belgisi qayerda ko'rinadi?",
+            "a": "Matn har bir sahifaning markaziga diagonal ravishda, och kulrang va yarim shaffof qilib joylashtiriladi, shuning uchun ostidagi tarkib o'qilishi mumkin bo'lib qoladi."
           },
           {
             "q": "PDF suv belgisi vositasi bepulmi?",
-            "a": "Ha. PDFConvertMe ro‘yxatdan o‘tish, obuna va yashirin to‘lovlarsiz foydalanish uchun mutlaqo bepul."
+            "a": "Ha. PDFConvertMe ro'yxatdan o'tish, obuna va yashirin to'lovlarsiz foydalanish uchun mutlaqo bepul."
           },
           {
             "q": "Fayllarim xavfsiz va maxfiymi?",
-            "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o‘chirib tashlanadi."
+            "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o'chirib tashlanadi."
           },
           {
             "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?",
@@ -2798,7 +2798,7 @@
           },
           {
             "q": "Fayl hajmi chegarasi bormi?",
-            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
             "q": "Suv belgisi matnini tanlay olamanmi?",
@@ -2874,7 +2874,7 @@
           },
           {
             "title": "Fayl hajmi",
-            "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+            "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
             "title": "Fayllaringiz o'chiriladi",
@@ -2885,23 +2885,23 @@
     },
     "addPageNumbers": {
       "slug": "add-page-numbers",
-      "title": "PDF'ga sahifa raqamlari qo‘shish — Bepul onlayn vosita",
-      "metaDescription": "PDF'ga bepul onlayn sahifa raqamlarini qo‘shing. Har bir sahifani bir necha soniyada raqamlang — o‘rnatish va ro‘yxatdan o‘tmasdan. Tez va xavfsiz.",
-      "h1": "PDF'ga BEPUL sahifa raqamlari qo‘shing",
-      "subtitle": "PDF'ning har bir sahifasi pastiga bir necha soniyada sahifa raqamini qo‘shing — bepul, onlayn va xavfsiz.",
+      "title": "PDF'ga sahifa raqamlari qo'shish — Bepul onlayn vosita",
+      "metaDescription": "PDF'ga bepul onlayn sahifa raqamlarini qo'shing. Har bir sahifani bir necha soniyada raqamlang — o'rnatish va ro'yxatdan o'tmasdan. Tez va xavfsiz.",
+      "h1": "PDF'ga BEPUL sahifa raqamlari qo'shing",
+      "subtitle": "PDF'ning har bir sahifasi pastiga bir necha soniyada sahifa raqamini qo'shing — bepul, onlayn va xavfsiz.",
       "uploader": {
         "dropText": "PDF faylni shu yerga tashlang yoki yuklash uchun bosing",
-        "hint": "Maksimal fayl hajmi: 20 MB · Faylingiz xavfsiz qayta ishlanadi",
-        "button": "Sahifa raqamlari qo‘shish",
-        "converting": "Sahifa raqamlari qo‘shilmoqda…",
+        "hint": "Maksimal fayl hajmi: 20 MB · Faylingiz xavfsiz qayta ishlanadi",
+        "button": "Sahifa raqamlari qo'shish",
+        "converting": "Sahifa raqamlari qo'shilmoqda…",
         "downloadReady": "Tayyor! Raqamlangan PDF faylingiz tayyor.",
         "download": "PDF yuklab olish",
-        "errorGeneric": "Sahifalarni o‘chirishda xatolik yuz berdi. Iltimos, qaytadan urinib ko‘ring.",
+        "errorGeneric": "Sahifalarni o'chirishda xatolik yuz berdi. Iltimos, qaytadan urinib ko'ring.",
         "errorFileType": "PDF faylni tanlang.",
-        "errorTooLarge": "Bu fayl juda katta. Maksimal hajmi 20 MB."
+        "errorTooLarge": "Bu fayl juda katta. Maksimal hajmi 20 MB."
       },
       "howTo": {
-        "heading": "PDF'ga sahifa raqamlarini qanday qilib bepul qo‘shish mumkin",
+        "heading": "PDF'ga sahifa raqamlarini qanday qilib bepul qo'shish mumkin",
         "steps": [
           {
             "title": "Yuklash",
@@ -2909,11 +2909,11 @@
           },
           {
             "title": "Qayta ishlashni boshlash",
-            "text": "Bizning bepul onlayn vositamiz bir necha soniyada har bir sahifaning pastki qismiga markazlashtirilgan sahifa raqamini qo‘shadi."
+            "text": "Bizning bepul onlayn vositamiz bir necha soniyada har bir sahifaning pastki qismiga markazlashtirilgan sahifa raqamini qo'shadi."
           },
           {
             "title": "Yuklab olish",
-            "text": "Raqamlangan PDF faylingiz darhol yuklab olishga tayyor bo‘ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan o‘chirib tashlanadi."
+            "text": "Raqamlangan PDF faylingiz darhol yuklab olishga tayyor bo'ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan o'chirib tashlanadi."
           }
         ]
       },
@@ -2921,20 +2921,20 @@
         "heading": "Savol-javob",
         "items": [
           {
-            "q": "PDF'ga sahifa raqamlarini qanday qo‘shaman?",
-            "a": "PDF faylingizni yuklang, «Sahifa raqamlari qo‘shish» tugmasini bosing va raqamlangan PDF faylni yuklab oling. Butun jarayon atigi bir necha soniya vaqt oladi."
+            "q": "PDF'ga sahifa raqamlarini qanday qo'shaman?",
+            "a": "PDF faylingizni yuklang, «Sahifa raqamlari qo'shish» tugmasini bosing va raqamlangan PDF faylni yuklab oling. Butun jarayon atigi bir necha soniya vaqt oladi."
           },
           {
             "q": "Sahifa raqamlari qayerga joylashtiriladi?",
-            "a": "Har bir sahifa pastki qismida markazlashtirilgan raqam oladi, u sahifaning umumiy sondan o‘rni sifatida ko‘rsatiladi (masalan, 3 / 12)."
+            "a": "Har bir sahifa pastki qismida markazlashtirilgan raqam oladi, u sahifaning umumiy sondan o'rni sifatida ko'rsatiladi (masalan, 3 / 12)."
           },
           {
             "q": "Sahifa raqamlash vositasi bepulmi?",
-            "a": "Ha. PDFConvertMe ro‘yxatdan o‘tish, obuna va yashirin to‘lovlarsiz foydalanish uchun mutlaqo bepul."
+            "a": "Ha. PDFConvertMe ro'yxatdan o'tish, obuna va yashirin to'lovlarsiz foydalanish uchun mutlaqo bepul."
           },
           {
             "q": "Fayllarim xavfsiz va maxfiymi?",
-            "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o‘chirib tashlanadi."
+            "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o'chirib tashlanadi."
           },
           {
             "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?",
@@ -2946,7 +2946,7 @@
           },
           {
             "q": "Fayl hajmi chegarasi bormi?",
-            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
             "q": "Sahifa raqamlari qanday ko'rinadi?",
@@ -3022,7 +3022,7 @@
           },
           {
             "title": "Fayl hajmi",
-            "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+            "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
             "title": "Fayllaringiz o'chiriladi",
@@ -3039,14 +3039,14 @@
       "subtitle": "PDF'ingizning har bir sahifasini bir necha soniyada yuqori sifatli JPG rasmiga aylantiring: bepul, onlayn va xavfsiz.",
       "uploader": {
         "dropText": "PDF faylni shu yerga tashlang yoki yuklash uchun bosing",
-        "hint": "Maksimal fayl hajmi: 20 MB · Faylingiz xavfsiz qayta ishlanadi",
+        "hint": "Maksimal fayl hajmi: 20 MB · Faylingiz xavfsiz qayta ishlanadi",
         "button": "JPG'ga aylantirish",
         "converting": "PDF'ingiz JPG'ga aylantirilmoqda…",
         "downloadReady": "Tayyor! JPG rasmlaringiz (ZIP) tayyor.",
         "download": "ZIP yuklab olish",
         "errorGeneric": "Xatolik yuz berdi. Qayta urinib ko'ring.",
         "errorFileType": "PDF faylni tanlang.",
-        "errorTooLarge": "Bu fayl juda katta. Maksimal hajmi 20 MB."
+        "errorTooLarge": "Bu fayl juda katta. Maksimal hajmi 20 MB."
       },
       "howTo": {
         "heading": "PDF'ni JPG'ga bepul qanday aylantirish mumkin",
@@ -3098,7 +3098,7 @@
           },
           {
             "q": "Fayl hajmi chegarasi bormi?",
-            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           }
         ]
       },
@@ -3166,7 +3166,7 @@
           },
           {
             "title": "Fayl hajmi",
-            "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+            "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
             "title": "Fayllaringiz o'chiriladi",
@@ -3183,14 +3183,14 @@
       "subtitle": "PDF'ingizning har bir sahifasini bir necha soniyada aniq, yo'qotishsiz PNG rasmiga aylantiring: bepul, onlayn va xavfsiz.",
       "uploader": {
         "dropText": "PDF faylni shu yerga tashlang yoki yuklash uchun bosing",
-        "hint": "Maksimal fayl hajmi: 20 MB · Faylingiz xavfsiz qayta ishlanadi",
+        "hint": "Maksimal fayl hajmi: 20 MB · Faylingiz xavfsiz qayta ishlanadi",
         "button": "PNG'ga aylantirish",
         "converting": "PDF'ingiz PNG'ga aylantirilmoqda…",
         "downloadReady": "Tayyor! PNG rasmlaringiz (ZIP) tayyor.",
         "download": "ZIP yuklab olish",
         "errorGeneric": "Xatolik yuz berdi. Qayta urinib ko'ring.",
         "errorFileType": "PDF faylni tanlang.",
-        "errorTooLarge": "Bu fayl juda katta. Maksimal hajmi 20 MB."
+        "errorTooLarge": "Bu fayl juda katta. Maksimal hajmi 20 MB."
       },
       "howTo": {
         "heading": "PDF'ni PNG'ga bepul qanday aylantirish mumkin",
@@ -3242,7 +3242,7 @@
           },
           {
             "q": "Fayl hajmi chegarasi bormi?",
-            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           }
         ]
       },
@@ -3310,7 +3310,7 @@
           },
           {
             "title": "Fayl hajmi",
-            "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+            "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
             "title": "Fayllaringiz o'chiriladi",
@@ -3327,14 +3327,14 @@
       "subtitle": "PDF'ga joylangan asl foto va grafikani bir necha soniyada chiqaring: bepul, onlayn va xavfsiz.",
       "uploader": {
         "dropText": "PDF faylni shu yerga tashlang yoki yuklash uchun bosing",
-        "hint": "Maksimal fayl hajmi: 20 MB · Faylingiz xavfsiz qayta ishlanadi",
+        "hint": "Maksimal fayl hajmi: 20 MB · Faylingiz xavfsiz qayta ishlanadi",
         "button": "Rasmlarni chiqarish",
         "converting": "Rasmlar chiqarilmoqda…",
         "downloadReady": "Tayyor! Chiqarilgan rasmlaringiz (ZIP) tayyor.",
         "download": "ZIP yuklab olish",
         "errorGeneric": "Xatolik yuz berdi. Qayta urinib ko'ring.",
         "errorFileType": "PDF faylni tanlang.",
-        "errorTooLarge": "Bu fayl juda katta. Maksimal hajmi 20 MB."
+        "errorTooLarge": "Bu fayl juda katta. Maksimal hajmi 20 MB."
       },
       "howTo": {
         "heading": "PDF'dan rasmlarni bepul qanday chiqarish mumkin",
@@ -3386,7 +3386,7 @@
           },
           {
             "q": "Fayl hajmi chegarasi bormi?",
-            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           }
         ]
       },
@@ -3454,7 +3454,7 @@
           },
           {
             "title": "Fayl hajmi",
-            "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+            "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
             "title": "Fayllaringiz o'chiriladi",
@@ -3472,14 +3472,14 @@
       "paramPlaceholder": "Parol tanlang",
       "uploader": {
         "dropText": "PDF faylni shu yerga tashlang yoki yuklash uchun bosing",
-        "hint": "Maksimal fayl hajmi: 20 MB · Faylingiz xavfsiz qayta ishlanadi",
+        "hint": "Maksimal fayl hajmi: 20 MB · Faylingiz xavfsiz qayta ishlanadi",
         "button": "PDF'ni himoyalash",
         "converting": "PDF'ingiz himoyalanmoqda…",
         "downloadReady": "Tayyor! Parol bilan himoyalangan PDF'ingiz tayyor.",
         "download": "PDF yuklab olish",
         "errorGeneric": "Xatolik yuz berdi. Qayta urinib ko'ring.",
         "errorFileType": "PDF faylni tanlang.",
-        "errorTooLarge": "Bu fayl juda katta. Maksimal hajmi 20 MB."
+        "errorTooLarge": "Bu fayl juda katta. Maksimal hajmi 20 MB."
       },
       "howTo": {
         "heading": "PDF'ni bepul parol bilan qanday himoyalash mumkin",
@@ -3531,7 +3531,7 @@
           },
           {
             "q": "Fayl hajmi chegarasi bormi?",
-            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           }
         ]
       },
@@ -3599,7 +3599,7 @@
           },
           {
             "title": "Fayl hajmi",
-            "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+            "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
             "title": "Fayllaringiz o'chiriladi",
@@ -3617,14 +3617,14 @@
       "paramPlaceholder": "PDF parolini kiriting",
       "uploader": {
         "dropText": "PDF faylni shu yerga tashlang yoki yuklash uchun bosing",
-        "hint": "Maksimal fayl hajmi: 20 MB · Faylingiz xavfsiz qayta ishlanadi",
+        "hint": "Maksimal fayl hajmi: 20 MB · Faylingiz xavfsiz qayta ishlanadi",
         "button": "PDF qulfini ochish",
         "converting": "PDF'ingiz qulfi ochilmoqda…",
         "downloadReady": "Tayyor! Qulfi ochilgan PDF'ingiz tayyor.",
         "download": "PDF yuklab olish",
         "errorGeneric": "Xatolik yuz berdi. Qayta urinib ko'ring.",
         "errorFileType": "PDF faylni tanlang.",
-        "errorTooLarge": "Bu fayl juda katta. Maksimal hajmi 20 MB."
+        "errorTooLarge": "Bu fayl juda katta. Maksimal hajmi 20 MB."
       },
       "howTo": {
         "heading": "PDF qulfini bepul qanday ochish mumkin",
@@ -3676,7 +3676,7 @@
           },
           {
             "q": "Fayl hajmi chegarasi bormi?",
-            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           }
         ]
       },
@@ -3744,7 +3744,7 @@
           },
           {
             "title": "Fayl hajmi",
-            "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+            "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
             "title": "Fayllaringiz o'chiriladi",
@@ -3761,14 +3761,14 @@
       "subtitle": "Yuklash shakllari va elektron pochta uchun PDF hajmini sifatni imkon qadar saqlab 100 KB gacha kamaytiring.",
       "uploader": {
         "dropText": "PDF faylni shu yerga tashlang yoki yuklash uchun bosing",
-        "hint": "Maksimal fayl hajmi: 20 MB · Faylingiz xavfsiz qayta ishlanadi",
+        "hint": "Maksimal fayl hajmi: 20 MB · Faylingiz xavfsiz qayta ishlanadi",
         "button": "PDF faylni siqish",
         "converting": "PDF faylingiz siqilmoqda…",
         "downloadReady": "Tayyor! Siqilgan PDF faylingiz tayyor.",
         "download": "PDF yuklab olish",
-        "errorGeneric": "Siqish vaqtida xatolik yuz berdi. Iltimos, qaytadan urinib ko‘ring.",
+        "errorGeneric": "Siqish vaqtida xatolik yuz berdi. Iltimos, qaytadan urinib ko'ring.",
         "errorFileType": "PDF faylni tanlang.",
-        "errorTooLarge": "Bu fayl juda katta. Maksimal hajmi 20 MB.",
+        "errorTooLarge": "Bu fayl juda katta. Maksimal hajmi 20 MB.",
         "missed": "Bundan ortiq kichraytira olmadik, lekin fayl hali ham 100 KB dan katta. Sahifalarni o'chirib yoki PDF'ni bo'lib ko'ring."
       },
       "howTo": {
@@ -3784,7 +3784,7 @@
           },
           {
             "title": "Yuklab olish",
-            "text": "Kichikroq PDF fayl darhol yuklab olishga tayyor bo‘ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan o‘chirib tashlanadi."
+            "text": "Kichikroq PDF fayl darhol yuklab olishga tayyor bo'ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan o'chirib tashlanadi."
           }
         ]
       },
@@ -3801,7 +3801,7 @@
           },
           {
             "title": "Fayl hajmi",
-            "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+            "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
             "title": "Fayllaringiz o'chiriladi",
@@ -3830,15 +3830,15 @@
           },
           {
             "q": "PDF kompressori bepulmi?",
-            "a": "Ha. PDFConvertMe ro‘yxatdan o‘tish, obuna va yashirin to‘lovlarsiz foydalanish uchun mutlaqo bepul."
+            "a": "Ha. PDFConvertMe ro'yxatdan o'tish, obuna va yashirin to'lovlarsiz foydalanish uchun mutlaqo bepul."
           },
           {
             "q": "Fayllarim xavfsiz va maxfiymi?",
-            "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o‘chirib tashlanadi."
+            "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o'chirib tashlanadi."
           },
           {
             "q": "Fayl hajmi chegarasi bormi?",
-            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
             "q": "Siqish asl faylimni o'zgartiradimi?",
@@ -3855,14 +3855,14 @@
       "subtitle": "Yuklash shakllari va elektron pochta uchun PDF hajmini sifatni imkon qadar saqlab 200 KB gacha kamaytiring.",
       "uploader": {
         "dropText": "PDF faylni shu yerga tashlang yoki yuklash uchun bosing",
-        "hint": "Maksimal fayl hajmi: 20 MB · Faylingiz xavfsiz qayta ishlanadi",
+        "hint": "Maksimal fayl hajmi: 20 MB · Faylingiz xavfsiz qayta ishlanadi",
         "button": "PDF faylni siqish",
         "converting": "PDF faylingiz siqilmoqda…",
         "downloadReady": "Tayyor! Siqilgan PDF faylingiz tayyor.",
         "download": "PDF yuklab olish",
-        "errorGeneric": "Siqish vaqtida xatolik yuz berdi. Iltimos, qaytadan urinib ko‘ring.",
+        "errorGeneric": "Siqish vaqtida xatolik yuz berdi. Iltimos, qaytadan urinib ko'ring.",
         "errorFileType": "PDF faylni tanlang.",
-        "errorTooLarge": "Bu fayl juda katta. Maksimal hajmi 20 MB.",
+        "errorTooLarge": "Bu fayl juda katta. Maksimal hajmi 20 MB.",
         "missed": "Bundan ortiq kichraytira olmadik, lekin fayl hali ham 200 KB dan katta. Sahifalarni o'chirib yoki PDF'ni bo'lib ko'ring."
       },
       "howTo": {
@@ -3878,7 +3878,7 @@
           },
           {
             "title": "Yuklab olish",
-            "text": "Kichikroq PDF fayl darhol yuklab olishga tayyor bo‘ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan o‘chirib tashlanadi."
+            "text": "Kichikroq PDF fayl darhol yuklab olishga tayyor bo'ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan o'chirib tashlanadi."
           }
         ]
       },
@@ -3887,7 +3887,7 @@
         "items": [
           {
             "title": "200 KB qachon tanlanadi",
-            "text": "Rezyume, diplom yoki imzolangan shakl kabi bir-ikki sahifa uchun eng mos. Shakl ruxsat bersa, 100 KB o'rniga shuni tanlang."
+            "text": "Rezyume, diplom yoki imzolangan shakl kabi bir-ikki sahifa uchun eng mos. Shakl ruxsat bersa, 100 KB o'rniga shuni tanlang."
           },
           {
             "title": "Fayl allaqachon kichikmi?",
@@ -3895,7 +3895,7 @@
           },
           {
             "title": "Fayl hajmi",
-            "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+            "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
             "title": "Fayllaringiz o'chiriladi",
@@ -3924,15 +3924,15 @@
           },
           {
             "q": "PDF kompressori bepulmi?",
-            "a": "Ha. PDFConvertMe ro‘yxatdan o‘tish, obuna va yashirin to‘lovlarsiz foydalanish uchun mutlaqo bepul."
+            "a": "Ha. PDFConvertMe ro'yxatdan o'tish, obuna va yashirin to'lovlarsiz foydalanish uchun mutlaqo bepul."
           },
           {
             "q": "Fayllarim xavfsiz va maxfiymi?",
-            "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o‘chirib tashlanadi."
+            "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o'chirib tashlanadi."
           },
           {
             "q": "Fayl hajmi chegarasi bormi?",
-            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
             "q": "Siqish asl faylimni o'zgartiradimi?",
@@ -3949,14 +3949,14 @@
       "subtitle": "Yuklash shakllari va elektron pochta uchun PDF hajmini sifatni imkon qadar saqlab 1 MB gacha kamaytiring.",
       "uploader": {
         "dropText": "PDF faylni shu yerga tashlang yoki yuklash uchun bosing",
-        "hint": "Maksimal fayl hajmi: 20 MB · Faylingiz xavfsiz qayta ishlanadi",
+        "hint": "Maksimal fayl hajmi: 20 MB · Faylingiz xavfsiz qayta ishlanadi",
         "button": "PDF faylni siqish",
         "converting": "PDF faylingiz siqilmoqda…",
         "downloadReady": "Tayyor! Siqilgan PDF faylingiz tayyor.",
         "download": "PDF yuklab olish",
-        "errorGeneric": "Siqish vaqtida xatolik yuz berdi. Iltimos, qaytadan urinib ko‘ring.",
+        "errorGeneric": "Siqish vaqtida xatolik yuz berdi. Iltimos, qaytadan urinib ko'ring.",
         "errorFileType": "PDF faylni tanlang.",
-        "errorTooLarge": "Bu fayl juda katta. Maksimal hajmi 20 MB.",
+        "errorTooLarge": "Bu fayl juda katta. Maksimal hajmi 20 MB.",
         "missed": "Bundan ortiq kichraytira olmadik, lekin fayl hali ham 1 MB dan katta. Sahifalarni o'chirib yoki PDF'ni bo'lib ko'ring."
       },
       "howTo": {
@@ -3972,7 +3972,7 @@
           },
           {
             "title": "Yuklab olish",
-            "text": "Kichikroq PDF fayl darhol yuklab olishga tayyor bo‘ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan o‘chirib tashlanadi."
+            "text": "Kichikroq PDF fayl darhol yuklab olishga tayyor bo'ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan o'chirib tashlanadi."
           }
         ]
       },
@@ -3989,7 +3989,7 @@
           },
           {
             "title": "Fayl hajmi",
-            "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+            "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
             "title": "Fayllaringiz o'chiriladi",
@@ -4018,15 +4018,15 @@
           },
           {
             "q": "PDF kompressori bepulmi?",
-            "a": "Ha. PDFConvertMe ro‘yxatdan o‘tish, obuna va yashirin to‘lovlarsiz foydalanish uchun mutlaqo bepul."
+            "a": "Ha. PDFConvertMe ro'yxatdan o'tish, obuna va yashirin to'lovlarsiz foydalanish uchun mutlaqo bepul."
           },
           {
             "q": "Fayllarim xavfsiz va maxfiymi?",
-            "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o‘chirib tashlanadi."
+            "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o'chirib tashlanadi."
           },
           {
             "q": "Fayl hajmi chegarasi bormi?",
-            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
+            "a": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
             "q": "Siqish asl faylimni o'zgartiradimi?",
