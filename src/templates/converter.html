@@ -9,6 +9,7 @@
   {{header}}
 
   <main class="container">
+    <div class="stage stage--{{category}}">
     <nav class="breadcrumb" aria-label="Breadcrumb">
       <a href="{{homeHref}}">{{navHome}}</a>
       <span class="breadcrumb-sep" aria-hidden="true">›</span>
@@ -16,6 +17,7 @@
     </nav>
 
     <section class="hero">
+      {{toolIcon}}
       <h1>{{h1}}</h1>
       <p class="subtitle">{{subtitle}}</p>
     </section>
@@ -35,7 +37,7 @@
             data-msg-min="{{uploaderErrorMin}}"
             data-msg-another="{{uploaderConvertAnother}}"{{targetAttrs}}>
         <label id="dropZone" class="drop-zone" for="fileInput">
-          <span class="drop-icon" aria-hidden="true">⬆️</span>
+          <span class="drop-icon">{{dropIcon}}</span>
           <span class="drop-text">{{uploaderDropText}}</span>
           <span class="drop-hint">{{uploaderHint}}</span>
           <input id="fileInput" type="file" accept="{{inputAccept}}"{{fileMultiple}} hidden />
@@ -53,6 +55,7 @@
     </section>
 
     {{sizeLinks}}
+    </div>
 
     <section class="how-to">
       <h2>{{howToHeading}}</h2>

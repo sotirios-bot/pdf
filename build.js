@@ -116,6 +116,10 @@ const footerTpl = read(path.join(SRC, "partials", "footer.html"));
 const allLocales = config.locales.map((l) => loadLocale(l));
 const defaultT = allLocales.find((l) => l.lang === config.defaultLocale);
 const getLocale = (code) => allLocales.find((l) => l.lang === code);
+// Icon tile on cards. File-type icons (XLS, DOC...) are drawn large, without a
+// tile, so their label stays readable.
+const iconTile = (id, extra = "") =>
+  `<span class="tool-icon tool-icon--${categoryOf(id)}${/^(pdfTo|compressTo|\w+ToPdf$)/.test(id) ? " tool-icon--file" : ""}${extra}">${icon(id)}</span>`;
 // URL of a tool page in a given locale, falling back to the default locale
 // when that language doesn't have the page.
 function toolHref(locale, pageId) {
@@ -128,7 +132,9 @@ function toolHref(locale, pageId) {
 // All converter pages, in config order, and the ones listed in menus.
 const toolPages = config.pages.filter((p) => p.type === "converter");
 const menuPages = toolPages.filter((p) => p.inMenus !== false);
-const toolIcons = { pdfToExcel: "📊", pdfToWord: "📝", pdfToPpt: "📽️", jpgToPdf: "🖼️", pngToPdf: "🖼️", mdToPdf: "📑", textToPdf: "📄", pdfToText: "🔤", pdfToAutocad: "📐", mergePdf: "🔗", splitPdf: "✂️", deletePdfPages: "🗑️", compressPdf: "🗜️", compressTo100kb: "🗜️", compressTo200kb: "🗜️", compressTo1mb: "🗜️", rotatePdf: "🔄", flattenPdf: "📃", extractPages: "🔖", watermarkPdf: "💧", addPageNumbers: "#️⃣", pdfToJpg: "🖼️", pdfToPng: "🖼️", extractImages: "🏞️", protectPdf: "🔒", unlockPdf: "🔓" };
+// Icons live in one cached sprite, src/assets/icons.svg; tools use their page id.
+const iconsHref = `/assets/icons.svg?v=${crypto.createHash("md5").update(read(path.join(SRC, "assets", "icons.svg"))).digest("hex").slice(0, 8)}`;
+const icon = (id) => `<svg class="ico" aria-hidden="true"><use href="${iconsHref}#${id}"/></svg>`;
 // Category of a tool id ("convert" | "edit" | "security"), used to colour-code icon tiles.
 const categoryOf = (id) => { const c = config.pages.find((p) => p.id === id); return (c && c.category) || "convert"; };
 
@@ -162,7 +168,7 @@ function navLinksFor(locale, t, category) {
     .filter((p) => (p.category || "convert") === category && pageLocales(p).includes(locale))
     .map(
       (p) =>
-        `<a href="${urlPath(locale, getLocale(locale).pages[p.id].slug || "")}"><span class="mega-ico" aria-hidden="true">${toolIcons[p.id] || "📄"}</span>${t.nav[p.id]}</a>`
+        `<a href="${urlPath(locale, getLocale(locale).pages[p.id].slug || "")}"><span class="mega-ico">${icon(p.id)}</span>${t.nav[p.id]}</a>`
     );
 }
 // Flag emoji per locale, for the language mega menu.
@@ -176,7 +182,7 @@ function allToolsMenu(locale, t) {
       .filter((p) => (p.category || "convert") === cat && pageLocales(p).includes(locale))
       .map(
         (p) =>
-          `<a href="${urlPath(locale, getLocale(locale).pages[p.id].slug || "")}"><span class="mega-ico" aria-hidden="true">${toolIcons[p.id] || "📄"}</span>${t.nav[p.id]}</a>`
+          `<a href="${urlPath(locale, getLocale(locale).pages[p.id].slug || "")}"><span class="mega-ico">${icon(p.id)}</span>${t.nav[p.id]}</a>`
       );
     if (!items.length) return "";
     return `<h4>${label}</h4>
@@ -269,7 +275,7 @@ function relatedSection(locale, t, currentId) {
     const page = t.pages[id];
     if (!meta || !page) continue;
     cards.push(`<a class="tool-card" href="${urlPath(locale, page.slug || "")}">
-          <span class="tool-icon tool-icon--${categoryOf(id)}">${toolIcons[id] || "📄"}</span>
+          ${iconTile(id)}
           <span class="tool-name">${meta.name}</span>
           <span class="tool-desc">${meta.description}</span>
         </a>`);
@@ -494,6 +500,8 @@ for (const locale of config.locales) {
       lang: t.lang,
       dir: t.dir,
       homeHref: urlPath(locale, ""),
+      brandIcon: icon("brand"),
+      dropIcon: icon("drop"),
       privacyHref: urlPath(legalLoc, privacySlug),
       termsHref: urlPath(legalLoc, termsSlug),
       canonical,
@@ -542,6 +550,8 @@ for (const locale of config.locales) {
       ctx.targetAttrs = page.targetKb
         ? `\n            data-target-bytes="${page.targetKb * 1000}"\n            data-msg-missed="${pdata.uploader.missed}"`
         : "";
+      ctx.category = categoryOf(page.id);
+      ctx.toolIcon = iconTile(page.id, " tool-icon--lg");
       ctx.sizeLinks = sizeLinks(locale, t, page.id);
       ctx.downloadExt = page.ext;
       ctx.downloadEvent = page.downloadEvent;
@@ -632,7 +642,7 @@ for (const locale of config.locales) {
         if (!tp || !meta) return "";
         const badge = meta.badge ? `<span class="tool-badge">${meta.badge}</span>` : "";
         return `<a class="tool-card" href="${urlPath(locale, tp.slug || "")}">
-          <span class="tool-icon tool-icon--${categoryOf(id)}">${toolIcons[id] || "📄"}</span>
+          ${iconTile(id)}
           <span class="tool-name">${meta.name}${badge}</span>
           <span class="tool-desc">${meta.description}</span>
         </a>`;
@@ -676,7 +686,7 @@ for (const locale of config.locales) {
         const suggestJson = JSON.stringify(suggest).replace(/</g, "\\u003c");
         ctx.heroUploaderSection = `<div class="hero-upload" id="heroUpload">
       <label class="drop-zone drop-zone--hero" for="heroFile">
-        <span class="drop-icon" aria-hidden="true">⬆️</span>
+        <span class="drop-icon">${icon("drop")}</span>
         <span class="drop-text">${hu.dropText}</span>
         <span class="drop-hint">${hu.hint}</span>
         <input id="heroFile" type="file" accept=".pdf,.jpg,.jpeg,.png,.md,.markdown,.txt" hidden />
@@ -699,6 +709,11 @@ for (const locale of config.locales) {
       } else {
         ctx.heroUploaderSection = "";
       }
+
+      // Three short promises under the headline, reusing the "why us" titles.
+      ctx.heroPoints = pdata.whyUs
+        ? `<ul class="hero-points">${pdata.whyUs.items.slice(0, 3).map((x) => `<li>${icon("check")}${x.title}</li>`).join("")}</ul>`
+        : "";
 
       // How it works (optional until translated).
       ctx.howItWorksSection = pdata.howItWorks
@@ -767,6 +782,7 @@ for (const locale of config.locales) {
     lang: t.lang,
     dir: t.dir,
     homeHref: urlPath(t.lang, ""),
+    brandIcon: icon("brand"),
     privacyHref: urlPath(t.lang, t.pages.privacy.slug || ""),
     termsHref: urlPath(t.lang, t.pages.terms.slug || ""),
     canonical: `${config.baseUrl}/404`,
@@ -827,7 +843,7 @@ fs.writeFileSync(
       start_url: "/",
       display: "standalone",
       background_color: "#ffffff",
-      theme_color: "#2563eb",
+      theme_color: "#fff1cf",
       icons: [
         { src: "/assets/icons/icon-192.png", sizes: "192x192", type: "image/png" },
         { src: "/assets/icons/icon-512.png", sizes: "512x512", type: "image/png" }
