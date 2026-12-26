@@ -75,6 +75,7 @@ const config = {
     { id: "extractImages", template: "converter.html", type: "converter", category: "convert", endpoint: "/api/transform?op=extract-images", ext: "zip", downloadEvent: "extract_images_download", inputAccept: "application/pdf,.pdf", acceptExt: "pdf", locales: ["en", "ru", "tr", "kk", "uz", "es", "pt", "fr", "de", "pl", "id", "vi", "it", "nl", "ro", "sv", "zh-hans", "zh-hant"] },
     { id: "protectPdf", template: "converter.html", type: "converter", category: "security", endpoint: "/api/transform?op=protect", ext: "pdf", downloadEvent: "protect_pdf_download", inputAccept: "application/pdf,.pdf", acceptExt: "pdf", param: "password", paramType: "password", paramIn: "header", paramHeader: "x-pdf-password", locales: ["en", "ru", "tr", "kk", "uz", "es", "pt", "fr", "de", "pl", "id", "vi", "it", "nl", "ro", "sv", "zh-hans", "zh-hant"] },
     { id: "unlockPdf", template: "converter.html", type: "converter", category: "security", endpoint: "/api/transform?op=unlock", ext: "pdf", downloadEvent: "unlock_pdf_download", inputAccept: "application/pdf,.pdf", acceptExt: "pdf", param: "password", paramType: "password", paramIn: "header", paramHeader: "x-pdf-password", locales: ["en", "ru", "tr", "kk", "uz", "es", "pt", "fr", "de", "pl", "id", "vi", "it", "nl", "ro", "sv", "zh-hans", "zh-hant"] },
+    { id: "compressionTest", template: "results.html", type: "results" },
     { id: "about", template: "about.html", type: "legal" },
     { id: "terms", template: "legal.html", type: "legal", updated: "2026-12-26" },
     { id: "privacy", template: "legal.html", type: "legal", updated: "2026-12-26" }
@@ -261,7 +262,7 @@ function navGroup(locale, t, category, label) {
 // Links between Compress PDF and its exact-size pages.
 const sizePages = toolPages.filter((p) => p.targetKb);
 function sizeLinks(locale, t, currentId) {
-  if (currentId !== "compressPdf" && !sizePages.some((p) => p.id === currentId)) return "";
+  if (!["compressPdf", "compressionTest"].includes(currentId) && !sizePages.some((p) => p.id === currentId)) return "";
   const links = ["compressPdf", ...sizePages.map((p) => p.id)]
     .filter((id) => id !== currentId)
     .map((id) => `<a class="chip" href="${toolHref(locale, id)}">${t.common.sizes[id] || t.nav[id]}</a>`);
@@ -269,6 +270,87 @@ function sizeLinks(locale, t, currentId) {
       <h2>${t.common.exactSizes}</h2>
       ${links.join("\n      ")}
     </nav>`;
+}
+
+// ----- Measured compression results (scripts/measure-compression.mjs) -----
+const compression = JSON.parse(read(path.join(SRC, "data", "compression.json")));
+const sampleFiles = Object.keys(compression.files);
+const sizeUnits = (t) => [t.common.sizes.compressTo100kb, t.common.sizes.compressTo1mb].map((x) => x.split("\u00a0")[1]);
+// "154,000" -> "154 KB" / "1.2 MB" in the page's own language and units.
+function fileSize(t, bytes) {
+  const [kb, mb] = sizeUnits(t);
+  return bytes < 1e6
+    ? `${Math.round(bytes / 1000)}\u00a0${kb}`
+    : `${new Intl.NumberFormat(t.lang, { maximumFractionDigits: 1, minimumFractionDigits: 1 }).format(bytes / 1e6)}\u00a0${mb}`;
+}
+// A close-up with its caption. `size`: "original", "standard" or a target in KB.
+function closeup(t, name, size) {
+  const file = { letter: "scanned-letter", photo: "report-with-pictures" }[name];
+  const label = size === "original" ? t.pages.compressionTest.original : size === "standard" ? t.nav.compressPdf : t.nav[`compressTo${size}kb`];
+  const src = `assets/compare/${name}-${size}.webp`;
+  const ver = crypto.createHash("md5").update(fs.readFileSync(path.join(SRC, src))).digest("hex").slice(0, 8);
+  return `<figure><img src="/${src}?v=${ver}" width="760" height="380" loading="lazy" decoding="async" alt="${label}: ${fileSize(t, compression.files[file][size])}" /><figcaption><strong>${label}</strong> ${fileSize(t, compression.files[file][size])}</figcaption></figure>`;
+}
+// Before/after on Compress PDF and its exact-size pages.
+function compareSection(locale, t, page) {
+  if (page.id !== "compressPdf" && !page.targetKb) return "";
+  const after = [50, 100].includes(page.targetKb) ? page.targetKb : "standard";
+  return `<section class="compare">
+      <h2>${t.common.seeDifference}</h2>
+      <div class="closeups">
+        ${closeup(t, "letter", "original")}
+        ${closeup(t, "letter", after)}
+      </div>
+      <p><a href="${toolHref(locale, "compressionTest")}">${t.common.seeResults}</a></p>
+    </section>`;
+}
+// Body of the results page.
+function resultsBody(t, p) {
+  const files = compression.files;
+  const targets = sizePages.map((x) => x.targetKb).reverse();
+  const fill = (text) =>
+    text
+      .replace("{c0}", fileSize(t, files["scanned-contract"].original)).replace("{c1}", fileSize(t, files["scanned-contract"].standard))
+      .replace("{r0}", fileSize(t, files["report-with-pictures"].original)).replace("{r1}", fileSize(t, files["report-with-pictures"].standard))
+      .replace("{t0}", fileSize(t, files["text-document"].original)).replace("{t1}", fileSize(t, files["text-document"].standard))
+      .replace(/\{k(\d+)\}/g, (_, kb) => t.common.sizes[`compressTo${kb}kb`])
+      .replace("{date}", new Date(compression.measured).toLocaleDateString(t.lang, { dateStyle: "long", timeZone: "UTC" }));
+  const cell = (f, kb) => (files[f][kb] > kb * 1000 ? `<td class="missed">${fileSize(t, files[f][kb])}*</td>` : `<td>${fileSize(t, files[f][kb])}</td>`);
+  return `<section>
+      <h2>${p.resultsHeading}</h2>
+      <div class="table-scroll" role="region" aria-label="${p.resultsHeading}" tabindex="0">
+      <table class="results-table">
+        <thead><tr><th scope="col">${p.thFile}</th><th scope="col">${p.original}</th><th scope="col">${t.nav.compressPdf}</th>${sizePages.slice().reverse().map((x) => `<th scope="col">${t.common.sizes[x.id]}</th>`).join("")}</tr></thead>
+        <tbody>
+          ${sampleFiles.map((f, i) => `<tr><th scope="row">${p.fileNames[i]}</th><td>${fileSize(t, files[f].original)}</td><td>${fileSize(t, files[f].standard)}</td>${targets.map((kb) => cell(f, kb)).join("")}</tr>`).join("\n          ")}
+        </tbody>
+      </table>
+      </div>
+      <p class="table-note">${p.note}</p>
+    </section>
+    <section>
+      <h2>${p.learnHeading}</h2>
+      <ul>${p.learn.map((x) => `<li>${fill(x)}</li>`).join("")}</ul>
+    </section>
+    <section>
+      <h2>${p.closeHeading}</h2>
+      <p>${p.closeText}</p>
+      <div class="closeups">
+        ${["original", "standard", 100, 50].map((x) => closeup(t, "letter", x)).join("\n        ")}
+      </div>
+      <div class="closeups">
+        ${["original", "standard"].map((x) => closeup(t, "photo", x)).join("\n        ")}
+      </div>
+    </section>
+    <section>
+      <h2>${p.howHeading}</h2>
+      <p>${fill(p.how)}</p>
+    </section>
+    <section>
+      <h2>${p.filesHeading}</h2>
+      <p>${p.files}</p>
+      <ul>${sampleFiles.map((f, i) => `<li><a href="/samples/${f}.pdf" download>${p.fileNames[i]}</a> (PDF, ${fileSize(t, files[f].original)})</li>`).join("")}<li><a href="/samples/results.csv" download>results.csv</a></li></ul>
+    </section>`;
 }
 
 // "Related tools" section: 3 other tools (cyclic from the current one),
@@ -511,6 +593,29 @@ for (const locale of config.locales) {
           { "@type": "ListItem", position: 2, name: t.nav[page.id], item: canonical }
         ]
       });
+    } else if (page.type === "results") {
+      ldBlocks.push({
+        "@context": "https://schema.org",
+        "@type": "Dataset",
+        name: pdata.h1,
+        description: `${pdata.metaDescription} ${pdata.intro}`,
+        url: canonical,
+        inLanguage: t.lang,
+        isAccessibleForFree: true,
+        dateModified: compression.measured,
+        creator: { "@id": orgId },
+        variableMeasured: "PDF file size in bytes",
+        distribution: { "@type": "DataDownload", encodingFormat: "text/csv", contentUrl: `${config.baseUrl}/samples/results.csv` }
+      });
+      ldBlocks.push({
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: t.nav.home, item: absUrl(locale, "") },
+          { "@type": "ListItem", position: 2, name: t.nav.compressPdf, item: `${config.baseUrl}${toolHref(locale, "compressPdf")}` },
+          { "@type": "ListItem", position: 3, name: pdata.h1, item: canonical }
+        ]
+      });
     } else if (page.type === "legal") {
       ldBlocks.push({
         "@context": "https://schema.org",
@@ -605,6 +710,13 @@ for (const locale of config.locales) {
       ctx.category = categoryOf(page.id);
       ctx.toolIcon = iconTile(page.id, " tool-icon--lg");
       ctx.sizeLinks = sizeLinks(locale, t, page.id);
+      ctx.sizeUnits = sizeUnits(t).join("|");
+      ctx.compareSection = compareSection(locale, t, page);
+      // A small sample is enough for the small targets; the others need a big one.
+      const sample = page.targetKb && page.targetKb <= 200 ? "scanned-letter" : "scanned-contract";
+      ctx.sampleButton = page.id === "compressPdf" || page.targetKb
+        ? `<button type="button" id="sampleBtn" class="btn-sample" data-sample="/samples/${sample}.pdf">${t.common.trySample}</button>`
+        : "";
       ctx.downloadExt = page.ext;
       ctx.downloadEvent = page.downloadEvent;
       ctx.inputAccept = page.inputAccept;
@@ -796,6 +908,10 @@ for (const locale of config.locales) {
       </div>
     </section>`
         : "";
+    } else if (page.type === "results") {
+      ctx.intro = pdata.intro;
+      ctx.resultsBody = resultsBody(t, pdata);
+      ctx.sizeLinks = sizeLinks(locale, t, "compressionTest");
     } else if (page.type === "legal") {
       ctx.lastUpdatedLabel = pdata.lastUpdatedLabel;
       ctx.intro = pdata.intro;
@@ -889,6 +1005,13 @@ for (const locale of config.locales) {
 
 // Static assets
 copyDir(path.join(SRC, "assets"), path.join(OUT, "assets"));
+copyDir(path.join(SRC, "samples"), path.join(OUT, "samples"));
+fs.writeFileSync(
+  path.join(OUT, "samples", "results.csv"),
+  ["file,original_bytes,standard_bytes," + sizePages.map((p) => `target_${p.targetKb}kb_bytes`).join(",")]
+    .concat(sampleFiles.map((f) => [`${f}.pdf`, compression.files[f].original, compression.files[f].standard, ...sizePages.map((p) => compression.files[f][p.targetKb])].join(",")))
+    .join("\n") + "\n"
+);
 
 // site.webmanifest
 fs.writeFileSync(
@@ -915,6 +1038,7 @@ fs.writeFileSync(
 // sitemap.xml (with lastmod + hreflang alternates) + robots.txt
 // Per-page-type sitemap hints (changefreq is advisory; priority is relative).
 const sitemapMeta = {
+  results: { changefreq: "monthly", priority: "0.7" },
   hub: { changefreq: "weekly", priority: "1.0" },
   converter: { changefreq: "weekly", priority: "0.9" },
   legal: { changefreq: "yearly", priority: "0.3" }
@@ -975,6 +1099,7 @@ const keyFacts = `## Key facts
 - Limits: 20 MB per file; up to 40 MB in total when merging PDFs.
 - Privacy: files up to about 4 MB are sent over an encrypted connection, processed in memory, and not kept. Larger files are processed in the visitor's own browser and never uploaded.
 - Exact-size compression: a PDF can be compressed to at most ${oxford(sizePages.map((p) => defaultT.common.sizes[p.id])).replace(", and ", ", or ")}. If a file cannot get that small, the tool says so and returns the smallest version.
+- Measured on ${compression.measured}: ${sampleFiles.map((f, i) => `${defaultT.pages.compressionTest.fileNames[i].toLowerCase()}: ${fileSize(defaultT, compression.files[f].original)} to ${fileSize(defaultT, compression.files[f].standard)}`).join("; ")}. Method and files: ${absUrl(config.defaultLocale, defaultT.pages.compressionTest.slug)}
 - Scanned PDFs: PDF to Word, Excel, PowerPoint, and TXT need a text layer (no OCR). PDF to JPG/PNG, compression, and page tools work with scans.
 - Works on Windows, Mac, Linux, Android, and iOS in a current browser.
 - Owner: ${config.org.legalName}, ${config.org.street}, ${config.org.locality} ${config.org.postalCode}. Contact: ${config.org.email}.`;

@@ -81,7 +81,10 @@
       "compressTo500kb": "500 KB",
       "compressTo1mb": "1 MB",
       "compressTo2mb": "2 MB"
-    }
+    },
+    "seeDifference": "Guarda la differenza",
+    "seeResults": "Vedi tutti i risultati",
+    "trySample": "Prova con un file di esempio"
   },
   "meta": {
     "manifestDescription": "Converti PDF in Excel gratis: veloce, online e sicuro.",
@@ -4704,6 +4707,36 @@
           ]
         }
       ]
+    },
+    "compressionTest": {
+      "slug": "pdf-compression-test",
+      "title": "Test di compressione PDF: risultati reali — PDFConvertMe",
+      "h1": "Test di compressione PDF: risultati reali",
+      "metaDescription": "Quanto può diventare piccolo un PDF? Abbiamo compresso quattro file di prova a dimensioni esatte: risultati, ingrandimenti e file da scaricare.",
+      "intro": "Quanto si riduce davvero un PDF e che effetto ha sulla qualità? Abbiamo passato quattro file di prova nel nostro compressore. Ecco le dimensioni misurate, compresi i casi in cui non ha funzionato.",
+      "resultsHeading": "Dimensioni misurate",
+      "thFile": "File di prova",
+      "original": "Originale",
+      "fileNames": [
+        "Lettera scansionata, 1 pagina",
+        "Contratto scansionato, 5 pagine",
+        "Relazione con 3 immagini, 4 pagine",
+        "Documento di testo, 10 pagine"
+      ],
+      "note": "Un numero con asterisco (*) significa che il file non è riuscito a diventare così piccolo. Indica la dimensione minima raggiunta.",
+      "closeHeading": "Ingrandimenti",
+      "closeText": "La stessa parte della pagina, molto ingrandita. A dimensione normale le differenze sono minori.",
+      "learnHeading": "Che cosa mostrano i risultati",
+      "learn": [
+        "Le scansioni si riducono molto. Il contratto di cinque pagine è passato da {c0} a {c1} con la compressione normale, ed entra persino in {k200}.",
+        "Una pagina scansionata entra in {k100} senza perdita visibile. A {k50} resta leggibile, ma i bordi delle lettere diventano irregolari.",
+        "Le immagini incollate in un documento sono spesso troppo grandi. La relazione è passata da {r0} a {r1}.",
+        "I documenti di testo si riducono appena, perché sono già piccoli. Il nostro è passato da {t0} a {t1}."
+      ],
+      "howHeading": "Come abbiamo fatto il test",
+      "how": "Misure eseguite il {date} con lo stesso compressore usato da questo sito. I file sono nostri: due documenti simili a scansioni a 300 DPI con testo inventato, una relazione con tre foto di libero utilizzo e un documento di testo di dieci pagine. 1 KB equivale a 1.000 byte. I tuoi risultati possono variare di qualche punto percentuale a seconda del browser e del file.",
+      "filesHeading": "Verifica di persona",
+      "files": "Scarica i file di prova originali e provali con qualsiasi compressore:"
     }
   }
 }

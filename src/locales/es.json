@@ -81,7 +81,10 @@
       "compressTo500kb": "500 KB",
       "compressTo1mb": "1 MB",
       "compressTo2mb": "2 MB"
-    }
+    },
+    "seeDifference": "Mira la diferencia",
+    "seeResults": "Ver todos los resultados",
+    "trySample": "Probar con un archivo de ejemplo"
   },
   "meta": {
     "manifestDescription": "Convierte PDF a Excel gratis: rápido, en línea y seguro.",
@@ -4704,6 +4707,36 @@
           ]
         }
       ]
+    },
+    "compressionTest": {
+      "slug": "pdf-compression-test",
+      "title": "Prueba de compresión de PDF: resultados reales — PDFConvertMe",
+      "h1": "Prueba de compresión de PDF: resultados reales",
+      "metaDescription": "¿Cuánto se puede reducir un PDF? Comprimimos cuatro archivos de prueba a tamaños exactos: resultados, primeros planos y archivos para descargar.",
+      "intro": "¿Cuánto se reduce realmente un PDF y cómo afecta a la calidad? Pasamos cuatro archivos de prueba por nuestro propio compresor. Estos son los tamaños medidos, incluidos los casos en los que no funcionó.",
+      "resultsHeading": "Tamaños medidos",
+      "thFile": "Archivo de prueba",
+      "original": "Original",
+      "fileNames": [
+        "Carta escaneada, 1 página",
+        "Contrato escaneado, 5 páginas",
+        "Informe con 3 imágenes, 4 páginas",
+        "Documento de texto, 10 páginas"
+      ],
+      "note": "Un número con asterisco (*) significa que el archivo no pudo llegar a ese tamaño. Indica el tamaño más pequeño que logramos.",
+      "closeHeading": "Primeros planos",
+      "closeText": "La misma parte de la página, muy ampliada. A tamaño normal, las diferencias son menores.",
+      "learnHeading": "Qué muestran los resultados",
+      "learn": [
+        "Los escaneos se reducen mucho. El contrato de cinco páginas pasó de {c0} a {c1} con la compresión normal, e incluso cabe en {k200}.",
+        "Una página escaneada cabe en {k100} sin pérdida visible. A {k50} sigue siendo legible, pero los bordes de las letras se vuelven irregulares.",
+        "Las imágenes pegadas en un documento suelen ser demasiado grandes. El informe pasó de {r0} a {r1}.",
+        "Los documentos de texto apenas se reducen porque ya son pequeños. El nuestro pasó de {t0} a {t1}."
+      ],
+      "howHeading": "Cómo hicimos la prueba",
+      "how": "Medimos el {date} con el mismo compresor que usa este sitio web. Los archivos son nuestros: dos documentos con aspecto de escaneo a 300 DPI y texto inventado, un informe con tres fotos de uso libre y un documento de texto de diez páginas. 1 KB son 1000 bytes. Tus resultados pueden variar un pequeño porcentaje según el navegador y el archivo.",
+      "filesHeading": "Compruébalo tú mismo",
+      "files": "Descarga los archivos de prueba originales y pásalos por cualquier compresor:"
     }
   }
 }

@@ -81,7 +81,10 @@
       "compressTo500kb": "500 KB",
       "compressTo1mb": "1 MB",
       "compressTo2mb": "2 MB"
-    }
+    },
+    "seeDifference": "Farqni ko'ring",
+    "seeResults": "Barcha sinov natijalarini ko'rish",
+    "trySample": "Namuna fayl bilan sinab ko'rish"
   },
   "meta": {
     "manifestDescription": "PDFni bepul Excelga aylantiring - tez, onlayn va xavfsiz.",
@@ -4704,6 +4707,36 @@
           ]
         }
       ]
+    },
+    "compressionTest": {
+      "slug": "pdf-compression-test",
+      "title": "PDF siqish sinovi: haqiqiy natijalar — PDFConvertMe",
+      "h1": "PDF siqish sinovi: haqiqiy natijalar",
+      "metaDescription": "PDF qanchalik kichrayishi mumkin? To'rtta sinov faylini aniq hajmlargacha siqdik: natijalar, yaqin ko'rinishlar va yuklab olinadigan fayllar.",
+      "intro": "PDF aslida qanchalik kichrayadi va bu sifatga qanday ta'sir qiladi? To'rtta sinov faylini o'z kompressorimizdan o'tkazdik. Mana o'lchangan hajmlar, jumladan siqib bo'lmagan holatlar ham.",
+      "resultsHeading": "O'lchangan fayl hajmlari",
+      "thFile": "Sinov fayli",
+      "original": "Asl nusxa",
+      "fileNames": [
+        "Skanerlangan xat, 1 sahifa",
+        "Skanerlangan shartnoma, 5 sahifa",
+        "3 rasmli hisobot, 4 sahifa",
+        "Matnli hujjat, 10 sahifa"
+      ],
+      "note": "Yulduzchali (*) son fayl bunday hajmgacha siqilmaganini bildiradi. U erishilgan eng kichik hajmni ko'rsatadi.",
+      "closeHeading": "Yaqin ko'rinishlar",
+      "closeText": "Sahifaning bir xil qismi, kuchli kattalashtirilgan. Oddiy o'lchamda farqlar kamroq.",
+      "learnHeading": "Natijalar nimani ko'rsatadi",
+      "learn": [
+        "Skanerlar ancha kichrayadi. Besh sahifali shartnoma oddiy siqishda {c0} dan {c1} gacha kichraydi va {k200} ga ham sig'adi.",
+        "Bitta skanerlangan sahifa ko'rinadigan yo'qotishsiz {k100} ga sig'adi. {k50} da u o'qiladi, lekin harflarning chetlari g'adir-budur bo'ladi.",
+        "Hujjatga qo'yilgan rasmlar ko'pincha haddan tashqari katta bo'ladi. Hisobot {r0} dan {r1} gacha kichraydi.",
+        "Matnli hujjatlar allaqachon kichik bo'lgani uchun deyarli kichraymaydi. Bizniki {t0} dan {t1} gacha kichraydi."
+      ],
+      "howHeading": "Qanday sinadik",
+      "how": "O'lchovlarni {date} kuni ushbu sayt ishlatadigan kompressor bilan o'tkazdik. Fayllar o'zimizniki: o'ylab topilgan matnli, 300 DPI skanerga o'xshash ikki hujjat, erkin foydalanish mumkin bo'lgan uchta fotosuratli hisobot va o'n sahifali matnli hujjat. 1 KB = 1000 bayt. Natijalaringiz brauzer va faylga qarab bir necha foizga farq qilishi mumkin.",
+      "filesHeading": "O'zingiz tekshiring",
+      "files": "Asl sinov fayllarini yuklab oling va istalgan kompressorda sinab ko'ring:"
     }
   }
 }

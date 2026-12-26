@@ -159,12 +159,14 @@
   var againBtn = document.getElementById("againBtn");
   var originalSize = 0;
 
+  // Sizes in the page's own units, counted in thousands like the exact-size pages.
+  var units = (form.dataset.units || "KB|MB").split("|");
   function fmtSize(bytes) {
-    if (bytes < 1024) return bytes + " B";
-    var kb = bytes / 1024;
-    if (kb < 1024) return (kb < 10 ? kb.toFixed(1) : Math.round(kb)) + " KB";
-    var mb = kb / 1024;
-    return (mb < 10 ? mb.toFixed(1) : Math.round(mb)) + " MB";
+    var kb = bytes / 1000;
+    var big = kb >= 999.5;
+    var n = big ? kb / 1000 : kb;
+    var digits = n < 10 ? 1 : 0;
+    return n.toLocaleString(lang, { minimumFractionDigits: big ? digits : 0, maximumFractionDigits: digits }) + "\u00a0" + units[big ? 1 : 0];
   }
   function resetForm() {
     selectedFiles = [];
@@ -254,6 +256,26 @@
   }
 
   if (againBtn) againBtn.addEventListener("click", resetForm);
+
+  // "Try it with a sample file" on the compression pages.
+  var sampleBtn = document.getElementById("sampleBtn");
+  if (sampleBtn) {
+    sampleBtn.addEventListener("click", function () {
+      var url = sampleBtn.dataset.sample;
+      sampleBtn.disabled = true;
+      fetch(url)
+        .then(function (res) {
+          if (!res.ok) throw new Error(res.status);
+          return res.blob();
+        })
+        .then(function (blob) {
+          chooseFiles([new File([blob], url.split("/").pop(), { type: "application/pdf" })]);
+          convertBtn.focus();
+        })
+        .catch(function () { setStatus(msg.error, true); })
+        .then(function () { sampleBtn.disabled = false; });
+    });
+  }
 
   fileInput.addEventListener("change", function () {
     chooseFiles(this.files);

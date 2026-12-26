@@ -81,7 +81,10 @@
       "compressTo500kb": "500 KB",
       "compressTo1mb": "1 MB",
       "compressTo2mb": "2 MB"
-    }
+    },
+    "seeDifference": "Xem sự khác biệt",
+    "seeResults": "Xem tất cả kết quả thử nghiệm",
+    "trySample": "Dùng thử với tệp mẫu"
   },
   "meta": {
     "manifestDescription": "Chuyển đổi PDF sang Excel miễn phí – nhanh chóng, trực tuyến và an toàn.",
@@ -4704,6 +4707,36 @@
           ]
         }
       ]
+    },
+    "compressionTest": {
+      "slug": "pdf-compression-test",
+      "title": "Thử nghiệm nén PDF: kết quả thực tế — PDFConvertMe",
+      "h1": "Thử nghiệm nén PDF: kết quả thực tế",
+      "metaDescription": "PDF có thể nhỏ đến mức nào? Chúng tôi nén bốn tệp thử nghiệm xuống dung lượng chính xác: kết quả, ảnh phóng to và tệp để tải về.",
+      "intro": "PDF thực sự nhỏ đi bao nhiêu và chất lượng thay đổi ra sao? Chúng tôi chạy bốn tệp thử nghiệm qua chính công cụ nén của mình. Đây là dung lượng đo được, kể cả những trường hợp không thành công.",
+      "resultsHeading": "Dung lượng đo được",
+      "thFile": "Tệp thử nghiệm",
+      "original": "Bản gốc",
+      "fileNames": [
+        "Thư quét, 1 trang",
+        "Hợp đồng quét, 5 trang",
+        "Báo cáo có 3 hình ảnh, 4 trang",
+        "Tài liệu văn bản, 10 trang"
+      ],
+      "note": "Số có dấu sao (*) nghĩa là tệp không thể nhỏ đến mức đó. Đó là dung lượng nhỏ nhất chúng tôi đạt được.",
+      "closeHeading": "Ảnh phóng to",
+      "closeText": "Cùng một phần của trang, được phóng to nhiều. Ở kích thước thường, khác biệt nhỏ hơn.",
+      "learnHeading": "Kết quả cho thấy điều gì",
+      "learn": [
+        "Bản quét giảm rất nhiều. Hợp đồng năm trang giảm từ {c0} xuống {c1} với mức nén thường, và thậm chí vừa trong {k200}.",
+        "Một trang quét vừa trong {k100} mà không mất chất lượng thấy được. Ở {k50}, trang vẫn đọc được nhưng viền chữ bị răng cưa.",
+        "Hình ảnh dán vào tài liệu thường quá lớn. Báo cáo giảm từ {r0} xuống {r1}.",
+        "Tài liệu văn bản hầu như không giảm vì vốn đã nhỏ. Tệp của chúng tôi giảm từ {t0} xuống {t1}."
+      ],
+      "howHeading": "Cách chúng tôi thử nghiệm",
+      "how": "Chúng tôi đo vào {date} bằng chính công cụ nén mà trang web này sử dụng. Các tệp do chúng tôi tạo: hai tài liệu giống bản quét 300 DPI với nội dung hư cấu, một báo cáo có ba ảnh được dùng tự do và một tài liệu văn bản mười trang. 1 KB là 1.000 byte. Kết quả của bạn có thể chênh lệch vài phần trăm tùy trình duyệt và tệp.",
+      "filesHeading": "Tự kiểm tra",
+      "files": "Tải các tệp thử nghiệm gốc và chạy qua bất kỳ công cụ nén nào:"
     }
   }
 }

@@ -81,7 +81,10 @@
       "compressTo500kb": "500 KB",
       "compressTo1mb": "1 MB",
       "compressTo2mb": "2 MB"
-    }
+    },
+    "seeDifference": "Sehen Sie den Unterschied",
+    "seeResults": "Alle Testergebnisse ansehen",
+    "trySample": "Mit einer Beispieldatei testen"
   },
   "meta": {
     "manifestDescription": "PDF kostenlos in Excel umwandeln – schnell, online und sicher.",
@@ -4704,6 +4707,36 @@
           ]
         }
       ]
+    },
+    "compressionTest": {
+      "slug": "pdf-compression-test",
+      "title": "PDF-Komprimierung im Test: echte Ergebnisse — PDFConvertMe",
+      "h1": "PDF-Komprimierung im Test: echte Ergebnisse",
+      "metaDescription": "Wie klein kann ein PDF werden? Wir haben vier Testdateien auf genaue Größen komprimiert: Ergebnisse, Nahaufnahmen und Dateien zum Herunterladen.",
+      "intro": "Wie viel kleiner wird ein PDF wirklich, und was kostet das an Qualität? Wir haben vier Testdateien durch unseren eigenen Kompressor geschickt. Hier sind die gemessenen Größen, auch dort, wo es nicht geklappt hat.",
+      "resultsHeading": "Gemessene Dateigrößen",
+      "thFile": "Testdatei",
+      "original": "Original",
+      "fileNames": [
+        "Gescannter Brief, 1 Seite",
+        "Gescannter Vertrag, 5 Seiten",
+        "Bericht mit 3 Bildern, 4 Seiten",
+        "Textdokument, 10 Seiten"
+      ],
+      "note": "Eine Zahl mit Sternchen (*) bedeutet, dass die Datei nicht so klein werden konnte. Sie zeigt die kleinste erreichte Größe.",
+      "closeHeading": "Nahaufnahmen",
+      "closeText": "Derselbe Ausschnitt der Seite, stark vergrößert. In normaler Größe sind die Unterschiede geringer.",
+      "learnHeading": "Was die Ergebnisse zeigen",
+      "learn": [
+        "Scans schrumpfen stark. Der fünfseitige Vertrag ging mit normaler Komprimierung von {c0} auf {c1} zurück und passt sogar in {k200}.",
+        "Eine gescannte Seite passt ohne sichtbaren Verlust in {k100}. Bei {k50} bleibt sie lesbar, aber die Buchstaben bekommen unsaubere Ränder.",
+        "In Dokumente eingefügte Bilder sind oft viel zu groß. Der Bericht schrumpfte von {r0} auf {r1}.",
+        "Textdokumente schrumpfen kaum, weil sie schon klein sind. Unseres ging von {t0} auf {t1} zurück."
+      ],
+      "howHeading": "Wie wir getestet haben",
+      "how": "Gemessen am {date} mit demselben Kompressor, den diese Website verwendet. Die Dateien stammen von uns: zwei scanähnliche Dokumente mit 300 DPI und erfundenem Text, ein Bericht mit drei frei nutzbaren Fotos und ein zehnseitiges Textdokument. 1 KB entspricht 1.000 Byte. Ihre Ergebnisse können je nach Browser und Datei um wenige Prozent abweichen.",
+      "filesHeading": "Prüfen Sie es selbst",
+      "files": "Laden Sie die Original-Testdateien herunter und probieren Sie sie mit einem beliebigen Kompressor aus:"
     }
   }
 }

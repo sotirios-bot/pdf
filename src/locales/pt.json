@@ -81,7 +81,10 @@
       "compressTo500kb": "500 KB",
       "compressTo1mb": "1 MB",
       "compressTo2mb": "2 MB"
-    }
+    },
+    "seeDifference": "Veja a diferença",
+    "seeResults": "Ver todos os resultados",
+    "trySample": "Testar com um arquivo de exemplo"
   },
   "meta": {
     "manifestDescription": "Converta PDF para Excel de graça: rápido, online e seguro.",
@@ -4704,6 +4707,36 @@
           ]
         }
       ]
+    },
+    "compressionTest": {
+      "slug": "pdf-compression-test",
+      "title": "Teste de compressão de PDF: resultados reais — PDFConvertMe",
+      "h1": "Teste de compressão de PDF: resultados reais",
+      "metaDescription": "Até que tamanho um PDF pode diminuir? Comprimimos quatro arquivos de teste para tamanhos exatos: resultados, detalhes ampliados e arquivos para baixar.",
+      "intro": "Quanto um PDF realmente diminui, e o que isso custa em qualidade? Passamos quatro arquivos de teste pelo nosso próprio compressor. Estes são os tamanhos medidos, inclusive nos casos em que não deu certo.",
+      "resultsHeading": "Tamanhos medidos",
+      "thFile": "Arquivo de teste",
+      "original": "Original",
+      "fileNames": [
+        "Carta digitalizada, 1 página",
+        "Contrato digitalizado, 5 páginas",
+        "Relatório com 3 imagens, 4 páginas",
+        "Documento de texto, 10 páginas"
+      ],
+      "note": "Um número com asterisco (*) significa que o arquivo não conseguiu chegar a esse tamanho. Ele mostra o menor tamanho que alcançamos.",
+      "closeHeading": "Detalhes ampliados",
+      "closeText": "A mesma parte da página, muito ampliada. No tamanho normal, as diferenças são menores.",
+      "learnHeading": "O que os resultados mostram",
+      "learn": [
+        "Digitalizações diminuem muito. O contrato de cinco páginas passou de {c0} para {c1} com a compressão normal e ainda cabe em {k200}.",
+        "Uma página digitalizada cabe em {k100} sem perda visível. Em {k50}, continua legível, mas as bordas das letras ficam irregulares.",
+        "Imagens coladas em um documento costumam ser grandes demais. O relatório passou de {r0} para {r1}.",
+        "Documentos de texto quase não diminuem, porque já são pequenos. O nosso passou de {t0} para {t1}."
+      ],
+      "howHeading": "Como testamos",
+      "how": "Medimos em {date} com o mesmo compressor usado neste site. Os arquivos são nossos: dois documentos com aparência de digitalização a 300 DPI e texto inventado, um relatório com três fotos de uso livre e um documento de texto de dez páginas. 1 KB equivale a 1.000 bytes. Seus resultados podem variar alguns por cento, dependendo do navegador e do arquivo.",
+      "filesHeading": "Confira você mesmo",
+      "files": "Baixe os arquivos de teste originais e passe-os por qualquer compressor:"
     }
   }
 }

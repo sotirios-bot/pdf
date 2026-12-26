@@ -81,7 +81,10 @@
       "compressTo500kb": "500 KB",
       "compressTo1mb": "1 MB",
       "compressTo2mb": "2 MB"
-    }
+    },
+    "seeDifference": "See the difference",
+    "seeResults": "See all test results",
+    "trySample": "Try it with a sample file"
   },
   "meta": {
     "manifestDescription": "Free online PDF tools: convert, compress, merge, split and protect PDFs. No sign-up.",
@@ -4760,6 +4763,36 @@
           ]
         }
       ]
+    },
+    "compressionTest": {
+      "slug": "pdf-compression-test",
+      "title": "PDF compression test: real results — PDFConvertMe",
+      "h1": "PDF compression test: real results",
+      "metaDescription": "How small can a PDF get? We compressed four test files to exact sizes and show the results, close-ups, and files to download.",
+      "intro": "How much smaller does a PDF really get, and what does it cost in quality? We ran four test files through our own compressor. Here are the measured sizes, including the cases where it did not work.",
+      "resultsHeading": "Measured file sizes",
+      "thFile": "Test file",
+      "original": "Original",
+      "fileNames": [
+        "Scanned letter, 1 page",
+        "Scanned contract, 5 pages",
+        "Report with 3 pictures, 4 pages",
+        "Text document, 10 pages"
+      ],
+      "note": "A number with an asterisk (*) means that the file could not get that small. It shows the smallest size we reached.",
+      "closeHeading": "Close-ups",
+      "closeText": "The same part of the page, strongly enlarged. At normal size, the differences are smaller.",
+      "learnHeading": "What the results show",
+      "learn": [
+        "Scans shrink a lot. The five-page contract went from {c0} to {c1} with normal compression, and it still fits into {k200}.",
+        "One scanned page fits into {k100} with no visible loss. At {k50} it stays readable, but the letters get rough edges.",
+        "Pictures pasted into a document are often much too large. The report went from {r0} to {r1}.",
+        "Text documents hardly shrink, because they are already small. Ours went from {t0} to {t1}."
+      ],
+      "howHeading": "How we tested",
+      "how": "We measured on {date} with the same compressor that this website uses. The files are our own: two scan-like documents at 300 DPI with invented text, a report with three freely usable photos, and a ten-page text document. KB means 1,000 bytes. Your results may differ by a few percent, depending on your browser and your file.",
+      "filesHeading": "Check it yourself",
+      "files": "Download the original test files and run them through any compressor:"
     }
   }
 }

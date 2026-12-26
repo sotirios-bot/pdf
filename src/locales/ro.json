@@ -81,7 +81,10 @@
       "compressTo500kb": "500 KB",
       "compressTo1mb": "1 MB",
       "compressTo2mb": "2 MB"
-    }
+    },
+    "seeDifference": "Vezi diferența",
+    "seeResults": "Vezi toate rezultatele testului",
+    "trySample": "Încearcă cu un fișier exemplu"
   },
   "meta": {
     "manifestDescription": "Convertește PDF în Excel gratuit – rapid, online și sigur.",
@@ -4704,6 +4707,36 @@
           ]
         }
       ]
+    },
+    "compressionTest": {
+      "slug": "pdf-compression-test",
+      "title": "Test de comprimare PDF: rezultate reale — PDFConvertMe",
+      "h1": "Test de comprimare PDF: rezultate reale",
+      "metaDescription": "Cât de mic poate deveni un PDF? Am comprimat patru fișiere de test la dimensiuni exacte: rezultate, detalii mărite și fișiere de descărcat.",
+      "intro": "Cu cât se micșorează de fapt un PDF și cum îi afectează calitatea? Am trecut patru fișiere de test prin propriul nostru compresor. Iată dimensiunile măsurate, inclusiv cazurile în care nu a funcționat.",
+      "resultsHeading": "Dimensiuni măsurate",
+      "thFile": "Fișier de test",
+      "original": "Original",
+      "fileNames": [
+        "Scrisoare scanată, 1 pagină",
+        "Contract scanat, 5 pagini",
+        "Raport cu 3 imagini, 4 pagini",
+        "Document text, 10 pagini"
+      ],
+      "note": "Un număr cu asterisc (*) arată că fișierul nu a putut deveni atât de mic. Este cea mai mică dimensiune pe care am obținut-o.",
+      "closeHeading": "Detalii mărite",
+      "closeText": "Aceeași parte a paginii, mult mărită. La dimensiune normală, diferențele sunt mai mici.",
+      "learnHeading": "Ce arată rezultatele",
+      "learn": [
+        "Scanările se micșorează mult. Contractul de cinci pagini a scăzut de la {c0} la {c1} cu compresia normală și încape chiar și în {k200}.",
+        "O pagină scanată încape în {k100} fără pierderi vizibile. La {k50} rămâne lizibilă, dar marginile literelor devin neregulate.",
+        "Imaginile lipite într-un document sunt adesea mult prea mari. Raportul a scăzut de la {r0} la {r1}.",
+        "Documentele text abia se micșorează, pentru că sunt deja mici. Al nostru a scăzut de la {t0} la {t1}."
+      ],
+      "howHeading": "Cum am testat",
+      "how": "Am măsurat pe {date} cu același compresor pe care îl folosește acest site. Fișierele sunt ale noastre: două documente asemănătoare scanărilor la 300 DPI, cu text inventat, un raport cu trei fotografii libere de utilizat și un document text de zece pagini. 1 KB înseamnă 1.000 de octeți. Rezultatele tale pot varia cu câteva procente, în funcție de browser și de fișier.",
+      "filesHeading": "Verifică singur",
+      "files": "Descarcă fișierele de test originale și încearcă-le cu orice compresor:"
     }
   }
 }

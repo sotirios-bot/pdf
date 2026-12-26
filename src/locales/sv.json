@@ -81,7 +81,10 @@
       "compressTo500kb": "500 KB",
       "compressTo1mb": "1 MB",
       "compressTo2mb": "2 MB"
-    }
+    },
+    "seeDifference": "Se skillnaden",
+    "seeResults": "Se alla testresultat",
+    "trySample": "Prova med en exempelfil"
   },
   "meta": {
     "manifestDescription": "Konvertera PDF till Excel gratis – snabbt, online och säkert.",
@@ -4704,6 +4707,36 @@
           ]
         }
       ]
+    },
+    "compressionTest": {
+      "slug": "pdf-compression-test",
+      "title": "Test av PDF-komprimering: verkliga resultat — PDFConvertMe",
+      "h1": "Test av PDF-komprimering: verkliga resultat",
+      "metaDescription": "Hur liten kan en PDF bli? Vi komprimerade fyra testfiler till exakta storlekar: resultat, närbilder och filer att ladda ner.",
+      "intro": "Hur mycket mindre blir en PDF egentligen, och vad kostar det i kvalitet? Vi körde fyra testfiler genom vår egen komprimerare. Här är de uppmätta storlekarna, även när det inte fungerade.",
+      "resultsHeading": "Uppmätta filstorlekar",
+      "thFile": "Testfil",
+      "original": "Original",
+      "fileNames": [
+        "Skannat brev, 1 sida",
+        "Skannat avtal, 5 sidor",
+        "Rapport med 3 bilder, 4 sidor",
+        "Textdokument, 10 sidor"
+      ],
+      "note": "Ett tal med asterisk (*) betyder att filen inte kunde bli så liten. Det visar den minsta storlek vi nådde.",
+      "closeHeading": "Närbilder",
+      "closeText": "Samma del av sidan, kraftigt förstorad. I normal storlek är skillnaderna mindre.",
+      "learnHeading": "Vad resultaten visar",
+      "learn": [
+        "Skanningar krymper mycket. Avtalet på fem sidor gick från {c0} till {c1} med vanlig komprimering och ryms till och med i {k200}.",
+        "En skannad sida ryms i {k100} utan synlig förlust. Vid {k50} går den fortfarande att läsa, men bokstävernas kanter blir ojämna.",
+        "Bilder som klistrats in i ett dokument är ofta alldeles för stora. Rapporten gick från {r0} till {r1}.",
+        "Textdokument krymper knappt, eftersom de redan är små. Vårt gick från {t0} till {t1}."
+      ],
+      "howHeading": "Så testade vi",
+      "how": "Vi mätte den {date} med samma komprimerare som webbplatsen använder. Filerna är våra egna: två skanningsliknande dokument i 300 DPI med påhittad text, en rapport med tre fritt användbara foton och ett textdokument på tio sidor. 1 KB är 1 000 byte. Dina resultat kan skilja sig med några procent beroende på webbläsare och fil.",
+      "filesHeading": "Kontrollera själv",
+      "files": "Ladda ner originalfilerna och kör dem genom valfri komprimerare:"
     }
   }
 }

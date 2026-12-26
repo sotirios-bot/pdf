@@ -81,7 +81,10 @@
       "compressTo500kb": "500 KB",
       "compressTo1mb": "1 MB",
       "compressTo2mb": "2 MB"
-    }
+    },
+    "seeDifference": "Bekijk het verschil",
+    "seeResults": "Bekijk alle testresultaten",
+    "trySample": "Probeer het met een voorbeeldbestand"
   },
   "meta": {
     "manifestDescription": "Converteer PDF gratis naar Excel – snel, online en veilig.",
@@ -4704,6 +4707,36 @@
           ]
         }
       ]
+    },
+    "compressionTest": {
+      "slug": "pdf-compression-test",
+      "title": "PDF-compressietest: echte resultaten — PDFConvertMe",
+      "h1": "PDF-compressietest: echte resultaten",
+      "metaDescription": "Hoe klein kan een PDF worden? We comprimeerden vier testbestanden naar exacte groottes: resultaten, uitvergrotingen en bestanden om te downloaden.",
+      "intro": "Hoeveel kleiner wordt een PDF echt, en wat kost dat aan kwaliteit? We haalden vier testbestanden door onze eigen compressor. Dit zijn de gemeten groottes, ook waar het niet lukte.",
+      "resultsHeading": "Gemeten bestandsgroottes",
+      "thFile": "Testbestand",
+      "original": "Origineel",
+      "fileNames": [
+        "Gescande brief, 1 pagina",
+        "Gescand contract, 5 pagina's",
+        "Rapport met 3 afbeeldingen, 4 pagina's",
+        "Tekstdocument, 10 pagina's"
+      ],
+      "note": "Een getal met een sterretje (*) betekent dat het bestand niet zo klein kon worden. Het is de kleinste grootte die we haalden.",
+      "closeHeading": "Uitvergrotingen",
+      "closeText": "Hetzelfde deel van de pagina, sterk vergroot. Op normale grootte zijn de verschillen kleiner.",
+      "learnHeading": "Wat de resultaten laten zien",
+      "learn": [
+        "Scans krimpen flink. Het contract van vijf pagina's ging met normale compressie van {c0} naar {c1} en past zelfs in {k200}.",
+        "Eén gescande pagina past zonder zichtbaar verlies in {k100}. Bij {k50} blijft de pagina leesbaar, maar krijgen de letters rafelige randen.",
+        "Afbeeldingen die in een document zijn geplakt, zijn vaak veel te groot. Het rapport ging van {r0} naar {r1}.",
+        "Tekstdocumenten krimpen nauwelijks, omdat ze al klein zijn. Dat van ons ging van {t0} naar {t1}."
+      ],
+      "howHeading": "Hoe we hebben getest",
+      "how": "We hebben op {date} gemeten met dezelfde compressor die deze website gebruikt. De bestanden zijn van onszelf: twee scanachtige documenten op 300 DPI met verzonnen tekst, een rapport met drie vrij te gebruiken foto's en een tekstdocument van tien pagina's. 1 KB is 1.000 bytes. Jouw resultaten kunnen enkele procenten afwijken, afhankelijk van je browser en bestand.",
+      "filesHeading": "Controleer het zelf",
+      "files": "Download de originele testbestanden en probeer ze in een compressor naar keuze:"
     }
   }
 }

@@ -81,7 +81,10 @@
       "compressTo500kb": "500 KB",
       "compressTo1mb": "1 MB",
       "compressTo2mb": "2 MB"
-    }
+    },
+    "seeDifference": "Lihat perbedaannya",
+    "seeResults": "Lihat semua hasil uji",
+    "trySample": "Coba dengan file contoh"
   },
   "meta": {
     "manifestDescription": "Konversi PDF ke Excel secara gratis – cepat, online, dan aman.",
@@ -4704,6 +4707,36 @@
           ]
         }
       ]
+    },
+    "compressionTest": {
+      "slug": "pdf-compression-test",
+      "title": "Uji kompresi PDF: hasil nyata — PDFConvertMe",
+      "h1": "Uji kompresi PDF: hasil nyata",
+      "metaDescription": "Seberapa kecil PDF bisa menjadi? Kami mengompres empat file uji ke ukuran tertentu: hasil, tampilan dekat, dan file untuk diunduh.",
+      "intro": "Seberapa banyak PDF benar-benar mengecil, dan apa pengaruhnya pada kualitas? Kami menjalankan empat file uji melalui kompresor kami sendiri. Inilah ukuran yang terukur, termasuk saat tidak berhasil.",
+      "resultsHeading": "Ukuran file yang terukur",
+      "thFile": "File uji",
+      "original": "Asli",
+      "fileNames": [
+        "Pindaian surat, 1 halaman",
+        "Pindaian kontrak, 5 halaman",
+        "Laporan dengan 3 gambar, 4 halaman",
+        "Dokumen teks, 10 halaman"
+      ],
+      "note": "Angka dengan tanda bintang (*) berarti file tidak bisa sekecil itu. Angka tersebut menunjukkan ukuran terkecil yang kami capai.",
+      "closeHeading": "Tampilan dekat",
+      "closeText": "Bagian halaman yang sama, sangat diperbesar. Pada ukuran normal, perbedaannya lebih kecil.",
+      "learnHeading": "Apa yang ditunjukkan hasilnya",
+      "learn": [
+        "Pindaian mengecil banyak. Kontrak lima halaman turun dari {c0} menjadi {c1} dengan kompresi biasa, bahkan masih muat dalam {k200}.",
+        "Satu halaman pindaian muat dalam {k100} tanpa penurunan yang terlihat. Pada {k50} halaman tetap terbaca, tetapi tepi hurufnya menjadi kasar.",
+        "Gambar yang ditempel di dokumen sering kali terlalu besar. Laporan turun dari {r0} menjadi {r1}.",
+        "Dokumen teks hampir tidak mengecil karena sudah kecil. Milik kami turun dari {t0} menjadi {t1}."
+      ],
+      "howHeading": "Cara kami menguji",
+      "how": "Kami mengukur pada {date} dengan kompresor yang sama seperti yang dipakai situs ini. File-filenya milik kami: dua dokumen mirip pindaian 300 DPI dengan teks rekaan, satu laporan dengan tiga foto bebas pakai, dan satu dokumen teks sepuluh halaman. 1 KB berarti 1.000 byte. Hasil Anda bisa berbeda beberapa persen, tergantung peramban dan file.",
+      "filesHeading": "Periksa sendiri",
+      "files": "Unduh file uji asli dan coba dengan kompresor apa pun:"
     }
   }
 }

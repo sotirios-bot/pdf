@@ -81,7 +81,10 @@
       "compressTo500kb": "500 Ko",
       "compressTo1mb": "1 Mo",
       "compressTo2mb": "2 Mo"
-    }
+    },
+    "seeDifference": "Voyez la différence",
+    "seeResults": "Voir tous les résultats",
+    "trySample": "Essayer avec un fichier d'exemple"
   },
   "meta": {
     "manifestDescription": "Convertissez un PDF en Excel gratuitement : rapide, en ligne et sécurisé.",
@@ -4704,6 +4707,36 @@
           ]
         }
       ]
+    },
+    "compressionTest": {
+      "slug": "pdf-compression-test",
+      "title": "Test de compression PDF : résultats réels — PDFConvertMe",
+      "h1": "Test de compression PDF : résultats réels",
+      "metaDescription": "Jusqu'où peut-on réduire un PDF ? Nous avons compressé quatre fichiers de test à des tailles précises : résultats, gros plans et fichiers à télécharger.",
+      "intro": "De combien un PDF diminue-t-il vraiment, et quel est l'effet sur la qualité ? Nous avons passé quatre fichiers de test dans notre propre compresseur. Voici les tailles mesurées, y compris quand cela n'a pas fonctionné.",
+      "resultsHeading": "Tailles mesurées",
+      "thFile": "Fichier de test",
+      "original": "Original",
+      "fileNames": [
+        "Lettre scannée, 1 page",
+        "Contrat scanné, 5 pages",
+        "Rapport avec 3 images, 4 pages",
+        "Document texte, 10 pages"
+      ],
+      "note": "Un nombre suivi d'un astérisque (*) signifie que le fichier n'a pas pu atteindre cette taille. Il indique la plus petite taille obtenue.",
+      "closeHeading": "Gros plans",
+      "closeText": "La même partie de la page, fortement agrandie. À la taille normale, les différences sont moindres.",
+      "learnHeading": "Ce que montrent les résultats",
+      "learn": [
+        "Les scans diminuent beaucoup. Le contrat de cinq pages est passé de {c0} à {c1} avec la compression normale, et il tient même dans {k200}.",
+        "Une page scannée tient dans {k100} sans perte visible. À {k50}, elle reste lisible, mais le bord des lettres devient irrégulier.",
+        "Les images collées dans un document sont souvent beaucoup trop grandes. Le rapport est passé de {r0} à {r1}.",
+        "Les documents texte diminuent à peine, car ils sont déjà légers. Le nôtre est passé de {t0} à {t1}."
+      ],
+      "howHeading": "Comment nous avons testé",
+      "how": "Mesures effectuées le {date} avec le compresseur utilisé par ce site. Les fichiers sont les nôtres : deux documents imitant un scan à 300 DPI avec un texte inventé, un rapport avec trois photos libres d'utilisation et un document texte de dix pages. 1 Ko correspond à 1 000 octets. Vos résultats peuvent varier de quelques pour cent selon le navigateur et le fichier.",
+      "filesHeading": "Vérifiez par vous-même",
+      "files": "Téléchargez les fichiers de test d'origine et essayez-les dans n'importe quel compresseur :"
     }
   }
 }

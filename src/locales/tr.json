@@ -81,7 +81,10 @@
       "compressTo500kb": "500 KB",
       "compressTo1mb": "1 MB",
       "compressTo2mb": "2 MB"
-    }
+    },
+    "seeDifference": "Farkı görün",
+    "seeResults": "Tüm test sonuçlarını gör",
+    "trySample": "Örnek dosyayla dene"
   },
   "meta": {
     "manifestDescription": "PDF'yi ücretsiz Excel'e dönüştürün — hızlı, çevrimiçi ve güvenli.",
@@ -4704,6 +4707,36 @@
           ]
         }
       ]
+    },
+    "compressionTest": {
+      "slug": "pdf-compression-test",
+      "title": "PDF sıkıştırma testi: gerçek sonuçlar — PDFConvertMe",
+      "h1": "PDF sıkıştırma testi: gerçek sonuçlar",
+      "metaDescription": "Bir PDF ne kadar küçülebilir? Dört test dosyasını belirli boyutlara sıkıştırdık: sonuçlar, yakın çekimler ve indirilebilir dosyalar.",
+      "intro": "Bir PDF gerçekte ne kadar küçülür ve kaliteye etkisi nedir? Dört test dosyasını kendi sıkıştırıcımızdan geçirdik. İşte ölçülen boyutlar; başarılı olmayan durumlar da dahil.",
+      "resultsHeading": "Ölçülen dosya boyutları",
+      "thFile": "Test dosyası",
+      "original": "Orijinal",
+      "fileNames": [
+        "Taranmış mektup, 1 sayfa",
+        "Taranmış sözleşme, 5 sayfa",
+        "3 görselli rapor, 4 sayfa",
+        "Metin belgesi, 10 sayfa"
+      ],
+      "note": "Yıldızlı (*) sayı, dosyanın o boyuta inemediğini gösterir. Ulaştığımız en küçük boyutu belirtir.",
+      "closeHeading": "Yakın çekimler",
+      "closeText": "Sayfanın aynı bölümü, çok büyütülmüş halde. Normal boyutta farklar daha azdır.",
+      "learnHeading": "Sonuçlar ne gösteriyor",
+      "learn": [
+        "Taramalar çok küçülür. Beş sayfalık sözleşme normal sıkıştırmayla {c0} boyutundan {c1} boyutuna indi ve {k200} sınırına bile sığıyor.",
+        "Taranmış bir sayfa, görünür bir kayıp olmadan {k100} sınırına sığar. {k50} boyutunda okunaklı kalır, ancak harflerin kenarları pürüzlenir.",
+        "Belgeye yapıştırılan görseller çoğu zaman gereğinden büyüktür. Rapor {r0} boyutundan {r1} boyutuna indi.",
+        "Metin belgeleri zaten küçük olduğu için neredeyse hiç küçülmez. Bizimki {t0} boyutundan {t1} boyutuna indi."
+      ],
+      "howHeading": "Nasıl test ettik",
+      "how": "Ölçümleri {date} tarihinde, bu web sitesinin kullandığı sıkıştırıcıyla yaptık. Dosyalar bize ait: 300 DPI'da, uydurma metinli iki tarama benzeri belge, serbestçe kullanılabilen üç fotoğraflı bir rapor ve on sayfalık bir metin belgesi. 1 KB, 1.000 bayttır. Sonuçlarınız tarayıcınıza ve dosyanıza göre yüzde birkaç değişebilir.",
+      "filesHeading": "Kendiniz deneyin",
+      "files": "Orijinal test dosyalarını indirin ve istediğiniz sıkıştırıcıda deneyin:"
     }
   }
 }

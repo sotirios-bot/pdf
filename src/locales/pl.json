@@ -81,7 +81,10 @@
       "compressTo500kb": "500 KB",
       "compressTo1mb": "1 MB",
       "compressTo2mb": "2 MB"
-    }
+    },
+    "seeDifference": "Zobacz różnicę",
+    "seeResults": "Zobacz wszystkie wyniki testu",
+    "trySample": "Wypróbuj na przykładowym pliku"
   },
   "meta": {
     "manifestDescription": "Konwertuj PDF na Excel za darmo – szybko, online i bezpiecznie.",
@@ -4704,6 +4707,36 @@
           ]
         }
       ]
+    },
+    "compressionTest": {
+      "slug": "pdf-compression-test",
+      "title": "Test kompresji PDF: prawdziwe wyniki — PDFConvertMe",
+      "h1": "Test kompresji PDF: prawdziwe wyniki",
+      "metaDescription": "Jak mały może być plik PDF? Skompresowaliśmy cztery pliki testowe do dokładnych rozmiarów: wyniki, zbliżenia i pliki do pobrania.",
+      "intro": "O ile naprawdę zmniejsza się PDF i jak wpływa to na jakość? Przepuściliśmy cztery pliki testowe przez nasz własny kompresor. Oto zmierzone rozmiary, także tam, gdzie się nie udało.",
+      "resultsHeading": "Zmierzone rozmiary plików",
+      "thFile": "Plik testowy",
+      "original": "Oryginał",
+      "fileNames": [
+        "Skan listu, 1 strona",
+        "Skan umowy, 5 stron",
+        "Raport z 3 obrazami, 4 strony",
+        "Dokument tekstowy, 10 stron"
+      ],
+      "note": "Liczba z gwiazdką (*) oznacza, że pliku nie udało się zmniejszyć do tego rozmiaru. Pokazuje najmniejszy osiągnięty rozmiar.",
+      "closeHeading": "Zbliżenia",
+      "closeText": "Ten sam fragment strony w dużym powiększeniu. W normalnym rozmiarze różnice są mniejsze.",
+      "learnHeading": "Co pokazują wyniki",
+      "learn": [
+        "Skany mocno się zmniejszają. Pięciostronicowa umowa zmniejszyła się przy zwykłej kompresji z {c0} do {c1}, a mieści się nawet w {k200}.",
+        "Jedna zeskanowana strona mieści się w {k100} bez widocznej straty. Przy {k50} pozostaje czytelna, ale krawędzie liter stają się nierówne.",
+        "Obrazy wklejone do dokumentu są często o wiele za duże. Raport zmniejszył się z {r0} do {r1}.",
+        "Dokumenty tekstowe prawie się nie zmniejszają, bo są już małe. Nasz zmniejszył się z {t0} do {t1}."
+      ],
+      "howHeading": "Jak testowaliśmy",
+      "how": "Pomiary wykonaliśmy {date} tym samym kompresorem, którego używa ta witryna. Pliki są nasze: dwa dokumenty przypominające skany 300 DPI ze zmyślonym tekstem, raport z trzema zdjęciami do swobodnego użytku i dziesięciostronicowy dokument tekstowy. 1 KB to 1000 bajtów. Twoje wyniki mogą się różnić o kilka procent zależnie od przeglądarki i pliku.",
+      "filesHeading": "Sprawdź samodzielnie",
+      "files": "Pobierz oryginalne pliki testowe i wypróbuj je w dowolnym kompresorze:"
     }
   }
 }

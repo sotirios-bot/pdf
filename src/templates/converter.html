@@ -27,6 +27,7 @@
             data-endpoint="{{endpoint}}"
             data-local="{{localToolsHref}}"
             data-ext="{{downloadExt}}"
+            data-units="{{sizeUnits}}"
             data-accept-ext="{{acceptExt}}"
             data-download-event="{{downloadEvent}}"
             data-msg-converting="{{uploaderConverting}}"
@@ -42,6 +43,7 @@
           <span class="drop-hint">{{uploaderHint}}</span>
           <input id="fileInput" type="file" accept="{{inputAccept}}"{{fileMultiple}} hidden />
         </label>
+        {{sampleButton}}
         <p id="fileName" class="file-name" hidden></p>
         {{paramField}}
         <button id="convertBtn" type="submit" class="btn-primary" disabled>{{uploaderButton}}</button>
@@ -63,6 +65,8 @@
         {{howToList}}
       </ol>
     </section>
+
+    {{compareSection}}
 
     {{benefitsSection}}
 

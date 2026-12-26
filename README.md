@@ -60,6 +60,12 @@ After each production deployment, `.github/workflows/indexnow.yml` sends the
 pages whose text changed to Bing and other IndexNow search engines. Preview it
 with `node scripts/indexnow.mjs <previous-commit> --dry-run`.
 
+### Compression test page
+
+After changing the compressor, run `node scripts/measure-compression.mjs`. It
+measures the files in `src/samples/` again and redraws the close-ups; the
+numbers on the page, in `llms.txt` and in `results.csv` come from there.
+
 ### Large files
 
 Vercel rejects uploads over 4.5 MB, so files above 4 MB are processed in the
