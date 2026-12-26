@@ -51,7 +51,8 @@
     "sitemap": "Webbplatskarta",
     "toolsHeading": "Verktyg",
     "property": "Ett projekt från {x}",
-    "madeIn": "Skapad med ❤️ i Singapore"
+    "madeIn": "Skapad med ❤️ i Singapore",
+    "about": "Om oss"
   },
   "common": {
     "languageLabel": "Språk",
@@ -4483,7 +4484,7 @@
           "heading": "4. Hur vi använder dina uppgifter",
           "body": [
             "Vi använder dina filer enbart för att utföra den uppgift du begär. Vi använder dem inte för annonsering, statistik eller för att träna artificiell intelligens. Vi använder teknisk information och användningsinformation för att driva, skydda och förbättra Tjänsten och för att uppfylla våra rättsliga skyldigheter. Annonser finansierar Tjänsten så att den kan förbli gratis.",
-            "Om du befinner dig i Europeiska ekonomiska samarbetsområdet, Storbritannien eller Schweiz stöder vi oss på följande rättsliga grunder: att tillhandahålla den begärda tjänsten, för dina filer; vårt berättigade intresse av en säker och fungerande webbplats, för teknisk information; och ditt samtycke, för statistik- och annonscookies."
+            "Om du befinner dig i Europeiska ekonomiska samarbetsområdet, Storbritannien eller Schweiz stöder vi oss på följande rättsliga grunder: att tillhandahålla den begärda tjänsten, för dina filer; vårt berättigade intresse av en säker och fungerande webbplats, för teknisk information."
           ]
         },
         {
@@ -4503,7 +4504,7 @@
               "<strong>Statistik:</strong> cookies från Google Analytics hjälper oss att räkna besök och se vilka verktyg som används.",
               "<strong>Annonsering:</strong> Google och dess partner använder cookies för att visa annonser, begränsa hur ofta du ser dem, mäta dem och förhindra bedrägerier."
             ],
-            "Om du befinner dig i Europeiska ekonomiska samarbetsområdet, Storbritannien eller Schweiz används dessa cookies bara om du har samtyckt till dem. I så fall kan du när som helst ändra eller återkalla ditt val via länken till integritets- och cookieinställningar på webbplatsen.",
+            "Om du befinner dig i Europeiska ekonomiska samarbetsområdet, Storbritannien eller Schweiz har vi stängt av dessa cookies.",
             "Du kan också blockera eller ta bort cookies i webbläsarens inställningar. Verktygen fortsätter att fungera."
           ]
         },
@@ -4654,6 +4655,52 @@
           "heading": "12. Kontakta oss",
           "body": [
             "Om du har frågor om Villkoren kan du kontakta XYZ Lab Pte. Ltd., 160 Robinson Road, #14-04, Singapore Business Federation Center, Singapore 068914, eller mejla hello@xyzlab.com."
+          ]
+        }
+      ]
+    },
+    "about": {
+      "slug": "about",
+      "title": "Om PDFConvertMe — XYZ Lab Pte. Ltd.",
+      "metaDescription": "Vem som driver PDFConvertMe, hur dina filer hanteras, varför det är gratis och vad det inte kan göra.",
+      "h1": "Om PDFConvertMe",
+      "intro": "PDFConvertMe är en samling kostnadsfria onlineverktyg för vardagligt arbete med PDF-filer. Du behöver inte installera något eller skapa ett konto.",
+      "sections": [
+        {
+          "heading": "Vad du kan göra här",
+          "body": [
+            "Konvertera PDF-filer till Word, Excel, PowerPoint, bilder och text. Gör om bilder, Markdown och textfiler till PDF. Slå ihop, dela, rotera och numrera sidor, komprimera en PDF till en exakt storlek och lägg till eller ta bort ett lösenord. Alla verktyg finns på 18 språk."
+          ]
+        },
+        {
+          "heading": "Vem som driver det",
+          "body": [
+            "PDFConvertMe ägs och drivs av <a href=\"https://xyzlab.com/\">XYZ Lab Pte. Ltd.</a>, ett företag i Singapore."
+          ]
+        },
+        {
+          "heading": "Hur dina filer hanteras",
+          "body": [
+            "Filer på upp till cirka 4 MB behandlas i vår servers minne och sparas inte efteråt. Större filer behandlas i din egen webbläsare och laddas aldrig upp.",
+            "Ingen tittar på dina filer, och vi använder dem inte för annonsering eller för att träna artificiell intelligens. Läs mer: <a href=\"/sv/privacy/\">Integritetspolicy</a>."
+          ]
+        },
+        {
+          "heading": "Varför det är gratis",
+          "body": [
+            "Annonser finansierar webbplatsen. Därför finns det inget abonnemang, ingen registrering och ingen vattenstämpel på resultaten."
+          ]
+        },
+        {
+          "heading": "Vad det inte kan göra",
+          "body": [
+            "Det kan ännu inte läsa text på skannade sidor, och filer får vara högst 20 MB. Mycket komplexa layouter kan behöva små justeringar efter konverteringen. Om en PDF inte kan komprimeras till den valda storleken säger verktyget till."
+          ]
+        },
+        {
+          "heading": "Kontakt",
+          "body": [
+            "Har du en fråga, ett problem eller en idé? Skriv till <a href=\"mailto:hello@xyzlab.com\">hello@xyzlab.com</a>."
           ]
         }
       ]

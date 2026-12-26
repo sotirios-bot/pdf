@@ -51,7 +51,8 @@
     "sitemap": "Sitemap",
     "toolsHeading": "Tools",
     "property": "Een project van {x}",
-    "madeIn": "Met ❤️ gemaakt in Singapore"
+    "madeIn": "Met ❤️ gemaakt in Singapore",
+    "about": "Over ons"
   },
   "common": {
     "languageLabel": "Taal",
@@ -4483,7 +4484,7 @@
           "heading": "4. Hoe we je gegevens gebruiken",
           "body": [
             "We gebruiken je bestanden alleen om de gevraagde taak uit te voeren. We gebruiken ze niet voor advertenties, statistieken of het trainen van kunstmatige intelligentie. We gebruiken technische gegevens en gebruiksgegevens om de Dienst te laten werken, te beveiligen en te verbeteren en om aan onze wettelijke verplichtingen te voldoen. Advertenties betalen de Dienst, zodat die gratis kan blijven.",
-            "Als je je in de Europese Economische Ruimte, het Verenigd Koninkrijk of Zwitserland bevindt, baseren we ons op deze rechtsgronden: het leveren van de gevraagde dienst, voor je bestanden; ons gerechtvaardigd belang bij een veilige en werkende website, voor technische gegevens; en je toestemming, voor statistiek- en advertentiecookies."
+            "Als je je in de Europese Economische Ruimte, het Verenigd Koninkrijk of Zwitserland bevindt, baseren we ons op deze rechtsgronden: het leveren van de gevraagde dienst, voor je bestanden; ons gerechtvaardigd belang bij een veilige en werkende website, voor technische gegevens."
           ]
         },
         {
@@ -4503,7 +4504,7 @@
               "<strong>Statistieken:</strong> cookies van Google Analytics helpen ons bezoeken te tellen en te zien welke tools worden gebruikt.",
               "<strong>Advertenties:</strong> Google en zijn partners gebruiken cookies om advertenties te tonen, te beperken hoe vaak je ze ziet, ze te meten en fraude te voorkomen."
             ],
-            "Als je je in de Europese Economische Ruimte, het Verenigd Koninkrijk of Zwitserland bevindt, worden deze cookies alleen gebruikt als je ermee hebt ingestemd. In dat geval kun je je keuze op elk moment wijzigen of intrekken via de link naar de privacy- en cookie-instellingen op deze website.",
+            "Als je je in de Europese Economische Ruimte, het Verenigd Koninkrijk of Zwitserland bevindt, hebben we deze cookies uitgeschakeld.",
             "Je kunt cookies ook blokkeren of verwijderen in je browserinstellingen. De tools blijven werken."
           ]
         },
@@ -4654,6 +4655,52 @@
           "heading": "12. Contact",
           "body": [
             "Heb je vragen over deze Voorwaarden, neem dan contact op met XYZ Lab Pte. Ltd., 160 Robinson Road, #14-04, Singapore Business Federation Center, Singapore 068914, of mail naar hello@xyzlab.com."
+          ]
+        }
+      ]
+    },
+    "about": {
+      "slug": "about",
+      "title": "Over PDFConvertMe — XYZ Lab Pte. Ltd.",
+      "metaDescription": "Wie PDFConvertMe beheert, hoe je bestanden worden verwerkt, waarom het gratis is en wat het niet kan.",
+      "h1": "Over PDFConvertMe",
+      "intro": "PDFConvertMe is een verzameling gratis online tools voor dagelijks werk met PDF's. Je hoeft niets te installeren en geen account aan te maken.",
+      "sections": [
+        {
+          "heading": "Wat je hier kunt doen",
+          "body": [
+            "Converteer PDF's naar Word, Excel, PowerPoint, afbeeldingen en tekst. Maak PDF's van afbeeldingen, Markdown- en tekstbestanden. Voeg pagina's samen, splits, draai en nummer ze, comprimeer een PDF naar een exacte grootte en voeg een wachtwoord toe of verwijder het. Alle tools zijn beschikbaar in 18 talen."
+          ]
+        },
+        {
+          "heading": "Wie het beheert",
+          "body": [
+            "PDFConvertMe is eigendom van en wordt beheerd door <a href=\"https://xyzlab.com/\">XYZ Lab Pte. Ltd.</a>, een bedrijf in Singapore."
+          ]
+        },
+        {
+          "heading": "Hoe je bestanden worden verwerkt",
+          "body": [
+            "Bestanden tot ongeveer 4 MB worden in het geheugen van onze server verwerkt en daarna niet bewaard. Grotere bestanden worden in je eigen browser verwerkt en nooit geüpload.",
+            "Niemand bekijkt je bestanden en we gebruiken ze niet voor advertenties of om kunstmatige intelligentie te trainen. Meer informatie: <a href=\"/nl/privacy/\">Privacybeleid</a>."
+          ]
+        },
+        {
+          "heading": "Waarom het gratis is",
+          "body": [
+            "Advertenties betalen de website. Daarom is er geen abonnement, geen registratie en geen watermerk op je resultaten."
+          ]
+        },
+        {
+          "heading": "Wat het niet kan",
+          "body": [
+            "Het kan nog geen tekst op gescande pagina's lezen en bestanden mogen maximaal 20 MB zijn. Zeer complexe opmaak kan na de conversie kleine correcties nodig hebben. Kan een PDF niet naar de gekozen grootte worden gecomprimeerd, dan meldt de tool dat."
+          ]
+        },
+        {
+          "heading": "Contact",
+          "body": [
+            "Heb je een vraag, een probleem of een idee? Mail naar <a href=\"mailto:hello@xyzlab.com\">hello@xyzlab.com</a>."
           ]
         }
       ]

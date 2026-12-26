@@ -51,7 +51,8 @@
     "sitemap": "Site haritası",
     "toolsHeading": "Araçlar",
     "property": "Bir {x} projesidir",
-    "madeIn": "Singapur'da ❤️ ile yapıldı"
+    "madeIn": "Singapur'da ❤️ ile yapıldı",
+    "about": "Hakkında"
   },
   "common": {
     "languageLabel": "Dil",
@@ -3184,7 +3185,7 @@
           "heading": "4. Bilgilerinizi Nasıl Kullanırız",
           "body": [
             "Dosyalarınızı yalnızca istediğiniz işlemi yapmak için kullanırız. Reklam, analiz veya yapay zekâ eğitimi için kullanmayız. Teknik bilgileri ve kullanım bilgilerini Hizmeti çalıştırmak, korumak ve geliştirmek ve yasal yükümlülüklerimize uymak için kullanırız. Reklamlar, ücretsiz kalabilmesi için Hizmeti finanse eder.",
-            "Avrupa Ekonomik Alanı, Birleşik Krallık veya İsviçre'deyseniz şu hukuki dayanaklara güveniriz: dosyalarınız için istediğiniz hizmeti sunmak; teknik bilgiler için güvenli ve çalışan bir web sitesine yönelik meşru menfaatimiz; analiz ve reklam çerezleri için rızanız."
+            "Avrupa Ekonomik Alanı, Birleşik Krallık veya İsviçre'deyseniz şu hukuki dayanaklara güveniriz: dosyalarınız için istediğiniz hizmeti sunmak; teknik bilgiler için güvenli ve çalışan bir web sitesine yönelik meşru menfaatimiz."
           ]
         },
         {
@@ -3204,7 +3205,7 @@
               "<strong>Analiz:</strong> Google Analytics çerezleri ziyaretleri saymamıza ve hangi araçların kullanıldığını görmemize yardımcı olur.",
               "<strong>Reklam:</strong> Google ve iş ortakları; reklam göstermek, onları ne sıklıkta gördüğünüzü sınırlamak, ölçmek ve dolandırıcılığı önlemek için çerez kullanır."
             ],
-            "Avrupa Ekonomik Alanı, Birleşik Krallık veya İsviçre'deyseniz bu çerezler yalnızca izin verdiyseniz kullanılır. İzin verdiyseniz seçiminizi bu web sitesindeki gizlilik ve çerez ayarları bağlantısından istediğiniz zaman değiştirebilir veya geri alabilirsiniz.",
+            "Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'deki ziyaretçiler için bu çerezleri kapattık.",
             "Çerezleri tarayıcı ayarlarınızdan da engelleyebilir veya silebilirsiniz. Araçlar çalışmaya devam eder."
           ]
         },
@@ -4657,6 +4658,52 @@
           }
         ]
       }
+    },
+    "about": {
+      "slug": "about",
+      "title": "PDFConvertMe Hakkında — XYZ Lab Pte. Ltd.",
+      "metaDescription": "PDFConvertMe'yi kim işletiyor, dosyalarınız nasıl işleniyor, neden ücretsiz ve neleri yapamıyor.",
+      "h1": "PDFConvertMe Hakkında",
+      "intro": "PDFConvertMe, günlük PDF işleri için ücretsiz çevrimiçi araçlardan oluşur. Kurulum da hesap da gerekmez.",
+      "sections": [
+        {
+          "heading": "Burada neler yapabilirsiniz",
+          "body": [
+            "PDF'leri Word, Excel, PowerPoint, görsel ve metne dönüştürün. Görselleri, Markdown ve metin dosyalarını PDF yapın. Sayfaları birleştirin, bölün, döndürün ve numaralandırın, PDF'i belirli bir boyuta sıkıştırın, parola ekleyin veya kaldırın. Tüm araçlar 18 dilde kullanılabilir."
+          ]
+        },
+        {
+          "heading": "Kim işletiyor",
+          "body": [
+            "PDFConvertMe'nin sahibi ve işletmecisi, Singapur'da bulunan <a href=\"https://xyzlab.com/\">XYZ Lab Pte. Ltd.</a> şirketidir."
+          ]
+        },
+        {
+          "heading": "Dosyalarınız nasıl işlenir",
+          "body": [
+            "Yaklaşık 4 MB'ye kadar dosyalar sunucumuzun belleğinde işlenir ve sonrasında saklanmaz. Daha büyük dosyalar kendi tarayıcınızda işlenir ve hiç yüklenmez.",
+            "Dosyalarınıza kimse bakmaz; onları reklam veya yapay zekâ eğitimi için kullanmayız. Ayrıntılar için: <a href=\"/tr/privacy/\">Gizlilik Politikası</a>."
+          ]
+        },
+        {
+          "heading": "Neden ücretsiz",
+          "body": [
+            "Siteyi reklamlar finanse eder. Bu yüzden abonelik, kayıt veya sonuçlarda filigran yoktur."
+          ]
+        },
+        {
+          "heading": "Neleri yapamaz",
+          "body": [
+            "Taranmış sayfalardaki metni henüz okuyamaz ve dosyalar en fazla 20 MB olabilir. Çok karmaşık düzenler dönüştürmeden sonra küçük düzeltmeler gerektirebilir. Bir PDF seçtiğiniz boyuta sıkıştırılamazsa araç bunu size söyler."
+          ]
+        },
+        {
+          "heading": "İletişim",
+          "body": [
+            "Bir sorunuz, sorununuz veya fikriniz mi var? <a href=\"mailto:hello@xyzlab.com\">hello@xyzlab.com</a> adresine yazın."
+          ]
+        }
+      ]
     }
   }
 }

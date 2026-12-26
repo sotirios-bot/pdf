@@ -1,0 +1,36 @@
+# After each production deployment, tell Bing and other IndexNow search engines
+# which pages changed. Can also be started by hand to send every page.
+name: Notify search engines
+on:
+  deployment_status:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  deployments: read
+
+jobs:
+  indexnow:
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (github.event.deployment_status.state == 'success' && github.event.deployment.environment == 'Production')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.deployment.sha || github.sha }}
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Send changed pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SHA: ${{ github.event.deployment.sha }}
+        run: |
+          previous=""
+          if [ -n "$SHA" ]; then
+            previous=$(gh api "repos/$GITHUB_REPOSITORY/deployments?environment=Production&per_page=20" --jq "[.[] | select(.sha != \"$SHA\")][0].sha // empty")
+          fi
+          node scripts/indexnow.mjs $previous

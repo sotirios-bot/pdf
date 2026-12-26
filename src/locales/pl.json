@@ -51,7 +51,8 @@
     "sitemap": "Mapa witryny",
     "toolsHeading": "Narzędzia",
     "property": "Projekt {x}",
-    "madeIn": "Stworzone z ❤️ w Singapurze"
+    "madeIn": "Stworzone z ❤️ w Singapurze",
+    "about": "O nas"
   },
   "common": {
     "languageLabel": "Język",
@@ -4483,7 +4484,7 @@
           "heading": "4. Jak wykorzystujemy Twoje dane",
           "body": [
             "Używamy Twoich plików wyłącznie do wykonania zleconego zadania. Nie używamy ich do reklam, statystyk ani trenowania sztucznej inteligencji. Dane techniczne i dane o korzystaniu służą nam do prowadzenia, zabezpieczania i ulepszania Usługi oraz wypełniania obowiązków prawnych. Reklamy finansują Usługę, dzięki czemu może pozostać bezpłatna.",
-            "Jeśli znajdujesz się w Europejskim Obszarze Gospodarczym, Wielkiej Brytanii lub Szwajcarii, opieramy się na następujących podstawach prawnych: świadczenie zamówionej usługi – w odniesieniu do plików; nasz prawnie uzasadniony interes w bezpiecznej i działającej witrynie – w odniesieniu do danych technicznych; Twoja zgoda – w odniesieniu do statystycznych i reklamowych plików cookie."
+            "Jeśli znajdujesz się w Europejskim Obszarze Gospodarczym, Wielkiej Brytanii lub Szwajcarii, opieramy się na następujących podstawach prawnych: świadczenie zamówionej usługi – w odniesieniu do plików; nasz prawnie uzasadniony interes w bezpiecznej i działającej witrynie – w odniesieniu do danych technicznych."
           ]
         },
         {
@@ -4503,7 +4504,7 @@
               "<strong>Statystyk:</strong> pliki cookie Google Analytics pomagają nam liczyć wizyty i sprawdzać, które narzędzia są używane.",
               "<strong>Reklam:</strong> Google i jego partnerzy używają plików cookie, aby wyświetlać reklamy, ograniczać częstotliwość ich wyświetlania, mierzyć je i zapobiegać oszustwom."
             ],
-            "Jeśli znajdujesz się w Europejskim Obszarze Gospodarczym, Wielkiej Brytanii lub Szwajcarii, te pliki cookie są używane tylko za Twoją zgodą. Jeśli wyrazisz zgodę, możesz ją w każdej chwili zmienić lub wycofać za pomocą linku do ustawień prywatności i plików cookie w tej witrynie.",
+            "Jeśli znajdujesz się w Europejskim Obszarze Gospodarczym, Wielkiej Brytanii lub Szwajcarii, te pliki cookie są wyłączone.",
             "Możesz też blokować lub usuwać pliki cookie w ustawieniach przeglądarki. Narzędzia nadal będą działać."
           ]
         },
@@ -4654,6 +4655,52 @@
           "heading": "12. Kontakt",
           "body": [
             "W razie pytań dotyczących Regulaminu skontaktuj się z nami: XYZ Lab Pte. Ltd., 160 Robinson Road, #14-04, Singapore Business Federation Center, Singapore 068914, lub e-mailem: hello@xyzlab.com."
+          ]
+        }
+      ]
+    },
+    "about": {
+      "slug": "about",
+      "title": "O PDFConvertMe — XYZ Lab Pte. Ltd.",
+      "metaDescription": "Kto prowadzi PDFConvertMe, jak przetwarzane są Twoje pliki, dlaczego jest darmowy i czego nie potrafi.",
+      "h1": "O PDFConvertMe",
+      "intro": "PDFConvertMe to zestaw darmowych narzędzi online do codziennej pracy z plikami PDF. Niczego nie trzeba instalować ani zakładać konta.",
+      "sections": [
+        {
+          "heading": "Co możesz tu zrobić",
+          "body": [
+            "Konwertuj PDF na Word, Excel, PowerPoint, obrazy i tekst. Zamieniaj obrazy, Markdown i pliki tekstowe na PDF. Łącz, dziel, obracaj i numeruj strony, kompresuj PDF do dokładnego rozmiaru, dodawaj lub usuwaj hasło. Wszystkie narzędzia są dostępne w 18 językach."
+          ]
+        },
+        {
+          "heading": "Kto go prowadzi",
+          "body": [
+            "PDFConvertMe należy do <a href=\"https://xyzlab.com/\">XYZ Lab Pte. Ltd.</a>, firmy z Singapuru, która go także prowadzi."
+          ]
+        },
+        {
+          "heading": "Jak przetwarzane są Twoje pliki",
+          "body": [
+            "Pliki do około 4 MB są przetwarzane w pamięci naszego serwera i potem nie są przechowywane. Większe pliki są przetwarzane w Twojej przeglądarce i nigdy nie są przesyłane.",
+            "Nikt nie przegląda Twoich plików i nie używamy ich do reklam ani do trenowania sztucznej inteligencji. Szczegóły: <a href=\"/pl/privacy/\">Polityka prywatności</a>."
+          ]
+        },
+        {
+          "heading": "Dlaczego jest darmowy",
+          "body": [
+            "Witrynę finansują reklamy. Dlatego nie ma subskrypcji, rejestracji ani znaków wodnych na wynikach."
+          ]
+        },
+        {
+          "heading": "Czego nie potrafi",
+          "body": [
+            "Nie odczytuje jeszcze tekstu ze zeskanowanych stron, a pliki mogą mieć do 20 MB. Bardzo złożone układy mogą wymagać drobnych poprawek po konwersji. Jeśli pliku PDF nie da się skompresować do wybranego rozmiaru, narzędzie o tym poinformuje."
+          ]
+        },
+        {
+          "heading": "Kontakt",
+          "body": [
+            "Masz pytanie, problem lub pomysł? Napisz na <a href=\"mailto:hello@xyzlab.com\">hello@xyzlab.com</a>."
           ]
         }
       ]

@@ -51,7 +51,8 @@
     "sitemap": "Mappa del sito",
     "toolsHeading": "Strumenti",
     "property": "Un progetto di {x}",
-    "madeIn": "Fatto con ❤️ a Singapore"
+    "madeIn": "Fatto con ❤️ a Singapore",
+    "about": "Chi siamo"
   },
   "common": {
     "languageLabel": "Lingua",
@@ -4483,7 +4484,7 @@
           "heading": "4. Come usiamo le tue informazioni",
           "body": [
             "Usiamo i tuoi file solo per svolgere l'operazione richiesta. Non li usiamo per pubblicità, statistiche o per addestrare intelligenze artificiali. Usiamo le informazioni tecniche e di utilizzo per gestire, proteggere e migliorare il Servizio e per rispettare i nostri obblighi di legge. La pubblicità finanzia il Servizio, così può restare gratuito.",
-            "Se ti trovi nello Spazio economico europeo, nel Regno Unito o in Svizzera, ci basiamo su queste basi giuridiche: la fornitura del servizio richiesto, per i tuoi file; il nostro legittimo interesse a un sito sicuro e funzionante, per le informazioni tecniche; il tuo consenso, per i cookie statistici e pubblicitari."
+            "Se ti trovi nello Spazio economico europeo, nel Regno Unito o in Svizzera, ci basiamo su queste basi giuridiche: la fornitura del servizio richiesto, per i tuoi file; il nostro legittimo interesse a un sito sicuro e funzionante, per le informazioni tecniche."
           ]
         },
         {
@@ -4503,7 +4504,7 @@
               "<strong>Statistiche:</strong> i cookie di Google Analytics ci aiutano a contare le visite e a vedere quali strumenti vengono usati.",
               "<strong>Pubblicità:</strong> Google e i suoi partner usano i cookie per mostrare annunci, limitarne la frequenza, misurarli e prevenire le frodi."
             ],
-            "Se ti trovi nello Spazio economico europeo, nel Regno Unito o in Svizzera, questi cookie vengono usati solo se li hai accettati. In tal caso puoi modificare o revocare la tua scelta in qualsiasi momento tramite il link alle impostazioni di privacy e cookie presente su questo sito.",
+            "Se ti trovi nello Spazio economico europeo, nel Regno Unito o in Svizzera, abbiamo disattivato questi cookie.",
             "Puoi anche bloccare o eliminare i cookie nelle impostazioni del browser. Gli strumenti continueranno a funzionare."
           ]
         },
@@ -4654,6 +4655,52 @@
           "heading": "12. Contatti",
           "body": [
             "Per domande sui Termini, scrivi a XYZ Lab Pte. Ltd., 160 Robinson Road, #14-04, Singapore Business Federation Center, Singapore 068914, o via email a hello@xyzlab.com."
+          ]
+        }
+      ]
+    },
+    "about": {
+      "slug": "about",
+      "title": "Informazioni su PDFConvertMe — XYZ Lab Pte. Ltd.",
+      "metaDescription": "Chi gestisce PDFConvertMe, come vengono trattati i tuoi file, perché è gratis e che cosa non sa fare.",
+      "h1": "Informazioni su PDFConvertMe",
+      "intro": "PDFConvertMe è una raccolta di strumenti online gratuiti per il lavoro quotidiano con i PDF. Non c'è nulla da installare né un account da creare.",
+      "sections": [
+        {
+          "heading": "Che cosa puoi fare qui",
+          "body": [
+            "Converti PDF in Word, Excel, PowerPoint, immagini e testo. Trasforma immagini, Markdown e file di testo in PDF. Unisci, dividi, ruota e numera le pagine, comprimi un PDF a una dimensione esatta e aggiungi o rimuovi una password. Tutti gli strumenti sono disponibili in 18 lingue."
+          ]
+        },
+        {
+          "heading": "Chi lo gestisce",
+          "body": [
+            "PDFConvertMe è di proprietà di <a href=\"https://xyzlab.com/\">XYZ Lab Pte. Ltd.</a>, un'azienda di Singapore che lo gestisce."
+          ]
+        },
+        {
+          "heading": "Come vengono trattati i tuoi file",
+          "body": [
+            "I file fino a circa 4 MB vengono elaborati nella memoria del nostro server e poi non vengono conservati. I file più grandi vengono elaborati nel tuo browser e non vengono mai caricati.",
+            "Nessuno guarda i tuoi file e non li usiamo per la pubblicità né per addestrare intelligenze artificiali. Maggiori dettagli: <a href=\"/it/privacy/\">Informativa sulla privacy</a>."
+          ]
+        },
+        {
+          "heading": "Perché è gratis",
+          "body": [
+            "Il sito è finanziato dalla pubblicità. Per questo non ci sono abbonamenti, registrazioni o filigrane sui risultati."
+          ]
+        },
+        {
+          "heading": "Che cosa non sa fare",
+          "body": [
+            "Non sa ancora leggere il testo delle pagine scansionate e i file possono arrivare a 20 MB. I layout molto complessi possono richiedere piccole correzioni dopo la conversione. Se un PDF non può essere compresso alla dimensione scelta, lo strumento te lo dice."
+          ]
+        },
+        {
+          "heading": "Contatti",
+          "body": [
+            "Hai una domanda, un problema o un'idea? Scrivi a <a href=\"mailto:hello@xyzlab.com\">hello@xyzlab.com</a>."
           ]
         }
       ]

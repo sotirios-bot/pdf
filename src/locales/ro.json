@@ -51,7 +51,8 @@
     "sitemap": "Harta site-ului",
     "toolsHeading": "Instrumente",
     "property": "Un proiect {x}",
-    "madeIn": "Făcut cu ❤️ în Singapore"
+    "madeIn": "Făcut cu ❤️ în Singapore",
+    "about": "Despre noi"
   },
   "common": {
     "languageLabel": "Limbă",
@@ -4483,7 +4484,7 @@
           "heading": "4. Cum folosim informațiile tale",
           "body": [
             "Folosim fișierele tale doar pentru a efectua operația cerută. Nu le folosim pentru publicitate, statistici sau antrenarea inteligenței artificiale. Folosim informațiile tehnice și de utilizare pentru a opera, securiza și îmbunătăți Serviciul și pentru a ne respecta obligațiile legale. Publicitatea finanțează Serviciul, astfel încât să rămână gratuit.",
-            "Dacă te afli în Spațiul Economic European, Regatul Unit sau Elveția, ne bazăm pe aceste temeiuri juridice: furnizarea serviciului cerut, pentru fișierele tale; interesul nostru legitim pentru un site sigur și funcțional, pentru informațiile tehnice; și consimțământul tău, pentru modulele cookie statistice și publicitare."
+            "Dacă te afli în Spațiul Economic European, Regatul Unit sau Elveția, ne bazăm pe aceste temeiuri juridice: furnizarea serviciului cerut, pentru fișierele tale; interesul nostru legitim pentru un site sigur și funcțional, pentru informațiile tehnice."
           ]
         },
         {
@@ -4503,7 +4504,7 @@
               "<strong>Statistici:</strong> modulele cookie Google Analytics ne ajută să numărăm vizitele și să vedem ce instrumente sunt folosite.",
               "<strong>Publicitate:</strong> Google și partenerii săi folosesc module cookie pentru a afișa reclame, a limita frecvența lor, a le măsura și a preveni frauda."
             ],
-            "Dacă te afli în Spațiul Economic European, Regatul Unit sau Elveția, aceste module cookie sunt folosite doar dacă le-ai acceptat. În acest caz, îți poți schimba sau retrage alegerea oricând prin linkul către setările de confidențialitate și cookie de pe acest site.",
+            "Dacă te afli în Spațiul Economic European, Regatul Unit sau Elveția, am dezactivat aceste module cookie.",
             "Poți, de asemenea, să blochezi sau să ștergi modulele cookie din setările browserului. Instrumentele vor funcționa în continuare."
           ]
         },
@@ -4654,6 +4655,52 @@
           "heading": "12. Contact",
           "body": [
             "Dacă ai întrebări despre Termeni, contactează XYZ Lab Pte. Ltd., 160 Robinson Road, #14-04, Singapore Business Federation Center, Singapore 068914, sau scrie la hello@xyzlab.com."
+          ]
+        }
+      ]
+    },
+    "about": {
+      "slug": "about",
+      "title": "Despre PDFConvertMe — XYZ Lab Pte. Ltd.",
+      "metaDescription": "Cine administrează PDFConvertMe, cum sunt tratate fișierele tale, de ce este gratuit și ce nu poate face.",
+      "h1": "Despre PDFConvertMe",
+      "intro": "PDFConvertMe este un set de instrumente online gratuite pentru lucrul zilnic cu PDF-uri. Nu trebuie să instalezi nimic și nici să creezi un cont.",
+      "sections": [
+        {
+          "heading": "Ce poți face aici",
+          "body": [
+            "Convertește PDF-uri în Word, Excel, PowerPoint, imagini și text. Transformă imagini, Markdown și fișiere text în PDF. Unește, împarte, rotește și numerotează pagini, comprimă un PDF la o dimensiune exactă și adaugă sau elimină o parolă. Toate instrumentele sunt disponibile în 18 limbi."
+          ]
+        },
+        {
+          "heading": "Cine îl administrează",
+          "body": [
+            "PDFConvertMe este deținut și operat de <a href=\"https://xyzlab.com/\">XYZ Lab Pte. Ltd.</a>, o companie din Singapore."
+          ]
+        },
+        {
+          "heading": "Cum sunt tratate fișierele tale",
+          "body": [
+            "Fișierele de până la aproximativ 4 MB sunt prelucrate în memoria serverului nostru și nu sunt păstrate după aceea. Fișierele mai mari sunt prelucrate în propriul tău browser și nu sunt încărcate niciodată.",
+            "Nimeni nu se uită la fișierele tale și nu le folosim pentru publicitate sau pentru antrenarea inteligenței artificiale. Detalii: <a href=\"/ro/privacy/\">Politica de confidențialitate</a>."
+          ]
+        },
+        {
+          "heading": "De ce este gratuit",
+          "body": [
+            "Reclamele finanțează site-ul. De aceea nu există abonament, înregistrare sau filigran pe rezultate."
+          ]
+        },
+        {
+          "heading": "Ce nu poate face",
+          "body": [
+            "Nu poate citi încă textul din paginile scanate, iar fișierele pot avea până la 20 MB. Machetele foarte complexe pot necesita mici corecturi după conversie. Dacă un PDF nu poate fi comprimat la dimensiunea aleasă, instrumentul îți spune."
+          ]
+        },
+        {
+          "heading": "Contact",
+          "body": [
+            "Ai o întrebare, o problemă sau o idee? Scrie la <a href=\"mailto:hello@xyzlab.com\">hello@xyzlab.com</a>."
           ]
         }
       ]

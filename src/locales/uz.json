@@ -51,7 +51,8 @@
     "sitemap": "Sayt xaritasi",
     "toolsHeading": "Asboblar",
     "property": "{x} loyihasi",
-    "madeIn": "Singapurda ❤️ bilan yaratilgan"
+    "madeIn": "Singapurda ❤️ bilan yaratilgan",
+    "about": "Loyiha haqida"
   },
   "common": {
     "languageLabel": "Til",
@@ -4483,7 +4484,7 @@
           "heading": "4. Ma'lumotlaringizdan qanday foydalanamiz",
           "body": [
             "Fayllaringizdan faqat siz so'ragan vazifani bajarish uchun foydalanamiz. Ulardan reklama, analitika yoki sun'iy intellektni o'rgatish uchun foydalanmaymiz. Texnik va foydalanish ma'lumotlaridan Xizmatni yuritish, himoya qilish va yaxshilash hamda qonun talablarini bajarish uchun foydalanamiz. Reklama Xizmatni moliyalashtiradi, shu sababli u bepul bo'lib qoladi.",
-            "Agar siz Yevropa iqtisodiy hududi, Buyuk Britaniya yoki Shveysariyada bo'lsangiz, quyidagi huquqiy asoslarga tayanamiz: fayllaringiz uchun — so'ralgan xizmatni ko'rsatish; texnik ma'lumotlar uchun — xavfsiz va ishlaydigan saytdan qonuniy manfaatimiz; analitika va reklama cookie fayllari uchun — sizning roziligingiz."
+            "Agar siz Yevropa iqtisodiy hududi, Buyuk Britaniya yoki Shveysariyada bo'lsangiz, quyidagi huquqiy asoslarga tayanamiz: fayllaringiz uchun — so'ralgan xizmatni ko'rsatish; texnik ma'lumotlar uchun — xavfsiz va ishlaydigan saytdan qonuniy manfaatimiz."
           ]
         },
         {
@@ -4503,7 +4504,7 @@
               "<strong>Analitika:</strong> Google Analytics cookie fayllari tashriflarni sanash va qaysi vositalar ishlatilishini ko'rishga yordam beradi.",
               "<strong>Reklama:</strong> Google va uning hamkorlari cookie fayllaridan reklama ko'rsatish, uning takrorlanishini cheklash, o'lchash va firibgarlikning oldini olish uchun foydalanadi."
             ],
-            "Agar siz Yevropa iqtisodiy hududi, Buyuk Britaniya yoki Shveysariyada bo'lsangiz, bu cookie fayllari faqat siz rozilik bergan bo'lsangiz ishlatiladi. Rozilik bergan bo'lsangiz, uni istalgan vaqtda ushbu saytdagi maxfiylik va cookie sozlamalari havolasi orqali o'zgartirishingiz yoki bekor qilishingiz mumkin.",
+            "Yevropa iqtisodiy hududi, Buyuk Britaniya va Shveysariyadagi tashrif buyuruvchilar uchun bu cookie fayllarini o'chirib qo'yganmiz.",
             "Cookie fayllarini brauzer sozlamalarida bloklash yoki o'chirish ham mumkin. Vositalar ishlashda davom etadi."
           ]
         },
@@ -4654,6 +4655,52 @@
           "heading": "12. Biz bilan bog'lanish",
           "body": [
             "Shartlar haqida savollaringiz bo'lsa, biz bilan bog'laning: XYZ Lab Pte. Ltd., 160 Robinson Road, #14-04, Singapore Business Federation Center, Singapore 068914 yoki hello@xyzlab.com elektron pochtasi."
+          ]
+        }
+      ]
+    },
+    "about": {
+      "slug": "about",
+      "title": "PDFConvertMe haqida — XYZ Lab Pte. Ltd.",
+      "metaDescription": "PDFConvertMe'ni kim boshqaradi, fayllaringiz qanday qayta ishlanadi, nega bepul va nimalarni qila olmaydi.",
+      "h1": "PDFConvertMe haqida",
+      "intro": "PDFConvertMe — PDF bilan kundalik ishlar uchun bepul onlayn vositalar to'plami. Hech narsa o'rnatish yoki hisob ochish shart emas.",
+      "sections": [
+        {
+          "heading": "Bu yerda nima qilish mumkin",
+          "body": [
+            "PDF'ni Word, Excel, PowerPoint, rasm va matnga aylantiring. Rasmlar, Markdown va matn fayllarini PDF'ga aylantiring. Sahifalarni birlashtiring, bo'ling, aylantiring va raqamlang, PDF'ni aniq hajmgacha siqing, parol qo'ying yoki olib tashlang. Barcha vositalar 18 tilda mavjud."
+          ]
+        },
+        {
+          "heading": "Kim boshqaradi",
+          "body": [
+            "PDFConvertMe Singapurdagi <a href=\"https://xyzlab.com/\">XYZ Lab Pte. Ltd.</a> kompaniyasiga tegishli va u tomonidan boshqariladi."
+          ]
+        },
+        {
+          "heading": "Fayllaringiz qanday qayta ishlanadi",
+          "body": [
+            "Taxminan 4 MB gacha fayllar serverimiz xotirasida qayta ishlanadi va keyin saqlanmaydi. Kattaroq fayllar o'z brauzeringizda qayta ishlanadi va hech qayerga yuklanmaydi.",
+            "Fayllaringizni hech kim ko'rmaydi, biz ulardan reklama yoki sun'iy intellektni o'rgatish uchun foydalanmaymiz. Batafsil: <a href=\"/uz/privacy/\">Maxfiylik siyosati</a>."
+          ]
+        },
+        {
+          "heading": "Nega bepul",
+          "body": [
+            "Saytni reklama moliyalashtiradi. Shuning uchun obuna ham, ro'yxatdan o'tish ham, natijalarda suv belgisi ham yo'q."
+          ]
+        },
+        {
+          "heading": "Nimalarni qila olmaydi",
+          "body": [
+            "Skanerlangan sahifalardagi matnni hozircha o'qiy olmaydi, fayl hajmi esa 20 MB gacha. Juda murakkab maketlar aylantirilgandan keyin kichik tuzatishlarni talab qilishi mumkin. PDF tanlangan hajmgacha siqilmasa, vosita buni aytadi."
+          ]
+        },
+        {
+          "heading": "Aloqa",
+          "body": [
+            "Savolingiz, muammongiz yoki g'oyangiz bormi? <a href=\"mailto:hello@xyzlab.com\">hello@xyzlab.com</a> manziliga yozing."
           ]
         }
       ]

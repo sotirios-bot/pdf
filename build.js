@@ -25,6 +25,9 @@ const config = {
   // "Import from URL" box on the homepage. Off: nothing behind it downloads the
   // file yet, it only looked at the address. Needs a server-side fetch first.
   heroUrlImport: false,
+  // Proves to Bing and other IndexNow search engines that we own the site; not a
+  // secret. Used by scripts/indexnow.mjs, served at /<key>.txt.
+  indexNowKey: "2c23eba8695561a7ea6af72f54e30baf",
   org: {
     name: "PDFConvertMe",
     legalName: "XYZ Lab Pte. Ltd.",
@@ -72,6 +75,7 @@ const config = {
     { id: "extractImages", template: "converter.html", type: "converter", category: "convert", endpoint: "/api/transform?op=extract-images", ext: "zip", downloadEvent: "extract_images_download", inputAccept: "application/pdf,.pdf", acceptExt: "pdf", locales: ["en", "ru", "tr", "kk", "uz", "es", "pt", "fr", "de", "pl", "id", "vi", "it", "nl", "ro", "sv", "zh-hans", "zh-hant"] },
     { id: "protectPdf", template: "converter.html", type: "converter", category: "security", endpoint: "/api/transform?op=protect", ext: "pdf", downloadEvent: "protect_pdf_download", inputAccept: "application/pdf,.pdf", acceptExt: "pdf", param: "password", paramType: "password", paramIn: "header", paramHeader: "x-pdf-password", locales: ["en", "ru", "tr", "kk", "uz", "es", "pt", "fr", "de", "pl", "id", "vi", "it", "nl", "ro", "sv", "zh-hans", "zh-hant"] },
     { id: "unlockPdf", template: "converter.html", type: "converter", category: "security", endpoint: "/api/transform?op=unlock", ext: "pdf", downloadEvent: "unlock_pdf_download", inputAccept: "application/pdf,.pdf", acceptExt: "pdf", param: "password", paramType: "password", paramIn: "header", paramHeader: "x-pdf-password", locales: ["en", "ru", "tr", "kk", "uz", "es", "pt", "fr", "de", "pl", "id", "vi", "it", "nl", "ro", "sv", "zh-hans", "zh-hant"] },
+    { id: "about", template: "about.html", type: "legal" },
     { id: "terms", template: "legal.html", type: "legal", updated: "2026-12-26" },
     { id: "privacy", template: "legal.html", type: "legal", updated: "2026-12-26" }
   ]
@@ -510,6 +514,16 @@ for (const locale of config.locales) {
     } else if (page.type === "legal") {
       ldBlocks.push({
         "@context": "https://schema.org",
+        "@type": page.id === "about" ? "AboutPage" : "WebPage",
+        name: pdata.h1,
+        url: canonical,
+        inLanguage: t.lang,
+        description: pdata.metaDescription,
+        isPartOf: { "@id": siteId },
+        about: { "@id": orgId }
+      });
+      ldBlocks.push({
+        "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         itemListElement: [
           { "@type": "ListItem", position: 1, name: t.nav.home, item: absUrl(locale, "") },
@@ -566,6 +580,8 @@ for (const locale of config.locales) {
       footerTagline: t.footer.tagline,
       footerLegalHeading: t.footer.legalHeading,
       ...footerLegal(t),
+      aboutHref: urlPath(t.lang, defaultT.pages.about.slug),
+      footerAbout: t.footer.about,
       footerPrivacy: t.footer.privacy,
       footerTerms: t.footer.terms,
       footerSitemap: t.footer.sitemap,
@@ -782,7 +798,8 @@ for (const locale of config.locales) {
         : "";
     } else if (page.type === "legal") {
       ctx.lastUpdatedLabel = pdata.lastUpdatedLabel;
-      ctx.lastUpdated = new Date(page.updated).toLocaleDateString(t.lang, { dateStyle: "long", timeZone: "UTC" });
+      ctx.intro = pdata.intro;
+      if (page.updated) ctx.lastUpdated = new Date(page.updated).toLocaleDateString(t.lang, { dateStyle: "long", timeZone: "UTC" });
       ctx.sectionsHtml = pdata.sections
         .map(
           (s) =>
@@ -850,6 +867,8 @@ for (const locale of config.locales) {
     footerTagline: t.footer.tagline,
     footerLegalHeading: t.footer.legalHeading,
     ...footerLegal(t),
+      aboutHref: urlPath(t.lang, defaultT.pages.about.slug),
+      footerAbout: t.footer.about,
     footerPrivacy: t.footer.privacy,
     footerTerms: t.footer.terms,
     footerSitemap: t.footer.sitemap,
@@ -919,6 +938,7 @@ ${altsByPage[e.pageId]
 </urlset>
 `;
 fs.writeFileSync(path.join(OUT, "sitemap.xml"), sitemap);
+fs.writeFileSync(path.join(OUT, `${config.indexNowKey}.txt`), config.indexNowKey);
 fs.writeFileSync(lastmodFile, `{\n${Object.entries(lastmodNew).map(([r, v]) => `${JSON.stringify(r)}: ${JSON.stringify(v)}`).join(",\n")}\n}\n`);
 fs.writeFileSync(
   path.join(OUT, "robots.txt"),
@@ -998,7 +1018,8 @@ ${editLinks.join("\n")}
 ## Secure PDF
 ${securityLinks.join("\n")}
 
-## Legal
+## About and legal
+- [About](${absUrl(config.defaultLocale, defaultT.pages.about.slug)}): Who runs ${config.org.name}, how files are handled, why it is free, and what it can't do.
 - [Privacy Policy](${absUrl(config.defaultLocale, privacySlug)}): How ${config.org.name} handles your files and personal data.
 - [Terms and Conditions](${absUrl(config.defaultLocale, termsSlug)}): The terms governing use of ${config.org.name}.
 

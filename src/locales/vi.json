@@ -51,7 +51,8 @@
     "sitemap": "Sơ đồ trang web",
     "toolsHeading": "Công cụ",
     "property": "Một dự án của {x}",
-    "madeIn": "Được tạo với ❤️ tại Singapore"
+    "madeIn": "Được tạo với ❤️ tại Singapore",
+    "about": "Giới thiệu"
   },
   "common": {
     "languageLabel": "Ngôn ngữ",
@@ -4483,7 +4484,7 @@
           "heading": "4. Cách chúng tôi sử dụng thông tin",
           "body": [
             "Chúng tôi chỉ dùng tệp của bạn để thực hiện tác vụ bạn yêu cầu. Chúng tôi không dùng tệp cho quảng cáo, phân tích hay huấn luyện trí tuệ nhân tạo. Chúng tôi dùng thông tin kỹ thuật và thông tin sử dụng để vận hành, bảo vệ và cải thiện Dịch vụ, cũng như tuân thủ nghĩa vụ pháp lý. Quảng cáo chi trả cho Dịch vụ để Dịch vụ luôn miễn phí.",
-            "Nếu bạn ở Khu vực Kinh tế Châu Âu, Vương quốc Anh hoặc Thụy Sĩ, chúng tôi dựa trên các cơ sở pháp lý sau: cung cấp dịch vụ bạn yêu cầu, đối với tệp của bạn; lợi ích hợp pháp của chúng tôi trong việc duy trì trang web an toàn và hoạt động tốt, đối với thông tin kỹ thuật; và sự đồng ý của bạn, đối với cookie phân tích và quảng cáo."
+            "Nếu bạn ở Khu vực Kinh tế Châu Âu, Vương quốc Anh hoặc Thụy Sĩ, chúng tôi dựa trên các cơ sở pháp lý sau: cung cấp dịch vụ bạn yêu cầu, đối với tệp của bạn; lợi ích hợp pháp của chúng tôi trong việc duy trì trang web an toàn và hoạt động tốt, đối với thông tin kỹ thuật."
           ]
         },
         {
@@ -4503,7 +4504,7 @@
               "<strong>Phân tích:</strong> cookie của Google Analytics giúp chúng tôi đếm lượt truy cập và biết công cụ nào được sử dụng.",
               "<strong>Quảng cáo:</strong> Google và các đối tác dùng cookie để hiển thị quảng cáo, giới hạn số lần bạn nhìn thấy, đo lường và ngăn chặn gian lận."
             ],
-            "Nếu bạn ở Khu vực Kinh tế Châu Âu, Vương quốc Anh hoặc Thụy Sĩ, các cookie này chỉ được dùng khi bạn đã đồng ý. Nếu đã đồng ý, bạn có thể thay đổi hoặc rút lại lựa chọn bất cứ lúc nào qua liên kết cài đặt quyền riêng tư và cookie trên trang web này.",
+            "Nếu bạn ở Khu vực Kinh tế Châu Âu, Vương quốc Anh hoặc Thụy Sĩ, chúng tôi đã tắt các cookie này.",
             "Bạn cũng có thể chặn hoặc xóa cookie trong cài đặt trình duyệt. Các công cụ vẫn hoạt động bình thường."
           ]
         },
@@ -4654,6 +4655,52 @@
           "heading": "12. Liên hệ",
           "body": [
             "Nếu có câu hỏi về Điều khoản này, hãy liên hệ XYZ Lab Pte. Ltd., 160 Robinson Road, #14-04, Singapore Business Federation Center, Singapore 068914, hoặc gửi email tới hello@xyzlab.com."
+          ]
+        }
+      ]
+    },
+    "about": {
+      "slug": "about",
+      "title": "Giới thiệu về PDFConvertMe — XYZ Lab Pte. Ltd.",
+      "metaDescription": "Ai vận hành PDFConvertMe, tệp của bạn được xử lý ra sao, vì sao miễn phí và những gì công cụ chưa làm được.",
+      "h1": "Giới thiệu về PDFConvertMe",
+      "intro": "PDFConvertMe là bộ công cụ trực tuyến miễn phí cho công việc PDF hằng ngày. Không cần cài đặt, không cần tạo tài khoản.",
+      "sections": [
+        {
+          "heading": "Bạn có thể làm gì ở đây",
+          "body": [
+            "Chuyển PDF sang Word, Excel, PowerPoint, hình ảnh và văn bản. Biến hình ảnh, Markdown và tệp văn bản thành PDF. Ghép, tách, xoay và đánh số trang, nén PDF xuống dung lượng chính xác, thêm hoặc gỡ mật khẩu. Mọi công cụ đều có bằng 18 ngôn ngữ."
+          ]
+        },
+        {
+          "heading": "Ai vận hành",
+          "body": [
+            "PDFConvertMe thuộc sở hữu và do <a href=\"https://xyzlab.com/\">XYZ Lab Pte. Ltd.</a>, một công ty tại Singapore, vận hành."
+          ]
+        },
+        {
+          "heading": "Tệp của bạn được xử lý ra sao",
+          "body": [
+            "Tệp đến khoảng 4 MB được xử lý trong bộ nhớ máy chủ của chúng tôi và không được lưu giữ sau đó. Tệp lớn hơn được xử lý ngay trong trình duyệt của bạn và không bao giờ được tải lên.",
+            "Không ai xem tệp của bạn, và chúng tôi không dùng chúng cho quảng cáo hay huấn luyện trí tuệ nhân tạo. Xem chi tiết: <a href=\"/vi/privacy/\">Chính sách quyền riêng tư</a>."
+          ]
+        },
+        {
+          "heading": "Vì sao miễn phí",
+          "body": [
+            "Quảng cáo chi trả cho trang web. Vì vậy không có gói thuê bao, không cần đăng ký và không có hình mờ trên kết quả."
+          ]
+        },
+        {
+          "heading": "Những gì chưa làm được",
+          "body": [
+            "Công cụ chưa đọc được chữ trên trang quét, và tệp có dung lượng tối đa 20 MB. Bố cục rất phức tạp có thể cần chỉnh sửa nhỏ sau khi chuyển đổi. Nếu PDF không thể nén xuống dung lượng bạn chọn, công cụ sẽ báo cho bạn."
+          ]
+        },
+        {
+          "heading": "Liên hệ",
+          "body": [
+            "Bạn có câu hỏi, gặp sự cố hoặc có ý tưởng? Hãy viết tới <a href=\"mailto:hello@xyzlab.com\">hello@xyzlab.com</a>."
           ]
         }
       ]

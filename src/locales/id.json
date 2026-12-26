@@ -51,7 +51,8 @@
     "sitemap": "Peta Situs",
     "toolsHeading": "Alat",
     "property": "Proyek dari {x}",
-    "madeIn": "Dibuat dengan ❤️ di Singapura"
+    "madeIn": "Dibuat dengan ❤️ di Singapura",
+    "about": "Tentang"
   },
   "common": {
     "languageLabel": "Bahasa",
@@ -4453,14 +4454,14 @@
     "privacy": {
       "slug": "privacy",
       "title": "Kebijakan Privasi — PDFConvertMe",
-      "metaDescription": "Cara PDFConvertMe menangani berkas, cookie, analitik, dan iklan, serta pilihan yang Anda miliki.",
+      "metaDescription": "Cara PDFConvertMe menangani file, cookie, analitik, dan iklan, serta pilihan yang Anda miliki.",
       "h1": "Kebijakan Privasi",
       "lastUpdatedLabel": "Terakhir diperbarui",
       "sections": [
         {
           "heading": "1. Pendahuluan",
           "body": [
-            "Kebijakan Privasi ini menjelaskan cara kami mengumpulkan, menggunakan, dan melindungi informasi pribadi Anda saat Anda menggunakan situs web ini dan layanan konversi berkasnya (\"Layanan\"). Kami berkomitmen melindungi privasi Anda dan menangani data Anda secara bertanggung jawab."
+            "Kebijakan Privasi ini menjelaskan cara kami mengumpulkan, menggunakan, dan melindungi informasi pribadi Anda saat Anda menggunakan situs web ini dan layanan konversi filenya (\"Layanan\"). Kami berkomitmen melindungi privasi Anda dan menangani data Anda secara bertanggung jawab."
           ]
         },
         {
@@ -4472,9 +4473,9 @@
         {
           "heading": "3. Informasi yang Kami Kumpulkan",
           "body": [
-            "<strong>Berkas yang Anda konversi.</strong> Berkas yang Anda pilih, namanya, dan apa pun yang Anda ketik di sebuah alat, seperti kata sandi, nomor halaman, atau teks tanda air.",
+            "<strong>File yang Anda konversi.</strong> File yang Anda pilih, namanya, dan apa pun yang Anda ketik di sebuah alat, seperti kata sandi, nomor halaman, atau teks tanda air.",
             "<strong>Informasi teknis.</strong> Penyedia hosting kami otomatis menerima informasi permintaan standar, seperti alamat IP, jenis peramban, halaman atau alamat yang diminta, dan waktu permintaan. Jika Anda mengetik nomor halaman atau teks tanda air, keduanya dapat menjadi bagian dari alamat yang diminta. Kata sandi tidak.",
-            "<strong>Informasi penggunaan.</strong> Kami memakai Google Tag Manager dan Google Analytics untuk memahami penggunaan Layanan, misalnya alat mana yang dibuka, jenis dan ukuran berkas, serta apakah hasilnya diunduh. Kami tidak mengirim isi atau nama berkas Anda ke Google.",
+            "<strong>Informasi penggunaan.</strong> Kami memakai Google Tag Manager dan Google Analytics untuk memahami penggunaan Layanan, misalnya alat mana yang dibuka, jenis dan ukuran file, serta apakah hasilnya diunduh. Kami tidak mengirim isi atau nama file Anda ke Google.",
             "<strong>Informasi periklanan.</strong> Google dan mitranya mengumpulkan informasi untuk menampilkan dan mengukur iklan. Lihat bagian 7.",
             "Anda tidak memerlukan akun, dan kami tidak meminta nama atau alamat email untuk menggunakan alat-alat ini."
           ]
@@ -4482,17 +4483,17 @@
         {
           "heading": "4. Cara Kami Menggunakan Informasi Anda",
           "body": [
-            "Kami menggunakan berkas Anda hanya untuk menjalankan tugas yang Anda minta. Kami tidak menggunakannya untuk iklan, analitik, atau melatih kecerdasan buatan. Kami menggunakan informasi teknis dan penggunaan untuk menjalankan, mengamankan, dan meningkatkan Layanan serta memenuhi kewajiban hukum. Iklan membiayai Layanan agar tetap gratis.",
-            "Jika Anda berada di Wilayah Ekonomi Eropa, Britania Raya, atau Swiss, kami mengandalkan dasar hukum berikut: menyediakan layanan yang Anda minta, untuk berkas Anda; kepentingan sah kami atas situs web yang aman dan berfungsi, untuk informasi teknis; dan persetujuan Anda, untuk cookie analitik dan iklan."
+            "Kami menggunakan file Anda hanya untuk menjalankan tugas yang Anda minta. Kami tidak menggunakannya untuk iklan, analitik, atau melatih kecerdasan buatan. Kami menggunakan informasi teknis dan penggunaan untuk menjalankan, mengamankan, dan meningkatkan Layanan serta memenuhi kewajiban hukum. Iklan membiayai Layanan agar tetap gratis.",
+            "Jika Anda berada di Wilayah Ekonomi Eropa, Britania Raya, atau Swiss, kami mengandalkan dasar hukum berikut: menyediakan layanan yang Anda minta, untuk file Anda; kepentingan sah kami atas situs web yang aman dan berfungsi, untuk informasi teknis."
           ]
         },
         {
-          "heading": "5. Penanganan dan Penyimpanan Berkas",
+          "heading": "5. Penanganan dan Penyimpanan File",
           "body": [
-            "<strong>Berkas kecil</strong> (hingga sekitar 4 MB) dikirim ke server kami melalui koneksi terenkripsi. Berkas hanya berada di memori selama diproses dan tidak disimpan di penyimpanan kami. Setelah hasilnya dikirim kembali, berkas maupun hasilnya tidak kami simpan.",
-            "<strong>Berkas besar</strong> diproses di peramban Anda sendiri dan tidak diunggah ke server kami.",
-            "<strong>Berkas yang dipilih di beranda</strong> disimpan sementara di penyimpanan peramban, di perangkat Anda, agar alat yang Anda pilih dapat membukanya. Salinannya dihapus saat alat terbuka. Jika Anda tidak membuka alat apa pun, salinan tetap ada di perangkat sampai Anda memilih berkas lain atau menghapus data peramban.",
-            "Pemrosesan berlangsung otomatis. Staf kami tidak meninjau berkas Anda."
+            "<strong>File kecil</strong> (hingga sekitar 4 MB) dikirim ke server kami melalui koneksi terenkripsi. File hanya berada di memori selama diproses dan tidak disimpan di penyimpanan kami. Setelah hasilnya dikirim kembali, file maupun hasilnya tidak kami simpan.",
+            "<strong>File besar</strong> diproses di peramban Anda sendiri dan tidak diunggah ke server kami.",
+            "<strong>File yang dipilih di beranda</strong> disimpan sementara di penyimpanan peramban, di perangkat Anda, agar alat yang Anda pilih dapat membukanya. Salinannya dihapus saat alat terbuka. Jika Anda tidak membuka alat apa pun, salinan tetap ada di perangkat sampai Anda memilih file lain atau menghapus data peramban.",
+            "Pemrosesan berlangsung otomatis. Staf kami tidak meninjau file Anda."
           ]
         },
         {
@@ -4503,7 +4504,7 @@
               "<strong>Analitik:</strong> cookie Google Analytics membantu kami menghitung kunjungan dan melihat alat mana yang digunakan.",
               "<strong>Periklanan:</strong> Google dan mitranya menggunakan cookie untuk menampilkan iklan, membatasi seberapa sering Anda melihatnya, mengukurnya, dan mencegah penipuan."
             ],
-            "Jika Anda berada di Wilayah Ekonomi Eropa, Britania Raya, atau Swiss, cookie ini hanya digunakan jika Anda telah menyetujuinya. Jika sudah menyetujui, Anda dapat mengubah atau menarik pilihan kapan saja melalui tautan setelan privasi dan cookie di situs web ini.",
+            "Jika Anda berada di Wilayah Ekonomi Eropa, Britania Raya, atau Swiss, kami telah menonaktifkan cookie ini.",
             "Anda juga dapat memblokir atau menghapus cookie di setelan peramban. Alat-alat akan tetap berfungsi."
           ]
         },
@@ -4524,7 +4525,7 @@
         {
           "heading": "9. Pembagian Informasi Anda",
           "body": [
-            "Kami tidak menjual atau menyewakan berkas Anda atau isinya, dan tidak membagikannya kepada pengiklan. Kami membagikan informasi hanya kepada:",
+            "Kami tidak menjual atau menyewakan file Anda atau isinya, dan tidak membagikannya kepada pengiklan. Kami membagikan informasi hanya kepada:",
             [
               "<strong>Vercel</strong>, yang menghosting situs web dan menjalankan alat di sisi server;",
               "<strong>Google</strong>, yang menyediakan analitik dan iklan, sebagaimana dijelaskan di bagian 3, 6, dan 7;",
@@ -4543,7 +4544,7 @@
           "heading": "11. Berapa Lama Kami Menyimpan Informasi",
           "body": [
             [
-              "<strong>Berkas Anda:</strong> tidak disimpan setelah diproses, sebagaimana dijelaskan di bagian 5.",
+              "<strong>File Anda:</strong> tidak disimpan setelah diproses, sebagaimana dijelaskan di bagian 5.",
               "<strong>Log hosting:</strong> disimpan untuk waktu singkat yang ditentukan penyedia hosting kami.",
               "<strong>Informasi analitik:</strong> disimpan paling lama 14 bulan.",
               "<strong>Cookie iklan:</strong> disimpan selama jangka waktu yang ditentukan Google dan mitranya."
@@ -4554,7 +4555,7 @@
           "heading": "12. Hak Anda",
           "body": [
             "Tergantung lokasi Anda, Anda mungkin berhak mengakses, memperbaiki, atau menghapus informasi pribadi Anda, menolak atau membatasi pemrosesan tertentu, menerima salinan informasi Anda, dan menarik persetujuan kapan saja. Anda juga dapat mengajukan keluhan kepada otoritas perlindungan data setempat. Untuk menggunakan hak ini, hubungi kami melalui kontak di bawah.",
-            "Karena kami tidak menyimpan berkas Anda, kami tidak dapat memulihkan atau mengembalikannya setelah diproses."
+            "Karena kami tidak menyimpan file Anda, kami tidak dapat memulihkan atau mengembalikannya setelah diproses."
           ]
         },
         {
@@ -4654,6 +4655,52 @@
           "heading": "12. Hubungi Kami",
           "body": [
             "Jika ada pertanyaan tentang Syarat ini, hubungi XYZ Lab Pte. Ltd., 160 Robinson Road, #14-04, Singapore Business Federation Center, Singapore 068914, atau kirim email ke hello@xyzlab.com."
+          ]
+        }
+      ]
+    },
+    "about": {
+      "slug": "about",
+      "title": "Tentang PDFConvertMe — XYZ Lab Pte. Ltd.",
+      "metaDescription": "Siapa yang mengelola PDFConvertMe, bagaimana file Anda diproses, mengapa gratis, dan apa yang tidak bisa dilakukannya.",
+      "h1": "Tentang PDFConvertMe",
+      "intro": "PDFConvertMe adalah kumpulan alat online gratis untuk pekerjaan PDF sehari-hari. Tidak perlu memasang apa pun atau membuat akun.",
+      "sections": [
+        {
+          "heading": "Yang bisa Anda lakukan di sini",
+          "body": [
+            "Konversi PDF ke Word, Excel, PowerPoint, gambar, dan teks. Ubah gambar, Markdown, dan file teks menjadi PDF. Gabungkan, pisahkan, putar, dan beri nomor halaman, kompres PDF ke ukuran tertentu, serta tambahkan atau hapus kata sandi. Semua alat tersedia dalam 18 bahasa."
+          ]
+        },
+        {
+          "heading": "Siapa yang mengelola",
+          "body": [
+            "PDFConvertMe dimiliki dan dioperasikan oleh <a href=\"https://xyzlab.com/\">XYZ Lab Pte. Ltd.</a>, perusahaan di Singapura."
+          ]
+        },
+        {
+          "heading": "Bagaimana file Anda diproses",
+          "body": [
+            "File hingga sekitar 4 MB diproses di memori server kami dan tidak disimpan setelahnya. File yang lebih besar diproses di peramban Anda sendiri dan tidak pernah diunggah.",
+            "Tidak ada yang melihat file Anda, dan kami tidak memakainya untuk iklan atau melatih kecerdasan buatan. Selengkapnya: <a href=\"/id/privacy/\">Kebijakan Privasi</a>."
+          ]
+        },
+        {
+          "heading": "Mengapa gratis",
+          "body": [
+            "Situs ini dibiayai iklan. Karena itu tidak ada langganan, pendaftaran, atau tanda air pada hasilnya."
+          ]
+        },
+        {
+          "heading": "Yang belum bisa dilakukan",
+          "body": [
+            "Alat ini belum bisa membaca teks di halaman pindaian, dan ukuran file dibatasi 20 MB. Tata letak yang sangat rumit mungkin perlu sedikit perbaikan setelah konversi. Jika PDF tidak bisa dikompres ke ukuran yang Anda pilih, alat akan memberi tahu."
+          ]
+        },
+        {
+          "heading": "Kontak",
+          "body": [
+            "Ada pertanyaan, masalah, atau ide? Tulis ke <a href=\"mailto:hello@xyzlab.com\">hello@xyzlab.com</a>."
           ]
         }
       ]

@@ -51,7 +51,8 @@
     "sitemap": "Sitemap",
     "toolsHeading": "Tools",
     "property": "A property of {x}",
-    "madeIn": "Made with ❤️ in Singapore"
+    "madeIn": "Made with ❤️ in Singapore",
+    "about": "About"
   },
   "common": {
     "languageLabel": "Language",
@@ -3240,7 +3241,7 @@
           "heading": "4. How We Use Your Information",
           "body": [
             "We use your files only to perform the task you request. We do not use them for advertising, for analytics, or to train artificial intelligence. We use technical and usage information to run, secure, and improve the Service, and to comply with our legal obligations. Advertising pays for the Service so that it can stay free.",
-            "If you are in the European Economic Area, the United Kingdom, or Switzerland, we rely on these legal bases: providing the service you request, for your files; our legitimate interest in a secure and working website, for technical information; and your consent, for analytics and advertising cookies."
+            "If you are in the European Economic Area, the United Kingdom, or Switzerland, we rely on these legal bases: providing the service you request, for your files; our legitimate interest in a secure and working website, for technical information."
           ]
         },
         {
@@ -3260,7 +3261,7 @@
               "<strong>Analytics:</strong> Google Analytics cookies help us count visits and see which tools are used.",
               "<strong>Advertising:</strong> Google and its partners use cookies to show ads, limit how often you see them, measure them, and prevent fraud."
             ],
-            "If you are in the European Economic Area, the United Kingdom, or Switzerland, these cookies are used only if you have agreed to them. If you have agreed, you can change or withdraw your choice at any time through the \"Privacy and cookie settings\" link on this website.",
+            "If you are in the European Economic Area, the United Kingdom, or Switzerland, we have switched these cookies off.",
             "You can also block or delete cookies in your browser settings. The tools will continue to work."
           ]
         },
@@ -4713,6 +4714,52 @@
           }
         ]
       }
+    },
+    "about": {
+      "slug": "about",
+      "title": "About PDFConvertMe — XYZ Lab Pte. Ltd.",
+      "metaDescription": "Who runs PDFConvertMe, how your files are handled, why it is free, and what it can't do.",
+      "h1": "About PDFConvertMe",
+      "intro": "PDFConvertMe is a set of free online tools for everyday PDF work. There is nothing to install and no account to create.",
+      "sections": [
+        {
+          "heading": "What you can do here",
+          "body": [
+            "Convert PDFs to Word, Excel, PowerPoint, images, and text. Turn images, Markdown, and text files into PDFs. Merge, split, rotate, and number pages, compress a PDF to an exact size, and add or remove a password. Every tool is available in 18 languages."
+          ]
+        },
+        {
+          "heading": "Who runs it",
+          "body": [
+            "PDFConvertMe is owned and operated by <a href=\"https://xyzlab.com/\">XYZ Lab Pte. Ltd.</a>, a company in Singapore."
+          ]
+        },
+        {
+          "heading": "How your files are handled",
+          "body": [
+            "Files up to about 4 MB are processed in memory on our server and not kept afterwards. Larger files are processed in your own browser and never uploaded.",
+            "No one looks at your files, and we don't use them for advertising or to train artificial intelligence. Details are in our <a href=\"/privacy/\">Privacy Policy</a>."
+          ]
+        },
+        {
+          "heading": "Why it is free",
+          "body": [
+            "Ads pay for the site. That is why there is no subscription, no sign-up, and no watermark on your results."
+          ]
+        },
+        {
+          "heading": "What it can't do",
+          "body": [
+            "It can't read the text in scanned pages yet, and files can be up to 20 MB. Very complex layouts may need small corrections after conversion. If a PDF can't be compressed to the size you chose, the tool tells you."
+          ]
+        },
+        {
+          "heading": "Contact",
+          "body": [
+            "Do you have a question, a problem, or an idea? Write to <a href=\"mailto:hello@xyzlab.com\">hello@xyzlab.com</a>."
+          ]
+        }
+      ]
     }
   }
 }

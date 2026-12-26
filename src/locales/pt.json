@@ -51,7 +51,8 @@
     "sitemap": "Mapa do site",
     "toolsHeading": "Ferramentas",
     "property": "Um projeto da {x}",
-    "madeIn": "Feito com ❤️ em Singapura"
+    "madeIn": "Feito com ❤️ em Singapura",
+    "about": "Sobre"
   },
   "common": {
     "languageLabel": "Idioma",
@@ -4483,7 +4484,7 @@
           "heading": "4. Como usamos suas informações",
           "body": [
             "Usamos seus arquivos somente para realizar a tarefa que você solicita. Não os usamos para publicidade, análise ou treinamento de inteligência artificial. Usamos informações técnicas e de uso para operar, proteger e melhorar o Serviço e para cumprir nossas obrigações legais. A publicidade paga o Serviço para que ele continue gratuito.",
-            "Se você está no Espaço Econômico Europeu, no Reino Unido ou na Suíça, nos baseamos nestes fundamentos legais: a prestação do serviço que você solicita, para seus arquivos; nosso interesse legítimo em um site seguro e funcional, para informações técnicas; e seu consentimento, para cookies de análise e publicidade."
+            "Se você está no Espaço Econômico Europeu, no Reino Unido ou na Suíça, nos baseamos nestes fundamentos legais: a prestação do serviço que você solicita, para seus arquivos; nosso interesse legítimo em um site seguro e funcional, para informações técnicas."
           ]
         },
         {
@@ -4503,7 +4504,7 @@
               "<strong>Análise:</strong> os cookies do Google Analytics nos ajudam a contar visitas e a ver quais ferramentas são usadas.",
               "<strong>Publicidade:</strong> o Google e seus parceiros usam cookies para exibir anúncios, limitar a frequência com que você os vê, medi-los e prevenir fraudes."
             ],
-            "Se você está no Espaço Econômico Europeu, no Reino Unido ou na Suíça, esses cookies só são usados se você os tiver aceitado. Se tiver aceitado, você pode mudar ou retirar sua escolha a qualquer momento pelo link de configurações de privacidade e cookies neste site.",
+            "Se você está no Espaço Econômico Europeu, no Reino Unido ou na Suíça, desativamos esses cookies.",
             "Você também pode bloquear ou excluir cookies nas configurações do navegador. As ferramentas continuarão funcionando."
           ]
         },
@@ -4654,6 +4655,52 @@
           "heading": "12. Contato",
           "body": [
             "Se tiver dúvidas sobre estes Termos, fale com a XYZ Lab Pte. Ltd., 160 Robinson Road, #14-04, Singapore Business Federation Center, Singapore 068914, ou envie um e-mail para hello@xyzlab.com."
+          ]
+        }
+      ]
+    },
+    "about": {
+      "slug": "about",
+      "title": "Sobre o PDFConvertMe — XYZ Lab Pte. Ltd.",
+      "metaDescription": "Quem opera o PDFConvertMe, como seus arquivos são tratados, por que é grátis e o que ele não faz.",
+      "h1": "Sobre o PDFConvertMe",
+      "intro": "O PDFConvertMe é um conjunto de ferramentas online gratuitas para o trabalho diário com PDF. Não é preciso instalar nada nem criar conta.",
+      "sections": [
+        {
+          "heading": "O que você pode fazer aqui",
+          "body": [
+            "Converta PDFs para Word, Excel, PowerPoint, imagens e texto. Transforme imagens, Markdown e arquivos de texto em PDF. Junte, divida, gire e numere páginas, comprima um PDF para um tamanho exato e adicione ou remova uma senha. Todas as ferramentas estão disponíveis em 18 idiomas."
+          ]
+        },
+        {
+          "heading": "Quem opera",
+          "body": [
+            "O PDFConvertMe pertence à <a href=\"https://xyzlab.com/\">XYZ Lab Pte. Ltd.</a>, uma empresa de Singapura que também o opera."
+          ]
+        },
+        {
+          "heading": "Como seus arquivos são tratados",
+          "body": [
+            "Arquivos de até cerca de 4 MB são processados na memória do nosso servidor e não são guardados depois. Arquivos maiores são processados no seu próprio navegador e nunca são enviados.",
+            "Ninguém vê seus arquivos, e não os usamos para publicidade nem para treinar inteligência artificial. Mais detalhes na <a href=\"/pt/privacy/\">Política de Privacidade</a>."
+          ]
+        },
+        {
+          "heading": "Por que é grátis",
+          "body": [
+            "Os anúncios pagam o site. Por isso não há assinatura, cadastro nem marca d'água nos resultados."
+          ]
+        },
+        {
+          "heading": "O que ele não faz",
+          "body": [
+            "Ainda não lê o texto de páginas digitalizadas, e os arquivos podem ter até 20 MB. Layouts muito complexos podem precisar de pequenos ajustes após a conversão. Se um PDF não puder ser comprimido para o tamanho escolhido, a ferramenta avisa."
+          ]
+        },
+        {
+          "heading": "Contato",
+          "body": [
+            "Tem uma pergunta, um problema ou uma ideia? Escreva para <a href=\"mailto:hello@xyzlab.com\">hello@xyzlab.com</a>."
           ]
         }
       ]
