@@ -49,12 +49,14 @@
     "privacy": "Datenschutzerklärung",
     "terms": "Allgemeine Geschäftsbedingungen",
     "sitemap": "Sitemap",
-    "toolsHeading": "Werkzeuge"
+    "toolsHeading": "Werkzeuge",
+    "property": "Ein Projekt von {x}",
+    "madeIn": "Mit ❤️ in Singapur gemacht"
   },
   "common": {
     "languageLabel": "Sprache",
     "relatedTools": "Verwandte Werkzeuge",
-    "trustNote": "🔒 {type}-Dateien werden über SSL verarbeitet und innerhalb weniger Stunden gelöscht — ohne Registrierung",
+    "trustNote": "🔒 {type}-Dateien werden verschlüsselt übertragen und nicht aufbewahrt — ohne Registrierung",
     "convertAnother": "Weiteres konvertieren",
     "errors": {
       "locked": "Dieses PDF ist passwortgeschützt. Entfernen Sie das Passwort zuerst mit „PDF entsperren“.",
@@ -308,7 +310,7 @@
           },
           {
             "title": "Ergebnis herunterladen",
-            "text": "Ihre neue Datei ist in Sekunden fertig. Hochgeladene Dateien werden bei der Übertragung verschlüsselt und innerhalb weniger Stunden automatisch von unseren Servern gelöscht."
+            "text": "Ihre neue Datei ist in Sekunden fertig, und wir behalten keine Kopie Ihrer Dateien."
           }
         ]
       },
@@ -317,7 +319,7 @@
         "items": [
           {
             "title": "Privat und sicher",
-            "text": "Jeder Upload läuft über eine verschlüsselte (SSL) Verbindung und wird innerhalb weniger Stunden automatisch gelöscht. Niemand sieht Ihre Dateien ein."
+            "text": "Dateien werden über eine verschlüsselte (SSL) Verbindung automatisch verarbeitet und danach nicht aufbewahrt. Niemand sieht sie ein."
           },
           {
             "title": "Schnell und genau",
@@ -350,7 +352,7 @@
           },
           {
             "q": "Sind meine Dateien sicher und vertraulich?",
-            "a": "Ihre Datei wird über eine verschlüsselte (SSL) Verbindung gesendet und automatisch verarbeitet, ohne dass sie jemand einsieht. Hochgeladene Dateien werden automatisch innerhalb weniger Stunden von unseren Servern gelöscht."
+            "a": "Ja. Dateien bis etwa 4 MB werden über eine verschlüsselte (SSL) Verbindung gesendet, automatisch verarbeitet und danach nicht aufbewahrt. Größere Dateien werden in Ihrem eigenen Browser verarbeitet und nie hochgeladen. Niemand sieht Ihre Dateien ein."
           },
           {
             "q": "Muss ich etwas installieren oder mich registrieren?",
@@ -393,7 +395,7 @@
         "errorTooLarge": "Diese Datei ist zu groß. Die maximale Größe beträgt 20 MB."
       },
       "howTo": {
-        "heading": "So wandeln Sie Dateien kostenlos in und aus PDF um",
+        "heading": "So wandeln Sie ein PDF kostenlos in Excel um",
         "steps": [
           {
             "title": "Hochladen",
@@ -405,7 +407,7 @@
           },
           {
             "title": "Herunterladen",
-            "text": "Ihr neues Excel-Dokument steht sofort zum Download bereit. Nach Abschluss des Downloads werden alle verbleibenden von Ihnen hochgeladenen Dateien von unserem Server gelöscht."
+            "text": "Ihr neues Excel-Dokument steht sofort zum Download bereit. Wir behalten keine Kopie Ihrer Dateien."
           }
         ]
       },
@@ -426,7 +428,7 @@
           },
           {
             "q": "Sind meine Dateien sicher und vertraulich?",
-            "a": "Ihre Datei wird über eine verschlüsselte (SSL) Verbindung gesendet und automatisch verarbeitet, ohne dass sie jemand einsieht. Hochgeladene Dateien werden automatisch innerhalb weniger Stunden von unseren Servern gelöscht."
+            "a": "Ja. Dateien bis etwa 4 MB werden über eine verschlüsselte (SSL) Verbindung gesendet, automatisch verarbeitet und danach nicht aufbewahrt. Größere Dateien werden in Ihrem eigenen Browser verarbeitet und nie hochgeladen. Niemand sieht Ihre Dateien ein."
           },
           {
             "q": "Kann ich ein gescanntes PDF umwandeln?",
@@ -468,7 +470,7 @@
         "items": [
           {
             "title": "Privat und sicher",
-            "text": "Jeder Upload läuft über eine verschlüsselte (SSL) Verbindung und wird innerhalb weniger Stunden automatisch gelöscht. Niemand sieht Ihre Dateien ein."
+            "text": "Dateien werden über eine verschlüsselte (SSL) Verbindung automatisch verarbeitet und danach nicht aufbewahrt. Niemand sieht sie ein."
           },
           {
             "title": "Schnell und genau",
@@ -525,8 +527,8 @@
             "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
-            "title": "Ihre Dateien werden gelöscht",
-            "text": "Hochgeladene Dateien werden bei der Übertragung verschlüsselt und innerhalb weniger Stunden automatisch von unseren Servern gelöscht."
+            "title": "Ihre Dateien werden nicht gespeichert",
+            "text": "Dateien bis etwa 4 MB werden im Arbeitsspeicher unseres Servers verarbeitet und danach nicht aufbewahrt. Größere Dateien werden in Ihrem eigenen Browser verarbeitet und nie hochgeladen."
           }
         ]
       }
@@ -561,7 +563,7 @@
           },
           {
             "title": "Herunterladen",
-            "text": "Ihr neues Word-Dokument steht sofort zum Download bereit. Nach Abschluss des Downloads werden alle verbleibenden von Ihnen hochgeladenen Dateien von unserem Server gelöscht."
+            "text": "Ihr neues Word-Dokument steht sofort zum Download bereit. Wir behalten keine Kopie Ihrer Dateien."
           }
         ]
       },
@@ -582,7 +584,7 @@
           },
           {
             "q": "Sind meine Dateien sicher und vertraulich?",
-            "a": "Ihre Datei wird über eine verschlüsselte (SSL) Verbindung gesendet und automatisch verarbeitet, ohne dass sie jemand einsieht. Hochgeladene Dateien werden automatisch innerhalb weniger Stunden von unseren Servern gelöscht."
+            "a": "Ja. Dateien bis etwa 4 MB werden über eine verschlüsselte (SSL) Verbindung gesendet, automatisch verarbeitet und danach nicht aufbewahrt. Größere Dateien werden in Ihrem eigenen Browser verarbeitet und nie hochgeladen. Niemand sieht Ihre Dateien ein."
           },
           {
             "q": "Kann ich ein gescanntes PDF umwandeln?",
@@ -620,7 +622,7 @@
         "items": [
           {
             "title": "Privat und sicher",
-            "text": "Jeder Upload läuft über eine verschlüsselte (SSL) Verbindung und wird innerhalb weniger Stunden automatisch gelöscht. Niemand sieht Ihre Dateien ein."
+            "text": "Dateien werden über eine verschlüsselte (SSL) Verbindung automatisch verarbeitet und danach nicht aufbewahrt. Niemand sieht sie ein."
           },
           {
             "title": "Schnell und genau",
@@ -681,8 +683,8 @@
             "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
-            "title": "Ihre Dateien werden gelöscht",
-            "text": "Hochgeladene Dateien werden bei der Übertragung verschlüsselt und innerhalb weniger Stunden automatisch von unseren Servern gelöscht."
+            "title": "Ihre Dateien werden nicht gespeichert",
+            "text": "Dateien bis etwa 4 MB werden im Arbeitsspeicher unseres Servers verarbeitet und danach nicht aufbewahrt. Größere Dateien werden in Ihrem eigenen Browser verarbeitet und nie hochgeladen."
           }
         ]
       }
@@ -717,7 +719,7 @@
           },
           {
             "title": "Herunterladen",
-            "text": "Ihre neue PowerPoint-Präsentation steht sofort zum Download bereit. Nach Abschluss des Downloads werden alle verbleibenden von Ihnen hochgeladenen Dateien von unserem Server gelöscht."
+            "text": "Ihre neue PowerPoint-Präsentation steht sofort zum Download bereit. Wir behalten keine Kopie Ihrer Dateien."
           }
         ]
       },
@@ -738,7 +740,7 @@
           },
           {
             "q": "Sind meine Dateien sicher und vertraulich?",
-            "a": "Ihre Datei wird über eine verschlüsselte (SSL) Verbindung gesendet und automatisch verarbeitet, ohne dass sie jemand einsieht. Hochgeladene Dateien werden automatisch innerhalb weniger Stunden von unseren Servern gelöscht."
+            "a": "Ja. Dateien bis etwa 4 MB werden über eine verschlüsselte (SSL) Verbindung gesendet, automatisch verarbeitet und danach nicht aufbewahrt. Größere Dateien werden in Ihrem eigenen Browser verarbeitet und nie hochgeladen. Niemand sieht Ihre Dateien ein."
           },
           {
             "q": "Kann ich ein gescanntes PDF umwandeln?",
@@ -776,7 +778,7 @@
         "items": [
           {
             "title": "Privat und sicher",
-            "text": "Jeder Upload läuft über eine verschlüsselte (SSL) Verbindung und wird innerhalb weniger Stunden automatisch gelöscht. Niemand sieht Ihre Dateien ein."
+            "text": "Dateien werden über eine verschlüsselte (SSL) Verbindung automatisch verarbeitet und danach nicht aufbewahrt. Niemand sieht sie ein."
           },
           {
             "title": "Schnell und genau",
@@ -837,8 +839,8 @@
             "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
-            "title": "Ihre Dateien werden gelöscht",
-            "text": "Hochgeladene Dateien werden bei der Übertragung verschlüsselt und innerhalb weniger Stunden automatisch von unseren Servern gelöscht."
+            "title": "Ihre Dateien werden nicht gespeichert",
+            "text": "Dateien bis etwa 4 MB werden im Arbeitsspeicher unseres Servers verarbeitet und danach nicht aufbewahrt. Größere Dateien werden in Ihrem eigenen Browser verarbeitet und nie hochgeladen."
           }
         ]
       }
@@ -873,7 +875,7 @@
           },
           {
             "title": "Herunterladen",
-            "text": "Ihr neues PDF steht sofort zum Download bereit. Nach Abschluss des Downloads werden alle verbleibenden von Ihnen hochgeladenen Dateien von unserem Server gelöscht."
+            "text": "Ihr neues PDF steht sofort zum Download bereit. Wir behalten keine Kopie Ihrer Dateien."
           }
         ]
       },
@@ -894,7 +896,7 @@
           },
           {
             "q": "Sind meine Dateien sicher und vertraulich?",
-            "a": "Ihre Datei wird über eine verschlüsselte (SSL) Verbindung gesendet und automatisch verarbeitet, ohne dass sie jemand einsieht. Hochgeladene Dateien werden automatisch innerhalb weniger Stunden von unseren Servern gelöscht."
+            "a": "Ja. Dateien bis etwa 4 MB werden über eine verschlüsselte (SSL) Verbindung gesendet, automatisch verarbeitet und danach nicht aufbewahrt. Größere Dateien werden in Ihrem eigenen Browser verarbeitet und nie hochgeladen. Niemand sieht Ihre Dateien ein."
           },
           {
             "q": "Funktioniert es auf Windows, Mac und Mobilgeräten?",
@@ -928,7 +930,7 @@
         "items": [
           {
             "title": "Privat und sicher",
-            "text": "Jeder Upload läuft über eine verschlüsselte (SSL) Verbindung und wird innerhalb weniger Stunden automatisch gelöscht. Niemand sieht Ihre Dateien ein."
+            "text": "Dateien werden über eine verschlüsselte (SSL) Verbindung automatisch verarbeitet und danach nicht aufbewahrt. Niemand sieht sie ein."
           },
           {
             "title": "Schnell und genau",
@@ -985,8 +987,8 @@
             "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
-            "title": "Ihre Dateien werden gelöscht",
-            "text": "Hochgeladene Dateien werden bei der Übertragung verschlüsselt und innerhalb weniger Stunden automatisch von unseren Servern gelöscht."
+            "title": "Ihre Dateien werden nicht gespeichert",
+            "text": "Dateien bis etwa 4 MB werden im Arbeitsspeicher unseres Servers verarbeitet und danach nicht aufbewahrt. Größere Dateien werden in Ihrem eigenen Browser verarbeitet und nie hochgeladen."
           }
         ]
       }
@@ -1021,7 +1023,7 @@
           },
           {
             "title": "Herunterladen",
-            "text": "Ihr neues PDF steht sofort zum Download bereit. Nach Abschluss des Downloads werden alle verbleibenden von Ihnen hochgeladenen Dateien von unserem Server gelöscht."
+            "text": "Ihr neues PDF steht sofort zum Download bereit. Wir behalten keine Kopie Ihrer Dateien."
           }
         ]
       },
@@ -1042,7 +1044,7 @@
           },
           {
             "q": "Sind meine Dateien sicher und vertraulich?",
-            "a": "Ihre Datei wird über eine verschlüsselte (SSL) Verbindung gesendet und automatisch verarbeitet, ohne dass sie jemand einsieht. Hochgeladene Dateien werden automatisch innerhalb weniger Stunden von unseren Servern gelöscht."
+            "a": "Ja. Dateien bis etwa 4 MB werden über eine verschlüsselte (SSL) Verbindung gesendet, automatisch verarbeitet und danach nicht aufbewahrt. Größere Dateien werden in Ihrem eigenen Browser verarbeitet und nie hochgeladen. Niemand sieht Ihre Dateien ein."
           },
           {
             "q": "Funktioniert es auf Windows, Mac und Mobilgeräten?",
@@ -1076,7 +1078,7 @@
         "items": [
           {
             "title": "Privat und sicher",
-            "text": "Jeder Upload läuft über eine verschlüsselte (SSL) Verbindung und wird innerhalb weniger Stunden automatisch gelöscht. Niemand sieht Ihre Dateien ein."
+            "text": "Dateien werden über eine verschlüsselte (SSL) Verbindung automatisch verarbeitet und danach nicht aufbewahrt. Niemand sieht sie ein."
           },
           {
             "title": "Schnell und genau",
@@ -1133,8 +1135,8 @@
             "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
-            "title": "Ihre Dateien werden gelöscht",
-            "text": "Hochgeladene Dateien werden bei der Übertragung verschlüsselt und innerhalb weniger Stunden automatisch von unseren Servern gelöscht."
+            "title": "Ihre Dateien werden nicht gespeichert",
+            "text": "Dateien bis etwa 4 MB werden im Arbeitsspeicher unseres Servers verarbeitet und danach nicht aufbewahrt. Größere Dateien werden in Ihrem eigenen Browser verarbeitet und nie hochgeladen."
           }
         ]
       }
@@ -1170,7 +1172,7 @@
           },
           {
             "title": "Herunterladen",
-            "text": "Ihr zusammengeführtes PDF steht sofort zum Download bereit. Nach Abschluss des Downloads werden alle verbleibenden von Ihnen hochgeladenen Dateien von unserem Server gelöscht."
+            "text": "Ihr zusammengeführtes PDF steht sofort zum Download bereit. Wir behalten keine Kopie Ihrer Dateien."
           }
         ]
       },
@@ -1191,7 +1193,7 @@
           },
           {
             "q": "Sind meine Dateien sicher und vertraulich?",
-            "a": "Ihre Dateien werden über eine verschlüsselte (SSL) Verbindung gesendet und automatisch verarbeitet, ohne dass sie jemand einsieht. Hochgeladene Dateien werden automatisch innerhalb weniger Stunden von unseren Servern gelöscht."
+            "a": "Ja. Dateien bis etwa 4 MB werden über eine verschlüsselte (SSL) Verbindung gesendet, automatisch verarbeitet und danach nicht aufbewahrt. Größere Dateien werden in Ihrem eigenen Browser verarbeitet und nie hochgeladen. Niemand sieht Ihre Dateien ein."
           },
           {
             "q": "Funktioniert es auf Windows, Mac und Mobilgeräten?",
@@ -1225,7 +1227,7 @@
         "items": [
           {
             "title": "Privat und sicher",
-            "text": "Jeder Upload läuft über eine verschlüsselte (SSL) Verbindung und wird innerhalb weniger Stunden automatisch gelöscht. Niemand sieht Ihre Dateien ein."
+            "text": "Dateien werden über eine verschlüsselte (SSL) Verbindung automatisch verarbeitet und danach nicht aufbewahrt. Niemand sieht sie ein."
           },
           {
             "title": "Schnell und genau",
@@ -1282,8 +1284,8 @@
             "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
-            "title": "Ihre Dateien werden gelöscht",
-            "text": "Hochgeladene Dateien werden bei der Übertragung verschlüsselt und innerhalb weniger Stunden automatisch von unseren Servern gelöscht."
+            "title": "Ihre Dateien werden nicht gespeichert",
+            "text": "Dateien bis etwa 4 MB werden im Arbeitsspeicher unseres Servers verarbeitet und danach nicht aufbewahrt. Größere Dateien werden in Ihrem eigenen Browser verarbeitet und nie hochgeladen."
           }
         ]
       }
@@ -1318,7 +1320,7 @@
           },
           {
             "title": "Herunterladen",
-            "text": "Ihr ZIP mit einseitigen PDFs steht sofort zum Download bereit. Nach Abschluss des Downloads werden alle verbleibenden von Ihnen hochgeladenen Dateien von unserem Server gelöscht."
+            "text": "Ihr ZIP mit einseitigen PDFs steht sofort zum Download bereit. Wir behalten keine Kopie Ihrer Dateien."
           }
         ]
       },
@@ -1339,7 +1341,7 @@
           },
           {
             "q": "Sind meine Dateien sicher und vertraulich?",
-            "a": "Ihre Datei wird über eine verschlüsselte (SSL) Verbindung gesendet und automatisch verarbeitet, ohne dass sie jemand einsieht. Hochgeladene Dateien werden automatisch innerhalb weniger Stunden von unseren Servern gelöscht."
+            "a": "Ja. Dateien bis etwa 4 MB werden über eine verschlüsselte (SSL) Verbindung gesendet, automatisch verarbeitet und danach nicht aufbewahrt. Größere Dateien werden in Ihrem eigenen Browser verarbeitet und nie hochgeladen. Niemand sieht Ihre Dateien ein."
           },
           {
             "q": "Funktioniert es auf Windows, Mac und Mobilgeräten?",
@@ -1373,7 +1375,7 @@
         "items": [
           {
             "title": "Privat und sicher",
-            "text": "Jeder Upload läuft über eine verschlüsselte (SSL) Verbindung und wird innerhalb weniger Stunden automatisch gelöscht. Niemand sieht Ihre Dateien ein."
+            "text": "Dateien werden über eine verschlüsselte (SSL) Verbindung automatisch verarbeitet und danach nicht aufbewahrt. Niemand sieht sie ein."
           },
           {
             "title": "Schnell und genau",
@@ -1430,8 +1432,8 @@
             "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
-            "title": "Ihre Dateien werden gelöscht",
-            "text": "Hochgeladene Dateien werden bei der Übertragung verschlüsselt und innerhalb weniger Stunden automatisch von unseren Servern gelöscht."
+            "title": "Ihre Dateien werden nicht gespeichert",
+            "text": "Dateien bis etwa 4 MB werden im Arbeitsspeicher unseres Servers verarbeitet und danach nicht aufbewahrt. Größere Dateien werden in Ihrem eigenen Browser verarbeitet und nie hochgeladen."
           }
         ]
       }
@@ -1467,7 +1469,7 @@
           },
           {
             "title": "Herunterladen",
-            "text": "Ihr neues PDF ohne diese Seiten steht sofort zum Download bereit. Nach Abschluss des Downloads werden alle verbleibenden von Ihnen hochgeladenen Dateien von unserem Server gelöscht."
+            "text": "Ihr neues PDF ohne diese Seiten steht sofort zum Download bereit. Wir behalten keine Kopie Ihrer Dateien."
           }
         ]
       },
@@ -1488,7 +1490,7 @@
           },
           {
             "q": "Sind meine Dateien sicher und vertraulich?",
-            "a": "Ihre Datei wird über eine verschlüsselte (SSL) Verbindung gesendet und automatisch verarbeitet, ohne dass sie jemand einsieht. Hochgeladene Dateien werden automatisch innerhalb weniger Stunden von unseren Servern gelöscht."
+            "a": "Ja. Dateien bis etwa 4 MB werden über eine verschlüsselte (SSL) Verbindung gesendet, automatisch verarbeitet und danach nicht aufbewahrt. Größere Dateien werden in Ihrem eigenen Browser verarbeitet und nie hochgeladen. Niemand sieht Ihre Dateien ein."
           },
           {
             "q": "Funktioniert es auf Windows, Mac und Mobilgeräten?",
@@ -1522,7 +1524,7 @@
         "items": [
           {
             "title": "Privat und sicher",
-            "text": "Jeder Upload läuft über eine verschlüsselte (SSL) Verbindung und wird innerhalb weniger Stunden automatisch gelöscht. Niemand sieht Ihre Dateien ein."
+            "text": "Dateien werden über eine verschlüsselte (SSL) Verbindung automatisch verarbeitet und danach nicht aufbewahrt. Niemand sieht sie ein."
           },
           {
             "title": "Schnell und genau",
@@ -1579,8 +1581,8 @@
             "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
-            "title": "Ihre Dateien werden gelöscht",
-            "text": "Hochgeladene Dateien werden bei der Übertragung verschlüsselt und innerhalb weniger Stunden automatisch von unseren Servern gelöscht."
+            "title": "Ihre Dateien werden nicht gespeichert",
+            "text": "Dateien bis etwa 4 MB werden im Arbeitsspeicher unseres Servers verarbeitet und danach nicht aufbewahrt. Größere Dateien werden in Ihrem eigenen Browser verarbeitet und nie hochgeladen."
           }
         ]
       }
@@ -1615,7 +1617,7 @@
           },
           {
             "title": "Herunterladen",
-            "text": "Ihr kleineres PDF steht sofort zum Download bereit. Nach Abschluss des Downloads werden alle verbleibenden von Ihnen hochgeladenen Dateien von unserem Server gelöscht."
+            "text": "Ihr kleineres PDF steht sofort zum Download bereit. Wir behalten keine Kopie Ihrer Dateien."
           }
         ]
       },
@@ -1636,7 +1638,7 @@
           },
           {
             "q": "Sind meine Dateien sicher und vertraulich?",
-            "a": "Ihre Datei wird über eine verschlüsselte (SSL) Verbindung gesendet und automatisch verarbeitet, ohne dass sie jemand einsieht. Hochgeladene Dateien werden automatisch innerhalb weniger Stunden von unseren Servern gelöscht."
+            "a": "Ja. Dateien bis etwa 4 MB werden über eine verschlüsselte (SSL) Verbindung gesendet, automatisch verarbeitet und danach nicht aufbewahrt. Größere Dateien werden in Ihrem eigenen Browser verarbeitet und nie hochgeladen. Niemand sieht Ihre Dateien ein."
           },
           {
             "q": "Funktioniert es auf Windows, Mac und Mobilgeräten?",
@@ -1674,7 +1676,7 @@
         "items": [
           {
             "title": "Privat und sicher",
-            "text": "Jeder Upload läuft über eine verschlüsselte (SSL) Verbindung und wird innerhalb weniger Stunden automatisch gelöscht. Niemand sieht Ihre Dateien ein."
+            "text": "Dateien werden über eine verschlüsselte (SSL) Verbindung automatisch verarbeitet und danach nicht aufbewahrt. Niemand sieht sie ein."
           },
           {
             "title": "Schnell und genau",
@@ -1731,8 +1733,8 @@
             "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
-            "title": "Ihre Dateien werden gelöscht",
-            "text": "Hochgeladene Dateien werden bei der Übertragung verschlüsselt und innerhalb weniger Stunden automatisch von unseren Servern gelöscht."
+            "title": "Ihre Dateien werden nicht gespeichert",
+            "text": "Dateien bis etwa 4 MB werden im Arbeitsspeicher unseres Servers verarbeitet und danach nicht aufbewahrt. Größere Dateien werden in Ihrem eigenen Browser verarbeitet und nie hochgeladen."
           }
         ]
       }
@@ -1767,7 +1769,7 @@
           },
           {
             "title": "Herunterladen",
-            "text": "Ihr neues PDF steht sofort zum Download bereit. Nach Abschluss des Downloads werden alle verbleibenden von Ihnen hochgeladenen Dateien von unserem Server gelöscht."
+            "text": "Ihr neues PDF steht sofort zum Download bereit. Wir behalten keine Kopie Ihrer Dateien."
           }
         ]
       },
@@ -1788,7 +1790,7 @@
           },
           {
             "q": "Sind meine Dateien sicher und vertraulich?",
-            "a": "Ihre Datei wird über eine verschlüsselte (SSL) Verbindung gesendet und automatisch verarbeitet, ohne dass sie jemand einsieht. Hochgeladene Dateien werden automatisch innerhalb weniger Stunden von unseren Servern gelöscht."
+            "a": "Ja. Dateien bis etwa 4 MB werden über eine verschlüsselte (SSL) Verbindung gesendet, automatisch verarbeitet und danach nicht aufbewahrt. Größere Dateien werden in Ihrem eigenen Browser verarbeitet und nie hochgeladen. Niemand sieht Ihre Dateien ein."
           },
           {
             "q": "Funktioniert es auf Windows, Mac und Mobilgeräten?",
@@ -1822,7 +1824,7 @@
         "items": [
           {
             "title": "Privat und sicher",
-            "text": "Jeder Upload läuft über eine verschlüsselte (SSL) Verbindung und wird innerhalb weniger Stunden automatisch gelöscht. Niemand sieht Ihre Dateien ein."
+            "text": "Dateien werden über eine verschlüsselte (SSL) Verbindung automatisch verarbeitet und danach nicht aufbewahrt. Niemand sieht sie ein."
           },
           {
             "title": "Schnell und genau",
@@ -1879,8 +1881,8 @@
             "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
-            "title": "Ihre Dateien werden gelöscht",
-            "text": "Hochgeladene Dateien werden bei der Übertragung verschlüsselt und innerhalb weniger Stunden automatisch von unseren Servern gelöscht."
+            "title": "Ihre Dateien werden nicht gespeichert",
+            "text": "Dateien bis etwa 4 MB werden im Arbeitsspeicher unseres Servers verarbeitet und danach nicht aufbewahrt. Größere Dateien werden in Ihrem eigenen Browser verarbeitet und nie hochgeladen."
           }
         ]
       }
@@ -1915,7 +1917,7 @@
           },
           {
             "title": "Herunterladen",
-            "text": "Ihr neues PDF steht sofort zum Download bereit. Nach Abschluss des Downloads werden alle verbleibenden von Ihnen hochgeladenen Dateien von unserem Server gelöscht."
+            "text": "Ihr neues PDF steht sofort zum Download bereit. Wir behalten keine Kopie Ihrer Dateien."
           }
         ]
       },
@@ -1936,7 +1938,7 @@
           },
           {
             "q": "Sind meine Dateien sicher und vertraulich?",
-            "a": "Ihre Datei wird über eine verschlüsselte (SSL) Verbindung gesendet und automatisch verarbeitet, ohne dass sie jemand einsieht. Hochgeladene Dateien werden automatisch innerhalb weniger Stunden von unseren Servern gelöscht."
+            "a": "Ja. Dateien bis etwa 4 MB werden über eine verschlüsselte (SSL) Verbindung gesendet, automatisch verarbeitet und danach nicht aufbewahrt. Größere Dateien werden in Ihrem eigenen Browser verarbeitet und nie hochgeladen. Niemand sieht Ihre Dateien ein."
           },
           {
             "q": "Funktioniert es auf Windows, Mac und Mobilgeräten?",
@@ -1970,7 +1972,7 @@
         "items": [
           {
             "title": "Privat und sicher",
-            "text": "Jeder Upload läuft über eine verschlüsselte (SSL) Verbindung und wird innerhalb weniger Stunden automatisch gelöscht. Niemand sieht Ihre Dateien ein."
+            "text": "Dateien werden über eine verschlüsselte (SSL) Verbindung automatisch verarbeitet und danach nicht aufbewahrt. Niemand sieht sie ein."
           },
           {
             "title": "Schnell und genau",
@@ -2027,8 +2029,8 @@
             "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
-            "title": "Ihre Dateien werden gelöscht",
-            "text": "Hochgeladene Dateien werden bei der Übertragung verschlüsselt und innerhalb weniger Stunden automatisch von unseren Servern gelöscht."
+            "title": "Ihre Dateien werden nicht gespeichert",
+            "text": "Dateien bis etwa 4 MB werden im Arbeitsspeicher unseres Servers verarbeitet und danach nicht aufbewahrt. Größere Dateien werden in Ihrem eigenen Browser verarbeitet und nie hochgeladen."
           }
         ]
       }
@@ -2063,7 +2065,7 @@
           },
           {
             "title": "Herunterladen",
-            "text": "Ihre neue Textdatei steht sofort zum Download bereit. Nach Abschluss des Downloads werden alle verbleibenden von Ihnen hochgeladenen Dateien von unserem Server gelöscht."
+            "text": "Ihre neue Textdatei steht sofort zum Download bereit. Wir behalten keine Kopie Ihrer Dateien."
           }
         ]
       },
@@ -2084,7 +2086,7 @@
           },
           {
             "q": "Sind meine Dateien sicher und vertraulich?",
-            "a": "Ihre Datei wird über eine verschlüsselte (SSL) Verbindung gesendet und automatisch verarbeitet, ohne dass sie jemand einsieht. Hochgeladene Dateien werden automatisch innerhalb weniger Stunden von unseren Servern gelöscht."
+            "a": "Ja. Dateien bis etwa 4 MB werden über eine verschlüsselte (SSL) Verbindung gesendet, automatisch verarbeitet und danach nicht aufbewahrt. Größere Dateien werden in Ihrem eigenen Browser verarbeitet und nie hochgeladen. Niemand sieht Ihre Dateien ein."
           },
           {
             "q": "Funktioniert es auf Windows, Mac und Mobilgeräten?",
@@ -2118,7 +2120,7 @@
         "items": [
           {
             "title": "Privat und sicher",
-            "text": "Jeder Upload läuft über eine verschlüsselte (SSL) Verbindung und wird innerhalb weniger Stunden automatisch gelöscht. Niemand sieht Ihre Dateien ein."
+            "text": "Dateien werden über eine verschlüsselte (SSL) Verbindung automatisch verarbeitet und danach nicht aufbewahrt. Niemand sieht sie ein."
           },
           {
             "title": "Schnell und genau",
@@ -2179,8 +2181,8 @@
             "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
-            "title": "Ihre Dateien werden gelöscht",
-            "text": "Hochgeladene Dateien werden bei der Übertragung verschlüsselt und innerhalb weniger Stunden automatisch von unseren Servern gelöscht."
+            "title": "Ihre Dateien werden nicht gespeichert",
+            "text": "Dateien bis etwa 4 MB werden im Arbeitsspeicher unseres Servers verarbeitet und danach nicht aufbewahrt. Größere Dateien werden in Ihrem eigenen Browser verarbeitet und nie hochgeladen."
           }
         ]
       }
@@ -2215,7 +2217,7 @@
           },
           {
             "title": "Herunterladen",
-            "text": "Ihre neue DXF-Zeichnung steht sofort zum Download bereit – öffnen Sie sie in AutoCAD oder einer beliebigen CAD-App. Nach Abschluss des Downloads werden alle verbleibenden von Ihnen hochgeladenen Dateien von unserem Server gelöscht."
+            "text": "Ihre neue DXF-Zeichnung steht sofort zum Download bereit – öffnen Sie sie in AutoCAD oder einer beliebigen CAD-App. Wir behalten keine Kopie Ihrer Dateien."
           }
         ]
       },
@@ -2240,7 +2242,7 @@
           },
           {
             "q": "Sind meine Dateien sicher und vertraulich?",
-            "a": "Ihre Datei wird über eine verschlüsselte (SSL) Verbindung gesendet und automatisch verarbeitet, ohne dass sie jemand einsieht. Hochgeladene Dateien werden automatisch innerhalb weniger Stunden von unseren Servern gelöscht."
+            "a": "Ja. Dateien bis etwa 4 MB werden über eine verschlüsselte (SSL) Verbindung gesendet, automatisch verarbeitet und danach nicht aufbewahrt. Größere Dateien werden in Ihrem eigenen Browser verarbeitet und nie hochgeladen. Niemand sieht Ihre Dateien ein."
           },
           {
             "q": "Funktioniert es auf Windows, Mac und Mobilgeräten?",
@@ -2270,7 +2272,7 @@
         "items": [
           {
             "title": "Privat und sicher",
-            "text": "Jeder Upload läuft über eine verschlüsselte (SSL) Verbindung und wird innerhalb weniger Stunden automatisch gelöscht. Niemand sieht Ihre Dateien ein."
+            "text": "Dateien werden über eine verschlüsselte (SSL) Verbindung automatisch verarbeitet und danach nicht aufbewahrt. Niemand sieht sie ein."
           },
           {
             "title": "Schnell und genau",
@@ -2327,8 +2329,8 @@
             "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
-            "title": "Ihre Dateien werden gelöscht",
-            "text": "Hochgeladene Dateien werden bei der Übertragung verschlüsselt und innerhalb weniger Stunden automatisch von unseren Servern gelöscht."
+            "title": "Ihre Dateien werden nicht gespeichert",
+            "text": "Dateien bis etwa 4 MB werden im Arbeitsspeicher unseres Servers verarbeitet und danach nicht aufbewahrt. Größere Dateien werden in Ihrem eigenen Browser verarbeitet und nie hochgeladen."
           }
         ]
       }
@@ -2364,7 +2366,7 @@
           },
           {
             "title": "Herunterladen",
-            "text": "Ihr neues PDF steht sofort zum Download bereit. Nach Abschluss des Downloads werden alle verbleibenden von Ihnen hochgeladenen Dateien von unserem Server gelöscht."
+            "text": "Ihr neues PDF steht sofort zum Download bereit. Wir behalten keine Kopie Ihrer Dateien."
           }
         ]
       },
@@ -2385,7 +2387,7 @@
           },
           {
             "q": "Sind meine Dateien sicher und vertraulich?",
-            "a": "Ihre Datei wird über eine verschlüsselte (SSL) Verbindung gesendet und automatisch verarbeitet, ohne dass sie jemand einsieht. Hochgeladene Dateien werden automatisch innerhalb weniger Stunden von unseren Servern gelöscht."
+            "a": "Ja. Dateien bis etwa 4 MB werden über eine verschlüsselte (SSL) Verbindung gesendet, automatisch verarbeitet und danach nicht aufbewahrt. Größere Dateien werden in Ihrem eigenen Browser verarbeitet und nie hochgeladen. Niemand sieht Ihre Dateien ein."
           },
           {
             "q": "Funktioniert es auf Windows, Mac und Mobilgeräten?",
@@ -2419,7 +2421,7 @@
         "items": [
           {
             "title": "Privat und sicher",
-            "text": "Jeder Upload läuft über eine verschlüsselte (SSL) Verbindung und wird innerhalb weniger Stunden automatisch gelöscht. Niemand sieht Ihre Dateien ein."
+            "text": "Dateien werden über eine verschlüsselte (SSL) Verbindung automatisch verarbeitet und danach nicht aufbewahrt. Niemand sieht sie ein."
           },
           {
             "title": "Schnell und genau",
@@ -2476,8 +2478,8 @@
             "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
-            "title": "Ihre Dateien werden gelöscht",
-            "text": "Hochgeladene Dateien werden bei der Übertragung verschlüsselt und innerhalb weniger Stunden automatisch von unseren Servern gelöscht."
+            "title": "Ihre Dateien werden nicht gespeichert",
+            "text": "Dateien bis etwa 4 MB werden im Arbeitsspeicher unseres Servers verarbeitet und danach nicht aufbewahrt. Größere Dateien werden in Ihrem eigenen Browser verarbeitet und nie hochgeladen."
           }
         ]
       }
@@ -2512,7 +2514,7 @@
           },
           {
             "title": "Herunterladen",
-            "text": "Ihr neues PDF steht sofort zum Download bereit. Nach Abschluss des Downloads werden alle verbleibenden von Ihnen hochgeladenen Dateien von unserem Server gelöscht."
+            "text": "Ihr neues PDF steht sofort zum Download bereit. Wir behalten keine Kopie Ihrer Dateien."
           }
         ]
       },
@@ -2533,7 +2535,7 @@
           },
           {
             "q": "Sind meine Dateien sicher und vertraulich?",
-            "a": "Ihre Datei wird über eine verschlüsselte (SSL) Verbindung gesendet und automatisch verarbeitet, ohne dass sie jemand einsieht. Hochgeladene Dateien werden automatisch innerhalb weniger Stunden von unseren Servern gelöscht."
+            "a": "Ja. Dateien bis etwa 4 MB werden über eine verschlüsselte (SSL) Verbindung gesendet, automatisch verarbeitet und danach nicht aufbewahrt. Größere Dateien werden in Ihrem eigenen Browser verarbeitet und nie hochgeladen. Niemand sieht Ihre Dateien ein."
           },
           {
             "q": "Funktioniert es auf Windows, Mac und Mobilgeräten?",
@@ -2563,7 +2565,7 @@
         "items": [
           {
             "title": "Privat und sicher",
-            "text": "Jeder Upload läuft über eine verschlüsselte (SSL) Verbindung und wird innerhalb weniger Stunden automatisch gelöscht. Niemand sieht Ihre Dateien ein."
+            "text": "Dateien werden über eine verschlüsselte (SSL) Verbindung automatisch verarbeitet und danach nicht aufbewahrt. Niemand sieht sie ein."
           },
           {
             "title": "Schnell und genau",
@@ -2620,8 +2622,8 @@
             "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
-            "title": "Ihre Dateien werden gelöscht",
-            "text": "Hochgeladene Dateien werden bei der Übertragung verschlüsselt und innerhalb weniger Stunden automatisch von unseren Servern gelöscht."
+            "title": "Ihre Dateien werden nicht gespeichert",
+            "text": "Dateien bis etwa 4 MB werden im Arbeitsspeicher unseres Servers verarbeitet und danach nicht aufbewahrt. Größere Dateien werden in Ihrem eigenen Browser verarbeitet und nie hochgeladen."
           }
         ]
       }
@@ -2657,7 +2659,7 @@
           },
           {
             "title": "Herunterladen",
-            "text": "Ihr neues PDF mit nur diesen Seiten steht sofort zum Download bereit. Nach Abschluss des Downloads werden alle verbleibenden von Ihnen hochgeladenen Dateien von unserem Server gelöscht."
+            "text": "Ihr neues PDF mit nur diesen Seiten steht sofort zum Download bereit. Wir behalten keine Kopie Ihrer Dateien."
           }
         ]
       },
@@ -2678,7 +2680,7 @@
           },
           {
             "q": "Sind meine Dateien sicher und vertraulich?",
-            "a": "Ihre Datei wird über eine verschlüsselte (SSL) Verbindung gesendet und automatisch verarbeitet, ohne dass sie jemand einsieht. Hochgeladene Dateien werden automatisch innerhalb weniger Stunden von unseren Servern gelöscht."
+            "a": "Ja. Dateien bis etwa 4 MB werden über eine verschlüsselte (SSL) Verbindung gesendet, automatisch verarbeitet und danach nicht aufbewahrt. Größere Dateien werden in Ihrem eigenen Browser verarbeitet und nie hochgeladen. Niemand sieht Ihre Dateien ein."
           },
           {
             "q": "Funktioniert es auf Windows, Mac und Mobilgeräten?",
@@ -2708,7 +2710,7 @@
         "items": [
           {
             "title": "Privat und sicher",
-            "text": "Jeder Upload läuft über eine verschlüsselte (SSL) Verbindung und wird innerhalb weniger Stunden automatisch gelöscht. Niemand sieht Ihre Dateien ein."
+            "text": "Dateien werden über eine verschlüsselte (SSL) Verbindung automatisch verarbeitet und danach nicht aufbewahrt. Niemand sieht sie ein."
           },
           {
             "title": "Schnell und genau",
@@ -2765,8 +2767,8 @@
             "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
-            "title": "Ihre Dateien werden gelöscht",
-            "text": "Hochgeladene Dateien werden bei der Übertragung verschlüsselt und innerhalb weniger Stunden automatisch von unseren Servern gelöscht."
+            "title": "Ihre Dateien werden nicht gespeichert",
+            "text": "Dateien bis etwa 4 MB werden im Arbeitsspeicher unseres Servers verarbeitet und danach nicht aufbewahrt. Größere Dateien werden in Ihrem eigenen Browser verarbeitet und nie hochgeladen."
           }
         ]
       }
@@ -2802,7 +2804,7 @@
           },
           {
             "title": "Herunterladen",
-            "text": "Ihr PDF mit Wasserzeichen steht sofort zum Download bereit. Nach Abschluss des Downloads werden alle verbleibenden von Ihnen hochgeladenen Dateien von unserem Server gelöscht."
+            "text": "Ihr PDF mit Wasserzeichen steht sofort zum Download bereit. Wir behalten keine Kopie Ihrer Dateien."
           }
         ]
       },
@@ -2823,7 +2825,7 @@
           },
           {
             "q": "Sind meine Dateien sicher und vertraulich?",
-            "a": "Ihre Datei wird über eine verschlüsselte (SSL) Verbindung gesendet und automatisch verarbeitet, ohne dass sie jemand einsieht. Hochgeladene Dateien werden automatisch innerhalb weniger Stunden von unseren Servern gelöscht."
+            "a": "Ja. Dateien bis etwa 4 MB werden über eine verschlüsselte (SSL) Verbindung gesendet, automatisch verarbeitet und danach nicht aufbewahrt. Größere Dateien werden in Ihrem eigenen Browser verarbeitet und nie hochgeladen. Niemand sieht Ihre Dateien ein."
           },
           {
             "q": "Funktioniert es auf Windows, Mac und Mobilgeräten?",
@@ -2857,7 +2859,7 @@
         "items": [
           {
             "title": "Privat und sicher",
-            "text": "Jeder Upload läuft über eine verschlüsselte (SSL) Verbindung und wird innerhalb weniger Stunden automatisch gelöscht. Niemand sieht Ihre Dateien ein."
+            "text": "Dateien werden über eine verschlüsselte (SSL) Verbindung automatisch verarbeitet und danach nicht aufbewahrt. Niemand sieht sie ein."
           },
           {
             "title": "Schnell und genau",
@@ -2914,8 +2916,8 @@
             "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
-            "title": "Ihre Dateien werden gelöscht",
-            "text": "Hochgeladene Dateien werden bei der Übertragung verschlüsselt und innerhalb weniger Stunden automatisch von unseren Servern gelöscht."
+            "title": "Ihre Dateien werden nicht gespeichert",
+            "text": "Dateien bis etwa 4 MB werden im Arbeitsspeicher unseres Servers verarbeitet und danach nicht aufbewahrt. Größere Dateien werden in Ihrem eigenen Browser verarbeitet und nie hochgeladen."
           }
         ]
       }
@@ -2950,7 +2952,7 @@
           },
           {
             "title": "Herunterladen",
-            "text": "Ihr nummeriertes PDF steht sofort zum Download bereit. Nach Abschluss des Downloads werden alle verbleibenden von Ihnen hochgeladenen Dateien von unserem Server gelöscht."
+            "text": "Ihr nummeriertes PDF steht sofort zum Download bereit. Wir behalten keine Kopie Ihrer Dateien."
           }
         ]
       },
@@ -2971,7 +2973,7 @@
           },
           {
             "q": "Sind meine Dateien sicher und vertraulich?",
-            "a": "Ihre Datei wird über eine verschlüsselte (SSL) Verbindung gesendet und automatisch verarbeitet, ohne dass sie jemand einsieht. Hochgeladene Dateien werden automatisch innerhalb weniger Stunden von unseren Servern gelöscht."
+            "a": "Ja. Dateien bis etwa 4 MB werden über eine verschlüsselte (SSL) Verbindung gesendet, automatisch verarbeitet und danach nicht aufbewahrt. Größere Dateien werden in Ihrem eigenen Browser verarbeitet und nie hochgeladen. Niemand sieht Ihre Dateien ein."
           },
           {
             "q": "Funktioniert es auf Windows, Mac und Mobilgeräten?",
@@ -3005,7 +3007,7 @@
         "items": [
           {
             "title": "Privat und sicher",
-            "text": "Jeder Upload läuft über eine verschlüsselte (SSL) Verbindung und wird innerhalb weniger Stunden automatisch gelöscht. Niemand sieht Ihre Dateien ein."
+            "text": "Dateien werden über eine verschlüsselte (SSL) Verbindung automatisch verarbeitet und danach nicht aufbewahrt. Niemand sieht sie ein."
           },
           {
             "title": "Schnell und genau",
@@ -3062,8 +3064,8 @@
             "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
-            "title": "Ihre Dateien werden gelöscht",
-            "text": "Hochgeladene Dateien werden bei der Übertragung verschlüsselt und innerhalb weniger Stunden automatisch von unseren Servern gelöscht."
+            "title": "Ihre Dateien werden nicht gespeichert",
+            "text": "Dateien bis etwa 4 MB werden im Arbeitsspeicher unseres Servers verarbeitet und danach nicht aufbewahrt. Größere Dateien werden in Ihrem eigenen Browser verarbeitet und nie hochgeladen."
           }
         ]
       }
@@ -3145,7 +3147,7 @@
         "items": [
           {
             "title": "Privat und sicher",
-            "text": "Jeder Upload läuft über eine verschlüsselte (SSL) Verbindung und wird innerhalb weniger Stunden automatisch gelöscht. Niemand sieht Ihre Dateien ein."
+            "text": "Dateien werden über eine verschlüsselte (SSL) Verbindung automatisch verarbeitet und danach nicht aufbewahrt. Niemand sieht sie ein."
           },
           {
             "title": "Schnell und genau",
@@ -3206,8 +3208,8 @@
             "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
-            "title": "Ihre Dateien werden gelöscht",
-            "text": "Hochgeladene Dateien werden bei der Übertragung verschlüsselt und innerhalb weniger Stunden automatisch von unseren Servern gelöscht."
+            "title": "Ihre Dateien werden nicht gespeichert",
+            "text": "Dateien bis etwa 4 MB werden im Arbeitsspeicher unseres Servers verarbeitet und danach nicht aufbewahrt. Größere Dateien werden in Ihrem eigenen Browser verarbeitet und nie hochgeladen."
           }
         ]
       }
@@ -3289,7 +3291,7 @@
         "items": [
           {
             "title": "Privat und sicher",
-            "text": "Jeder Upload läuft über eine verschlüsselte (SSL) Verbindung und wird innerhalb weniger Stunden automatisch gelöscht. Niemand sieht Ihre Dateien ein."
+            "text": "Dateien werden über eine verschlüsselte (SSL) Verbindung automatisch verarbeitet und danach nicht aufbewahrt. Niemand sieht sie ein."
           },
           {
             "title": "Schnell und genau",
@@ -3350,8 +3352,8 @@
             "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
-            "title": "Ihre Dateien werden gelöscht",
-            "text": "Hochgeladene Dateien werden bei der Übertragung verschlüsselt und innerhalb weniger Stunden automatisch von unseren Servern gelöscht."
+            "title": "Ihre Dateien werden nicht gespeichert",
+            "text": "Dateien bis etwa 4 MB werden im Arbeitsspeicher unseres Servers verarbeitet und danach nicht aufbewahrt. Größere Dateien werden in Ihrem eigenen Browser verarbeitet und nie hochgeladen."
           }
         ]
       }
@@ -3433,7 +3435,7 @@
         "items": [
           {
             "title": "Privat und sicher",
-            "text": "Jeder Upload läuft über eine verschlüsselte (SSL) Verbindung und wird innerhalb weniger Stunden automatisch gelöscht. Niemand sieht Ihre Dateien ein."
+            "text": "Dateien werden über eine verschlüsselte (SSL) Verbindung automatisch verarbeitet und danach nicht aufbewahrt. Niemand sieht sie ein."
           },
           {
             "title": "Schnell und genau",
@@ -3494,8 +3496,8 @@
             "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
-            "title": "Ihre Dateien werden gelöscht",
-            "text": "Hochgeladene Dateien werden bei der Übertragung verschlüsselt und innerhalb weniger Stunden automatisch von unseren Servern gelöscht."
+            "title": "Ihre Dateien werden nicht gespeichert",
+            "text": "Dateien bis etwa 4 MB werden im Arbeitsspeicher unseres Servers verarbeitet und danach nicht aufbewahrt. Größere Dateien werden in Ihrem eigenen Browser verarbeitet und nie hochgeladen."
           }
         ]
       }
@@ -3578,7 +3580,7 @@
         "items": [
           {
             "title": "Privat und sicher",
-            "text": "Jeder Upload läuft über eine verschlüsselte (SSL) Verbindung und wird innerhalb weniger Stunden automatisch gelöscht. Niemand sieht Ihre Dateien ein."
+            "text": "Dateien werden über eine verschlüsselte (SSL) Verbindung automatisch verarbeitet und danach nicht aufbewahrt. Niemand sieht sie ein."
           },
           {
             "title": "Schnell und genau",
@@ -3639,8 +3641,8 @@
             "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
-            "title": "Ihre Dateien werden gelöscht",
-            "text": "Hochgeladene Dateien werden bei der Übertragung verschlüsselt und innerhalb weniger Stunden automatisch von unseren Servern gelöscht."
+            "title": "Ihre Dateien werden nicht gespeichert",
+            "text": "Dateien bis etwa 4 MB werden im Arbeitsspeicher unseres Servers verarbeitet und danach nicht aufbewahrt. Größere Dateien werden in Ihrem eigenen Browser verarbeitet und nie hochgeladen."
           }
         ]
       }
@@ -3723,7 +3725,7 @@
         "items": [
           {
             "title": "Privat und sicher",
-            "text": "Jeder Upload läuft über eine verschlüsselte (SSL) Verbindung und wird innerhalb weniger Stunden automatisch gelöscht. Niemand sieht Ihre Dateien ein."
+            "text": "Dateien werden über eine verschlüsselte (SSL) Verbindung automatisch verarbeitet und danach nicht aufbewahrt. Niemand sieht sie ein."
           },
           {
             "title": "Schnell und genau",
@@ -3784,8 +3786,8 @@
             "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
-            "title": "Ihre Dateien werden gelöscht",
-            "text": "Hochgeladene Dateien werden bei der Übertragung verschlüsselt und innerhalb weniger Stunden automatisch von unseren Servern gelöscht."
+            "title": "Ihre Dateien werden nicht gespeichert",
+            "text": "Dateien bis etwa 4 MB werden im Arbeitsspeicher unseres Servers verarbeitet und danach nicht aufbewahrt. Größere Dateien werden in Ihrem eigenen Browser verarbeitet und nie hochgeladen."
           }
         ]
       }
@@ -3821,7 +3823,7 @@
           },
           {
             "title": "Herunterladen",
-            "text": "Ihr kleineres PDF steht sofort zum Download bereit. Nach Abschluss des Downloads werden alle verbleibenden von Ihnen hochgeladenen Dateien von unserem Server gelöscht."
+            "text": "Ihr kleineres PDF steht sofort zum Download bereit. Wir behalten keine Kopie Ihrer Dateien."
           }
         ]
       },
@@ -3841,8 +3843,8 @@
             "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
-            "title": "Ihre Dateien werden gelöscht",
-            "text": "Hochgeladene Dateien werden bei der Übertragung verschlüsselt und innerhalb weniger Stunden automatisch von unseren Servern gelöscht."
+            "title": "Ihre Dateien werden nicht gespeichert",
+            "text": "Dateien bis etwa 4 MB werden im Arbeitsspeicher unseres Servers verarbeitet und danach nicht aufbewahrt. Größere Dateien werden in Ihrem eigenen Browser verarbeitet und nie hochgeladen."
           }
         ]
       },
@@ -3871,7 +3873,7 @@
           },
           {
             "q": "Sind meine Dateien sicher und vertraulich?",
-            "a": "Ihre Datei wird über eine verschlüsselte (SSL) Verbindung gesendet und automatisch verarbeitet, ohne dass sie jemand einsieht. Hochgeladene Dateien werden automatisch innerhalb weniger Stunden von unseren Servern gelöscht."
+            "a": "Ja. Dateien bis etwa 4 MB werden über eine verschlüsselte (SSL) Verbindung gesendet, automatisch verarbeitet und danach nicht aufbewahrt. Größere Dateien werden in Ihrem eigenen Browser verarbeitet und nie hochgeladen. Niemand sieht Ihre Dateien ein."
           },
           {
             "q": "Gibt es eine Dateigrößenbeschränkung?",
@@ -3915,7 +3917,7 @@
           },
           {
             "title": "Herunterladen",
-            "text": "Ihr kleineres PDF steht sofort zum Download bereit. Nach Abschluss des Downloads werden alle verbleibenden von Ihnen hochgeladenen Dateien von unserem Server gelöscht."
+            "text": "Ihr kleineres PDF steht sofort zum Download bereit. Wir behalten keine Kopie Ihrer Dateien."
           }
         ]
       },
@@ -3935,8 +3937,8 @@
             "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
-            "title": "Ihre Dateien werden gelöscht",
-            "text": "Hochgeladene Dateien werden bei der Übertragung verschlüsselt und innerhalb weniger Stunden automatisch von unseren Servern gelöscht."
+            "title": "Ihre Dateien werden nicht gespeichert",
+            "text": "Dateien bis etwa 4 MB werden im Arbeitsspeicher unseres Servers verarbeitet und danach nicht aufbewahrt. Größere Dateien werden in Ihrem eigenen Browser verarbeitet und nie hochgeladen."
           }
         ]
       },
@@ -3965,7 +3967,7 @@
           },
           {
             "q": "Sind meine Dateien sicher und vertraulich?",
-            "a": "Ihre Datei wird über eine verschlüsselte (SSL) Verbindung gesendet und automatisch verarbeitet, ohne dass sie jemand einsieht. Hochgeladene Dateien werden automatisch innerhalb weniger Stunden von unseren Servern gelöscht."
+            "a": "Ja. Dateien bis etwa 4 MB werden über eine verschlüsselte (SSL) Verbindung gesendet, automatisch verarbeitet und danach nicht aufbewahrt. Größere Dateien werden in Ihrem eigenen Browser verarbeitet und nie hochgeladen. Niemand sieht Ihre Dateien ein."
           },
           {
             "q": "Gibt es eine Dateigrößenbeschränkung?",
@@ -4009,7 +4011,7 @@
           },
           {
             "title": "Herunterladen",
-            "text": "Ihr kleineres PDF steht sofort zum Download bereit. Nach Abschluss des Downloads werden alle verbleibenden von Ihnen hochgeladenen Dateien von unserem Server gelöscht."
+            "text": "Ihr kleineres PDF steht sofort zum Download bereit. Wir behalten keine Kopie Ihrer Dateien."
           }
         ]
       },
@@ -4029,8 +4031,8 @@
             "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
-            "title": "Ihre Dateien werden gelöscht",
-            "text": "Hochgeladene Dateien werden bei der Übertragung verschlüsselt und innerhalb weniger Stunden automatisch von unseren Servern gelöscht."
+            "title": "Ihre Dateien werden nicht gespeichert",
+            "text": "Dateien bis etwa 4 MB werden im Arbeitsspeicher unseres Servers verarbeitet und danach nicht aufbewahrt. Größere Dateien werden in Ihrem eigenen Browser verarbeitet und nie hochgeladen."
           }
         ]
       },
@@ -4059,7 +4061,7 @@
           },
           {
             "q": "Sind meine Dateien sicher und vertraulich?",
-            "a": "Ihre Datei wird über eine verschlüsselte (SSL) Verbindung gesendet und automatisch verarbeitet, ohne dass sie jemand einsieht. Hochgeladene Dateien werden automatisch innerhalb weniger Stunden von unseren Servern gelöscht."
+            "a": "Ja. Dateien bis etwa 4 MB werden über eine verschlüsselte (SSL) Verbindung gesendet, automatisch verarbeitet und danach nicht aufbewahrt. Größere Dateien werden in Ihrem eigenen Browser verarbeitet und nie hochgeladen. Niemand sieht Ihre Dateien ein."
           },
           {
             "q": "Gibt es eine Dateigrößenbeschränkung?",
@@ -4103,7 +4105,7 @@
           },
           {
             "title": "Herunterladen",
-            "text": "Ihr kleineres PDF steht sofort zum Download bereit. Nach Abschluss des Downloads werden alle verbleibenden von Ihnen hochgeladenen Dateien von unserem Server gelöscht."
+            "text": "Ihr kleineres PDF steht sofort zum Download bereit. Wir behalten keine Kopie Ihrer Dateien."
           }
         ]
       },
@@ -4123,8 +4125,8 @@
             "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
-            "title": "Ihre Dateien werden gelöscht",
-            "text": "Hochgeladene Dateien werden bei der Übertragung verschlüsselt und innerhalb weniger Stunden automatisch von unseren Servern gelöscht."
+            "title": "Ihre Dateien werden nicht gespeichert",
+            "text": "Dateien bis etwa 4 MB werden im Arbeitsspeicher unseres Servers verarbeitet und danach nicht aufbewahrt. Größere Dateien werden in Ihrem eigenen Browser verarbeitet und nie hochgeladen."
           }
         ]
       },
@@ -4153,7 +4155,7 @@
           },
           {
             "q": "Sind meine Dateien sicher und vertraulich?",
-            "a": "Ihre Datei wird über eine verschlüsselte (SSL) Verbindung gesendet und automatisch verarbeitet, ohne dass sie jemand einsieht. Hochgeladene Dateien werden automatisch innerhalb weniger Stunden von unseren Servern gelöscht."
+            "a": "Ja. Dateien bis etwa 4 MB werden über eine verschlüsselte (SSL) Verbindung gesendet, automatisch verarbeitet und danach nicht aufbewahrt. Größere Dateien werden in Ihrem eigenen Browser verarbeitet und nie hochgeladen. Niemand sieht Ihre Dateien ein."
           },
           {
             "q": "Gibt es eine Dateigrößenbeschränkung?",
@@ -4197,7 +4199,7 @@
           },
           {
             "title": "Herunterladen",
-            "text": "Ihr kleineres PDF steht sofort zum Download bereit. Nach Abschluss des Downloads werden alle verbleibenden von Ihnen hochgeladenen Dateien von unserem Server gelöscht."
+            "text": "Ihr kleineres PDF steht sofort zum Download bereit. Wir behalten keine Kopie Ihrer Dateien."
           }
         ]
       },
@@ -4217,8 +4219,8 @@
             "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
-            "title": "Ihre Dateien werden gelöscht",
-            "text": "Hochgeladene Dateien werden bei der Übertragung verschlüsselt und innerhalb weniger Stunden automatisch von unseren Servern gelöscht."
+            "title": "Ihre Dateien werden nicht gespeichert",
+            "text": "Dateien bis etwa 4 MB werden im Arbeitsspeicher unseres Servers verarbeitet und danach nicht aufbewahrt. Größere Dateien werden in Ihrem eigenen Browser verarbeitet und nie hochgeladen."
           }
         ]
       },
@@ -4247,7 +4249,7 @@
           },
           {
             "q": "Sind meine Dateien sicher und vertraulich?",
-            "a": "Ihre Datei wird über eine verschlüsselte (SSL) Verbindung gesendet und automatisch verarbeitet, ohne dass sie jemand einsieht. Hochgeladene Dateien werden automatisch innerhalb weniger Stunden von unseren Servern gelöscht."
+            "a": "Ja. Dateien bis etwa 4 MB werden über eine verschlüsselte (SSL) Verbindung gesendet, automatisch verarbeitet und danach nicht aufbewahrt. Größere Dateien werden in Ihrem eigenen Browser verarbeitet und nie hochgeladen. Niemand sieht Ihre Dateien ein."
           },
           {
             "q": "Gibt es eine Dateigrößenbeschränkung?",
@@ -4291,7 +4293,7 @@
           },
           {
             "title": "Herunterladen",
-            "text": "Ihr kleineres PDF steht sofort zum Download bereit. Nach Abschluss des Downloads werden alle verbleibenden von Ihnen hochgeladenen Dateien von unserem Server gelöscht."
+            "text": "Ihr kleineres PDF steht sofort zum Download bereit. Wir behalten keine Kopie Ihrer Dateien."
           }
         ]
       },
@@ -4311,8 +4313,8 @@
             "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
-            "title": "Ihre Dateien werden gelöscht",
-            "text": "Hochgeladene Dateien werden bei der Übertragung verschlüsselt und innerhalb weniger Stunden automatisch von unseren Servern gelöscht."
+            "title": "Ihre Dateien werden nicht gespeichert",
+            "text": "Dateien bis etwa 4 MB werden im Arbeitsspeicher unseres Servers verarbeitet und danach nicht aufbewahrt. Größere Dateien werden in Ihrem eigenen Browser verarbeitet und nie hochgeladen."
           }
         ]
       },
@@ -4341,7 +4343,7 @@
           },
           {
             "q": "Sind meine Dateien sicher und vertraulich?",
-            "a": "Ihre Datei wird über eine verschlüsselte (SSL) Verbindung gesendet und automatisch verarbeitet, ohne dass sie jemand einsieht. Hochgeladene Dateien werden automatisch innerhalb weniger Stunden von unseren Servern gelöscht."
+            "a": "Ja. Dateien bis etwa 4 MB werden über eine verschlüsselte (SSL) Verbindung gesendet, automatisch verarbeitet und danach nicht aufbewahrt. Größere Dateien werden in Ihrem eigenen Browser verarbeitet und nie hochgeladen. Niemand sieht Ihre Dateien ein."
           },
           {
             "q": "Gibt es eine Dateigrößenbeschränkung?",
@@ -4385,7 +4387,7 @@
           },
           {
             "title": "Herunterladen",
-            "text": "Ihr kleineres PDF steht sofort zum Download bereit. Nach Abschluss des Downloads werden alle verbleibenden von Ihnen hochgeladenen Dateien von unserem Server gelöscht."
+            "text": "Ihr kleineres PDF steht sofort zum Download bereit. Wir behalten keine Kopie Ihrer Dateien."
           }
         ]
       },
@@ -4405,8 +4407,8 @@
             "text": "Jede Datei darf bis zu 20 MB groß sein. Beim Zusammenführen mehrerer PDFs darf die Gesamtgröße bis zu 40 MB betragen."
           },
           {
-            "title": "Ihre Dateien werden gelöscht",
-            "text": "Hochgeladene Dateien werden bei der Übertragung verschlüsselt und innerhalb weniger Stunden automatisch von unseren Servern gelöscht."
+            "title": "Ihre Dateien werden nicht gespeichert",
+            "text": "Dateien bis etwa 4 MB werden im Arbeitsspeicher unseres Servers verarbeitet und danach nicht aufbewahrt. Größere Dateien werden in Ihrem eigenen Browser verarbeitet und nie hochgeladen."
           }
         ]
       },
@@ -4435,7 +4437,7 @@
           },
           {
             "q": "Sind meine Dateien sicher und vertraulich?",
-            "a": "Ihre Datei wird über eine verschlüsselte (SSL) Verbindung gesendet und automatisch verarbeitet, ohne dass sie jemand einsieht. Hochgeladene Dateien werden automatisch innerhalb weniger Stunden von unseren Servern gelöscht."
+            "a": "Ja. Dateien bis etwa 4 MB werden über eine verschlüsselte (SSL) Verbindung gesendet, automatisch verarbeitet und danach nicht aufbewahrt. Größere Dateien werden in Ihrem eigenen Browser verarbeitet und nie hochgeladen. Niemand sieht Ihre Dateien ein."
           },
           {
             "q": "Gibt es eine Dateigrößenbeschränkung?",
@@ -4447,6 +4449,214 @@
           }
         ]
       }
+    },
+    "privacy": {
+      "slug": "privacy",
+      "title": "Datenschutzerklärung — PDFConvertMe",
+      "metaDescription": "Wie PDFConvertMe mit Ihren Dateien, Cookies, Nutzungsstatistiken und Werbung umgeht und welche Wahl Sie haben.",
+      "h1": "Datenschutzerklärung",
+      "lastUpdatedLabel": "Zuletzt aktualisiert",
+      "sections": [
+        {
+          "heading": "1. Einleitung",
+          "body": [
+            "Diese Datenschutzerklärung erläutert, wie wir Ihre personenbezogenen Daten erheben, verwenden und schützen, wenn Sie diese Website und ihre Dienste zur Dateikonvertierung (den „Dienst“) nutzen. Wir verpflichten uns, Ihre Privatsphäre zu schützen und verantwortungsvoll mit Ihren Daten umzugehen."
+          ]
+        },
+        {
+          "heading": "2. Wer wir sind",
+          "body": [
+            "Der Dienst wird von XYZ Lab Pte. Ltd. (xyzlab.com) als Verantwortlichem betrieben, mit Sitz in 160 Robinson Road, #14-04, Singapore Business Federation Center, Singapore 068914."
+          ]
+        },
+        {
+          "heading": "3. Welche Daten wir erheben",
+          "body": [
+            "<strong>Dateien, die Sie konvertieren.</strong> Die von Ihnen gewählten Dateien, ihre Namen und Ihre Eingaben in einem Werkzeug, zum Beispiel ein Passwort, Seitenzahlen oder ein Wasserzeichentext.",
+            "<strong>Technische Daten.</strong> Unser Hosting-Anbieter erhält automatisch die üblichen Angaben zu jeder Anfrage, etwa Ihre IP-Adresse, den Browsertyp, die aufgerufene Seite oder Adresse und die Uhrzeit. Wenn Sie Seitenzahlen oder einen Wasserzeichentext eingeben, können diese Teil der aufgerufenen Adresse sein. Passwörter sind es nicht.",
+            "<strong>Nutzungsdaten.</strong> Wir verwenden Google Tag Manager und Google Analytics, um zu verstehen, wie der Dienst genutzt wird, zum Beispiel welche Werkzeuge geöffnet werden, Art und Größe einer Datei und ob ein Ergebnis heruntergeladen wird. Wir übermitteln weder den Inhalt Ihrer Dateien noch deren Namen an Google.",
+            "<strong>Werbedaten.</strong> Google und seine Partner erheben Daten, um Werbung anzuzeigen und zu messen. Siehe Abschnitt 7.",
+            "Sie brauchen kein Konto, und wir fragen für die Nutzung der Werkzeuge weder nach Ihrem Namen noch nach Ihrer E-Mail-Adresse."
+          ]
+        },
+        {
+          "heading": "4. Wie wir Ihre Daten verwenden",
+          "body": [
+            "Wir verwenden Ihre Dateien ausschließlich, um die gewünschte Aufgabe auszuführen. Wir nutzen sie nicht für Werbung, Statistiken oder das Training künstlicher Intelligenz. Technische Daten und Nutzungsdaten verwenden wir, um den Dienst zu betreiben, zu schützen und zu verbessern und unsere gesetzlichen Pflichten zu erfüllen. Werbung finanziert den Dienst, damit er kostenlos bleiben kann.",
+            "Wenn Sie sich im Europäischen Wirtschaftsraum, im Vereinigten Königreich oder in der Schweiz befinden, stützen wir uns auf folgende Rechtsgrundlagen: die Erbringung des gewünschten Dienstes für Ihre Dateien, unser berechtigtes Interesse an einer sicheren und funktionierenden Website für technische Daten und Ihre Einwilligung für Statistik- und Werbe-Cookies."
+          ]
+        },
+        {
+          "heading": "5. Umgang mit Dateien und Speicherdauer",
+          "body": [
+            "<strong>Kleinere Dateien</strong> (bis etwa 4 MB) werden über eine verschlüsselte Verbindung an unseren Server gesendet. Sie liegen nur während der Verarbeitung im Arbeitsspeicher und werden nicht in unserem Speicher abgelegt. Sobald Ihr Ergebnis übermittelt ist, bewahren wir weder die Datei noch das Ergebnis auf.",
+            "<strong>Größere Dateien</strong> werden in Ihrem eigenen Browser verarbeitet und nicht auf unseren Server hochgeladen.",
+            "<strong>Auf der Startseite gewählte Dateien</strong> werden vorübergehend im Speicher Ihres Browsers auf Ihrem Gerät abgelegt, damit das gewählte Werkzeug sie öffnen kann. Die Kopie wird gelöscht, sobald das Werkzeug geöffnet wird. Öffnen Sie kein Werkzeug, bleibt sie auf Ihrem Gerät, bis Sie eine andere Datei wählen oder Ihre Browserdaten löschen.",
+            "Die Verarbeitung erfolgt automatisch. Unsere Mitarbeiter sehen Ihre Dateien nicht ein."
+          ]
+        },
+        {
+          "heading": "6. Cookies und ähnliche Technologien",
+          "body": [
+            "Unsere Werkzeuge funktionieren ohne Cookies. Cookies und ähnliche Technologien werden auf dieser Website verwendet für:",
+            [
+              "<strong>Statistik:</strong> Cookies von Google Analytics helfen uns, Besuche zu zählen und zu sehen, welche Werkzeuge genutzt werden.",
+              "<strong>Werbung:</strong> Google und seine Partner verwenden Cookies, um Werbung anzuzeigen, ihre Häufigkeit zu begrenzen, sie zu messen und Betrug zu verhindern."
+            ],
+            "Wenn Sie sich im Europäischen Wirtschaftsraum, im Vereinigten Königreich oder in der Schweiz befinden, werden diese Cookies nur verwendet, wenn Sie eingewilligt haben. In diesem Fall können Sie Ihre Auswahl jederzeit über den Link zu den Datenschutz- und Cookie-Einstellungen auf dieser Website ändern oder widerrufen.",
+            "Sie können Cookies auch in Ihren Browsereinstellungen blockieren oder löschen. Die Werkzeuge funktionieren weiterhin."
+          ]
+        },
+        {
+          "heading": "7. Werbung",
+          "body": [
+            "Wir zeigen Werbung über Google AdSense an. Drittanbieter, darunter Google, verwenden Cookies, um Anzeigen auf Grundlage Ihrer früheren Besuche auf dieser oder anderen Websites zu schalten. Werbe-Cookies ermöglichen es Google und seinen Partnern, Ihnen Anzeigen auf Grundlage Ihrer Besuche auf dieser Website und anderen Websites im Internet zu zeigen.",
+            "Personalisierte Werbung von Google können Sie in den <a href=\"https://adssettings.google.com\" target=\"_blank\" rel=\"noopener\">Google-Anzeigeneinstellungen</a> deaktivieren. Personalisierte Werbung einiger anderer Anbieter können Sie unter <a href=\"https://www.aboutads.info/choices\" target=\"_blank\" rel=\"noopener\">aboutads.info</a> oder in Europa unter <a href=\"https://www.youronlinechoices.eu\" target=\"_blank\" rel=\"noopener\">youronlinechoices.eu</a> ablehnen. Sie sehen dann weiterhin Werbung, die aber weniger auf Sie zugeschnitten ist.",
+            "Mehr dazu, <a href=\"https://policies.google.com/technologies/partner-sites\" target=\"_blank\" rel=\"noopener\">wie Google Daten von Websites verwendet, die Google-Dienste nutzen</a>."
+          ]
+        },
+        {
+          "heading": "8. Datensicherheit",
+          "body": [
+            "Wir setzen branchenübliche Sicherheitsmaßnahmen ein, darunter SSL/TLS-Verschlüsselung, um Ihre Daten bei der Übertragung zu schützen. Keine Übertragungs- oder Speichermethode ist jedoch vollkommen sicher, daher können wir keine absolute Sicherheit garantieren."
+          ]
+        },
+        {
+          "heading": "9. Weitergabe Ihrer Daten",
+          "body": [
+            "Wir verkaufen oder vermieten weder Ihre Dateien noch deren Inhalt und geben sie nicht an Werbetreibende weiter. Wir geben Daten nur weiter an:",
+            [
+              "<strong>Vercel</strong>, das die Website hostet und die serverseitigen Werkzeuge ausführt;",
+              "<strong>Google</strong>, das Statistik- und Werbedienste bereitstellt, wie in den Abschnitten 3, 6 und 7 beschrieben;",
+              "Behörden, soweit wir gesetzlich dazu verpflichtet sind."
+            ],
+            "Nach manchen Gesetzen, etwa in einigen US-Bundesstaaten, kann es als „Verkauf“ oder „Weitergabe“ personenbezogener Daten gelten, wenn Werbepartner Cookies verwenden dürfen. Sie können dem mit den in den Abschnitten 6 und 7 genannten Möglichkeiten widersprechen."
+          ]
+        },
+        {
+          "heading": "10. Internationale Datenübermittlung",
+          "body": [
+            "Wir haben unseren Sitz in Singapur. Unsere Anbieter für Hosting, Statistik und Werbung können Daten in den Vereinigten Staaten und anderen Ländern verarbeiten. Wenn wir Daten international übermitteln, ergreifen wir Maßnahmen, um sie gemäß den geltenden Datenschutzgesetzen zu schützen."
+          ]
+        },
+        {
+          "heading": "11. Wie lange wir Daten aufbewahren",
+          "body": [
+            [
+              "<strong>Ihre Dateien:</strong> werden nach der Verarbeitung nicht aufbewahrt, wie in Abschnitt 5 beschrieben.",
+              "<strong>Hosting-Protokolle:</strong> werden für einen kurzen, von unserem Hosting-Anbieter festgelegten Zeitraum aufbewahrt.",
+              "<strong>Statistikdaten:</strong> werden höchstens 14 Monate aufbewahrt.",
+              "<strong>Werbe-Cookies:</strong> werden für die von Google und seinen Partnern festgelegten Zeiträume gespeichert."
+            ]
+          ]
+        },
+        {
+          "heading": "12. Ihre Rechte",
+          "body": [
+            "Je nach Ihrem Aufenthaltsort haben Sie möglicherweise das Recht, Auskunft über Ihre personenbezogenen Daten zu erhalten, sie berichtigen oder löschen zu lassen, bestimmten Verarbeitungen zu widersprechen oder sie einzuschränken, eine Kopie Ihrer Daten zu erhalten und Ihre Einwilligung jederzeit zu widerrufen. Sie können sich auch bei Ihrer örtlichen Datenschutzbehörde beschweren. Um diese Rechte auszuüben, kontaktieren Sie uns bitte über die unten genannten Angaben.",
+            "Da wir Ihre Dateien nicht aufbewahren, können wir sie nach der Verarbeitung weder wiederherstellen noch zurückgeben."
+          ]
+        },
+        {
+          "heading": "13. Datenschutz bei Kindern",
+          "body": [
+            "Der Dienst richtet sich nicht an Kinder unter 13 Jahren, und wir erheben nicht wissentlich personenbezogene Daten von Kindern. Wenn Sie glauben, dass ein Kind uns personenbezogene Daten übermittelt hat, kontaktieren Sie uns bitte, damit wir sie löschen können."
+          ]
+        },
+        {
+          "heading": "14. Änderungen dieser Erklärung",
+          "body": [
+            "Wir können diese Datenschutzerklärung von Zeit zu Zeit aktualisieren. Änderungen werden auf dieser Seite mit dem neuen Datum des Inkrafttretens veröffentlicht."
+          ]
+        },
+        {
+          "heading": "15. Kontakt",
+          "body": [
+            "Bei Fragen zu dieser Datenschutzerklärung oder zum Umgang mit Ihren Daten erreichen Sie uns unter XYZ Lab Pte. Ltd., 160 Robinson Road, #14-04, Singapore Business Federation Center, Singapore 068914, oder per E-Mail an hello@xyzlab.com."
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "slug": "terms",
+      "title": "Allgemeine Geschäftsbedingungen — PDFConvertMe",
+      "metaDescription": "Die Nutzungsbedingungen der kostenlosen Online-PDF-Tools von PDFConvertMe, betrieben von XYZ Lab Pte. Ltd. in Singapur.",
+      "h1": "Allgemeine Geschäftsbedingungen",
+      "lastUpdatedLabel": "Zuletzt aktualisiert",
+      "sections": [
+        {
+          "heading": "1. Annahme der Bedingungen",
+          "body": [
+            "Diese Allgemeinen Geschäftsbedingungen („Bedingungen“) regeln den Zugang zu dieser Website und ihren Diensten zur Dateikonvertierung (dem „Dienst“) sowie deren Nutzung. Mit der Nutzung des Dienstes stimmen Sie den Bedingungen zu. Wenn Sie mit einem Teil nicht einverstanden sind, nutzen Sie den Dienst bitte nicht."
+          ]
+        },
+        {
+          "heading": "2. Über uns",
+          "body": [
+            "Der Dienst gehört XYZ Lab Pte. Ltd. (xyzlab.com) und wird von diesem Unternehmen betrieben. Anschrift: 160 Robinson Road, #14-04, Singapore Business Federation Center, Singapore 068914 („wir“ oder „unser“)."
+          ]
+        },
+        {
+          "heading": "3. Nutzung des Dienstes",
+          "body": [
+            "Mit dem Dienst können Sie PDF- und verwandte Dateien konvertieren, bearbeiten, komprimieren, schützen und entsperren. Er wird kostenlos angeboten. Sie sind dafür verantwortlich, dass Sie die eingereichten Dateien rechtmäßig verarbeiten dürfen."
+          ]
+        },
+        {
+          "heading": "4. Zulässige Nutzung",
+          "body": [
+            "Sie verpflichten sich, den Dienst nicht für rechtswidrige Zwecke zu nutzen und keine Dateien zu verarbeiten, die Rechte anderer verletzen, Schadsoftware enthalten oder gegen geltendes Recht verstoßen. Sie dürfen nicht versuchen, den Dienst oder seine Systeme zu stören, zu überlasten oder unbefugt darauf zuzugreifen."
+          ]
+        },
+        {
+          "heading": "5. Ihre Dateien und Inhalte",
+          "body": [
+            "Alle Rechte an Ihren Dateien bleiben bei Ihnen. Wir erheben keinen Anspruch darauf und verarbeiten sie nur, um die gewünschte Aufgabe auszuführen. Nach der Verarbeitung bewahren wir weder Dateien noch Ergebnisse auf, wie in unserer Datenschutzerklärung beschrieben."
+          ]
+        },
+        {
+          "heading": "6. Geistiges Eigentum",
+          "body": [
+            "Software, Design, Texte, Grafiken und andere Bestandteile des Dienstes, mit Ausnahme Ihrer Dateien, gehören XYZ Lab Pte. Ltd. oder sind an das Unternehmen lizenziert und durch Gesetze zum geistigen Eigentum geschützt. Sie dürfen sie ohne unsere vorherige schriftliche Zustimmung nicht kopieren, ändern oder verbreiten."
+          ]
+        },
+        {
+          "heading": "7. Gewährleistungsausschluss",
+          "body": [
+            "Der Dienst wird „wie besehen“ und „wie verfügbar“ bereitgestellt, ohne ausdrückliche oder stillschweigende Gewährleistung. Wir garantieren weder einen unterbrechungs- oder fehlerfreien Betrieb noch, dass Ergebnisse richtig oder für einen bestimmten Zweck geeignet sind. Bewahren Sie Ihre Originaldateien auf und prüfen Sie die Ergebnisse."
+          ]
+        },
+        {
+          "heading": "8. Haftungsbeschränkung",
+          "body": [
+            "Soweit gesetzlich zulässig, haftet XYZ Lab Pte. Ltd. nicht für indirekte, zufällige, besondere oder Folgeschäden sowie nicht für den Verlust von Daten, Gewinnen oder Geschäften, der aus der Nutzung des Dienstes entsteht."
+          ]
+        },
+        {
+          "heading": "9. Datenschutz",
+          "body": [
+            "Unsere Datenschutzerklärung erläutert, wie wir Ihre Daten erheben, verwenden und schützen."
+          ]
+        },
+        {
+          "heading": "10. Änderungen der Bedingungen",
+          "body": [
+            "Wir können diese Bedingungen von Zeit zu Zeit aktualisieren. Änderungen werden auf dieser Seite mit neuem Datum veröffentlicht. Wenn Sie den Dienst nach Inkrafttreten einer Änderung weiter nutzen, akzeptieren Sie die geänderten Bedingungen."
+          ]
+        },
+        {
+          "heading": "11. Anwendbares Recht",
+          "body": [
+            "Diese Bedingungen unterliegen dem Recht von Singapur; ausschließlich zuständig sind die Gerichte von Singapur. Rechte, die Ihnen das Verbraucherschutzrecht Ihres Landes gewährt, bleiben unberührt. Weicht eine Übersetzung von der englischen Fassung ab, gilt die englische Fassung."
+          ]
+        },
+        {
+          "heading": "12. Kontakt",
+          "body": [
+            "Bei Fragen zu diesen Bedingungen wenden Sie sich an XYZ Lab Pte. Ltd., 160 Robinson Road, #14-04, Singapore Business Federation Center, Singapore 068914, oder schreiben Sie an hello@xyzlab.com."
+          ]
+        }
+      ]
     }
   }
 }

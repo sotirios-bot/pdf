@@ -49,12 +49,14 @@
     "privacy": "Privacybeleid",
     "terms": "Algemene voorwaarden",
     "sitemap": "Sitemap",
-    "toolsHeading": "Tools"
+    "toolsHeading": "Tools",
+    "property": "Een project van {x}",
+    "madeIn": "Met ❤️ gemaakt in Singapore"
   },
   "common": {
     "languageLabel": "Taal",
     "relatedTools": "Gerelateerde tools",
-    "trustNote": "🔒 {type}-bestanden worden via SSL verwerkt en binnen enkele uren verwijderd — geen registratie",
+    "trustNote": "🔒 {type}-bestanden gaan via een versleutelde verbinding en worden niet bewaard — geen registratie",
     "convertAnother": "Nog een converteren",
     "errors": {
       "locked": "Deze PDF is beveiligd met een wachtwoord. Verwijder het eerst met PDF ontgrendelen.",
@@ -308,7 +310,7 @@
           },
           {
             "title": "Download het resultaat",
-            "text": "Je nieuwe bestand is binnen enkele seconden klaar. Geüploade bestanden worden tijdens het versturen versleuteld en binnen enkele uren automatisch van onze servers verwijderd."
+            "text": "Je nieuwe bestand is binnen enkele seconden klaar en we bewaren geen kopie van wat je converteert."
           }
         ]
       },
@@ -317,7 +319,7 @@
         "items": [
           {
             "title": "Privé en veilig",
-            "text": "Elke upload gaat over een versleutelde (SSL) verbinding en wordt binnen enkele uren automatisch verwijderd. Niemand bekijkt je bestanden."
+            "text": "Bestanden worden automatisch verwerkt via een versleutelde (SSL) verbinding en daarna niet bewaard. Niemand bekijkt ze."
           },
           {
             "title": "Snel en nauwkeurig",
@@ -350,7 +352,7 @@
           },
           {
             "q": "Zijn mijn bestanden veilig en privé?",
-            "a": "Je bestand wordt verzonden via een versleutelde (SSL) verbinding en automatisch verwerkt zonder dat iemand het bekijkt. Geüploade bestanden worden automatisch binnen enkele uren van onze servers verwijderd."
+            "a": "Ja. Bestanden tot ongeveer 4 MB worden via een versleutelde (SSL) verbinding verstuurd, automatisch verwerkt en daarna niet bewaard. Grotere bestanden worden in je eigen browser verwerkt en nooit geüpload. Niemand bekijkt je bestanden."
           },
           {
             "q": "Moet ik iets installeren of me aanmelden?",
@@ -393,7 +395,7 @@
         "errorTooLarge": "Dat bestand is te groot. De maximale grootte is 20 MB."
       },
       "howTo": {
-        "heading": "Hoe je bestanden gratis naar en van PDF converteert",
+        "heading": "Zo converteer je een PDF gratis naar Excel",
         "steps": [
           {
             "title": "Uploaden",
@@ -405,7 +407,7 @@
           },
           {
             "title": "Downloaden",
-            "text": "Je nieuwe Excel-document is meteen klaar om te downloaden. Zodra het downloaden is voltooid, worden eventuele resterende bestanden die je hebt geüpload van onze server verwijderd."
+            "text": "Je nieuwe Excel-document is meteen klaar om te downloaden. We bewaren geen kopie van je bestanden."
           }
         ]
       },
@@ -426,7 +428,7 @@
           },
           {
             "q": "Zijn mijn bestanden veilig en privé?",
-            "a": "Je bestand wordt verzonden via een versleutelde (SSL) verbinding en automatisch verwerkt zonder dat iemand het bekijkt. Geüploade bestanden worden automatisch binnen enkele uren van onze servers verwijderd."
+            "a": "Ja. Bestanden tot ongeveer 4 MB worden via een versleutelde (SSL) verbinding verstuurd, automatisch verwerkt en daarna niet bewaard. Grotere bestanden worden in je eigen browser verwerkt en nooit geüpload. Niemand bekijkt je bestanden."
           },
           {
             "q": "Kan ik een gescande PDF converteren?",
@@ -468,7 +470,7 @@
         "items": [
           {
             "title": "Privé en veilig",
-            "text": "Elke upload gaat over een versleutelde (SSL) verbinding en wordt binnen enkele uren automatisch verwijderd. Niemand bekijkt je bestanden."
+            "text": "Bestanden worden automatisch verwerkt via een versleutelde (SSL) verbinding en daarna niet bewaard. Niemand bekijkt ze."
           },
           {
             "title": "Snel en nauwkeurig",
@@ -525,8 +527,8 @@
             "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
-            "title": "Je bestanden worden verwijderd",
-            "text": "Geüploade bestanden worden tijdens het versturen versleuteld en binnen enkele uren automatisch van onze servers verwijderd."
+            "title": "Je bestanden worden niet bewaard",
+            "text": "Bestanden tot ongeveer 4 MB worden in het geheugen van onze server verwerkt en daarna niet bewaard. Grotere bestanden worden in je eigen browser verwerkt en nooit geüpload."
           }
         ]
       }
@@ -561,7 +563,7 @@
           },
           {
             "title": "Downloaden",
-            "text": "Je nieuwe Word-document is meteen klaar om te downloaden. Zodra het downloaden is voltooid, worden eventuele resterende bestanden die je hebt geüpload van onze server verwijderd."
+            "text": "Je nieuwe Word-document is meteen klaar om te downloaden. We bewaren geen kopie van je bestanden."
           }
         ]
       },
@@ -582,7 +584,7 @@
           },
           {
             "q": "Zijn mijn bestanden veilig en privé?",
-            "a": "Je bestand wordt verzonden via een versleutelde (SSL) verbinding en automatisch verwerkt zonder dat iemand het bekijkt. Geüploade bestanden worden automatisch binnen enkele uren van onze servers verwijderd."
+            "a": "Ja. Bestanden tot ongeveer 4 MB worden via een versleutelde (SSL) verbinding verstuurd, automatisch verwerkt en daarna niet bewaard. Grotere bestanden worden in je eigen browser verwerkt en nooit geüpload. Niemand bekijkt je bestanden."
           },
           {
             "q": "Kan ik een gescande PDF converteren?",
@@ -620,7 +622,7 @@
         "items": [
           {
             "title": "Privé en veilig",
-            "text": "Elke upload gaat over een versleutelde (SSL) verbinding en wordt binnen enkele uren automatisch verwijderd. Niemand bekijkt je bestanden."
+            "text": "Bestanden worden automatisch verwerkt via een versleutelde (SSL) verbinding en daarna niet bewaard. Niemand bekijkt ze."
           },
           {
             "title": "Snel en nauwkeurig",
@@ -681,8 +683,8 @@
             "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
-            "title": "Je bestanden worden verwijderd",
-            "text": "Geüploade bestanden worden tijdens het versturen versleuteld en binnen enkele uren automatisch van onze servers verwijderd."
+            "title": "Je bestanden worden niet bewaard",
+            "text": "Bestanden tot ongeveer 4 MB worden in het geheugen van onze server verwerkt en daarna niet bewaard. Grotere bestanden worden in je eigen browser verwerkt en nooit geüpload."
           }
         ]
       }
@@ -717,7 +719,7 @@
           },
           {
             "title": "Downloaden",
-            "text": "Je nieuwe PowerPoint-presentatie is meteen klaar om te downloaden. Zodra het downloaden is voltooid, worden eventuele resterende bestanden die je hebt geüpload van onze server verwijderd."
+            "text": "Je nieuwe PowerPoint-presentatie is meteen klaar om te downloaden. We bewaren geen kopie van je bestanden."
           }
         ]
       },
@@ -738,7 +740,7 @@
           },
           {
             "q": "Zijn mijn bestanden veilig en privé?",
-            "a": "Je bestand wordt verzonden via een versleutelde (SSL) verbinding en automatisch verwerkt zonder dat iemand het bekijkt. Geüploade bestanden worden automatisch binnen enkele uren van onze servers verwijderd."
+            "a": "Ja. Bestanden tot ongeveer 4 MB worden via een versleutelde (SSL) verbinding verstuurd, automatisch verwerkt en daarna niet bewaard. Grotere bestanden worden in je eigen browser verwerkt en nooit geüpload. Niemand bekijkt je bestanden."
           },
           {
             "q": "Kan ik een gescande PDF converteren?",
@@ -776,7 +778,7 @@
         "items": [
           {
             "title": "Privé en veilig",
-            "text": "Elke upload gaat over een versleutelde (SSL) verbinding en wordt binnen enkele uren automatisch verwijderd. Niemand bekijkt je bestanden."
+            "text": "Bestanden worden automatisch verwerkt via een versleutelde (SSL) verbinding en daarna niet bewaard. Niemand bekijkt ze."
           },
           {
             "title": "Snel en nauwkeurig",
@@ -837,8 +839,8 @@
             "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
-            "title": "Je bestanden worden verwijderd",
-            "text": "Geüploade bestanden worden tijdens het versturen versleuteld en binnen enkele uren automatisch van onze servers verwijderd."
+            "title": "Je bestanden worden niet bewaard",
+            "text": "Bestanden tot ongeveer 4 MB worden in het geheugen van onze server verwerkt en daarna niet bewaard. Grotere bestanden worden in je eigen browser verwerkt en nooit geüpload."
           }
         ]
       }
@@ -873,7 +875,7 @@
           },
           {
             "title": "Downloaden",
-            "text": "Je nieuwe PDF is meteen klaar om te downloaden. Zodra het downloaden is voltooid, worden eventuele resterende bestanden die je hebt geüpload van onze server verwijderd."
+            "text": "Je nieuwe PDF is meteen klaar om te downloaden. We bewaren geen kopie van je bestanden."
           }
         ]
       },
@@ -894,7 +896,7 @@
           },
           {
             "q": "Zijn mijn bestanden veilig en privé?",
-            "a": "Je bestand wordt verzonden via een versleutelde (SSL) verbinding en automatisch verwerkt zonder dat iemand het bekijkt. Geüploade bestanden worden automatisch binnen enkele uren van onze servers verwijderd."
+            "a": "Ja. Bestanden tot ongeveer 4 MB worden via een versleutelde (SSL) verbinding verstuurd, automatisch verwerkt en daarna niet bewaard. Grotere bestanden worden in je eigen browser verwerkt en nooit geüpload. Niemand bekijkt je bestanden."
           },
           {
             "q": "Werkt het op Windows, Mac en mobiel?",
@@ -928,7 +930,7 @@
         "items": [
           {
             "title": "Privé en veilig",
-            "text": "Elke upload gaat over een versleutelde (SSL) verbinding en wordt binnen enkele uren automatisch verwijderd. Niemand bekijkt je bestanden."
+            "text": "Bestanden worden automatisch verwerkt via een versleutelde (SSL) verbinding en daarna niet bewaard. Niemand bekijkt ze."
           },
           {
             "title": "Snel en nauwkeurig",
@@ -985,8 +987,8 @@
             "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
-            "title": "Je bestanden worden verwijderd",
-            "text": "Geüploade bestanden worden tijdens het versturen versleuteld en binnen enkele uren automatisch van onze servers verwijderd."
+            "title": "Je bestanden worden niet bewaard",
+            "text": "Bestanden tot ongeveer 4 MB worden in het geheugen van onze server verwerkt en daarna niet bewaard. Grotere bestanden worden in je eigen browser verwerkt en nooit geüpload."
           }
         ]
       }
@@ -1021,7 +1023,7 @@
           },
           {
             "title": "Downloaden",
-            "text": "Je nieuwe PDF is meteen klaar om te downloaden. Zodra het downloaden is voltooid, worden eventuele resterende bestanden die je hebt geüpload van onze server verwijderd."
+            "text": "Je nieuwe PDF is meteen klaar om te downloaden. We bewaren geen kopie van je bestanden."
           }
         ]
       },
@@ -1042,7 +1044,7 @@
           },
           {
             "q": "Zijn mijn bestanden veilig en privé?",
-            "a": "Je bestand wordt verzonden via een versleutelde (SSL) verbinding en automatisch verwerkt zonder dat iemand het bekijkt. Geüploade bestanden worden automatisch binnen enkele uren van onze servers verwijderd."
+            "a": "Ja. Bestanden tot ongeveer 4 MB worden via een versleutelde (SSL) verbinding verstuurd, automatisch verwerkt en daarna niet bewaard. Grotere bestanden worden in je eigen browser verwerkt en nooit geüpload. Niemand bekijkt je bestanden."
           },
           {
             "q": "Werkt het op Windows, Mac en mobiel?",
@@ -1076,7 +1078,7 @@
         "items": [
           {
             "title": "Privé en veilig",
-            "text": "Elke upload gaat over een versleutelde (SSL) verbinding en wordt binnen enkele uren automatisch verwijderd. Niemand bekijkt je bestanden."
+            "text": "Bestanden worden automatisch verwerkt via een versleutelde (SSL) verbinding en daarna niet bewaard. Niemand bekijkt ze."
           },
           {
             "title": "Snel en nauwkeurig",
@@ -1133,8 +1135,8 @@
             "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
-            "title": "Je bestanden worden verwijderd",
-            "text": "Geüploade bestanden worden tijdens het versturen versleuteld en binnen enkele uren automatisch van onze servers verwijderd."
+            "title": "Je bestanden worden niet bewaard",
+            "text": "Bestanden tot ongeveer 4 MB worden in het geheugen van onze server verwerkt en daarna niet bewaard. Grotere bestanden worden in je eigen browser verwerkt en nooit geüpload."
           }
         ]
       }
@@ -1170,7 +1172,7 @@
           },
           {
             "title": "Downloaden",
-            "text": "Je samengevoegde PDF is meteen klaar om te downloaden. Zodra het downloaden is voltooid, worden eventuele resterende bestanden die je hebt geüpload van onze server verwijderd."
+            "text": "Je samengevoegde PDF is meteen klaar om te downloaden. We bewaren geen kopie van je bestanden."
           }
         ]
       },
@@ -1191,7 +1193,7 @@
           },
           {
             "q": "Zijn mijn bestanden veilig en privé?",
-            "a": "Je bestanden worden verzonden via een versleutelde (SSL) verbinding en automatisch verwerkt zonder dat iemand ze bekijkt. Geüploade bestanden worden automatisch binnen enkele uren van onze servers verwijderd."
+            "a": "Ja. Bestanden tot ongeveer 4 MB worden via een versleutelde (SSL) verbinding verstuurd, automatisch verwerkt en daarna niet bewaard. Grotere bestanden worden in je eigen browser verwerkt en nooit geüpload. Niemand bekijkt je bestanden."
           },
           {
             "q": "Werkt het op Windows, Mac en mobiel?",
@@ -1225,7 +1227,7 @@
         "items": [
           {
             "title": "Privé en veilig",
-            "text": "Elke upload gaat over een versleutelde (SSL) verbinding en wordt binnen enkele uren automatisch verwijderd. Niemand bekijkt je bestanden."
+            "text": "Bestanden worden automatisch verwerkt via een versleutelde (SSL) verbinding en daarna niet bewaard. Niemand bekijkt ze."
           },
           {
             "title": "Snel en nauwkeurig",
@@ -1282,8 +1284,8 @@
             "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
-            "title": "Je bestanden worden verwijderd",
-            "text": "Geüploade bestanden worden tijdens het versturen versleuteld en binnen enkele uren automatisch van onze servers verwijderd."
+            "title": "Je bestanden worden niet bewaard",
+            "text": "Bestanden tot ongeveer 4 MB worden in het geheugen van onze server verwerkt en daarna niet bewaard. Grotere bestanden worden in je eigen browser verwerkt en nooit geüpload."
           }
         ]
       }
@@ -1318,7 +1320,7 @@
           },
           {
             "title": "Downloaden",
-            "text": "Je ZIP met PDF's van één pagina is meteen klaar om te downloaden. Zodra het downloaden is voltooid, worden eventuele resterende bestanden die je hebt geüpload van onze server verwijderd."
+            "text": "Je ZIP met PDF's van één pagina is meteen klaar om te downloaden. We bewaren geen kopie van je bestanden."
           }
         ]
       },
@@ -1339,7 +1341,7 @@
           },
           {
             "q": "Zijn mijn bestanden veilig en privé?",
-            "a": "Je bestand wordt verzonden via een versleutelde (SSL) verbinding en automatisch verwerkt zonder dat iemand het bekijkt. Geüploade bestanden worden automatisch binnen enkele uren van onze servers verwijderd."
+            "a": "Ja. Bestanden tot ongeveer 4 MB worden via een versleutelde (SSL) verbinding verstuurd, automatisch verwerkt en daarna niet bewaard. Grotere bestanden worden in je eigen browser verwerkt en nooit geüpload. Niemand bekijkt je bestanden."
           },
           {
             "q": "Werkt het op Windows, Mac en mobiel?",
@@ -1373,7 +1375,7 @@
         "items": [
           {
             "title": "Privé en veilig",
-            "text": "Elke upload gaat over een versleutelde (SSL) verbinding en wordt binnen enkele uren automatisch verwijderd. Niemand bekijkt je bestanden."
+            "text": "Bestanden worden automatisch verwerkt via een versleutelde (SSL) verbinding en daarna niet bewaard. Niemand bekijkt ze."
           },
           {
             "title": "Snel en nauwkeurig",
@@ -1430,8 +1432,8 @@
             "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
-            "title": "Je bestanden worden verwijderd",
-            "text": "Geüploade bestanden worden tijdens het versturen versleuteld en binnen enkele uren automatisch van onze servers verwijderd."
+            "title": "Je bestanden worden niet bewaard",
+            "text": "Bestanden tot ongeveer 4 MB worden in het geheugen van onze server verwerkt en daarna niet bewaard. Grotere bestanden worden in je eigen browser verwerkt en nooit geüpload."
           }
         ]
       }
@@ -1467,7 +1469,7 @@
           },
           {
             "title": "Downloaden",
-            "text": "Je nieuwe PDF zonder die pagina's is meteen klaar om te downloaden. Zodra het downloaden is voltooid, worden eventuele resterende bestanden die je hebt geüpload van onze server verwijderd."
+            "text": "Je nieuwe PDF zonder die pagina's is meteen klaar om te downloaden. We bewaren geen kopie van je bestanden."
           }
         ]
       },
@@ -1488,7 +1490,7 @@
           },
           {
             "q": "Zijn mijn bestanden veilig en privé?",
-            "a": "Je bestand wordt verzonden via een versleutelde (SSL) verbinding en automatisch verwerkt zonder dat iemand het bekijkt. Geüploade bestanden worden automatisch binnen enkele uren van onze servers verwijderd."
+            "a": "Ja. Bestanden tot ongeveer 4 MB worden via een versleutelde (SSL) verbinding verstuurd, automatisch verwerkt en daarna niet bewaard. Grotere bestanden worden in je eigen browser verwerkt en nooit geüpload. Niemand bekijkt je bestanden."
           },
           {
             "q": "Werkt het op Windows, Mac en mobiel?",
@@ -1522,7 +1524,7 @@
         "items": [
           {
             "title": "Privé en veilig",
-            "text": "Elke upload gaat over een versleutelde (SSL) verbinding en wordt binnen enkele uren automatisch verwijderd. Niemand bekijkt je bestanden."
+            "text": "Bestanden worden automatisch verwerkt via een versleutelde (SSL) verbinding en daarna niet bewaard. Niemand bekijkt ze."
           },
           {
             "title": "Snel en nauwkeurig",
@@ -1579,8 +1581,8 @@
             "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
-            "title": "Je bestanden worden verwijderd",
-            "text": "Geüploade bestanden worden tijdens het versturen versleuteld en binnen enkele uren automatisch van onze servers verwijderd."
+            "title": "Je bestanden worden niet bewaard",
+            "text": "Bestanden tot ongeveer 4 MB worden in het geheugen van onze server verwerkt en daarna niet bewaard. Grotere bestanden worden in je eigen browser verwerkt en nooit geüpload."
           }
         ]
       }
@@ -1615,7 +1617,7 @@
           },
           {
             "title": "Downloaden",
-            "text": "Je kleinere PDF is meteen klaar om te downloaden. Zodra het downloaden is voltooid, worden eventuele resterende bestanden die je hebt geüpload van onze server verwijderd."
+            "text": "Je kleinere PDF is meteen klaar om te downloaden. We bewaren geen kopie van je bestanden."
           }
         ]
       },
@@ -1636,7 +1638,7 @@
           },
           {
             "q": "Zijn mijn bestanden veilig en privé?",
-            "a": "Je bestand wordt verzonden via een versleutelde (SSL) verbinding en automatisch verwerkt zonder dat iemand het bekijkt. Geüploade bestanden worden automatisch binnen enkele uren van onze servers verwijderd."
+            "a": "Ja. Bestanden tot ongeveer 4 MB worden via een versleutelde (SSL) verbinding verstuurd, automatisch verwerkt en daarna niet bewaard. Grotere bestanden worden in je eigen browser verwerkt en nooit geüpload. Niemand bekijkt je bestanden."
           },
           {
             "q": "Werkt het op Windows, Mac en mobiel?",
@@ -1674,7 +1676,7 @@
         "items": [
           {
             "title": "Privé en veilig",
-            "text": "Elke upload gaat over een versleutelde (SSL) verbinding en wordt binnen enkele uren automatisch verwijderd. Niemand bekijkt je bestanden."
+            "text": "Bestanden worden automatisch verwerkt via een versleutelde (SSL) verbinding en daarna niet bewaard. Niemand bekijkt ze."
           },
           {
             "title": "Snel en nauwkeurig",
@@ -1731,8 +1733,8 @@
             "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
-            "title": "Je bestanden worden verwijderd",
-            "text": "Geüploade bestanden worden tijdens het versturen versleuteld en binnen enkele uren automatisch van onze servers verwijderd."
+            "title": "Je bestanden worden niet bewaard",
+            "text": "Bestanden tot ongeveer 4 MB worden in het geheugen van onze server verwerkt en daarna niet bewaard. Grotere bestanden worden in je eigen browser verwerkt en nooit geüpload."
           }
         ]
       }
@@ -1767,7 +1769,7 @@
           },
           {
             "title": "Downloaden",
-            "text": "Je nieuwe PDF is meteen klaar om te downloaden. Zodra het downloaden is voltooid, worden eventuele resterende bestanden die je hebt geüpload van onze server verwijderd."
+            "text": "Je nieuwe PDF is meteen klaar om te downloaden. We bewaren geen kopie van je bestanden."
           }
         ]
       },
@@ -1788,7 +1790,7 @@
           },
           {
             "q": "Zijn mijn bestanden veilig en privé?",
-            "a": "Je bestand wordt verzonden via een versleutelde (SSL) verbinding en automatisch verwerkt zonder dat iemand het bekijkt. Geüploade bestanden worden automatisch binnen enkele uren van onze servers verwijderd."
+            "a": "Ja. Bestanden tot ongeveer 4 MB worden via een versleutelde (SSL) verbinding verstuurd, automatisch verwerkt en daarna niet bewaard. Grotere bestanden worden in je eigen browser verwerkt en nooit geüpload. Niemand bekijkt je bestanden."
           },
           {
             "q": "Werkt het op Windows, Mac en mobiel?",
@@ -1822,7 +1824,7 @@
         "items": [
           {
             "title": "Privé en veilig",
-            "text": "Elke upload gaat over een versleutelde (SSL) verbinding en wordt binnen enkele uren automatisch verwijderd. Niemand bekijkt je bestanden."
+            "text": "Bestanden worden automatisch verwerkt via een versleutelde (SSL) verbinding en daarna niet bewaard. Niemand bekijkt ze."
           },
           {
             "title": "Snel en nauwkeurig",
@@ -1879,8 +1881,8 @@
             "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
-            "title": "Je bestanden worden verwijderd",
-            "text": "Geüploade bestanden worden tijdens het versturen versleuteld en binnen enkele uren automatisch van onze servers verwijderd."
+            "title": "Je bestanden worden niet bewaard",
+            "text": "Bestanden tot ongeveer 4 MB worden in het geheugen van onze server verwerkt en daarna niet bewaard. Grotere bestanden worden in je eigen browser verwerkt en nooit geüpload."
           }
         ]
       }
@@ -1915,7 +1917,7 @@
           },
           {
             "title": "Downloaden",
-            "text": "Je nieuwe PDF is meteen klaar om te downloaden. Zodra het downloaden is voltooid, worden eventuele resterende bestanden die je hebt geüpload van onze server verwijderd."
+            "text": "Je nieuwe PDF is meteen klaar om te downloaden. We bewaren geen kopie van je bestanden."
           }
         ]
       },
@@ -1936,7 +1938,7 @@
           },
           {
             "q": "Zijn mijn bestanden veilig en privé?",
-            "a": "Je bestand wordt verzonden via een versleutelde (SSL) verbinding en automatisch verwerkt zonder dat iemand het bekijkt. Geüploade bestanden worden automatisch binnen enkele uren van onze servers verwijderd."
+            "a": "Ja. Bestanden tot ongeveer 4 MB worden via een versleutelde (SSL) verbinding verstuurd, automatisch verwerkt en daarna niet bewaard. Grotere bestanden worden in je eigen browser verwerkt en nooit geüpload. Niemand bekijkt je bestanden."
           },
           {
             "q": "Werkt het op Windows, Mac en mobiel?",
@@ -1970,7 +1972,7 @@
         "items": [
           {
             "title": "Privé en veilig",
-            "text": "Elke upload gaat over een versleutelde (SSL) verbinding en wordt binnen enkele uren automatisch verwijderd. Niemand bekijkt je bestanden."
+            "text": "Bestanden worden automatisch verwerkt via een versleutelde (SSL) verbinding en daarna niet bewaard. Niemand bekijkt ze."
           },
           {
             "title": "Snel en nauwkeurig",
@@ -2027,8 +2029,8 @@
             "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
-            "title": "Je bestanden worden verwijderd",
-            "text": "Geüploade bestanden worden tijdens het versturen versleuteld en binnen enkele uren automatisch van onze servers verwijderd."
+            "title": "Je bestanden worden niet bewaard",
+            "text": "Bestanden tot ongeveer 4 MB worden in het geheugen van onze server verwerkt en daarna niet bewaard. Grotere bestanden worden in je eigen browser verwerkt en nooit geüpload."
           }
         ]
       }
@@ -2063,7 +2065,7 @@
           },
           {
             "title": "Downloaden",
-            "text": "Je nieuwe tekstbestand is meteen klaar om te downloaden. Zodra het downloaden is voltooid, worden eventuele resterende bestanden die je hebt geüpload van onze server verwijderd."
+            "text": "Je nieuwe tekstbestand is meteen klaar om te downloaden. We bewaren geen kopie van je bestanden."
           }
         ]
       },
@@ -2084,7 +2086,7 @@
           },
           {
             "q": "Zijn mijn bestanden veilig en privé?",
-            "a": "Je bestand wordt verzonden via een versleutelde (SSL) verbinding en automatisch verwerkt zonder dat iemand het bekijkt. Geüploade bestanden worden automatisch binnen enkele uren van onze servers verwijderd."
+            "a": "Ja. Bestanden tot ongeveer 4 MB worden via een versleutelde (SSL) verbinding verstuurd, automatisch verwerkt en daarna niet bewaard. Grotere bestanden worden in je eigen browser verwerkt en nooit geüpload. Niemand bekijkt je bestanden."
           },
           {
             "q": "Werkt het op Windows, Mac en mobiel?",
@@ -2118,7 +2120,7 @@
         "items": [
           {
             "title": "Privé en veilig",
-            "text": "Elke upload gaat over een versleutelde (SSL) verbinding en wordt binnen enkele uren automatisch verwijderd. Niemand bekijkt je bestanden."
+            "text": "Bestanden worden automatisch verwerkt via een versleutelde (SSL) verbinding en daarna niet bewaard. Niemand bekijkt ze."
           },
           {
             "title": "Snel en nauwkeurig",
@@ -2179,8 +2181,8 @@
             "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
-            "title": "Je bestanden worden verwijderd",
-            "text": "Geüploade bestanden worden tijdens het versturen versleuteld en binnen enkele uren automatisch van onze servers verwijderd."
+            "title": "Je bestanden worden niet bewaard",
+            "text": "Bestanden tot ongeveer 4 MB worden in het geheugen van onze server verwerkt en daarna niet bewaard. Grotere bestanden worden in je eigen browser verwerkt en nooit geüpload."
           }
         ]
       }
@@ -2215,7 +2217,7 @@
           },
           {
             "title": "Downloaden",
-            "text": "Je nieuwe DXF-tekening is meteen klaar om te downloaden — open deze in AutoCAD of een andere CAD-app. Zodra het downloaden is voltooid, worden eventuele resterende bestanden die je hebt geüpload van onze server verwijderd."
+            "text": "Je nieuwe DXF-tekening is meteen klaar om te downloaden — open deze in AutoCAD of een andere CAD-app. We bewaren geen kopie van je bestanden."
           }
         ]
       },
@@ -2240,7 +2242,7 @@
           },
           {
             "q": "Zijn mijn bestanden veilig en privé?",
-            "a": "Je bestand wordt verzonden via een versleutelde (SSL) verbinding en automatisch verwerkt zonder dat iemand het bekijkt. Geüploade bestanden worden automatisch binnen enkele uren van onze servers verwijderd."
+            "a": "Ja. Bestanden tot ongeveer 4 MB worden via een versleutelde (SSL) verbinding verstuurd, automatisch verwerkt en daarna niet bewaard. Grotere bestanden worden in je eigen browser verwerkt en nooit geüpload. Niemand bekijkt je bestanden."
           },
           {
             "q": "Werkt het op Windows, Mac en mobiel?",
@@ -2270,7 +2272,7 @@
         "items": [
           {
             "title": "Privé en veilig",
-            "text": "Elke upload gaat over een versleutelde (SSL) verbinding en wordt binnen enkele uren automatisch verwijderd. Niemand bekijkt je bestanden."
+            "text": "Bestanden worden automatisch verwerkt via een versleutelde (SSL) verbinding en daarna niet bewaard. Niemand bekijkt ze."
           },
           {
             "title": "Snel en nauwkeurig",
@@ -2327,8 +2329,8 @@
             "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
-            "title": "Je bestanden worden verwijderd",
-            "text": "Geüploade bestanden worden tijdens het versturen versleuteld en binnen enkele uren automatisch van onze servers verwijderd."
+            "title": "Je bestanden worden niet bewaard",
+            "text": "Bestanden tot ongeveer 4 MB worden in het geheugen van onze server verwerkt en daarna niet bewaard. Grotere bestanden worden in je eigen browser verwerkt en nooit geüpload."
           }
         ]
       }
@@ -2364,7 +2366,7 @@
           },
           {
             "title": "Downloaden",
-            "text": "Je nieuwe PDF is meteen klaar om te downloaden. Zodra het downloaden is voltooid, worden eventuele resterende bestanden die je hebt geüpload van onze server verwijderd."
+            "text": "Je nieuwe PDF is meteen klaar om te downloaden. We bewaren geen kopie van je bestanden."
           }
         ]
       },
@@ -2385,7 +2387,7 @@
           },
           {
             "q": "Zijn mijn bestanden veilig en privé?",
-            "a": "Je bestand wordt verzonden via een versleutelde (SSL) verbinding en automatisch verwerkt zonder dat iemand het bekijkt. Geüploade bestanden worden automatisch binnen enkele uren van onze servers verwijderd."
+            "a": "Ja. Bestanden tot ongeveer 4 MB worden via een versleutelde (SSL) verbinding verstuurd, automatisch verwerkt en daarna niet bewaard. Grotere bestanden worden in je eigen browser verwerkt en nooit geüpload. Niemand bekijkt je bestanden."
           },
           {
             "q": "Werkt het op Windows, Mac en mobiel?",
@@ -2419,7 +2421,7 @@
         "items": [
           {
             "title": "Privé en veilig",
-            "text": "Elke upload gaat over een versleutelde (SSL) verbinding en wordt binnen enkele uren automatisch verwijderd. Niemand bekijkt je bestanden."
+            "text": "Bestanden worden automatisch verwerkt via een versleutelde (SSL) verbinding en daarna niet bewaard. Niemand bekijkt ze."
           },
           {
             "title": "Snel en nauwkeurig",
@@ -2476,8 +2478,8 @@
             "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
-            "title": "Je bestanden worden verwijderd",
-            "text": "Geüploade bestanden worden tijdens het versturen versleuteld en binnen enkele uren automatisch van onze servers verwijderd."
+            "title": "Je bestanden worden niet bewaard",
+            "text": "Bestanden tot ongeveer 4 MB worden in het geheugen van onze server verwerkt en daarna niet bewaard. Grotere bestanden worden in je eigen browser verwerkt en nooit geüpload."
           }
         ]
       }
@@ -2512,7 +2514,7 @@
           },
           {
             "title": "Downloaden",
-            "text": "Je nieuwe PDF is meteen klaar om te downloaden. Zodra het downloaden is voltooid, worden eventuele resterende bestanden die je hebt geüpload van onze server verwijderd."
+            "text": "Je nieuwe PDF is meteen klaar om te downloaden. We bewaren geen kopie van je bestanden."
           }
         ]
       },
@@ -2533,7 +2535,7 @@
           },
           {
             "q": "Zijn mijn bestanden veilig en privé?",
-            "a": "Je bestand wordt verzonden via een versleutelde (SSL) verbinding en automatisch verwerkt zonder dat iemand het bekijkt. Geüploade bestanden worden automatisch binnen enkele uren van onze servers verwijderd."
+            "a": "Ja. Bestanden tot ongeveer 4 MB worden via een versleutelde (SSL) verbinding verstuurd, automatisch verwerkt en daarna niet bewaard. Grotere bestanden worden in je eigen browser verwerkt en nooit geüpload. Niemand bekijkt je bestanden."
           },
           {
             "q": "Werkt het op Windows, Mac en mobiel?",
@@ -2563,7 +2565,7 @@
         "items": [
           {
             "title": "Privé en veilig",
-            "text": "Elke upload gaat over een versleutelde (SSL) verbinding en wordt binnen enkele uren automatisch verwijderd. Niemand bekijkt je bestanden."
+            "text": "Bestanden worden automatisch verwerkt via een versleutelde (SSL) verbinding en daarna niet bewaard. Niemand bekijkt ze."
           },
           {
             "title": "Snel en nauwkeurig",
@@ -2620,8 +2622,8 @@
             "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
-            "title": "Je bestanden worden verwijderd",
-            "text": "Geüploade bestanden worden tijdens het versturen versleuteld en binnen enkele uren automatisch van onze servers verwijderd."
+            "title": "Je bestanden worden niet bewaard",
+            "text": "Bestanden tot ongeveer 4 MB worden in het geheugen van onze server verwerkt en daarna niet bewaard. Grotere bestanden worden in je eigen browser verwerkt en nooit geüpload."
           }
         ]
       }
@@ -2657,7 +2659,7 @@
           },
           {
             "title": "Downloaden",
-            "text": "Je nieuwe PDF met alleen die pagina's is meteen klaar om te downloaden. Zodra het downloaden is voltooid, worden eventuele resterende bestanden die je hebt geüpload van onze server verwijderd."
+            "text": "Je nieuwe PDF met alleen die pagina's is meteen klaar om te downloaden. We bewaren geen kopie van je bestanden."
           }
         ]
       },
@@ -2678,7 +2680,7 @@
           },
           {
             "q": "Zijn mijn bestanden veilig en privé?",
-            "a": "Je bestand wordt verzonden via een versleutelde (SSL) verbinding en automatisch verwerkt zonder dat iemand het bekijkt. Geüploade bestanden worden automatisch binnen enkele uren van onze servers verwijderd."
+            "a": "Ja. Bestanden tot ongeveer 4 MB worden via een versleutelde (SSL) verbinding verstuurd, automatisch verwerkt en daarna niet bewaard. Grotere bestanden worden in je eigen browser verwerkt en nooit geüpload. Niemand bekijkt je bestanden."
           },
           {
             "q": "Werkt het op Windows, Mac en mobiel?",
@@ -2708,7 +2710,7 @@
         "items": [
           {
             "title": "Privé en veilig",
-            "text": "Elke upload gaat over een versleutelde (SSL) verbinding en wordt binnen enkele uren automatisch verwijderd. Niemand bekijkt je bestanden."
+            "text": "Bestanden worden automatisch verwerkt via een versleutelde (SSL) verbinding en daarna niet bewaard. Niemand bekijkt ze."
           },
           {
             "title": "Snel en nauwkeurig",
@@ -2765,8 +2767,8 @@
             "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
-            "title": "Je bestanden worden verwijderd",
-            "text": "Geüploade bestanden worden tijdens het versturen versleuteld en binnen enkele uren automatisch van onze servers verwijderd."
+            "title": "Je bestanden worden niet bewaard",
+            "text": "Bestanden tot ongeveer 4 MB worden in het geheugen van onze server verwerkt en daarna niet bewaard. Grotere bestanden worden in je eigen browser verwerkt en nooit geüpload."
           }
         ]
       }
@@ -2802,7 +2804,7 @@
           },
           {
             "title": "Downloaden",
-            "text": "Je PDF met watermerk is meteen klaar om te downloaden. Zodra het downloaden is voltooid, worden eventuele resterende bestanden die je hebt geüpload van onze server verwijderd."
+            "text": "Je PDF met watermerk is meteen klaar om te downloaden. We bewaren geen kopie van je bestanden."
           }
         ]
       },
@@ -2823,7 +2825,7 @@
           },
           {
             "q": "Zijn mijn bestanden veilig en privé?",
-            "a": "Je bestand wordt verzonden via een versleutelde (SSL) verbinding en automatisch verwerkt zonder dat iemand het bekijkt. Geüploade bestanden worden automatisch binnen enkele uren van onze servers verwijderd."
+            "a": "Ja. Bestanden tot ongeveer 4 MB worden via een versleutelde (SSL) verbinding verstuurd, automatisch verwerkt en daarna niet bewaard. Grotere bestanden worden in je eigen browser verwerkt en nooit geüpload. Niemand bekijkt je bestanden."
           },
           {
             "q": "Werkt het op Windows, Mac en mobiel?",
@@ -2857,7 +2859,7 @@
         "items": [
           {
             "title": "Privé en veilig",
-            "text": "Elke upload gaat over een versleutelde (SSL) verbinding en wordt binnen enkele uren automatisch verwijderd. Niemand bekijkt je bestanden."
+            "text": "Bestanden worden automatisch verwerkt via een versleutelde (SSL) verbinding en daarna niet bewaard. Niemand bekijkt ze."
           },
           {
             "title": "Snel en nauwkeurig",
@@ -2914,8 +2916,8 @@
             "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
-            "title": "Je bestanden worden verwijderd",
-            "text": "Geüploade bestanden worden tijdens het versturen versleuteld en binnen enkele uren automatisch van onze servers verwijderd."
+            "title": "Je bestanden worden niet bewaard",
+            "text": "Bestanden tot ongeveer 4 MB worden in het geheugen van onze server verwerkt en daarna niet bewaard. Grotere bestanden worden in je eigen browser verwerkt en nooit geüpload."
           }
         ]
       }
@@ -2950,7 +2952,7 @@
           },
           {
             "title": "Downloaden",
-            "text": "Je genummerde PDF is meteen klaar om te downloaden. Zodra het downloaden is voltooid, worden eventuele resterende bestanden die je hebt geüpload van onze server verwijderd."
+            "text": "Je genummerde PDF is meteen klaar om te downloaden. We bewaren geen kopie van je bestanden."
           }
         ]
       },
@@ -2971,7 +2973,7 @@
           },
           {
             "q": "Zijn mijn bestanden veilig en privé?",
-            "a": "Je bestand wordt verzonden via een versleutelde (SSL) verbinding en automatisch verwerkt zonder dat iemand het bekijkt. Geüploade bestanden worden automatisch binnen enkele uren van onze servers verwijderd."
+            "a": "Ja. Bestanden tot ongeveer 4 MB worden via een versleutelde (SSL) verbinding verstuurd, automatisch verwerkt en daarna niet bewaard. Grotere bestanden worden in je eigen browser verwerkt en nooit geüpload. Niemand bekijkt je bestanden."
           },
           {
             "q": "Werkt het op Windows, Mac en mobiel?",
@@ -3005,7 +3007,7 @@
         "items": [
           {
             "title": "Privé en veilig",
-            "text": "Elke upload gaat over een versleutelde (SSL) verbinding en wordt binnen enkele uren automatisch verwijderd. Niemand bekijkt je bestanden."
+            "text": "Bestanden worden automatisch verwerkt via een versleutelde (SSL) verbinding en daarna niet bewaard. Niemand bekijkt ze."
           },
           {
             "title": "Snel en nauwkeurig",
@@ -3062,8 +3064,8 @@
             "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
-            "title": "Je bestanden worden verwijderd",
-            "text": "Geüploade bestanden worden tijdens het versturen versleuteld en binnen enkele uren automatisch van onze servers verwijderd."
+            "title": "Je bestanden worden niet bewaard",
+            "text": "Bestanden tot ongeveer 4 MB worden in het geheugen van onze server verwerkt en daarna niet bewaard. Grotere bestanden worden in je eigen browser verwerkt en nooit geüpload."
           }
         ]
       }
@@ -3145,7 +3147,7 @@
         "items": [
           {
             "title": "Privé en veilig",
-            "text": "Elke upload gaat over een versleutelde (SSL) verbinding en wordt binnen enkele uren automatisch verwijderd. Niemand bekijkt je bestanden."
+            "text": "Bestanden worden automatisch verwerkt via een versleutelde (SSL) verbinding en daarna niet bewaard. Niemand bekijkt ze."
           },
           {
             "title": "Snel en nauwkeurig",
@@ -3206,8 +3208,8 @@
             "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
-            "title": "Je bestanden worden verwijderd",
-            "text": "Geüploade bestanden worden tijdens het versturen versleuteld en binnen enkele uren automatisch van onze servers verwijderd."
+            "title": "Je bestanden worden niet bewaard",
+            "text": "Bestanden tot ongeveer 4 MB worden in het geheugen van onze server verwerkt en daarna niet bewaard. Grotere bestanden worden in je eigen browser verwerkt en nooit geüpload."
           }
         ]
       }
@@ -3289,7 +3291,7 @@
         "items": [
           {
             "title": "Privé en veilig",
-            "text": "Elke upload gaat over een versleutelde (SSL) verbinding en wordt binnen enkele uren automatisch verwijderd. Niemand bekijkt je bestanden."
+            "text": "Bestanden worden automatisch verwerkt via een versleutelde (SSL) verbinding en daarna niet bewaard. Niemand bekijkt ze."
           },
           {
             "title": "Snel en nauwkeurig",
@@ -3350,8 +3352,8 @@
             "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
-            "title": "Je bestanden worden verwijderd",
-            "text": "Geüploade bestanden worden tijdens het versturen versleuteld en binnen enkele uren automatisch van onze servers verwijderd."
+            "title": "Je bestanden worden niet bewaard",
+            "text": "Bestanden tot ongeveer 4 MB worden in het geheugen van onze server verwerkt en daarna niet bewaard. Grotere bestanden worden in je eigen browser verwerkt en nooit geüpload."
           }
         ]
       }
@@ -3433,7 +3435,7 @@
         "items": [
           {
             "title": "Privé en veilig",
-            "text": "Elke upload gaat over een versleutelde (SSL) verbinding en wordt binnen enkele uren automatisch verwijderd. Niemand bekijkt je bestanden."
+            "text": "Bestanden worden automatisch verwerkt via een versleutelde (SSL) verbinding en daarna niet bewaard. Niemand bekijkt ze."
           },
           {
             "title": "Snel en nauwkeurig",
@@ -3494,8 +3496,8 @@
             "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
-            "title": "Je bestanden worden verwijderd",
-            "text": "Geüploade bestanden worden tijdens het versturen versleuteld en binnen enkele uren automatisch van onze servers verwijderd."
+            "title": "Je bestanden worden niet bewaard",
+            "text": "Bestanden tot ongeveer 4 MB worden in het geheugen van onze server verwerkt en daarna niet bewaard. Grotere bestanden worden in je eigen browser verwerkt en nooit geüpload."
           }
         ]
       }
@@ -3578,7 +3580,7 @@
         "items": [
           {
             "title": "Privé en veilig",
-            "text": "Elke upload gaat over een versleutelde (SSL) verbinding en wordt binnen enkele uren automatisch verwijderd. Niemand bekijkt je bestanden."
+            "text": "Bestanden worden automatisch verwerkt via een versleutelde (SSL) verbinding en daarna niet bewaard. Niemand bekijkt ze."
           },
           {
             "title": "Snel en nauwkeurig",
@@ -3639,8 +3641,8 @@
             "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
-            "title": "Je bestanden worden verwijderd",
-            "text": "Geüploade bestanden worden tijdens het versturen versleuteld en binnen enkele uren automatisch van onze servers verwijderd."
+            "title": "Je bestanden worden niet bewaard",
+            "text": "Bestanden tot ongeveer 4 MB worden in het geheugen van onze server verwerkt en daarna niet bewaard. Grotere bestanden worden in je eigen browser verwerkt en nooit geüpload."
           }
         ]
       }
@@ -3723,7 +3725,7 @@
         "items": [
           {
             "title": "Privé en veilig",
-            "text": "Elke upload gaat over een versleutelde (SSL) verbinding en wordt binnen enkele uren automatisch verwijderd. Niemand bekijkt je bestanden."
+            "text": "Bestanden worden automatisch verwerkt via een versleutelde (SSL) verbinding en daarna niet bewaard. Niemand bekijkt ze."
           },
           {
             "title": "Snel en nauwkeurig",
@@ -3784,8 +3786,8 @@
             "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
-            "title": "Je bestanden worden verwijderd",
-            "text": "Geüploade bestanden worden tijdens het versturen versleuteld en binnen enkele uren automatisch van onze servers verwijderd."
+            "title": "Je bestanden worden niet bewaard",
+            "text": "Bestanden tot ongeveer 4 MB worden in het geheugen van onze server verwerkt en daarna niet bewaard. Grotere bestanden worden in je eigen browser verwerkt en nooit geüpload."
           }
         ]
       }
@@ -3821,7 +3823,7 @@
           },
           {
             "title": "Downloaden",
-            "text": "Je kleinere PDF is meteen klaar om te downloaden. Zodra het downloaden is voltooid, worden eventuele resterende bestanden die je hebt geüpload van onze server verwijderd."
+            "text": "Je kleinere PDF is meteen klaar om te downloaden. We bewaren geen kopie van je bestanden."
           }
         ]
       },
@@ -3841,8 +3843,8 @@
             "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
-            "title": "Je bestanden worden verwijderd",
-            "text": "Geüploade bestanden worden tijdens het versturen versleuteld en binnen enkele uren automatisch van onze servers verwijderd."
+            "title": "Je bestanden worden niet bewaard",
+            "text": "Bestanden tot ongeveer 4 MB worden in het geheugen van onze server verwerkt en daarna niet bewaard. Grotere bestanden worden in je eigen browser verwerkt en nooit geüpload."
           }
         ]
       },
@@ -3871,7 +3873,7 @@
           },
           {
             "q": "Zijn mijn bestanden veilig en privé?",
-            "a": "Je bestand wordt verzonden via een versleutelde (SSL) verbinding en automatisch verwerkt zonder dat iemand het bekijkt. Geüploade bestanden worden automatisch binnen enkele uren van onze servers verwijderd."
+            "a": "Ja. Bestanden tot ongeveer 4 MB worden via een versleutelde (SSL) verbinding verstuurd, automatisch verwerkt en daarna niet bewaard. Grotere bestanden worden in je eigen browser verwerkt en nooit geüpload. Niemand bekijkt je bestanden."
           },
           {
             "q": "Is er een limiet voor de bestandsgrootte?",
@@ -3915,7 +3917,7 @@
           },
           {
             "title": "Downloaden",
-            "text": "Je kleinere PDF is meteen klaar om te downloaden. Zodra het downloaden is voltooid, worden eventuele resterende bestanden die je hebt geüpload van onze server verwijderd."
+            "text": "Je kleinere PDF is meteen klaar om te downloaden. We bewaren geen kopie van je bestanden."
           }
         ]
       },
@@ -3935,8 +3937,8 @@
             "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
-            "title": "Je bestanden worden verwijderd",
-            "text": "Geüploade bestanden worden tijdens het versturen versleuteld en binnen enkele uren automatisch van onze servers verwijderd."
+            "title": "Je bestanden worden niet bewaard",
+            "text": "Bestanden tot ongeveer 4 MB worden in het geheugen van onze server verwerkt en daarna niet bewaard. Grotere bestanden worden in je eigen browser verwerkt en nooit geüpload."
           }
         ]
       },
@@ -3965,7 +3967,7 @@
           },
           {
             "q": "Zijn mijn bestanden veilig en privé?",
-            "a": "Je bestand wordt verzonden via een versleutelde (SSL) verbinding en automatisch verwerkt zonder dat iemand het bekijkt. Geüploade bestanden worden automatisch binnen enkele uren van onze servers verwijderd."
+            "a": "Ja. Bestanden tot ongeveer 4 MB worden via een versleutelde (SSL) verbinding verstuurd, automatisch verwerkt en daarna niet bewaard. Grotere bestanden worden in je eigen browser verwerkt en nooit geüpload. Niemand bekijkt je bestanden."
           },
           {
             "q": "Is er een limiet voor de bestandsgrootte?",
@@ -4009,7 +4011,7 @@
           },
           {
             "title": "Downloaden",
-            "text": "Je kleinere PDF is meteen klaar om te downloaden. Zodra het downloaden is voltooid, worden eventuele resterende bestanden die je hebt geüpload van onze server verwijderd."
+            "text": "Je kleinere PDF is meteen klaar om te downloaden. We bewaren geen kopie van je bestanden."
           }
         ]
       },
@@ -4029,8 +4031,8 @@
             "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
-            "title": "Je bestanden worden verwijderd",
-            "text": "Geüploade bestanden worden tijdens het versturen versleuteld en binnen enkele uren automatisch van onze servers verwijderd."
+            "title": "Je bestanden worden niet bewaard",
+            "text": "Bestanden tot ongeveer 4 MB worden in het geheugen van onze server verwerkt en daarna niet bewaard. Grotere bestanden worden in je eigen browser verwerkt en nooit geüpload."
           }
         ]
       },
@@ -4059,7 +4061,7 @@
           },
           {
             "q": "Zijn mijn bestanden veilig en privé?",
-            "a": "Je bestand wordt verzonden via een versleutelde (SSL) verbinding en automatisch verwerkt zonder dat iemand het bekijkt. Geüploade bestanden worden automatisch binnen enkele uren van onze servers verwijderd."
+            "a": "Ja. Bestanden tot ongeveer 4 MB worden via een versleutelde (SSL) verbinding verstuurd, automatisch verwerkt en daarna niet bewaard. Grotere bestanden worden in je eigen browser verwerkt en nooit geüpload. Niemand bekijkt je bestanden."
           },
           {
             "q": "Is er een limiet voor de bestandsgrootte?",
@@ -4103,7 +4105,7 @@
           },
           {
             "title": "Downloaden",
-            "text": "Je kleinere PDF is meteen klaar om te downloaden. Zodra het downloaden is voltooid, worden eventuele resterende bestanden die je hebt geüpload van onze server verwijderd."
+            "text": "Je kleinere PDF is meteen klaar om te downloaden. We bewaren geen kopie van je bestanden."
           }
         ]
       },
@@ -4123,8 +4125,8 @@
             "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
-            "title": "Je bestanden worden verwijderd",
-            "text": "Geüploade bestanden worden tijdens het versturen versleuteld en binnen enkele uren automatisch van onze servers verwijderd."
+            "title": "Je bestanden worden niet bewaard",
+            "text": "Bestanden tot ongeveer 4 MB worden in het geheugen van onze server verwerkt en daarna niet bewaard. Grotere bestanden worden in je eigen browser verwerkt en nooit geüpload."
           }
         ]
       },
@@ -4153,7 +4155,7 @@
           },
           {
             "q": "Zijn mijn bestanden veilig en privé?",
-            "a": "Je bestand wordt verzonden via een versleutelde (SSL) verbinding en automatisch verwerkt zonder dat iemand het bekijkt. Geüploade bestanden worden automatisch binnen enkele uren van onze servers verwijderd."
+            "a": "Ja. Bestanden tot ongeveer 4 MB worden via een versleutelde (SSL) verbinding verstuurd, automatisch verwerkt en daarna niet bewaard. Grotere bestanden worden in je eigen browser verwerkt en nooit geüpload. Niemand bekijkt je bestanden."
           },
           {
             "q": "Is er een limiet voor de bestandsgrootte?",
@@ -4197,7 +4199,7 @@
           },
           {
             "title": "Downloaden",
-            "text": "Je kleinere PDF is meteen klaar om te downloaden. Zodra het downloaden is voltooid, worden eventuele resterende bestanden die je hebt geüpload van onze server verwijderd."
+            "text": "Je kleinere PDF is meteen klaar om te downloaden. We bewaren geen kopie van je bestanden."
           }
         ]
       },
@@ -4217,8 +4219,8 @@
             "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
-            "title": "Je bestanden worden verwijderd",
-            "text": "Geüploade bestanden worden tijdens het versturen versleuteld en binnen enkele uren automatisch van onze servers verwijderd."
+            "title": "Je bestanden worden niet bewaard",
+            "text": "Bestanden tot ongeveer 4 MB worden in het geheugen van onze server verwerkt en daarna niet bewaard. Grotere bestanden worden in je eigen browser verwerkt en nooit geüpload."
           }
         ]
       },
@@ -4247,7 +4249,7 @@
           },
           {
             "q": "Zijn mijn bestanden veilig en privé?",
-            "a": "Je bestand wordt verzonden via een versleutelde (SSL) verbinding en automatisch verwerkt zonder dat iemand het bekijkt. Geüploade bestanden worden automatisch binnen enkele uren van onze servers verwijderd."
+            "a": "Ja. Bestanden tot ongeveer 4 MB worden via een versleutelde (SSL) verbinding verstuurd, automatisch verwerkt en daarna niet bewaard. Grotere bestanden worden in je eigen browser verwerkt en nooit geüpload. Niemand bekijkt je bestanden."
           },
           {
             "q": "Is er een limiet voor de bestandsgrootte?",
@@ -4291,7 +4293,7 @@
           },
           {
             "title": "Downloaden",
-            "text": "Je kleinere PDF is meteen klaar om te downloaden. Zodra het downloaden is voltooid, worden eventuele resterende bestanden die je hebt geüpload van onze server verwijderd."
+            "text": "Je kleinere PDF is meteen klaar om te downloaden. We bewaren geen kopie van je bestanden."
           }
         ]
       },
@@ -4311,8 +4313,8 @@
             "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
-            "title": "Je bestanden worden verwijderd",
-            "text": "Geüploade bestanden worden tijdens het versturen versleuteld en binnen enkele uren automatisch van onze servers verwijderd."
+            "title": "Je bestanden worden niet bewaard",
+            "text": "Bestanden tot ongeveer 4 MB worden in het geheugen van onze server verwerkt en daarna niet bewaard. Grotere bestanden worden in je eigen browser verwerkt en nooit geüpload."
           }
         ]
       },
@@ -4341,7 +4343,7 @@
           },
           {
             "q": "Zijn mijn bestanden veilig en privé?",
-            "a": "Je bestand wordt verzonden via een versleutelde (SSL) verbinding en automatisch verwerkt zonder dat iemand het bekijkt. Geüploade bestanden worden automatisch binnen enkele uren van onze servers verwijderd."
+            "a": "Ja. Bestanden tot ongeveer 4 MB worden via een versleutelde (SSL) verbinding verstuurd, automatisch verwerkt en daarna niet bewaard. Grotere bestanden worden in je eigen browser verwerkt en nooit geüpload. Niemand bekijkt je bestanden."
           },
           {
             "q": "Is er een limiet voor de bestandsgrootte?",
@@ -4385,7 +4387,7 @@
           },
           {
             "title": "Downloaden",
-            "text": "Je kleinere PDF is meteen klaar om te downloaden. Zodra het downloaden is voltooid, worden eventuele resterende bestanden die je hebt geüpload van onze server verwijderd."
+            "text": "Je kleinere PDF is meteen klaar om te downloaden. We bewaren geen kopie van je bestanden."
           }
         ]
       },
@@ -4405,8 +4407,8 @@
             "text": "Elk bestand mag tot 20 MB groot zijn. Bij het samenvoegen van meerdere PDF's mag het totaal tot 40 MB zijn."
           },
           {
-            "title": "Je bestanden worden verwijderd",
-            "text": "Geüploade bestanden worden tijdens het versturen versleuteld en binnen enkele uren automatisch van onze servers verwijderd."
+            "title": "Je bestanden worden niet bewaard",
+            "text": "Bestanden tot ongeveer 4 MB worden in het geheugen van onze server verwerkt en daarna niet bewaard. Grotere bestanden worden in je eigen browser verwerkt en nooit geüpload."
           }
         ]
       },
@@ -4435,7 +4437,7 @@
           },
           {
             "q": "Zijn mijn bestanden veilig en privé?",
-            "a": "Je bestand wordt verzonden via een versleutelde (SSL) verbinding en automatisch verwerkt zonder dat iemand het bekijkt. Geüploade bestanden worden automatisch binnen enkele uren van onze servers verwijderd."
+            "a": "Ja. Bestanden tot ongeveer 4 MB worden via een versleutelde (SSL) verbinding verstuurd, automatisch verwerkt en daarna niet bewaard. Grotere bestanden worden in je eigen browser verwerkt en nooit geüpload. Niemand bekijkt je bestanden."
           },
           {
             "q": "Is er een limiet voor de bestandsgrootte?",
@@ -4447,6 +4449,214 @@
           }
         ]
       }
+    },
+    "privacy": {
+      "slug": "privacy",
+      "title": "Privacybeleid — PDFConvertMe",
+      "metaDescription": "Hoe PDFConvertMe omgaat met je bestanden, cookies, statistieken en advertenties, en welke keuzes je hebt.",
+      "h1": "Privacybeleid",
+      "lastUpdatedLabel": "Laatst bijgewerkt",
+      "sections": [
+        {
+          "heading": "1. Inleiding",
+          "body": [
+            "Dit privacybeleid legt uit hoe we je persoonsgegevens verzamelen, gebruiken en beschermen wanneer je deze website en de diensten voor bestandsconversie (de \"Dienst\") gebruikt. We zetten ons in om je privacy te beschermen en zorgvuldig met je gegevens om te gaan."
+          ]
+        },
+        {
+          "heading": "2. Wie we zijn",
+          "body": [
+            "De Dienst wordt beheerd door XYZ Lab Pte. Ltd. (xyzlab.com), de verwerkingsverantwoordelijke, gevestigd te 160 Robinson Road, #14-04, Singapore Business Federation Center, Singapore 068914."
+          ]
+        },
+        {
+          "heading": "3. Gegevens die we verzamelen",
+          "body": [
+            "<strong>Bestanden die je converteert.</strong> De bestanden die je kiest, hun namen en wat je in een tool invult, zoals een wachtwoord, paginanummers of een watermerktekst.",
+            "<strong>Technische gegevens.</strong> Onze hostingprovider ontvangt automatisch de gebruikelijke gegevens van elk verzoek, zoals je IP-adres, browsertype, de opgevraagde pagina of het adres en het tijdstip. Als je paginanummers of een watermerktekst invult, kunnen die deel uitmaken van het opgevraagde adres. Wachtwoorden niet.",
+            "<strong>Gebruiksgegevens.</strong> We gebruiken Google Tag Manager en Google Analytics om te begrijpen hoe de Dienst wordt gebruikt, bijvoorbeeld welke tools worden geopend, het type en de grootte van een bestand en of een resultaat wordt gedownload. We sturen de inhoud en de namen van je bestanden niet naar Google.",
+            "<strong>Advertentiegegevens.</strong> Google en zijn partners verzamelen gegevens om advertenties te tonen en te meten. Zie onderdeel 7.",
+            "Je hebt geen account nodig en we vragen niet om je naam of e-mailadres om de tools te gebruiken."
+          ]
+        },
+        {
+          "heading": "4. Hoe we je gegevens gebruiken",
+          "body": [
+            "We gebruiken je bestanden alleen om de gevraagde taak uit te voeren. We gebruiken ze niet voor advertenties, statistieken of het trainen van kunstmatige intelligentie. We gebruiken technische gegevens en gebruiksgegevens om de Dienst te laten werken, te beveiligen en te verbeteren en om aan onze wettelijke verplichtingen te voldoen. Advertenties betalen de Dienst, zodat die gratis kan blijven.",
+            "Als je je in de Europese Economische Ruimte, het Verenigd Koninkrijk of Zwitserland bevindt, baseren we ons op deze rechtsgronden: het leveren van de gevraagde dienst, voor je bestanden; ons gerechtvaardigd belang bij een veilige en werkende website, voor technische gegevens; en je toestemming, voor statistiek- en advertentiecookies."
+          ]
+        },
+        {
+          "heading": "5. Verwerking en bewaring van bestanden",
+          "body": [
+            "<strong>Kleinere bestanden</strong> (tot ongeveer 4 MB) worden via een versleutelde verbinding naar onze server gestuurd. Ze staan alleen tijdens de verwerking in het geheugen en worden niet in onze opslag bewaard. Zodra je resultaat is verzonden, bewaren we het bestand en het resultaat niet.",
+            "<strong>Grotere bestanden</strong> worden in je eigen browser verwerkt en niet naar onze server geüpload.",
+            "<strong>Bestanden die je op de startpagina kiest</strong> worden tijdelijk in de opslag van je browser bewaard, op je eigen apparaat, zodat de gekozen tool ze kan openen. De kopie wordt verwijderd zodra de tool opent. Open je geen tool, dan blijft de kopie op je apparaat staan totdat je een ander bestand kiest of je browsergegevens wist.",
+            "De verwerking gaat automatisch. Onze medewerkers bekijken je bestanden niet."
+          ]
+        },
+        {
+          "heading": "6. Cookies en vergelijkbare technieken",
+          "body": [
+            "Onze tools hebben geen cookies nodig om te werken. Cookies en vergelijkbare technieken worden op deze website gebruikt voor:",
+            [
+              "<strong>Statistieken:</strong> cookies van Google Analytics helpen ons bezoeken te tellen en te zien welke tools worden gebruikt.",
+              "<strong>Advertenties:</strong> Google en zijn partners gebruiken cookies om advertenties te tonen, te beperken hoe vaak je ze ziet, ze te meten en fraude te voorkomen."
+            ],
+            "Als je je in de Europese Economische Ruimte, het Verenigd Koninkrijk of Zwitserland bevindt, worden deze cookies alleen gebruikt als je ermee hebt ingestemd. In dat geval kun je je keuze op elk moment wijzigen of intrekken via de link naar de privacy- en cookie-instellingen op deze website.",
+            "Je kunt cookies ook blokkeren of verwijderen in je browserinstellingen. De tools blijven werken."
+          ]
+        },
+        {
+          "heading": "7. Advertenties",
+          "body": [
+            "We tonen advertenties via Google AdSense. Externe leveranciers, waaronder Google, gebruiken cookies om advertenties te tonen op basis van je eerdere bezoeken aan deze of andere websites. Met advertentiecookies kunnen Google en zijn partners je advertenties tonen op basis van je bezoeken aan deze website en andere websites op internet.",
+            "Je kunt gepersonaliseerde advertenties van Google uitschakelen in de <a href=\"https://adssettings.google.com\" target=\"_blank\" rel=\"noopener\">advertentie-instellingen van Google</a>. Voor sommige andere leveranciers kan dat via <a href=\"https://www.aboutads.info/choices\" target=\"_blank\" rel=\"noopener\">aboutads.info</a> of, in Europa, via <a href=\"https://www.youronlinechoices.eu\" target=\"_blank\" rel=\"noopener\">youronlinechoices.eu</a>. Je ziet dan nog steeds advertenties, maar ze zijn minder relevant voor je.",
+            "Lees meer over <a href=\"https://policies.google.com/technologies/partner-sites\" target=\"_blank\" rel=\"noopener\">hoe Google gegevens gebruikt van websites die zijn diensten gebruiken</a>."
+          ]
+        },
+        {
+          "heading": "8. Gegevensbeveiliging",
+          "body": [
+            "We gebruiken gangbare beveiligingsmaatregelen, waaronder SSL/TLS-versleuteling, om je gegevens tijdens de overdracht te beschermen. Geen enkele methode van overdracht of opslag is echter volledig veilig en we kunnen geen absolute veiligheid garanderen."
+          ]
+        },
+        {
+          "heading": "9. Delen van je gegevens",
+          "body": [
+            "We verkopen of verhuren je bestanden of de inhoud ervan niet en delen ze niet met adverteerders. We delen gegevens alleen met:",
+            [
+              "<strong>Vercel</strong>, dat de website host en de tools op de server uitvoert;",
+              "<strong>Google</strong>, dat statistieken en advertenties levert, zoals beschreven in onderdelen 3, 6 en 7;",
+              "autoriteiten, wanneer de wet ons daartoe verplicht."
+            ],
+            "Volgens sommige wetten, waaronder die van bepaalde Amerikaanse staten, kan het toestaan van cookies van advertentiepartners gelden als het \"verkopen\" of \"delen\" van persoonsgegevens. Je kunt je hiervoor afmelden met de keuzes in onderdelen 6 en 7."
+          ]
+        },
+        {
+          "heading": "10. Internationale doorgifte van gegevens",
+          "body": [
+            "We zijn gevestigd in Singapore. Onze aanbieders van hosting, statistieken en advertenties kunnen gegevens verwerken in de Verenigde Staten en andere landen. Wanneer we gegevens internationaal doorgeven, nemen we maatregelen om ze te beschermen volgens de toepasselijke privacywetgeving."
+          ]
+        },
+        {
+          "heading": "11. Hoe lang we gegevens bewaren",
+          "body": [
+            [
+              "<strong>Je bestanden:</strong> worden na verwerking niet bewaard, zoals beschreven in onderdeel 5.",
+              "<strong>Hostinglogboeken:</strong> worden bewaard gedurende een korte periode die onze hostingprovider bepaalt.",
+              "<strong>Statistische gegevens:</strong> worden niet langer dan 14 maanden bewaard.",
+              "<strong>Advertentiecookies:</strong> worden bewaard gedurende de perioden die Google en zijn partners bepalen."
+            ]
+          ]
+        },
+        {
+          "heading": "12. Je rechten",
+          "body": [
+            "Afhankelijk van waar je bent, heb je mogelijk het recht om je persoonsgegevens in te zien, te corrigeren of te verwijderen, om bezwaar te maken tegen bepaalde verwerkingen of die te beperken, om een kopie van je gegevens te ontvangen en om je toestemming op elk moment in te trekken. Je kunt ook een klacht indienen bij je lokale privacytoezichthouder. Neem contact met ons op via de gegevens hieronder om deze rechten uit te oefenen.",
+            "Omdat we je bestanden niet bewaren, kunnen we ze na de verwerking niet terughalen of teruggeven."
+          ]
+        },
+        {
+          "heading": "13. Privacy van kinderen",
+          "body": [
+            "De Dienst is niet gericht op kinderen jonger dan 13 jaar en we verzamelen niet bewust persoonsgegevens van kinderen. Denk je dat een kind ons persoonsgegevens heeft gegeven, neem dan contact met ons op zodat we ze kunnen verwijderen."
+          ]
+        },
+        {
+          "heading": "14. Wijzigingen in dit beleid",
+          "body": [
+            "We kunnen dit privacybeleid van tijd tot tijd bijwerken. Wijzigingen worden op deze pagina gepubliceerd met een nieuwe ingangsdatum."
+          ]
+        },
+        {
+          "heading": "15. Contact",
+          "body": [
+            "Heb je vragen over dit privacybeleid of over hoe we met je gegevens omgaan, neem dan contact op met XYZ Lab Pte. Ltd., 160 Robinson Road, #14-04, Singapore Business Federation Center, Singapore 068914, of mail naar hello@xyzlab.com."
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "slug": "terms",
+      "title": "Algemene voorwaarden — PDFConvertMe",
+      "metaDescription": "De voorwaarden voor het gebruik van de gratis online PDF-tools van PDFConvertMe, beheerd door XYZ Lab Pte. Ltd. in Singapore.",
+      "h1": "Algemene voorwaarden",
+      "lastUpdatedLabel": "Laatst bijgewerkt",
+      "sections": [
+        {
+          "heading": "1. Aanvaarding van de voorwaarden",
+          "body": [
+            "Deze Algemene voorwaarden (\"Voorwaarden\") gelden voor de toegang tot en het gebruik van deze website en de diensten voor bestandsconversie (de \"Dienst\"). Door de Dienst te gebruiken ga je akkoord met de Voorwaarden. Ben je het met een deel niet eens, gebruik de Dienst dan niet."
+          ]
+        },
+        {
+          "heading": "2. Over ons",
+          "body": [
+            "De Dienst is eigendom van en wordt beheerd door XYZ Lab Pte. Ltd. (xyzlab.com), 160 Robinson Road, #14-04, Singapore Business Federation Center, Singapore 068914 (\"wij\" of \"ons\")."
+          ]
+        },
+        {
+          "heading": "3. Gebruik van de Dienst",
+          "body": [
+            "Met de Dienst kun je PDF- en verwante bestanden converteren, bewerken, comprimeren, beveiligen en ontgrendelen. De Dienst is gratis. Je bent er zelf verantwoordelijk voor dat je de ingediende bestanden wettelijk mag verwerken."
+          ]
+        },
+        {
+          "heading": "4. Toegestaan gebruik",
+          "body": [
+            "Je gebruikt de Dienst niet voor onwettige doeleinden en verwerkt geen bestanden die rechten van anderen schenden, malware bevatten of in strijd zijn met de toepasselijke wet. Je mag niet proberen de Dienst of de onderliggende systemen te verstoren, te overbelasten of er onbevoegd toegang toe te krijgen."
+          ]
+        },
+        {
+          "heading": "5. Je bestanden en inhoud",
+          "body": [
+            "Je behoudt alle rechten op je bestanden. We maken er geen aanspraak op en verwerken ze alleen om de gevraagde taak uit te voeren. Na de verwerking bewaren we de bestanden en resultaten niet, zoals beschreven in ons Privacybeleid."
+          ]
+        },
+        {
+          "heading": "6. Intellectueel eigendom",
+          "body": [
+            "Alle software, vormgeving, teksten, afbeeldingen en andere onderdelen van de Dienst, behalve je bestanden, zijn eigendom van of in licentie gegeven aan XYZ Lab Pte. Ltd. en worden beschermd door wetten inzake intellectueel eigendom. Je mag ze niet kopiëren, wijzigen of verspreiden zonder onze voorafgaande schriftelijke toestemming."
+          ]
+        },
+        {
+          "heading": "7. Uitsluiting van garanties",
+          "body": [
+            "De Dienst wordt geleverd \"zoals die is\" en \"zoals beschikbaar\", zonder enige uitdrukkelijke of stilzwijgende garantie. We garanderen niet dat de Dienst zonder onderbrekingen of fouten werkt, of dat resultaten juist of geschikt voor een bepaald doel zijn. Bewaar je originele bestanden en controleer de resultaten."
+          ]
+        },
+        {
+          "heading": "8. Beperking van aansprakelijkheid",
+          "body": [
+            "Voor zover de wet dit toestaat, is XYZ Lab Pte. Ltd. niet aansprakelijk voor indirecte, incidentele, bijzondere of gevolgschade, of voor verlies van gegevens, winst of omzet door het gebruik van de Dienst."
+          ]
+        },
+        {
+          "heading": "9. Privacy",
+          "body": [
+            "Ons Privacybeleid legt uit hoe we je gegevens verzamelen, gebruiken en beschermen."
+          ]
+        },
+        {
+          "heading": "10. Wijzigingen in de Voorwaarden",
+          "body": [
+            "We kunnen deze Voorwaarden van tijd tot tijd bijwerken. Wijzigingen worden op deze pagina gepubliceerd met een nieuwe datum. Blijf je de Dienst gebruiken nadat een wijziging is ingegaan, dan aanvaard je de herziene Voorwaarden."
+          ]
+        },
+        {
+          "heading": "11. Toepasselijk recht",
+          "body": [
+            "Op deze Voorwaarden is het recht van Singapore van toepassing; de rechtbanken van Singapore zijn exclusief bevoegd. Dit doet niets af aan de rechten die het consumentenrecht in jouw land je geeft. Wijkt een vertaling af van de Engelse versie, dan geldt de Engelse versie."
+          ]
+        },
+        {
+          "heading": "12. Contact",
+          "body": [
+            "Heb je vragen over deze Voorwaarden, neem dan contact op met XYZ Lab Pte. Ltd., 160 Robinson Road, #14-04, Singapore Business Federation Center, Singapore 068914, of mail naar hello@xyzlab.com."
+          ]
+        }
+      ]
     }
   }
 }

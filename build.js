@@ -20,7 +20,6 @@ const config = {
   locales: ["en", "ru", "tr", "kk", "uz", "es", "pt", "fr", "de", "pl", "id", "vi", "it", "nl", "ro", "sv", "zh-hans", "zh-hant"],
   // Languages a page falls back to when it isn't translated for a locale
   // (e.g. Kazakh has no legal pages → its footer links point here).
-  legalFallbackLocale: "en",
   ogImage: "/assets/og-image.png",
   ogLocaleMap: { en: "en_US", ru: "ru_RU", tr: "tr_TR", kk: "kk_KZ", uz: "uz_UZ", es: "es_ES", pt: "pt_BR", fr: "fr_FR", de: "de_DE", pl: "pl_PL", id: "id_ID", vi: "vi_VN", it: "it_IT", nl: "nl_NL", ro: "ro_RO", sv: "sv_SE", "zh-hans": "zh_CN", "zh-hant": "zh_TW" },
   // "Import from URL" box on the homepage. Off: nothing behind it downloads the
@@ -28,11 +27,14 @@ const config = {
   heroUrlImport: false,
   org: {
     name: "PDFConvertMe",
-    legalName: "Mytheon Technologies",
+    legalName: "XYZ Lab Pte. Ltd.",
+    url: "https://xyzlab.com/",
+    domain: "xyzlab.com",
     email: "hello@xyzlab.com",
-    street: "133/1 Gagarin Avenue",
-    locality: "Almaty",
-    country: "KZ"
+    street: "160 Robinson Road, #14-04, Singapore Business Federation Center",
+    locality: "Singapore",
+    postalCode: "068914",
+    country: "SG"
   },
   // Pages to render. Each maps a locale `pages.<id>` block to a template.
   // `locales` restricts which languages a page is built for (default: all).
@@ -70,8 +72,8 @@ const config = {
     { id: "extractImages", template: "converter.html", type: "converter", category: "convert", endpoint: "/api/transform?op=extract-images", ext: "zip", downloadEvent: "extract_images_download", inputAccept: "application/pdf,.pdf", acceptExt: "pdf", locales: ["en", "ru", "tr", "kk", "uz", "es", "pt", "fr", "de", "pl", "id", "vi", "it", "nl", "ro", "sv", "zh-hans", "zh-hant"] },
     { id: "protectPdf", template: "converter.html", type: "converter", category: "security", endpoint: "/api/transform?op=protect", ext: "pdf", downloadEvent: "protect_pdf_download", inputAccept: "application/pdf,.pdf", acceptExt: "pdf", param: "password", paramType: "password", paramIn: "header", paramHeader: "x-pdf-password", locales: ["en", "ru", "tr", "kk", "uz", "es", "pt", "fr", "de", "pl", "id", "vi", "it", "nl", "ro", "sv", "zh-hans", "zh-hant"] },
     { id: "unlockPdf", template: "converter.html", type: "converter", category: "security", endpoint: "/api/transform?op=unlock", ext: "pdf", downloadEvent: "unlock_pdf_download", inputAccept: "application/pdf,.pdf", acceptExt: "pdf", param: "password", paramType: "password", paramIn: "header", paramHeader: "x-pdf-password", locales: ["en", "ru", "tr", "kk", "uz", "es", "pt", "fr", "de", "pl", "id", "vi", "it", "nl", "ro", "sv", "zh-hans", "zh-hant"] },
-    { id: "terms", template: "legal.html", type: "legal", locales: ["en", "ru", "tr"] },
-    { id: "privacy", template: "legal.html", type: "legal", locales: ["en", "ru", "tr"] }
+    { id: "terms", template: "legal.html", type: "legal", updated: "2026-12-26" },
+    { id: "privacy", template: "legal.html", type: "legal", updated: "2026-12-26" }
   ]
 };
 
@@ -341,8 +343,6 @@ const localToolsHref = await (async () => {
   return `/assets/tools/${dir}/index.js`;
 })();
 
-// Locales that have legal pages (used for footer link fallback).
-const legalLocales = pageLocales(config.pages.find((p) => p.id === "privacy"));
 const privacySlug = defaultT.pages.privacy.slug || "privacy";
 const termsSlug = defaultT.pages.terms.slug || "terms";
 
@@ -360,24 +360,54 @@ for (const page of config.pages) {
   altsByPage[page.id] = links;
 }
 
+// Who owns the site, for the bottom of every page.
+const footerLegal = (t) => ({
+  footerProperty: t.footer.property.replace("{x}", `<a href="${config.org.url}">${config.org.domain}</a>`),
+  footerMadeIn: t.footer.madeIn,
+  footerCompany: `${config.org.legalName} · ${config.org.street}, ${config.org.locality} ${config.org.postalCode} · <a href="mailto:${config.org.email}">${config.org.email}</a>`
+});
+
 // Reusable Organization + WebSite structured data.
+const orgId = `${config.baseUrl}/#organization`;
+const siteId = `${config.baseUrl}/#website`;
 const orgLd = {
   "@context": "https://schema.org",
   "@type": "Organization",
+  "@id": orgId,
   name: config.org.name,
-  url: config.baseUrl,
+  url: `${config.baseUrl}/`,
   logo: `${config.baseUrl}/assets/icons/icon-512.png`,
-  legalName: config.org.legalName,
   email: config.org.email,
-  address: {
-    "@type": "PostalAddress",
-    streetAddress: config.org.street,
-    addressLocality: config.org.locality,
-    addressCountry: config.org.country
+  parentOrganization: {
+    "@type": "Organization",
+    name: config.org.legalName,
+    url: config.org.url,
+    email: config.org.email,
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: config.org.street,
+      addressLocality: config.org.locality,
+      postalCode: config.org.postalCode,
+      addressCountry: config.org.country
+    }
   }
 };
 
 const sitemapEntries = [];
+
+// Real "last changed" dates for the sitemap: a page keeps its date until its
+// visible text, title or description changes. Commit src/lastmod.json after
+// building, or the live build will date changed pages itself.
+const lastmodFile = path.join(SRC, "lastmod.json");
+const lastmodOld = fs.existsSync(lastmodFile) ? JSON.parse(read(lastmodFile)) : {};
+const lastmodNew = {};
+function lastmod(route, html, pdata) {
+  const main = html.slice(html.indexOf("<main"), html.indexOf("</main>")).replace(/<script[\s\S]*?<\/script>|<[^>]+>/g, " ").replace(/\s+/g, " ");
+  const hash = crypto.createHash("md5").update(pdata.title + pdata.metaDescription + main).digest("hex").slice(0, 10);
+  const old = lastmodOld[route];
+  lastmodNew[route] = old && old[0] === hash ? old : [hash, buildDate];
+  return lastmodNew[route][1];
+}
 
 for (const locale of config.locales) {
   const t = loadLocale(locale);
@@ -415,19 +445,15 @@ for (const locale of config.locales) {
       )
       .join("\n  ");
 
-    // Legal links fall back to the configured locale when this language
-    // has no legal pages of its own (e.g. Kazakh → English).
-    const legalLoc = legalLocales.includes(locale)
-      ? locale
-      : config.legalFallbackLocale;
-
     // ----- structured data (JSON-LD) -----
     const websiteLd = {
       "@context": "https://schema.org",
       "@type": "WebSite",
+      "@id": siteId,
       name: config.org.name,
-      url: config.baseUrl,
-      inLanguage: t.lang
+      url: `${config.baseUrl}/`,
+      inLanguage: config.locales,
+      publisher: { "@id": orgId }
     };
     const ldBlocks = [orgLd, websiteLd];
 
@@ -435,10 +461,14 @@ for (const locale of config.locales) {
       ldBlocks.push({
         "@context": "https://schema.org",
         "@type": "WebApplication",
-        name: pdata.h1,
+        name: t.nav[page.id],
         url: canonical,
-        applicationCategory: "BusinessApplication",
-        operatingSystem: "All",
+        applicationCategory: "UtilitiesApplication",
+        operatingSystem: "Any",
+        browserRequirements: "Requires JavaScript",
+        isAccessibleForFree: true,
+        isPartOf: { "@id": siteId },
+        provider: { "@id": orgId },
         inLanguage: t.lang,
         description: pdata.metaDescription,
         offers: { "@type": "Offer", price: "0", priceCurrency: "USD" }
@@ -507,8 +537,8 @@ for (const locale of config.locales) {
       homeHref: urlPath(locale, ""),
       brandIcon: icon("brand"),
       dropIcon: icon("drop"),
-      privacyHref: urlPath(legalLoc, privacySlug),
-      termsHref: urlPath(legalLoc, termsSlug),
+      privacyHref: urlPath(locale, privacySlug),
+      termsHref: urlPath(locale, termsSlug),
       canonical,
       robots: "",
       hreflang,
@@ -535,6 +565,7 @@ for (const locale of config.locales) {
       footerRights: t.footer.rights,
       footerTagline: t.footer.tagline,
       footerLegalHeading: t.footer.legalHeading,
+      ...footerLegal(t),
       footerPrivacy: t.footer.privacy,
       footerTerms: t.footer.terms,
       footerSitemap: t.footer.sitemap,
@@ -751,13 +782,15 @@ for (const locale of config.locales) {
         : "";
     } else if (page.type === "legal") {
       ctx.lastUpdatedLabel = pdata.lastUpdatedLabel;
-      ctx.lastUpdated = pdata.lastUpdated;
+      ctx.lastUpdated = new Date(page.updated).toLocaleDateString(t.lang, { dateStyle: "long", timeZone: "UTC" });
       ctx.sectionsHtml = pdata.sections
         .map(
           (s) =>
             `<section class="legal-section">
           <h2>${s.heading}</h2>
-          ${s.body.map((p) => `<p>${p}</p>`).join("\n          ")}
+          ${s.body
+            .map((p) => (Array.isArray(p) ? `<ul>${p.map((li) => `<li>${li}</li>`).join("")}</ul>` : `<p>${p}</p>`))
+            .join("\n          ")}
         </section>`
         )
         .join("\n        ");
@@ -771,7 +804,7 @@ for (const locale of config.locales) {
     const outDir = path.join(OUT, route);
     fs.mkdirSync(outDir, { recursive: true });
     fs.writeFileSync(path.join(outDir, "index.html"), html);
-    sitemapEntries.push({ loc: canonical, pageId: page.id, type: page.type });
+    sitemapEntries.push({ loc: canonical, pageId: page.id, type: page.type, lastmod: lastmod(route, html, pdata) });
     console.log(`✓ ${locale}/${page.id} → ${route}`);
   }
 }
@@ -816,6 +849,7 @@ for (const locale of config.locales) {
     footerRights: t.footer.rights,
     footerTagline: t.footer.tagline,
     footerLegalHeading: t.footer.legalHeading,
+    ...footerLegal(t),
     footerPrivacy: t.footer.privacy,
     footerTerms: t.footer.terms,
     footerSitemap: t.footer.sitemap,
@@ -873,7 +907,7 @@ ${sitemapEntries
     const m = sitemapMeta[e.type] || { changefreq: "monthly", priority: "0.5" };
     return `  <url>
     <loc>${e.loc}</loc>
-    <lastmod>${buildDate}</lastmod>
+    <lastmod>${e.lastmod}</lastmod>
     <changefreq>${m.changefreq}</changefreq>
     <priority>${m.priority}</priority>
 ${altsByPage[e.pageId]
@@ -885,6 +919,7 @@ ${altsByPage[e.pageId]
 </urlset>
 `;
 fs.writeFileSync(path.join(OUT, "sitemap.xml"), sitemap);
+fs.writeFileSync(lastmodFile, `{\n${Object.entries(lastmodNew).map(([r, v]) => `${JSON.stringify(r)}: ${JSON.stringify(v)}`).join(",\n")}\n}\n`);
 fs.writeFileSync(
   path.join(OUT, "robots.txt"),
   `User-agent: *\nAllow: /\nSitemap: ${config.baseUrl}/sitemap.xml\n`
@@ -914,6 +949,16 @@ const altLangsWithPrefix = oxford(config.locales
   .filter((c) => c !== config.defaultLocale)
   .map((c) => `${langEnglishNames[c] || c} (/${c}/)`));
 
+const aboutSite = `${config.org.name} is owned and operated by ${config.org.legalName} (${config.org.domain}), ${config.org.locality}. Tools are used from the browser, with nothing to install.`;
+const keyFacts = `## Key facts
+- Price: free, with no sign-up, no subscription, and no watermark added to results.
+- Limits: 20 MB per file; up to 40 MB in total when merging PDFs.
+- Privacy: files up to about 4 MB are sent over an encrypted connection, processed in memory, and not kept. Larger files are processed in the visitor's own browser and never uploaded.
+- Exact-size compression: a PDF can be compressed to at most ${oxford(sizePages.map((p) => defaultT.common.sizes[p.id])).replace(", and ", ", or ")}. If a file cannot get that small, the tool says so and returns the smallest version.
+- Scanned PDFs: PDF to Word, Excel, PowerPoint, and TXT need a text layer (no OCR). PDF to JPG/PNG, compression, and page tools work with scans.
+- Works on Windows, Mac, Linux, Android, and iOS in a current browser.
+- Owner: ${config.org.legalName}, ${config.org.street}, ${config.org.locality} ${config.org.postalCode}. Contact: ${config.org.email}.`;
+
 // llms.txt — structured site summary for LLMs (https://llmstxt.org/).
 // Generated from the English locale so it stays in sync with the tool list.
 {
@@ -940,7 +985,9 @@ const altLangsWithPrefix = oxford(config.locales
 
 > Free online PDF tools to convert, edit, merge, split, compress, and extract PDFs. Fast and secure, with no sign-up — available in ${config.locales.length} languages: ${langNamesProse}.
 
-${config.org.name} is operated by ${config.org.legalName} (${config.org.locality}, ${config.org.country}). Tools are used from the browser, with nothing to install. Files up to about 4 MB are sent over an encrypted (SSL) connection, processed automatically without review, and deleted from the servers within a few hours; larger files are processed on the visitor's own device and are not uploaded. No registration, subscription, or hidden fees, and a 20 MB per-file limit.
+${aboutSite}
+
+${keyFacts}
 
 ## Convert PDF
 ${convertLinks.join("\n")}
@@ -973,7 +1020,9 @@ Every tool page is available in ${langNamesWithPrefix}. Add the tool slug after 
     "",
     `> Free online PDF tools to convert, edit, merge, split, compress, and extract PDFs. Fast and secure, with no sign-up. Available in ${config.locales.length} languages: ${langNamesProse}.`,
     "",
-    `${config.org.name} is operated by ${config.org.legalName} (${config.org.locality}, ${config.org.country}). Tools are used from the browser, with nothing to install. Files up to about 4 MB are sent over an encrypted (SSL) connection, processed automatically without review, and deleted from the servers within a few hours; larger files are processed on the visitor's own device and are not uploaded. No registration, subscription, or hidden fees, and a 20 MB per-file limit. This file contains the full English content of every tool; each tool is also available in ${altLangsWithPrefix} by adding the language prefix before the slug.`
+    keyFacts,
+    "",
+    `${aboutSite} This file contains the full English content of every tool; each tool is also available in ${altLangsWithPrefix} by adding the language prefix before the slug.`
   ];
   for (const p of toolPages) {
     const pd = t.pages[p.id];

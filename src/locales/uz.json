@@ -49,12 +49,14 @@
     "privacy": "Maxfiylik siyosati",
     "terms": "Xizmat shartlari",
     "sitemap": "Sayt xaritasi",
-    "toolsHeading": "Asboblar"
+    "toolsHeading": "Asboblar",
+    "property": "{x} loyihasi",
+    "madeIn": "Singapurda ❤️ bilan yaratilgan"
   },
   "common": {
     "languageLabel": "Til",
     "relatedTools": "Aloqador vositalar",
-    "trustNote": "🔒 {type} fayllar SSL orqali qayta ishlanadi va bir necha soat ichida o'chirib tashlanadi — ro'yxatdan o'tish shart emas",
+    "trustNote": "🔒 {type} fayllar shifrlangan ulanish orqali yuboriladi va saqlanmaydi — ro'yxatdan o'tish shart emas",
     "convertAnother": "Boshqasini o'tkazish",
     "errors": {
       "locked": "Bu PDF parol bilan himoyalangan. Avval «PDF qulfini ochish» vositasi bilan parolni olib tashlang.",
@@ -308,7 +310,7 @@
           },
           {
             "title": "Natijani yuklab oling",
-            "text": "Yangi faylingiz bir necha soniyada tayyor bo'ladi. Yuklangan fayllar uzatish vaqtida shifrlanadi va bir necha soat ichida serverlarimizdan avtomatik o'chiriladi."
+            "text": "Yangi faylingiz bir necha soniyada tayyor bo'ladi va biz aylantirgan fayllaringiz nusxasini saqlamaymiz."
           }
         ]
       },
@@ -317,7 +319,7 @@
         "items": [
           {
             "title": "Maxfiy va xavfsiz",
-            "text": "Har bir yuklash shifrlangan (SSL) ulanish orqali o'tadi va bir necha soat ichida avtomatik o'chiriladi. Fayllaringizni hech kim ko'rib chiqmaydi."
+            "text": "Fayllar shifrlangan (SSL) ulanish orqali avtomatik qayta ishlanadi va keyin saqlanmaydi. Ularni hech kim ko'rmaydi."
           },
           {
             "title": "Tez va aniq",
@@ -350,7 +352,7 @@
           },
           {
             "q": "Fayllarim xavfsiz va maxfiymi?",
-            "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o'chirib tashlanadi."
+            "a": "Ha. Taxminan 4 MB gacha fayllar shifrlangan (SSL) ulanish orqali yuboriladi, avtomatik qayta ishlanadi va keyin saqlanmaydi. Kattaroq fayllar o'z brauzeringizda qayta ishlanadi va hech qayerga yuklanmaydi. Fayllaringizni hech kim ko'rmaydi."
           },
           {
             "q": "Biror narsa o'rnatishim yoki ro'yxatdan o'tishim kerakmi?",
@@ -393,7 +395,7 @@
         "errorTooLarge": "Bu fayl juda katta. Maksimal hajmi 20 MB."
       },
       "howTo": {
-        "heading": "Fayllarni PDFga va PDFdan bepul qanday o'girish mumkin",
+        "heading": "PDF faylni Excel formatiga qanday qilib bepul aylantirish mumkin",
         "steps": [
           {
             "title": "Yuklash",
@@ -405,7 +407,7 @@
           },
           {
             "title": "Yuklab oling",
-            "text": "Yangi Excel hujjatingiz darhol yuklab olishga tayyor bo'ladi. Yuklash yakunlangach, siz yuklagan barcha qolgan fayllar serverimizdan o'chirib tashlanadi."
+            "text": "Yangi Excel hujjatingiz darhol yuklab olishga tayyor bo'ladi. Fayllaringiz nusxasini saqlamaymiz."
           }
         ]
       },
@@ -426,7 +428,7 @@
           },
           {
             "q": "Fayllarim xavfsiz va maxfiymi?",
-            "a": "Faylingiz shifrlangan (SSL) ulanish orqali uzatiladi va hech kim ko'rmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar serverlarimizdan bir necha soat ichida avtomatik ravishda o'chirib tashlanadi."
+            "a": "Ha. Taxminan 4 MB gacha fayllar shifrlangan (SSL) ulanish orqali yuboriladi, avtomatik qayta ishlanadi va keyin saqlanmaydi. Kattaroq fayllar o'z brauzeringizda qayta ishlanadi va hech qayerga yuklanmaydi. Fayllaringizni hech kim ko'rmaydi."
           },
           {
             "q": "Skanerlangan PDF faylni o'girish mumkinmi?",
@@ -468,7 +470,7 @@
         "items": [
           {
             "title": "Maxfiy va xavfsiz",
-            "text": "Har bir yuklash shifrlangan (SSL) ulanish orqali o'tadi va bir necha soat ichida avtomatik o'chiriladi. Fayllaringizni hech kim ko'rib chiqmaydi."
+            "text": "Fayllar shifrlangan (SSL) ulanish orqali avtomatik qayta ishlanadi va keyin saqlanmaydi. Ularni hech kim ko'rmaydi."
           },
           {
             "title": "Tez va aniq",
@@ -525,8 +527,8 @@
             "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
-            "title": "Fayllaringiz o'chiriladi",
-            "text": "Yuklangan fayllar uzatish vaqtida shifrlanadi va bir necha soat ichida serverlarimizdan avtomatik o'chiriladi."
+            "title": "Fayllaringiz saqlanmaydi",
+            "text": "Taxminan 4 MB gacha fayllar serverimiz xotirasida qayta ishlanadi va keyin saqlanmaydi. Kattaroq fayllar o'z brauzeringizda qayta ishlanadi va hech qayerga yuklanmaydi."
           }
         ]
       }
@@ -561,7 +563,7 @@
           },
           {
             "title": "Yuklab olish",
-            "text": "Yangi Word hujjatingiz darhol yuklab olishga tayyor bo'ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan tozalab tashlanadi."
+            "text": "Yangi Word hujjatingiz darhol yuklab olishga tayyor bo'ladi. Fayllaringiz nusxasini saqlamaymiz."
           }
         ]
       },
@@ -582,7 +584,7 @@
           },
           {
             "q": "Fayllarim xavfsiz va maxfiymi?",
-            "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o'chirib tashlanadi."
+            "a": "Ha. Taxminan 4 MB gacha fayllar shifrlangan (SSL) ulanish orqali yuboriladi, avtomatik qayta ishlanadi va keyin saqlanmaydi. Kattaroq fayllar o'z brauzeringizda qayta ishlanadi va hech qayerga yuklanmaydi. Fayllaringizni hech kim ko'rmaydi."
           },
           {
             "q": "Skanerlangan PDF faylni o'girish mumkinmi?",
@@ -620,7 +622,7 @@
         "items": [
           {
             "title": "Maxfiy va xavfsiz",
-            "text": "Har bir yuklash shifrlangan (SSL) ulanish orqali o'tadi va bir necha soat ichida avtomatik o'chiriladi. Fayllaringizni hech kim ko'rib chiqmaydi."
+            "text": "Fayllar shifrlangan (SSL) ulanish orqali avtomatik qayta ishlanadi va keyin saqlanmaydi. Ularni hech kim ko'rmaydi."
           },
           {
             "title": "Tez va aniq",
@@ -681,8 +683,8 @@
             "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
-            "title": "Fayllaringiz o'chiriladi",
-            "text": "Yuklangan fayllar uzatish vaqtida shifrlanadi va bir necha soat ichida serverlarimizdan avtomatik o'chiriladi."
+            "title": "Fayllaringiz saqlanmaydi",
+            "text": "Taxminan 4 MB gacha fayllar serverimiz xotirasida qayta ishlanadi va keyin saqlanmaydi. Kattaroq fayllar o'z brauzeringizda qayta ishlanadi va hech qayerga yuklanmaydi."
           }
         ]
       }
@@ -717,7 +719,7 @@
           },
           {
             "title": "Yuklab olish",
-            "text": "Yangi PowerPoint taqdimoti darhol yuklab olishga tayyor bo'ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan tozalab tashlanadi."
+            "text": "Yangi PowerPoint taqdimoti darhol yuklab olishga tayyor bo'ladi. Fayllaringiz nusxasini saqlamaymiz."
           }
         ]
       },
@@ -738,7 +740,7 @@
           },
           {
             "q": "Fayllarim xavfsiz va maxfiymi?",
-            "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o'chirib tashlanadi."
+            "a": "Ha. Taxminan 4 MB gacha fayllar shifrlangan (SSL) ulanish orqali yuboriladi, avtomatik qayta ishlanadi va keyin saqlanmaydi. Kattaroq fayllar o'z brauzeringizda qayta ishlanadi va hech qayerga yuklanmaydi. Fayllaringizni hech kim ko'rmaydi."
           },
           {
             "q": "Skanerlangan PDF faylni o'girish mumkinmi?",
@@ -776,7 +778,7 @@
         "items": [
           {
             "title": "Maxfiy va xavfsiz",
-            "text": "Har bir yuklash shifrlangan (SSL) ulanish orqali o'tadi va bir necha soat ichida avtomatik o'chiriladi. Fayllaringizni hech kim ko'rib chiqmaydi."
+            "text": "Fayllar shifrlangan (SSL) ulanish orqali avtomatik qayta ishlanadi va keyin saqlanmaydi. Ularni hech kim ko'rmaydi."
           },
           {
             "title": "Tez va aniq",
@@ -837,8 +839,8 @@
             "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
-            "title": "Fayllaringiz o'chiriladi",
-            "text": "Yuklangan fayllar uzatish vaqtida shifrlanadi va bir necha soat ichida serverlarimizdan avtomatik o'chiriladi."
+            "title": "Fayllaringiz saqlanmaydi",
+            "text": "Taxminan 4 MB gacha fayllar serverimiz xotirasida qayta ishlanadi va keyin saqlanmaydi. Kattaroq fayllar o'z brauzeringizda qayta ishlanadi va hech qayerga yuklanmaydi."
           }
         ]
       }
@@ -873,7 +875,7 @@
           },
           {
             "title": "Yuklab olish",
-            "text": "Yangi PDF fayl darhol yuklab olishga tayyor bo'ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan tozalab tashlanadi."
+            "text": "Yangi PDF fayl darhol yuklab olishga tayyor bo'ladi. Fayllaringiz nusxasini saqlamaymiz."
           }
         ]
       },
@@ -894,7 +896,7 @@
           },
           {
             "q": "Fayllarim xavfsiz va maxfiymi?",
-            "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o'chirib tashlanadi."
+            "a": "Ha. Taxminan 4 MB gacha fayllar shifrlangan (SSL) ulanish orqali yuboriladi, avtomatik qayta ishlanadi va keyin saqlanmaydi. Kattaroq fayllar o'z brauzeringizda qayta ishlanadi va hech qayerga yuklanmaydi. Fayllaringizni hech kim ko'rmaydi."
           },
           {
             "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?",
@@ -928,7 +930,7 @@
         "items": [
           {
             "title": "Maxfiy va xavfsiz",
-            "text": "Har bir yuklash shifrlangan (SSL) ulanish orqali o'tadi va bir necha soat ichida avtomatik o'chiriladi. Fayllaringizni hech kim ko'rib chiqmaydi."
+            "text": "Fayllar shifrlangan (SSL) ulanish orqali avtomatik qayta ishlanadi va keyin saqlanmaydi. Ularni hech kim ko'rmaydi."
           },
           {
             "title": "Tez va aniq",
@@ -985,8 +987,8 @@
             "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
-            "title": "Fayllaringiz o'chiriladi",
-            "text": "Yuklangan fayllar uzatish vaqtida shifrlanadi va bir necha soat ichida serverlarimizdan avtomatik o'chiriladi."
+            "title": "Fayllaringiz saqlanmaydi",
+            "text": "Taxminan 4 MB gacha fayllar serverimiz xotirasida qayta ishlanadi va keyin saqlanmaydi. Kattaroq fayllar o'z brauzeringizda qayta ishlanadi va hech qayerga yuklanmaydi."
           }
         ]
       }
@@ -1021,7 +1023,7 @@
           },
           {
             "title": "Yuklab olish",
-            "text": "Yangi PDF fayl darhol yuklab olishga tayyor bo'ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan tozalab tashlanadi."
+            "text": "Yangi PDF fayl darhol yuklab olishga tayyor bo'ladi. Fayllaringiz nusxasini saqlamaymiz."
           }
         ]
       },
@@ -1042,7 +1044,7 @@
           },
           {
             "q": "Fayllarim xavfsiz va maxfiymi?",
-            "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o'chirib tashlanadi."
+            "a": "Ha. Taxminan 4 MB gacha fayllar shifrlangan (SSL) ulanish orqali yuboriladi, avtomatik qayta ishlanadi va keyin saqlanmaydi. Kattaroq fayllar o'z brauzeringizda qayta ishlanadi va hech qayerga yuklanmaydi. Fayllaringizni hech kim ko'rmaydi."
           },
           {
             "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?",
@@ -1076,7 +1078,7 @@
         "items": [
           {
             "title": "Maxfiy va xavfsiz",
-            "text": "Har bir yuklash shifrlangan (SSL) ulanish orqali o'tadi va bir necha soat ichida avtomatik o'chiriladi. Fayllaringizni hech kim ko'rib chiqmaydi."
+            "text": "Fayllar shifrlangan (SSL) ulanish orqali avtomatik qayta ishlanadi va keyin saqlanmaydi. Ularni hech kim ko'rmaydi."
           },
           {
             "title": "Tez va aniq",
@@ -1133,8 +1135,8 @@
             "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
-            "title": "Fayllaringiz o'chiriladi",
-            "text": "Yuklangan fayllar uzatish vaqtida shifrlanadi va bir necha soat ichida serverlarimizdan avtomatik o'chiriladi."
+            "title": "Fayllaringiz saqlanmaydi",
+            "text": "Taxminan 4 MB gacha fayllar serverimiz xotirasida qayta ishlanadi va keyin saqlanmaydi. Kattaroq fayllar o'z brauzeringizda qayta ishlanadi va hech qayerga yuklanmaydi."
           }
         ]
       }
@@ -1170,7 +1172,7 @@
           },
           {
             "title": "Yuklab olish",
-            "text": "Birlashtirilgan PDF fayl darhol yuklab olishga tayyor bo'ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan tozalab tashlanadi."
+            "text": "Birlashtirilgan PDF fayl darhol yuklab olishga tayyor bo'ladi. Fayllaringiz nusxasini saqlamaymiz."
           }
         ]
       },
@@ -1191,7 +1193,7 @@
           },
           {
             "q": "Fayllarim xavfsiz va maxfiymi?",
-            "a": "Fayllaringiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o'chirib tashlanadi."
+            "a": "Ha. Taxminan 4 MB gacha fayllar shifrlangan (SSL) ulanish orqali yuboriladi, avtomatik qayta ishlanadi va keyin saqlanmaydi. Kattaroq fayllar o'z brauzeringizda qayta ishlanadi va hech qayerga yuklanmaydi. Fayllaringizni hech kim ko'rmaydi."
           },
           {
             "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?",
@@ -1225,7 +1227,7 @@
         "items": [
           {
             "title": "Maxfiy va xavfsiz",
-            "text": "Har bir yuklash shifrlangan (SSL) ulanish orqali o'tadi va bir necha soat ichida avtomatik o'chiriladi. Fayllaringizni hech kim ko'rib chiqmaydi."
+            "text": "Fayllar shifrlangan (SSL) ulanish orqali avtomatik qayta ishlanadi va keyin saqlanmaydi. Ularni hech kim ko'rmaydi."
           },
           {
             "title": "Tez va aniq",
@@ -1282,8 +1284,8 @@
             "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
-            "title": "Fayllaringiz o'chiriladi",
-            "text": "Yuklangan fayllar uzatish vaqtida shifrlanadi va bir necha soat ichida serverlarimizdan avtomatik o'chiriladi."
+            "title": "Fayllaringiz saqlanmaydi",
+            "text": "Taxminan 4 MB gacha fayllar serverimiz xotirasida qayta ishlanadi va keyin saqlanmaydi. Kattaroq fayllar o'z brauzeringizda qayta ishlanadi va hech qayerga yuklanmaydi."
           }
         ]
       }
@@ -1318,7 +1320,7 @@
           },
           {
             "title": "Yuklab olish",
-            "text": "Bir sahifali PDF fayllarning ZIP fayli darhol yuklab olishga tayyor bo'ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan tozalab tashlanadi."
+            "text": "Bir sahifali PDF fayllarning ZIP fayli darhol yuklab olishga tayyor bo'ladi. Fayllaringiz nusxasini saqlamaymiz."
           }
         ]
       },
@@ -1339,7 +1341,7 @@
           },
           {
             "q": "Fayllarim xavfsiz va maxfiymi?",
-            "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o'chirib tashlanadi."
+            "a": "Ha. Taxminan 4 MB gacha fayllar shifrlangan (SSL) ulanish orqali yuboriladi, avtomatik qayta ishlanadi va keyin saqlanmaydi. Kattaroq fayllar o'z brauzeringizda qayta ishlanadi va hech qayerga yuklanmaydi. Fayllaringizni hech kim ko'rmaydi."
           },
           {
             "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?",
@@ -1373,7 +1375,7 @@
         "items": [
           {
             "title": "Maxfiy va xavfsiz",
-            "text": "Har bir yuklash shifrlangan (SSL) ulanish orqali o'tadi va bir necha soat ichida avtomatik o'chiriladi. Fayllaringizni hech kim ko'rib chiqmaydi."
+            "text": "Fayllar shifrlangan (SSL) ulanish orqali avtomatik qayta ishlanadi va keyin saqlanmaydi. Ularni hech kim ko'rmaydi."
           },
           {
             "title": "Tez va aniq",
@@ -1430,8 +1432,8 @@
             "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
-            "title": "Fayllaringiz o'chiriladi",
-            "text": "Yuklangan fayllar uzatish vaqtida shifrlanadi va bir necha soat ichida serverlarimizdan avtomatik o'chiriladi."
+            "title": "Fayllaringiz saqlanmaydi",
+            "text": "Taxminan 4 MB gacha fayllar serverimiz xotirasida qayta ishlanadi va keyin saqlanmaydi. Kattaroq fayllar o'z brauzeringizda qayta ishlanadi va hech qayerga yuklanmaydi."
           }
         ]
       }
@@ -1467,7 +1469,7 @@
           },
           {
             "title": "Yuklab olish",
-            "text": "Bu sahifalarsiz yangi PDF darhol yuklab olishga tayyor bo'ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan o'chirib tashlanadi."
+            "text": "Bu sahifalarsiz yangi PDF darhol yuklab olishga tayyor bo'ladi. Fayllaringiz nusxasini saqlamaymiz."
           }
         ]
       },
@@ -1488,7 +1490,7 @@
           },
           {
             "q": "Fayllarim xavfsiz va maxfiymi?",
-            "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o'chirib tashlanadi."
+            "a": "Ha. Taxminan 4 MB gacha fayllar shifrlangan (SSL) ulanish orqali yuboriladi, avtomatik qayta ishlanadi va keyin saqlanmaydi. Kattaroq fayllar o'z brauzeringizda qayta ishlanadi va hech qayerga yuklanmaydi. Fayllaringizni hech kim ko'rmaydi."
           },
           {
             "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?",
@@ -1522,7 +1524,7 @@
         "items": [
           {
             "title": "Maxfiy va xavfsiz",
-            "text": "Har bir yuklash shifrlangan (SSL) ulanish orqali o'tadi va bir necha soat ichida avtomatik o'chiriladi. Fayllaringizni hech kim ko'rib chiqmaydi."
+            "text": "Fayllar shifrlangan (SSL) ulanish orqali avtomatik qayta ishlanadi va keyin saqlanmaydi. Ularni hech kim ko'rmaydi."
           },
           {
             "title": "Tez va aniq",
@@ -1579,8 +1581,8 @@
             "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
-            "title": "Fayllaringiz o'chiriladi",
-            "text": "Yuklangan fayllar uzatish vaqtida shifrlanadi va bir necha soat ichida serverlarimizdan avtomatik o'chiriladi."
+            "title": "Fayllaringiz saqlanmaydi",
+            "text": "Taxminan 4 MB gacha fayllar serverimiz xotirasida qayta ishlanadi va keyin saqlanmaydi. Kattaroq fayllar o'z brauzeringizda qayta ishlanadi va hech qayerga yuklanmaydi."
           }
         ]
       }
@@ -1615,7 +1617,7 @@
           },
           {
             "title": "Yuklab olish",
-            "text": "Kichikroq PDF fayl darhol yuklab olishga tayyor bo'ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan o'chirib tashlanadi."
+            "text": "Kichikroq PDF fayl darhol yuklab olishga tayyor bo'ladi. Fayllaringiz nusxasini saqlamaymiz."
           }
         ]
       },
@@ -1636,7 +1638,7 @@
           },
           {
             "q": "Fayllarim xavfsiz va maxfiymi?",
-            "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o'chirib tashlanadi."
+            "a": "Ha. Taxminan 4 MB gacha fayllar shifrlangan (SSL) ulanish orqali yuboriladi, avtomatik qayta ishlanadi va keyin saqlanmaydi. Kattaroq fayllar o'z brauzeringizda qayta ishlanadi va hech qayerga yuklanmaydi. Fayllaringizni hech kim ko'rmaydi."
           },
           {
             "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?",
@@ -1674,7 +1676,7 @@
         "items": [
           {
             "title": "Maxfiy va xavfsiz",
-            "text": "Har bir yuklash shifrlangan (SSL) ulanish orqali o'tadi va bir necha soat ichida avtomatik o'chiriladi. Fayllaringizni hech kim ko'rib chiqmaydi."
+            "text": "Fayllar shifrlangan (SSL) ulanish orqali avtomatik qayta ishlanadi va keyin saqlanmaydi. Ularni hech kim ko'rmaydi."
           },
           {
             "title": "Tez va aniq",
@@ -1731,8 +1733,8 @@
             "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
-            "title": "Fayllaringiz o'chiriladi",
-            "text": "Yuklangan fayllar uzatish vaqtida shifrlanadi va bir necha soat ichida serverlarimizdan avtomatik o'chiriladi."
+            "title": "Fayllaringiz saqlanmaydi",
+            "text": "Taxminan 4 MB gacha fayllar serverimiz xotirasida qayta ishlanadi va keyin saqlanmaydi. Kattaroq fayllar o'z brauzeringizda qayta ishlanadi va hech qayerga yuklanmaydi."
           }
         ]
       }
@@ -1767,7 +1769,7 @@
           },
           {
             "title": "Yuklab olish",
-            "text": "Yangi PDF fayl darhol yuklab olishga tayyor bo'ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan o'chirib tashlanadi."
+            "text": "Yangi PDF fayl darhol yuklab olishga tayyor bo'ladi. Fayllaringiz nusxasini saqlamaymiz."
           }
         ]
       },
@@ -1788,7 +1790,7 @@
           },
           {
             "q": "Fayllarim xavfsiz va maxfiymi?",
-            "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o'chirib tashlanadi."
+            "a": "Ha. Taxminan 4 MB gacha fayllar shifrlangan (SSL) ulanish orqali yuboriladi, avtomatik qayta ishlanadi va keyin saqlanmaydi. Kattaroq fayllar o'z brauzeringizda qayta ishlanadi va hech qayerga yuklanmaydi. Fayllaringizni hech kim ko'rmaydi."
           },
           {
             "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?",
@@ -1822,7 +1824,7 @@
         "items": [
           {
             "title": "Maxfiy va xavfsiz",
-            "text": "Har bir yuklash shifrlangan (SSL) ulanish orqali o'tadi va bir necha soat ichida avtomatik o'chiriladi. Fayllaringizni hech kim ko'rib chiqmaydi."
+            "text": "Fayllar shifrlangan (SSL) ulanish orqali avtomatik qayta ishlanadi va keyin saqlanmaydi. Ularni hech kim ko'rmaydi."
           },
           {
             "title": "Tez va aniq",
@@ -1879,8 +1881,8 @@
             "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
-            "title": "Fayllaringiz o'chiriladi",
-            "text": "Yuklangan fayllar uzatish vaqtida shifrlanadi va bir necha soat ichida serverlarimizdan avtomatik o'chiriladi."
+            "title": "Fayllaringiz saqlanmaydi",
+            "text": "Taxminan 4 MB gacha fayllar serverimiz xotirasida qayta ishlanadi va keyin saqlanmaydi. Kattaroq fayllar o'z brauzeringizda qayta ishlanadi va hech qayerga yuklanmaydi."
           }
         ]
       }
@@ -1915,7 +1917,7 @@
           },
           {
             "title": "Yuklab olish",
-            "text": "Yangi PDF fayl darhol yuklab olishga tayyor bo'ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan o'chirib tashlanadi."
+            "text": "Yangi PDF fayl darhol yuklab olishga tayyor bo'ladi. Fayllaringiz nusxasini saqlamaymiz."
           }
         ]
       },
@@ -1936,7 +1938,7 @@
           },
           {
             "q": "Fayllarim xavfsiz va maxfiymi?",
-            "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o'chirib tashlanadi."
+            "a": "Ha. Taxminan 4 MB gacha fayllar shifrlangan (SSL) ulanish orqali yuboriladi, avtomatik qayta ishlanadi va keyin saqlanmaydi. Kattaroq fayllar o'z brauzeringizda qayta ishlanadi va hech qayerga yuklanmaydi. Fayllaringizni hech kim ko'rmaydi."
           },
           {
             "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?",
@@ -1970,7 +1972,7 @@
         "items": [
           {
             "title": "Maxfiy va xavfsiz",
-            "text": "Har bir yuklash shifrlangan (SSL) ulanish orqali o'tadi va bir necha soat ichida avtomatik o'chiriladi. Fayllaringizni hech kim ko'rib chiqmaydi."
+            "text": "Fayllar shifrlangan (SSL) ulanish orqali avtomatik qayta ishlanadi va keyin saqlanmaydi. Ularni hech kim ko'rmaydi."
           },
           {
             "title": "Tez va aniq",
@@ -2027,8 +2029,8 @@
             "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
-            "title": "Fayllaringiz o'chiriladi",
-            "text": "Yuklangan fayllar uzatish vaqtida shifrlanadi va bir necha soat ichida serverlarimizdan avtomatik o'chiriladi."
+            "title": "Fayllaringiz saqlanmaydi",
+            "text": "Taxminan 4 MB gacha fayllar serverimiz xotirasida qayta ishlanadi va keyin saqlanmaydi. Kattaroq fayllar o'z brauzeringizda qayta ishlanadi va hech qayerga yuklanmaydi."
           }
         ]
       }
@@ -2063,7 +2065,7 @@
           },
           {
             "title": "Yuklab olish",
-            "text": "Yangi matn fayli darhol yuklab olishga tayyor bo'ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan o'chirib tashlanadi."
+            "text": "Yangi matn fayli darhol yuklab olishga tayyor bo'ladi. Fayllaringiz nusxasini saqlamaymiz."
           }
         ]
       },
@@ -2084,7 +2086,7 @@
           },
           {
             "q": "Fayllarim xavfsiz va maxfiymi?",
-            "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o'chirib tashlanadi."
+            "a": "Ha. Taxminan 4 MB gacha fayllar shifrlangan (SSL) ulanish orqali yuboriladi, avtomatik qayta ishlanadi va keyin saqlanmaydi. Kattaroq fayllar o'z brauzeringizda qayta ishlanadi va hech qayerga yuklanmaydi. Fayllaringizni hech kim ko'rmaydi."
           },
           {
             "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?",
@@ -2118,7 +2120,7 @@
         "items": [
           {
             "title": "Maxfiy va xavfsiz",
-            "text": "Har bir yuklash shifrlangan (SSL) ulanish orqali o'tadi va bir necha soat ichida avtomatik o'chiriladi. Fayllaringizni hech kim ko'rib chiqmaydi."
+            "text": "Fayllar shifrlangan (SSL) ulanish orqali avtomatik qayta ishlanadi va keyin saqlanmaydi. Ularni hech kim ko'rmaydi."
           },
           {
             "title": "Tez va aniq",
@@ -2179,8 +2181,8 @@
             "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
-            "title": "Fayllaringiz o'chiriladi",
-            "text": "Yuklangan fayllar uzatish vaqtida shifrlanadi va bir necha soat ichida serverlarimizdan avtomatik o'chiriladi."
+            "title": "Fayllaringiz saqlanmaydi",
+            "text": "Taxminan 4 MB gacha fayllar serverimiz xotirasida qayta ishlanadi va keyin saqlanmaydi. Kattaroq fayllar o'z brauzeringizda qayta ishlanadi va hech qayerga yuklanmaydi."
           }
         ]
       }
@@ -2215,7 +2217,7 @@
           },
           {
             "title": "Yuklab olish",
-            "text": "Yangi DXF chizmangiz darhol yuklab olishga tayyor bo'ladi — uni AutoCAD yoki istalgan CAD ilovasida oching. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan o'chirib tashlanadi."
+            "text": "Yangi DXF chizmangiz darhol yuklab olishga tayyor bo'ladi — uni AutoCAD yoki istalgan CAD ilovasida oching. Fayllaringiz nusxasini saqlamaymiz."
           }
         ]
       },
@@ -2240,7 +2242,7 @@
           },
           {
             "q": "Fayllarim xavfsiz va maxfiymi?",
-            "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o'chirib tashlanadi."
+            "a": "Ha. Taxminan 4 MB gacha fayllar shifrlangan (SSL) ulanish orqali yuboriladi, avtomatik qayta ishlanadi va keyin saqlanmaydi. Kattaroq fayllar o'z brauzeringizda qayta ishlanadi va hech qayerga yuklanmaydi. Fayllaringizni hech kim ko'rmaydi."
           },
           {
             "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?",
@@ -2270,7 +2272,7 @@
         "items": [
           {
             "title": "Maxfiy va xavfsiz",
-            "text": "Har bir yuklash shifrlangan (SSL) ulanish orqali o'tadi va bir necha soat ichida avtomatik o'chiriladi. Fayllaringizni hech kim ko'rib chiqmaydi."
+            "text": "Fayllar shifrlangan (SSL) ulanish orqali avtomatik qayta ishlanadi va keyin saqlanmaydi. Ularni hech kim ko'rmaydi."
           },
           {
             "title": "Tez va aniq",
@@ -2327,8 +2329,8 @@
             "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
-            "title": "Fayllaringiz o'chiriladi",
-            "text": "Yuklangan fayllar uzatish vaqtida shifrlanadi va bir necha soat ichida serverlarimizdan avtomatik o'chiriladi."
+            "title": "Fayllaringiz saqlanmaydi",
+            "text": "Taxminan 4 MB gacha fayllar serverimiz xotirasida qayta ishlanadi va keyin saqlanmaydi. Kattaroq fayllar o'z brauzeringizda qayta ishlanadi va hech qayerga yuklanmaydi."
           }
         ]
       }
@@ -2364,7 +2366,7 @@
           },
           {
             "title": "Yuklab olish",
-            "text": "Yangi PDF fayl darhol yuklab olishga tayyor bo'ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan o'chirib tashlanadi."
+            "text": "Yangi PDF fayl darhol yuklab olishga tayyor bo'ladi. Fayllaringiz nusxasini saqlamaymiz."
           }
         ]
       },
@@ -2385,7 +2387,7 @@
           },
           {
             "q": "Fayllarim xavfsiz va maxfiymi?",
-            "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o'chirib tashlanadi."
+            "a": "Ha. Taxminan 4 MB gacha fayllar shifrlangan (SSL) ulanish orqali yuboriladi, avtomatik qayta ishlanadi va keyin saqlanmaydi. Kattaroq fayllar o'z brauzeringizda qayta ishlanadi va hech qayerga yuklanmaydi. Fayllaringizni hech kim ko'rmaydi."
           },
           {
             "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?",
@@ -2419,7 +2421,7 @@
         "items": [
           {
             "title": "Maxfiy va xavfsiz",
-            "text": "Har bir yuklash shifrlangan (SSL) ulanish orqali o'tadi va bir necha soat ichida avtomatik o'chiriladi. Fayllaringizni hech kim ko'rib chiqmaydi."
+            "text": "Fayllar shifrlangan (SSL) ulanish orqali avtomatik qayta ishlanadi va keyin saqlanmaydi. Ularni hech kim ko'rmaydi."
           },
           {
             "title": "Tez va aniq",
@@ -2476,8 +2478,8 @@
             "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
-            "title": "Fayllaringiz o'chiriladi",
-            "text": "Yuklangan fayllar uzatish vaqtida shifrlanadi va bir necha soat ichida serverlarimizdan avtomatik o'chiriladi."
+            "title": "Fayllaringiz saqlanmaydi",
+            "text": "Taxminan 4 MB gacha fayllar serverimiz xotirasida qayta ishlanadi va keyin saqlanmaydi. Kattaroq fayllar o'z brauzeringizda qayta ishlanadi va hech qayerga yuklanmaydi."
           }
         ]
       }
@@ -2512,7 +2514,7 @@
           },
           {
             "title": "Yuklab olish",
-            "text": "Yangi PDF fayl darhol yuklab olishga tayyor bo'ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan o'chirib tashlanadi."
+            "text": "Yangi PDF fayl darhol yuklab olishga tayyor bo'ladi. Fayllaringiz nusxasini saqlamaymiz."
           }
         ]
       },
@@ -2533,7 +2535,7 @@
           },
           {
             "q": "Fayllarim xavfsiz va maxfiymi?",
-            "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o'chirib tashlanadi."
+            "a": "Ha. Taxminan 4 MB gacha fayllar shifrlangan (SSL) ulanish orqali yuboriladi, avtomatik qayta ishlanadi va keyin saqlanmaydi. Kattaroq fayllar o'z brauzeringizda qayta ishlanadi va hech qayerga yuklanmaydi. Fayllaringizni hech kim ko'rmaydi."
           },
           {
             "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?",
@@ -2563,7 +2565,7 @@
         "items": [
           {
             "title": "Maxfiy va xavfsiz",
-            "text": "Har bir yuklash shifrlangan (SSL) ulanish orqali o'tadi va bir necha soat ichida avtomatik o'chiriladi. Fayllaringizni hech kim ko'rib chiqmaydi."
+            "text": "Fayllar shifrlangan (SSL) ulanish orqali avtomatik qayta ishlanadi va keyin saqlanmaydi. Ularni hech kim ko'rmaydi."
           },
           {
             "title": "Tez va aniq",
@@ -2620,8 +2622,8 @@
             "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
-            "title": "Fayllaringiz o'chiriladi",
-            "text": "Yuklangan fayllar uzatish vaqtida shifrlanadi va bir necha soat ichida serverlarimizdan avtomatik o'chiriladi."
+            "title": "Fayllaringiz saqlanmaydi",
+            "text": "Taxminan 4 MB gacha fayllar serverimiz xotirasida qayta ishlanadi va keyin saqlanmaydi. Kattaroq fayllar o'z brauzeringizda qayta ishlanadi va hech qayerga yuklanmaydi."
           }
         ]
       }
@@ -2657,7 +2659,7 @@
           },
           {
             "title": "Yuklab olish",
-            "text": "Faqat o'sha sahifalardan iborat yangi PDF darhol yuklab olishga tayyor bo'ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan o'chirib tashlanadi."
+            "text": "Faqat o'sha sahifalardan iborat yangi PDF darhol yuklab olishga tayyor bo'ladi. Fayllaringiz nusxasini saqlamaymiz."
           }
         ]
       },
@@ -2678,7 +2680,7 @@
           },
           {
             "q": "Fayllarim xavfsiz va maxfiymi?",
-            "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o'chirib tashlanadi."
+            "a": "Ha. Taxminan 4 MB gacha fayllar shifrlangan (SSL) ulanish orqali yuboriladi, avtomatik qayta ishlanadi va keyin saqlanmaydi. Kattaroq fayllar o'z brauzeringizda qayta ishlanadi va hech qayerga yuklanmaydi. Fayllaringizni hech kim ko'rmaydi."
           },
           {
             "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?",
@@ -2708,7 +2710,7 @@
         "items": [
           {
             "title": "Maxfiy va xavfsiz",
-            "text": "Har bir yuklash shifrlangan (SSL) ulanish orqali o'tadi va bir necha soat ichida avtomatik o'chiriladi. Fayllaringizni hech kim ko'rib chiqmaydi."
+            "text": "Fayllar shifrlangan (SSL) ulanish orqali avtomatik qayta ishlanadi va keyin saqlanmaydi. Ularni hech kim ko'rmaydi."
           },
           {
             "title": "Tez va aniq",
@@ -2765,8 +2767,8 @@
             "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
-            "title": "Fayllaringiz o'chiriladi",
-            "text": "Yuklangan fayllar uzatish vaqtida shifrlanadi va bir necha soat ichida serverlarimizdan avtomatik o'chiriladi."
+            "title": "Fayllaringiz saqlanmaydi",
+            "text": "Taxminan 4 MB gacha fayllar serverimiz xotirasida qayta ishlanadi va keyin saqlanmaydi. Kattaroq fayllar o'z brauzeringizda qayta ishlanadi va hech qayerga yuklanmaydi."
           }
         ]
       }
@@ -2802,7 +2804,7 @@
           },
           {
             "title": "Yuklab olish",
-            "text": "Suv belgili PDF faylingiz darhol yuklab olishga tayyor bo'ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan o'chirib tashlanadi."
+            "text": "Suv belgili PDF faylingiz darhol yuklab olishga tayyor bo'ladi. Fayllaringiz nusxasini saqlamaymiz."
           }
         ]
       },
@@ -2823,7 +2825,7 @@
           },
           {
             "q": "Fayllarim xavfsiz va maxfiymi?",
-            "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o'chirib tashlanadi."
+            "a": "Ha. Taxminan 4 MB gacha fayllar shifrlangan (SSL) ulanish orqali yuboriladi, avtomatik qayta ishlanadi va keyin saqlanmaydi. Kattaroq fayllar o'z brauzeringizda qayta ishlanadi va hech qayerga yuklanmaydi. Fayllaringizni hech kim ko'rmaydi."
           },
           {
             "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?",
@@ -2857,7 +2859,7 @@
         "items": [
           {
             "title": "Maxfiy va xavfsiz",
-            "text": "Har bir yuklash shifrlangan (SSL) ulanish orqali o'tadi va bir necha soat ichida avtomatik o'chiriladi. Fayllaringizni hech kim ko'rib chiqmaydi."
+            "text": "Fayllar shifrlangan (SSL) ulanish orqali avtomatik qayta ishlanadi va keyin saqlanmaydi. Ularni hech kim ko'rmaydi."
           },
           {
             "title": "Tez va aniq",
@@ -2914,8 +2916,8 @@
             "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
-            "title": "Fayllaringiz o'chiriladi",
-            "text": "Yuklangan fayllar uzatish vaqtida shifrlanadi va bir necha soat ichida serverlarimizdan avtomatik o'chiriladi."
+            "title": "Fayllaringiz saqlanmaydi",
+            "text": "Taxminan 4 MB gacha fayllar serverimiz xotirasida qayta ishlanadi va keyin saqlanmaydi. Kattaroq fayllar o'z brauzeringizda qayta ishlanadi va hech qayerga yuklanmaydi."
           }
         ]
       }
@@ -2950,7 +2952,7 @@
           },
           {
             "title": "Yuklab olish",
-            "text": "Raqamlangan PDF faylingiz darhol yuklab olishga tayyor bo'ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan o'chirib tashlanadi."
+            "text": "Raqamlangan PDF faylingiz darhol yuklab olishga tayyor bo'ladi. Fayllaringiz nusxasini saqlamaymiz."
           }
         ]
       },
@@ -2971,7 +2973,7 @@
           },
           {
             "q": "Fayllarim xavfsiz va maxfiymi?",
-            "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o'chirib tashlanadi."
+            "a": "Ha. Taxminan 4 MB gacha fayllar shifrlangan (SSL) ulanish orqali yuboriladi, avtomatik qayta ishlanadi va keyin saqlanmaydi. Kattaroq fayllar o'z brauzeringizda qayta ishlanadi va hech qayerga yuklanmaydi. Fayllaringizni hech kim ko'rmaydi."
           },
           {
             "q": "U Windows, Mac va mobil qurilmalarda ishlaydimi?",
@@ -3005,7 +3007,7 @@
         "items": [
           {
             "title": "Maxfiy va xavfsiz",
-            "text": "Har bir yuklash shifrlangan (SSL) ulanish orqali o'tadi va bir necha soat ichida avtomatik o'chiriladi. Fayllaringizni hech kim ko'rib chiqmaydi."
+            "text": "Fayllar shifrlangan (SSL) ulanish orqali avtomatik qayta ishlanadi va keyin saqlanmaydi. Ularni hech kim ko'rmaydi."
           },
           {
             "title": "Tez va aniq",
@@ -3062,8 +3064,8 @@
             "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
-            "title": "Fayllaringiz o'chiriladi",
-            "text": "Yuklangan fayllar uzatish vaqtida shifrlanadi va bir necha soat ichida serverlarimizdan avtomatik o'chiriladi."
+            "title": "Fayllaringiz saqlanmaydi",
+            "text": "Taxminan 4 MB gacha fayllar serverimiz xotirasida qayta ishlanadi va keyin saqlanmaydi. Kattaroq fayllar o'z brauzeringizda qayta ishlanadi va hech qayerga yuklanmaydi."
           }
         ]
       }
@@ -3145,7 +3147,7 @@
         "items": [
           {
             "title": "Maxfiy va xavfsiz",
-            "text": "Har bir yuklash shifrlangan (SSL) ulanish orqali o'tadi va bir necha soat ichida avtomatik o'chiriladi. Fayllaringizni hech kim ko'rib chiqmaydi."
+            "text": "Fayllar shifrlangan (SSL) ulanish orqali avtomatik qayta ishlanadi va keyin saqlanmaydi. Ularni hech kim ko'rmaydi."
           },
           {
             "title": "Tez va aniq",
@@ -3206,8 +3208,8 @@
             "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
-            "title": "Fayllaringiz o'chiriladi",
-            "text": "Yuklangan fayllar uzatish vaqtida shifrlanadi va bir necha soat ichida serverlarimizdan avtomatik o'chiriladi."
+            "title": "Fayllaringiz saqlanmaydi",
+            "text": "Taxminan 4 MB gacha fayllar serverimiz xotirasida qayta ishlanadi va keyin saqlanmaydi. Kattaroq fayllar o'z brauzeringizda qayta ishlanadi va hech qayerga yuklanmaydi."
           }
         ]
       }
@@ -3289,7 +3291,7 @@
         "items": [
           {
             "title": "Maxfiy va xavfsiz",
-            "text": "Har bir yuklash shifrlangan (SSL) ulanish orqali o'tadi va bir necha soat ichida avtomatik o'chiriladi. Fayllaringizni hech kim ko'rib chiqmaydi."
+            "text": "Fayllar shifrlangan (SSL) ulanish orqali avtomatik qayta ishlanadi va keyin saqlanmaydi. Ularni hech kim ko'rmaydi."
           },
           {
             "title": "Tez va aniq",
@@ -3350,8 +3352,8 @@
             "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
-            "title": "Fayllaringiz o'chiriladi",
-            "text": "Yuklangan fayllar uzatish vaqtida shifrlanadi va bir necha soat ichida serverlarimizdan avtomatik o'chiriladi."
+            "title": "Fayllaringiz saqlanmaydi",
+            "text": "Taxminan 4 MB gacha fayllar serverimiz xotirasida qayta ishlanadi va keyin saqlanmaydi. Kattaroq fayllar o'z brauzeringizda qayta ishlanadi va hech qayerga yuklanmaydi."
           }
         ]
       }
@@ -3433,7 +3435,7 @@
         "items": [
           {
             "title": "Maxfiy va xavfsiz",
-            "text": "Har bir yuklash shifrlangan (SSL) ulanish orqali o'tadi va bir necha soat ichida avtomatik o'chiriladi. Fayllaringizni hech kim ko'rib chiqmaydi."
+            "text": "Fayllar shifrlangan (SSL) ulanish orqali avtomatik qayta ishlanadi va keyin saqlanmaydi. Ularni hech kim ko'rmaydi."
           },
           {
             "title": "Tez va aniq",
@@ -3494,8 +3496,8 @@
             "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
-            "title": "Fayllaringiz o'chiriladi",
-            "text": "Yuklangan fayllar uzatish vaqtida shifrlanadi va bir necha soat ichida serverlarimizdan avtomatik o'chiriladi."
+            "title": "Fayllaringiz saqlanmaydi",
+            "text": "Taxminan 4 MB gacha fayllar serverimiz xotirasida qayta ishlanadi va keyin saqlanmaydi. Kattaroq fayllar o'z brauzeringizda qayta ishlanadi va hech qayerga yuklanmaydi."
           }
         ]
       }
@@ -3578,7 +3580,7 @@
         "items": [
           {
             "title": "Maxfiy va xavfsiz",
-            "text": "Har bir yuklash shifrlangan (SSL) ulanish orqali o'tadi va bir necha soat ichida avtomatik o'chiriladi. Fayllaringizni hech kim ko'rib chiqmaydi."
+            "text": "Fayllar shifrlangan (SSL) ulanish orqali avtomatik qayta ishlanadi va keyin saqlanmaydi. Ularni hech kim ko'rmaydi."
           },
           {
             "title": "Tez va aniq",
@@ -3639,8 +3641,8 @@
             "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
-            "title": "Fayllaringiz o'chiriladi",
-            "text": "Yuklangan fayllar uzatish vaqtida shifrlanadi va bir necha soat ichida serverlarimizdan avtomatik o'chiriladi."
+            "title": "Fayllaringiz saqlanmaydi",
+            "text": "Taxminan 4 MB gacha fayllar serverimiz xotirasida qayta ishlanadi va keyin saqlanmaydi. Kattaroq fayllar o'z brauzeringizda qayta ishlanadi va hech qayerga yuklanmaydi."
           }
         ]
       }
@@ -3723,7 +3725,7 @@
         "items": [
           {
             "title": "Maxfiy va xavfsiz",
-            "text": "Har bir yuklash shifrlangan (SSL) ulanish orqali o'tadi va bir necha soat ichida avtomatik o'chiriladi. Fayllaringizni hech kim ko'rib chiqmaydi."
+            "text": "Fayllar shifrlangan (SSL) ulanish orqali avtomatik qayta ishlanadi va keyin saqlanmaydi. Ularni hech kim ko'rmaydi."
           },
           {
             "title": "Tez va aniq",
@@ -3784,8 +3786,8 @@
             "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
-            "title": "Fayllaringiz o'chiriladi",
-            "text": "Yuklangan fayllar uzatish vaqtida shifrlanadi va bir necha soat ichida serverlarimizdan avtomatik o'chiriladi."
+            "title": "Fayllaringiz saqlanmaydi",
+            "text": "Taxminan 4 MB gacha fayllar serverimiz xotirasida qayta ishlanadi va keyin saqlanmaydi. Kattaroq fayllar o'z brauzeringizda qayta ishlanadi va hech qayerga yuklanmaydi."
           }
         ]
       }
@@ -3821,7 +3823,7 @@
           },
           {
             "title": "Yuklab olish",
-            "text": "Kichikroq PDF fayl darhol yuklab olishga tayyor bo'ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan o'chirib tashlanadi."
+            "text": "Kichikroq PDF fayl darhol yuklab olishga tayyor bo'ladi. Fayllaringiz nusxasini saqlamaymiz."
           }
         ]
       },
@@ -3841,8 +3843,8 @@
             "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
-            "title": "Fayllaringiz o'chiriladi",
-            "text": "Yuklangan fayllar uzatish vaqtida shifrlanadi va bir necha soat ichida serverlarimizdan avtomatik o'chiriladi."
+            "title": "Fayllaringiz saqlanmaydi",
+            "text": "Taxminan 4 MB gacha fayllar serverimiz xotirasida qayta ishlanadi va keyin saqlanmaydi. Kattaroq fayllar o'z brauzeringizda qayta ishlanadi va hech qayerga yuklanmaydi."
           }
         ]
       },
@@ -3871,7 +3873,7 @@
           },
           {
             "q": "Fayllarim xavfsiz va maxfiymi?",
-            "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o'chirib tashlanadi."
+            "a": "Ha. Taxminan 4 MB gacha fayllar shifrlangan (SSL) ulanish orqali yuboriladi, avtomatik qayta ishlanadi va keyin saqlanmaydi. Kattaroq fayllar o'z brauzeringizda qayta ishlanadi va hech qayerga yuklanmaydi. Fayllaringizni hech kim ko'rmaydi."
           },
           {
             "q": "Fayl hajmi chegarasi bormi?",
@@ -3915,7 +3917,7 @@
           },
           {
             "title": "Yuklab olish",
-            "text": "Kichikroq PDF fayl darhol yuklab olishga tayyor bo'ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan o'chirib tashlanadi."
+            "text": "Kichikroq PDF fayl darhol yuklab olishga tayyor bo'ladi. Fayllaringiz nusxasini saqlamaymiz."
           }
         ]
       },
@@ -3935,8 +3937,8 @@
             "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
-            "title": "Fayllaringiz o'chiriladi",
-            "text": "Yuklangan fayllar uzatish vaqtida shifrlanadi va bir necha soat ichida serverlarimizdan avtomatik o'chiriladi."
+            "title": "Fayllaringiz saqlanmaydi",
+            "text": "Taxminan 4 MB gacha fayllar serverimiz xotirasida qayta ishlanadi va keyin saqlanmaydi. Kattaroq fayllar o'z brauzeringizda qayta ishlanadi va hech qayerga yuklanmaydi."
           }
         ]
       },
@@ -3965,7 +3967,7 @@
           },
           {
             "q": "Fayllarim xavfsiz va maxfiymi?",
-            "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o'chirib tashlanadi."
+            "a": "Ha. Taxminan 4 MB gacha fayllar shifrlangan (SSL) ulanish orqali yuboriladi, avtomatik qayta ishlanadi va keyin saqlanmaydi. Kattaroq fayllar o'z brauzeringizda qayta ishlanadi va hech qayerga yuklanmaydi. Fayllaringizni hech kim ko'rmaydi."
           },
           {
             "q": "Fayl hajmi chegarasi bormi?",
@@ -4009,7 +4011,7 @@
           },
           {
             "title": "Yuklab olish",
-            "text": "Kichikroq PDF fayl darhol yuklab olishga tayyor bo'ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan o'chirib tashlanadi."
+            "text": "Kichikroq PDF fayl darhol yuklab olishga tayyor bo'ladi. Fayllaringiz nusxasini saqlamaymiz."
           }
         ]
       },
@@ -4029,8 +4031,8 @@
             "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
-            "title": "Fayllaringiz o'chiriladi",
-            "text": "Yuklangan fayllar uzatish vaqtida shifrlanadi va bir necha soat ichida serverlarimizdan avtomatik o'chiriladi."
+            "title": "Fayllaringiz saqlanmaydi",
+            "text": "Taxminan 4 MB gacha fayllar serverimiz xotirasida qayta ishlanadi va keyin saqlanmaydi. Kattaroq fayllar o'z brauzeringizda qayta ishlanadi va hech qayerga yuklanmaydi."
           }
         ]
       },
@@ -4059,7 +4061,7 @@
           },
           {
             "q": "Fayllarim xavfsiz va maxfiymi?",
-            "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o'chirib tashlanadi."
+            "a": "Ha. Taxminan 4 MB gacha fayllar shifrlangan (SSL) ulanish orqali yuboriladi, avtomatik qayta ishlanadi va keyin saqlanmaydi. Kattaroq fayllar o'z brauzeringizda qayta ishlanadi va hech qayerga yuklanmaydi. Fayllaringizni hech kim ko'rmaydi."
           },
           {
             "q": "Fayl hajmi chegarasi bormi?",
@@ -4103,7 +4105,7 @@
           },
           {
             "title": "Yuklab olish",
-            "text": "Kichikroq PDF fayl darhol yuklab olishga tayyor bo'ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan o'chirib tashlanadi."
+            "text": "Kichikroq PDF fayl darhol yuklab olishga tayyor bo'ladi. Fayllaringiz nusxasini saqlamaymiz."
           }
         ]
       },
@@ -4123,8 +4125,8 @@
             "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
-            "title": "Fayllaringiz o'chiriladi",
-            "text": "Yuklangan fayllar uzatish vaqtida shifrlanadi va bir necha soat ichida serverlarimizdan avtomatik o'chiriladi."
+            "title": "Fayllaringiz saqlanmaydi",
+            "text": "Taxminan 4 MB gacha fayllar serverimiz xotirasida qayta ishlanadi va keyin saqlanmaydi. Kattaroq fayllar o'z brauzeringizda qayta ishlanadi va hech qayerga yuklanmaydi."
           }
         ]
       },
@@ -4153,7 +4155,7 @@
           },
           {
             "q": "Fayllarim xavfsiz va maxfiymi?",
-            "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o'chirib tashlanadi."
+            "a": "Ha. Taxminan 4 MB gacha fayllar shifrlangan (SSL) ulanish orqali yuboriladi, avtomatik qayta ishlanadi va keyin saqlanmaydi. Kattaroq fayllar o'z brauzeringizda qayta ishlanadi va hech qayerga yuklanmaydi. Fayllaringizni hech kim ko'rmaydi."
           },
           {
             "q": "Fayl hajmi chegarasi bormi?",
@@ -4197,7 +4199,7 @@
           },
           {
             "title": "Yuklab olish",
-            "text": "Kichikroq PDF fayl darhol yuklab olishga tayyor bo'ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan o'chirib tashlanadi."
+            "text": "Kichikroq PDF fayl darhol yuklab olishga tayyor bo'ladi. Fayllaringiz nusxasini saqlamaymiz."
           }
         ]
       },
@@ -4217,8 +4219,8 @@
             "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
-            "title": "Fayllaringiz o'chiriladi",
-            "text": "Yuklangan fayllar uzatish vaqtida shifrlanadi va bir necha soat ichida serverlarimizdan avtomatik o'chiriladi."
+            "title": "Fayllaringiz saqlanmaydi",
+            "text": "Taxminan 4 MB gacha fayllar serverimiz xotirasida qayta ishlanadi va keyin saqlanmaydi. Kattaroq fayllar o'z brauzeringizda qayta ishlanadi va hech qayerga yuklanmaydi."
           }
         ]
       },
@@ -4247,7 +4249,7 @@
           },
           {
             "q": "Fayllarim xavfsiz va maxfiymi?",
-            "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o'chirib tashlanadi."
+            "a": "Ha. Taxminan 4 MB gacha fayllar shifrlangan (SSL) ulanish orqali yuboriladi, avtomatik qayta ishlanadi va keyin saqlanmaydi. Kattaroq fayllar o'z brauzeringizda qayta ishlanadi va hech qayerga yuklanmaydi. Fayllaringizni hech kim ko'rmaydi."
           },
           {
             "q": "Fayl hajmi chegarasi bormi?",
@@ -4291,7 +4293,7 @@
           },
           {
             "title": "Yuklab olish",
-            "text": "Kichikroq PDF fayl darhol yuklab olishga tayyor bo'ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan o'chirib tashlanadi."
+            "text": "Kichikroq PDF fayl darhol yuklab olishga tayyor bo'ladi. Fayllaringiz nusxasini saqlamaymiz."
           }
         ]
       },
@@ -4311,8 +4313,8 @@
             "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
-            "title": "Fayllaringiz o'chiriladi",
-            "text": "Yuklangan fayllar uzatish vaqtida shifrlanadi va bir necha soat ichida serverlarimizdan avtomatik o'chiriladi."
+            "title": "Fayllaringiz saqlanmaydi",
+            "text": "Taxminan 4 MB gacha fayllar serverimiz xotirasida qayta ishlanadi va keyin saqlanmaydi. Kattaroq fayllar o'z brauzeringizda qayta ishlanadi va hech qayerga yuklanmaydi."
           }
         ]
       },
@@ -4341,7 +4343,7 @@
           },
           {
             "q": "Fayllarim xavfsiz va maxfiymi?",
-            "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o'chirib tashlanadi."
+            "a": "Ha. Taxminan 4 MB gacha fayllar shifrlangan (SSL) ulanish orqali yuboriladi, avtomatik qayta ishlanadi va keyin saqlanmaydi. Kattaroq fayllar o'z brauzeringizda qayta ishlanadi va hech qayerga yuklanmaydi. Fayllaringizni hech kim ko'rmaydi."
           },
           {
             "q": "Fayl hajmi chegarasi bormi?",
@@ -4385,7 +4387,7 @@
           },
           {
             "title": "Yuklab olish",
-            "text": "Kichikroq PDF fayl darhol yuklab olishga tayyor bo'ladi. Yuklab olish yakunlangach, siz yuklagan har qanday qolgan fayllar serverimizdan o'chirib tashlanadi."
+            "text": "Kichikroq PDF fayl darhol yuklab olishga tayyor bo'ladi. Fayllaringiz nusxasini saqlamaymiz."
           }
         ]
       },
@@ -4405,8 +4407,8 @@
             "text": "Har bir fayl 20 MB gacha bo'lishi mumkin. Bir nechta PDF'ni birlashtirganda umumiy hajm 40 MB gacha bo'lishi mumkin."
           },
           {
-            "title": "Fayllaringiz o'chiriladi",
-            "text": "Yuklangan fayllar uzatish vaqtida shifrlanadi va bir necha soat ichida serverlarimizdan avtomatik o'chiriladi."
+            "title": "Fayllaringiz saqlanmaydi",
+            "text": "Taxminan 4 MB gacha fayllar serverimiz xotirasida qayta ishlanadi va keyin saqlanmaydi. Kattaroq fayllar o'z brauzeringizda qayta ishlanadi va hech qayerga yuklanmaydi."
           }
         ]
       },
@@ -4435,7 +4437,7 @@
           },
           {
             "q": "Fayllarim xavfsiz va maxfiymi?",
-            "a": "Faylingiz shifrlangan (SSL) ulanish orqali yuboriladi va hech kim tekshirmasdan avtomatik ravishda qayta ishlanadi. Yuklangan fayllar bir necha soat ichida serverlarimizdan avtomatik ravishda o'chirib tashlanadi."
+            "a": "Ha. Taxminan 4 MB gacha fayllar shifrlangan (SSL) ulanish orqali yuboriladi, avtomatik qayta ishlanadi va keyin saqlanmaydi. Kattaroq fayllar o'z brauzeringizda qayta ishlanadi va hech qayerga yuklanmaydi. Fayllaringizni hech kim ko'rmaydi."
           },
           {
             "q": "Fayl hajmi chegarasi bormi?",
@@ -4447,6 +4449,214 @@
           }
         ]
       }
+    },
+    "privacy": {
+      "slug": "privacy",
+      "title": "Maxfiylik siyosati — PDFConvertMe",
+      "metaDescription": "PDFConvertMe fayllaringiz, cookie fayllari, analitika va reklama bilan qanday ishlaydi hamda sizda qanday tanlov bor.",
+      "h1": "Maxfiylik siyosati",
+      "lastUpdatedLabel": "Oxirgi yangilanish",
+      "sections": [
+        {
+          "heading": "1. Kirish",
+          "body": [
+            "Ushbu Maxfiylik siyosati siz ushbu saytdan va uning fayl aylantirish xizmatlaridan («Xizmat») foydalanganingizda shaxsiy ma'lumotlaringizni qanday to'plashimiz, ishlatishimiz va himoya qilishimizni tushuntiradi. Biz maxfiyligingizni himoya qilish va ma'lumotlaringizga mas'uliyat bilan yondashishga majburmiz."
+          ]
+        },
+        {
+          "heading": "2. Biz kimmiz",
+          "body": [
+            "Xizmat ma'lumotlar operatori bo'lgan XYZ Lab Pte. Ltd. (xyzlab.com) tomonidan boshqariladi. Ro'yxatdan o'tgan manzili: 160 Robinson Road, #14-04, Singapore Business Federation Center, Singapore 068914."
+          ]
+        },
+        {
+          "heading": "3. Biz to'playdigan ma'lumotlar",
+          "body": [
+            "<strong>Siz aylantiradigan fayllar.</strong> Siz tanlagan fayllar, ularning nomlari va vositaga yozganlaringiz, masalan parol, sahifa raqamlari yoki suv belgisi matni.",
+            "<strong>Texnik ma'lumotlar.</strong> Xosting provayderimiz so'rovning odatiy ma'lumotlarini avtomatik oladi: IP manzilingiz, brauzer turi, so'ralgan sahifa yoki manzil va so'rov vaqti. Sahifa raqamlari yoki suv belgisi matnini yozsangiz, ular so'ralgan manzilning bir qismi bo'lishi mumkin. Parollar bo'lmaydi.",
+            "<strong>Foydalanish ma'lumotlari.</strong> Xizmatdan qanday foydalanilishini tushunish uchun Google Tag Manager va Google Analytics'dan foydalanamiz: masalan, qaysi vositalar ochiladi, faylning turi va hajmi, natija yuklab olindimi. Fayllaringiz mazmunini ham, nomlarini ham Google'ga yubormaymiz.",
+            "<strong>Reklama ma'lumotlari.</strong> Google va uning hamkorlari reklama ko'rsatish va uni o'lchash uchun ma'lumot to'playdi. 7-bo'limga qarang.",
+            "Hisob kerak emas va vositalardan foydalanish uchun ismingiz yoki elektron pochtangizni so'ramaymiz."
+          ]
+        },
+        {
+          "heading": "4. Ma'lumotlaringizdan qanday foydalanamiz",
+          "body": [
+            "Fayllaringizdan faqat siz so'ragan vazifani bajarish uchun foydalanamiz. Ulardan reklama, analitika yoki sun'iy intellektni o'rgatish uchun foydalanmaymiz. Texnik va foydalanish ma'lumotlaridan Xizmatni yuritish, himoya qilish va yaxshilash hamda qonun talablarini bajarish uchun foydalanamiz. Reklama Xizmatni moliyalashtiradi, shu sababli u bepul bo'lib qoladi.",
+            "Agar siz Yevropa iqtisodiy hududi, Buyuk Britaniya yoki Shveysariyada bo'lsangiz, quyidagi huquqiy asoslarga tayanamiz: fayllaringiz uchun — so'ralgan xizmatni ko'rsatish; texnik ma'lumotlar uchun — xavfsiz va ishlaydigan saytdan qonuniy manfaatimiz; analitika va reklama cookie fayllari uchun — sizning roziligingiz."
+          ]
+        },
+        {
+          "heading": "5. Fayllarni qayta ishlash va saqlash",
+          "body": [
+            "<strong>Kichikroq fayllar</strong> (taxminan 4 MB gacha) serverimizga shifrlangan ulanish orqali yuboriladi. Ular faqat qayta ishlanayotganda xotirada turadi va omborimizda saqlanmaydi. Natija sizga yuborilgach, faylni ham, natijani ham saqlamaymiz.",
+            "<strong>Kattaroq fayllar</strong> o'z brauzeringizda qayta ishlanadi va serverimizga yuklanmaydi.",
+            "<strong>Bosh sahifada tanlangan fayllar</strong> siz tanlagan vosita ularni ochishi uchun qurilmangizdagi brauzer xotirasida vaqtincha saqlanadi. Vosita ochilganda nusxa o'chiriladi. Hech qanday vositani ochmasangiz, u boshqa fayl tanlaguningizcha yoki brauzer ma'lumotlarini tozalaguningizcha qurilmangizda qoladi.",
+            "Qayta ishlash avtomatik. Xodimlarimiz fayllaringizni ko'rib chiqmaydi."
+          ]
+        },
+        {
+          "heading": "6. Cookie fayllari va shunga o'xshash texnologiyalar",
+          "body": [
+            "Vositalarimiz ishlashi uchun cookie fayllari kerak emas. Ushbu saytda cookie fayllari va shunga o'xshash texnologiyalar quyidagilar uchun ishlatiladi:",
+            [
+              "<strong>Analitika:</strong> Google Analytics cookie fayllari tashriflarni sanash va qaysi vositalar ishlatilishini ko'rishga yordam beradi.",
+              "<strong>Reklama:</strong> Google va uning hamkorlari cookie fayllaridan reklama ko'rsatish, uning takrorlanishini cheklash, o'lchash va firibgarlikning oldini olish uchun foydalanadi."
+            ],
+            "Agar siz Yevropa iqtisodiy hududi, Buyuk Britaniya yoki Shveysariyada bo'lsangiz, bu cookie fayllari faqat siz rozilik bergan bo'lsangiz ishlatiladi. Rozilik bergan bo'lsangiz, uni istalgan vaqtda ushbu saytdagi maxfiylik va cookie sozlamalari havolasi orqali o'zgartirishingiz yoki bekor qilishingiz mumkin.",
+            "Cookie fayllarini brauzer sozlamalarida bloklash yoki o'chirish ham mumkin. Vositalar ishlashda davom etadi."
+          ]
+        },
+        {
+          "heading": "7. Reklama",
+          "body": [
+            "Biz Google AdSense orqali reklama ko'rsatamiz. Google va boshqa uchinchi tomon yetkazib beruvchilari ushbu yoki boshqa saytlarga oldingi tashriflaringiz asosida reklama ko'rsatish uchun cookie fayllaridan foydalanadi. Reklama cookie fayllari Google va uning hamkorlariga ushbu saytga va internetdagi boshqa saytlarga tashriflaringiz asosida reklama ko'rsatish imkonini beradi.",
+            "Google'ning moslashtirilgan reklamasini <a href=\"https://adssettings.google.com\" target=\"_blank\" rel=\"noopener\">Google reklama sozlamalarida</a> o'chirib qo'yishingiz mumkin. Ayrim boshqa yetkazib beruvchilarning moslashtirilgan reklamasidan <a href=\"https://www.aboutads.info/choices\" target=\"_blank\" rel=\"noopener\">aboutads.info</a> saytida yoki Yevropada <a href=\"https://www.youronlinechoices.eu\" target=\"_blank\" rel=\"noopener\">youronlinechoices.eu</a> saytida voz kechishingiz mumkin. Reklama baribir ko'rinadi, lekin u sizga kamroq mos bo'ladi.",
+            "Batafsil: <a href=\"https://policies.google.com/technologies/partner-sites\" target=\"_blank\" rel=\"noopener\">Google o'z xizmatlaridan foydalanadigan saytlar ma'lumotlarini qanday ishlatadi</a>."
+          ]
+        },
+        {
+          "heading": "8. Ma'lumotlar xavfsizligi",
+          "body": [
+            "Ma'lumotlaringizni uzatish vaqtida himoya qilish uchun SSL/TLS shifrlashi kabi sohada qabul qilingan xavfsizlik choralarini qo'llaymiz. Biroq hech bir uzatish yoki saqlash usuli to'liq xavfsiz emas va biz mutlaq xavfsizlikni kafolatlay olmaymiz."
+          ]
+        },
+        {
+          "heading": "9. Ma'lumotlaringizni ulashish",
+          "body": [
+            "Fayllaringizni yoki ularning mazmunini sotmaymiz, ijaraga bermaymiz va reklama beruvchilar bilan ulashmaymiz. Ma'lumotlarni faqat quyidagilar bilan ulashamiz:",
+            [
+              "saytni joylashtiradigan va serverdagi vositalarni ishga tushiradigan <strong>Vercel</strong>;",
+              "3, 6 va 7-bo'limlarda tavsiflanganidek, analitika va reklama xizmatlarini ko'rsatadigan <strong>Google</strong>;",
+              "qonun talab qilganda davlat organlari."
+            ],
+            "Ayrim qonunlarga ko'ra, jumladan AQShning ba'zi shtatlarida, reklama hamkorlariga cookie fayllaridan foydalanishga ruxsat berish shaxsiy ma'lumotlarni «sotish» yoki «ulashish» deb hisoblanishi mumkin. 6 va 7-bo'limlardagi imkoniyatlar orqali bundan voz kechishingiz mumkin."
+          ]
+        },
+        {
+          "heading": "10. Ma'lumotlarni xalqaro uzatish",
+          "body": [
+            "Biz Singapurda joylashganmiz. Xosting, analitika va reklama provayderlarimiz ma'lumotlarni AQSh va boshqa mamlakatlarda qayta ishlashi mumkin. Ma'lumotlarni xalqaro uzatganda, ular amaldagi qonunlarga muvofiq himoyalanishi uchun choralar ko'ramiz."
+          ]
+        },
+        {
+          "heading": "11. Ma'lumotlarni qancha saqlaymiz",
+          "body": [
+            [
+              "<strong>Fayllaringiz:</strong> 5-bo'limda tavsiflanganidek, qayta ishlangandan keyin saqlanmaydi.",
+              "<strong>Xosting jurnallari:</strong> xosting provayderimiz belgilagan qisqa muddat davomida saqlanadi.",
+              "<strong>Analitika ma'lumotlari:</strong> ko'pi bilan 14 oy saqlanadi.",
+              "<strong>Reklama cookie fayllari:</strong> Google va uning hamkorlari belgilagan muddatlarda saqlanadi."
+            ]
+          ]
+        },
+        {
+          "heading": "12. Huquqlaringiz",
+          "body": [
+            "Joylashuvingizga qarab, shaxsiy ma'lumotlaringizga kirish, ularni tuzatish yoki o'chirish, muayyan qayta ishlashga e'tiroz bildirish yoki uni cheklash, ma'lumotlaringiz nusxasini olish va roziligingizni istalgan vaqtda qaytarib olish huquqiga ega bo'lishingiz mumkin. Mahalliy ma'lumotlarni himoya qilish organiga shikoyat qilishingiz ham mumkin. Bu huquqlardan foydalanish uchun quyidagi ma'lumotlar orqali biz bilan bog'laning.",
+            "Fayllaringizni saqlamaganimiz sababli, qayta ishlangandan keyin ularni tiklay olmaymiz va qaytara olmaymiz."
+          ]
+        },
+        {
+          "heading": "13. Bolalar maxfiyligi",
+          "body": [
+            "Xizmat 13 yoshgacha bo'lgan bolalarga mo'ljallanmagan va biz bolalarning shaxsiy ma'lumotlarini ataylab to'plamaymiz. Bola bizga shaxsiy ma'lumot bergan deb hisoblasangiz, uni o'chirishimiz uchun biz bilan bog'laning."
+          ]
+        },
+        {
+          "heading": "14. Ushbu siyosatdagi o'zgarishlar",
+          "body": [
+            "Biz ushbu Maxfiylik siyosatini vaqti-vaqti bilan yangilashimiz mumkin. O'zgarishlar shu sahifada yangi kuchga kirish sanasi bilan e'lon qilinadi."
+          ]
+        },
+        {
+          "heading": "15. Biz bilan bog'lanish",
+          "body": [
+            "Ushbu Maxfiylik siyosati yoki ma'lumotlaringiz bilan qanday ishlashimiz haqida savollaringiz bo'lsa, biz bilan bog'laning: XYZ Lab Pte. Ltd., 160 Robinson Road, #14-04, Singapore Business Federation Center, Singapore 068914 yoki hello@xyzlab.com elektron pochtasi."
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "slug": "terms",
+      "title": "Xizmat shartlari — PDFConvertMe",
+      "metaDescription": "Singapurdagi XYZ Lab Pte. Ltd. boshqaradigan PDFConvertMe bepul onlayn PDF vositalaridan foydalanish shartlari.",
+      "h1": "Xizmat shartlari",
+      "lastUpdatedLabel": "Oxirgi yangilanish",
+      "sections": [
+        {
+          "heading": "1. Shartlarni qabul qilish",
+          "body": [
+            "Ushbu Xizmat shartlari («Shartlar») ushbu saytga va uning fayl aylantirish xizmatlariga («Xizmat») kirish va ulardan foydalanishni tartibga soladi. Xizmatdan foydalanib, Shartlarga rozilik bildirasiz. Biror qismiga rozi bo'lmasangiz, Xizmatdan foydalanmang."
+          ]
+        },
+        {
+          "heading": "2. Biz haqimizda",
+          "body": [
+            "Xizmat XYZ Lab Pte. Ltd. (xyzlab.com) kompaniyasiga tegishli va u tomonidan boshqariladi. Manzil: 160 Robinson Road, #14-04, Singapore Business Federation Center, Singapore 068914 («biz», «bizning»)."
+          ]
+        },
+        {
+          "heading": "3. Xizmatdan foydalanish",
+          "body": [
+            "Xizmat PDF va tegishli fayllarni aylantirish, tahrirlash, siqish, himoyalash va qulfdan chiqarish imkonini beradi. U bepul taqdim etiladi. Yuborgan faylingizni qayta ishlashga qonuniy huquqingiz borligi uchun o'zingiz javobgarsiz."
+          ]
+        },
+        {
+          "heading": "4. Ruxsat etilgan foydalanish",
+          "body": [
+            "Xizmatdan noqonuniy maqsadda foydalanmaslikka hamda boshqalarning huquqlarini buzadigan, zararli dasturi bor yoki amaldagi qonunga zid fayllarni qayta ishlamaslikka rozilik bildirasiz. Xizmat yoki uning tizimlari ishini buzishga, ularni ortiqcha yuklashga yoki ruxsatsiz kirishga urinmaslik kerak."
+          ]
+        },
+        {
+          "heading": "5. Fayllaringiz va kontent",
+          "body": [
+            "Fayllaringizga bo'lgan barcha huquqlar o'zingizda qoladi. Biz ularga egalik da'vo qilmaymiz va ularni faqat so'ralgan vazifani bajarish uchun qayta ishlaymiz. Maxfiylik siyosatida tavsiflanganidek, qayta ishlangandan keyin fayllarni ham, natijalarni ham saqlamaymiz."
+          ]
+        },
+        {
+          "heading": "6. Intellektual mulk",
+          "body": [
+            "Fayllaringizdan tashqari, Xizmat tarkibidagi barcha dastur, dizayn, matn, grafika va boshqa materiallar XYZ Lab Pte. Ltd. kompaniyasiga tegishli yoki litsenziya asosida ishlatiladi va intellektual mulk qonunlari bilan himoyalangan. Oldindan yozma roziligimizsiz ularni nusxalash, o'zgartirish yoki tarqatish mumkin emas."
+          ]
+        },
+        {
+          "heading": "7. Kafolatlardan voz kechish",
+          "body": [
+            "Xizmat aniq yoki nazarda tutilgan hech qanday kafolatsiz «boricha» va «mavjud bo'lganicha» taqdim etiladi. Xizmat uzluksiz yoki xatosiz ishlashiga, natijalar aniq yoki muayyan maqsadga mos bo'lishiga kafolat bermaymiz. Asl fayllaringizni saqlang va natijalarni tekshiring."
+          ]
+        },
+        {
+          "heading": "8. Javobgarlikni cheklash",
+          "body": [
+            "Qonun ruxsat bergan eng yuqori darajada XYZ Lab Pte. Ltd. Xizmatdan foydalanish natijasida yuzaga kelgan bilvosita, tasodifiy, maxsus yoki oqibatli zararlar, shuningdek ma'lumot, foyda yoki biznes yo'qotilishi uchun javobgar emas."
+          ]
+        },
+        {
+          "heading": "9. Maxfiylik",
+          "body": [
+            "Maxfiylik siyosatimiz ma'lumotlaringizni qanday to'plashimiz, ishlatishimiz va himoya qilishimizni tushuntiradi."
+          ]
+        },
+        {
+          "heading": "10. Shartlardagi o'zgarishlar",
+          "body": [
+            "Shartlarni vaqti-vaqti bilan yangilashimiz mumkin. O'zgarishlar shu sahifada yangi sana bilan e'lon qilinadi. O'zgarish kuchga kirgandan keyin Xizmatdan foydalanishda davom etsangiz, yangilangan Shartlarni qabul qilasiz."
+          ]
+        },
+        {
+          "heading": "11. Amaldagi qonun",
+          "body": [
+            "Shartlar Singapur qonunlari bilan tartibga solinadi va mutlaq yurisdiksiya Singapur sudlariga tegishli. Bu mamlakatingiz iste'molchilar huquqlarini himoya qilish qonuni bergan huquqlardan mahrum qilmaydi. Tarjima inglizcha versiyadan farq qilsa, inglizcha versiya qo'llaniladi."
+          ]
+        },
+        {
+          "heading": "12. Biz bilan bog'lanish",
+          "body": [
+            "Shartlar haqida savollaringiz bo'lsa, biz bilan bog'laning: XYZ Lab Pte. Ltd., 160 Robinson Road, #14-04, Singapore Business Federation Center, Singapore 068914 yoki hello@xyzlab.com elektron pochtasi."
+          ]
+        }
+      ]
     }
   }
 }

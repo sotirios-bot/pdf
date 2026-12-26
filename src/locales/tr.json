@@ -49,12 +49,14 @@
     "privacy": "Gizlilik Politikası",
     "terms": "Kullanım Şartları",
     "sitemap": "Site haritası",
-    "toolsHeading": "Araçlar"
+    "toolsHeading": "Araçlar",
+    "property": "Bir {x} projesidir",
+    "madeIn": "Singapur'da ❤️ ile yapıldı"
   },
   "common": {
     "languageLabel": "Dil",
     "relatedTools": "İlgili Araçlar",
-    "trustNote": "🔒 {type} dosyaları SSL üzerinden işlenir ve birkaç saat içinde silinir — kayıt gerekmez",
+    "trustNote": "🔒 {type} dosyaları şifreli bağlantıyla aktarılır ve saklanmaz — kayıt gerekmez",
     "convertAnother": "Başka birini dönüştür",
     "errors": {
       "locked": "Bu PDF parola korumalı. Önce PDF Kilidini Aç aracıyla parolayı kaldırın.",
@@ -308,7 +310,7 @@
           },
           {
             "title": "Sonucu indirin",
-            "text": "Yeni dosyanız saniyeler içinde hazır olur. Yüklenen dosyalar aktarım sırasında şifrelenir ve birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+            "text": "Yeni dosyanız saniyeler içinde hazır olur ve dönüştürdüğünüz hiçbir şeyin kopyasını saklamayız."
           }
         ]
       },
@@ -317,7 +319,7 @@
         "items": [
           {
             "title": "Gizli ve güvenli",
-            "text": "Her yükleme şifreli (SSL) bir bağlantı üzerinden geçer ve birkaç saat içinde otomatik olarak silinir. Dosyalarınızı kimse incelemez."
+            "text": "Dosyalar şifreli (SSL) bir bağlantı üzerinden otomatik olarak işlenir ve sonrasında saklanmaz. Kimse dosyalarınıza bakmaz."
           },
           {
             "title": "Hızlı ve doğru",
@@ -350,7 +352,7 @@
           },
           {
             "q": "Dosyalarım güvenli ve özel mi?",
-            "a": "Dosyanız şifrelenmiş (SSL) bağlantı üzerinden gönderilir ve kimse tarafından gözden geçirilmeden otomatik olarak işlenir. Yüklenen dosyalar birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+            "a": "Evet. Yaklaşık 4 MB'ye kadar dosyalar şifreli (SSL) bir bağlantı üzerinden gönderilir, otomatik olarak işlenir ve sonrasında saklanmaz. Daha büyük dosyalar kendi tarayıcınızda işlenir ve hiç yüklenmez. Dosyalarınıza kimse bakmaz."
           },
           {
             "q": "Bir şey kurmam veya kaydolmam gerekiyor mu?",
@@ -393,7 +395,7 @@
         "errorTooLarge": "Bu dosya çok büyük. Maksimum boyut 20 MB'dir."
       },
       "howTo": {
-        "heading": "Dosyalar PDF'ye ve PDF'den Nasıl Ücretsiz Dönüştürülür",
+        "heading": "PDF Ücretsiz Olarak Excel'e Nasıl Dönüştürülür",
         "steps": [
           {
             "title": "Yükleyin",
@@ -405,7 +407,7 @@
           },
           {
             "title": "İndirin",
-            "text": "Yeni Excel belgeniz hemen indirilmeye hazır olacak. İndirme tamamlandıktan sonra, yüklediğiniz kalan dosyalar sunucumuzdan silinecektir."
+            "text": "Yeni Excel belgeniz hemen indirilmeye hazır olacak. Dosyalarınızın bir kopyasını saklamayız."
           }
         ]
       },
@@ -426,7 +428,7 @@
           },
           {
             "q": "Dosyalarım güvenli ve gizli mi?",
-            "a": "Dosyanız şifreli (SSL) bir bağlantı üzerinden gönderilir ve kimse incelemeden otomatik olarak işlenir. Yüklenen dosyalar birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+            "a": "Evet. Yaklaşık 4 MB'ye kadar dosyalar şifreli (SSL) bir bağlantı üzerinden gönderilir, otomatik olarak işlenir ve sonrasında saklanmaz. Daha büyük dosyalar kendi tarayıcınızda işlenir ve hiç yüklenmez. Dosyalarınıza kimse bakmaz."
           },
           {
             "q": "Taranmış bir PDF'yi dönüştürebilir miyim?",
@@ -468,7 +470,7 @@
         "items": [
           {
             "title": "Gizli ve güvenli",
-            "text": "Her yükleme şifreli (SSL) bir bağlantı üzerinden geçer ve birkaç saat içinde otomatik olarak silinir. Dosyalarınızı kimse incelemez."
+            "text": "Dosyalar şifreli (SSL) bir bağlantı üzerinden otomatik olarak işlenir ve sonrasında saklanmaz. Kimse dosyalarınıza bakmaz."
           },
           {
             "title": "Hızlı ve doğru",
@@ -525,8 +527,8 @@
             "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
-            "title": "Dosyalarınız silinir",
-            "text": "Yüklenen dosyalar aktarım sırasında şifrelenir ve birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+            "title": "Dosyalarınız saklanmaz",
+            "text": "Yaklaşık 4 MB'ye kadar dosyalar sunucumuzun belleğinde işlenir ve sonrasında saklanmaz. Daha büyük dosyalar kendi tarayıcınızda işlenir ve hiç yüklenmez."
           }
         ]
       }
@@ -561,7 +563,7 @@
           },
           {
             "title": "İndirin",
-            "text": "Yeni Word belgeniz hemen indirilmeye hazır olacak. İndirme tamamlandıktan sonra, yüklediğiniz kalan dosyalar sunucumuzdan silinecektir."
+            "text": "Yeni Word belgeniz hemen indirilmeye hazır olacak. Dosyalarınızın bir kopyasını saklamayız."
           }
         ]
       },
@@ -582,7 +584,7 @@
           },
           {
             "q": "Dosyalarım güvenli ve gizli mi?",
-            "a": "Dosyanız şifreli (SSL) bir bağlantı üzerinden gönderilir ve kimse incelemeden otomatik olarak işlenir. Yüklenen dosyalar birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+            "a": "Evet. Yaklaşık 4 MB'ye kadar dosyalar şifreli (SSL) bir bağlantı üzerinden gönderilir, otomatik olarak işlenir ve sonrasında saklanmaz. Daha büyük dosyalar kendi tarayıcınızda işlenir ve hiç yüklenmez. Dosyalarınıza kimse bakmaz."
           },
           {
             "q": "Taranmış bir PDF'yi dönüştürebilir miyim?",
@@ -620,7 +622,7 @@
         "items": [
           {
             "title": "Gizli ve güvenli",
-            "text": "Her yükleme şifreli (SSL) bir bağlantı üzerinden geçer ve birkaç saat içinde otomatik olarak silinir. Dosyalarınızı kimse incelemez."
+            "text": "Dosyalar şifreli (SSL) bir bağlantı üzerinden otomatik olarak işlenir ve sonrasında saklanmaz. Kimse dosyalarınıza bakmaz."
           },
           {
             "title": "Hızlı ve doğru",
@@ -681,8 +683,8 @@
             "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
-            "title": "Dosyalarınız silinir",
-            "text": "Yüklenen dosyalar aktarım sırasında şifrelenir ve birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+            "title": "Dosyalarınız saklanmaz",
+            "text": "Yaklaşık 4 MB'ye kadar dosyalar sunucumuzun belleğinde işlenir ve sonrasında saklanmaz. Daha büyük dosyalar kendi tarayıcınızda işlenir ve hiç yüklenmez."
           }
         ]
       }
@@ -717,7 +719,7 @@
           },
           {
             "title": "İndirin",
-            "text": "Yeni PowerPoint sunumunuz hemen indirilmeye hazır olacak. İndirme tamamlandıktan sonra, yüklediğiniz kalan tüm dosyalar sunucumuzdan silinecektir."
+            "text": "Yeni PowerPoint sunumunuz hemen indirilmeye hazır olacak. Dosyalarınızın bir kopyasını saklamayız."
           }
         ]
       },
@@ -738,7 +740,7 @@
           },
           {
             "q": "Dosyalarım güvenli ve özel mi?",
-            "a": "Dosyanız şifrelenmiş (SSL) bağlantı üzerinden gönderilir ve kimse tarafından gözden geçirilmeden otomatik olarak işlenir. Yüklenen dosyalar birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+            "a": "Evet. Yaklaşık 4 MB'ye kadar dosyalar şifreli (SSL) bir bağlantı üzerinden gönderilir, otomatik olarak işlenir ve sonrasında saklanmaz. Daha büyük dosyalar kendi tarayıcınızda işlenir ve hiç yüklenmez. Dosyalarınıza kimse bakmaz."
           },
           {
             "q": "Taranmış bir PDF dönüştürebilir miyim?",
@@ -776,7 +778,7 @@
         "items": [
           {
             "title": "Gizli ve güvenli",
-            "text": "Her yükleme şifreli (SSL) bir bağlantı üzerinden geçer ve birkaç saat içinde otomatik olarak silinir. Dosyalarınızı kimse incelemez."
+            "text": "Dosyalar şifreli (SSL) bir bağlantı üzerinden otomatik olarak işlenir ve sonrasında saklanmaz. Kimse dosyalarınıza bakmaz."
           },
           {
             "title": "Hızlı ve doğru",
@@ -837,8 +839,8 @@
             "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
-            "title": "Dosyalarınız silinir",
-            "text": "Yüklenen dosyalar aktarım sırasında şifrelenir ve birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+            "title": "Dosyalarınız saklanmaz",
+            "text": "Yaklaşık 4 MB'ye kadar dosyalar sunucumuzun belleğinde işlenir ve sonrasında saklanmaz. Daha büyük dosyalar kendi tarayıcınızda işlenir ve hiç yüklenmez."
           }
         ]
       }
@@ -873,7 +875,7 @@
           },
           {
             "title": "İndirin",
-            "text": "Yeni PDF'iniz hemen indirilmeye hazır olacak. İndirme tamamlandıktan sonra, yüklediğiniz kalan tüm dosyalar sunucumuzdan silinecektir."
+            "text": "Yeni PDF'iniz hemen indirilmeye hazır olacak. Dosyalarınızın bir kopyasını saklamayız."
           }
         ]
       },
@@ -894,7 +896,7 @@
           },
           {
             "q": "Dosyalarım güvenli ve özel mi?",
-            "a": "Dosyanız şifrelenmiş (SSL) bağlantı üzerinden gönderilir ve kimse tarafından gözden geçirilmeden otomatik olarak işlenir. Yüklenen dosyalar birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+            "a": "Evet. Yaklaşık 4 MB'ye kadar dosyalar şifreli (SSL) bir bağlantı üzerinden gönderilir, otomatik olarak işlenir ve sonrasında saklanmaz. Daha büyük dosyalar kendi tarayıcınızda işlenir ve hiç yüklenmez. Dosyalarınıza kimse bakmaz."
           },
           {
             "q": "Windows, Mac ve mobil cihazlarda çalışır mı?",
@@ -928,7 +930,7 @@
         "items": [
           {
             "title": "Gizli ve güvenli",
-            "text": "Her yükleme şifreli (SSL) bir bağlantı üzerinden geçer ve birkaç saat içinde otomatik olarak silinir. Dosyalarınızı kimse incelemez."
+            "text": "Dosyalar şifreli (SSL) bir bağlantı üzerinden otomatik olarak işlenir ve sonrasında saklanmaz. Kimse dosyalarınıza bakmaz."
           },
           {
             "title": "Hızlı ve doğru",
@@ -985,8 +987,8 @@
             "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
-            "title": "Dosyalarınız silinir",
-            "text": "Yüklenen dosyalar aktarım sırasında şifrelenir ve birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+            "title": "Dosyalarınız saklanmaz",
+            "text": "Yaklaşık 4 MB'ye kadar dosyalar sunucumuzun belleğinde işlenir ve sonrasında saklanmaz. Daha büyük dosyalar kendi tarayıcınızda işlenir ve hiç yüklenmez."
           }
         ]
       }
@@ -1021,7 +1023,7 @@
           },
           {
             "title": "İndirin",
-            "text": "Yeni PDF'iniz hemen indirilmeye hazır olacak. İndirme tamamlandıktan sonra, yüklediğiniz kalan tüm dosyalar sunucumuzdan silinecektir."
+            "text": "Yeni PDF'iniz hemen indirilmeye hazır olacak. Dosyalarınızın bir kopyasını saklamayız."
           }
         ]
       },
@@ -1042,7 +1044,7 @@
           },
           {
             "q": "Dosyalarım güvenli ve özel mi?",
-            "a": "Dosyanız şifrelenmiş (SSL) bağlantı üzerinden gönderilir ve kimse tarafından gözden geçirilmeden otomatik olarak işlenir. Yüklenen dosyalar birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+            "a": "Evet. Yaklaşık 4 MB'ye kadar dosyalar şifreli (SSL) bir bağlantı üzerinden gönderilir, otomatik olarak işlenir ve sonrasında saklanmaz. Daha büyük dosyalar kendi tarayıcınızda işlenir ve hiç yüklenmez. Dosyalarınıza kimse bakmaz."
           },
           {
             "q": "Windows, Mac ve mobil cihazlarda çalışır mı?",
@@ -1076,7 +1078,7 @@
         "items": [
           {
             "title": "Gizli ve güvenli",
-            "text": "Her yükleme şifreli (SSL) bir bağlantı üzerinden geçer ve birkaç saat içinde otomatik olarak silinir. Dosyalarınızı kimse incelemez."
+            "text": "Dosyalar şifreli (SSL) bir bağlantı üzerinden otomatik olarak işlenir ve sonrasında saklanmaz. Kimse dosyalarınıza bakmaz."
           },
           {
             "title": "Hızlı ve doğru",
@@ -1133,8 +1135,8 @@
             "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
-            "title": "Dosyalarınız silinir",
-            "text": "Yüklenen dosyalar aktarım sırasında şifrelenir ve birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+            "title": "Dosyalarınız saklanmaz",
+            "text": "Yaklaşık 4 MB'ye kadar dosyalar sunucumuzun belleğinde işlenir ve sonrasında saklanmaz. Daha büyük dosyalar kendi tarayıcınızda işlenir ve hiç yüklenmez."
           }
         ]
       }
@@ -1170,7 +1172,7 @@
           },
           {
             "title": "İndirin",
-            "text": "Birleştirilmiş PDF'iniz hemen indirilmeye hazır olacak. İndirme tamamlandıktan sonra, yüklediğiniz kalan tüm dosyalar sunucumuzdan silinecektir."
+            "text": "Birleştirilmiş PDF'iniz hemen indirilmeye hazır olacak. Dosyalarınızın bir kopyasını saklamayız."
           }
         ]
       },
@@ -1191,7 +1193,7 @@
           },
           {
             "q": "Dosyalarım güvenli ve özel mi?",
-            "a": "Dosyalarınız şifrelenmiş (SSL) bağlantı üzerinden gönderilir ve kimse tarafından gözden geçirilmeden otomatik olarak işlenir. Yüklenen dosyalar birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+            "a": "Evet. Yaklaşık 4 MB'ye kadar dosyalar şifreli (SSL) bir bağlantı üzerinden gönderilir, otomatik olarak işlenir ve sonrasında saklanmaz. Daha büyük dosyalar kendi tarayıcınızda işlenir ve hiç yüklenmez. Dosyalarınıza kimse bakmaz."
           },
           {
             "q": "Windows, Mac ve mobil cihazlarda çalışır mı?",
@@ -1225,7 +1227,7 @@
         "items": [
           {
             "title": "Gizli ve güvenli",
-            "text": "Her yükleme şifreli (SSL) bir bağlantı üzerinden geçer ve birkaç saat içinde otomatik olarak silinir. Dosyalarınızı kimse incelemez."
+            "text": "Dosyalar şifreli (SSL) bir bağlantı üzerinden otomatik olarak işlenir ve sonrasında saklanmaz. Kimse dosyalarınıza bakmaz."
           },
           {
             "title": "Hızlı ve doğru",
@@ -1282,8 +1284,8 @@
             "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
-            "title": "Dosyalarınız silinir",
-            "text": "Yüklenen dosyalar aktarım sırasında şifrelenir ve birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+            "title": "Dosyalarınız saklanmaz",
+            "text": "Yaklaşık 4 MB'ye kadar dosyalar sunucumuzun belleğinde işlenir ve sonrasında saklanmaz. Daha büyük dosyalar kendi tarayıcınızda işlenir ve hiç yüklenmez."
           }
         ]
       }
@@ -1318,7 +1320,7 @@
           },
           {
             "title": "İndirin",
-            "text": "Tek sayfalı PDF'lerin ZIP'i hemen indirilmeye hazır olacak. İndirme tamamlandıktan sonra, yüklediğiniz kalan tüm dosyalar sunucumuzdan silinecektir."
+            "text": "Tek sayfalı PDF'lerin ZIP'i hemen indirilmeye hazır olacak. Dosyalarınızın bir kopyasını saklamayız."
           }
         ]
       },
@@ -1339,7 +1341,7 @@
           },
           {
             "q": "Dosyalarım güvenli ve özel mi?",
-            "a": "Dosyanız şifrelenmiş (SSL) bağlantı üzerinden gönderilir ve kimse tarafından gözden geçirilmeden otomatik olarak işlenir. Yüklenen dosyalar birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+            "a": "Evet. Yaklaşık 4 MB'ye kadar dosyalar şifreli (SSL) bir bağlantı üzerinden gönderilir, otomatik olarak işlenir ve sonrasında saklanmaz. Daha büyük dosyalar kendi tarayıcınızda işlenir ve hiç yüklenmez. Dosyalarınıza kimse bakmaz."
           },
           {
             "q": "Windows, Mac ve mobil cihazlarda çalışır mı?",
@@ -1373,7 +1375,7 @@
         "items": [
           {
             "title": "Gizli ve güvenli",
-            "text": "Her yükleme şifreli (SSL) bir bağlantı üzerinden geçer ve birkaç saat içinde otomatik olarak silinir. Dosyalarınızı kimse incelemez."
+            "text": "Dosyalar şifreli (SSL) bir bağlantı üzerinden otomatik olarak işlenir ve sonrasında saklanmaz. Kimse dosyalarınıza bakmaz."
           },
           {
             "title": "Hızlı ve doğru",
@@ -1430,8 +1432,8 @@
             "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
-            "title": "Dosyalarınız silinir",
-            "text": "Yüklenen dosyalar aktarım sırasında şifrelenir ve birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+            "title": "Dosyalarınız saklanmaz",
+            "text": "Yaklaşık 4 MB'ye kadar dosyalar sunucumuzun belleğinde işlenir ve sonrasında saklanmaz. Daha büyük dosyalar kendi tarayıcınızda işlenir ve hiç yüklenmez."
           }
         ]
       }
@@ -1467,7 +1469,7 @@
           },
           {
             "title": "İndirin",
-            "text": "Bu sayfalar olmadan yeni PDF'iniz hemen indirilmeye hazır olacak. İndirme tamamlandıktan sonra, yüklediğiniz kalan tüm dosyalar sunucumuzdan silinecektir."
+            "text": "Bu sayfalar olmadan yeni PDF'iniz hemen indirilmeye hazır olacak. Dosyalarınızın bir kopyasını saklamayız."
           }
         ]
       },
@@ -1488,7 +1490,7 @@
           },
           {
             "q": "Dosyalarım güvenli ve özel mi?",
-            "a": "Dosyanız şifrelenmiş (SSL) bağlantı üzerinden gönderilir ve kimse tarafından gözden geçirilmeden otomatik olarak işlenir. Yüklenen dosyalar birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+            "a": "Evet. Yaklaşık 4 MB'ye kadar dosyalar şifreli (SSL) bir bağlantı üzerinden gönderilir, otomatik olarak işlenir ve sonrasında saklanmaz. Daha büyük dosyalar kendi tarayıcınızda işlenir ve hiç yüklenmez. Dosyalarınıza kimse bakmaz."
           },
           {
             "q": "Windows, Mac ve mobil cihazlarda çalışıyor mu?",
@@ -1522,7 +1524,7 @@
         "items": [
           {
             "title": "Gizli ve güvenli",
-            "text": "Her yükleme şifreli (SSL) bir bağlantı üzerinden geçer ve birkaç saat içinde otomatik olarak silinir. Dosyalarınızı kimse incelemez."
+            "text": "Dosyalar şifreli (SSL) bir bağlantı üzerinden otomatik olarak işlenir ve sonrasında saklanmaz. Kimse dosyalarınıza bakmaz."
           },
           {
             "title": "Hızlı ve doğru",
@@ -1579,8 +1581,8 @@
             "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
-            "title": "Dosyalarınız silinir",
-            "text": "Yüklenen dosyalar aktarım sırasında şifrelenir ve birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+            "title": "Dosyalarınız saklanmaz",
+            "text": "Yaklaşık 4 MB'ye kadar dosyalar sunucumuzun belleğinde işlenir ve sonrasında saklanmaz. Daha büyük dosyalar kendi tarayıcınızda işlenir ve hiç yüklenmez."
           }
         ]
       }
@@ -1615,7 +1617,7 @@
           },
           {
             "title": "İndirin",
-            "text": "Daha küçük PDF'iniz hemen indirilmeye hazır olacak. İndirme tamamlandıktan sonra, yüklediğiniz kalan tüm dosyalar sunucumuzdan silinecektir."
+            "text": "Daha küçük PDF'iniz hemen indirilmeye hazır olacak. Dosyalarınızın bir kopyasını saklamayız."
           }
         ]
       },
@@ -1636,7 +1638,7 @@
           },
           {
             "q": "Dosyalarım güvenli ve özel mi?",
-            "a": "Dosyanız şifrelenmiş (SSL) bağlantı üzerinden gönderilir ve kimse tarafından gözden geçirilmeden otomatik olarak işlenir. Yüklenen dosyalar birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+            "a": "Evet. Yaklaşık 4 MB'ye kadar dosyalar şifreli (SSL) bir bağlantı üzerinden gönderilir, otomatik olarak işlenir ve sonrasında saklanmaz. Daha büyük dosyalar kendi tarayıcınızda işlenir ve hiç yüklenmez. Dosyalarınıza kimse bakmaz."
           },
           {
             "q": "Windows, Mac ve mobil cihazlarda çalışıyor mu?",
@@ -1674,7 +1676,7 @@
         "items": [
           {
             "title": "Gizli ve güvenli",
-            "text": "Her yükleme şifreli (SSL) bir bağlantı üzerinden geçer ve birkaç saat içinde otomatik olarak silinir. Dosyalarınızı kimse incelemez."
+            "text": "Dosyalar şifreli (SSL) bir bağlantı üzerinden otomatik olarak işlenir ve sonrasında saklanmaz. Kimse dosyalarınıza bakmaz."
           },
           {
             "title": "Hızlı ve doğru",
@@ -1731,8 +1733,8 @@
             "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
-            "title": "Dosyalarınız silinir",
-            "text": "Yüklenen dosyalar aktarım sırasında şifrelenir ve birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+            "title": "Dosyalarınız saklanmaz",
+            "text": "Yaklaşık 4 MB'ye kadar dosyalar sunucumuzun belleğinde işlenir ve sonrasında saklanmaz. Daha büyük dosyalar kendi tarayıcınızda işlenir ve hiç yüklenmez."
           }
         ]
       }
@@ -1767,7 +1769,7 @@
           },
           {
             "title": "İndirin",
-            "text": "Yeni PDF'iniz hemen indirilmeye hazır olacak. İndirme tamamlandıktan sonra, yüklediğiniz kalan tüm dosyalar sunucumuzdan silinecektir."
+            "text": "Yeni PDF'iniz hemen indirilmeye hazır olacak. Dosyalarınızın bir kopyasını saklamayız."
           }
         ]
       },
@@ -1788,7 +1790,7 @@
           },
           {
             "q": "Dosyalarım güvenli ve özel mi?",
-            "a": "Dosyanız şifrelenmiş (SSL) bağlantı üzerinden gönderilir ve kimse tarafından gözden geçirilmeden otomatik olarak işlenir. Yüklenen dosyalar birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+            "a": "Evet. Yaklaşık 4 MB'ye kadar dosyalar şifreli (SSL) bir bağlantı üzerinden gönderilir, otomatik olarak işlenir ve sonrasında saklanmaz. Daha büyük dosyalar kendi tarayıcınızda işlenir ve hiç yüklenmez. Dosyalarınıza kimse bakmaz."
           },
           {
             "q": "Windows, Mac ve mobil cihazlarda çalışır mı?",
@@ -1822,7 +1824,7 @@
         "items": [
           {
             "title": "Gizli ve güvenli",
-            "text": "Her yükleme şifreli (SSL) bir bağlantı üzerinden geçer ve birkaç saat içinde otomatik olarak silinir. Dosyalarınızı kimse incelemez."
+            "text": "Dosyalar şifreli (SSL) bir bağlantı üzerinden otomatik olarak işlenir ve sonrasında saklanmaz. Kimse dosyalarınıza bakmaz."
           },
           {
             "title": "Hızlı ve doğru",
@@ -1879,8 +1881,8 @@
             "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
-            "title": "Dosyalarınız silinir",
-            "text": "Yüklenen dosyalar aktarım sırasında şifrelenir ve birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+            "title": "Dosyalarınız saklanmaz",
+            "text": "Yaklaşık 4 MB'ye kadar dosyalar sunucumuzun belleğinde işlenir ve sonrasında saklanmaz. Daha büyük dosyalar kendi tarayıcınızda işlenir ve hiç yüklenmez."
           }
         ]
       }
@@ -1915,7 +1917,7 @@
           },
           {
             "title": "İndirin",
-            "text": "Yeni PDF'iniz hemen indirilmeye hazır olacak. İndirme tamamlandıktan sonra, yüklediğiniz kalan tüm dosyalar sunucumuzdan silinecektir."
+            "text": "Yeni PDF'iniz hemen indirilmeye hazır olacak. Dosyalarınızın bir kopyasını saklamayız."
           }
         ]
       },
@@ -1936,7 +1938,7 @@
           },
           {
             "q": "Dosyalarım güvenli ve özel mi?",
-            "a": "Dosyanız şifrelenmiş (SSL) bağlantı üzerinden gönderilir ve kimse tarafından gözden geçirilmeden otomatik olarak işlenir. Yüklenen dosyalar birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+            "a": "Evet. Yaklaşık 4 MB'ye kadar dosyalar şifreli (SSL) bir bağlantı üzerinden gönderilir, otomatik olarak işlenir ve sonrasında saklanmaz. Daha büyük dosyalar kendi tarayıcınızda işlenir ve hiç yüklenmez. Dosyalarınıza kimse bakmaz."
           },
           {
             "q": "Windows, Mac ve mobil cihazlarda çalışır mı?",
@@ -1970,7 +1972,7 @@
         "items": [
           {
             "title": "Gizli ve güvenli",
-            "text": "Her yükleme şifreli (SSL) bir bağlantı üzerinden geçer ve birkaç saat içinde otomatik olarak silinir. Dosyalarınızı kimse incelemez."
+            "text": "Dosyalar şifreli (SSL) bir bağlantı üzerinden otomatik olarak işlenir ve sonrasında saklanmaz. Kimse dosyalarınıza bakmaz."
           },
           {
             "title": "Hızlı ve doğru",
@@ -2027,8 +2029,8 @@
             "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
-            "title": "Dosyalarınız silinir",
-            "text": "Yüklenen dosyalar aktarım sırasında şifrelenir ve birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+            "title": "Dosyalarınız saklanmaz",
+            "text": "Yaklaşık 4 MB'ye kadar dosyalar sunucumuzun belleğinde işlenir ve sonrasında saklanmaz. Daha büyük dosyalar kendi tarayıcınızda işlenir ve hiç yüklenmez."
           }
         ]
       }
@@ -2063,7 +2065,7 @@
           },
           {
             "title": "İndirin",
-            "text": "Yeni metin dosyanız hemen indirilmeye hazır olacak. İndirme tamamlandıktan sonra, yüklediğiniz kalan tüm dosyalar sunucumuzdan silinecektir."
+            "text": "Yeni metin dosyanız hemen indirilmeye hazır olacak. Dosyalarınızın bir kopyasını saklamayız."
           }
         ]
       },
@@ -2084,7 +2086,7 @@
           },
           {
             "q": "Dosyalarım güvenli ve özel mi?",
-            "a": "Dosyanız şifrelenmiş (SSL) bağlantı üzerinden gönderilir ve kimse tarafından gözden geçirilmeden otomatik olarak işlenir. Yüklenen dosyalar birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+            "a": "Evet. Yaklaşık 4 MB'ye kadar dosyalar şifreli (SSL) bir bağlantı üzerinden gönderilir, otomatik olarak işlenir ve sonrasında saklanmaz. Daha büyük dosyalar kendi tarayıcınızda işlenir ve hiç yüklenmez. Dosyalarınıza kimse bakmaz."
           },
           {
             "q": "Windows, Mac ve mobil cihazlarda çalışır mı?",
@@ -2118,7 +2120,7 @@
         "items": [
           {
             "title": "Gizli ve güvenli",
-            "text": "Her yükleme şifreli (SSL) bir bağlantı üzerinden geçer ve birkaç saat içinde otomatik olarak silinir. Dosyalarınızı kimse incelemez."
+            "text": "Dosyalar şifreli (SSL) bir bağlantı üzerinden otomatik olarak işlenir ve sonrasında saklanmaz. Kimse dosyalarınıza bakmaz."
           },
           {
             "title": "Hızlı ve doğru",
@@ -2179,8 +2181,8 @@
             "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
-            "title": "Dosyalarınız silinir",
-            "text": "Yüklenen dosyalar aktarım sırasında şifrelenir ve birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+            "title": "Dosyalarınız saklanmaz",
+            "text": "Yaklaşık 4 MB'ye kadar dosyalar sunucumuzun belleğinde işlenir ve sonrasında saklanmaz. Daha büyük dosyalar kendi tarayıcınızda işlenir ve hiç yüklenmez."
           }
         ]
       }
@@ -2215,7 +2217,7 @@
           },
           {
             "title": "İndirin",
-            "text": "Yeni DXF çiziminiz hemen indirilmeye hazır olacak — onu AutoCAD'da veya herhangi bir CAD uygulamasında açın. İndirme tamamlandıktan sonra, yüklediğiniz kalan tüm dosyalar sunucumuzdan silinecektir."
+            "text": "Yeni DXF çiziminiz hemen indirilmeye hazır olacak — onu AutoCAD'da veya herhangi bir CAD uygulamasında açın. Dosyalarınızın bir kopyasını saklamayız."
           }
         ]
       },
@@ -2240,7 +2242,7 @@
           },
           {
             "q": "Dosyalarım güvenli ve özel mi?",
-            "a": "Dosyanız şifrelenmiş (SSL) bağlantı üzerinden gönderilir ve kimse tarafından gözden geçirilmeden otomatik olarak işlenir. Yüklenen dosyalar birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+            "a": "Evet. Yaklaşık 4 MB'ye kadar dosyalar şifreli (SSL) bir bağlantı üzerinden gönderilir, otomatik olarak işlenir ve sonrasında saklanmaz. Daha büyük dosyalar kendi tarayıcınızda işlenir ve hiç yüklenmez. Dosyalarınıza kimse bakmaz."
           },
           {
             "q": "Windows, Mac ve mobil cihazlarda çalışır mı?",
@@ -2270,7 +2272,7 @@
         "items": [
           {
             "title": "Gizli ve güvenli",
-            "text": "Her yükleme şifreli (SSL) bir bağlantı üzerinden geçer ve birkaç saat içinde otomatik olarak silinir. Dosyalarınızı kimse incelemez."
+            "text": "Dosyalar şifreli (SSL) bir bağlantı üzerinden otomatik olarak işlenir ve sonrasında saklanmaz. Kimse dosyalarınıza bakmaz."
           },
           {
             "title": "Hızlı ve doğru",
@@ -2327,8 +2329,8 @@
             "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
-            "title": "Dosyalarınız silinir",
-            "text": "Yüklenen dosyalar aktarım sırasında şifrelenir ve birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+            "title": "Dosyalarınız saklanmaz",
+            "text": "Yaklaşık 4 MB'ye kadar dosyalar sunucumuzun belleğinde işlenir ve sonrasında saklanmaz. Daha büyük dosyalar kendi tarayıcınızda işlenir ve hiç yüklenmez."
           }
         ]
       }
@@ -2364,7 +2366,7 @@
           },
           {
             "title": "İndirin",
-            "text": "Yeni PDF'iniz hemen indirilmeye hazır olacak. İndirme tamamlandıktan sonra, yüklediğiniz kalan tüm dosyalar sunucumuzdan silinecektir."
+            "text": "Yeni PDF'iniz hemen indirilmeye hazır olacak. Dosyalarınızın bir kopyasını saklamayız."
           }
         ]
       },
@@ -2385,7 +2387,7 @@
           },
           {
             "q": "Dosyalarım güvenli ve özel mi?",
-            "a": "Dosyanız şifrelenmiş (SSL) bağlantı üzerinden gönderilir ve kimse tarafından gözden geçirilmeden otomatik olarak işlenir. Yüklenen dosyalar birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+            "a": "Evet. Yaklaşık 4 MB'ye kadar dosyalar şifreli (SSL) bir bağlantı üzerinden gönderilir, otomatik olarak işlenir ve sonrasında saklanmaz. Daha büyük dosyalar kendi tarayıcınızda işlenir ve hiç yüklenmez. Dosyalarınıza kimse bakmaz."
           },
           {
             "q": "Windows, Mac ve mobil cihazlarda çalışır mı?",
@@ -2419,7 +2421,7 @@
         "items": [
           {
             "title": "Gizli ve güvenli",
-            "text": "Her yükleme şifreli (SSL) bir bağlantı üzerinden geçer ve birkaç saat içinde otomatik olarak silinir. Dosyalarınızı kimse incelemez."
+            "text": "Dosyalar şifreli (SSL) bir bağlantı üzerinden otomatik olarak işlenir ve sonrasında saklanmaz. Kimse dosyalarınıza bakmaz."
           },
           {
             "title": "Hızlı ve doğru",
@@ -2476,8 +2478,8 @@
             "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
-            "title": "Dosyalarınız silinir",
-            "text": "Yüklenen dosyalar aktarım sırasında şifrelenir ve birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+            "title": "Dosyalarınız saklanmaz",
+            "text": "Yaklaşık 4 MB'ye kadar dosyalar sunucumuzun belleğinde işlenir ve sonrasında saklanmaz. Daha büyük dosyalar kendi tarayıcınızda işlenir ve hiç yüklenmez."
           }
         ]
       }
@@ -2512,7 +2514,7 @@
           },
           {
             "title": "İndirin",
-            "text": "Yeni PDF'iniz hemen indirilmeye hazır olacak. İndirme tamamlandıktan sonra, yüklediğiniz kalan tüm dosyalar sunucumuzdan silinecektir."
+            "text": "Yeni PDF'iniz hemen indirilmeye hazır olacak. Dosyalarınızın bir kopyasını saklamayız."
           }
         ]
       },
@@ -2533,7 +2535,7 @@
           },
           {
             "q": "Dosyalarım güvenli ve özel mi?",
-            "a": "Dosyanız şifrelenmiş (SSL) bağlantı üzerinden gönderilir ve kimse tarafından gözden geçirilmeden otomatik olarak işlenir. Yüklenen dosyalar birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+            "a": "Evet. Yaklaşık 4 MB'ye kadar dosyalar şifreli (SSL) bir bağlantı üzerinden gönderilir, otomatik olarak işlenir ve sonrasında saklanmaz. Daha büyük dosyalar kendi tarayıcınızda işlenir ve hiç yüklenmez. Dosyalarınıza kimse bakmaz."
           },
           {
             "q": "Windows, Mac ve mobil cihazlarda çalışır mı?",
@@ -2563,7 +2565,7 @@
         "items": [
           {
             "title": "Gizli ve güvenli",
-            "text": "Her yükleme şifreli (SSL) bir bağlantı üzerinden geçer ve birkaç saat içinde otomatik olarak silinir. Dosyalarınızı kimse incelemez."
+            "text": "Dosyalar şifreli (SSL) bir bağlantı üzerinden otomatik olarak işlenir ve sonrasında saklanmaz. Kimse dosyalarınıza bakmaz."
           },
           {
             "title": "Hızlı ve doğru",
@@ -2620,8 +2622,8 @@
             "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
-            "title": "Dosyalarınız silinir",
-            "text": "Yüklenen dosyalar aktarım sırasında şifrelenir ve birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+            "title": "Dosyalarınız saklanmaz",
+            "text": "Yaklaşık 4 MB'ye kadar dosyalar sunucumuzun belleğinde işlenir ve sonrasında saklanmaz. Daha büyük dosyalar kendi tarayıcınızda işlenir ve hiç yüklenmez."
           }
         ]
       }
@@ -2657,7 +2659,7 @@
           },
           {
             "title": "İndirin",
-            "text": "Yalnızca o sayfaları içeren yeni PDF'iniz hemen indirilmeye hazır olacak. İndirme tamamlandıktan sonra, yüklediğiniz kalan tüm dosyalar sunucumuzdan silinecektir."
+            "text": "Yalnızca o sayfaları içeren yeni PDF'iniz hemen indirilmeye hazır olacak. Dosyalarınızın bir kopyasını saklamayız."
           }
         ]
       },
@@ -2678,7 +2680,7 @@
           },
           {
             "q": "Dosyalarım güvenli ve özel mi?",
-            "a": "Dosyanız şifrelenmiş (SSL) bağlantı üzerinden gönderilir ve kimse tarafından gözden geçirilmeden otomatik olarak işlenir. Yüklenen dosyalar birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+            "a": "Evet. Yaklaşık 4 MB'ye kadar dosyalar şifreli (SSL) bir bağlantı üzerinden gönderilir, otomatik olarak işlenir ve sonrasında saklanmaz. Daha büyük dosyalar kendi tarayıcınızda işlenir ve hiç yüklenmez. Dosyalarınıza kimse bakmaz."
           },
           {
             "q": "Windows, Mac ve mobil cihazlarda çalışır mı?",
@@ -2708,7 +2710,7 @@
         "items": [
           {
             "title": "Gizli ve güvenli",
-            "text": "Her yükleme şifreli (SSL) bir bağlantı üzerinden geçer ve birkaç saat içinde otomatik olarak silinir. Dosyalarınızı kimse incelemez."
+            "text": "Dosyalar şifreli (SSL) bir bağlantı üzerinden otomatik olarak işlenir ve sonrasında saklanmaz. Kimse dosyalarınıza bakmaz."
           },
           {
             "title": "Hızlı ve doğru",
@@ -2765,8 +2767,8 @@
             "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
-            "title": "Dosyalarınız silinir",
-            "text": "Yüklenen dosyalar aktarım sırasında şifrelenir ve birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+            "title": "Dosyalarınız saklanmaz",
+            "text": "Yaklaşık 4 MB'ye kadar dosyalar sunucumuzun belleğinde işlenir ve sonrasında saklanmaz. Daha büyük dosyalar kendi tarayıcınızda işlenir ve hiç yüklenmez."
           }
         ]
       }
@@ -2802,7 +2804,7 @@
           },
           {
             "title": "İndirin",
-            "text": "Filigranlı PDF'iniz hemen indirilmeye hazır olacak. İndirme tamamlandıktan sonra, yüklediğiniz kalan tüm dosyalar sunucumuzdan silinecektir."
+            "text": "Filigranlı PDF'iniz hemen indirilmeye hazır olacak. Dosyalarınızın bir kopyasını saklamayız."
           }
         ]
       },
@@ -2823,7 +2825,7 @@
           },
           {
             "q": "Dosyalarım güvenli ve özel mi?",
-            "a": "Dosyanız şifrelenmiş (SSL) bağlantı üzerinden gönderilir ve kimse tarafından gözden geçirilmeden otomatik olarak işlenir. Yüklenen dosyalar birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+            "a": "Evet. Yaklaşık 4 MB'ye kadar dosyalar şifreli (SSL) bir bağlantı üzerinden gönderilir, otomatik olarak işlenir ve sonrasında saklanmaz. Daha büyük dosyalar kendi tarayıcınızda işlenir ve hiç yüklenmez. Dosyalarınıza kimse bakmaz."
           },
           {
             "q": "Windows, Mac ve mobil cihazlarda çalışır mı?",
@@ -2857,7 +2859,7 @@
         "items": [
           {
             "title": "Gizli ve güvenli",
-            "text": "Her yükleme şifreli (SSL) bir bağlantı üzerinden geçer ve birkaç saat içinde otomatik olarak silinir. Dosyalarınızı kimse incelemez."
+            "text": "Dosyalar şifreli (SSL) bir bağlantı üzerinden otomatik olarak işlenir ve sonrasında saklanmaz. Kimse dosyalarınıza bakmaz."
           },
           {
             "title": "Hızlı ve doğru",
@@ -2914,8 +2916,8 @@
             "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
-            "title": "Dosyalarınız silinir",
-            "text": "Yüklenen dosyalar aktarım sırasında şifrelenir ve birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+            "title": "Dosyalarınız saklanmaz",
+            "text": "Yaklaşık 4 MB'ye kadar dosyalar sunucumuzun belleğinde işlenir ve sonrasında saklanmaz. Daha büyük dosyalar kendi tarayıcınızda işlenir ve hiç yüklenmez."
           }
         ]
       }
@@ -2950,7 +2952,7 @@
           },
           {
             "title": "İndirin",
-            "text": "Numaralandırılmış PDF'iniz hemen indirilmeye hazır olacak. İndirme tamamlandıktan sonra, yüklediğiniz kalan tüm dosyalar sunucumuzdan silinecektir."
+            "text": "Numaralandırılmış PDF'iniz hemen indirilmeye hazır olacak. Dosyalarınızın bir kopyasını saklamayız."
           }
         ]
       },
@@ -2971,7 +2973,7 @@
           },
           {
             "q": "Dosyalarım güvenli ve özel mi?",
-            "a": "Dosyanız şifrelenmiş (SSL) bağlantı üzerinden gönderilir ve kimse tarafından gözden geçirilmeden otomatik olarak işlenir. Yüklenen dosyalar birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+            "a": "Evet. Yaklaşık 4 MB'ye kadar dosyalar şifreli (SSL) bir bağlantı üzerinden gönderilir, otomatik olarak işlenir ve sonrasında saklanmaz. Daha büyük dosyalar kendi tarayıcınızda işlenir ve hiç yüklenmez. Dosyalarınıza kimse bakmaz."
           },
           {
             "q": "Windows, Mac ve mobil cihazlarda çalışır mı?",
@@ -3005,7 +3007,7 @@
         "items": [
           {
             "title": "Gizli ve güvenli",
-            "text": "Her yükleme şifreli (SSL) bir bağlantı üzerinden geçer ve birkaç saat içinde otomatik olarak silinir. Dosyalarınızı kimse incelemez."
+            "text": "Dosyalar şifreli (SSL) bir bağlantı üzerinden otomatik olarak işlenir ve sonrasında saklanmaz. Kimse dosyalarınıza bakmaz."
           },
           {
             "title": "Hızlı ve doğru",
@@ -3062,178 +3064,216 @@
             "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
-            "title": "Dosyalarınız silinir",
-            "text": "Yüklenen dosyalar aktarım sırasında şifrelenir ve birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+            "title": "Dosyalarınız saklanmaz",
+            "text": "Yaklaşık 4 MB'ye kadar dosyalar sunucumuzun belleğinde işlenir ve sonrasında saklanmaz. Daha büyük dosyalar kendi tarayıcınızda işlenir ve hiç yüklenmez."
           }
         ]
       }
     },
     "terms": {
       "slug": "terms",
-      "title": "Kullanım Şartları — Mytheon Technologies tarafından PDFConvertMe",
-      "metaDescription": "Mytheon Technologies tarafından işletilen PDFConvertMe çevrimiçi dosya dönüştürme hizmetinin Kullanım Şartlarını okuyun.",
+      "title": "Kullanım Şartları — PDFConvertMe",
+      "metaDescription": "Singapur merkezli XYZ Lab Pte. Ltd. tarafından işletilen PDFConvertMe'nin ücretsiz çevrimiçi PDF araçlarını kullanma şartları.",
       "h1": "Kullanım Şartları",
       "lastUpdatedLabel": "Son güncelleme",
-      "lastUpdated": "2 Haziran 2026",
       "sections": [
         {
           "heading": "1. Şartların Kabulü",
           "body": [
-            "Bu Kullanım Şartları (\"Şartlar\"), bu web sitesine ve dosya dönüştürme hizmetlerine (\"Hizmet\") erişiminizi ve bunları kullanımınızı düzenler. Hizmete erişerek veya Hizmeti kullanarak bu Şartlara bağlı kalmayı kabul edersiniz. Bu Şartların herhangi bir bölümünü kabul etmiyorsanız, lütfen Hizmeti kullanmayın."
+            "Bu Kullanım Şartları (\"Şartlar\"), bu web sitesine ve dosya dönüştürme hizmetlerine (\"Hizmet\") erişiminizi ve bunları kullanımınızı düzenler. Hizmeti kullanarak Şartları kabul edersiniz. Herhangi bir bölümünü kabul etmiyorsanız lütfen Hizmeti kullanmayın."
           ]
         },
         {
           "heading": "2. Hakkımızda",
           "body": [
-            "Hizmet, kayıtlı adresi 133/1 Gagarin Avenue, Almaty, Kazakhstan olan Mytheon Technologies (\"Mytheon Technologies\", \"biz\" veya \"bizim\") tarafından işletilmektedir."
+            "Hizmetin sahibi ve işletmecisi XYZ Lab Pte. Ltd. (xyzlab.com) şirketidir. Adres: 160 Robinson Road, #14-04, Singapore Business Federation Center, Singapore 068914 (\"biz\", \"bizim\")."
           ]
         },
         {
           "heading": "3. Hizmetin Kullanımı",
           "body": [
-            "Hizmet, PDF dosyalarını Excel elektronik tablolarına dönüştürmenize ve ilgili dosya dönüştürme araçlarını kullanmanıza olanak tanır. Hizmet ücretsiz olarak sunulmaktadır. Gönderdiğiniz herhangi bir dosyayı yükleme ve dönüştürme konusunda yasal hakka sahip olmaktan siz sorumlusunuz."
+            "Hizmet; PDF ve ilgili dosyaları dönüştürmenizi, düzenlemenizi, sıkıştırmanızı, korumanızı ve kilidini açmanızı sağlar. Ücretsiz olarak sunulur. Gönderdiğiniz her dosyayı işlemek için yasal hakka sahip olmak sizin sorumluluğunuzdadır."
           ]
         },
         {
           "heading": "4. Kabul Edilebilir Kullanım",
           "body": [
-            "Hizmeti herhangi bir yasa dışı amaçla kullanmamayı veya başkalarının haklarını ihlal eden, kötü amaçlı yazılım içeren ya da geçerli herhangi bir yasayı ihlal eden dosyalar yüklememeyi kabul edersiniz. Hizmeti veya altında yatan sistemleri kesintiye uğratmaya, aşırı yüklemeye, tersine mühendislik yapmaya veya bunlara yetkisiz erişim sağlamaya çalışmamalısınız."
+            "Hizmeti yasa dışı amaçlarla kullanmamayı ve başkalarının haklarını ihlal eden, kötü amaçlı yazılım içeren veya geçerli yasalara aykırı dosyaları işlememeyi kabul edersiniz. Hizmeti veya altyapısını bozmaya, aşırı yüklemeye ya da yetkisiz erişim sağlamaya çalışmamalısınız."
           ]
         },
         {
           "heading": "5. Dosyalarınız ve İçeriğiniz",
           "body": [
-            "Yüklediğiniz dosyalar üzerindeki tüm mülkiyet haklarını elinizde tutarsınız. İçeriğiniz üzerinde mülkiyet iddia etmiyoruz ve dosyalarınızı yalnızca talep ettiğiniz dönüştürmeyi gerçekleştirmek için işliyoruz. Yüklenen dosyalar ve bunların dönüştürülmüş çıktıları, Gizlilik Politikamızda açıklandığı şekilde kısa bir süre içinde sunucularımızdan otomatik olarak silinir."
+            "Dosyalarınızla ilgili tüm haklar sizde kalır. Dosyalar üzerinde hak iddia etmeyiz ve onları yalnızca istediğiniz işlemi yapmak için işleriz. Gizlilik Politikamızda açıklandığı gibi, işlemden sonra dosyalarınızı veya sonuçları saklamayız."
           ]
         },
         {
           "heading": "6. Fikri Mülkiyet",
           "body": [
-            "Yüklediğiniz dosyalar hariç olmak üzere, Hizmetin bir parçasını oluşturan tüm yazılım, tasarım, metin, grafik ve diğer materyaller Mytheon Technologies'a aittir veya lisanslanmıştır ve geçerli fikri mülkiyet yasalarıyla korunmaktadır. Bunları önceden yazılı iznimiz olmadan kopyalayamaz, değiştiremez veya dağıtamazsınız."
+            "Dosyalarınız hariç, Hizmetin parçası olan tüm yazılım, tasarım, metin, grafik ve diğer materyaller XYZ Lab Pte. Ltd. şirketine aittir veya lisanslıdır ve fikri mülkiyet yasalarıyla korunur. Önceden yazılı iznimiz olmadan bunları kopyalayamaz, değiştiremez veya dağıtamazsınız."
           ]
         },
         {
-          "heading": "7. Garantilerin Reddi",
+          "heading": "7. Garanti Reddi",
           "body": [
-            "Hizmet, açık veya zımni hiçbir garanti olmaksızın \"olduğu gibi\" ve \"mevcut olduğu şekilde\" sunulmaktadır. Hizmetin kesintisiz veya hatasız olacağını ya da dönüştürme sonuçlarının doğru veya herhangi bir özel amaca uygun olacağını garanti etmiyoruz."
+            "Hizmet, açık veya zımni hiçbir garanti olmaksızın \"olduğu gibi\" ve \"mevcut olduğu ölçüde\" sunulur. Hizmetin kesintisiz veya hatasız olacağını ya da sonuçların doğru veya belirli bir amaca uygun olacağını garanti etmeyiz. Lütfen orijinal dosyalarınızı saklayın ve sonuçları kontrol edin."
           ]
         },
         {
           "heading": "8. Sorumluluğun Sınırlandırılması",
           "body": [
-            "Yasaların izin verdiği azami ölçüde, Mytheon Technologies; Hizmeti kullanımınızdan kaynaklanan veya bununla bağlantılı herhangi bir dolaylı, arızi, özel veya sonuç olarak ortaya çıkan zarardan ya da herhangi bir veri, kâr veya iş kaybından sorumlu olmayacaktır."
+            "Yasaların izin verdiği azami ölçüde XYZ Lab Pte. Ltd., Hizmeti kullanımınızdan doğan dolaylı, arızi, özel veya sonuç olarak ortaya çıkan zararlardan ya da veri, kâr veya iş kaybından sorumlu değildir."
           ]
         },
         {
           "heading": "9. Gizlilik",
           "body": [
-            "Hizmeti kullanımınız ayrıca, bilgilerinizi nasıl topladığımızı, kullandığımızı ve koruduğumuzu açıklayan Gizlilik Politikamıza tabidir."
+            "Gizlilik Politikamız bilgilerinizi nasıl topladığımızı, kullandığımızı ve koruduğumuzu açıklar."
           ]
         },
         {
-          "heading": "10. Bu Şartlardaki Değişiklikler",
+          "heading": "10. Şartlardaki Değişiklikler",
           "body": [
-            "Bu Şartları zaman zaman güncelleyebiliriz. Her türlü değişiklik, güncellenmiş bir yürürlük tarihiyle bu sayfada yayınlanacaktır. Değişiklikler yürürlüğe girdikten sonra Hizmeti kullanmaya devam etmeniz, gözden geçirilmiş Şartları kabul ettiğiniz anlamına gelir."
+            "Bu Şartları zaman zaman güncelleyebiliriz. Değişiklikler bu sayfada yeni tarihle yayımlanır. Bir değişiklik yürürlüğe girdikten sonra Hizmeti kullanmaya devam ederseniz güncellenmiş Şartları kabul etmiş olursunuz."
           ]
         },
         {
           "heading": "11. Geçerli Hukuk",
           "body": [
-            "Bu Şartlar, Kazakistan yasalarına göre yönetilir ve yorumlanır ve Kazakistan mahkemelerinin münhasır yargı yetkisini kabul edersiniz."
+            "Bu Şartlar Singapur yasalarına tabidir ve münhasır yetki Singapur mahkemelerine aittir. Bu durum, ülkenizdeki tüketici koruma yasalarının size tanıdığı hakları ortadan kaldırmaz. Çeviri ile İngilizce sürüm arasında fark varsa İngilizce sürüm geçerlidir."
           ]
         },
         {
           "heading": "12. Bize Ulaşın",
           "body": [
-            "Bu Şartlarla ilgili herhangi bir sorunuz varsa, lütfen Mytheon Technologies, 133/1 Gagarin Avenue, Almaty, Kazakhstan adresinden veya hello@xyzlab.com e-posta adresinden bizimle iletişime geçin."
+            "Bu Şartlarla ilgili sorularınız varsa XYZ Lab Pte. Ltd., 160 Robinson Road, #14-04, Singapore Business Federation Center, Singapore 068914 adresinden veya hello@xyzlab.com e-posta adresinden bize ulaşın."
           ]
         }
       ]
     },
     "privacy": {
       "slug": "privacy",
-      "title": "Gizlilik Politikası — Mytheon Technologies tarafından PDFConvertMe",
-      "metaDescription": "Mytheon Technologies tarafından işletilen PDFConvertMe çevrimiçi dosya dönüştürme hizmetinin Gizlilik Politikasını okuyun. Verilerinizi nasıl topladığımızı, kullandığımızı ve koruduğumuzu öğrenin.",
+      "title": "Gizlilik Politikası — PDFConvertMe",
+      "metaDescription": "PDFConvertMe dosyalarınızı, çerezleri, analizleri ve reklamları nasıl ele alır ve hangi seçeneklere sahipsiniz.",
       "h1": "Gizlilik Politikası",
       "lastUpdatedLabel": "Son güncelleme",
-      "lastUpdated": "2 Haziran 2026",
       "sections": [
         {
           "heading": "1. Giriş",
           "body": [
-            "Bu Gizlilik Politikası, bu web sitesini ve dosya dönüştürme hizmetlerini (\"Hizmet\") kullandığınızda kişisel bilgilerinizi nasıl topladığımızı, kullandığımızı ve koruduğumuzu açıklar. Gizliliğinizi korumayı ve verilerinizi sorumlu bir şekilde işlemeyi taahhüt ediyoruz."
+            "Bu Gizlilik Politikası, bu web sitesini ve dosya dönüştürme hizmetlerini (\"Hizmet\") kullandığınızda kişisel bilgilerinizi nasıl topladığımızı, kullandığımızı ve koruduğumuzu açıklar. Gizliliğinizi korumayı ve verilerinizi sorumlu bir şekilde ele almayı taahhüt ediyoruz."
           ]
         },
         {
           "heading": "2. Biz Kimiz",
           "body": [
-            "Hizmet, veri sorumlusu olan ve kayıtlı adresi 133/1 Gagarin Avenue, Almaty, Kazakhstan olan Mytheon Technologies tarafından işletilmektedir."
+            "Hizmet, veri sorumlusu olan ve kayıtlı merkezi 160 Robinson Road, #14-04, Singapore Business Federation Center, Singapore 068914 adresinde bulunan XYZ Lab Pte. Ltd. (xyzlab.com) tarafından işletilir."
           ]
         },
         {
           "heading": "3. Topladığımız Bilgiler",
           "body": [
-            "Dönüştürme için yüklediğiniz dosyaları toplarız. Ayrıca Hizmeti işletmek ve geliştirmek amacıyla çerezler ve benzeri teknolojiler aracılığıyla IP adresiniz, tarayıcı türünüz, cihaz bilgileriniz ve kullanım verileriniz gibi sınırlı teknik bilgileri otomatik olarak toplayabiliriz."
+            "<strong>Dönüştürdüğünüz dosyalar.</strong> Seçtiğiniz dosyalar, adları ve bir araca yazdıklarınız; örneğin parola, sayfa numaraları veya filigran metni.",
+            "<strong>Teknik bilgiler.</strong> Barındırma sağlayıcımız; IP adresiniz, tarayıcı türünüz, istenen sayfa veya adres ve isteğin zamanı gibi standart istek bilgilerini otomatik olarak alır. Sayfa numarası veya filigran metni yazarsanız bunlar istenen adresin bir parçası olabilir. Parolalar olmaz.",
+            "<strong>Kullanım bilgileri.</strong> Hizmetin nasıl kullanıldığını anlamak için Google Tag Manager ve Google Analytics kullanıyoruz; örneğin hangi araçların açıldığını, dosyanın türünü ve boyutunu ve sonucun indirilip indirilmediğini görürüz. Dosyalarınızın içeriğini veya adlarını Google'a göndermeyiz.",
+            "<strong>Reklam bilgileri.</strong> Google ve iş ortakları, reklam göstermek ve ölçmek için bilgi toplar. 7. bölüme bakın.",
+            "Hesap açmanız gerekmez ve araçları kullanmak için adınızı veya e-posta adresinizi istemeyiz."
           ]
         },
         {
           "heading": "4. Bilgilerinizi Nasıl Kullanırız",
           "body": [
-            "Yüklediğiniz dosyaları yalnızca talep ettiğiniz dönüştürmeyi gerçekleştirmek için kullanırız. Teknik bilgileri ve kullanım bilgilerini Hizmeti sağlamak, sürdürmek, güvenliğini sağlamak ve geliştirmek ile yasal yükümlülüklerimize uymak için kullanırız."
+            "Dosyalarınızı yalnızca istediğiniz işlemi yapmak için kullanırız. Reklam, analiz veya yapay zekâ eğitimi için kullanmayız. Teknik bilgileri ve kullanım bilgilerini Hizmeti çalıştırmak, korumak ve geliştirmek ve yasal yükümlülüklerimize uymak için kullanırız. Reklamlar, ücretsiz kalabilmesi için Hizmeti finanse eder.",
+            "Avrupa Ekonomik Alanı, Birleşik Krallık veya İsviçre'deyseniz şu hukuki dayanaklara güveniriz: dosyalarınız için istediğiniz hizmeti sunmak; teknik bilgiler için güvenli ve çalışan bir web sitesine yönelik meşru menfaatimiz; analiz ve reklam çerezleri için rızanız."
           ]
         },
         {
           "heading": "5. Dosyaların İşlenmesi ve Saklanması",
           "body": [
-            "Yüklediğiniz dosyalar ve bunların dönüştürülmüş çıktıları otomatik olarak işlenir ve personelimiz tarafından incelenmez. Dosyalar, yüklemeden sonra üç saat içinde sunucularımızdan otomatik olarak silinir ve indirme işleminiz tamamlandığında bunları daha erken de silebilirsiniz."
+            "<strong>Küçük dosyalar</strong> (yaklaşık 4 MB'ye kadar) sunucumuza şifreli bir bağlantı üzerinden gönderilir. Yalnızca işlendikleri sürece bellekte tutulur ve depolama alanımıza kaydedilmez. Sonuç size gönderildikten sonra ne dosya ne de sonuç saklanır.",
+            "<strong>Büyük dosyalar</strong> kendi tarayıcınızda işlenir ve sunucumuza yüklenmez.",
+            "<strong>Ana sayfada seçilen dosyalar</strong>, seçtiğiniz aracın açabilmesi için cihazınızdaki tarayıcı depolama alanında geçici olarak tutulur. Araç açıldığında kopya silinir. Bir araç açmazsanız, başka bir dosya seçene veya tarayıcı verilerinizi temizleyene kadar cihazınızda kalır.",
+            "İşlem otomatiktir. Çalışanlarımız dosyalarınızı incelemez."
           ]
         },
         {
-          "heading": "6. Çerezler",
+          "heading": "6. Çerezler ve Benzer Teknolojiler",
           "body": [
-            "Temel işlevselliği etkinleştirmek, tercihlerinizi hatırlamak ve Hizmetin nasıl kullanıldığını analiz etmek için çerezler ve benzeri teknolojiler kullanırız. Çerezleri tarayıcı ayarlarınız aracılığıyla kontrol edebilir veya devre dışı bırakabilirsiniz; ancak bunun sonucunda bazı özellikler düzgün çalışmayabilir."
+            "Araçlarımızın çalışması için çerez gerekmez. Bu web sitesinde çerezler ve benzer teknolojiler şunlar için kullanılır:",
+            [
+              "<strong>Analiz:</strong> Google Analytics çerezleri ziyaretleri saymamıza ve hangi araçların kullanıldığını görmemize yardımcı olur.",
+              "<strong>Reklam:</strong> Google ve iş ortakları; reklam göstermek, onları ne sıklıkta gördüğünüzü sınırlamak, ölçmek ve dolandırıcılığı önlemek için çerez kullanır."
+            ],
+            "Avrupa Ekonomik Alanı, Birleşik Krallık veya İsviçre'deyseniz bu çerezler yalnızca izin verdiyseniz kullanılır. İzin verdiyseniz seçiminizi bu web sitesindeki gizlilik ve çerez ayarları bağlantısından istediğiniz zaman değiştirebilir veya geri alabilirsiniz.",
+            "Çerezleri tarayıcı ayarlarınızdan da engelleyebilir veya silebilirsiniz. Araçlar çalışmaya devam eder."
           ]
         },
         {
-          "heading": "7. Veri Güvenliği",
+          "heading": "7. Reklamlar",
           "body": [
-            "Verilerinizi aktarım sırasında korumak için 256 bit SSL şifrelemesi dahil olmak üzere sektör standardı güvenlik önlemleri kullanırız. Ancak hiçbir aktarım veya saklama yöntemi tamamen güvenli değildir ve mutlak güvenliği garanti edemeyiz."
+            "Google AdSense aracılığıyla reklam gösteriyoruz. Google dahil üçüncü taraf sağlayıcılar, bu web sitesine veya diğer web sitelerine önceki ziyaretlerinize göre reklam sunmak için çerez kullanır. Reklam çerezleri, Google'ın ve iş ortaklarının bu siteye ve internetteki diğer sitelere yaptığınız ziyaretlere göre size reklam sunmasını sağlar.",
+            "Google'ın kişiselleştirilmiş reklamlarını <a href=\"https://adssettings.google.com\" target=\"_blank\" rel=\"noopener\">Google Reklam Ayarları</a> sayfasından kapatabilirsiniz. Diğer bazı sağlayıcıların kişiselleştirilmiş reklamlarını <a href=\"https://www.aboutads.info/choices\" target=\"_blank\" rel=\"noopener\">aboutads.info</a> veya Avrupa'da <a href=\"https://www.youronlinechoices.eu\" target=\"_blank\" rel=\"noopener\">youronlinechoices.eu</a> üzerinden reddedebilirsiniz. Yine reklam görürsünüz, ancak bunlar ilgi alanlarınıza daha az uygun olur.",
+            "Daha fazla bilgi: <a href=\"https://policies.google.com/technologies/partner-sites\" target=\"_blank\" rel=\"noopener\">Google, hizmetlerini kullanan web sitelerinden gelen bilgileri nasıl kullanır</a>."
           ]
         },
         {
-          "heading": "8. Bilgilerinizin Paylaşılması",
+          "heading": "8. Veri Güvenliği",
           "body": [
-            "Kişisel bilgilerinizi satmaz veya kiralamayız. Hizmeti işletmemize yardımcı olan güvenilir hizmet sağlayıcılarla veya yasaların gerektirdiği durumlarda sınırlı bilgileri paylaşabiliriz. Bu tür sağlayıcılar uygun gizlilik ve veri koruma yükümlülüklerine tabidir."
+            "Verilerinizi aktarım sırasında korumak için SSL/TLS şifrelemesi dahil sektör standardı güvenlik önlemleri kullanıyoruz. Ancak hiçbir aktarım veya saklama yöntemi tamamen güvenli değildir ve mutlak güvenliği garanti edemeyiz."
           ]
         },
         {
-          "heading": "9. Uluslararası Veri Aktarımları",
+          "heading": "9. Bilgilerinizin Paylaşılması",
           "body": [
-            "Kazakistan'da bulunmaktayız ve bilgileriniz Kazakistan'da veya diğer ülkelerde işlenebilir. Verileri uluslararası olarak aktardığımızda, geçerli veri koruma yasalarına uygun olarak korunmalarını sağlamak için adımlar atarız."
+            "Dosyalarınızı veya içeriklerini satmaz, kiralamaz ve reklam verenlerle paylaşmayız. Bilgileri yalnızca şunlarla paylaşırız:",
+            [
+              "web sitesini barındıran ve sunucu tarafındaki araçları çalıştıran <strong>Vercel</strong>;",
+              "3, 6 ve 7. bölümlerde açıklandığı şekilde analiz ve reklam sağlayan <strong>Google</strong>;",
+              "yasaların gerektirdiği durumlarda yetkili makamlar."
+            ],
+            "Bazı ABD eyaletlerininki dahil kimi yasalara göre, reklam ortaklarının çerez kullanmasına izin vermek kişisel bilgilerin \"satılması\" veya \"paylaşılması\" sayılabilir. 6 ve 7. bölümlerdeki seçenekleri kullanarak bunu reddedebilirsiniz."
           ]
         },
         {
-          "heading": "10. Haklarınız",
+          "heading": "10. Uluslararası Veri Aktarımı",
           "body": [
-            "Bulunduğunuz yere bağlı olarak, kişisel bilgilerinize erişme, bunları düzeltme veya silme ya da belirli işlemlere itiraz etme veya bunları kısıtlama hakkına sahip olabilirsiniz. Bu hakları kullanmak için lütfen aşağıdaki bilgileri kullanarak bizimle iletişime geçin."
+            "Merkezimiz Singapur'dadır. Barındırma, analiz ve reklam sağlayıcılarımız bilgileri Amerika Birleşik Devletleri'nde ve diğer ülkelerde işleyebilir. Verileri uluslararası olarak aktardığımızda, geçerli veri koruma yasalarına uygun şekilde korunmaları için önlem alırız."
           ]
         },
         {
-          "heading": "11. Çocukların Gizliliği",
+          "heading": "11. Bilgileri Ne Kadar Süre Saklarız",
           "body": [
-            "Hizmet, 13 yaşın altındaki çocuklara yönelik değildir ve bilerek çocuklardan kişisel bilgi toplamayız. Bir çocuğun bize kişisel bilgi verdiğini düşünüyorsanız, silebilmemiz için lütfen bizimle iletişime geçin."
+            [
+              "<strong>Dosyalarınız:</strong> 5. bölümde açıklandığı gibi işlemden sonra saklanmaz.",
+              "<strong>Barındırma kayıtları:</strong> barındırma sağlayıcımızın belirlediği kısa bir süre boyunca saklanır.",
+              "<strong>Analiz bilgileri:</strong> en fazla 14 ay saklanır.",
+              "<strong>Reklam çerezleri:</strong> Google'ın ve iş ortaklarının belirlediği süreler boyunca saklanır."
+            ]
           ]
         },
         {
-          "heading": "12. Bu Politikadaki Değişiklikler",
+          "heading": "12. Haklarınız",
           "body": [
-            "Bu Gizlilik Politikasını zaman zaman güncelleyebiliriz. Her türlü değişiklik, güncellenmiş bir yürürlük tarihiyle bu sayfada yayınlanacaktır."
+            "Bulunduğunuz yere bağlı olarak kişisel bilgilerinize erişme, onları düzeltme veya silme, belirli işlemlere itiraz etme veya bunları kısıtlama, bilgilerinizin bir kopyasını alma ve rızanızı istediğiniz zaman geri çekme hakkına sahip olabilirsiniz. Yerel veri koruma makamınıza da şikâyette bulunabilirsiniz. Bu hakları kullanmak için aşağıdaki bilgilerden bizimle iletişime geçin.",
+            "Dosyalarınızı saklamadığımız için işlemden sonra onları geri getiremez veya iade edemeyiz."
           ]
         },
         {
-          "heading": "13. Bize Ulaşın",
+          "heading": "13. Çocukların Gizliliği",
           "body": [
-            "Bu Gizlilik Politikası veya verilerinizi nasıl ele aldığımız hakkında herhangi bir sorunuz varsa, lütfen Mytheon Technologies, 133/1 Gagarin Avenue, Almaty, Kazakhstan adresinden veya hello@xyzlab.com e-posta adresinden bizimle iletişime geçin."
+            "Hizmet 13 yaşın altındaki çocuklara yönelik değildir ve çocuklardan bilerek kişisel bilgi toplamayız. Bir çocuğun bize kişisel bilgi verdiğini düşünüyorsanız silebilmemiz için bizimle iletişime geçin."
+          ]
+        },
+        {
+          "heading": "14. Bu Politikadaki Değişiklikler",
+          "body": [
+            "Bu Gizlilik Politikasını zaman zaman güncelleyebiliriz. Değişiklikler, yeni yürürlük tarihiyle bu sayfada yayımlanır."
+          ]
+        },
+        {
+          "heading": "15. Bize Ulaşın",
+          "body": [
+            "Bu Gizlilik Politikası veya verilerinizi nasıl ele aldığımız hakkında sorularınız varsa XYZ Lab Pte. Ltd., 160 Robinson Road, #14-04, Singapore Business Federation Center, Singapore 068914 adresinden veya hello@xyzlab.com e-posta adresinden bize ulaşın."
           ]
         }
       ]
@@ -3315,7 +3355,7 @@
         "items": [
           {
             "title": "Gizli ve güvenli",
-            "text": "Her yükleme şifreli (SSL) bir bağlantı üzerinden geçer ve birkaç saat içinde otomatik olarak silinir. Dosyalarınızı kimse incelemez."
+            "text": "Dosyalar şifreli (SSL) bir bağlantı üzerinden otomatik olarak işlenir ve sonrasında saklanmaz. Kimse dosyalarınıza bakmaz."
           },
           {
             "title": "Hızlı ve doğru",
@@ -3376,8 +3416,8 @@
             "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
-            "title": "Dosyalarınız silinir",
-            "text": "Yüklenen dosyalar aktarım sırasında şifrelenir ve birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+            "title": "Dosyalarınız saklanmaz",
+            "text": "Yaklaşık 4 MB'ye kadar dosyalar sunucumuzun belleğinde işlenir ve sonrasında saklanmaz. Daha büyük dosyalar kendi tarayıcınızda işlenir ve hiç yüklenmez."
           }
         ]
       }
@@ -3459,7 +3499,7 @@
         "items": [
           {
             "title": "Gizli ve güvenli",
-            "text": "Her yükleme şifreli (SSL) bir bağlantı üzerinden geçer ve birkaç saat içinde otomatik olarak silinir. Dosyalarınızı kimse incelemez."
+            "text": "Dosyalar şifreli (SSL) bir bağlantı üzerinden otomatik olarak işlenir ve sonrasında saklanmaz. Kimse dosyalarınıza bakmaz."
           },
           {
             "title": "Hızlı ve doğru",
@@ -3520,8 +3560,8 @@
             "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
-            "title": "Dosyalarınız silinir",
-            "text": "Yüklenen dosyalar aktarım sırasında şifrelenir ve birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+            "title": "Dosyalarınız saklanmaz",
+            "text": "Yaklaşık 4 MB'ye kadar dosyalar sunucumuzun belleğinde işlenir ve sonrasında saklanmaz. Daha büyük dosyalar kendi tarayıcınızda işlenir ve hiç yüklenmez."
           }
         ]
       }
@@ -3603,7 +3643,7 @@
         "items": [
           {
             "title": "Gizli ve güvenli",
-            "text": "Her yükleme şifreli (SSL) bir bağlantı üzerinden geçer ve birkaç saat içinde otomatik olarak silinir. Dosyalarınızı kimse incelemez."
+            "text": "Dosyalar şifreli (SSL) bir bağlantı üzerinden otomatik olarak işlenir ve sonrasında saklanmaz. Kimse dosyalarınıza bakmaz."
           },
           {
             "title": "Hızlı ve doğru",
@@ -3664,8 +3704,8 @@
             "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
-            "title": "Dosyalarınız silinir",
-            "text": "Yüklenen dosyalar aktarım sırasında şifrelenir ve birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+            "title": "Dosyalarınız saklanmaz",
+            "text": "Yaklaşık 4 MB'ye kadar dosyalar sunucumuzun belleğinde işlenir ve sonrasında saklanmaz. Daha büyük dosyalar kendi tarayıcınızda işlenir ve hiç yüklenmez."
           }
         ]
       }
@@ -3748,7 +3788,7 @@
         "items": [
           {
             "title": "Gizli ve güvenli",
-            "text": "Her yükleme şifreli (SSL) bir bağlantı üzerinden geçer ve birkaç saat içinde otomatik olarak silinir. Dosyalarınızı kimse incelemez."
+            "text": "Dosyalar şifreli (SSL) bir bağlantı üzerinden otomatik olarak işlenir ve sonrasında saklanmaz. Kimse dosyalarınıza bakmaz."
           },
           {
             "title": "Hızlı ve doğru",
@@ -3809,8 +3849,8 @@
             "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
-            "title": "Dosyalarınız silinir",
-            "text": "Yüklenen dosyalar aktarım sırasında şifrelenir ve birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+            "title": "Dosyalarınız saklanmaz",
+            "text": "Yaklaşık 4 MB'ye kadar dosyalar sunucumuzun belleğinde işlenir ve sonrasında saklanmaz. Daha büyük dosyalar kendi tarayıcınızda işlenir ve hiç yüklenmez."
           }
         ]
       }
@@ -3893,7 +3933,7 @@
         "items": [
           {
             "title": "Gizli ve güvenli",
-            "text": "Her yükleme şifreli (SSL) bir bağlantı üzerinden geçer ve birkaç saat içinde otomatik olarak silinir. Dosyalarınızı kimse incelemez."
+            "text": "Dosyalar şifreli (SSL) bir bağlantı üzerinden otomatik olarak işlenir ve sonrasında saklanmaz. Kimse dosyalarınıza bakmaz."
           },
           {
             "title": "Hızlı ve doğru",
@@ -3954,8 +3994,8 @@
             "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
-            "title": "Dosyalarınız silinir",
-            "text": "Yüklenen dosyalar aktarım sırasında şifrelenir ve birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+            "title": "Dosyalarınız saklanmaz",
+            "text": "Yaklaşık 4 MB'ye kadar dosyalar sunucumuzun belleğinde işlenir ve sonrasında saklanmaz. Daha büyük dosyalar kendi tarayıcınızda işlenir ve hiç yüklenmez."
           }
         ]
       }
@@ -3991,7 +4031,7 @@
           },
           {
             "title": "İndirin",
-            "text": "Daha küçük PDF'iniz hemen indirilmeye hazır olacak. İndirme tamamlandıktan sonra, yüklediğiniz kalan tüm dosyalar sunucumuzdan silinecektir."
+            "text": "Daha küçük PDF'iniz hemen indirilmeye hazır olacak. Dosyalarınızın bir kopyasını saklamayız."
           }
         ]
       },
@@ -4011,8 +4051,8 @@
             "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
-            "title": "Dosyalarınız silinir",
-            "text": "Yüklenen dosyalar aktarım sırasında şifrelenir ve birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+            "title": "Dosyalarınız saklanmaz",
+            "text": "Yaklaşık 4 MB'ye kadar dosyalar sunucumuzun belleğinde işlenir ve sonrasında saklanmaz. Daha büyük dosyalar kendi tarayıcınızda işlenir ve hiç yüklenmez."
           }
         ]
       },
@@ -4041,7 +4081,7 @@
           },
           {
             "q": "Dosyalarım güvenli ve özel mi?",
-            "a": "Dosyanız şifrelenmiş (SSL) bağlantı üzerinden gönderilir ve kimse tarafından gözden geçirilmeden otomatik olarak işlenir. Yüklenen dosyalar birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+            "a": "Evet. Yaklaşık 4 MB'ye kadar dosyalar şifreli (SSL) bir bağlantı üzerinden gönderilir, otomatik olarak işlenir ve sonrasında saklanmaz. Daha büyük dosyalar kendi tarayıcınızda işlenir ve hiç yüklenmez. Dosyalarınıza kimse bakmaz."
           },
           {
             "q": "Dosya boyutu sınırı var mı?",
@@ -4085,7 +4125,7 @@
           },
           {
             "title": "İndirin",
-            "text": "Daha küçük PDF'iniz hemen indirilmeye hazır olacak. İndirme tamamlandıktan sonra, yüklediğiniz kalan tüm dosyalar sunucumuzdan silinecektir."
+            "text": "Daha küçük PDF'iniz hemen indirilmeye hazır olacak. Dosyalarınızın bir kopyasını saklamayız."
           }
         ]
       },
@@ -4105,8 +4145,8 @@
             "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
-            "title": "Dosyalarınız silinir",
-            "text": "Yüklenen dosyalar aktarım sırasında şifrelenir ve birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+            "title": "Dosyalarınız saklanmaz",
+            "text": "Yaklaşık 4 MB'ye kadar dosyalar sunucumuzun belleğinde işlenir ve sonrasında saklanmaz. Daha büyük dosyalar kendi tarayıcınızda işlenir ve hiç yüklenmez."
           }
         ]
       },
@@ -4135,7 +4175,7 @@
           },
           {
             "q": "Dosyalarım güvenli ve özel mi?",
-            "a": "Dosyanız şifrelenmiş (SSL) bağlantı üzerinden gönderilir ve kimse tarafından gözden geçirilmeden otomatik olarak işlenir. Yüklenen dosyalar birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+            "a": "Evet. Yaklaşık 4 MB'ye kadar dosyalar şifreli (SSL) bir bağlantı üzerinden gönderilir, otomatik olarak işlenir ve sonrasında saklanmaz. Daha büyük dosyalar kendi tarayıcınızda işlenir ve hiç yüklenmez. Dosyalarınıza kimse bakmaz."
           },
           {
             "q": "Dosya boyutu sınırı var mı?",
@@ -4179,7 +4219,7 @@
           },
           {
             "title": "İndirin",
-            "text": "Daha küçük PDF'iniz hemen indirilmeye hazır olacak. İndirme tamamlandıktan sonra, yüklediğiniz kalan tüm dosyalar sunucumuzdan silinecektir."
+            "text": "Daha küçük PDF'iniz hemen indirilmeye hazır olacak. Dosyalarınızın bir kopyasını saklamayız."
           }
         ]
       },
@@ -4199,8 +4239,8 @@
             "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
-            "title": "Dosyalarınız silinir",
-            "text": "Yüklenen dosyalar aktarım sırasında şifrelenir ve birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+            "title": "Dosyalarınız saklanmaz",
+            "text": "Yaklaşık 4 MB'ye kadar dosyalar sunucumuzun belleğinde işlenir ve sonrasında saklanmaz. Daha büyük dosyalar kendi tarayıcınızda işlenir ve hiç yüklenmez."
           }
         ]
       },
@@ -4229,7 +4269,7 @@
           },
           {
             "q": "Dosyalarım güvenli ve özel mi?",
-            "a": "Dosyanız şifrelenmiş (SSL) bağlantı üzerinden gönderilir ve kimse tarafından gözden geçirilmeden otomatik olarak işlenir. Yüklenen dosyalar birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+            "a": "Evet. Yaklaşık 4 MB'ye kadar dosyalar şifreli (SSL) bir bağlantı üzerinden gönderilir, otomatik olarak işlenir ve sonrasında saklanmaz. Daha büyük dosyalar kendi tarayıcınızda işlenir ve hiç yüklenmez. Dosyalarınıza kimse bakmaz."
           },
           {
             "q": "Dosya boyutu sınırı var mı?",
@@ -4273,7 +4313,7 @@
           },
           {
             "title": "İndirin",
-            "text": "Daha küçük PDF'iniz hemen indirilmeye hazır olacak. İndirme tamamlandıktan sonra, yüklediğiniz kalan tüm dosyalar sunucumuzdan silinecektir."
+            "text": "Daha küçük PDF'iniz hemen indirilmeye hazır olacak. Dosyalarınızın bir kopyasını saklamayız."
           }
         ]
       },
@@ -4293,8 +4333,8 @@
             "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
-            "title": "Dosyalarınız silinir",
-            "text": "Yüklenen dosyalar aktarım sırasında şifrelenir ve birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+            "title": "Dosyalarınız saklanmaz",
+            "text": "Yaklaşık 4 MB'ye kadar dosyalar sunucumuzun belleğinde işlenir ve sonrasında saklanmaz. Daha büyük dosyalar kendi tarayıcınızda işlenir ve hiç yüklenmez."
           }
         ]
       },
@@ -4323,7 +4363,7 @@
           },
           {
             "q": "Dosyalarım güvenli ve özel mi?",
-            "a": "Dosyanız şifrelenmiş (SSL) bağlantı üzerinden gönderilir ve kimse tarafından gözden geçirilmeden otomatik olarak işlenir. Yüklenen dosyalar birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+            "a": "Evet. Yaklaşık 4 MB'ye kadar dosyalar şifreli (SSL) bir bağlantı üzerinden gönderilir, otomatik olarak işlenir ve sonrasında saklanmaz. Daha büyük dosyalar kendi tarayıcınızda işlenir ve hiç yüklenmez. Dosyalarınıza kimse bakmaz."
           },
           {
             "q": "Dosya boyutu sınırı var mı?",
@@ -4367,7 +4407,7 @@
           },
           {
             "title": "İndirin",
-            "text": "Daha küçük PDF'iniz hemen indirilmeye hazır olacak. İndirme tamamlandıktan sonra, yüklediğiniz kalan tüm dosyalar sunucumuzdan silinecektir."
+            "text": "Daha küçük PDF'iniz hemen indirilmeye hazır olacak. Dosyalarınızın bir kopyasını saklamayız."
           }
         ]
       },
@@ -4387,8 +4427,8 @@
             "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
-            "title": "Dosyalarınız silinir",
-            "text": "Yüklenen dosyalar aktarım sırasında şifrelenir ve birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+            "title": "Dosyalarınız saklanmaz",
+            "text": "Yaklaşık 4 MB'ye kadar dosyalar sunucumuzun belleğinde işlenir ve sonrasında saklanmaz. Daha büyük dosyalar kendi tarayıcınızda işlenir ve hiç yüklenmez."
           }
         ]
       },
@@ -4417,7 +4457,7 @@
           },
           {
             "q": "Dosyalarım güvenli ve özel mi?",
-            "a": "Dosyanız şifrelenmiş (SSL) bağlantı üzerinden gönderilir ve kimse tarafından gözden geçirilmeden otomatik olarak işlenir. Yüklenen dosyalar birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+            "a": "Evet. Yaklaşık 4 MB'ye kadar dosyalar şifreli (SSL) bir bağlantı üzerinden gönderilir, otomatik olarak işlenir ve sonrasında saklanmaz. Daha büyük dosyalar kendi tarayıcınızda işlenir ve hiç yüklenmez. Dosyalarınıza kimse bakmaz."
           },
           {
             "q": "Dosya boyutu sınırı var mı?",
@@ -4461,7 +4501,7 @@
           },
           {
             "title": "İndirin",
-            "text": "Daha küçük PDF'iniz hemen indirilmeye hazır olacak. İndirme tamamlandıktan sonra, yüklediğiniz kalan tüm dosyalar sunucumuzdan silinecektir."
+            "text": "Daha küçük PDF'iniz hemen indirilmeye hazır olacak. Dosyalarınızın bir kopyasını saklamayız."
           }
         ]
       },
@@ -4481,8 +4521,8 @@
             "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
-            "title": "Dosyalarınız silinir",
-            "text": "Yüklenen dosyalar aktarım sırasında şifrelenir ve birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+            "title": "Dosyalarınız saklanmaz",
+            "text": "Yaklaşık 4 MB'ye kadar dosyalar sunucumuzun belleğinde işlenir ve sonrasında saklanmaz. Daha büyük dosyalar kendi tarayıcınızda işlenir ve hiç yüklenmez."
           }
         ]
       },
@@ -4511,7 +4551,7 @@
           },
           {
             "q": "Dosyalarım güvenli ve özel mi?",
-            "a": "Dosyanız şifrelenmiş (SSL) bağlantı üzerinden gönderilir ve kimse tarafından gözden geçirilmeden otomatik olarak işlenir. Yüklenen dosyalar birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+            "a": "Evet. Yaklaşık 4 MB'ye kadar dosyalar şifreli (SSL) bir bağlantı üzerinden gönderilir, otomatik olarak işlenir ve sonrasında saklanmaz. Daha büyük dosyalar kendi tarayıcınızda işlenir ve hiç yüklenmez. Dosyalarınıza kimse bakmaz."
           },
           {
             "q": "Dosya boyutu sınırı var mı?",
@@ -4555,7 +4595,7 @@
           },
           {
             "title": "İndirin",
-            "text": "Daha küçük PDF'iniz hemen indirilmeye hazır olacak. İndirme tamamlandıktan sonra, yüklediğiniz kalan tüm dosyalar sunucumuzdan silinecektir."
+            "text": "Daha küçük PDF'iniz hemen indirilmeye hazır olacak. Dosyalarınızın bir kopyasını saklamayız."
           }
         ]
       },
@@ -4575,8 +4615,8 @@
             "text": "Her dosya en fazla 20 MB olabilir. Birden fazla PDF birleştirirken birleşik toplam en fazla 40 MB olabilir."
           },
           {
-            "title": "Dosyalarınız silinir",
-            "text": "Yüklenen dosyalar aktarım sırasında şifrelenir ve birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+            "title": "Dosyalarınız saklanmaz",
+            "text": "Yaklaşık 4 MB'ye kadar dosyalar sunucumuzun belleğinde işlenir ve sonrasında saklanmaz. Daha büyük dosyalar kendi tarayıcınızda işlenir ve hiç yüklenmez."
           }
         ]
       },
@@ -4605,7 +4645,7 @@
           },
           {
             "q": "Dosyalarım güvenli ve özel mi?",
-            "a": "Dosyanız şifrelenmiş (SSL) bağlantı üzerinden gönderilir ve kimse tarafından gözden geçirilmeden otomatik olarak işlenir. Yüklenen dosyalar birkaç saat içinde sunucularımızdan otomatik olarak silinir."
+            "a": "Evet. Yaklaşık 4 MB'ye kadar dosyalar şifreli (SSL) bir bağlantı üzerinden gönderilir, otomatik olarak işlenir ve sonrasında saklanmaz. Daha büyük dosyalar kendi tarayıcınızda işlenir ve hiç yüklenmez. Dosyalarınıza kimse bakmaz."
           },
           {
             "q": "Dosya boyutu sınırı var mı?",

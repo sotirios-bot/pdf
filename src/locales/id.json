@@ -49,12 +49,14 @@
     "privacy": "Kebijakan Privasi",
     "terms": "Syarat dan Ketentuan",
     "sitemap": "Peta Situs",
-    "toolsHeading": "Alat"
+    "toolsHeading": "Alat",
+    "property": "Proyek dari {x}",
+    "madeIn": "Dibuat dengan ❤️ di Singapura"
   },
   "common": {
     "languageLabel": "Bahasa",
     "relatedTools": "Alat terkait",
-    "trustNote": "🔒 File {type} diproses melalui SSL dan dihapus dalam beberapa jam — tanpa pendaftaran",
+    "trustNote": "🔒 File {type} dikirim melalui koneksi terenkripsi dan tidak disimpan — tanpa pendaftaran",
     "convertAnother": "Konversi lagi",
     "errors": {
       "locked": "PDF ini dilindungi kata sandi. Hapus dulu kata sandinya dengan Buka Kunci PDF.",
@@ -308,7 +310,7 @@
           },
           {
             "title": "Unduh hasilnya",
-            "text": "File baru Anda siap dalam hitungan detik. File yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+            "text": "File baru Anda siap dalam hitungan detik, dan kami tidak menyimpan salinan apa pun yang Anda konversi."
           }
         ]
       },
@@ -317,7 +319,7 @@
         "items": [
           {
             "title": "Privat dan aman",
-            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau file Anda."
+            "text": "File diproses otomatis melalui koneksi terenkripsi (SSL) dan tidak disimpan setelahnya. Tidak ada yang melihatnya."
           },
           {
             "title": "Cepat dan akurat",
@@ -350,7 +352,7 @@
           },
           {
             "q": "Apakah file saya aman dan privat?",
-            "a": "File Anda dikirim melalui koneksi terenkripsi (SSL) dan diproses secara otomatis tanpa ditinjau oleh siapa pun. File yang diunggah dihapus dari server kami secara otomatis dalam beberapa jam."
+            "a": "Ya. File hingga sekitar 4 MB dikirim melalui koneksi terenkripsi (SSL), diproses otomatis, dan tidak disimpan setelahnya. File yang lebih besar diproses di peramban Anda sendiri dan tidak pernah diunggah. Tidak ada yang melihat file Anda."
           },
           {
             "q": "Apakah saya perlu memasang sesuatu atau mendaftar?",
@@ -393,7 +395,7 @@
         "errorTooLarge": "File itu terlalu besar. Ukuran maksimum adalah 20 MB."
       },
       "howTo": {
-        "heading": "Cara Mengonversi File ke dan dari PDF secara Gratis",
+        "heading": "Cara Mengonversi PDF ke Excel secara Gratis",
         "steps": [
           {
             "title": "Unggah",
@@ -405,7 +407,7 @@
           },
           {
             "title": "Unduh",
-            "text": "Dokumen Excel baru Anda akan siap diunduh segera. Setelah unduhan selesai, semua file tersisa yang Anda unggah akan dihapus dari server kami."
+            "text": "Dokumen Excel baru Anda akan siap diunduh segera. Kami tidak menyimpan salinan file Anda."
           }
         ]
       },
@@ -426,7 +428,7 @@
           },
           {
             "q": "Apakah file saya aman dan privat?",
-            "a": "File Anda dikirim melalui koneksi terenkripsi (SSL) dan diproses secara otomatis tanpa ditinjau oleh siapa pun. File yang diunggah dihapus dari server kami secara otomatis dalam beberapa jam."
+            "a": "Ya. File hingga sekitar 4 MB dikirim melalui koneksi terenkripsi (SSL), diproses otomatis, dan tidak disimpan setelahnya. File yang lebih besar diproses di peramban Anda sendiri dan tidak pernah diunggah. Tidak ada yang melihat file Anda."
           },
           {
             "q": "Dapatkah saya mengonversi PDF hasil pindaian?",
@@ -468,7 +470,7 @@
         "items": [
           {
             "title": "Privat dan aman",
-            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau file Anda."
+            "text": "File diproses otomatis melalui koneksi terenkripsi (SSL) dan tidak disimpan setelahnya. Tidak ada yang melihatnya."
           },
           {
             "title": "Cepat dan akurat",
@@ -525,8 +527,8 @@
             "text": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
-            "title": "File Anda dihapus",
-            "text": "File yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+            "title": "File Anda tidak disimpan",
+            "text": "File hingga sekitar 4 MB diproses di memori server kami dan tidak disimpan setelahnya. File yang lebih besar diproses di peramban Anda sendiri dan tidak pernah diunggah."
           }
         ]
       }
@@ -561,7 +563,7 @@
           },
           {
             "title": "Unduh",
-            "text": "Dokumen Word baru Anda akan siap diunduh segera. Setelah unduhan selesai, semua file tersisa yang Anda unggah akan dihapus dari server kami."
+            "text": "Dokumen Word baru Anda akan siap diunduh segera. Kami tidak menyimpan salinan file Anda."
           }
         ]
       },
@@ -582,7 +584,7 @@
           },
           {
             "q": "Apakah file saya aman dan privat?",
-            "a": "File Anda dikirim melalui koneksi terenkripsi (SSL) dan diproses secara otomatis tanpa ditinjau oleh siapa pun. File yang diunggah dihapus dari server kami secara otomatis dalam beberapa jam."
+            "a": "Ya. File hingga sekitar 4 MB dikirim melalui koneksi terenkripsi (SSL), diproses otomatis, dan tidak disimpan setelahnya. File yang lebih besar diproses di peramban Anda sendiri dan tidak pernah diunggah. Tidak ada yang melihat file Anda."
           },
           {
             "q": "Dapatkah saya mengonversi PDF hasil pindaian?",
@@ -620,7 +622,7 @@
         "items": [
           {
             "title": "Privat dan aman",
-            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau file Anda."
+            "text": "File diproses otomatis melalui koneksi terenkripsi (SSL) dan tidak disimpan setelahnya. Tidak ada yang melihatnya."
           },
           {
             "title": "Cepat dan akurat",
@@ -681,8 +683,8 @@
             "text": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
-            "title": "File Anda dihapus",
-            "text": "File yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+            "title": "File Anda tidak disimpan",
+            "text": "File hingga sekitar 4 MB diproses di memori server kami dan tidak disimpan setelahnya. File yang lebih besar diproses di peramban Anda sendiri dan tidak pernah diunggah."
           }
         ]
       }
@@ -717,7 +719,7 @@
           },
           {
             "title": "Unduh",
-            "text": "Presentasi PowerPoint baru Anda akan siap diunduh segera. Setelah unduhan selesai, semua file tersisa yang Anda unggah akan dihapus dari server kami."
+            "text": "Presentasi PowerPoint baru Anda akan siap diunduh segera. Kami tidak menyimpan salinan file Anda."
           }
         ]
       },
@@ -738,7 +740,7 @@
           },
           {
             "q": "Apakah file saya aman dan privat?",
-            "a": "File Anda dikirim melalui koneksi terenkripsi (SSL) dan diproses secara otomatis tanpa ditinjau oleh siapa pun. File yang diunggah dihapus dari server kami secara otomatis dalam beberapa jam."
+            "a": "Ya. File hingga sekitar 4 MB dikirim melalui koneksi terenkripsi (SSL), diproses otomatis, dan tidak disimpan setelahnya. File yang lebih besar diproses di peramban Anda sendiri dan tidak pernah diunggah. Tidak ada yang melihat file Anda."
           },
           {
             "q": "Dapatkah saya mengonversi PDF hasil pindaian?",
@@ -776,7 +778,7 @@
         "items": [
           {
             "title": "Privat dan aman",
-            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau file Anda."
+            "text": "File diproses otomatis melalui koneksi terenkripsi (SSL) dan tidak disimpan setelahnya. Tidak ada yang melihatnya."
           },
           {
             "title": "Cepat dan akurat",
@@ -837,8 +839,8 @@
             "text": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
-            "title": "File Anda dihapus",
-            "text": "File yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+            "title": "File Anda tidak disimpan",
+            "text": "File hingga sekitar 4 MB diproses di memori server kami dan tidak disimpan setelahnya. File yang lebih besar diproses di peramban Anda sendiri dan tidak pernah diunggah."
           }
         ]
       }
@@ -873,7 +875,7 @@
           },
           {
             "title": "Unduh",
-            "text": "PDF baru Anda akan siap diunduh segera. Setelah unduhan selesai, semua file tersisa yang Anda unggah akan dihapus dari server kami."
+            "text": "PDF baru Anda akan siap diunduh segera. Kami tidak menyimpan salinan file Anda."
           }
         ]
       },
@@ -894,7 +896,7 @@
           },
           {
             "q": "Apakah file saya aman dan privat?",
-            "a": "File Anda dikirim melalui koneksi terenkripsi (SSL) dan diproses secara otomatis tanpa ditinjau oleh siapa pun. File yang diunggah dihapus dari server kami secara otomatis dalam beberapa jam."
+            "a": "Ya. File hingga sekitar 4 MB dikirim melalui koneksi terenkripsi (SSL), diproses otomatis, dan tidak disimpan setelahnya. File yang lebih besar diproses di peramban Anda sendiri dan tidak pernah diunggah. Tidak ada yang melihat file Anda."
           },
           {
             "q": "Apakah berfungsi di Windows, Mac, dan ponsel?",
@@ -928,7 +930,7 @@
         "items": [
           {
             "title": "Privat dan aman",
-            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau file Anda."
+            "text": "File diproses otomatis melalui koneksi terenkripsi (SSL) dan tidak disimpan setelahnya. Tidak ada yang melihatnya."
           },
           {
             "title": "Cepat dan akurat",
@@ -985,8 +987,8 @@
             "text": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
-            "title": "File Anda dihapus",
-            "text": "File yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+            "title": "File Anda tidak disimpan",
+            "text": "File hingga sekitar 4 MB diproses di memori server kami dan tidak disimpan setelahnya. File yang lebih besar diproses di peramban Anda sendiri dan tidak pernah diunggah."
           }
         ]
       }
@@ -1021,7 +1023,7 @@
           },
           {
             "title": "Unduh",
-            "text": "PDF baru Anda akan siap diunduh segera. Setelah unduhan selesai, semua file tersisa yang Anda unggah akan dihapus dari server kami."
+            "text": "PDF baru Anda akan siap diunduh segera. Kami tidak menyimpan salinan file Anda."
           }
         ]
       },
@@ -1042,7 +1044,7 @@
           },
           {
             "q": "Apakah file saya aman dan privat?",
-            "a": "File Anda dikirim melalui koneksi terenkripsi (SSL) dan diproses secara otomatis tanpa ditinjau oleh siapa pun. File yang diunggah dihapus dari server kami secara otomatis dalam beberapa jam."
+            "a": "Ya. File hingga sekitar 4 MB dikirim melalui koneksi terenkripsi (SSL), diproses otomatis, dan tidak disimpan setelahnya. File yang lebih besar diproses di peramban Anda sendiri dan tidak pernah diunggah. Tidak ada yang melihat file Anda."
           },
           {
             "q": "Apakah berfungsi di Windows, Mac, dan ponsel?",
@@ -1076,7 +1078,7 @@
         "items": [
           {
             "title": "Privat dan aman",
-            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau file Anda."
+            "text": "File diproses otomatis melalui koneksi terenkripsi (SSL) dan tidak disimpan setelahnya. Tidak ada yang melihatnya."
           },
           {
             "title": "Cepat dan akurat",
@@ -1133,8 +1135,8 @@
             "text": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
-            "title": "File Anda dihapus",
-            "text": "File yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+            "title": "File Anda tidak disimpan",
+            "text": "File hingga sekitar 4 MB diproses di memori server kami dan tidak disimpan setelahnya. File yang lebih besar diproses di peramban Anda sendiri dan tidak pernah diunggah."
           }
         ]
       }
@@ -1170,7 +1172,7 @@
           },
           {
             "title": "Unduh",
-            "text": "PDF gabungan Anda akan siap diunduh segera. Setelah unduhan selesai, semua file tersisa yang Anda unggah akan dihapus dari server kami."
+            "text": "PDF gabungan Anda akan siap diunduh segera. Kami tidak menyimpan salinan file Anda."
           }
         ]
       },
@@ -1191,7 +1193,7 @@
           },
           {
             "q": "Apakah file saya aman dan privat?",
-            "a": "File Anda dikirim melalui koneksi terenkripsi (SSL) dan diproses secara otomatis tanpa ditinjau oleh siapa pun. File yang diunggah dihapus dari server kami secara otomatis dalam beberapa jam."
+            "a": "Ya. File hingga sekitar 4 MB dikirim melalui koneksi terenkripsi (SSL), diproses otomatis, dan tidak disimpan setelahnya. File yang lebih besar diproses di peramban Anda sendiri dan tidak pernah diunggah. Tidak ada yang melihat file Anda."
           },
           {
             "q": "Apakah berfungsi di Windows, Mac, dan ponsel?",
@@ -1225,7 +1227,7 @@
         "items": [
           {
             "title": "Privat dan aman",
-            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau file Anda."
+            "text": "File diproses otomatis melalui koneksi terenkripsi (SSL) dan tidak disimpan setelahnya. Tidak ada yang melihatnya."
           },
           {
             "title": "Cepat dan akurat",
@@ -1282,8 +1284,8 @@
             "text": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
-            "title": "File Anda dihapus",
-            "text": "File yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+            "title": "File Anda tidak disimpan",
+            "text": "File hingga sekitar 4 MB diproses di memori server kami dan tidak disimpan setelahnya. File yang lebih besar diproses di peramban Anda sendiri dan tidak pernah diunggah."
           }
         ]
       }
@@ -1318,7 +1320,7 @@
           },
           {
             "title": "Unduh",
-            "text": "ZIP berisi PDF satu halaman Anda akan siap diunduh segera. Setelah unduhan selesai, semua file tersisa yang Anda unggah akan dihapus dari server kami."
+            "text": "ZIP berisi PDF satu halaman Anda akan siap diunduh segera. Kami tidak menyimpan salinan file Anda."
           }
         ]
       },
@@ -1339,7 +1341,7 @@
           },
           {
             "q": "Apakah file saya aman dan privat?",
-            "a": "File Anda dikirim melalui koneksi terenkripsi (SSL) dan diproses secara otomatis tanpa ditinjau oleh siapa pun. File yang diunggah dihapus dari server kami secara otomatis dalam beberapa jam."
+            "a": "Ya. File hingga sekitar 4 MB dikirim melalui koneksi terenkripsi (SSL), diproses otomatis, dan tidak disimpan setelahnya. File yang lebih besar diproses di peramban Anda sendiri dan tidak pernah diunggah. Tidak ada yang melihat file Anda."
           },
           {
             "q": "Apakah berfungsi di Windows, Mac, dan ponsel?",
@@ -1373,7 +1375,7 @@
         "items": [
           {
             "title": "Privat dan aman",
-            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau file Anda."
+            "text": "File diproses otomatis melalui koneksi terenkripsi (SSL) dan tidak disimpan setelahnya. Tidak ada yang melihatnya."
           },
           {
             "title": "Cepat dan akurat",
@@ -1430,8 +1432,8 @@
             "text": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
-            "title": "File Anda dihapus",
-            "text": "File yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+            "title": "File Anda tidak disimpan",
+            "text": "File hingga sekitar 4 MB diproses di memori server kami dan tidak disimpan setelahnya. File yang lebih besar diproses di peramban Anda sendiri dan tidak pernah diunggah."
           }
         ]
       }
@@ -1467,7 +1469,7 @@
           },
           {
             "title": "Unduh",
-            "text": "PDF baru Anda tanpa halaman tersebut akan siap diunduh segera. Setelah unduhan selesai, semua file tersisa yang Anda unggah akan dihapus dari server kami."
+            "text": "PDF baru Anda tanpa halaman tersebut akan siap diunduh segera. Kami tidak menyimpan salinan file Anda."
           }
         ]
       },
@@ -1488,7 +1490,7 @@
           },
           {
             "q": "Apakah file saya aman dan privat?",
-            "a": "File Anda dikirim melalui koneksi terenkripsi (SSL) dan diproses secara otomatis tanpa ditinjau oleh siapa pun. File yang diunggah dihapus dari server kami secara otomatis dalam beberapa jam."
+            "a": "Ya. File hingga sekitar 4 MB dikirim melalui koneksi terenkripsi (SSL), diproses otomatis, dan tidak disimpan setelahnya. File yang lebih besar diproses di peramban Anda sendiri dan tidak pernah diunggah. Tidak ada yang melihat file Anda."
           },
           {
             "q": "Apakah berfungsi di Windows, Mac, dan ponsel?",
@@ -1522,7 +1524,7 @@
         "items": [
           {
             "title": "Privat dan aman",
-            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau file Anda."
+            "text": "File diproses otomatis melalui koneksi terenkripsi (SSL) dan tidak disimpan setelahnya. Tidak ada yang melihatnya."
           },
           {
             "title": "Cepat dan akurat",
@@ -1579,8 +1581,8 @@
             "text": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
-            "title": "File Anda dihapus",
-            "text": "File yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+            "title": "File Anda tidak disimpan",
+            "text": "File hingga sekitar 4 MB diproses di memori server kami dan tidak disimpan setelahnya. File yang lebih besar diproses di peramban Anda sendiri dan tidak pernah diunggah."
           }
         ]
       }
@@ -1615,7 +1617,7 @@
           },
           {
             "title": "Unduh",
-            "text": "PDF Anda yang lebih kecil akan siap diunduh segera. Setelah unduhan selesai, semua file tersisa yang Anda unggah akan dihapus dari server kami."
+            "text": "PDF Anda yang lebih kecil akan siap diunduh segera. Kami tidak menyimpan salinan file Anda."
           }
         ]
       },
@@ -1636,7 +1638,7 @@
           },
           {
             "q": "Apakah file saya aman dan privat?",
-            "a": "File Anda dikirim melalui koneksi terenkripsi (SSL) dan diproses secara otomatis tanpa ditinjau oleh siapa pun. File yang diunggah dihapus dari server kami secara otomatis dalam beberapa jam."
+            "a": "Ya. File hingga sekitar 4 MB dikirim melalui koneksi terenkripsi (SSL), diproses otomatis, dan tidak disimpan setelahnya. File yang lebih besar diproses di peramban Anda sendiri dan tidak pernah diunggah. Tidak ada yang melihat file Anda."
           },
           {
             "q": "Apakah berfungsi di Windows, Mac, dan ponsel?",
@@ -1674,7 +1676,7 @@
         "items": [
           {
             "title": "Privat dan aman",
-            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau file Anda."
+            "text": "File diproses otomatis melalui koneksi terenkripsi (SSL) dan tidak disimpan setelahnya. Tidak ada yang melihatnya."
           },
           {
             "title": "Cepat dan akurat",
@@ -1731,8 +1733,8 @@
             "text": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
-            "title": "File Anda dihapus",
-            "text": "File yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+            "title": "File Anda tidak disimpan",
+            "text": "File hingga sekitar 4 MB diproses di memori server kami dan tidak disimpan setelahnya. File yang lebih besar diproses di peramban Anda sendiri dan tidak pernah diunggah."
           }
         ]
       }
@@ -1767,7 +1769,7 @@
           },
           {
             "title": "Unduh",
-            "text": "PDF baru Anda akan siap diunduh segera. Setelah unduhan selesai, semua file tersisa yang Anda unggah akan dihapus dari server kami."
+            "text": "PDF baru Anda akan siap diunduh segera. Kami tidak menyimpan salinan file Anda."
           }
         ]
       },
@@ -1788,7 +1790,7 @@
           },
           {
             "q": "Apakah file saya aman dan privat?",
-            "a": "File Anda dikirim melalui koneksi terenkripsi (SSL) dan diproses secara otomatis tanpa ditinjau oleh siapa pun. File yang diunggah dihapus dari server kami secara otomatis dalam beberapa jam."
+            "a": "Ya. File hingga sekitar 4 MB dikirim melalui koneksi terenkripsi (SSL), diproses otomatis, dan tidak disimpan setelahnya. File yang lebih besar diproses di peramban Anda sendiri dan tidak pernah diunggah. Tidak ada yang melihat file Anda."
           },
           {
             "q": "Apakah berfungsi di Windows, Mac, dan ponsel?",
@@ -1822,7 +1824,7 @@
         "items": [
           {
             "title": "Privat dan aman",
-            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau file Anda."
+            "text": "File diproses otomatis melalui koneksi terenkripsi (SSL) dan tidak disimpan setelahnya. Tidak ada yang melihatnya."
           },
           {
             "title": "Cepat dan akurat",
@@ -1879,8 +1881,8 @@
             "text": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
-            "title": "File Anda dihapus",
-            "text": "File yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+            "title": "File Anda tidak disimpan",
+            "text": "File hingga sekitar 4 MB diproses di memori server kami dan tidak disimpan setelahnya. File yang lebih besar diproses di peramban Anda sendiri dan tidak pernah diunggah."
           }
         ]
       }
@@ -1915,7 +1917,7 @@
           },
           {
             "title": "Unduh",
-            "text": "PDF baru Anda akan siap diunduh segera. Setelah unduhan selesai, semua file tersisa yang Anda unggah akan dihapus dari server kami."
+            "text": "PDF baru Anda akan siap diunduh segera. Kami tidak menyimpan salinan file Anda."
           }
         ]
       },
@@ -1936,7 +1938,7 @@
           },
           {
             "q": "Apakah file saya aman dan privat?",
-            "a": "File Anda dikirim melalui koneksi terenkripsi (SSL) dan diproses secara otomatis tanpa ditinjau oleh siapa pun. File yang diunggah dihapus dari server kami secara otomatis dalam beberapa jam."
+            "a": "Ya. File hingga sekitar 4 MB dikirim melalui koneksi terenkripsi (SSL), diproses otomatis, dan tidak disimpan setelahnya. File yang lebih besar diproses di peramban Anda sendiri dan tidak pernah diunggah. Tidak ada yang melihat file Anda."
           },
           {
             "q": "Apakah berfungsi di Windows, Mac, dan ponsel?",
@@ -1970,7 +1972,7 @@
         "items": [
           {
             "title": "Privat dan aman",
-            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau file Anda."
+            "text": "File diproses otomatis melalui koneksi terenkripsi (SSL) dan tidak disimpan setelahnya. Tidak ada yang melihatnya."
           },
           {
             "title": "Cepat dan akurat",
@@ -2027,8 +2029,8 @@
             "text": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
-            "title": "File Anda dihapus",
-            "text": "File yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+            "title": "File Anda tidak disimpan",
+            "text": "File hingga sekitar 4 MB diproses di memori server kami dan tidak disimpan setelahnya. File yang lebih besar diproses di peramban Anda sendiri dan tidak pernah diunggah."
           }
         ]
       }
@@ -2063,7 +2065,7 @@
           },
           {
             "title": "Unduh",
-            "text": "File teks baru Anda akan siap diunduh segera. Setelah unduhan selesai, semua file tersisa yang Anda unggah akan dihapus dari server kami."
+            "text": "File teks baru Anda akan siap diunduh segera. Kami tidak menyimpan salinan file Anda."
           }
         ]
       },
@@ -2084,7 +2086,7 @@
           },
           {
             "q": "Apakah file saya aman dan privat?",
-            "a": "File Anda dikirim melalui koneksi terenkripsi (SSL) dan diproses secara otomatis tanpa ditinjau oleh siapa pun. File yang diunggah dihapus dari server kami secara otomatis dalam beberapa jam."
+            "a": "Ya. File hingga sekitar 4 MB dikirim melalui koneksi terenkripsi (SSL), diproses otomatis, dan tidak disimpan setelahnya. File yang lebih besar diproses di peramban Anda sendiri dan tidak pernah diunggah. Tidak ada yang melihat file Anda."
           },
           {
             "q": "Apakah berfungsi di Windows, Mac, dan ponsel?",
@@ -2118,7 +2120,7 @@
         "items": [
           {
             "title": "Privat dan aman",
-            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau file Anda."
+            "text": "File diproses otomatis melalui koneksi terenkripsi (SSL) dan tidak disimpan setelahnya. Tidak ada yang melihatnya."
           },
           {
             "title": "Cepat dan akurat",
@@ -2179,8 +2181,8 @@
             "text": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
-            "title": "File Anda dihapus",
-            "text": "File yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+            "title": "File Anda tidak disimpan",
+            "text": "File hingga sekitar 4 MB diproses di memori server kami dan tidak disimpan setelahnya. File yang lebih besar diproses di peramban Anda sendiri dan tidak pernah diunggah."
           }
         ]
       }
@@ -2215,7 +2217,7 @@
           },
           {
             "title": "Unduh",
-            "text": "Gambar DXF baru Anda akan siap diunduh segera – buka di AutoCAD atau aplikasi CAD apa pun. Setelah unduhan selesai, semua file tersisa yang Anda unggah akan dihapus dari server kami."
+            "text": "Gambar DXF baru Anda akan siap diunduh segera – buka di AutoCAD atau aplikasi CAD apa pun. Kami tidak menyimpan salinan file Anda."
           }
         ]
       },
@@ -2240,7 +2242,7 @@
           },
           {
             "q": "Apakah file saya aman dan privat?",
-            "a": "File Anda dikirim melalui koneksi terenkripsi (SSL) dan diproses secara otomatis tanpa ditinjau oleh siapa pun. File yang diunggah dihapus dari server kami secara otomatis dalam beberapa jam."
+            "a": "Ya. File hingga sekitar 4 MB dikirim melalui koneksi terenkripsi (SSL), diproses otomatis, dan tidak disimpan setelahnya. File yang lebih besar diproses di peramban Anda sendiri dan tidak pernah diunggah. Tidak ada yang melihat file Anda."
           },
           {
             "q": "Apakah berfungsi di Windows, Mac, dan ponsel?",
@@ -2270,7 +2272,7 @@
         "items": [
           {
             "title": "Privat dan aman",
-            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau file Anda."
+            "text": "File diproses otomatis melalui koneksi terenkripsi (SSL) dan tidak disimpan setelahnya. Tidak ada yang melihatnya."
           },
           {
             "title": "Cepat dan akurat",
@@ -2327,8 +2329,8 @@
             "text": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
-            "title": "File Anda dihapus",
-            "text": "File yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+            "title": "File Anda tidak disimpan",
+            "text": "File hingga sekitar 4 MB diproses di memori server kami dan tidak disimpan setelahnya. File yang lebih besar diproses di peramban Anda sendiri dan tidak pernah diunggah."
           }
         ]
       }
@@ -2364,7 +2366,7 @@
           },
           {
             "title": "Unduh",
-            "text": "PDF baru Anda akan siap diunduh segera. Setelah unduhan selesai, semua file tersisa yang Anda unggah akan dihapus dari server kami."
+            "text": "PDF baru Anda akan siap diunduh segera. Kami tidak menyimpan salinan file Anda."
           }
         ]
       },
@@ -2385,7 +2387,7 @@
           },
           {
             "q": "Apakah file saya aman dan privat?",
-            "a": "File Anda dikirim melalui koneksi terenkripsi (SSL) dan diproses secara otomatis tanpa ditinjau oleh siapa pun. File yang diunggah dihapus dari server kami secara otomatis dalam beberapa jam."
+            "a": "Ya. File hingga sekitar 4 MB dikirim melalui koneksi terenkripsi (SSL), diproses otomatis, dan tidak disimpan setelahnya. File yang lebih besar diproses di peramban Anda sendiri dan tidak pernah diunggah. Tidak ada yang melihat file Anda."
           },
           {
             "q": "Apakah berfungsi di Windows, Mac, dan ponsel?",
@@ -2419,7 +2421,7 @@
         "items": [
           {
             "title": "Privat dan aman",
-            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau file Anda."
+            "text": "File diproses otomatis melalui koneksi terenkripsi (SSL) dan tidak disimpan setelahnya. Tidak ada yang melihatnya."
           },
           {
             "title": "Cepat dan akurat",
@@ -2476,8 +2478,8 @@
             "text": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
-            "title": "File Anda dihapus",
-            "text": "File yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+            "title": "File Anda tidak disimpan",
+            "text": "File hingga sekitar 4 MB diproses di memori server kami dan tidak disimpan setelahnya. File yang lebih besar diproses di peramban Anda sendiri dan tidak pernah diunggah."
           }
         ]
       }
@@ -2512,7 +2514,7 @@
           },
           {
             "title": "Unduh",
-            "text": "PDF baru Anda akan siap diunduh segera. Setelah unduhan selesai, semua file tersisa yang Anda unggah akan dihapus dari server kami."
+            "text": "PDF baru Anda akan siap diunduh segera. Kami tidak menyimpan salinan file Anda."
           }
         ]
       },
@@ -2533,7 +2535,7 @@
           },
           {
             "q": "Apakah file saya aman dan privat?",
-            "a": "File Anda dikirim melalui koneksi terenkripsi (SSL) dan diproses secara otomatis tanpa ditinjau oleh siapa pun. File yang diunggah dihapus dari server kami secara otomatis dalam beberapa jam."
+            "a": "Ya. File hingga sekitar 4 MB dikirim melalui koneksi terenkripsi (SSL), diproses otomatis, dan tidak disimpan setelahnya. File yang lebih besar diproses di peramban Anda sendiri dan tidak pernah diunggah. Tidak ada yang melihat file Anda."
           },
           {
             "q": "Apakah berfungsi di Windows, Mac, dan ponsel?",
@@ -2563,7 +2565,7 @@
         "items": [
           {
             "title": "Privat dan aman",
-            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau file Anda."
+            "text": "File diproses otomatis melalui koneksi terenkripsi (SSL) dan tidak disimpan setelahnya. Tidak ada yang melihatnya."
           },
           {
             "title": "Cepat dan akurat",
@@ -2620,8 +2622,8 @@
             "text": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
-            "title": "File Anda dihapus",
-            "text": "File yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+            "title": "File Anda tidak disimpan",
+            "text": "File hingga sekitar 4 MB diproses di memori server kami dan tidak disimpan setelahnya. File yang lebih besar diproses di peramban Anda sendiri dan tidak pernah diunggah."
           }
         ]
       }
@@ -2657,7 +2659,7 @@
           },
           {
             "title": "Unduh",
-            "text": "PDF baru Anda yang hanya berisi halaman tersebut akan siap diunduh segera. Setelah unduhan selesai, semua file tersisa yang Anda unggah akan dihapus dari server kami."
+            "text": "PDF baru Anda yang hanya berisi halaman tersebut akan siap diunduh segera. Kami tidak menyimpan salinan file Anda."
           }
         ]
       },
@@ -2678,7 +2680,7 @@
           },
           {
             "q": "Apakah file saya aman dan privat?",
-            "a": "File Anda dikirim melalui koneksi terenkripsi (SSL) dan diproses secara otomatis tanpa ditinjau oleh siapa pun. File yang diunggah dihapus dari server kami secara otomatis dalam beberapa jam."
+            "a": "Ya. File hingga sekitar 4 MB dikirim melalui koneksi terenkripsi (SSL), diproses otomatis, dan tidak disimpan setelahnya. File yang lebih besar diproses di peramban Anda sendiri dan tidak pernah diunggah. Tidak ada yang melihat file Anda."
           },
           {
             "q": "Apakah berfungsi di Windows, Mac, dan ponsel?",
@@ -2708,7 +2710,7 @@
         "items": [
           {
             "title": "Privat dan aman",
-            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau file Anda."
+            "text": "File diproses otomatis melalui koneksi terenkripsi (SSL) dan tidak disimpan setelahnya. Tidak ada yang melihatnya."
           },
           {
             "title": "Cepat dan akurat",
@@ -2765,8 +2767,8 @@
             "text": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
-            "title": "File Anda dihapus",
-            "text": "File yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+            "title": "File Anda tidak disimpan",
+            "text": "File hingga sekitar 4 MB diproses di memori server kami dan tidak disimpan setelahnya. File yang lebih besar diproses di peramban Anda sendiri dan tidak pernah diunggah."
           }
         ]
       }
@@ -2802,7 +2804,7 @@
           },
           {
             "title": "Unduh",
-            "text": "PDF bertanda air Anda akan siap diunduh segera. Setelah unduhan selesai, semua file tersisa yang Anda unggah akan dihapus dari server kami."
+            "text": "PDF bertanda air Anda akan siap diunduh segera. Kami tidak menyimpan salinan file Anda."
           }
         ]
       },
@@ -2823,7 +2825,7 @@
           },
           {
             "q": "Apakah file saya aman dan privat?",
-            "a": "File Anda dikirim melalui koneksi terenkripsi (SSL) dan diproses secara otomatis tanpa ditinjau oleh siapa pun. File yang diunggah dihapus dari server kami secara otomatis dalam beberapa jam."
+            "a": "Ya. File hingga sekitar 4 MB dikirim melalui koneksi terenkripsi (SSL), diproses otomatis, dan tidak disimpan setelahnya. File yang lebih besar diproses di peramban Anda sendiri dan tidak pernah diunggah. Tidak ada yang melihat file Anda."
           },
           {
             "q": "Apakah berfungsi di Windows, Mac, dan ponsel?",
@@ -2857,7 +2859,7 @@
         "items": [
           {
             "title": "Privat dan aman",
-            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau file Anda."
+            "text": "File diproses otomatis melalui koneksi terenkripsi (SSL) dan tidak disimpan setelahnya. Tidak ada yang melihatnya."
           },
           {
             "title": "Cepat dan akurat",
@@ -2914,8 +2916,8 @@
             "text": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
-            "title": "File Anda dihapus",
-            "text": "File yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+            "title": "File Anda tidak disimpan",
+            "text": "File hingga sekitar 4 MB diproses di memori server kami dan tidak disimpan setelahnya. File yang lebih besar diproses di peramban Anda sendiri dan tidak pernah diunggah."
           }
         ]
       }
@@ -2950,7 +2952,7 @@
           },
           {
             "title": "Unduh",
-            "text": "PDF bernomor Anda akan siap diunduh segera. Setelah unduhan selesai, semua file tersisa yang Anda unggah akan dihapus dari server kami."
+            "text": "PDF bernomor Anda akan siap diunduh segera. Kami tidak menyimpan salinan file Anda."
           }
         ]
       },
@@ -2971,7 +2973,7 @@
           },
           {
             "q": "Apakah file saya aman dan privat?",
-            "a": "File Anda dikirim melalui koneksi terenkripsi (SSL) dan diproses secara otomatis tanpa ditinjau oleh siapa pun. File yang diunggah dihapus dari server kami secara otomatis dalam beberapa jam."
+            "a": "Ya. File hingga sekitar 4 MB dikirim melalui koneksi terenkripsi (SSL), diproses otomatis, dan tidak disimpan setelahnya. File yang lebih besar diproses di peramban Anda sendiri dan tidak pernah diunggah. Tidak ada yang melihat file Anda."
           },
           {
             "q": "Apakah berfungsi di Windows, Mac, dan ponsel?",
@@ -3005,7 +3007,7 @@
         "items": [
           {
             "title": "Privat dan aman",
-            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau file Anda."
+            "text": "File diproses otomatis melalui koneksi terenkripsi (SSL) dan tidak disimpan setelahnya. Tidak ada yang melihatnya."
           },
           {
             "title": "Cepat dan akurat",
@@ -3062,8 +3064,8 @@
             "text": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
-            "title": "File Anda dihapus",
-            "text": "File yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+            "title": "File Anda tidak disimpan",
+            "text": "File hingga sekitar 4 MB diproses di memori server kami dan tidak disimpan setelahnya. File yang lebih besar diproses di peramban Anda sendiri dan tidak pernah diunggah."
           }
         ]
       }
@@ -3145,7 +3147,7 @@
         "items": [
           {
             "title": "Privat dan aman",
-            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau file Anda."
+            "text": "File diproses otomatis melalui koneksi terenkripsi (SSL) dan tidak disimpan setelahnya. Tidak ada yang melihatnya."
           },
           {
             "title": "Cepat dan akurat",
@@ -3206,8 +3208,8 @@
             "text": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
-            "title": "File Anda dihapus",
-            "text": "File yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+            "title": "File Anda tidak disimpan",
+            "text": "File hingga sekitar 4 MB diproses di memori server kami dan tidak disimpan setelahnya. File yang lebih besar diproses di peramban Anda sendiri dan tidak pernah diunggah."
           }
         ]
       }
@@ -3289,7 +3291,7 @@
         "items": [
           {
             "title": "Privat dan aman",
-            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau file Anda."
+            "text": "File diproses otomatis melalui koneksi terenkripsi (SSL) dan tidak disimpan setelahnya. Tidak ada yang melihatnya."
           },
           {
             "title": "Cepat dan akurat",
@@ -3350,8 +3352,8 @@
             "text": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
-            "title": "File Anda dihapus",
-            "text": "File yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+            "title": "File Anda tidak disimpan",
+            "text": "File hingga sekitar 4 MB diproses di memori server kami dan tidak disimpan setelahnya. File yang lebih besar diproses di peramban Anda sendiri dan tidak pernah diunggah."
           }
         ]
       }
@@ -3433,7 +3435,7 @@
         "items": [
           {
             "title": "Privat dan aman",
-            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau file Anda."
+            "text": "File diproses otomatis melalui koneksi terenkripsi (SSL) dan tidak disimpan setelahnya. Tidak ada yang melihatnya."
           },
           {
             "title": "Cepat dan akurat",
@@ -3494,8 +3496,8 @@
             "text": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
-            "title": "File Anda dihapus",
-            "text": "File yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+            "title": "File Anda tidak disimpan",
+            "text": "File hingga sekitar 4 MB diproses di memori server kami dan tidak disimpan setelahnya. File yang lebih besar diproses di peramban Anda sendiri dan tidak pernah diunggah."
           }
         ]
       }
@@ -3578,7 +3580,7 @@
         "items": [
           {
             "title": "Privat dan aman",
-            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau file Anda."
+            "text": "File diproses otomatis melalui koneksi terenkripsi (SSL) dan tidak disimpan setelahnya. Tidak ada yang melihatnya."
           },
           {
             "title": "Cepat dan akurat",
@@ -3639,8 +3641,8 @@
             "text": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
-            "title": "File Anda dihapus",
-            "text": "File yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+            "title": "File Anda tidak disimpan",
+            "text": "File hingga sekitar 4 MB diproses di memori server kami dan tidak disimpan setelahnya. File yang lebih besar diproses di peramban Anda sendiri dan tidak pernah diunggah."
           }
         ]
       }
@@ -3723,7 +3725,7 @@
         "items": [
           {
             "title": "Privat dan aman",
-            "text": "Setiap unggahan melewati koneksi terenkripsi (SSL) dan dihapus otomatis dalam beberapa jam. Tidak ada yang meninjau file Anda."
+            "text": "File diproses otomatis melalui koneksi terenkripsi (SSL) dan tidak disimpan setelahnya. Tidak ada yang melihatnya."
           },
           {
             "title": "Cepat dan akurat",
@@ -3784,8 +3786,8 @@
             "text": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
-            "title": "File Anda dihapus",
-            "text": "File yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+            "title": "File Anda tidak disimpan",
+            "text": "File hingga sekitar 4 MB diproses di memori server kami dan tidak disimpan setelahnya. File yang lebih besar diproses di peramban Anda sendiri dan tidak pernah diunggah."
           }
         ]
       }
@@ -3821,7 +3823,7 @@
           },
           {
             "title": "Unduh",
-            "text": "PDF Anda yang lebih kecil akan siap diunduh segera. Setelah unduhan selesai, semua file tersisa yang Anda unggah akan dihapus dari server kami."
+            "text": "PDF Anda yang lebih kecil akan siap diunduh segera. Kami tidak menyimpan salinan file Anda."
           }
         ]
       },
@@ -3841,8 +3843,8 @@
             "text": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
-            "title": "File Anda dihapus",
-            "text": "File yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+            "title": "File Anda tidak disimpan",
+            "text": "File hingga sekitar 4 MB diproses di memori server kami dan tidak disimpan setelahnya. File yang lebih besar diproses di peramban Anda sendiri dan tidak pernah diunggah."
           }
         ]
       },
@@ -3871,7 +3873,7 @@
           },
           {
             "q": "Apakah file saya aman dan privat?",
-            "a": "File Anda dikirim melalui koneksi terenkripsi (SSL) dan diproses secara otomatis tanpa ditinjau oleh siapa pun. File yang diunggah dihapus dari server kami secara otomatis dalam beberapa jam."
+            "a": "Ya. File hingga sekitar 4 MB dikirim melalui koneksi terenkripsi (SSL), diproses otomatis, dan tidak disimpan setelahnya. File yang lebih besar diproses di peramban Anda sendiri dan tidak pernah diunggah. Tidak ada yang melihat file Anda."
           },
           {
             "q": "Apakah ada batas ukuran file?",
@@ -3915,7 +3917,7 @@
           },
           {
             "title": "Unduh",
-            "text": "PDF Anda yang lebih kecil akan siap diunduh segera. Setelah unduhan selesai, semua file tersisa yang Anda unggah akan dihapus dari server kami."
+            "text": "PDF Anda yang lebih kecil akan siap diunduh segera. Kami tidak menyimpan salinan file Anda."
           }
         ]
       },
@@ -3935,8 +3937,8 @@
             "text": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
-            "title": "File Anda dihapus",
-            "text": "File yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+            "title": "File Anda tidak disimpan",
+            "text": "File hingga sekitar 4 MB diproses di memori server kami dan tidak disimpan setelahnya. File yang lebih besar diproses di peramban Anda sendiri dan tidak pernah diunggah."
           }
         ]
       },
@@ -3965,7 +3967,7 @@
           },
           {
             "q": "Apakah file saya aman dan privat?",
-            "a": "File Anda dikirim melalui koneksi terenkripsi (SSL) dan diproses secara otomatis tanpa ditinjau oleh siapa pun. File yang diunggah dihapus dari server kami secara otomatis dalam beberapa jam."
+            "a": "Ya. File hingga sekitar 4 MB dikirim melalui koneksi terenkripsi (SSL), diproses otomatis, dan tidak disimpan setelahnya. File yang lebih besar diproses di peramban Anda sendiri dan tidak pernah diunggah. Tidak ada yang melihat file Anda."
           },
           {
             "q": "Apakah ada batas ukuran file?",
@@ -4009,7 +4011,7 @@
           },
           {
             "title": "Unduh",
-            "text": "PDF Anda yang lebih kecil akan siap diunduh segera. Setelah unduhan selesai, semua file tersisa yang Anda unggah akan dihapus dari server kami."
+            "text": "PDF Anda yang lebih kecil akan siap diunduh segera. Kami tidak menyimpan salinan file Anda."
           }
         ]
       },
@@ -4029,8 +4031,8 @@
             "text": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
-            "title": "File Anda dihapus",
-            "text": "File yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+            "title": "File Anda tidak disimpan",
+            "text": "File hingga sekitar 4 MB diproses di memori server kami dan tidak disimpan setelahnya. File yang lebih besar diproses di peramban Anda sendiri dan tidak pernah diunggah."
           }
         ]
       },
@@ -4059,7 +4061,7 @@
           },
           {
             "q": "Apakah file saya aman dan privat?",
-            "a": "File Anda dikirim melalui koneksi terenkripsi (SSL) dan diproses secara otomatis tanpa ditinjau oleh siapa pun. File yang diunggah dihapus dari server kami secara otomatis dalam beberapa jam."
+            "a": "Ya. File hingga sekitar 4 MB dikirim melalui koneksi terenkripsi (SSL), diproses otomatis, dan tidak disimpan setelahnya. File yang lebih besar diproses di peramban Anda sendiri dan tidak pernah diunggah. Tidak ada yang melihat file Anda."
           },
           {
             "q": "Apakah ada batas ukuran file?",
@@ -4103,7 +4105,7 @@
           },
           {
             "title": "Unduh",
-            "text": "PDF Anda yang lebih kecil akan siap diunduh segera. Setelah unduhan selesai, semua file tersisa yang Anda unggah akan dihapus dari server kami."
+            "text": "PDF Anda yang lebih kecil akan siap diunduh segera. Kami tidak menyimpan salinan file Anda."
           }
         ]
       },
@@ -4123,8 +4125,8 @@
             "text": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
-            "title": "File Anda dihapus",
-            "text": "File yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+            "title": "File Anda tidak disimpan",
+            "text": "File hingga sekitar 4 MB diproses di memori server kami dan tidak disimpan setelahnya. File yang lebih besar diproses di peramban Anda sendiri dan tidak pernah diunggah."
           }
         ]
       },
@@ -4153,7 +4155,7 @@
           },
           {
             "q": "Apakah file saya aman dan privat?",
-            "a": "File Anda dikirim melalui koneksi terenkripsi (SSL) dan diproses secara otomatis tanpa ditinjau oleh siapa pun. File yang diunggah dihapus dari server kami secara otomatis dalam beberapa jam."
+            "a": "Ya. File hingga sekitar 4 MB dikirim melalui koneksi terenkripsi (SSL), diproses otomatis, dan tidak disimpan setelahnya. File yang lebih besar diproses di peramban Anda sendiri dan tidak pernah diunggah. Tidak ada yang melihat file Anda."
           },
           {
             "q": "Apakah ada batas ukuran file?",
@@ -4197,7 +4199,7 @@
           },
           {
             "title": "Unduh",
-            "text": "PDF Anda yang lebih kecil akan siap diunduh segera. Setelah unduhan selesai, semua file tersisa yang Anda unggah akan dihapus dari server kami."
+            "text": "PDF Anda yang lebih kecil akan siap diunduh segera. Kami tidak menyimpan salinan file Anda."
           }
         ]
       },
@@ -4217,8 +4219,8 @@
             "text": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
-            "title": "File Anda dihapus",
-            "text": "File yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+            "title": "File Anda tidak disimpan",
+            "text": "File hingga sekitar 4 MB diproses di memori server kami dan tidak disimpan setelahnya. File yang lebih besar diproses di peramban Anda sendiri dan tidak pernah diunggah."
           }
         ]
       },
@@ -4247,7 +4249,7 @@
           },
           {
             "q": "Apakah file saya aman dan privat?",
-            "a": "File Anda dikirim melalui koneksi terenkripsi (SSL) dan diproses secara otomatis tanpa ditinjau oleh siapa pun. File yang diunggah dihapus dari server kami secara otomatis dalam beberapa jam."
+            "a": "Ya. File hingga sekitar 4 MB dikirim melalui koneksi terenkripsi (SSL), diproses otomatis, dan tidak disimpan setelahnya. File yang lebih besar diproses di peramban Anda sendiri dan tidak pernah diunggah. Tidak ada yang melihat file Anda."
           },
           {
             "q": "Apakah ada batas ukuran file?",
@@ -4291,7 +4293,7 @@
           },
           {
             "title": "Unduh",
-            "text": "PDF Anda yang lebih kecil akan siap diunduh segera. Setelah unduhan selesai, semua file tersisa yang Anda unggah akan dihapus dari server kami."
+            "text": "PDF Anda yang lebih kecil akan siap diunduh segera. Kami tidak menyimpan salinan file Anda."
           }
         ]
       },
@@ -4311,8 +4313,8 @@
             "text": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
-            "title": "File Anda dihapus",
-            "text": "File yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+            "title": "File Anda tidak disimpan",
+            "text": "File hingga sekitar 4 MB diproses di memori server kami dan tidak disimpan setelahnya. File yang lebih besar diproses di peramban Anda sendiri dan tidak pernah diunggah."
           }
         ]
       },
@@ -4341,7 +4343,7 @@
           },
           {
             "q": "Apakah file saya aman dan privat?",
-            "a": "File Anda dikirim melalui koneksi terenkripsi (SSL) dan diproses secara otomatis tanpa ditinjau oleh siapa pun. File yang diunggah dihapus dari server kami secara otomatis dalam beberapa jam."
+            "a": "Ya. File hingga sekitar 4 MB dikirim melalui koneksi terenkripsi (SSL), diproses otomatis, dan tidak disimpan setelahnya. File yang lebih besar diproses di peramban Anda sendiri dan tidak pernah diunggah. Tidak ada yang melihat file Anda."
           },
           {
             "q": "Apakah ada batas ukuran file?",
@@ -4385,7 +4387,7 @@
           },
           {
             "title": "Unduh",
-            "text": "PDF Anda yang lebih kecil akan siap diunduh segera. Setelah unduhan selesai, semua file tersisa yang Anda unggah akan dihapus dari server kami."
+            "text": "PDF Anda yang lebih kecil akan siap diunduh segera. Kami tidak menyimpan salinan file Anda."
           }
         ]
       },
@@ -4405,8 +4407,8 @@
             "text": "Setiap file bisa sampai 20 MB. Saat menggabungkan beberapa PDF, total gabungannya bisa sampai 40 MB."
           },
           {
-            "title": "File Anda dihapus",
-            "text": "File yang diunggah dienkripsi saat transit dan otomatis dihapus dari server kami dalam beberapa jam."
+            "title": "File Anda tidak disimpan",
+            "text": "File hingga sekitar 4 MB diproses di memori server kami dan tidak disimpan setelahnya. File yang lebih besar diproses di peramban Anda sendiri dan tidak pernah diunggah."
           }
         ]
       },
@@ -4435,7 +4437,7 @@
           },
           {
             "q": "Apakah file saya aman dan privat?",
-            "a": "File Anda dikirim melalui koneksi terenkripsi (SSL) dan diproses secara otomatis tanpa ditinjau oleh siapa pun. File yang diunggah dihapus dari server kami secara otomatis dalam beberapa jam."
+            "a": "Ya. File hingga sekitar 4 MB dikirim melalui koneksi terenkripsi (SSL), diproses otomatis, dan tidak disimpan setelahnya. File yang lebih besar diproses di peramban Anda sendiri dan tidak pernah diunggah. Tidak ada yang melihat file Anda."
           },
           {
             "q": "Apakah ada batas ukuran file?",
@@ -4447,6 +4449,214 @@
           }
         ]
       }
+    },
+    "privacy": {
+      "slug": "privacy",
+      "title": "Kebijakan Privasi — PDFConvertMe",
+      "metaDescription": "Cara PDFConvertMe menangani berkas, cookie, analitik, dan iklan, serta pilihan yang Anda miliki.",
+      "h1": "Kebijakan Privasi",
+      "lastUpdatedLabel": "Terakhir diperbarui",
+      "sections": [
+        {
+          "heading": "1. Pendahuluan",
+          "body": [
+            "Kebijakan Privasi ini menjelaskan cara kami mengumpulkan, menggunakan, dan melindungi informasi pribadi Anda saat Anda menggunakan situs web ini dan layanan konversi berkasnya (\"Layanan\"). Kami berkomitmen melindungi privasi Anda dan menangani data Anda secara bertanggung jawab."
+          ]
+        },
+        {
+          "heading": "2. Siapa Kami",
+          "body": [
+            "Layanan ini dioperasikan oleh XYZ Lab Pte. Ltd. (xyzlab.com), pengendali data, yang berkantor terdaftar di 160 Robinson Road, #14-04, Singapore Business Federation Center, Singapore 068914."
+          ]
+        },
+        {
+          "heading": "3. Informasi yang Kami Kumpulkan",
+          "body": [
+            "<strong>Berkas yang Anda konversi.</strong> Berkas yang Anda pilih, namanya, dan apa pun yang Anda ketik di sebuah alat, seperti kata sandi, nomor halaman, atau teks tanda air.",
+            "<strong>Informasi teknis.</strong> Penyedia hosting kami otomatis menerima informasi permintaan standar, seperti alamat IP, jenis peramban, halaman atau alamat yang diminta, dan waktu permintaan. Jika Anda mengetik nomor halaman atau teks tanda air, keduanya dapat menjadi bagian dari alamat yang diminta. Kata sandi tidak.",
+            "<strong>Informasi penggunaan.</strong> Kami memakai Google Tag Manager dan Google Analytics untuk memahami penggunaan Layanan, misalnya alat mana yang dibuka, jenis dan ukuran berkas, serta apakah hasilnya diunduh. Kami tidak mengirim isi atau nama berkas Anda ke Google.",
+            "<strong>Informasi periklanan.</strong> Google dan mitranya mengumpulkan informasi untuk menampilkan dan mengukur iklan. Lihat bagian 7.",
+            "Anda tidak memerlukan akun, dan kami tidak meminta nama atau alamat email untuk menggunakan alat-alat ini."
+          ]
+        },
+        {
+          "heading": "4. Cara Kami Menggunakan Informasi Anda",
+          "body": [
+            "Kami menggunakan berkas Anda hanya untuk menjalankan tugas yang Anda minta. Kami tidak menggunakannya untuk iklan, analitik, atau melatih kecerdasan buatan. Kami menggunakan informasi teknis dan penggunaan untuk menjalankan, mengamankan, dan meningkatkan Layanan serta memenuhi kewajiban hukum. Iklan membiayai Layanan agar tetap gratis.",
+            "Jika Anda berada di Wilayah Ekonomi Eropa, Britania Raya, atau Swiss, kami mengandalkan dasar hukum berikut: menyediakan layanan yang Anda minta, untuk berkas Anda; kepentingan sah kami atas situs web yang aman dan berfungsi, untuk informasi teknis; dan persetujuan Anda, untuk cookie analitik dan iklan."
+          ]
+        },
+        {
+          "heading": "5. Penanganan dan Penyimpanan Berkas",
+          "body": [
+            "<strong>Berkas kecil</strong> (hingga sekitar 4 MB) dikirim ke server kami melalui koneksi terenkripsi. Berkas hanya berada di memori selama diproses dan tidak disimpan di penyimpanan kami. Setelah hasilnya dikirim kembali, berkas maupun hasilnya tidak kami simpan.",
+            "<strong>Berkas besar</strong> diproses di peramban Anda sendiri dan tidak diunggah ke server kami.",
+            "<strong>Berkas yang dipilih di beranda</strong> disimpan sementara di penyimpanan peramban, di perangkat Anda, agar alat yang Anda pilih dapat membukanya. Salinannya dihapus saat alat terbuka. Jika Anda tidak membuka alat apa pun, salinan tetap ada di perangkat sampai Anda memilih berkas lain atau menghapus data peramban.",
+            "Pemrosesan berlangsung otomatis. Staf kami tidak meninjau berkas Anda."
+          ]
+        },
+        {
+          "heading": "6. Cookie dan Teknologi Serupa",
+          "body": [
+            "Alat kami tidak memerlukan cookie untuk berfungsi. Cookie dan teknologi serupa digunakan di situs web ini untuk:",
+            [
+              "<strong>Analitik:</strong> cookie Google Analytics membantu kami menghitung kunjungan dan melihat alat mana yang digunakan.",
+              "<strong>Periklanan:</strong> Google dan mitranya menggunakan cookie untuk menampilkan iklan, membatasi seberapa sering Anda melihatnya, mengukurnya, dan mencegah penipuan."
+            ],
+            "Jika Anda berada di Wilayah Ekonomi Eropa, Britania Raya, atau Swiss, cookie ini hanya digunakan jika Anda telah menyetujuinya. Jika sudah menyetujui, Anda dapat mengubah atau menarik pilihan kapan saja melalui tautan setelan privasi dan cookie di situs web ini.",
+            "Anda juga dapat memblokir atau menghapus cookie di setelan peramban. Alat-alat akan tetap berfungsi."
+          ]
+        },
+        {
+          "heading": "7. Periklanan",
+          "body": [
+            "Kami menampilkan iklan melalui Google AdSense. Vendor pihak ketiga, termasuk Google, menggunakan cookie untuk menayangkan iklan berdasarkan kunjungan Anda sebelumnya ke situs web ini atau situs lain. Cookie iklan memungkinkan Google dan mitranya menayangkan iklan berdasarkan kunjungan Anda ke situs ini dan situs lain di Internet.",
+            "Anda dapat menonaktifkan iklan yang dipersonalisasi dari Google di <a href=\"https://adssettings.google.com\" target=\"_blank\" rel=\"noopener\">Setelan Iklan Google</a>. Anda dapat menolak iklan yang dipersonalisasi dari beberapa vendor lain di <a href=\"https://www.aboutads.info/choices\" target=\"_blank\" rel=\"noopener\">aboutads.info</a> atau, di Eropa, di <a href=\"https://www.youronlinechoices.eu\" target=\"_blank\" rel=\"noopener\">youronlinechoices.eu</a>. Anda akan tetap melihat iklan, tetapi kurang relevan bagi Anda.",
+            "Baca selengkapnya tentang <a href=\"https://policies.google.com/technologies/partner-sites\" target=\"_blank\" rel=\"noopener\">cara Google menggunakan informasi dari situs web yang memakai layanannya</a>."
+          ]
+        },
+        {
+          "heading": "8. Keamanan Data",
+          "body": [
+            "Kami menerapkan langkah keamanan standar industri, termasuk enkripsi SSL/TLS, untuk melindungi data Anda selama pengiriman. Namun, tidak ada metode pengiriman atau penyimpanan yang sepenuhnya aman, dan kami tidak dapat menjamin keamanan mutlak."
+          ]
+        },
+        {
+          "heading": "9. Pembagian Informasi Anda",
+          "body": [
+            "Kami tidak menjual atau menyewakan berkas Anda atau isinya, dan tidak membagikannya kepada pengiklan. Kami membagikan informasi hanya kepada:",
+            [
+              "<strong>Vercel</strong>, yang menghosting situs web dan menjalankan alat di sisi server;",
+              "<strong>Google</strong>, yang menyediakan analitik dan iklan, sebagaimana dijelaskan di bagian 3, 6, dan 7;",
+              "pihak berwenang, jika diwajibkan oleh hukum."
+            ],
+            "Menurut beberapa undang-undang, termasuk di negara bagian tertentu di AS, mengizinkan mitra iklan menggunakan cookie dapat dianggap \"menjual\" atau \"membagikan\" informasi pribadi. Anda dapat menolaknya melalui pilihan di bagian 6 dan 7."
+          ]
+        },
+        {
+          "heading": "10. Transfer Data Internasional",
+          "body": [
+            "Kami berbasis di Singapura. Penyedia hosting, analitik, dan iklan kami dapat memproses informasi di Amerika Serikat dan negara lain. Saat mentransfer data secara internasional, kami mengambil langkah agar data dilindungi sesuai hukum perlindungan data yang berlaku."
+          ]
+        },
+        {
+          "heading": "11. Berapa Lama Kami Menyimpan Informasi",
+          "body": [
+            [
+              "<strong>Berkas Anda:</strong> tidak disimpan setelah diproses, sebagaimana dijelaskan di bagian 5.",
+              "<strong>Log hosting:</strong> disimpan untuk waktu singkat yang ditentukan penyedia hosting kami.",
+              "<strong>Informasi analitik:</strong> disimpan paling lama 14 bulan.",
+              "<strong>Cookie iklan:</strong> disimpan selama jangka waktu yang ditentukan Google dan mitranya."
+            ]
+          ]
+        },
+        {
+          "heading": "12. Hak Anda",
+          "body": [
+            "Tergantung lokasi Anda, Anda mungkin berhak mengakses, memperbaiki, atau menghapus informasi pribadi Anda, menolak atau membatasi pemrosesan tertentu, menerima salinan informasi Anda, dan menarik persetujuan kapan saja. Anda juga dapat mengajukan keluhan kepada otoritas perlindungan data setempat. Untuk menggunakan hak ini, hubungi kami melalui kontak di bawah.",
+            "Karena kami tidak menyimpan berkas Anda, kami tidak dapat memulihkan atau mengembalikannya setelah diproses."
+          ]
+        },
+        {
+          "heading": "13. Privasi Anak",
+          "body": [
+            "Layanan ini tidak ditujukan untuk anak di bawah 13 tahun, dan kami tidak dengan sengaja mengumpulkan informasi pribadi anak-anak. Jika Anda yakin seorang anak telah memberi kami informasi pribadi, hubungi kami agar kami dapat menghapusnya."
+          ]
+        },
+        {
+          "heading": "14. Perubahan Kebijakan Ini",
+          "body": [
+            "Kami dapat memperbarui Kebijakan Privasi ini dari waktu ke waktu. Perubahan akan dipasang di halaman ini beserta tanggal berlaku yang baru."
+          ]
+        },
+        {
+          "heading": "15. Hubungi Kami",
+          "body": [
+            "Jika ada pertanyaan tentang Kebijakan Privasi ini atau cara kami menangani data Anda, hubungi XYZ Lab Pte. Ltd., 160 Robinson Road, #14-04, Singapore Business Federation Center, Singapore 068914, atau melalui email hello@xyzlab.com."
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "slug": "terms",
+      "title": "Syarat dan Ketentuan — PDFConvertMe",
+      "metaDescription": "Syarat penggunaan alat PDF online gratis dari PDFConvertMe, yang dioperasikan oleh XYZ Lab Pte. Ltd. di Singapura.",
+      "h1": "Syarat dan Ketentuan",
+      "lastUpdatedLabel": "Terakhir diperbarui",
+      "sections": [
+        {
+          "heading": "1. Penerimaan Syarat",
+          "body": [
+            "Syarat dan Ketentuan ini (\"Syarat\") mengatur akses dan penggunaan situs web ini serta layanan konversi filenya (\"Layanan\"). Dengan menggunakan Layanan, Anda menyetujui Syarat ini. Jika Anda tidak setuju dengan bagian mana pun, jangan gunakan Layanan."
+          ]
+        },
+        {
+          "heading": "2. Tentang Kami",
+          "body": [
+            "Layanan ini dimiliki dan dioperasikan oleh XYZ Lab Pte. Ltd. (xyzlab.com), 160 Robinson Road, #14-04, Singapore Business Federation Center, Singapore 068914 (\"kami\")."
+          ]
+        },
+        {
+          "heading": "3. Penggunaan Layanan",
+          "body": [
+            "Layanan memungkinkan Anda mengonversi, mengedit, mengompres, melindungi, dan membuka kunci file PDF dan file terkait. Layanan ini gratis. Anda bertanggung jawab memastikan bahwa Anda berhak secara hukum memproses file yang Anda kirim."
+          ]
+        },
+        {
+          "heading": "4. Penggunaan yang Diperbolehkan",
+          "body": [
+            "Anda setuju untuk tidak menggunakan Layanan untuk tujuan yang melanggar hukum, atau memproses file yang melanggar hak orang lain, berisi malware, atau melanggar hukum yang berlaku. Anda tidak boleh mencoba mengganggu, membebani secara berlebihan, atau mengakses Layanan dan sistemnya tanpa izin."
+          ]
+        },
+        {
+          "heading": "5. File dan Konten Anda",
+          "body": [
+            "Semua hak atas file tetap milik Anda. Kami tidak mengklaim kepemilikan dan hanya memprosesnya untuk menjalankan tugas yang Anda minta. Kami tidak menyimpan file atau hasilnya setelah diproses, sebagaimana dijelaskan dalam Kebijakan Privasi kami."
+          ]
+        },
+        {
+          "heading": "6. Kekayaan Intelektual",
+          "body": [
+            "Semua perangkat lunak, desain, teks, grafik, dan materi lain yang menjadi bagian Layanan, kecuali file Anda, dimiliki oleh atau dilisensikan kepada XYZ Lab Pte. Ltd. dan dilindungi hukum kekayaan intelektual. Anda tidak boleh menyalin, mengubah, atau menyebarkannya tanpa persetujuan tertulis dari kami."
+          ]
+        },
+        {
+          "heading": "7. Penafian Jaminan",
+          "body": [
+            "Layanan disediakan \"sebagaimana adanya\" dan \"sebagaimana tersedia\", tanpa jaminan apa pun, tersurat maupun tersirat. Kami tidak menjamin Layanan bebas gangguan atau kesalahan, atau bahwa hasilnya akurat atau cocok untuk tujuan tertentu. Simpan file asli Anda dan periksa hasilnya."
+          ]
+        },
+        {
+          "heading": "8. Batasan Tanggung Jawab",
+          "body": [
+            "Sejauh diizinkan oleh hukum, XYZ Lab Pte. Ltd. tidak bertanggung jawab atas kerugian tidak langsung, insidental, khusus, atau konsekuensial, maupun kehilangan data, keuntungan, atau usaha akibat penggunaan Layanan."
+          ]
+        },
+        {
+          "heading": "9. Privasi",
+          "body": [
+            "Kebijakan Privasi kami menjelaskan cara kami mengumpulkan, menggunakan, dan melindungi informasi Anda."
+          ]
+        },
+        {
+          "heading": "10. Perubahan Syarat",
+          "body": [
+            "Kami dapat memperbarui Syarat ini dari waktu ke waktu. Perubahan dipasang di halaman ini dengan tanggal baru. Jika Anda tetap menggunakan Layanan setelah perubahan berlaku, Anda menerima Syarat yang direvisi."
+          ]
+        },
+        {
+          "heading": "11. Hukum yang Berlaku",
+          "body": [
+            "Syarat ini diatur oleh hukum Singapura, dan pengadilan Singapura memiliki yurisdiksi eksklusif. Hal ini tidak menghapus hak yang diberikan hukum perlindungan konsumen di negara Anda. Jika terjemahan berbeda dari versi bahasa Inggris, versi bahasa Inggris yang berlaku."
+          ]
+        },
+        {
+          "heading": "12. Hubungi Kami",
+          "body": [
+            "Jika ada pertanyaan tentang Syarat ini, hubungi XYZ Lab Pte. Ltd., 160 Robinson Road, #14-04, Singapore Business Federation Center, Singapore 068914, atau kirim email ke hello@xyzlab.com."
+          ]
+        }
+      ]
     }
   }
 }

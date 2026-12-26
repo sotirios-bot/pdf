@@ -49,12 +49,14 @@
     "privacy": "Integritetspolicy",
     "terms": "Villkor",
     "sitemap": "Webbplatskarta",
-    "toolsHeading": "Verktyg"
+    "toolsHeading": "Verktyg",
+    "property": "Ett projekt från {x}",
+    "madeIn": "Skapad med ❤️ i Singapore"
   },
   "common": {
     "languageLabel": "Språk",
     "relatedTools": "Relaterade verktyg",
-    "trustNote": "🔒 {type}-filer behandlas via SSL och raderas inom några timmar — ingen registrering",
+    "trustNote": "🔒 {type}-filer skickas via en krypterad anslutning och sparas inte — ingen registrering",
     "convertAnother": "Konvertera en till",
     "errors": {
       "locked": "Den här PDF:en är lösenordsskyddad. Ta först bort lösenordet med Lås upp PDF.",
@@ -308,7 +310,7 @@
           },
           {
             "title": "Ladda ner resultatet",
-            "text": "Din nya fil är klar på några sekunder. Uppladdade filer krypteras under överföringen och raderas automatiskt från våra servrar inom några timmar."
+            "text": "Din nya fil är klar på några sekunder, och vi sparar ingen kopia av det du konverterar."
           }
         ]
       },
@@ -317,7 +319,7 @@
         "items": [
           {
             "title": "Privat och säkert",
-            "text": "Varje uppladdning går via en krypterad (SSL) anslutning och raderas automatiskt inom några timmar. Ingen granskar dina filer."
+            "text": "Filer behandlas automatiskt via en krypterad (SSL) anslutning och sparas inte efteråt. Ingen tittar på dem."
           },
           {
             "title": "Snabbt och exakt",
@@ -350,7 +352,7 @@
           },
           {
             "q": "Är mina filer säkra och privata?",
-            "a": "Din fil skickas via en krypterad (SSL) anslutning och behandlas automatiskt utan att någon granskar den. Uppladdade filer raderas automatiskt från våra servrar inom några timmar."
+            "a": "Ja. Filer på upp till cirka 4 MB skickas via en krypterad (SSL) anslutning, behandlas automatiskt och sparas inte efteråt. Större filer behandlas i din egen webbläsare och laddas aldrig upp. Ingen tittar på dina filer."
           },
           {
             "q": "Behöver jag installera något eller registrera mig?",
@@ -393,7 +395,7 @@
         "errorTooLarge": "Den filen är för stor. Maxstorleken är 20 MB."
       },
       "howTo": {
-        "heading": "Så konverterar du filer till och från PDF gratis",
+        "heading": "Så konverterar du en PDF till Excel gratis",
         "steps": [
           {
             "title": "Ladda upp",
@@ -405,7 +407,7 @@
           },
           {
             "title": "Ladda ner",
-            "text": "Ditt nya Excel-dokument är redo att laddas ner direkt. När nedladdningen är klar raderas eventuella kvarvarande filer du laddat upp från vår server."
+            "text": "Ditt nya Excel-dokument är redo att laddas ner direkt. Vi sparar ingen kopia av dina filer."
           }
         ]
       },
@@ -426,7 +428,7 @@
           },
           {
             "q": "Är mina filer säkra och privata?",
-            "a": "Din fil skickas via en krypterad (SSL) anslutning och behandlas automatiskt utan att någon granskar den. Uppladdade filer raderas automatiskt från våra servrar inom några timmar."
+            "a": "Ja. Filer på upp till cirka 4 MB skickas via en krypterad (SSL) anslutning, behandlas automatiskt och sparas inte efteråt. Större filer behandlas i din egen webbläsare och laddas aldrig upp. Ingen tittar på dina filer."
           },
           {
             "q": "Kan jag konvertera en skannad PDF?",
@@ -468,7 +470,7 @@
         "items": [
           {
             "title": "Privat och säkert",
-            "text": "Varje uppladdning går via en krypterad (SSL) anslutning och raderas automatiskt inom några timmar. Ingen granskar dina filer."
+            "text": "Filer behandlas automatiskt via en krypterad (SSL) anslutning och sparas inte efteråt. Ingen tittar på dem."
           },
           {
             "title": "Snabbt och exakt",
@@ -525,8 +527,8 @@
             "text": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
           },
           {
-            "title": "Dina filer raderas",
-            "text": "Uppladdade filer krypteras under överföringen och raderas automatiskt från våra servrar inom några timmar."
+            "title": "Dina filer sparas inte",
+            "text": "Filer på upp till cirka 4 MB behandlas i vår servers minne och sparas inte efteråt. Större filer behandlas i din egen webbläsare och laddas aldrig upp."
           }
         ]
       }
@@ -561,7 +563,7 @@
           },
           {
             "title": "Ladda ner",
-            "text": "Ditt nya Word-dokument är redo att laddas ner direkt. När nedladdningen är klar raderas eventuella kvarvarande filer du laddat upp från vår server."
+            "text": "Ditt nya Word-dokument är redo att laddas ner direkt. Vi sparar ingen kopia av dina filer."
           }
         ]
       },
@@ -582,7 +584,7 @@
           },
           {
             "q": "Är mina filer säkra och privata?",
-            "a": "Din fil skickas via en krypterad (SSL) anslutning och behandlas automatiskt utan att någon granskar den. Uppladdade filer raderas automatiskt från våra servrar inom några timmar."
+            "a": "Ja. Filer på upp till cirka 4 MB skickas via en krypterad (SSL) anslutning, behandlas automatiskt och sparas inte efteråt. Större filer behandlas i din egen webbläsare och laddas aldrig upp. Ingen tittar på dina filer."
           },
           {
             "q": "Kan jag konvertera en skannad PDF?",
@@ -620,7 +622,7 @@
         "items": [
           {
             "title": "Privat och säkert",
-            "text": "Varje uppladdning går via en krypterad (SSL) anslutning och raderas automatiskt inom några timmar. Ingen granskar dina filer."
+            "text": "Filer behandlas automatiskt via en krypterad (SSL) anslutning och sparas inte efteråt. Ingen tittar på dem."
           },
           {
             "title": "Snabbt och exakt",
@@ -681,8 +683,8 @@
             "text": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
           },
           {
-            "title": "Dina filer raderas",
-            "text": "Uppladdade filer krypteras under överföringen och raderas automatiskt från våra servrar inom några timmar."
+            "title": "Dina filer sparas inte",
+            "text": "Filer på upp till cirka 4 MB behandlas i vår servers minne och sparas inte efteråt. Större filer behandlas i din egen webbläsare och laddas aldrig upp."
           }
         ]
       }
@@ -717,7 +719,7 @@
           },
           {
             "title": "Ladda ner",
-            "text": "Din nya PowerPoint-presentation är redo att laddas ner direkt. När nedladdningen är klar raderas eventuella kvarvarande filer du laddat upp från vår server."
+            "text": "Din nya PowerPoint-presentation är redo att laddas ner direkt. Vi sparar ingen kopia av dina filer."
           }
         ]
       },
@@ -738,7 +740,7 @@
           },
           {
             "q": "Är mina filer säkra och privata?",
-            "a": "Din fil skickas via en krypterad (SSL) anslutning och behandlas automatiskt utan att någon granskar den. Uppladdade filer raderas automatiskt från våra servrar inom några timmar."
+            "a": "Ja. Filer på upp till cirka 4 MB skickas via en krypterad (SSL) anslutning, behandlas automatiskt och sparas inte efteråt. Större filer behandlas i din egen webbläsare och laddas aldrig upp. Ingen tittar på dina filer."
           },
           {
             "q": "Kan jag konvertera en skannad PDF?",
@@ -776,7 +778,7 @@
         "items": [
           {
             "title": "Privat och säkert",
-            "text": "Varje uppladdning går via en krypterad (SSL) anslutning och raderas automatiskt inom några timmar. Ingen granskar dina filer."
+            "text": "Filer behandlas automatiskt via en krypterad (SSL) anslutning och sparas inte efteråt. Ingen tittar på dem."
           },
           {
             "title": "Snabbt och exakt",
@@ -837,8 +839,8 @@
             "text": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
           },
           {
-            "title": "Dina filer raderas",
-            "text": "Uppladdade filer krypteras under överföringen och raderas automatiskt från våra servrar inom några timmar."
+            "title": "Dina filer sparas inte",
+            "text": "Filer på upp till cirka 4 MB behandlas i vår servers minne och sparas inte efteråt. Större filer behandlas i din egen webbläsare och laddas aldrig upp."
           }
         ]
       }
@@ -873,7 +875,7 @@
           },
           {
             "title": "Ladda ner",
-            "text": "Din nya PDF är redo att laddas ner direkt. När nedladdningen är klar raderas eventuella kvarvarande filer du laddat upp från vår server."
+            "text": "Din nya PDF är redo att laddas ner direkt. Vi sparar ingen kopia av dina filer."
           }
         ]
       },
@@ -894,7 +896,7 @@
           },
           {
             "q": "Är mina filer säkra och privata?",
-            "a": "Din fil skickas via en krypterad (SSL) anslutning och behandlas automatiskt utan att någon granskar den. Uppladdade filer raderas automatiskt från våra servrar inom några timmar."
+            "a": "Ja. Filer på upp till cirka 4 MB skickas via en krypterad (SSL) anslutning, behandlas automatiskt och sparas inte efteråt. Större filer behandlas i din egen webbläsare och laddas aldrig upp. Ingen tittar på dina filer."
           },
           {
             "q": "Fungerar det på Windows, Mac och mobil?",
@@ -928,7 +930,7 @@
         "items": [
           {
             "title": "Privat och säkert",
-            "text": "Varje uppladdning går via en krypterad (SSL) anslutning och raderas automatiskt inom några timmar. Ingen granskar dina filer."
+            "text": "Filer behandlas automatiskt via en krypterad (SSL) anslutning och sparas inte efteråt. Ingen tittar på dem."
           },
           {
             "title": "Snabbt och exakt",
@@ -985,8 +987,8 @@
             "text": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
           },
           {
-            "title": "Dina filer raderas",
-            "text": "Uppladdade filer krypteras under överföringen och raderas automatiskt från våra servrar inom några timmar."
+            "title": "Dina filer sparas inte",
+            "text": "Filer på upp till cirka 4 MB behandlas i vår servers minne och sparas inte efteråt. Större filer behandlas i din egen webbläsare och laddas aldrig upp."
           }
         ]
       }
@@ -1021,7 +1023,7 @@
           },
           {
             "title": "Ladda ner",
-            "text": "Din nya PDF är redo att laddas ner direkt. När nedladdningen är klar raderas eventuella kvarvarande filer du laddat upp från vår server."
+            "text": "Din nya PDF är redo att laddas ner direkt. Vi sparar ingen kopia av dina filer."
           }
         ]
       },
@@ -1042,7 +1044,7 @@
           },
           {
             "q": "Är mina filer säkra och privata?",
-            "a": "Din fil skickas via en krypterad (SSL) anslutning och behandlas automatiskt utan att någon granskar den. Uppladdade filer raderas automatiskt från våra servrar inom några timmar."
+            "a": "Ja. Filer på upp till cirka 4 MB skickas via en krypterad (SSL) anslutning, behandlas automatiskt och sparas inte efteråt. Större filer behandlas i din egen webbläsare och laddas aldrig upp. Ingen tittar på dina filer."
           },
           {
             "q": "Fungerar det på Windows, Mac och mobil?",
@@ -1076,7 +1078,7 @@
         "items": [
           {
             "title": "Privat och säkert",
-            "text": "Varje uppladdning går via en krypterad (SSL) anslutning och raderas automatiskt inom några timmar. Ingen granskar dina filer."
+            "text": "Filer behandlas automatiskt via en krypterad (SSL) anslutning och sparas inte efteråt. Ingen tittar på dem."
           },
           {
             "title": "Snabbt och exakt",
@@ -1133,8 +1135,8 @@
             "text": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
           },
           {
-            "title": "Dina filer raderas",
-            "text": "Uppladdade filer krypteras under överföringen och raderas automatiskt från våra servrar inom några timmar."
+            "title": "Dina filer sparas inte",
+            "text": "Filer på upp till cirka 4 MB behandlas i vår servers minne och sparas inte efteråt. Större filer behandlas i din egen webbläsare och laddas aldrig upp."
           }
         ]
       }
@@ -1170,7 +1172,7 @@
           },
           {
             "title": "Ladda ner",
-            "text": "Din sammanfogade PDF är redo att laddas ner direkt. När nedladdningen är klar raderas eventuella kvarvarande filer du laddat upp från vår server."
+            "text": "Din sammanfogade PDF är redo att laddas ner direkt. Vi sparar ingen kopia av dina filer."
           }
         ]
       },
@@ -1191,7 +1193,7 @@
           },
           {
             "q": "Är mina filer säkra och privata?",
-            "a": "Dina filer skickas via en krypterad (SSL) anslutning och behandlas automatiskt utan att någon granskar dem. Uppladdade filer raderas automatiskt från våra servrar inom några timmar."
+            "a": "Ja. Filer på upp till cirka 4 MB skickas via en krypterad (SSL) anslutning, behandlas automatiskt och sparas inte efteråt. Större filer behandlas i din egen webbläsare och laddas aldrig upp. Ingen tittar på dina filer."
           },
           {
             "q": "Fungerar det på Windows, Mac och mobil?",
@@ -1225,7 +1227,7 @@
         "items": [
           {
             "title": "Privat och säkert",
-            "text": "Varje uppladdning går via en krypterad (SSL) anslutning och raderas automatiskt inom några timmar. Ingen granskar dina filer."
+            "text": "Filer behandlas automatiskt via en krypterad (SSL) anslutning och sparas inte efteråt. Ingen tittar på dem."
           },
           {
             "title": "Snabbt och exakt",
@@ -1282,8 +1284,8 @@
             "text": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
           },
           {
-            "title": "Dina filer raderas",
-            "text": "Uppladdade filer krypteras under överföringen och raderas automatiskt från våra servrar inom några timmar."
+            "title": "Dina filer sparas inte",
+            "text": "Filer på upp till cirka 4 MB behandlas i vår servers minne och sparas inte efteråt. Större filer behandlas i din egen webbläsare och laddas aldrig upp."
           }
         ]
       }
@@ -1318,7 +1320,7 @@
           },
           {
             "title": "Ladda ner",
-            "text": "Din ZIP med ensidiga PDF-filer är redo att laddas ner direkt. När nedladdningen är klar raderas eventuella kvarvarande filer du laddat upp från vår server."
+            "text": "Din ZIP med ensidiga PDF-filer är redo att laddas ner direkt. Vi sparar ingen kopia av dina filer."
           }
         ]
       },
@@ -1339,7 +1341,7 @@
           },
           {
             "q": "Är mina filer säkra och privata?",
-            "a": "Din fil skickas via en krypterad (SSL) anslutning och behandlas automatiskt utan att någon granskar den. Uppladdade filer raderas automatiskt från våra servrar inom några timmar."
+            "a": "Ja. Filer på upp till cirka 4 MB skickas via en krypterad (SSL) anslutning, behandlas automatiskt och sparas inte efteråt. Större filer behandlas i din egen webbläsare och laddas aldrig upp. Ingen tittar på dina filer."
           },
           {
             "q": "Fungerar det på Windows, Mac och mobil?",
@@ -1373,7 +1375,7 @@
         "items": [
           {
             "title": "Privat och säkert",
-            "text": "Varje uppladdning går via en krypterad (SSL) anslutning och raderas automatiskt inom några timmar. Ingen granskar dina filer."
+            "text": "Filer behandlas automatiskt via en krypterad (SSL) anslutning och sparas inte efteråt. Ingen tittar på dem."
           },
           {
             "title": "Snabbt och exakt",
@@ -1430,8 +1432,8 @@
             "text": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
           },
           {
-            "title": "Dina filer raderas",
-            "text": "Uppladdade filer krypteras under överföringen och raderas automatiskt från våra servrar inom några timmar."
+            "title": "Dina filer sparas inte",
+            "text": "Filer på upp till cirka 4 MB behandlas i vår servers minne och sparas inte efteråt. Större filer behandlas i din egen webbläsare och laddas aldrig upp."
           }
         ]
       }
@@ -1467,7 +1469,7 @@
           },
           {
             "title": "Ladda ner",
-            "text": "Din nya PDF utan de sidorna är redo att laddas ner direkt. När nedladdningen är klar raderas eventuella kvarvarande filer du laddat upp från vår server."
+            "text": "Din nya PDF utan de sidorna är redo att laddas ner direkt. Vi sparar ingen kopia av dina filer."
           }
         ]
       },
@@ -1488,7 +1490,7 @@
           },
           {
             "q": "Är mina filer säkra och privata?",
-            "a": "Din fil skickas via en krypterad (SSL) anslutning och behandlas automatiskt utan att någon granskar den. Uppladdade filer raderas automatiskt från våra servrar inom några timmar."
+            "a": "Ja. Filer på upp till cirka 4 MB skickas via en krypterad (SSL) anslutning, behandlas automatiskt och sparas inte efteråt. Större filer behandlas i din egen webbläsare och laddas aldrig upp. Ingen tittar på dina filer."
           },
           {
             "q": "Fungerar det på Windows, Mac och mobil?",
@@ -1522,7 +1524,7 @@
         "items": [
           {
             "title": "Privat och säkert",
-            "text": "Varje uppladdning går via en krypterad (SSL) anslutning och raderas automatiskt inom några timmar. Ingen granskar dina filer."
+            "text": "Filer behandlas automatiskt via en krypterad (SSL) anslutning och sparas inte efteråt. Ingen tittar på dem."
           },
           {
             "title": "Snabbt och exakt",
@@ -1579,8 +1581,8 @@
             "text": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
           },
           {
-            "title": "Dina filer raderas",
-            "text": "Uppladdade filer krypteras under överföringen och raderas automatiskt från våra servrar inom några timmar."
+            "title": "Dina filer sparas inte",
+            "text": "Filer på upp till cirka 4 MB behandlas i vår servers minne och sparas inte efteråt. Större filer behandlas i din egen webbläsare och laddas aldrig upp."
           }
         ]
       }
@@ -1615,7 +1617,7 @@
           },
           {
             "title": "Ladda ner",
-            "text": "Din mindre PDF är redo att laddas ner direkt. När nedladdningen är klar raderas eventuella kvarvarande filer du laddat upp från vår server."
+            "text": "Din mindre PDF är redo att laddas ner direkt. Vi sparar ingen kopia av dina filer."
           }
         ]
       },
@@ -1636,7 +1638,7 @@
           },
           {
             "q": "Är mina filer säkra och privata?",
-            "a": "Din fil skickas via en krypterad (SSL) anslutning och behandlas automatiskt utan att någon granskar den. Uppladdade filer raderas automatiskt från våra servrar inom några timmar."
+            "a": "Ja. Filer på upp till cirka 4 MB skickas via en krypterad (SSL) anslutning, behandlas automatiskt och sparas inte efteråt. Större filer behandlas i din egen webbläsare och laddas aldrig upp. Ingen tittar på dina filer."
           },
           {
             "q": "Fungerar det på Windows, Mac och mobil?",
@@ -1674,7 +1676,7 @@
         "items": [
           {
             "title": "Privat och säkert",
-            "text": "Varje uppladdning går via en krypterad (SSL) anslutning och raderas automatiskt inom några timmar. Ingen granskar dina filer."
+            "text": "Filer behandlas automatiskt via en krypterad (SSL) anslutning och sparas inte efteråt. Ingen tittar på dem."
           },
           {
             "title": "Snabbt och exakt",
@@ -1731,8 +1733,8 @@
             "text": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
           },
           {
-            "title": "Dina filer raderas",
-            "text": "Uppladdade filer krypteras under överföringen och raderas automatiskt från våra servrar inom några timmar."
+            "title": "Dina filer sparas inte",
+            "text": "Filer på upp till cirka 4 MB behandlas i vår servers minne och sparas inte efteråt. Större filer behandlas i din egen webbläsare och laddas aldrig upp."
           }
         ]
       }
@@ -1767,7 +1769,7 @@
           },
           {
             "title": "Ladda ner",
-            "text": "Din nya PDF är redo att laddas ner direkt. När nedladdningen är klar raderas eventuella kvarvarande filer du laddat upp från vår server."
+            "text": "Din nya PDF är redo att laddas ner direkt. Vi sparar ingen kopia av dina filer."
           }
         ]
       },
@@ -1788,7 +1790,7 @@
           },
           {
             "q": "Är mina filer säkra och privata?",
-            "a": "Din fil skickas via en krypterad (SSL) anslutning och behandlas automatiskt utan att någon granskar den. Uppladdade filer raderas automatiskt från våra servrar inom några timmar."
+            "a": "Ja. Filer på upp till cirka 4 MB skickas via en krypterad (SSL) anslutning, behandlas automatiskt och sparas inte efteråt. Större filer behandlas i din egen webbläsare och laddas aldrig upp. Ingen tittar på dina filer."
           },
           {
             "q": "Fungerar det på Windows, Mac och mobil?",
@@ -1822,7 +1824,7 @@
         "items": [
           {
             "title": "Privat och säkert",
-            "text": "Varje uppladdning går via en krypterad (SSL) anslutning och raderas automatiskt inom några timmar. Ingen granskar dina filer."
+            "text": "Filer behandlas automatiskt via en krypterad (SSL) anslutning och sparas inte efteråt. Ingen tittar på dem."
           },
           {
             "title": "Snabbt och exakt",
@@ -1879,8 +1881,8 @@
             "text": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
           },
           {
-            "title": "Dina filer raderas",
-            "text": "Uppladdade filer krypteras under överföringen och raderas automatiskt från våra servrar inom några timmar."
+            "title": "Dina filer sparas inte",
+            "text": "Filer på upp till cirka 4 MB behandlas i vår servers minne och sparas inte efteråt. Större filer behandlas i din egen webbläsare och laddas aldrig upp."
           }
         ]
       }
@@ -1915,7 +1917,7 @@
           },
           {
             "title": "Ladda ner",
-            "text": "Din nya PDF är redo att laddas ner direkt. När nedladdningen är klar raderas eventuella kvarvarande filer du laddat upp från vår server."
+            "text": "Din nya PDF är redo att laddas ner direkt. Vi sparar ingen kopia av dina filer."
           }
         ]
       },
@@ -1936,7 +1938,7 @@
           },
           {
             "q": "Är mina filer säkra och privata?",
-            "a": "Din fil skickas via en krypterad (SSL) anslutning och behandlas automatiskt utan att någon granskar den. Uppladdade filer raderas automatiskt från våra servrar inom några timmar."
+            "a": "Ja. Filer på upp till cirka 4 MB skickas via en krypterad (SSL) anslutning, behandlas automatiskt och sparas inte efteråt. Större filer behandlas i din egen webbläsare och laddas aldrig upp. Ingen tittar på dina filer."
           },
           {
             "q": "Fungerar det på Windows, Mac och mobil?",
@@ -1970,7 +1972,7 @@
         "items": [
           {
             "title": "Privat och säkert",
-            "text": "Varje uppladdning går via en krypterad (SSL) anslutning och raderas automatiskt inom några timmar. Ingen granskar dina filer."
+            "text": "Filer behandlas automatiskt via en krypterad (SSL) anslutning och sparas inte efteråt. Ingen tittar på dem."
           },
           {
             "title": "Snabbt och exakt",
@@ -2027,8 +2029,8 @@
             "text": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
           },
           {
-            "title": "Dina filer raderas",
-            "text": "Uppladdade filer krypteras under överföringen och raderas automatiskt från våra servrar inom några timmar."
+            "title": "Dina filer sparas inte",
+            "text": "Filer på upp till cirka 4 MB behandlas i vår servers minne och sparas inte efteråt. Större filer behandlas i din egen webbläsare och laddas aldrig upp."
           }
         ]
       }
@@ -2063,7 +2065,7 @@
           },
           {
             "title": "Ladda ner",
-            "text": "Din nya textfil är redo att laddas ner direkt. När nedladdningen är klar raderas eventuella kvarvarande filer du laddat upp från vår server."
+            "text": "Din nya textfil är redo att laddas ner direkt. Vi sparar ingen kopia av dina filer."
           }
         ]
       },
@@ -2084,7 +2086,7 @@
           },
           {
             "q": "Är mina filer säkra och privata?",
-            "a": "Din fil skickas via en krypterad (SSL) anslutning och behandlas automatiskt utan att någon granskar den. Uppladdade filer raderas automatiskt från våra servrar inom några timmar."
+            "a": "Ja. Filer på upp till cirka 4 MB skickas via en krypterad (SSL) anslutning, behandlas automatiskt och sparas inte efteråt. Större filer behandlas i din egen webbläsare och laddas aldrig upp. Ingen tittar på dina filer."
           },
           {
             "q": "Fungerar det på Windows, Mac och mobil?",
@@ -2118,7 +2120,7 @@
         "items": [
           {
             "title": "Privat och säkert",
-            "text": "Varje uppladdning går via en krypterad (SSL) anslutning och raderas automatiskt inom några timmar. Ingen granskar dina filer."
+            "text": "Filer behandlas automatiskt via en krypterad (SSL) anslutning och sparas inte efteråt. Ingen tittar på dem."
           },
           {
             "title": "Snabbt och exakt",
@@ -2179,8 +2181,8 @@
             "text": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
           },
           {
-            "title": "Dina filer raderas",
-            "text": "Uppladdade filer krypteras under överföringen och raderas automatiskt från våra servrar inom några timmar."
+            "title": "Dina filer sparas inte",
+            "text": "Filer på upp till cirka 4 MB behandlas i vår servers minne och sparas inte efteråt. Större filer behandlas i din egen webbläsare och laddas aldrig upp."
           }
         ]
       }
@@ -2215,7 +2217,7 @@
           },
           {
             "title": "Ladda ner",
-            "text": "Din nya DXF-ritning är redo att laddas ner direkt — öppna den i AutoCAD eller valfri CAD-app. När nedladdningen är klar raderas eventuella kvarvarande filer du laddat upp från vår server."
+            "text": "Din nya DXF-ritning är redo att laddas ner direkt — öppna den i AutoCAD eller valfri CAD-app. Vi sparar ingen kopia av dina filer."
           }
         ]
       },
@@ -2240,7 +2242,7 @@
           },
           {
             "q": "Är mina filer säkra och privata?",
-            "a": "Din fil skickas via en krypterad (SSL) anslutning och behandlas automatiskt utan att någon granskar den. Uppladdade filer raderas automatiskt från våra servrar inom några timmar."
+            "a": "Ja. Filer på upp till cirka 4 MB skickas via en krypterad (SSL) anslutning, behandlas automatiskt och sparas inte efteråt. Större filer behandlas i din egen webbläsare och laddas aldrig upp. Ingen tittar på dina filer."
           },
           {
             "q": "Fungerar det på Windows, Mac och mobil?",
@@ -2270,7 +2272,7 @@
         "items": [
           {
             "title": "Privat och säkert",
-            "text": "Varje uppladdning går via en krypterad (SSL) anslutning och raderas automatiskt inom några timmar. Ingen granskar dina filer."
+            "text": "Filer behandlas automatiskt via en krypterad (SSL) anslutning och sparas inte efteråt. Ingen tittar på dem."
           },
           {
             "title": "Snabbt och exakt",
@@ -2327,8 +2329,8 @@
             "text": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
           },
           {
-            "title": "Dina filer raderas",
-            "text": "Uppladdade filer krypteras under överföringen och raderas automatiskt från våra servrar inom några timmar."
+            "title": "Dina filer sparas inte",
+            "text": "Filer på upp till cirka 4 MB behandlas i vår servers minne och sparas inte efteråt. Större filer behandlas i din egen webbläsare och laddas aldrig upp."
           }
         ]
       }
@@ -2364,7 +2366,7 @@
           },
           {
             "title": "Ladda ner",
-            "text": "Din nya PDF är redo att laddas ner direkt. När nedladdningen är klar raderas eventuella kvarvarande filer du laddat upp från vår server."
+            "text": "Din nya PDF är redo att laddas ner direkt. Vi sparar ingen kopia av dina filer."
           }
         ]
       },
@@ -2385,7 +2387,7 @@
           },
           {
             "q": "Är mina filer säkra och privata?",
-            "a": "Din fil skickas via en krypterad (SSL) anslutning och behandlas automatiskt utan att någon granskar den. Uppladdade filer raderas automatiskt från våra servrar inom några timmar."
+            "a": "Ja. Filer på upp till cirka 4 MB skickas via en krypterad (SSL) anslutning, behandlas automatiskt och sparas inte efteråt. Större filer behandlas i din egen webbläsare och laddas aldrig upp. Ingen tittar på dina filer."
           },
           {
             "q": "Fungerar det på Windows, Mac och mobil?",
@@ -2419,7 +2421,7 @@
         "items": [
           {
             "title": "Privat och säkert",
-            "text": "Varje uppladdning går via en krypterad (SSL) anslutning och raderas automatiskt inom några timmar. Ingen granskar dina filer."
+            "text": "Filer behandlas automatiskt via en krypterad (SSL) anslutning och sparas inte efteråt. Ingen tittar på dem."
           },
           {
             "title": "Snabbt och exakt",
@@ -2476,8 +2478,8 @@
             "text": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
           },
           {
-            "title": "Dina filer raderas",
-            "text": "Uppladdade filer krypteras under överföringen och raderas automatiskt från våra servrar inom några timmar."
+            "title": "Dina filer sparas inte",
+            "text": "Filer på upp till cirka 4 MB behandlas i vår servers minne och sparas inte efteråt. Större filer behandlas i din egen webbläsare och laddas aldrig upp."
           }
         ]
       }
@@ -2512,7 +2514,7 @@
           },
           {
             "title": "Ladda ner",
-            "text": "Din nya PDF är redo att laddas ner direkt. När nedladdningen är klar raderas eventuella kvarvarande filer du laddat upp från vår server."
+            "text": "Din nya PDF är redo att laddas ner direkt. Vi sparar ingen kopia av dina filer."
           }
         ]
       },
@@ -2533,7 +2535,7 @@
           },
           {
             "q": "Är mina filer säkra och privata?",
-            "a": "Din fil skickas via en krypterad (SSL) anslutning och behandlas automatiskt utan att någon granskar den. Uppladdade filer raderas automatiskt från våra servrar inom några timmar."
+            "a": "Ja. Filer på upp till cirka 4 MB skickas via en krypterad (SSL) anslutning, behandlas automatiskt och sparas inte efteråt. Större filer behandlas i din egen webbläsare och laddas aldrig upp. Ingen tittar på dina filer."
           },
           {
             "q": "Fungerar det på Windows, Mac och mobil?",
@@ -2563,7 +2565,7 @@
         "items": [
           {
             "title": "Privat och säkert",
-            "text": "Varje uppladdning går via en krypterad (SSL) anslutning och raderas automatiskt inom några timmar. Ingen granskar dina filer."
+            "text": "Filer behandlas automatiskt via en krypterad (SSL) anslutning och sparas inte efteråt. Ingen tittar på dem."
           },
           {
             "title": "Snabbt och exakt",
@@ -2620,8 +2622,8 @@
             "text": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
           },
           {
-            "title": "Dina filer raderas",
-            "text": "Uppladdade filer krypteras under överföringen och raderas automatiskt från våra servrar inom några timmar."
+            "title": "Dina filer sparas inte",
+            "text": "Filer på upp till cirka 4 MB behandlas i vår servers minne och sparas inte efteråt. Större filer behandlas i din egen webbläsare och laddas aldrig upp."
           }
         ]
       }
@@ -2657,7 +2659,7 @@
           },
           {
             "title": "Ladda ner",
-            "text": "Din nya PDF med bara de sidorna är redo att laddas ner direkt. När nedladdningen är klar raderas eventuella kvarvarande filer du laddat upp från vår server."
+            "text": "Din nya PDF med bara de sidorna är redo att laddas ner direkt. Vi sparar ingen kopia av dina filer."
           }
         ]
       },
@@ -2678,7 +2680,7 @@
           },
           {
             "q": "Är mina filer säkra och privata?",
-            "a": "Din fil skickas via en krypterad (SSL) anslutning och behandlas automatiskt utan att någon granskar den. Uppladdade filer raderas automatiskt från våra servrar inom några timmar."
+            "a": "Ja. Filer på upp till cirka 4 MB skickas via en krypterad (SSL) anslutning, behandlas automatiskt och sparas inte efteråt. Större filer behandlas i din egen webbläsare och laddas aldrig upp. Ingen tittar på dina filer."
           },
           {
             "q": "Fungerar det på Windows, Mac och mobil?",
@@ -2708,7 +2710,7 @@
         "items": [
           {
             "title": "Privat och säkert",
-            "text": "Varje uppladdning går via en krypterad (SSL) anslutning och raderas automatiskt inom några timmar. Ingen granskar dina filer."
+            "text": "Filer behandlas automatiskt via en krypterad (SSL) anslutning och sparas inte efteråt. Ingen tittar på dem."
           },
           {
             "title": "Snabbt och exakt",
@@ -2765,8 +2767,8 @@
             "text": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
           },
           {
-            "title": "Dina filer raderas",
-            "text": "Uppladdade filer krypteras under överföringen och raderas automatiskt från våra servrar inom några timmar."
+            "title": "Dina filer sparas inte",
+            "text": "Filer på upp till cirka 4 MB behandlas i vår servers minne och sparas inte efteråt. Större filer behandlas i din egen webbläsare och laddas aldrig upp."
           }
         ]
       }
@@ -2802,7 +2804,7 @@
           },
           {
             "title": "Ladda ner",
-            "text": "Din PDF med vattenstämpel är redo att laddas ner direkt. När nedladdningen är klar raderas eventuella kvarvarande filer du laddat upp från vår server."
+            "text": "Din PDF med vattenstämpel är redo att laddas ner direkt. Vi sparar ingen kopia av dina filer."
           }
         ]
       },
@@ -2823,7 +2825,7 @@
           },
           {
             "q": "Är mina filer säkra och privata?",
-            "a": "Din fil skickas via en krypterad (SSL) anslutning och behandlas automatiskt utan att någon granskar den. Uppladdade filer raderas automatiskt från våra servrar inom några timmar."
+            "a": "Ja. Filer på upp till cirka 4 MB skickas via en krypterad (SSL) anslutning, behandlas automatiskt och sparas inte efteråt. Större filer behandlas i din egen webbläsare och laddas aldrig upp. Ingen tittar på dina filer."
           },
           {
             "q": "Fungerar det på Windows, Mac och mobil?",
@@ -2857,7 +2859,7 @@
         "items": [
           {
             "title": "Privat och säkert",
-            "text": "Varje uppladdning går via en krypterad (SSL) anslutning och raderas automatiskt inom några timmar. Ingen granskar dina filer."
+            "text": "Filer behandlas automatiskt via en krypterad (SSL) anslutning och sparas inte efteråt. Ingen tittar på dem."
           },
           {
             "title": "Snabbt och exakt",
@@ -2914,8 +2916,8 @@
             "text": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
           },
           {
-            "title": "Dina filer raderas",
-            "text": "Uppladdade filer krypteras under överföringen och raderas automatiskt från våra servrar inom några timmar."
+            "title": "Dina filer sparas inte",
+            "text": "Filer på upp till cirka 4 MB behandlas i vår servers minne och sparas inte efteråt. Större filer behandlas i din egen webbläsare och laddas aldrig upp."
           }
         ]
       }
@@ -2950,7 +2952,7 @@
           },
           {
             "title": "Ladda ner",
-            "text": "Din numrerade PDF är redo att laddas ner direkt. När nedladdningen är klar raderas eventuella kvarvarande filer du laddat upp från vår server."
+            "text": "Din numrerade PDF är redo att laddas ner direkt. Vi sparar ingen kopia av dina filer."
           }
         ]
       },
@@ -2971,7 +2973,7 @@
           },
           {
             "q": "Är mina filer säkra och privata?",
-            "a": "Din fil skickas via en krypterad (SSL) anslutning och behandlas automatiskt utan att någon granskar den. Uppladdade filer raderas automatiskt från våra servrar inom några timmar."
+            "a": "Ja. Filer på upp till cirka 4 MB skickas via en krypterad (SSL) anslutning, behandlas automatiskt och sparas inte efteråt. Större filer behandlas i din egen webbläsare och laddas aldrig upp. Ingen tittar på dina filer."
           },
           {
             "q": "Fungerar det på Windows, Mac och mobil?",
@@ -3005,7 +3007,7 @@
         "items": [
           {
             "title": "Privat och säkert",
-            "text": "Varje uppladdning går via en krypterad (SSL) anslutning och raderas automatiskt inom några timmar. Ingen granskar dina filer."
+            "text": "Filer behandlas automatiskt via en krypterad (SSL) anslutning och sparas inte efteråt. Ingen tittar på dem."
           },
           {
             "title": "Snabbt och exakt",
@@ -3062,8 +3064,8 @@
             "text": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
           },
           {
-            "title": "Dina filer raderas",
-            "text": "Uppladdade filer krypteras under överföringen och raderas automatiskt från våra servrar inom några timmar."
+            "title": "Dina filer sparas inte",
+            "text": "Filer på upp till cirka 4 MB behandlas i vår servers minne och sparas inte efteråt. Större filer behandlas i din egen webbläsare och laddas aldrig upp."
           }
         ]
       }
@@ -3145,7 +3147,7 @@
         "items": [
           {
             "title": "Privat och säkert",
-            "text": "Varje uppladdning går via en krypterad (SSL) anslutning och raderas automatiskt inom några timmar. Ingen granskar dina filer."
+            "text": "Filer behandlas automatiskt via en krypterad (SSL) anslutning och sparas inte efteråt. Ingen tittar på dem."
           },
           {
             "title": "Snabbt och exakt",
@@ -3206,8 +3208,8 @@
             "text": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
           },
           {
-            "title": "Dina filer raderas",
-            "text": "Uppladdade filer krypteras under överföringen och raderas automatiskt från våra servrar inom några timmar."
+            "title": "Dina filer sparas inte",
+            "text": "Filer på upp till cirka 4 MB behandlas i vår servers minne och sparas inte efteråt. Större filer behandlas i din egen webbläsare och laddas aldrig upp."
           }
         ]
       }
@@ -3289,7 +3291,7 @@
         "items": [
           {
             "title": "Privat och säkert",
-            "text": "Varje uppladdning går via en krypterad (SSL) anslutning och raderas automatiskt inom några timmar. Ingen granskar dina filer."
+            "text": "Filer behandlas automatiskt via en krypterad (SSL) anslutning och sparas inte efteråt. Ingen tittar på dem."
           },
           {
             "title": "Snabbt och exakt",
@@ -3350,8 +3352,8 @@
             "text": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
           },
           {
-            "title": "Dina filer raderas",
-            "text": "Uppladdade filer krypteras under överföringen och raderas automatiskt från våra servrar inom några timmar."
+            "title": "Dina filer sparas inte",
+            "text": "Filer på upp till cirka 4 MB behandlas i vår servers minne och sparas inte efteråt. Större filer behandlas i din egen webbläsare och laddas aldrig upp."
           }
         ]
       }
@@ -3433,7 +3435,7 @@
         "items": [
           {
             "title": "Privat och säkert",
-            "text": "Varje uppladdning går via en krypterad (SSL) anslutning och raderas automatiskt inom några timmar. Ingen granskar dina filer."
+            "text": "Filer behandlas automatiskt via en krypterad (SSL) anslutning och sparas inte efteråt. Ingen tittar på dem."
           },
           {
             "title": "Snabbt och exakt",
@@ -3494,8 +3496,8 @@
             "text": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
           },
           {
-            "title": "Dina filer raderas",
-            "text": "Uppladdade filer krypteras under överföringen och raderas automatiskt från våra servrar inom några timmar."
+            "title": "Dina filer sparas inte",
+            "text": "Filer på upp till cirka 4 MB behandlas i vår servers minne och sparas inte efteråt. Större filer behandlas i din egen webbläsare och laddas aldrig upp."
           }
         ]
       }
@@ -3578,7 +3580,7 @@
         "items": [
           {
             "title": "Privat och säkert",
-            "text": "Varje uppladdning går via en krypterad (SSL) anslutning och raderas automatiskt inom några timmar. Ingen granskar dina filer."
+            "text": "Filer behandlas automatiskt via en krypterad (SSL) anslutning och sparas inte efteråt. Ingen tittar på dem."
           },
           {
             "title": "Snabbt och exakt",
@@ -3639,8 +3641,8 @@
             "text": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
           },
           {
-            "title": "Dina filer raderas",
-            "text": "Uppladdade filer krypteras under överföringen och raderas automatiskt från våra servrar inom några timmar."
+            "title": "Dina filer sparas inte",
+            "text": "Filer på upp till cirka 4 MB behandlas i vår servers minne och sparas inte efteråt. Större filer behandlas i din egen webbläsare och laddas aldrig upp."
           }
         ]
       }
@@ -3723,7 +3725,7 @@
         "items": [
           {
             "title": "Privat och säkert",
-            "text": "Varje uppladdning går via en krypterad (SSL) anslutning och raderas automatiskt inom några timmar. Ingen granskar dina filer."
+            "text": "Filer behandlas automatiskt via en krypterad (SSL) anslutning och sparas inte efteråt. Ingen tittar på dem."
           },
           {
             "title": "Snabbt och exakt",
@@ -3784,8 +3786,8 @@
             "text": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
           },
           {
-            "title": "Dina filer raderas",
-            "text": "Uppladdade filer krypteras under överföringen och raderas automatiskt från våra servrar inom några timmar."
+            "title": "Dina filer sparas inte",
+            "text": "Filer på upp till cirka 4 MB behandlas i vår servers minne och sparas inte efteråt. Större filer behandlas i din egen webbläsare och laddas aldrig upp."
           }
         ]
       }
@@ -3821,7 +3823,7 @@
           },
           {
             "title": "Ladda ner",
-            "text": "Din mindre PDF är redo att laddas ner direkt. När nedladdningen är klar raderas eventuella kvarvarande filer du laddat upp från vår server."
+            "text": "Din mindre PDF är redo att laddas ner direkt. Vi sparar ingen kopia av dina filer."
           }
         ]
       },
@@ -3841,8 +3843,8 @@
             "text": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
           },
           {
-            "title": "Dina filer raderas",
-            "text": "Uppladdade filer krypteras under överföringen och raderas automatiskt från våra servrar inom några timmar."
+            "title": "Dina filer sparas inte",
+            "text": "Filer på upp till cirka 4 MB behandlas i vår servers minne och sparas inte efteråt. Större filer behandlas i din egen webbläsare och laddas aldrig upp."
           }
         ]
       },
@@ -3871,7 +3873,7 @@
           },
           {
             "q": "Är mina filer säkra och privata?",
-            "a": "Din fil skickas via en krypterad (SSL) anslutning och behandlas automatiskt utan att någon granskar den. Uppladdade filer raderas automatiskt från våra servrar inom några timmar."
+            "a": "Ja. Filer på upp till cirka 4 MB skickas via en krypterad (SSL) anslutning, behandlas automatiskt och sparas inte efteråt. Större filer behandlas i din egen webbläsare och laddas aldrig upp. Ingen tittar på dina filer."
           },
           {
             "q": "Finns det en gräns för filstorleken?",
@@ -3915,7 +3917,7 @@
           },
           {
             "title": "Ladda ner",
-            "text": "Din mindre PDF är redo att laddas ner direkt. När nedladdningen är klar raderas eventuella kvarvarande filer du laddat upp från vår server."
+            "text": "Din mindre PDF är redo att laddas ner direkt. Vi sparar ingen kopia av dina filer."
           }
         ]
       },
@@ -3935,8 +3937,8 @@
             "text": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
           },
           {
-            "title": "Dina filer raderas",
-            "text": "Uppladdade filer krypteras under överföringen och raderas automatiskt från våra servrar inom några timmar."
+            "title": "Dina filer sparas inte",
+            "text": "Filer på upp till cirka 4 MB behandlas i vår servers minne och sparas inte efteråt. Större filer behandlas i din egen webbläsare och laddas aldrig upp."
           }
         ]
       },
@@ -3965,7 +3967,7 @@
           },
           {
             "q": "Är mina filer säkra och privata?",
-            "a": "Din fil skickas via en krypterad (SSL) anslutning och behandlas automatiskt utan att någon granskar den. Uppladdade filer raderas automatiskt från våra servrar inom några timmar."
+            "a": "Ja. Filer på upp till cirka 4 MB skickas via en krypterad (SSL) anslutning, behandlas automatiskt och sparas inte efteråt. Större filer behandlas i din egen webbläsare och laddas aldrig upp. Ingen tittar på dina filer."
           },
           {
             "q": "Finns det en gräns för filstorleken?",
@@ -4009,7 +4011,7 @@
           },
           {
             "title": "Ladda ner",
-            "text": "Din mindre PDF är redo att laddas ner direkt. När nedladdningen är klar raderas eventuella kvarvarande filer du laddat upp från vår server."
+            "text": "Din mindre PDF är redo att laddas ner direkt. Vi sparar ingen kopia av dina filer."
           }
         ]
       },
@@ -4029,8 +4031,8 @@
             "text": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
           },
           {
-            "title": "Dina filer raderas",
-            "text": "Uppladdade filer krypteras under överföringen och raderas automatiskt från våra servrar inom några timmar."
+            "title": "Dina filer sparas inte",
+            "text": "Filer på upp till cirka 4 MB behandlas i vår servers minne och sparas inte efteråt. Större filer behandlas i din egen webbläsare och laddas aldrig upp."
           }
         ]
       },
@@ -4059,7 +4061,7 @@
           },
           {
             "q": "Är mina filer säkra och privata?",
-            "a": "Din fil skickas via en krypterad (SSL) anslutning och behandlas automatiskt utan att någon granskar den. Uppladdade filer raderas automatiskt från våra servrar inom några timmar."
+            "a": "Ja. Filer på upp till cirka 4 MB skickas via en krypterad (SSL) anslutning, behandlas automatiskt och sparas inte efteråt. Större filer behandlas i din egen webbläsare och laddas aldrig upp. Ingen tittar på dina filer."
           },
           {
             "q": "Finns det en gräns för filstorleken?",
@@ -4103,7 +4105,7 @@
           },
           {
             "title": "Ladda ner",
-            "text": "Din mindre PDF är redo att laddas ner direkt. När nedladdningen är klar raderas eventuella kvarvarande filer du laddat upp från vår server."
+            "text": "Din mindre PDF är redo att laddas ner direkt. Vi sparar ingen kopia av dina filer."
           }
         ]
       },
@@ -4123,8 +4125,8 @@
             "text": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
           },
           {
-            "title": "Dina filer raderas",
-            "text": "Uppladdade filer krypteras under överföringen och raderas automatiskt från våra servrar inom några timmar."
+            "title": "Dina filer sparas inte",
+            "text": "Filer på upp till cirka 4 MB behandlas i vår servers minne och sparas inte efteråt. Större filer behandlas i din egen webbläsare och laddas aldrig upp."
           }
         ]
       },
@@ -4153,7 +4155,7 @@
           },
           {
             "q": "Är mina filer säkra och privata?",
-            "a": "Din fil skickas via en krypterad (SSL) anslutning och behandlas automatiskt utan att någon granskar den. Uppladdade filer raderas automatiskt från våra servrar inom några timmar."
+            "a": "Ja. Filer på upp till cirka 4 MB skickas via en krypterad (SSL) anslutning, behandlas automatiskt och sparas inte efteråt. Större filer behandlas i din egen webbläsare och laddas aldrig upp. Ingen tittar på dina filer."
           },
           {
             "q": "Finns det en gräns för filstorleken?",
@@ -4197,7 +4199,7 @@
           },
           {
             "title": "Ladda ner",
-            "text": "Din mindre PDF är redo att laddas ner direkt. När nedladdningen är klar raderas eventuella kvarvarande filer du laddat upp från vår server."
+            "text": "Din mindre PDF är redo att laddas ner direkt. Vi sparar ingen kopia av dina filer."
           }
         ]
       },
@@ -4217,8 +4219,8 @@
             "text": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
           },
           {
-            "title": "Dina filer raderas",
-            "text": "Uppladdade filer krypteras under överföringen och raderas automatiskt från våra servrar inom några timmar."
+            "title": "Dina filer sparas inte",
+            "text": "Filer på upp till cirka 4 MB behandlas i vår servers minne och sparas inte efteråt. Större filer behandlas i din egen webbläsare och laddas aldrig upp."
           }
         ]
       },
@@ -4247,7 +4249,7 @@
           },
           {
             "q": "Är mina filer säkra och privata?",
-            "a": "Din fil skickas via en krypterad (SSL) anslutning och behandlas automatiskt utan att någon granskar den. Uppladdade filer raderas automatiskt från våra servrar inom några timmar."
+            "a": "Ja. Filer på upp till cirka 4 MB skickas via en krypterad (SSL) anslutning, behandlas automatiskt och sparas inte efteråt. Större filer behandlas i din egen webbläsare och laddas aldrig upp. Ingen tittar på dina filer."
           },
           {
             "q": "Finns det en gräns för filstorleken?",
@@ -4291,7 +4293,7 @@
           },
           {
             "title": "Ladda ner",
-            "text": "Din mindre PDF är redo att laddas ner direkt. När nedladdningen är klar raderas eventuella kvarvarande filer du laddat upp från vår server."
+            "text": "Din mindre PDF är redo att laddas ner direkt. Vi sparar ingen kopia av dina filer."
           }
         ]
       },
@@ -4311,8 +4313,8 @@
             "text": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
           },
           {
-            "title": "Dina filer raderas",
-            "text": "Uppladdade filer krypteras under överföringen och raderas automatiskt från våra servrar inom några timmar."
+            "title": "Dina filer sparas inte",
+            "text": "Filer på upp till cirka 4 MB behandlas i vår servers minne och sparas inte efteråt. Större filer behandlas i din egen webbläsare och laddas aldrig upp."
           }
         ]
       },
@@ -4341,7 +4343,7 @@
           },
           {
             "q": "Är mina filer säkra och privata?",
-            "a": "Din fil skickas via en krypterad (SSL) anslutning och behandlas automatiskt utan att någon granskar den. Uppladdade filer raderas automatiskt från våra servrar inom några timmar."
+            "a": "Ja. Filer på upp till cirka 4 MB skickas via en krypterad (SSL) anslutning, behandlas automatiskt och sparas inte efteråt. Större filer behandlas i din egen webbläsare och laddas aldrig upp. Ingen tittar på dina filer."
           },
           {
             "q": "Finns det en gräns för filstorleken?",
@@ -4385,7 +4387,7 @@
           },
           {
             "title": "Ladda ner",
-            "text": "Din mindre PDF är redo att laddas ner direkt. När nedladdningen är klar raderas eventuella kvarvarande filer du laddat upp från vår server."
+            "text": "Din mindre PDF är redo att laddas ner direkt. Vi sparar ingen kopia av dina filer."
           }
         ]
       },
@@ -4405,8 +4407,8 @@
             "text": "Varje fil kan vara upp till 20 MB. När du slår ihop flera PDF-filer kan den sammanlagda totalen vara upp till 40 MB."
           },
           {
-            "title": "Dina filer raderas",
-            "text": "Uppladdade filer krypteras under överföringen och raderas automatiskt från våra servrar inom några timmar."
+            "title": "Dina filer sparas inte",
+            "text": "Filer på upp till cirka 4 MB behandlas i vår servers minne och sparas inte efteråt. Större filer behandlas i din egen webbläsare och laddas aldrig upp."
           }
         ]
       },
@@ -4435,7 +4437,7 @@
           },
           {
             "q": "Är mina filer säkra och privata?",
-            "a": "Din fil skickas via en krypterad (SSL) anslutning och behandlas automatiskt utan att någon granskar den. Uppladdade filer raderas automatiskt från våra servrar inom några timmar."
+            "a": "Ja. Filer på upp till cirka 4 MB skickas via en krypterad (SSL) anslutning, behandlas automatiskt och sparas inte efteråt. Större filer behandlas i din egen webbläsare och laddas aldrig upp. Ingen tittar på dina filer."
           },
           {
             "q": "Finns det en gräns för filstorleken?",
@@ -4447,6 +4449,214 @@
           }
         ]
       }
+    },
+    "privacy": {
+      "slug": "privacy",
+      "title": "Integritetspolicy — PDFConvertMe",
+      "metaDescription": "Hur PDFConvertMe hanterar dina filer, cookies, statistik och annonser, och vilka val du har.",
+      "h1": "Integritetspolicy",
+      "lastUpdatedLabel": "Senast uppdaterad",
+      "sections": [
+        {
+          "heading": "1. Inledning",
+          "body": [
+            "Den här integritetspolicyn förklarar hur vi samlar in, använder och skyddar dina personuppgifter när du använder webbplatsen och dess tjänster för filkonvertering (\"Tjänsten\"). Vi värnar om din integritet och hanterar dina uppgifter ansvarsfullt."
+          ]
+        },
+        {
+          "heading": "2. Vilka vi är",
+          "body": [
+            "Tjänsten drivs av XYZ Lab Pte. Ltd. (xyzlab.com), som är personuppgiftsansvarig, med säte på 160 Robinson Road, #14-04, Singapore Business Federation Center, Singapore 068914."
+          ]
+        },
+        {
+          "heading": "3. Uppgifter vi samlar in",
+          "body": [
+            "<strong>Filer du konverterar.</strong> Filerna du väljer, deras namn och det du skriver i ett verktyg, till exempel ett lösenord, sidnummer eller en vattenstämpeltext.",
+            "<strong>Teknisk information.</strong> Vår webbhotellsleverantör får automatiskt de vanliga uppgifterna om varje begäran, till exempel din IP-adress, webbläsartyp, begärd sida eller adress och tidpunkt. Om du skriver sidnummer eller en vattenstämpeltext kan de ingå i den begärda adressen. Lösenord gör det inte.",
+            "<strong>Användningsinformation.</strong> Vi använder Google Tag Manager och Google Analytics för att förstå hur Tjänsten används, till exempel vilka verktyg som öppnas, en fils typ och storlek och om ett resultat laddas ner. Vi skickar varken innehållet i dina filer eller deras namn till Google.",
+            "<strong>Annonsinformation.</strong> Google och dess partner samlar in information för att visa och mäta annonser. Se avsnitt 7.",
+            "Du behöver inget konto, och vi ber inte om ditt namn eller din e-postadress för att du ska kunna använda verktygen."
+          ]
+        },
+        {
+          "heading": "4. Hur vi använder dina uppgifter",
+          "body": [
+            "Vi använder dina filer enbart för att utföra den uppgift du begär. Vi använder dem inte för annonsering, statistik eller för att träna artificiell intelligens. Vi använder teknisk information och användningsinformation för att driva, skydda och förbättra Tjänsten och för att uppfylla våra rättsliga skyldigheter. Annonser finansierar Tjänsten så att den kan förbli gratis.",
+            "Om du befinner dig i Europeiska ekonomiska samarbetsområdet, Storbritannien eller Schweiz stöder vi oss på följande rättsliga grunder: att tillhandahålla den begärda tjänsten, för dina filer; vårt berättigade intresse av en säker och fungerande webbplats, för teknisk information; och ditt samtycke, för statistik- och annonscookies."
+          ]
+        },
+        {
+          "heading": "5. Hantering och lagring av filer",
+          "body": [
+            "<strong>Mindre filer</strong> (upp till cirka 4 MB) skickas till vår server via en krypterad anslutning. De finns i minnet bara medan de behandlas och sparas inte i vår lagring. När resultatet har skickats till dig behåller vi varken filen eller resultatet.",
+            "<strong>Större filer</strong> behandlas i din egen webbläsare och laddas inte upp till vår server.",
+            "<strong>Filer som väljs på startsidan</strong> sparas tillfälligt i webbläsarens lagring, på din enhet, så att verktyget du väljer kan öppna dem. Kopian tas bort när verktyget öppnas. Om du inte öppnar något verktyg finns den kvar på enheten tills du väljer en annan fil eller rensar webbläsarens data.",
+            "Behandlingen sker automatiskt. Vår personal granskar inte dina filer."
+          ]
+        },
+        {
+          "heading": "6. Cookies och liknande tekniker",
+          "body": [
+            "Våra verktyg behöver inga cookies för att fungera. Cookies och liknande tekniker används på webbplatsen för:",
+            [
+              "<strong>Statistik:</strong> cookies från Google Analytics hjälper oss att räkna besök och se vilka verktyg som används.",
+              "<strong>Annonsering:</strong> Google och dess partner använder cookies för att visa annonser, begränsa hur ofta du ser dem, mäta dem och förhindra bedrägerier."
+            ],
+            "Om du befinner dig i Europeiska ekonomiska samarbetsområdet, Storbritannien eller Schweiz används dessa cookies bara om du har samtyckt till dem. I så fall kan du när som helst ändra eller återkalla ditt val via länken till integritets- och cookieinställningar på webbplatsen.",
+            "Du kan också blockera eller ta bort cookies i webbläsarens inställningar. Verktygen fortsätter att fungera."
+          ]
+        },
+        {
+          "heading": "7. Annonsering",
+          "body": [
+            "Vi visar annonser via Google AdSense. Tredjepartsleverantörer, däribland Google, använder cookies för att visa annonser baserat på dina tidigare besök på den här eller andra webbplatser. Annonscookies gör det möjligt för Google och dess partner att visa annonser för dig baserat på dina besök på den här webbplatsen och andra webbplatser på internet.",
+            "Du kan stänga av personanpassade annonser från Google i <a href=\"https://adssettings.google.com\" target=\"_blank\" rel=\"noopener\">Googles annonsinställningar</a>. Du kan tacka nej till personanpassade annonser från vissa andra leverantörer på <a href=\"https://www.aboutads.info/choices\" target=\"_blank\" rel=\"noopener\">aboutads.info</a> eller, i Europa, på <a href=\"https://www.youronlinechoices.eu\" target=\"_blank\" rel=\"noopener\">youronlinechoices.eu</a>. Du ser fortfarande annonser, men de blir mindre relevanta för dig.",
+            "Läs mer om <a href=\"https://policies.google.com/technologies/partner-sites\" target=\"_blank\" rel=\"noopener\">hur Google använder information från webbplatser som använder dess tjänster</a>."
+          ]
+        },
+        {
+          "heading": "8. Datasäkerhet",
+          "body": [
+            "Vi använder branschstandardiserade säkerhetsåtgärder, däribland SSL/TLS-kryptering, för att skydda dina uppgifter vid överföring. Ingen metod för överföring eller lagring är dock helt säker, och vi kan inte garantera absolut säkerhet."
+          ]
+        },
+        {
+          "heading": "9. Delning av dina uppgifter",
+          "body": [
+            "Vi säljer eller hyr inte ut dina filer eller deras innehåll, och vi delar dem inte med annonsörer. Vi delar uppgifter endast med:",
+            [
+              "<strong>Vercel</strong>, som driftar webbplatsen och kör verktygen på servern;",
+              "<strong>Google</strong>, som tillhandahåller statistik och annonsering, enligt beskrivningen i avsnitt 3, 6 och 7;",
+              "myndigheter, när lagen kräver det."
+            ],
+            "Enligt vissa lagar, bland annat i en del amerikanska delstater, kan det räknas som att \"sälja\" eller \"dela\" personuppgifter när annonspartner får använda cookies. Du kan tacka nej genom valen i avsnitt 6 och 7."
+          ]
+        },
+        {
+          "heading": "10. Internationella dataöverföringar",
+          "body": [
+            "Vi är baserade i Singapore. Våra leverantörer av webbhotell, statistik och annonsering kan behandla uppgifter i USA och andra länder. När vi överför uppgifter internationellt vidtar vi åtgärder för att skydda dem enligt tillämplig dataskyddslagstiftning."
+          ]
+        },
+        {
+          "heading": "11. Hur länge vi sparar uppgifter",
+          "body": [
+            [
+              "<strong>Dina filer:</strong> sparas inte efter behandlingen, enligt beskrivningen i avsnitt 5.",
+              "<strong>Serverloggar:</strong> sparas under en kort period som bestäms av vår webbhotellsleverantör.",
+              "<strong>Statistik:</strong> sparas i högst 14 månader.",
+              "<strong>Annonscookies:</strong> sparas under de perioder som Google och dess partner bestämmer."
+            ]
+          ]
+        },
+        {
+          "heading": "12. Dina rättigheter",
+          "body": [
+            "Beroende på var du befinner dig kan du ha rätt att få tillgång till, rätta eller radera dina personuppgifter, att invända mot eller begränsa viss behandling, att få en kopia av dina uppgifter och att när som helst återkalla ditt samtycke. Du kan också klaga hos din lokala dataskyddsmyndighet. Kontakta oss via uppgifterna nedan för att utöva dessa rättigheter.",
+            "Eftersom vi inte sparar dina filer kan vi inte återskapa eller lämna tillbaka dem efter behandlingen."
+          ]
+        },
+        {
+          "heading": "13. Barns integritet",
+          "body": [
+            "Tjänsten riktar sig inte till barn under 13 år, och vi samlar inte medvetet in personuppgifter från barn. Om du tror att ett barn har lämnat personuppgifter till oss, kontakta oss så att vi kan radera dem."
+          ]
+        },
+        {
+          "heading": "14. Ändringar av denna policy",
+          "body": [
+            "Vi kan komma att uppdatera den här integritetspolicyn. Ändringar publiceras på den här sidan med nytt ikraftträdandedatum."
+          ]
+        },
+        {
+          "heading": "15. Kontakta oss",
+          "body": [
+            "Om du har frågor om den här integritetspolicyn eller hur vi hanterar dina uppgifter, kontakta oss på XYZ Lab Pte. Ltd., 160 Robinson Road, #14-04, Singapore Business Federation Center, Singapore 068914, eller via e-post på hello@xyzlab.com."
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "slug": "terms",
+      "title": "Villkor — PDFConvertMe",
+      "metaDescription": "Villkoren för att använda PDFConvertMe:s kostnadsfria PDF-verktyg online, som drivs av XYZ Lab Pte. Ltd. i Singapore.",
+      "h1": "Villkor",
+      "lastUpdatedLabel": "Senast uppdaterad",
+      "sections": [
+        {
+          "heading": "1. Godkännande av villkoren",
+          "body": [
+            "Dessa villkor (\"Villkoren\") gäller för tillgång till och användning av webbplatsen och dess tjänster för filkonvertering (\"Tjänsten\"). Genom att använda Tjänsten godkänner du Villkoren. Om du inte godkänner någon del av dem ska du inte använda Tjänsten."
+          ]
+        },
+        {
+          "heading": "2. Om oss",
+          "body": [
+            "Tjänsten ägs och drivs av XYZ Lab Pte. Ltd. (xyzlab.com), 160 Robinson Road, #14-04, Singapore Business Federation Center, Singapore 068914 (\"vi\" eller \"vår\")."
+          ]
+        },
+        {
+          "heading": "3. Användning av Tjänsten",
+          "body": [
+            "Med Tjänsten kan du konvertera, redigera, komprimera, skydda och låsa upp PDF-filer och liknande filer. Den är kostnadsfri. Du ansvarar för att du har laglig rätt att behandla de filer du skickar in."
+          ]
+        },
+        {
+          "heading": "4. Tillåten användning",
+          "body": [
+            "Du får inte använda Tjänsten för olagliga ändamål eller behandla filer som kränker andras rättigheter, innehåller skadlig kod eller strider mot gällande lag. Du får inte försöka störa, överbelasta eller skaffa dig obehörig åtkomst till Tjänsten eller dess system."
+          ]
+        },
+        {
+          "heading": "5. Dina filer och ditt innehåll",
+          "body": [
+            "Du behåller alla rättigheter till dina filer. Vi gör inga anspråk på dem och behandlar dem bara för att utföra den uppgift du begär. Vi sparar varken filer eller resultat efter behandlingen, enligt vår Integritetspolicy."
+          ]
+        },
+        {
+          "heading": "6. Immateriella rättigheter",
+          "body": [
+            "All programvara, design, text, grafik och annat material som ingår i Tjänsten, utom dina filer, ägs av eller är licensierat till XYZ Lab Pte. Ltd. och skyddas av immaterialrättsliga lagar. Du får inte kopiera, ändra eller sprida det utan vårt skriftliga medgivande i förväg."
+          ]
+        },
+        {
+          "heading": "7. Friskrivning från garantier",
+          "body": [
+            "Tjänsten tillhandahålls \"i befintligt skick\" och \"i mån av tillgång\", utan garantier av något slag, vare sig uttryckliga eller underförstådda. Vi garanterar inte att den fungerar utan avbrott eller fel, eller att resultaten är korrekta eller lämpliga för ett visst ändamål. Behåll dina originalfiler och kontrollera resultaten."
+          ]
+        },
+        {
+          "heading": "8. Ansvarsbegränsning",
+          "body": [
+            "I den utsträckning lagen tillåter ansvarar XYZ Lab Pte. Ltd. inte för indirekta, oförutsedda eller särskilda skador eller följdskador, eller för förlust av data, vinst eller affärer till följd av att du använder Tjänsten."
+          ]
+        },
+        {
+          "heading": "9. Integritet",
+          "body": [
+            "Vår Integritetspolicy förklarar hur vi samlar in, använder och skyddar dina uppgifter."
+          ]
+        },
+        {
+          "heading": "10. Ändringar av Villkoren",
+          "body": [
+            "Vi kan komma att uppdatera Villkoren. Ändringar publiceras på den här sidan med nytt datum. Om du fortsätter att använda Tjänsten efter att en ändring har trätt i kraft godkänner du de ändrade Villkoren."
+          ]
+        },
+        {
+          "heading": "11. Tillämplig lag",
+          "body": [
+            "Villkoren lyder under lagarna i Singapore, och domstolarna i Singapore har exklusiv behörighet. Det påverkar inte de rättigheter som konsumentskyddslagen i ditt land ger dig. Om en översättning skiljer sig från den engelska versionen gäller den engelska versionen."
+          ]
+        },
+        {
+          "heading": "12. Kontakta oss",
+          "body": [
+            "Om du har frågor om Villkoren kan du kontakta XYZ Lab Pte. Ltd., 160 Robinson Road, #14-04, Singapore Business Federation Center, Singapore 068914, eller mejla hello@xyzlab.com."
+          ]
+        }
+      ]
     }
   }
 }

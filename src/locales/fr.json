@@ -49,12 +49,14 @@
     "privacy": "Politique de confidentialité",
     "terms": "Conditions générales",
     "sitemap": "Plan du site",
-    "toolsHeading": "Outils"
+    "toolsHeading": "Outils",
+    "property": "Un projet de {x}",
+    "madeIn": "Fait avec ❤️ à Singapour"
   },
   "common": {
     "languageLabel": "Langue",
     "relatedTools": "Outils associés",
-    "trustNote": "🔒 Les fichiers {type} sont traités via SSL et supprimés en quelques heures — sans inscription",
+    "trustNote": "🔒 Les fichiers {type} transitent par une connexion chiffrée et ne sont pas conservés — sans inscription",
     "convertAnother": "Convertir un autre",
     "errors": {
       "locked": "Ce PDF est protégé par mot de passe. Retirez-le d'abord avec Déverrouiller un PDF.",
@@ -308,7 +310,7 @@
           },
           {
             "title": "Téléchargez le résultat",
-            "text": "Votre nouveau fichier est prêt en quelques secondes. Les fichiers importés sont chiffrés pendant le transfert et supprimés automatiquement de nos serveurs en quelques heures."
+            "text": "Votre nouveau fichier est prêt en quelques secondes, et nous ne gardons aucune copie de ce que vous convertissez."
           }
         ]
       },
@@ -317,7 +319,7 @@
         "items": [
           {
             "title": "Privé et sécurisé",
-            "text": "Chaque import transite par une connexion chiffrée (SSL) et est supprimé automatiquement en quelques heures. Personne ne consulte vos fichiers."
+            "text": "Les fichiers sont traités automatiquement via une connexion chiffrée (SSL) et ne sont pas conservés ensuite. Personne ne les regarde."
           },
           {
             "title": "Rapide et précis",
@@ -350,7 +352,7 @@
           },
           {
             "q": "Mes fichiers sont-ils sécurisés et confidentiels ?",
-            "a": "Votre fichier est envoyé via une connexion chiffrée (SSL) et traité automatiquement sans que personne ne le consulte. Les fichiers importés sont supprimés de nos serveurs automatiquement en quelques heures."
+            "a": "Oui. Les fichiers jusqu'à environ 4 Mo sont envoyés par une connexion chiffrée (SSL), traités automatiquement et ne sont pas conservés ensuite. Les fichiers plus volumineux sont traités dans votre propre navigateur et ne sont jamais envoyés. Personne ne regarde vos fichiers."
           },
           {
             "q": "Dois-je installer quelque chose ou m'inscrire ?",
@@ -393,7 +395,7 @@
         "errorTooLarge": "Ce fichier est trop volumineux. La taille maximale est de 20 Mo."
       },
       "howTo": {
-        "heading": "Comment convertir des fichiers vers et depuis le PDF gratuitement",
+        "heading": "Comment convertir un PDF en Excel gratuitement",
         "steps": [
           {
             "title": "Importez",
@@ -405,7 +407,7 @@
           },
           {
             "title": "Téléchargez",
-            "text": "Votre nouveau document Excel sera prêt à télécharger immédiatement. Une fois le téléchargement terminé, tous les fichiers restants que vous avez importés seront supprimés de notre serveur."
+            "text": "Votre nouveau document Excel sera prêt à télécharger immédiatement. Nous ne gardons aucune copie de vos fichiers."
           }
         ]
       },
@@ -426,7 +428,7 @@
           },
           {
             "q": "Mes fichiers sont-ils sécurisés et confidentiels ?",
-            "a": "Votre fichier est envoyé via une connexion chiffrée (SSL) et traité automatiquement sans que personne ne le consulte. Les fichiers importés sont supprimés de nos serveurs automatiquement en quelques heures."
+            "a": "Oui. Les fichiers jusqu'à environ 4 Mo sont envoyés par une connexion chiffrée (SSL), traités automatiquement et ne sont pas conservés ensuite. Les fichiers plus volumineux sont traités dans votre propre navigateur et ne sont jamais envoyés. Personne ne regarde vos fichiers."
           },
           {
             "q": "Puis-je convertir un PDF numérisé ?",
@@ -468,7 +470,7 @@
         "items": [
           {
             "title": "Privé et sécurisé",
-            "text": "Chaque import transite par une connexion chiffrée (SSL) et est supprimé automatiquement en quelques heures. Personne ne consulte vos fichiers."
+            "text": "Les fichiers sont traités automatiquement via une connexion chiffrée (SSL) et ne sont pas conservés ensuite. Personne ne les regarde."
           },
           {
             "title": "Rapide et précis",
@@ -525,8 +527,8 @@
             "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           },
           {
-            "title": "Vos fichiers sont supprimés",
-            "text": "Les fichiers importés sont chiffrés pendant le transfert et automatiquement supprimés de nos serveurs en quelques heures."
+            "title": "Vos fichiers ne sont pas conservés",
+            "text": "Les fichiers jusqu'à environ 4 Mo sont traités dans la mémoire de notre serveur et ne sont pas conservés ensuite. Les fichiers plus volumineux sont traités dans votre propre navigateur et ne sont jamais envoyés."
           }
         ]
       }
@@ -561,7 +563,7 @@
           },
           {
             "title": "Téléchargez",
-            "text": "Votre nouveau document Word sera prêt à télécharger immédiatement. Une fois le téléchargement terminé, tous les fichiers restants que vous avez importés seront supprimés de notre serveur."
+            "text": "Votre nouveau document Word sera prêt à télécharger immédiatement. Nous ne gardons aucune copie de vos fichiers."
           }
         ]
       },
@@ -582,7 +584,7 @@
           },
           {
             "q": "Mes fichiers sont-ils sécurisés et confidentiels ?",
-            "a": "Votre fichier est envoyé via une connexion chiffrée (SSL) et traité automatiquement sans que personne ne le consulte. Les fichiers importés sont supprimés de nos serveurs automatiquement en quelques heures."
+            "a": "Oui. Les fichiers jusqu'à environ 4 Mo sont envoyés par une connexion chiffrée (SSL), traités automatiquement et ne sont pas conservés ensuite. Les fichiers plus volumineux sont traités dans votre propre navigateur et ne sont jamais envoyés. Personne ne regarde vos fichiers."
           },
           {
             "q": "Puis-je convertir un PDF numérisé ?",
@@ -620,7 +622,7 @@
         "items": [
           {
             "title": "Privé et sécurisé",
-            "text": "Chaque import transite par une connexion chiffrée (SSL) et est supprimé automatiquement en quelques heures. Personne ne consulte vos fichiers."
+            "text": "Les fichiers sont traités automatiquement via une connexion chiffrée (SSL) et ne sont pas conservés ensuite. Personne ne les regarde."
           },
           {
             "title": "Rapide et précis",
@@ -681,8 +683,8 @@
             "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           },
           {
-            "title": "Vos fichiers sont supprimés",
-            "text": "Les fichiers importés sont chiffrés pendant le transfert et automatiquement supprimés de nos serveurs en quelques heures."
+            "title": "Vos fichiers ne sont pas conservés",
+            "text": "Les fichiers jusqu'à environ 4 Mo sont traités dans la mémoire de notre serveur et ne sont pas conservés ensuite. Les fichiers plus volumineux sont traités dans votre propre navigateur et ne sont jamais envoyés."
           }
         ]
       }
@@ -717,7 +719,7 @@
           },
           {
             "title": "Téléchargez",
-            "text": "Votre nouvelle présentation PowerPoint sera prête à télécharger immédiatement. Une fois le téléchargement terminé, tous les fichiers restants que vous avez importés seront supprimés de notre serveur."
+            "text": "Votre nouvelle présentation PowerPoint sera prête à télécharger immédiatement. Nous ne gardons aucune copie de vos fichiers."
           }
         ]
       },
@@ -738,7 +740,7 @@
           },
           {
             "q": "Mes fichiers sont-ils sécurisés et confidentiels ?",
-            "a": "Votre fichier est envoyé via une connexion chiffrée (SSL) et traité automatiquement sans que personne ne le consulte. Les fichiers importés sont supprimés de nos serveurs automatiquement en quelques heures."
+            "a": "Oui. Les fichiers jusqu'à environ 4 Mo sont envoyés par une connexion chiffrée (SSL), traités automatiquement et ne sont pas conservés ensuite. Les fichiers plus volumineux sont traités dans votre propre navigateur et ne sont jamais envoyés. Personne ne regarde vos fichiers."
           },
           {
             "q": "Puis-je convertir un PDF numérisé ?",
@@ -776,7 +778,7 @@
         "items": [
           {
             "title": "Privé et sécurisé",
-            "text": "Chaque import transite par une connexion chiffrée (SSL) et est supprimé automatiquement en quelques heures. Personne ne consulte vos fichiers."
+            "text": "Les fichiers sont traités automatiquement via une connexion chiffrée (SSL) et ne sont pas conservés ensuite. Personne ne les regarde."
           },
           {
             "title": "Rapide et précis",
@@ -837,8 +839,8 @@
             "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           },
           {
-            "title": "Vos fichiers sont supprimés",
-            "text": "Les fichiers importés sont chiffrés pendant le transfert et automatiquement supprimés de nos serveurs en quelques heures."
+            "title": "Vos fichiers ne sont pas conservés",
+            "text": "Les fichiers jusqu'à environ 4 Mo sont traités dans la mémoire de notre serveur et ne sont pas conservés ensuite. Les fichiers plus volumineux sont traités dans votre propre navigateur et ne sont jamais envoyés."
           }
         ]
       }
@@ -873,7 +875,7 @@
           },
           {
             "title": "Téléchargez",
-            "text": "Votre nouveau PDF sera prêt à télécharger immédiatement. Une fois le téléchargement terminé, tous les fichiers restants que vous avez importés seront supprimés de notre serveur."
+            "text": "Votre nouveau PDF sera prêt à télécharger immédiatement. Nous ne gardons aucune copie de vos fichiers."
           }
         ]
       },
@@ -894,7 +896,7 @@
           },
           {
             "q": "Mes fichiers sont-ils sécurisés et confidentiels ?",
-            "a": "Votre fichier est envoyé via une connexion chiffrée (SSL) et traité automatiquement sans que personne ne le consulte. Les fichiers importés sont supprimés de nos serveurs automatiquement en quelques heures."
+            "a": "Oui. Les fichiers jusqu'à environ 4 Mo sont envoyés par une connexion chiffrée (SSL), traités automatiquement et ne sont pas conservés ensuite. Les fichiers plus volumineux sont traités dans votre propre navigateur et ne sont jamais envoyés. Personne ne regarde vos fichiers."
           },
           {
             "q": "Fonctionne-t-il sur Windows, Mac et mobile ?",
@@ -928,7 +930,7 @@
         "items": [
           {
             "title": "Privé et sécurisé",
-            "text": "Chaque import transite par une connexion chiffrée (SSL) et est supprimé automatiquement en quelques heures. Personne ne consulte vos fichiers."
+            "text": "Les fichiers sont traités automatiquement via une connexion chiffrée (SSL) et ne sont pas conservés ensuite. Personne ne les regarde."
           },
           {
             "title": "Rapide et précis",
@@ -985,8 +987,8 @@
             "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           },
           {
-            "title": "Vos fichiers sont supprimés",
-            "text": "Les fichiers importés sont chiffrés pendant le transfert et automatiquement supprimés de nos serveurs en quelques heures."
+            "title": "Vos fichiers ne sont pas conservés",
+            "text": "Les fichiers jusqu'à environ 4 Mo sont traités dans la mémoire de notre serveur et ne sont pas conservés ensuite. Les fichiers plus volumineux sont traités dans votre propre navigateur et ne sont jamais envoyés."
           }
         ]
       }
@@ -1021,7 +1023,7 @@
           },
           {
             "title": "Téléchargez",
-            "text": "Votre nouveau PDF sera prêt à télécharger immédiatement. Une fois le téléchargement terminé, tous les fichiers restants que vous avez importés seront supprimés de notre serveur."
+            "text": "Votre nouveau PDF sera prêt à télécharger immédiatement. Nous ne gardons aucune copie de vos fichiers."
           }
         ]
       },
@@ -1042,7 +1044,7 @@
           },
           {
             "q": "Mes fichiers sont-ils sécurisés et confidentiels ?",
-            "a": "Votre fichier est envoyé via une connexion chiffrée (SSL) et traité automatiquement sans que personne ne le consulte. Les fichiers importés sont supprimés de nos serveurs automatiquement en quelques heures."
+            "a": "Oui. Les fichiers jusqu'à environ 4 Mo sont envoyés par une connexion chiffrée (SSL), traités automatiquement et ne sont pas conservés ensuite. Les fichiers plus volumineux sont traités dans votre propre navigateur et ne sont jamais envoyés. Personne ne regarde vos fichiers."
           },
           {
             "q": "Fonctionne-t-il sur Windows, Mac et mobile ?",
@@ -1076,7 +1078,7 @@
         "items": [
           {
             "title": "Privé et sécurisé",
-            "text": "Chaque import transite par une connexion chiffrée (SSL) et est supprimé automatiquement en quelques heures. Personne ne consulte vos fichiers."
+            "text": "Les fichiers sont traités automatiquement via une connexion chiffrée (SSL) et ne sont pas conservés ensuite. Personne ne les regarde."
           },
           {
             "title": "Rapide et précis",
@@ -1133,8 +1135,8 @@
             "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           },
           {
-            "title": "Vos fichiers sont supprimés",
-            "text": "Les fichiers importés sont chiffrés pendant le transfert et automatiquement supprimés de nos serveurs en quelques heures."
+            "title": "Vos fichiers ne sont pas conservés",
+            "text": "Les fichiers jusqu'à environ 4 Mo sont traités dans la mémoire de notre serveur et ne sont pas conservés ensuite. Les fichiers plus volumineux sont traités dans votre propre navigateur et ne sont jamais envoyés."
           }
         ]
       }
@@ -1170,7 +1172,7 @@
           },
           {
             "title": "Téléchargez",
-            "text": "Votre PDF fusionné sera prêt à télécharger immédiatement. Une fois le téléchargement terminé, tous les fichiers restants que vous avez importés seront supprimés de notre serveur."
+            "text": "Votre PDF fusionné sera prêt à télécharger immédiatement. Nous ne gardons aucune copie de vos fichiers."
           }
         ]
       },
@@ -1191,7 +1193,7 @@
           },
           {
             "q": "Mes fichiers sont-ils sécurisés et confidentiels ?",
-            "a": "Vos fichiers sont envoyés via une connexion chiffrée (SSL) et traités automatiquement sans que personne ne les consulte. Les fichiers importés sont supprimés de nos serveurs automatiquement en quelques heures."
+            "a": "Oui. Les fichiers jusqu'à environ 4 Mo sont envoyés par une connexion chiffrée (SSL), traités automatiquement et ne sont pas conservés ensuite. Les fichiers plus volumineux sont traités dans votre propre navigateur et ne sont jamais envoyés. Personne ne regarde vos fichiers."
           },
           {
             "q": "Fonctionne-t-il sur Windows, Mac et mobile ?",
@@ -1225,7 +1227,7 @@
         "items": [
           {
             "title": "Privé et sécurisé",
-            "text": "Chaque import transite par une connexion chiffrée (SSL) et est supprimé automatiquement en quelques heures. Personne ne consulte vos fichiers."
+            "text": "Les fichiers sont traités automatiquement via une connexion chiffrée (SSL) et ne sont pas conservés ensuite. Personne ne les regarde."
           },
           {
             "title": "Rapide et précis",
@@ -1282,8 +1284,8 @@
             "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           },
           {
-            "title": "Vos fichiers sont supprimés",
-            "text": "Les fichiers importés sont chiffrés pendant le transfert et automatiquement supprimés de nos serveurs en quelques heures."
+            "title": "Vos fichiers ne sont pas conservés",
+            "text": "Les fichiers jusqu'à environ 4 Mo sont traités dans la mémoire de notre serveur et ne sont pas conservés ensuite. Les fichiers plus volumineux sont traités dans votre propre navigateur et ne sont jamais envoyés."
           }
         ]
       }
@@ -1318,7 +1320,7 @@
           },
           {
             "title": "Téléchargez",
-            "text": "Votre ZIP de PDF d'une page sera prêt à télécharger immédiatement. Une fois le téléchargement terminé, tous les fichiers restants que vous avez importés seront supprimés de notre serveur."
+            "text": "Votre ZIP de PDF d'une page sera prêt à télécharger immédiatement. Nous ne gardons aucune copie de vos fichiers."
           }
         ]
       },
@@ -1339,7 +1341,7 @@
           },
           {
             "q": "Mes fichiers sont-ils sécurisés et confidentiels ?",
-            "a": "Votre fichier est envoyé via une connexion chiffrée (SSL) et traité automatiquement sans que personne ne le consulte. Les fichiers importés sont supprimés de nos serveurs automatiquement en quelques heures."
+            "a": "Oui. Les fichiers jusqu'à environ 4 Mo sont envoyés par une connexion chiffrée (SSL), traités automatiquement et ne sont pas conservés ensuite. Les fichiers plus volumineux sont traités dans votre propre navigateur et ne sont jamais envoyés. Personne ne regarde vos fichiers."
           },
           {
             "q": "Fonctionne-t-il sur Windows, Mac et mobile ?",
@@ -1373,7 +1375,7 @@
         "items": [
           {
             "title": "Privé et sécurisé",
-            "text": "Chaque import transite par une connexion chiffrée (SSL) et est supprimé automatiquement en quelques heures. Personne ne consulte vos fichiers."
+            "text": "Les fichiers sont traités automatiquement via une connexion chiffrée (SSL) et ne sont pas conservés ensuite. Personne ne les regarde."
           },
           {
             "title": "Rapide et précis",
@@ -1430,8 +1432,8 @@
             "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           },
           {
-            "title": "Vos fichiers sont supprimés",
-            "text": "Les fichiers importés sont chiffrés pendant le transfert et automatiquement supprimés de nos serveurs en quelques heures."
+            "title": "Vos fichiers ne sont pas conservés",
+            "text": "Les fichiers jusqu'à environ 4 Mo sont traités dans la mémoire de notre serveur et ne sont pas conservés ensuite. Les fichiers plus volumineux sont traités dans votre propre navigateur et ne sont jamais envoyés."
           }
         ]
       }
@@ -1467,7 +1469,7 @@
           },
           {
             "title": "Téléchargez",
-            "text": "Votre nouveau PDF sans ces pages sera prêt à télécharger immédiatement. Une fois le téléchargement terminé, tous les fichiers restants que vous avez importés seront supprimés de notre serveur."
+            "text": "Votre nouveau PDF sans ces pages sera prêt à télécharger immédiatement. Nous ne gardons aucune copie de vos fichiers."
           }
         ]
       },
@@ -1488,7 +1490,7 @@
           },
           {
             "q": "Mes fichiers sont-ils sécurisés et confidentiels ?",
-            "a": "Votre fichier est envoyé via une connexion chiffrée (SSL) et traité automatiquement sans que personne ne le consulte. Les fichiers importés sont supprimés de nos serveurs automatiquement en quelques heures."
+            "a": "Oui. Les fichiers jusqu'à environ 4 Mo sont envoyés par une connexion chiffrée (SSL), traités automatiquement et ne sont pas conservés ensuite. Les fichiers plus volumineux sont traités dans votre propre navigateur et ne sont jamais envoyés. Personne ne regarde vos fichiers."
           },
           {
             "q": "Fonctionne-t-il sur Windows, Mac et mobile ?",
@@ -1522,7 +1524,7 @@
         "items": [
           {
             "title": "Privé et sécurisé",
-            "text": "Chaque import transite par une connexion chiffrée (SSL) et est supprimé automatiquement en quelques heures. Personne ne consulte vos fichiers."
+            "text": "Les fichiers sont traités automatiquement via une connexion chiffrée (SSL) et ne sont pas conservés ensuite. Personne ne les regarde."
           },
           {
             "title": "Rapide et précis",
@@ -1579,8 +1581,8 @@
             "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           },
           {
-            "title": "Vos fichiers sont supprimés",
-            "text": "Les fichiers importés sont chiffrés pendant le transfert et automatiquement supprimés de nos serveurs en quelques heures."
+            "title": "Vos fichiers ne sont pas conservés",
+            "text": "Les fichiers jusqu'à environ 4 Mo sont traités dans la mémoire de notre serveur et ne sont pas conservés ensuite. Les fichiers plus volumineux sont traités dans votre propre navigateur et ne sont jamais envoyés."
           }
         ]
       }
@@ -1615,7 +1617,7 @@
           },
           {
             "title": "Téléchargez",
-            "text": "Votre PDF plus léger sera prêt à télécharger immédiatement. Une fois le téléchargement terminé, tous les fichiers restants que vous avez importés seront supprimés de notre serveur."
+            "text": "Votre PDF plus léger sera prêt à télécharger immédiatement. Nous ne gardons aucune copie de vos fichiers."
           }
         ]
       },
@@ -1636,7 +1638,7 @@
           },
           {
             "q": "Mes fichiers sont-ils sécurisés et confidentiels ?",
-            "a": "Votre fichier est envoyé via une connexion chiffrée (SSL) et traité automatiquement sans que personne ne le consulte. Les fichiers importés sont supprimés de nos serveurs automatiquement en quelques heures."
+            "a": "Oui. Les fichiers jusqu'à environ 4 Mo sont envoyés par une connexion chiffrée (SSL), traités automatiquement et ne sont pas conservés ensuite. Les fichiers plus volumineux sont traités dans votre propre navigateur et ne sont jamais envoyés. Personne ne regarde vos fichiers."
           },
           {
             "q": "Fonctionne-t-il sur Windows, Mac et mobile ?",
@@ -1674,7 +1676,7 @@
         "items": [
           {
             "title": "Privé et sécurisé",
-            "text": "Chaque import transite par une connexion chiffrée (SSL) et est supprimé automatiquement en quelques heures. Personne ne consulte vos fichiers."
+            "text": "Les fichiers sont traités automatiquement via une connexion chiffrée (SSL) et ne sont pas conservés ensuite. Personne ne les regarde."
           },
           {
             "title": "Rapide et précis",
@@ -1731,8 +1733,8 @@
             "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           },
           {
-            "title": "Vos fichiers sont supprimés",
-            "text": "Les fichiers importés sont chiffrés pendant le transfert et automatiquement supprimés de nos serveurs en quelques heures."
+            "title": "Vos fichiers ne sont pas conservés",
+            "text": "Les fichiers jusqu'à environ 4 Mo sont traités dans la mémoire de notre serveur et ne sont pas conservés ensuite. Les fichiers plus volumineux sont traités dans votre propre navigateur et ne sont jamais envoyés."
           }
         ]
       }
@@ -1767,7 +1769,7 @@
           },
           {
             "title": "Téléchargez",
-            "text": "Votre nouveau PDF sera prêt à télécharger immédiatement. Une fois le téléchargement terminé, tous les fichiers restants que vous avez importés seront supprimés de notre serveur."
+            "text": "Votre nouveau PDF sera prêt à télécharger immédiatement. Nous ne gardons aucune copie de vos fichiers."
           }
         ]
       },
@@ -1788,7 +1790,7 @@
           },
           {
             "q": "Mes fichiers sont-ils sécurisés et confidentiels ?",
-            "a": "Votre fichier est envoyé via une connexion chiffrée (SSL) et traité automatiquement sans que personne ne le consulte. Les fichiers importés sont supprimés de nos serveurs automatiquement en quelques heures."
+            "a": "Oui. Les fichiers jusqu'à environ 4 Mo sont envoyés par une connexion chiffrée (SSL), traités automatiquement et ne sont pas conservés ensuite. Les fichiers plus volumineux sont traités dans votre propre navigateur et ne sont jamais envoyés. Personne ne regarde vos fichiers."
           },
           {
             "q": "Fonctionne-t-il sur Windows, Mac et mobile ?",
@@ -1822,7 +1824,7 @@
         "items": [
           {
             "title": "Privé et sécurisé",
-            "text": "Chaque import transite par une connexion chiffrée (SSL) et est supprimé automatiquement en quelques heures. Personne ne consulte vos fichiers."
+            "text": "Les fichiers sont traités automatiquement via une connexion chiffrée (SSL) et ne sont pas conservés ensuite. Personne ne les regarde."
           },
           {
             "title": "Rapide et précis",
@@ -1879,8 +1881,8 @@
             "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           },
           {
-            "title": "Vos fichiers sont supprimés",
-            "text": "Les fichiers importés sont chiffrés pendant le transfert et automatiquement supprimés de nos serveurs en quelques heures."
+            "title": "Vos fichiers ne sont pas conservés",
+            "text": "Les fichiers jusqu'à environ 4 Mo sont traités dans la mémoire de notre serveur et ne sont pas conservés ensuite. Les fichiers plus volumineux sont traités dans votre propre navigateur et ne sont jamais envoyés."
           }
         ]
       }
@@ -1915,7 +1917,7 @@
           },
           {
             "title": "Téléchargez",
-            "text": "Votre nouveau PDF sera prêt à télécharger immédiatement. Une fois le téléchargement terminé, tous les fichiers restants que vous avez importés seront supprimés de notre serveur."
+            "text": "Votre nouveau PDF sera prêt à télécharger immédiatement. Nous ne gardons aucune copie de vos fichiers."
           }
         ]
       },
@@ -1936,7 +1938,7 @@
           },
           {
             "q": "Mes fichiers sont-ils sécurisés et confidentiels ?",
-            "a": "Votre fichier est envoyé via une connexion chiffrée (SSL) et traité automatiquement sans que personne ne le consulte. Les fichiers importés sont supprimés de nos serveurs automatiquement en quelques heures."
+            "a": "Oui. Les fichiers jusqu'à environ 4 Mo sont envoyés par une connexion chiffrée (SSL), traités automatiquement et ne sont pas conservés ensuite. Les fichiers plus volumineux sont traités dans votre propre navigateur et ne sont jamais envoyés. Personne ne regarde vos fichiers."
           },
           {
             "q": "Fonctionne-t-il sur Windows, Mac et mobile ?",
@@ -1970,7 +1972,7 @@
         "items": [
           {
             "title": "Privé et sécurisé",
-            "text": "Chaque import transite par une connexion chiffrée (SSL) et est supprimé automatiquement en quelques heures. Personne ne consulte vos fichiers."
+            "text": "Les fichiers sont traités automatiquement via une connexion chiffrée (SSL) et ne sont pas conservés ensuite. Personne ne les regarde."
           },
           {
             "title": "Rapide et précis",
@@ -2027,8 +2029,8 @@
             "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           },
           {
-            "title": "Vos fichiers sont supprimés",
-            "text": "Les fichiers importés sont chiffrés pendant le transfert et automatiquement supprimés de nos serveurs en quelques heures."
+            "title": "Vos fichiers ne sont pas conservés",
+            "text": "Les fichiers jusqu'à environ 4 Mo sont traités dans la mémoire de notre serveur et ne sont pas conservés ensuite. Les fichiers plus volumineux sont traités dans votre propre navigateur et ne sont jamais envoyés."
           }
         ]
       }
@@ -2063,7 +2065,7 @@
           },
           {
             "title": "Téléchargez",
-            "text": "Votre nouveau fichier texte sera prêt à télécharger immédiatement. Une fois le téléchargement terminé, tous les fichiers restants que vous avez importés seront supprimés de notre serveur."
+            "text": "Votre nouveau fichier texte sera prêt à télécharger immédiatement. Nous ne gardons aucune copie de vos fichiers."
           }
         ]
       },
@@ -2084,7 +2086,7 @@
           },
           {
             "q": "Mes fichiers sont-ils sécurisés et confidentiels ?",
-            "a": "Votre fichier est envoyé via une connexion chiffrée (SSL) et traité automatiquement sans que personne ne le consulte. Les fichiers importés sont supprimés de nos serveurs automatiquement en quelques heures."
+            "a": "Oui. Les fichiers jusqu'à environ 4 Mo sont envoyés par une connexion chiffrée (SSL), traités automatiquement et ne sont pas conservés ensuite. Les fichiers plus volumineux sont traités dans votre propre navigateur et ne sont jamais envoyés. Personne ne regarde vos fichiers."
           },
           {
             "q": "Fonctionne-t-il sur Windows, Mac et mobile ?",
@@ -2118,7 +2120,7 @@
         "items": [
           {
             "title": "Privé et sécurisé",
-            "text": "Chaque import transite par une connexion chiffrée (SSL) et est supprimé automatiquement en quelques heures. Personne ne consulte vos fichiers."
+            "text": "Les fichiers sont traités automatiquement via une connexion chiffrée (SSL) et ne sont pas conservés ensuite. Personne ne les regarde."
           },
           {
             "title": "Rapide et précis",
@@ -2179,8 +2181,8 @@
             "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           },
           {
-            "title": "Vos fichiers sont supprimés",
-            "text": "Les fichiers importés sont chiffrés pendant le transfert et automatiquement supprimés de nos serveurs en quelques heures."
+            "title": "Vos fichiers ne sont pas conservés",
+            "text": "Les fichiers jusqu'à environ 4 Mo sont traités dans la mémoire de notre serveur et ne sont pas conservés ensuite. Les fichiers plus volumineux sont traités dans votre propre navigateur et ne sont jamais envoyés."
           }
         ]
       }
@@ -2215,7 +2217,7 @@
           },
           {
             "title": "Téléchargez",
-            "text": "Votre nouveau dessin DXF sera prêt à télécharger immédiatement — ouvrez-le dans AutoCAD ou toute application de CAO. Une fois le téléchargement terminé, tous les fichiers restants que vous avez importés seront supprimés de notre serveur."
+            "text": "Votre nouveau dessin DXF sera prêt à télécharger immédiatement — ouvrez-le dans AutoCAD ou toute application de CAO. Nous ne gardons aucune copie de vos fichiers."
           }
         ]
       },
@@ -2240,7 +2242,7 @@
           },
           {
             "q": "Mes fichiers sont-ils sécurisés et confidentiels ?",
-            "a": "Votre fichier est envoyé via une connexion chiffrée (SSL) et traité automatiquement sans que personne ne le consulte. Les fichiers importés sont supprimés de nos serveurs automatiquement en quelques heures."
+            "a": "Oui. Les fichiers jusqu'à environ 4 Mo sont envoyés par une connexion chiffrée (SSL), traités automatiquement et ne sont pas conservés ensuite. Les fichiers plus volumineux sont traités dans votre propre navigateur et ne sont jamais envoyés. Personne ne regarde vos fichiers."
           },
           {
             "q": "Fonctionne-t-il sur Windows, Mac et mobile ?",
@@ -2270,7 +2272,7 @@
         "items": [
           {
             "title": "Privé et sécurisé",
-            "text": "Chaque import transite par une connexion chiffrée (SSL) et est supprimé automatiquement en quelques heures. Personne ne consulte vos fichiers."
+            "text": "Les fichiers sont traités automatiquement via une connexion chiffrée (SSL) et ne sont pas conservés ensuite. Personne ne les regarde."
           },
           {
             "title": "Rapide et précis",
@@ -2327,8 +2329,8 @@
             "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           },
           {
-            "title": "Vos fichiers sont supprimés",
-            "text": "Les fichiers importés sont chiffrés pendant le transfert et automatiquement supprimés de nos serveurs en quelques heures."
+            "title": "Vos fichiers ne sont pas conservés",
+            "text": "Les fichiers jusqu'à environ 4 Mo sont traités dans la mémoire de notre serveur et ne sont pas conservés ensuite. Les fichiers plus volumineux sont traités dans votre propre navigateur et ne sont jamais envoyés."
           }
         ]
       }
@@ -2364,7 +2366,7 @@
           },
           {
             "title": "Téléchargez",
-            "text": "Votre nouveau PDF sera prêt à télécharger immédiatement. Une fois le téléchargement terminé, tous les fichiers restants que vous avez importés seront supprimés de notre serveur."
+            "text": "Votre nouveau PDF sera prêt à télécharger immédiatement. Nous ne gardons aucune copie de vos fichiers."
           }
         ]
       },
@@ -2385,7 +2387,7 @@
           },
           {
             "q": "Mes fichiers sont-ils sécurisés et confidentiels ?",
-            "a": "Votre fichier est envoyé via une connexion chiffrée (SSL) et traité automatiquement sans que personne ne le consulte. Les fichiers importés sont supprimés de nos serveurs automatiquement en quelques heures."
+            "a": "Oui. Les fichiers jusqu'à environ 4 Mo sont envoyés par une connexion chiffrée (SSL), traités automatiquement et ne sont pas conservés ensuite. Les fichiers plus volumineux sont traités dans votre propre navigateur et ne sont jamais envoyés. Personne ne regarde vos fichiers."
           },
           {
             "q": "Fonctionne-t-il sur Windows, Mac et mobile ?",
@@ -2419,7 +2421,7 @@
         "items": [
           {
             "title": "Privé et sécurisé",
-            "text": "Chaque import transite par une connexion chiffrée (SSL) et est supprimé automatiquement en quelques heures. Personne ne consulte vos fichiers."
+            "text": "Les fichiers sont traités automatiquement via une connexion chiffrée (SSL) et ne sont pas conservés ensuite. Personne ne les regarde."
           },
           {
             "title": "Rapide et précis",
@@ -2476,8 +2478,8 @@
             "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           },
           {
-            "title": "Vos fichiers sont supprimés",
-            "text": "Les fichiers importés sont chiffrés pendant le transfert et automatiquement supprimés de nos serveurs en quelques heures."
+            "title": "Vos fichiers ne sont pas conservés",
+            "text": "Les fichiers jusqu'à environ 4 Mo sont traités dans la mémoire de notre serveur et ne sont pas conservés ensuite. Les fichiers plus volumineux sont traités dans votre propre navigateur et ne sont jamais envoyés."
           }
         ]
       }
@@ -2512,7 +2514,7 @@
           },
           {
             "title": "Téléchargez",
-            "text": "Votre nouveau PDF sera prêt à télécharger immédiatement. Une fois le téléchargement terminé, tous les fichiers restants que vous avez importés seront supprimés de notre serveur."
+            "text": "Votre nouveau PDF sera prêt à télécharger immédiatement. Nous ne gardons aucune copie de vos fichiers."
           }
         ]
       },
@@ -2533,7 +2535,7 @@
           },
           {
             "q": "Mes fichiers sont-ils sécurisés et confidentiels ?",
-            "a": "Votre fichier est envoyé via une connexion chiffrée (SSL) et traité automatiquement sans que personne ne le consulte. Les fichiers importés sont supprimés de nos serveurs automatiquement en quelques heures."
+            "a": "Oui. Les fichiers jusqu'à environ 4 Mo sont envoyés par une connexion chiffrée (SSL), traités automatiquement et ne sont pas conservés ensuite. Les fichiers plus volumineux sont traités dans votre propre navigateur et ne sont jamais envoyés. Personne ne regarde vos fichiers."
           },
           {
             "q": "Fonctionne-t-il sur Windows, Mac et mobile ?",
@@ -2563,7 +2565,7 @@
         "items": [
           {
             "title": "Privé et sécurisé",
-            "text": "Chaque import transite par une connexion chiffrée (SSL) et est supprimé automatiquement en quelques heures. Personne ne consulte vos fichiers."
+            "text": "Les fichiers sont traités automatiquement via une connexion chiffrée (SSL) et ne sont pas conservés ensuite. Personne ne les regarde."
           },
           {
             "title": "Rapide et précis",
@@ -2620,8 +2622,8 @@
             "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           },
           {
-            "title": "Vos fichiers sont supprimés",
-            "text": "Les fichiers importés sont chiffrés pendant le transfert et automatiquement supprimés de nos serveurs en quelques heures."
+            "title": "Vos fichiers ne sont pas conservés",
+            "text": "Les fichiers jusqu'à environ 4 Mo sont traités dans la mémoire de notre serveur et ne sont pas conservés ensuite. Les fichiers plus volumineux sont traités dans votre propre navigateur et ne sont jamais envoyés."
           }
         ]
       }
@@ -2657,7 +2659,7 @@
           },
           {
             "title": "Téléchargez",
-            "text": "Votre nouveau PDF ne contenant que ces pages sera prêt à télécharger immédiatement. Une fois le téléchargement terminé, tous les fichiers restants que vous avez importés seront supprimés de notre serveur."
+            "text": "Votre nouveau PDF ne contenant que ces pages sera prêt à télécharger immédiatement. Nous ne gardons aucune copie de vos fichiers."
           }
         ]
       },
@@ -2678,7 +2680,7 @@
           },
           {
             "q": "Mes fichiers sont-ils sécurisés et confidentiels ?",
-            "a": "Votre fichier est envoyé via une connexion chiffrée (SSL) et traité automatiquement sans que personne ne le consulte. Les fichiers importés sont supprimés de nos serveurs automatiquement en quelques heures."
+            "a": "Oui. Les fichiers jusqu'à environ 4 Mo sont envoyés par une connexion chiffrée (SSL), traités automatiquement et ne sont pas conservés ensuite. Les fichiers plus volumineux sont traités dans votre propre navigateur et ne sont jamais envoyés. Personne ne regarde vos fichiers."
           },
           {
             "q": "Fonctionne-t-il sur Windows, Mac et mobile ?",
@@ -2708,7 +2710,7 @@
         "items": [
           {
             "title": "Privé et sécurisé",
-            "text": "Chaque import transite par une connexion chiffrée (SSL) et est supprimé automatiquement en quelques heures. Personne ne consulte vos fichiers."
+            "text": "Les fichiers sont traités automatiquement via une connexion chiffrée (SSL) et ne sont pas conservés ensuite. Personne ne les regarde."
           },
           {
             "title": "Rapide et précis",
@@ -2765,8 +2767,8 @@
             "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           },
           {
-            "title": "Vos fichiers sont supprimés",
-            "text": "Les fichiers importés sont chiffrés pendant le transfert et automatiquement supprimés de nos serveurs en quelques heures."
+            "title": "Vos fichiers ne sont pas conservés",
+            "text": "Les fichiers jusqu'à environ 4 Mo sont traités dans la mémoire de notre serveur et ne sont pas conservés ensuite. Les fichiers plus volumineux sont traités dans votre propre navigateur et ne sont jamais envoyés."
           }
         ]
       }
@@ -2802,7 +2804,7 @@
           },
           {
             "title": "Téléchargez",
-            "text": "Votre PDF filigrané sera prêt à télécharger immédiatement. Une fois le téléchargement terminé, tous les fichiers restants que vous avez importés seront supprimés de notre serveur."
+            "text": "Votre PDF filigrané sera prêt à télécharger immédiatement. Nous ne gardons aucune copie de vos fichiers."
           }
         ]
       },
@@ -2823,7 +2825,7 @@
           },
           {
             "q": "Mes fichiers sont-ils sécurisés et confidentiels ?",
-            "a": "Votre fichier est envoyé via une connexion chiffrée (SSL) et traité automatiquement sans que personne ne le consulte. Les fichiers importés sont supprimés de nos serveurs automatiquement en quelques heures."
+            "a": "Oui. Les fichiers jusqu'à environ 4 Mo sont envoyés par une connexion chiffrée (SSL), traités automatiquement et ne sont pas conservés ensuite. Les fichiers plus volumineux sont traités dans votre propre navigateur et ne sont jamais envoyés. Personne ne regarde vos fichiers."
           },
           {
             "q": "Fonctionne-t-il sur Windows, Mac et mobile ?",
@@ -2857,7 +2859,7 @@
         "items": [
           {
             "title": "Privé et sécurisé",
-            "text": "Chaque import transite par une connexion chiffrée (SSL) et est supprimé automatiquement en quelques heures. Personne ne consulte vos fichiers."
+            "text": "Les fichiers sont traités automatiquement via une connexion chiffrée (SSL) et ne sont pas conservés ensuite. Personne ne les regarde."
           },
           {
             "title": "Rapide et précis",
@@ -2914,8 +2916,8 @@
             "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           },
           {
-            "title": "Vos fichiers sont supprimés",
-            "text": "Les fichiers importés sont chiffrés pendant le transfert et automatiquement supprimés de nos serveurs en quelques heures."
+            "title": "Vos fichiers ne sont pas conservés",
+            "text": "Les fichiers jusqu'à environ 4 Mo sont traités dans la mémoire de notre serveur et ne sont pas conservés ensuite. Les fichiers plus volumineux sont traités dans votre propre navigateur et ne sont jamais envoyés."
           }
         ]
       }
@@ -2950,7 +2952,7 @@
           },
           {
             "title": "Téléchargez",
-            "text": "Votre PDF numéroté sera prêt à télécharger immédiatement. Une fois le téléchargement terminé, tous les fichiers restants que vous avez importés seront supprimés de notre serveur."
+            "text": "Votre PDF numéroté sera prêt à télécharger immédiatement. Nous ne gardons aucune copie de vos fichiers."
           }
         ]
       },
@@ -2971,7 +2973,7 @@
           },
           {
             "q": "Mes fichiers sont-ils sécurisés et confidentiels ?",
-            "a": "Votre fichier est envoyé via une connexion chiffrée (SSL) et traité automatiquement sans que personne ne le consulte. Les fichiers importés sont supprimés de nos serveurs automatiquement en quelques heures."
+            "a": "Oui. Les fichiers jusqu'à environ 4 Mo sont envoyés par une connexion chiffrée (SSL), traités automatiquement et ne sont pas conservés ensuite. Les fichiers plus volumineux sont traités dans votre propre navigateur et ne sont jamais envoyés. Personne ne regarde vos fichiers."
           },
           {
             "q": "Fonctionne-t-il sur Windows, Mac et mobile ?",
@@ -3005,7 +3007,7 @@
         "items": [
           {
             "title": "Privé et sécurisé",
-            "text": "Chaque import transite par une connexion chiffrée (SSL) et est supprimé automatiquement en quelques heures. Personne ne consulte vos fichiers."
+            "text": "Les fichiers sont traités automatiquement via une connexion chiffrée (SSL) et ne sont pas conservés ensuite. Personne ne les regarde."
           },
           {
             "title": "Rapide et précis",
@@ -3062,8 +3064,8 @@
             "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           },
           {
-            "title": "Vos fichiers sont supprimés",
-            "text": "Les fichiers importés sont chiffrés pendant le transfert et automatiquement supprimés de nos serveurs en quelques heures."
+            "title": "Vos fichiers ne sont pas conservés",
+            "text": "Les fichiers jusqu'à environ 4 Mo sont traités dans la mémoire de notre serveur et ne sont pas conservés ensuite. Les fichiers plus volumineux sont traités dans votre propre navigateur et ne sont jamais envoyés."
           }
         ]
       }
@@ -3145,7 +3147,7 @@
         "items": [
           {
             "title": "Privé et sécurisé",
-            "text": "Chaque import transite par une connexion chiffrée (SSL) et est supprimé automatiquement en quelques heures. Personne ne consulte vos fichiers."
+            "text": "Les fichiers sont traités automatiquement via une connexion chiffrée (SSL) et ne sont pas conservés ensuite. Personne ne les regarde."
           },
           {
             "title": "Rapide et précis",
@@ -3206,8 +3208,8 @@
             "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           },
           {
-            "title": "Vos fichiers sont supprimés",
-            "text": "Les fichiers importés sont chiffrés pendant le transfert et automatiquement supprimés de nos serveurs en quelques heures."
+            "title": "Vos fichiers ne sont pas conservés",
+            "text": "Les fichiers jusqu'à environ 4 Mo sont traités dans la mémoire de notre serveur et ne sont pas conservés ensuite. Les fichiers plus volumineux sont traités dans votre propre navigateur et ne sont jamais envoyés."
           }
         ]
       }
@@ -3289,7 +3291,7 @@
         "items": [
           {
             "title": "Privé et sécurisé",
-            "text": "Chaque import transite par une connexion chiffrée (SSL) et est supprimé automatiquement en quelques heures. Personne ne consulte vos fichiers."
+            "text": "Les fichiers sont traités automatiquement via une connexion chiffrée (SSL) et ne sont pas conservés ensuite. Personne ne les regarde."
           },
           {
             "title": "Rapide et précis",
@@ -3350,8 +3352,8 @@
             "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           },
           {
-            "title": "Vos fichiers sont supprimés",
-            "text": "Les fichiers importés sont chiffrés pendant le transfert et automatiquement supprimés de nos serveurs en quelques heures."
+            "title": "Vos fichiers ne sont pas conservés",
+            "text": "Les fichiers jusqu'à environ 4 Mo sont traités dans la mémoire de notre serveur et ne sont pas conservés ensuite. Les fichiers plus volumineux sont traités dans votre propre navigateur et ne sont jamais envoyés."
           }
         ]
       }
@@ -3433,7 +3435,7 @@
         "items": [
           {
             "title": "Privé et sécurisé",
-            "text": "Chaque import transite par une connexion chiffrée (SSL) et est supprimé automatiquement en quelques heures. Personne ne consulte vos fichiers."
+            "text": "Les fichiers sont traités automatiquement via une connexion chiffrée (SSL) et ne sont pas conservés ensuite. Personne ne les regarde."
           },
           {
             "title": "Rapide et précis",
@@ -3494,8 +3496,8 @@
             "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           },
           {
-            "title": "Vos fichiers sont supprimés",
-            "text": "Les fichiers importés sont chiffrés pendant le transfert et automatiquement supprimés de nos serveurs en quelques heures."
+            "title": "Vos fichiers ne sont pas conservés",
+            "text": "Les fichiers jusqu'à environ 4 Mo sont traités dans la mémoire de notre serveur et ne sont pas conservés ensuite. Les fichiers plus volumineux sont traités dans votre propre navigateur et ne sont jamais envoyés."
           }
         ]
       }
@@ -3578,7 +3580,7 @@
         "items": [
           {
             "title": "Privé et sécurisé",
-            "text": "Chaque import transite par une connexion chiffrée (SSL) et est supprimé automatiquement en quelques heures. Personne ne consulte vos fichiers."
+            "text": "Les fichiers sont traités automatiquement via une connexion chiffrée (SSL) et ne sont pas conservés ensuite. Personne ne les regarde."
           },
           {
             "title": "Rapide et précis",
@@ -3639,8 +3641,8 @@
             "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           },
           {
-            "title": "Vos fichiers sont supprimés",
-            "text": "Les fichiers importés sont chiffrés pendant le transfert et automatiquement supprimés de nos serveurs en quelques heures."
+            "title": "Vos fichiers ne sont pas conservés",
+            "text": "Les fichiers jusqu'à environ 4 Mo sont traités dans la mémoire de notre serveur et ne sont pas conservés ensuite. Les fichiers plus volumineux sont traités dans votre propre navigateur et ne sont jamais envoyés."
           }
         ]
       }
@@ -3723,7 +3725,7 @@
         "items": [
           {
             "title": "Privé et sécurisé",
-            "text": "Chaque import transite par une connexion chiffrée (SSL) et est supprimé automatiquement en quelques heures. Personne ne consulte vos fichiers."
+            "text": "Les fichiers sont traités automatiquement via une connexion chiffrée (SSL) et ne sont pas conservés ensuite. Personne ne les regarde."
           },
           {
             "title": "Rapide et précis",
@@ -3784,8 +3786,8 @@
             "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           },
           {
-            "title": "Vos fichiers sont supprimés",
-            "text": "Les fichiers importés sont chiffrés pendant le transfert et automatiquement supprimés de nos serveurs en quelques heures."
+            "title": "Vos fichiers ne sont pas conservés",
+            "text": "Les fichiers jusqu'à environ 4 Mo sont traités dans la mémoire de notre serveur et ne sont pas conservés ensuite. Les fichiers plus volumineux sont traités dans votre propre navigateur et ne sont jamais envoyés."
           }
         ]
       }
@@ -3821,7 +3823,7 @@
           },
           {
             "title": "Téléchargez",
-            "text": "Votre PDF plus léger sera prêt à télécharger immédiatement. Une fois le téléchargement terminé, tous les fichiers restants que vous avez importés seront supprimés de notre serveur."
+            "text": "Votre PDF plus léger sera prêt à télécharger immédiatement. Nous ne gardons aucune copie de vos fichiers."
           }
         ]
       },
@@ -3841,8 +3843,8 @@
             "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           },
           {
-            "title": "Vos fichiers sont supprimés",
-            "text": "Les fichiers importés sont chiffrés pendant le transfert et automatiquement supprimés de nos serveurs en quelques heures."
+            "title": "Vos fichiers ne sont pas conservés",
+            "text": "Les fichiers jusqu'à environ 4 Mo sont traités dans la mémoire de notre serveur et ne sont pas conservés ensuite. Les fichiers plus volumineux sont traités dans votre propre navigateur et ne sont jamais envoyés."
           }
         ]
       },
@@ -3871,7 +3873,7 @@
           },
           {
             "q": "Mes fichiers sont-ils sécurisés et confidentiels ?",
-            "a": "Votre fichier est envoyé via une connexion chiffrée (SSL) et traité automatiquement sans que personne ne le consulte. Les fichiers importés sont supprimés de nos serveurs automatiquement en quelques heures."
+            "a": "Oui. Les fichiers jusqu'à environ 4 Mo sont envoyés par une connexion chiffrée (SSL), traités automatiquement et ne sont pas conservés ensuite. Les fichiers plus volumineux sont traités dans votre propre navigateur et ne sont jamais envoyés. Personne ne regarde vos fichiers."
           },
           {
             "q": "Y a-t-il une limite de taille de fichier ?",
@@ -3915,7 +3917,7 @@
           },
           {
             "title": "Téléchargez",
-            "text": "Votre PDF plus léger sera prêt à télécharger immédiatement. Une fois le téléchargement terminé, tous les fichiers restants que vous avez importés seront supprimés de notre serveur."
+            "text": "Votre PDF plus léger sera prêt à télécharger immédiatement. Nous ne gardons aucune copie de vos fichiers."
           }
         ]
       },
@@ -3935,8 +3937,8 @@
             "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           },
           {
-            "title": "Vos fichiers sont supprimés",
-            "text": "Les fichiers importés sont chiffrés pendant le transfert et automatiquement supprimés de nos serveurs en quelques heures."
+            "title": "Vos fichiers ne sont pas conservés",
+            "text": "Les fichiers jusqu'à environ 4 Mo sont traités dans la mémoire de notre serveur et ne sont pas conservés ensuite. Les fichiers plus volumineux sont traités dans votre propre navigateur et ne sont jamais envoyés."
           }
         ]
       },
@@ -3965,7 +3967,7 @@
           },
           {
             "q": "Mes fichiers sont-ils sécurisés et confidentiels ?",
-            "a": "Votre fichier est envoyé via une connexion chiffrée (SSL) et traité automatiquement sans que personne ne le consulte. Les fichiers importés sont supprimés de nos serveurs automatiquement en quelques heures."
+            "a": "Oui. Les fichiers jusqu'à environ 4 Mo sont envoyés par une connexion chiffrée (SSL), traités automatiquement et ne sont pas conservés ensuite. Les fichiers plus volumineux sont traités dans votre propre navigateur et ne sont jamais envoyés. Personne ne regarde vos fichiers."
           },
           {
             "q": "Y a-t-il une limite de taille de fichier ?",
@@ -4009,7 +4011,7 @@
           },
           {
             "title": "Téléchargez",
-            "text": "Votre PDF plus léger sera prêt à télécharger immédiatement. Une fois le téléchargement terminé, tous les fichiers restants que vous avez importés seront supprimés de notre serveur."
+            "text": "Votre PDF plus léger sera prêt à télécharger immédiatement. Nous ne gardons aucune copie de vos fichiers."
           }
         ]
       },
@@ -4029,8 +4031,8 @@
             "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           },
           {
-            "title": "Vos fichiers sont supprimés",
-            "text": "Les fichiers importés sont chiffrés pendant le transfert et automatiquement supprimés de nos serveurs en quelques heures."
+            "title": "Vos fichiers ne sont pas conservés",
+            "text": "Les fichiers jusqu'à environ 4 Mo sont traités dans la mémoire de notre serveur et ne sont pas conservés ensuite. Les fichiers plus volumineux sont traités dans votre propre navigateur et ne sont jamais envoyés."
           }
         ]
       },
@@ -4059,7 +4061,7 @@
           },
           {
             "q": "Mes fichiers sont-ils sécurisés et confidentiels ?",
-            "a": "Votre fichier est envoyé via une connexion chiffrée (SSL) et traité automatiquement sans que personne ne le consulte. Les fichiers importés sont supprimés de nos serveurs automatiquement en quelques heures."
+            "a": "Oui. Les fichiers jusqu'à environ 4 Mo sont envoyés par une connexion chiffrée (SSL), traités automatiquement et ne sont pas conservés ensuite. Les fichiers plus volumineux sont traités dans votre propre navigateur et ne sont jamais envoyés. Personne ne regarde vos fichiers."
           },
           {
             "q": "Y a-t-il une limite de taille de fichier ?",
@@ -4103,7 +4105,7 @@
           },
           {
             "title": "Téléchargez",
-            "text": "Votre PDF plus léger sera prêt à télécharger immédiatement. Une fois le téléchargement terminé, tous les fichiers restants que vous avez importés seront supprimés de notre serveur."
+            "text": "Votre PDF plus léger sera prêt à télécharger immédiatement. Nous ne gardons aucune copie de vos fichiers."
           }
         ]
       },
@@ -4123,8 +4125,8 @@
             "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           },
           {
-            "title": "Vos fichiers sont supprimés",
-            "text": "Les fichiers importés sont chiffrés pendant le transfert et automatiquement supprimés de nos serveurs en quelques heures."
+            "title": "Vos fichiers ne sont pas conservés",
+            "text": "Les fichiers jusqu'à environ 4 Mo sont traités dans la mémoire de notre serveur et ne sont pas conservés ensuite. Les fichiers plus volumineux sont traités dans votre propre navigateur et ne sont jamais envoyés."
           }
         ]
       },
@@ -4153,7 +4155,7 @@
           },
           {
             "q": "Mes fichiers sont-ils sécurisés et confidentiels ?",
-            "a": "Votre fichier est envoyé via une connexion chiffrée (SSL) et traité automatiquement sans que personne ne le consulte. Les fichiers importés sont supprimés de nos serveurs automatiquement en quelques heures."
+            "a": "Oui. Les fichiers jusqu'à environ 4 Mo sont envoyés par une connexion chiffrée (SSL), traités automatiquement et ne sont pas conservés ensuite. Les fichiers plus volumineux sont traités dans votre propre navigateur et ne sont jamais envoyés. Personne ne regarde vos fichiers."
           },
           {
             "q": "Y a-t-il une limite de taille de fichier ?",
@@ -4197,7 +4199,7 @@
           },
           {
             "title": "Téléchargez",
-            "text": "Votre PDF plus léger sera prêt à télécharger immédiatement. Une fois le téléchargement terminé, tous les fichiers restants que vous avez importés seront supprimés de notre serveur."
+            "text": "Votre PDF plus léger sera prêt à télécharger immédiatement. Nous ne gardons aucune copie de vos fichiers."
           }
         ]
       },
@@ -4217,8 +4219,8 @@
             "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           },
           {
-            "title": "Vos fichiers sont supprimés",
-            "text": "Les fichiers importés sont chiffrés pendant le transfert et automatiquement supprimés de nos serveurs en quelques heures."
+            "title": "Vos fichiers ne sont pas conservés",
+            "text": "Les fichiers jusqu'à environ 4 Mo sont traités dans la mémoire de notre serveur et ne sont pas conservés ensuite. Les fichiers plus volumineux sont traités dans votre propre navigateur et ne sont jamais envoyés."
           }
         ]
       },
@@ -4247,7 +4249,7 @@
           },
           {
             "q": "Mes fichiers sont-ils sécurisés et confidentiels ?",
-            "a": "Votre fichier est envoyé via une connexion chiffrée (SSL) et traité automatiquement sans que personne ne le consulte. Les fichiers importés sont supprimés de nos serveurs automatiquement en quelques heures."
+            "a": "Oui. Les fichiers jusqu'à environ 4 Mo sont envoyés par une connexion chiffrée (SSL), traités automatiquement et ne sont pas conservés ensuite. Les fichiers plus volumineux sont traités dans votre propre navigateur et ne sont jamais envoyés. Personne ne regarde vos fichiers."
           },
           {
             "q": "Y a-t-il une limite de taille de fichier ?",
@@ -4291,7 +4293,7 @@
           },
           {
             "title": "Téléchargez",
-            "text": "Votre PDF plus léger sera prêt à télécharger immédiatement. Une fois le téléchargement terminé, tous les fichiers restants que vous avez importés seront supprimés de notre serveur."
+            "text": "Votre PDF plus léger sera prêt à télécharger immédiatement. Nous ne gardons aucune copie de vos fichiers."
           }
         ]
       },
@@ -4311,8 +4313,8 @@
             "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           },
           {
-            "title": "Vos fichiers sont supprimés",
-            "text": "Les fichiers importés sont chiffrés pendant le transfert et automatiquement supprimés de nos serveurs en quelques heures."
+            "title": "Vos fichiers ne sont pas conservés",
+            "text": "Les fichiers jusqu'à environ 4 Mo sont traités dans la mémoire de notre serveur et ne sont pas conservés ensuite. Les fichiers plus volumineux sont traités dans votre propre navigateur et ne sont jamais envoyés."
           }
         ]
       },
@@ -4341,7 +4343,7 @@
           },
           {
             "q": "Mes fichiers sont-ils sécurisés et confidentiels ?",
-            "a": "Votre fichier est envoyé via une connexion chiffrée (SSL) et traité automatiquement sans que personne ne le consulte. Les fichiers importés sont supprimés de nos serveurs automatiquement en quelques heures."
+            "a": "Oui. Les fichiers jusqu'à environ 4 Mo sont envoyés par une connexion chiffrée (SSL), traités automatiquement et ne sont pas conservés ensuite. Les fichiers plus volumineux sont traités dans votre propre navigateur et ne sont jamais envoyés. Personne ne regarde vos fichiers."
           },
           {
             "q": "Y a-t-il une limite de taille de fichier ?",
@@ -4385,7 +4387,7 @@
           },
           {
             "title": "Téléchargez",
-            "text": "Votre PDF plus léger sera prêt à télécharger immédiatement. Une fois le téléchargement terminé, tous les fichiers restants que vous avez importés seront supprimés de notre serveur."
+            "text": "Votre PDF plus léger sera prêt à télécharger immédiatement. Nous ne gardons aucune copie de vos fichiers."
           }
         ]
       },
@@ -4405,8 +4407,8 @@
             "text": "Chaque fichier peut atteindre 20 Mo. Lors de la fusion de plusieurs PDF, le total combiné peut atteindre 40 Mo."
           },
           {
-            "title": "Vos fichiers sont supprimés",
-            "text": "Les fichiers importés sont chiffrés pendant le transfert et automatiquement supprimés de nos serveurs en quelques heures."
+            "title": "Vos fichiers ne sont pas conservés",
+            "text": "Les fichiers jusqu'à environ 4 Mo sont traités dans la mémoire de notre serveur et ne sont pas conservés ensuite. Les fichiers plus volumineux sont traités dans votre propre navigateur et ne sont jamais envoyés."
           }
         ]
       },
@@ -4435,7 +4437,7 @@
           },
           {
             "q": "Mes fichiers sont-ils sécurisés et confidentiels ?",
-            "a": "Votre fichier est envoyé via une connexion chiffrée (SSL) et traité automatiquement sans que personne ne le consulte. Les fichiers importés sont supprimés de nos serveurs automatiquement en quelques heures."
+            "a": "Oui. Les fichiers jusqu'à environ 4 Mo sont envoyés par une connexion chiffrée (SSL), traités automatiquement et ne sont pas conservés ensuite. Les fichiers plus volumineux sont traités dans votre propre navigateur et ne sont jamais envoyés. Personne ne regarde vos fichiers."
           },
           {
             "q": "Y a-t-il une limite de taille de fichier ?",
@@ -4447,6 +4449,214 @@
           }
         ]
       }
+    },
+    "privacy": {
+      "slug": "privacy",
+      "title": "Politique de confidentialité — PDFConvertMe",
+      "metaDescription": "Comment PDFConvertMe traite vos fichiers, les cookies, les statistiques et les publicités, et quels sont vos choix.",
+      "h1": "Politique de confidentialité",
+      "lastUpdatedLabel": "Dernière mise à jour",
+      "sections": [
+        {
+          "heading": "1. Introduction",
+          "body": [
+            "Cette Politique de confidentialité explique comment nous collectons, utilisons et protégeons vos informations personnelles lorsque vous utilisez ce site et ses services de conversion de fichiers (le « Service »). Nous nous engageons à protéger votre vie privée et à traiter vos données de manière responsable."
+          ]
+        },
+        {
+          "heading": "2. Qui sommes-nous",
+          "body": [
+            "Le Service est exploité par XYZ Lab Pte. Ltd. (xyzlab.com), responsable du traitement, dont le siège social est situé 160 Robinson Road, #14-04, Singapore Business Federation Center, Singapore 068914."
+          ]
+        },
+        {
+          "heading": "3. Informations que nous collectons",
+          "body": [
+            "<strong>Fichiers que vous convertissez.</strong> Les fichiers que vous choisissez, leurs noms et ce que vous saisissez dans un outil, comme un mot de passe, des numéros de page ou le texte d'un filigrane.",
+            "<strong>Informations techniques.</strong> Notre hébergeur reçoit automatiquement les informations habituelles de chaque requête, comme votre adresse IP, le type de navigateur, la page ou l'adresse demandée et l'heure. Si vous saisissez des numéros de page ou le texte d'un filigrane, ils peuvent faire partie de l'adresse demandée. Ce n'est pas le cas des mots de passe.",
+            "<strong>Informations d'utilisation.</strong> Nous utilisons Google Tag Manager et Google Analytics pour comprendre l'utilisation du Service, par exemple quels outils sont ouverts, le type et la taille d'un fichier et si un résultat est téléchargé. Nous n'envoyons à Google ni le contenu de vos fichiers ni leurs noms.",
+            "<strong>Informations publicitaires.</strong> Google et ses partenaires collectent des informations pour afficher et mesurer les publicités. Voir la section 7.",
+            "Vous n'avez pas besoin de compte, et nous ne demandons ni votre nom ni votre adresse e-mail pour utiliser les outils."
+          ]
+        },
+        {
+          "heading": "4. Comment nous utilisons vos informations",
+          "body": [
+            "Nous utilisons vos fichiers uniquement pour effectuer la tâche demandée. Nous ne les utilisons ni pour la publicité, ni pour les statistiques, ni pour entraîner une intelligence artificielle. Nous utilisons les informations techniques et d'utilisation pour exploiter, sécuriser et améliorer le Service et pour respecter nos obligations légales. La publicité finance le Service afin qu'il reste gratuit.",
+            "Si vous vous trouvez dans l'Espace économique européen, au Royaume-Uni ou en Suisse, nous nous appuyons sur ces bases légales : la fourniture du service demandé, pour vos fichiers ; notre intérêt légitime à disposer d'un site sûr et fonctionnel, pour les informations techniques ; et votre consentement, pour les cookies statistiques et publicitaires."
+          ]
+        },
+        {
+          "heading": "5. Traitement et conservation des fichiers",
+          "body": [
+            "<strong>Les petits fichiers</strong> (jusqu'à environ 4 Mo) sont envoyés à notre serveur par une connexion chiffrée. Ils restent en mémoire uniquement pendant leur traitement et ne sont pas enregistrés dans notre stockage. Une fois le résultat envoyé, ni le fichier ni le résultat ne sont conservés.",
+            "<strong>Les fichiers plus volumineux</strong> sont traités dans votre propre navigateur et ne sont pas envoyés à notre serveur.",
+            "<strong>Les fichiers choisis sur la page d'accueil</strong> sont conservés temporairement dans le stockage de votre navigateur, sur votre appareil, afin que l'outil choisi puisse les ouvrir. La copie est supprimée à l'ouverture de l'outil. Si vous n'ouvrez aucun outil, elle reste sur votre appareil jusqu'à ce que vous choisissiez un autre fichier ou effaciez les données du navigateur.",
+            "Le traitement est automatique. Notre personnel n'examine pas vos fichiers."
+          ]
+        },
+        {
+          "heading": "6. Cookies et technologies similaires",
+          "body": [
+            "Nos outils n'ont pas besoin de cookies pour fonctionner. Des cookies et technologies similaires sont utilisés sur ce site pour :",
+            [
+              "<strong>Les statistiques :</strong> les cookies Google Analytics nous aident à compter les visites et à voir quels outils sont utilisés.",
+              "<strong>La publicité :</strong> Google et ses partenaires utilisent des cookies pour afficher des publicités, limiter leur fréquence, les mesurer et prévenir la fraude."
+            ],
+            "Si vous vous trouvez dans l'Espace économique européen, au Royaume-Uni ou en Suisse, ces cookies ne sont utilisés que si vous les avez acceptés. Si vous les avez acceptés, vous pouvez modifier ou retirer votre choix à tout moment au moyen du lien des paramètres de confidentialité et des cookies présent sur ce site.",
+            "Vous pouvez aussi bloquer ou supprimer les cookies dans les paramètres de votre navigateur. Les outils continueront de fonctionner."
+          ]
+        },
+        {
+          "heading": "7. Publicité",
+          "body": [
+            "Nous affichons des publicités via Google AdSense. Des fournisseurs tiers, dont Google, utilisent des cookies pour diffuser des publicités en fonction de vos visites antérieures sur ce site ou sur d'autres sites. Les cookies publicitaires permettent à Google et à ses partenaires de vous proposer des publicités en fonction de vos visites sur ce site et sur d'autres sites Internet.",
+            "Vous pouvez désactiver la publicité personnalisée de Google dans <a href=\"https://adssettings.google.com\" target=\"_blank\" rel=\"noopener\">les paramètres des annonces Google</a>. Vous pouvez refuser la publicité personnalisée d'autres fournisseurs sur <a href=\"https://www.aboutads.info/choices\" target=\"_blank\" rel=\"noopener\">aboutads.info</a> ou, en Europe, sur <a href=\"https://www.youronlinechoices.eu\" target=\"_blank\" rel=\"noopener\">youronlinechoices.eu</a>. Vous verrez toujours des publicités, mais elles seront moins pertinentes pour vous.",
+            "En savoir plus sur <a href=\"https://policies.google.com/technologies/partner-sites\" target=\"_blank\" rel=\"noopener\">la façon dont Google utilise les informations des sites qui ont recours à ses services</a>."
+          ]
+        },
+        {
+          "heading": "8. Sécurité des données",
+          "body": [
+            "Nous appliquons des mesures de sécurité conformes aux normes du secteur, dont le chiffrement SSL/TLS, pour protéger vos données pendant leur transmission. Toutefois, aucun mode de transmission ou de stockage n'est totalement sûr, et nous ne pouvons pas garantir une sécurité absolue."
+          ]
+        },
+        {
+          "heading": "9. Partage de vos informations",
+          "body": [
+            "Nous ne vendons ni ne louons vos fichiers ou leur contenu, et nous ne les partageons pas avec des annonceurs. Nous partageons des informations uniquement avec :",
+            [
+              "<strong>Vercel</strong>, qui héberge le site et exécute les outils côté serveur ;",
+              "<strong>Google</strong>, qui fournit les statistiques et la publicité, comme décrit aux sections 3, 6 et 7 ;",
+              "les autorités, lorsque la loi nous y oblige."
+            ],
+            "Selon certaines lois, notamment celles de certains États américains, autoriser des partenaires publicitaires à utiliser des cookies peut être considéré comme une « vente » ou un « partage » d'informations personnelles. Vous pouvez vous y opposer grâce aux choix décrits aux sections 6 et 7."
+          ]
+        },
+        {
+          "heading": "10. Transferts internationaux de données",
+          "body": [
+            "Nous sommes établis à Singapour. Nos prestataires d'hébergement, de statistiques et de publicité peuvent traiter des informations aux États-Unis et dans d'autres pays. Lorsque nous transférons des données à l'international, nous prenons des mesures pour les protéger conformément aux lois applicables."
+          ]
+        },
+        {
+          "heading": "11. Durée de conservation",
+          "body": [
+            [
+              "<strong>Vos fichiers :</strong> non conservés après le traitement, comme décrit à la section 5.",
+              "<strong>Journaux d'hébergement :</strong> conservés pendant une courte période fixée par notre hébergeur.",
+              "<strong>Informations statistiques :</strong> conservées pendant 14 mois au maximum.",
+              "<strong>Cookies publicitaires :</strong> conservés pendant les durées fixées par Google et ses partenaires."
+            ]
+          ]
+        },
+        {
+          "heading": "12. Vos droits",
+          "body": [
+            "Selon votre lieu de résidence, vous pouvez avoir le droit d'accéder à vos informations personnelles, de les corriger ou de les supprimer, de vous opposer à certains traitements ou de les limiter, d'en recevoir une copie et de retirer votre consentement à tout moment. Vous pouvez aussi saisir votre autorité locale de protection des données. Pour exercer ces droits, contactez-nous aux coordonnées ci-dessous.",
+            "Comme nous ne conservons pas vos fichiers, nous ne pouvons ni les récupérer ni vous les renvoyer après le traitement."
+          ]
+        },
+        {
+          "heading": "13. Vie privée des enfants",
+          "body": [
+            "Le Service ne s'adresse pas aux enfants de moins de 13 ans, et nous ne collectons pas sciemment d'informations personnelles auprès d'enfants. Si vous pensez qu'un enfant nous a fourni de telles informations, contactez-nous afin que nous puissions les supprimer."
+          ]
+        },
+        {
+          "heading": "14. Modifications de cette politique",
+          "body": [
+            "Nous pouvons mettre à jour cette Politique de confidentialité de temps à autre. Les modifications seront publiées sur cette page avec la nouvelle date d'entrée en vigueur."
+          ]
+        },
+        {
+          "heading": "15. Nous contacter",
+          "body": [
+            "Pour toute question sur cette Politique de confidentialité ou sur le traitement de vos données, écrivez-nous à XYZ Lab Pte. Ltd., 160 Robinson Road, #14-04, Singapore Business Federation Center, Singapore 068914, ou par e-mail à hello@xyzlab.com."
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "slug": "terms",
+      "title": "Conditions générales — PDFConvertMe",
+      "metaDescription": "Les conditions d'utilisation des outils PDF gratuits en ligne de PDFConvertMe, exploités par XYZ Lab Pte. Ltd. à Singapour.",
+      "h1": "Conditions générales",
+      "lastUpdatedLabel": "Dernière mise à jour",
+      "sections": [
+        {
+          "heading": "1. Acceptation des conditions",
+          "body": [
+            "Les présentes Conditions générales (les « Conditions ») régissent l'accès à ce site et à ses services de conversion de fichiers (le « Service ») ainsi que leur utilisation. En utilisant le Service, vous acceptez ces Conditions. Si vous n'êtes pas d'accord avec une partie d'entre elles, n'utilisez pas le Service."
+          ]
+        },
+        {
+          "heading": "2. Qui sommes-nous",
+          "body": [
+            "Le Service appartient à XYZ Lab Pte. Ltd. (xyzlab.com), qui l'exploite, à l'adresse 160 Robinson Road, #14-04, Singapore Business Federation Center, Singapore 068914 (« nous » ou « notre »)."
+          ]
+        },
+        {
+          "heading": "3. Utilisation du Service",
+          "body": [
+            "Le Service vous permet de convertir, modifier, compresser, protéger et déverrouiller des fichiers PDF et associés. Il est fourni gratuitement. Vous devez avoir le droit légal de traiter les fichiers que vous envoyez."
+          ]
+        },
+        {
+          "heading": "4. Utilisation acceptable",
+          "body": [
+            "Vous vous engagez à ne pas utiliser le Service à des fins illégales et à ne pas traiter de fichiers qui portent atteinte aux droits d'autrui, contiennent des logiciels malveillants ou enfreignent la loi applicable. Vous ne devez pas tenter de perturber ou de surcharger le Service, ni d'accéder sans autorisation à celui-ci ou à ses systèmes."
+          ]
+        },
+        {
+          "heading": "5. Vos fichiers et contenus",
+          "body": [
+            "Vous conservez tous les droits sur vos fichiers. Nous n'en revendiquons pas la propriété et les traitons uniquement pour effectuer la tâche demandée. Nous ne conservons ni les fichiers ni les résultats après le traitement, comme décrit dans notre Politique de confidentialité."
+          ]
+        },
+        {
+          "heading": "6. Propriété intellectuelle",
+          "body": [
+            "Les logiciels, la conception, les textes, les graphismes et les autres éléments du Service, à l'exception de vos fichiers, appartiennent à XYZ Lab Pte. Ltd. ou lui sont concédés sous licence et sont protégés par les lois sur la propriété intellectuelle. Vous ne pouvez pas les copier, les modifier ou les distribuer sans notre accord écrit préalable."
+          ]
+        },
+        {
+          "heading": "7. Exclusion de garanties",
+          "body": [
+            "Le Service est fourni « tel quel » et « selon disponibilité », sans garantie d'aucune sorte, expresse ou implicite. Nous ne garantissons pas un fonctionnement sans interruption ni erreur, ni des résultats exacts ou adaptés à un usage particulier. Conservez vos fichiers d'origine et vérifiez les résultats."
+          ]
+        },
+        {
+          "heading": "8. Limitation de responsabilité",
+          "body": [
+            "Dans toute la mesure permise par la loi, XYZ Lab Pte. Ltd. n'est pas responsable des dommages indirects, accessoires, spéciaux ou consécutifs, ni de la perte de données, de bénéfices ou d'activité résultant de l'utilisation du Service."
+          ]
+        },
+        {
+          "heading": "9. Confidentialité",
+          "body": [
+            "Notre Politique de confidentialité explique comment nous collectons, utilisons et protégeons vos informations."
+          ]
+        },
+        {
+          "heading": "10. Modification des Conditions",
+          "body": [
+            "Nous pouvons mettre à jour ces Conditions de temps à autre. Les modifications sont publiées sur cette page avec la nouvelle date. Si vous continuez à utiliser le Service après l'entrée en vigueur d'une modification, vous acceptez les Conditions révisées."
+          ]
+        },
+        {
+          "heading": "11. Droit applicable",
+          "body": [
+            "Ces Conditions sont régies par le droit de Singapour, et les tribunaux de Singapour ont compétence exclusive. Cela ne vous prive pas des droits que vous accorde la loi sur la protection des consommateurs de votre pays. Si une traduction diffère de la version anglaise, la version anglaise prévaut."
+          ]
+        },
+        {
+          "heading": "12. Nous contacter",
+          "body": [
+            "Pour toute question sur ces Conditions, écrivez à XYZ Lab Pte. Ltd., 160 Robinson Road, #14-04, Singapore Business Federation Center, Singapore 068914, ou par e-mail à hello@xyzlab.com."
+          ]
+        }
+      ]
     }
   }
 }

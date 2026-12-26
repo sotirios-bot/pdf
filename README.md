@@ -49,6 +49,11 @@ npm run dev        # build + serve at http://localhost:3000
 Run `npm test` after changing anything in `api/`: it runs every tool on real
 files and reads the results back.
 
+### Sitemap dates
+
+`npm run build` updates `src/lastmod.json`, which holds the date each page's
+text last changed. Commit it together with the change.
+
 ### Large files
 
 Vercel rejects uploads over 4.5 MB, so files above 4 MB are processed in the

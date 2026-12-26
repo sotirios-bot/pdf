@@ -548,8 +548,8 @@ html:not(.js) .lang-dropdown:is(:hover, :focus-within) .lang-mega { display: gri
   text-align: center;
 }
 .footer-bottom p { margin: 0; }
-.powered-by { color: var(--sun); text-decoration: none; font-weight: 600; }
-.powered-by:hover { text-decoration: underline; }
+.footer-bottom p + p { margin-top: 0.4rem; }
+.footer-bottom a { color: var(--sun); }
 
 /* Related tools */
 .related { margin: 4.5rem 0; }
@@ -584,7 +584,11 @@ html:not(.js) .lang-dropdown:is(:hover, :focus-within) .lang-mega { display: gri
 .legal .last-updated { color: var(--muted); margin: 0 0 2rem; font-size: 0.9rem; }
 .legal-section { margin: 0 0 1.75rem; }
 .legal-section h2 { font-size: 1.25rem; margin: 0 0 0.6rem; }
-.legal-section p { margin: 0 0 0.75rem; color: #35443c; }
+.legal-section p, .legal-section li { color: #35443c; }
+.legal-section p { margin: 0 0 0.75rem; }
+.legal-section ul { margin: 0 0 0.75rem; padding-inline-start: 1.25rem; }
+.legal-section li { margin: 0 0 0.35rem; }
+.legal-section a { color: var(--primary); }
 
 /* Tablets: hang the wide menus off the header's right edge instead of their
    button, so they can't run off the left of the screen. */

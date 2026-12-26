@@ -49,12 +49,14 @@
     "privacy": "Chính sách quyền riêng tư",
     "terms": "Điều khoản và điều kiện",
     "sitemap": "Sơ đồ trang web",
-    "toolsHeading": "Công cụ"
+    "toolsHeading": "Công cụ",
+    "property": "Một dự án của {x}",
+    "madeIn": "Được tạo với ❤️ tại Singapore"
   },
   "common": {
     "languageLabel": "Ngôn ngữ",
     "relatedTools": "Công cụ liên quan",
-    "trustNote": "🔒 Tệp {type} được xử lý qua SSL và xóa trong vài giờ — không cần đăng ký",
+    "trustNote": "🔒 Tệp {type} được truyền qua kết nối mã hóa và không bị lưu giữ — không cần đăng ký",
     "convertAnother": "Chuyển đổi tệp khác",
     "errors": {
       "locked": "PDF này được bảo vệ bằng mật khẩu. Hãy gỡ mật khẩu bằng công cụ Mở khóa PDF trước.",
@@ -308,7 +310,7 @@
           },
           {
             "title": "Tải kết quả về",
-            "text": "Tệp mới của bạn sẵn sàng trong vài giây. Các tệp đã tải lên được mã hóa khi truyền và tự động xóa khỏi máy chủ của chúng tôi trong vài giờ."
+            "text": "Tệp mới của bạn sẵn sàng trong vài giây và chúng tôi không giữ bản sao nào của những gì bạn chuyển đổi."
           }
         ]
       },
@@ -317,7 +319,7 @@
         "items": [
           {
             "title": "Riêng tư và an toàn",
-            "text": "Mỗi lần tải lên đều đi qua kết nối được mã hóa (SSL) và tự động bị xóa trong vài giờ. Không ai xem tệp của bạn."
+            "text": "Tệp được xử lý tự động qua kết nối mã hóa (SSL) và không được lưu giữ sau đó. Không ai xem chúng."
           },
           {
             "title": "Nhanh và chính xác",
@@ -350,7 +352,7 @@
           },
           {
             "q": "Tệp của tôi có an toàn và riêng tư không?",
-            "a": "Tệp của bạn được gửi qua kết nối được mã hóa (SSL) và được xử lý tự động mà không có ai xem xét. Các tệp đã tải lên được tự động xóa khỏi máy chủ của chúng tôi trong vòng vài giờ."
+            "a": "Có. Tệp đến khoảng 4 MB được gửi qua kết nối mã hóa (SSL), được xử lý tự động và không được lưu giữ sau đó. Tệp lớn hơn được xử lý ngay trong trình duyệt của bạn và không bao giờ được tải lên. Không ai xem tệp của bạn."
           },
           {
             "q": "Tôi có cần cài đặt gì hoặc đăng ký không?",
@@ -393,7 +395,7 @@
         "errorTooLarge": "Tệp đó quá lớn. Kích thước tối đa là 20 MB."
       },
       "howTo": {
-        "heading": "Cách chuyển đổi tệp sang và từ PDF miễn phí",
+        "heading": "Cách chuyển PDF sang Excel miễn phí",
         "steps": [
           {
             "title": "Tải lên",
@@ -405,7 +407,7 @@
           },
           {
             "title": "Tải xuống",
-            "text": "Tài liệu Excel mới của bạn sẽ sẵn sàng tải xuống ngay lập tức. Sau khi tải xuống hoàn tất, mọi tệp còn lại bạn đã tải lên sẽ bị xóa khỏi máy chủ của chúng tôi."
+            "text": "Tài liệu Excel mới của bạn sẽ sẵn sàng tải xuống ngay lập tức. Chúng tôi không giữ bản sao tệp của bạn."
           }
         ]
       },
@@ -426,7 +428,7 @@
           },
           {
             "q": "Tệp của tôi có an toàn và riêng tư không?",
-            "a": "Tệp của bạn được gửi qua kết nối được mã hóa (SSL) và được xử lý tự động mà không có ai xem xét. Các tệp đã tải lên được tự động xóa khỏi máy chủ của chúng tôi trong vòng vài giờ."
+            "a": "Có. Tệp đến khoảng 4 MB được gửi qua kết nối mã hóa (SSL), được xử lý tự động và không được lưu giữ sau đó. Tệp lớn hơn được xử lý ngay trong trình duyệt của bạn và không bao giờ được tải lên. Không ai xem tệp của bạn."
           },
           {
             "q": "Tôi có thể chuyển đổi PDF được quét không?",
@@ -468,7 +470,7 @@
         "items": [
           {
             "title": "Riêng tư và an toàn",
-            "text": "Mỗi lần tải lên đều đi qua kết nối được mã hóa (SSL) và tự động bị xóa trong vài giờ. Không ai xem tệp của bạn."
+            "text": "Tệp được xử lý tự động qua kết nối mã hóa (SSL) và không được lưu giữ sau đó. Không ai xem chúng."
           },
           {
             "title": "Nhanh và chính xác",
@@ -525,8 +527,8 @@
             "text": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
           },
           {
-            "title": "Tệp của bạn được xóa",
-            "text": "Các tệp đã tải lên được mã hóa khi truyền và tự động xóa khỏi máy chủ của chúng tôi trong vài giờ."
+            "title": "Tệp của bạn không bị lưu giữ",
+            "text": "Tệp đến khoảng 4 MB được xử lý trong bộ nhớ máy chủ của chúng tôi và không được lưu giữ sau đó. Tệp lớn hơn được xử lý ngay trong trình duyệt của bạn và không bao giờ được tải lên."
           }
         ]
       }
@@ -561,7 +563,7 @@
           },
           {
             "title": "Tải xuống",
-            "text": "Tài liệu Word mới của bạn sẽ sẵn sàng tải xuống ngay lập tức. Sau khi tải xuống hoàn tất, mọi tệp còn lại bạn đã tải lên sẽ bị xóa khỏi máy chủ của chúng tôi."
+            "text": "Tài liệu Word mới của bạn sẽ sẵn sàng tải xuống ngay lập tức. Chúng tôi không giữ bản sao tệp của bạn."
           }
         ]
       },
@@ -582,7 +584,7 @@
           },
           {
             "q": "Tệp của tôi có an toàn và riêng tư không?",
-            "a": "Tệp của bạn được gửi qua kết nối được mã hóa (SSL) và được xử lý tự động mà không có ai xem xét. Các tệp đã tải lên được tự động xóa khỏi máy chủ của chúng tôi trong vòng vài giờ."
+            "a": "Có. Tệp đến khoảng 4 MB được gửi qua kết nối mã hóa (SSL), được xử lý tự động và không được lưu giữ sau đó. Tệp lớn hơn được xử lý ngay trong trình duyệt của bạn và không bao giờ được tải lên. Không ai xem tệp của bạn."
           },
           {
             "q": "Tôi có thể chuyển đổi PDF được quét không?",
@@ -620,7 +622,7 @@
         "items": [
           {
             "title": "Riêng tư và an toàn",
-            "text": "Mỗi lần tải lên đều đi qua kết nối được mã hóa (SSL) và tự động bị xóa trong vài giờ. Không ai xem tệp của bạn."
+            "text": "Tệp được xử lý tự động qua kết nối mã hóa (SSL) và không được lưu giữ sau đó. Không ai xem chúng."
           },
           {
             "title": "Nhanh và chính xác",
@@ -681,8 +683,8 @@
             "text": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
           },
           {
-            "title": "Tệp của bạn được xóa",
-            "text": "Các tệp đã tải lên được mã hóa khi truyền và tự động xóa khỏi máy chủ của chúng tôi trong vài giờ."
+            "title": "Tệp của bạn không bị lưu giữ",
+            "text": "Tệp đến khoảng 4 MB được xử lý trong bộ nhớ máy chủ của chúng tôi và không được lưu giữ sau đó. Tệp lớn hơn được xử lý ngay trong trình duyệt của bạn và không bao giờ được tải lên."
           }
         ]
       }
@@ -717,7 +719,7 @@
           },
           {
             "title": "Tải xuống",
-            "text": "Bài thuyết trình PowerPoint mới của bạn sẽ sẵn sàng tải xuống ngay lập tức. Sau khi tải xuống hoàn tất, mọi tệp còn lại bạn đã tải lên sẽ bị xóa khỏi máy chủ của chúng tôi."
+            "text": "Bài thuyết trình PowerPoint mới của bạn sẽ sẵn sàng tải xuống ngay lập tức. Chúng tôi không giữ bản sao tệp của bạn."
           }
         ]
       },
@@ -738,7 +740,7 @@
           },
           {
             "q": "Tệp của tôi có an toàn và riêng tư không?",
-            "a": "Tệp của bạn được gửi qua kết nối được mã hóa (SSL) và được xử lý tự động mà không có ai xem xét. Các tệp đã tải lên được tự động xóa khỏi máy chủ của chúng tôi trong vòng vài giờ."
+            "a": "Có. Tệp đến khoảng 4 MB được gửi qua kết nối mã hóa (SSL), được xử lý tự động và không được lưu giữ sau đó. Tệp lớn hơn được xử lý ngay trong trình duyệt của bạn và không bao giờ được tải lên. Không ai xem tệp của bạn."
           },
           {
             "q": "Tôi có thể chuyển đổi PDF được quét không?",
@@ -776,7 +778,7 @@
         "items": [
           {
             "title": "Riêng tư và an toàn",
-            "text": "Mỗi lần tải lên đều đi qua kết nối được mã hóa (SSL) và tự động bị xóa trong vài giờ. Không ai xem tệp của bạn."
+            "text": "Tệp được xử lý tự động qua kết nối mã hóa (SSL) và không được lưu giữ sau đó. Không ai xem chúng."
           },
           {
             "title": "Nhanh và chính xác",
@@ -837,8 +839,8 @@
             "text": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
           },
           {
-            "title": "Tệp của bạn được xóa",
-            "text": "Các tệp đã tải lên được mã hóa khi truyền và tự động xóa khỏi máy chủ của chúng tôi trong vài giờ."
+            "title": "Tệp của bạn không bị lưu giữ",
+            "text": "Tệp đến khoảng 4 MB được xử lý trong bộ nhớ máy chủ của chúng tôi và không được lưu giữ sau đó. Tệp lớn hơn được xử lý ngay trong trình duyệt của bạn và không bao giờ được tải lên."
           }
         ]
       }
@@ -873,7 +875,7 @@
           },
           {
             "title": "Tải xuống",
-            "text": "PDF mới của bạn sẽ sẵn sàng tải xuống ngay lập tức. Sau khi tải xuống hoàn tất, mọi tệp còn lại bạn đã tải lên sẽ bị xóa khỏi máy chủ của chúng tôi."
+            "text": "PDF mới của bạn sẽ sẵn sàng tải xuống ngay lập tức. Chúng tôi không giữ bản sao tệp của bạn."
           }
         ]
       },
@@ -894,7 +896,7 @@
           },
           {
             "q": "Tệp của tôi có an toàn và riêng tư không?",
-            "a": "Tệp của bạn được gửi qua kết nối được mã hóa (SSL) và được xử lý tự động mà không có ai xem xét. Các tệp đã tải lên được tự động xóa khỏi máy chủ của chúng tôi trong vòng vài giờ."
+            "a": "Có. Tệp đến khoảng 4 MB được gửi qua kết nối mã hóa (SSL), được xử lý tự động và không được lưu giữ sau đó. Tệp lớn hơn được xử lý ngay trong trình duyệt của bạn và không bao giờ được tải lên. Không ai xem tệp của bạn."
           },
           {
             "q": "Nó có hoạt động trên Windows, Mac và di động không?",
@@ -928,7 +930,7 @@
         "items": [
           {
             "title": "Riêng tư và an toàn",
-            "text": "Mỗi lần tải lên đều đi qua kết nối được mã hóa (SSL) và tự động bị xóa trong vài giờ. Không ai xem tệp của bạn."
+            "text": "Tệp được xử lý tự động qua kết nối mã hóa (SSL) và không được lưu giữ sau đó. Không ai xem chúng."
           },
           {
             "title": "Nhanh và chính xác",
@@ -985,8 +987,8 @@
             "text": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
           },
           {
-            "title": "Tệp của bạn được xóa",
-            "text": "Các tệp đã tải lên được mã hóa khi truyền và tự động xóa khỏi máy chủ của chúng tôi trong vài giờ."
+            "title": "Tệp của bạn không bị lưu giữ",
+            "text": "Tệp đến khoảng 4 MB được xử lý trong bộ nhớ máy chủ của chúng tôi và không được lưu giữ sau đó. Tệp lớn hơn được xử lý ngay trong trình duyệt của bạn và không bao giờ được tải lên."
           }
         ]
       }
@@ -1021,7 +1023,7 @@
           },
           {
             "title": "Tải xuống",
-            "text": "PDF mới của bạn sẽ sẵn sàng tải xuống ngay lập tức. Sau khi tải xuống hoàn tất, mọi tệp còn lại bạn đã tải lên sẽ bị xóa khỏi máy chủ của chúng tôi."
+            "text": "PDF mới của bạn sẽ sẵn sàng tải xuống ngay lập tức. Chúng tôi không giữ bản sao tệp của bạn."
           }
         ]
       },
@@ -1042,7 +1044,7 @@
           },
           {
             "q": "Tệp của tôi có an toàn và riêng tư không?",
-            "a": "Tệp của bạn được gửi qua kết nối được mã hóa (SSL) và được xử lý tự động mà không có ai xem xét. Các tệp đã tải lên được tự động xóa khỏi máy chủ của chúng tôi trong vòng vài giờ."
+            "a": "Có. Tệp đến khoảng 4 MB được gửi qua kết nối mã hóa (SSL), được xử lý tự động và không được lưu giữ sau đó. Tệp lớn hơn được xử lý ngay trong trình duyệt của bạn và không bao giờ được tải lên. Không ai xem tệp của bạn."
           },
           {
             "q": "Nó có hoạt động trên Windows, Mac và di động không?",
@@ -1076,7 +1078,7 @@
         "items": [
           {
             "title": "Riêng tư và an toàn",
-            "text": "Mỗi lần tải lên đều đi qua kết nối được mã hóa (SSL) và tự động bị xóa trong vài giờ. Không ai xem tệp của bạn."
+            "text": "Tệp được xử lý tự động qua kết nối mã hóa (SSL) và không được lưu giữ sau đó. Không ai xem chúng."
           },
           {
             "title": "Nhanh và chính xác",
@@ -1133,8 +1135,8 @@
             "text": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
           },
           {
-            "title": "Tệp của bạn được xóa",
-            "text": "Các tệp đã tải lên được mã hóa khi truyền và tự động xóa khỏi máy chủ của chúng tôi trong vài giờ."
+            "title": "Tệp của bạn không bị lưu giữ",
+            "text": "Tệp đến khoảng 4 MB được xử lý trong bộ nhớ máy chủ của chúng tôi và không được lưu giữ sau đó. Tệp lớn hơn được xử lý ngay trong trình duyệt của bạn và không bao giờ được tải lên."
           }
         ]
       }
@@ -1170,7 +1172,7 @@
           },
           {
             "title": "Tải xuống",
-            "text": "Tệp PDF đã gộp của bạn sẽ sẵn sàng tải xuống ngay lập tức. Sau khi tải xuống hoàn tất, mọi tệp còn lại bạn đã tải lên sẽ bị xóa khỏi máy chủ của chúng tôi."
+            "text": "Tệp PDF đã gộp của bạn sẽ sẵn sàng tải xuống ngay lập tức. Chúng tôi không giữ bản sao tệp của bạn."
           }
         ]
       },
@@ -1191,7 +1193,7 @@
           },
           {
             "q": "Tệp của tôi có an toàn và riêng tư không?",
-            "a": "Các tệp của bạn được gửi qua kết nối được mã hóa (SSL) và được xử lý tự động mà không có ai xem xét. Các tệp đã tải lên được tự động xóa khỏi máy chủ của chúng tôi trong vòng vài giờ."
+            "a": "Có. Tệp đến khoảng 4 MB được gửi qua kết nối mã hóa (SSL), được xử lý tự động và không được lưu giữ sau đó. Tệp lớn hơn được xử lý ngay trong trình duyệt của bạn và không bao giờ được tải lên. Không ai xem tệp của bạn."
           },
           {
             "q": "Nó có hoạt động trên Windows, Mac và di động không?",
@@ -1225,7 +1227,7 @@
         "items": [
           {
             "title": "Riêng tư và an toàn",
-            "text": "Mỗi lần tải lên đều đi qua kết nối được mã hóa (SSL) và tự động bị xóa trong vài giờ. Không ai xem tệp của bạn."
+            "text": "Tệp được xử lý tự động qua kết nối mã hóa (SSL) và không được lưu giữ sau đó. Không ai xem chúng."
           },
           {
             "title": "Nhanh và chính xác",
@@ -1282,8 +1284,8 @@
             "text": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
           },
           {
-            "title": "Tệp của bạn được xóa",
-            "text": "Các tệp đã tải lên được mã hóa khi truyền và tự động xóa khỏi máy chủ của chúng tôi trong vài giờ."
+            "title": "Tệp của bạn không bị lưu giữ",
+            "text": "Tệp đến khoảng 4 MB được xử lý trong bộ nhớ máy chủ của chúng tôi và không được lưu giữ sau đó. Tệp lớn hơn được xử lý ngay trong trình duyệt của bạn và không bao giờ được tải lên."
           }
         ]
       }
@@ -1318,7 +1320,7 @@
           },
           {
             "title": "Tải xuống",
-            "text": "Tệp ZIP chứa các PDF một trang của bạn sẽ sẵn sàng tải xuống ngay lập tức. Sau khi tải xuống hoàn tất, mọi tệp còn lại bạn đã tải lên sẽ bị xóa khỏi máy chủ của chúng tôi."
+            "text": "Tệp ZIP chứa các PDF một trang của bạn sẽ sẵn sàng tải xuống ngay lập tức. Chúng tôi không giữ bản sao tệp của bạn."
           }
         ]
       },
@@ -1339,7 +1341,7 @@
           },
           {
             "q": "Tệp của tôi có an toàn và riêng tư không?",
-            "a": "Tệp của bạn được gửi qua kết nối được mã hóa (SSL) và được xử lý tự động mà không có ai xem xét. Các tệp đã tải lên được tự động xóa khỏi máy chủ của chúng tôi trong vòng vài giờ."
+            "a": "Có. Tệp đến khoảng 4 MB được gửi qua kết nối mã hóa (SSL), được xử lý tự động và không được lưu giữ sau đó. Tệp lớn hơn được xử lý ngay trong trình duyệt của bạn và không bao giờ được tải lên. Không ai xem tệp của bạn."
           },
           {
             "q": "Nó có hoạt động trên Windows, Mac và di động không?",
@@ -1373,7 +1375,7 @@
         "items": [
           {
             "title": "Riêng tư và an toàn",
-            "text": "Mỗi lần tải lên đều đi qua kết nối được mã hóa (SSL) và tự động bị xóa trong vài giờ. Không ai xem tệp của bạn."
+            "text": "Tệp được xử lý tự động qua kết nối mã hóa (SSL) và không được lưu giữ sau đó. Không ai xem chúng."
           },
           {
             "title": "Nhanh và chính xác",
@@ -1430,8 +1432,8 @@
             "text": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
           },
           {
-            "title": "Tệp của bạn được xóa",
-            "text": "Các tệp đã tải lên được mã hóa khi truyền và tự động xóa khỏi máy chủ của chúng tôi trong vài giờ."
+            "title": "Tệp của bạn không bị lưu giữ",
+            "text": "Tệp đến khoảng 4 MB được xử lý trong bộ nhớ máy chủ của chúng tôi và không được lưu giữ sau đó. Tệp lớn hơn được xử lý ngay trong trình duyệt của bạn và không bao giờ được tải lên."
           }
         ]
       }
@@ -1467,7 +1469,7 @@
           },
           {
             "title": "Tải xuống",
-            "text": "PDF mới của bạn không có các trang đó sẽ sẵn sàng tải xuống ngay lập tức. Sau khi tải xuống hoàn tất, mọi tệp còn lại bạn đã tải lên sẽ bị xóa khỏi máy chủ của chúng tôi."
+            "text": "PDF mới của bạn không có các trang đó sẽ sẵn sàng tải xuống ngay lập tức. Chúng tôi không giữ bản sao tệp của bạn."
           }
         ]
       },
@@ -1488,7 +1490,7 @@
           },
           {
             "q": "Tệp của tôi có an toàn và riêng tư không?",
-            "a": "Tệp của bạn được gửi qua kết nối được mã hóa (SSL) và được xử lý tự động mà không có ai xem xét. Các tệp đã tải lên được tự động xóa khỏi máy chủ của chúng tôi trong vòng vài giờ."
+            "a": "Có. Tệp đến khoảng 4 MB được gửi qua kết nối mã hóa (SSL), được xử lý tự động và không được lưu giữ sau đó. Tệp lớn hơn được xử lý ngay trong trình duyệt của bạn và không bao giờ được tải lên. Không ai xem tệp của bạn."
           },
           {
             "q": "Nó có hoạt động trên Windows, Mac và di động không?",
@@ -1522,7 +1524,7 @@
         "items": [
           {
             "title": "Riêng tư và an toàn",
-            "text": "Mỗi lần tải lên đều đi qua kết nối được mã hóa (SSL) và tự động bị xóa trong vài giờ. Không ai xem tệp của bạn."
+            "text": "Tệp được xử lý tự động qua kết nối mã hóa (SSL) và không được lưu giữ sau đó. Không ai xem chúng."
           },
           {
             "title": "Nhanh và chính xác",
@@ -1579,8 +1581,8 @@
             "text": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
           },
           {
-            "title": "Tệp của bạn được xóa",
-            "text": "Các tệp đã tải lên được mã hóa khi truyền và tự động xóa khỏi máy chủ của chúng tôi trong vài giờ."
+            "title": "Tệp của bạn không bị lưu giữ",
+            "text": "Tệp đến khoảng 4 MB được xử lý trong bộ nhớ máy chủ của chúng tôi và không được lưu giữ sau đó. Tệp lớn hơn được xử lý ngay trong trình duyệt của bạn và không bao giờ được tải lên."
           }
         ]
       }
@@ -1615,7 +1617,7 @@
           },
           {
             "title": "Tải xuống",
-            "text": "Tệp PDF nhỏ hơn của bạn sẽ sẵn sàng tải xuống ngay lập tức. Sau khi tải xuống hoàn tất, mọi tệp còn lại bạn đã tải lên sẽ bị xóa khỏi máy chủ của chúng tôi."
+            "text": "Tệp PDF nhỏ hơn của bạn sẽ sẵn sàng tải xuống ngay lập tức. Chúng tôi không giữ bản sao tệp của bạn."
           }
         ]
       },
@@ -1636,7 +1638,7 @@
           },
           {
             "q": "Tệp của tôi có an toàn và riêng tư không?",
-            "a": "Tệp của bạn được gửi qua kết nối được mã hóa (SSL) và được xử lý tự động mà không có ai xem xét. Các tệp đã tải lên được tự động xóa khỏi máy chủ của chúng tôi trong vòng vài giờ."
+            "a": "Có. Tệp đến khoảng 4 MB được gửi qua kết nối mã hóa (SSL), được xử lý tự động và không được lưu giữ sau đó. Tệp lớn hơn được xử lý ngay trong trình duyệt của bạn và không bao giờ được tải lên. Không ai xem tệp của bạn."
           },
           {
             "q": "Nó có hoạt động trên Windows, Mac và di động không?",
@@ -1674,7 +1676,7 @@
         "items": [
           {
             "title": "Riêng tư và an toàn",
-            "text": "Mỗi lần tải lên đều đi qua kết nối được mã hóa (SSL) và tự động bị xóa trong vài giờ. Không ai xem tệp của bạn."
+            "text": "Tệp được xử lý tự động qua kết nối mã hóa (SSL) và không được lưu giữ sau đó. Không ai xem chúng."
           },
           {
             "title": "Nhanh và chính xác",
@@ -1731,8 +1733,8 @@
             "text": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
           },
           {
-            "title": "Tệp của bạn được xóa",
-            "text": "Các tệp đã tải lên được mã hóa khi truyền và tự động xóa khỏi máy chủ của chúng tôi trong vài giờ."
+            "title": "Tệp của bạn không bị lưu giữ",
+            "text": "Tệp đến khoảng 4 MB được xử lý trong bộ nhớ máy chủ của chúng tôi và không được lưu giữ sau đó. Tệp lớn hơn được xử lý ngay trong trình duyệt của bạn và không bao giờ được tải lên."
           }
         ]
       }
@@ -1767,7 +1769,7 @@
           },
           {
             "title": "Tải xuống",
-            "text": "PDF mới của bạn sẽ sẵn sàng tải xuống ngay lập tức. Sau khi tải xuống hoàn tất, mọi tệp còn lại bạn đã tải lên sẽ bị xóa khỏi máy chủ của chúng tôi."
+            "text": "PDF mới của bạn sẽ sẵn sàng tải xuống ngay lập tức. Chúng tôi không giữ bản sao tệp của bạn."
           }
         ]
       },
@@ -1788,7 +1790,7 @@
           },
           {
             "q": "Tệp của tôi có an toàn và riêng tư không?",
-            "a": "Tệp của bạn được gửi qua kết nối được mã hóa (SSL) và được xử lý tự động mà không có ai xem xét. Các tệp đã tải lên được tự động xóa khỏi máy chủ của chúng tôi trong vòng vài giờ."
+            "a": "Có. Tệp đến khoảng 4 MB được gửi qua kết nối mã hóa (SSL), được xử lý tự động và không được lưu giữ sau đó. Tệp lớn hơn được xử lý ngay trong trình duyệt của bạn và không bao giờ được tải lên. Không ai xem tệp của bạn."
           },
           {
             "q": "Nó có hoạt động trên Windows, Mac và di động không?",
@@ -1822,7 +1824,7 @@
         "items": [
           {
             "title": "Riêng tư và an toàn",
-            "text": "Mỗi lần tải lên đều đi qua kết nối được mã hóa (SSL) và tự động bị xóa trong vài giờ. Không ai xem tệp của bạn."
+            "text": "Tệp được xử lý tự động qua kết nối mã hóa (SSL) và không được lưu giữ sau đó. Không ai xem chúng."
           },
           {
             "title": "Nhanh và chính xác",
@@ -1879,8 +1881,8 @@
             "text": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
           },
           {
-            "title": "Tệp của bạn được xóa",
-            "text": "Các tệp đã tải lên được mã hóa khi truyền và tự động xóa khỏi máy chủ của chúng tôi trong vài giờ."
+            "title": "Tệp của bạn không bị lưu giữ",
+            "text": "Tệp đến khoảng 4 MB được xử lý trong bộ nhớ máy chủ của chúng tôi và không được lưu giữ sau đó. Tệp lớn hơn được xử lý ngay trong trình duyệt của bạn và không bao giờ được tải lên."
           }
         ]
       }
@@ -1915,7 +1917,7 @@
           },
           {
             "title": "Tải xuống",
-            "text": "PDF mới của bạn sẽ sẵn sàng tải xuống ngay lập tức. Sau khi tải xuống hoàn tất, mọi tệp còn lại bạn đã tải lên sẽ bị xóa khỏi máy chủ của chúng tôi."
+            "text": "PDF mới của bạn sẽ sẵn sàng tải xuống ngay lập tức. Chúng tôi không giữ bản sao tệp của bạn."
           }
         ]
       },
@@ -1936,7 +1938,7 @@
           },
           {
             "q": "Tệp của tôi có an toàn và riêng tư không?",
-            "a": "Tệp của bạn được gửi qua kết nối được mã hóa (SSL) và được xử lý tự động mà không có ai xem xét. Các tệp đã tải lên được tự động xóa khỏi máy chủ của chúng tôi trong vòng vài giờ."
+            "a": "Có. Tệp đến khoảng 4 MB được gửi qua kết nối mã hóa (SSL), được xử lý tự động và không được lưu giữ sau đó. Tệp lớn hơn được xử lý ngay trong trình duyệt của bạn và không bao giờ được tải lên. Không ai xem tệp của bạn."
           },
           {
             "q": "Nó có hoạt động trên Windows, Mac và di động không?",
@@ -1970,7 +1972,7 @@
         "items": [
           {
             "title": "Riêng tư và an toàn",
-            "text": "Mỗi lần tải lên đều đi qua kết nối được mã hóa (SSL) và tự động bị xóa trong vài giờ. Không ai xem tệp của bạn."
+            "text": "Tệp được xử lý tự động qua kết nối mã hóa (SSL) và không được lưu giữ sau đó. Không ai xem chúng."
           },
           {
             "title": "Nhanh và chính xác",
@@ -2027,8 +2029,8 @@
             "text": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
           },
           {
-            "title": "Tệp của bạn được xóa",
-            "text": "Các tệp đã tải lên được mã hóa khi truyền và tự động xóa khỏi máy chủ của chúng tôi trong vài giờ."
+            "title": "Tệp của bạn không bị lưu giữ",
+            "text": "Tệp đến khoảng 4 MB được xử lý trong bộ nhớ máy chủ của chúng tôi và không được lưu giữ sau đó. Tệp lớn hơn được xử lý ngay trong trình duyệt của bạn và không bao giờ được tải lên."
           }
         ]
       }
@@ -2063,7 +2065,7 @@
           },
           {
             "title": "Tải xuống",
-            "text": "Tệp văn bản mới của bạn sẽ sẵn sàng tải xuống ngay lập tức. Sau khi tải xuống hoàn tất, mọi tệp còn lại bạn đã tải lên sẽ bị xóa khỏi máy chủ của chúng tôi."
+            "text": "Tệp văn bản mới của bạn sẽ sẵn sàng tải xuống ngay lập tức. Chúng tôi không giữ bản sao tệp của bạn."
           }
         ]
       },
@@ -2084,7 +2086,7 @@
           },
           {
             "q": "Tệp của tôi có an toàn và riêng tư không?",
-            "a": "Tệp của bạn được gửi qua kết nối được mã hóa (SSL) và được xử lý tự động mà không có ai xem xét. Các tệp đã tải lên được tự động xóa khỏi máy chủ của chúng tôi trong vòng vài giờ."
+            "a": "Có. Tệp đến khoảng 4 MB được gửi qua kết nối mã hóa (SSL), được xử lý tự động và không được lưu giữ sau đó. Tệp lớn hơn được xử lý ngay trong trình duyệt của bạn và không bao giờ được tải lên. Không ai xem tệp của bạn."
           },
           {
             "q": "Nó có hoạt động trên Windows, Mac và di động không?",
@@ -2118,7 +2120,7 @@
         "items": [
           {
             "title": "Riêng tư và an toàn",
-            "text": "Mỗi lần tải lên đều đi qua kết nối được mã hóa (SSL) và tự động bị xóa trong vài giờ. Không ai xem tệp của bạn."
+            "text": "Tệp được xử lý tự động qua kết nối mã hóa (SSL) và không được lưu giữ sau đó. Không ai xem chúng."
           },
           {
             "title": "Nhanh và chính xác",
@@ -2179,8 +2181,8 @@
             "text": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
           },
           {
-            "title": "Tệp của bạn được xóa",
-            "text": "Các tệp đã tải lên được mã hóa khi truyền và tự động xóa khỏi máy chủ của chúng tôi trong vài giờ."
+            "title": "Tệp của bạn không bị lưu giữ",
+            "text": "Tệp đến khoảng 4 MB được xử lý trong bộ nhớ máy chủ của chúng tôi và không được lưu giữ sau đó. Tệp lớn hơn được xử lý ngay trong trình duyệt của bạn và không bao giờ được tải lên."
           }
         ]
       }
@@ -2215,7 +2217,7 @@
           },
           {
             "title": "Tải xuống",
-            "text": "Bản vẽ DXF mới của bạn sẽ sẵn sàng tải xuống ngay lập tức – mở nó trong AutoCAD hoặc bất kỳ ứng dụng CAD nào. Sau khi tải xuống hoàn tất, mọi tệp còn lại bạn đã tải lên sẽ bị xóa khỏi máy chủ của chúng tôi."
+            "text": "Bản vẽ DXF mới của bạn sẽ sẵn sàng tải xuống ngay lập tức – mở nó trong AutoCAD hoặc bất kỳ ứng dụng CAD nào. Chúng tôi không giữ bản sao tệp của bạn."
           }
         ]
       },
@@ -2240,7 +2242,7 @@
           },
           {
             "q": "Tệp của tôi có an toàn và riêng tư không?",
-            "a": "Tệp của bạn được gửi qua kết nối được mã hóa (SSL) và được xử lý tự động mà không có ai xem xét. Các tệp đã tải lên được tự động xóa khỏi máy chủ của chúng tôi trong vòng vài giờ."
+            "a": "Có. Tệp đến khoảng 4 MB được gửi qua kết nối mã hóa (SSL), được xử lý tự động và không được lưu giữ sau đó. Tệp lớn hơn được xử lý ngay trong trình duyệt của bạn và không bao giờ được tải lên. Không ai xem tệp của bạn."
           },
           {
             "q": "Nó có hoạt động trên Windows, Mac và di động không?",
@@ -2270,7 +2272,7 @@
         "items": [
           {
             "title": "Riêng tư và an toàn",
-            "text": "Mỗi lần tải lên đều đi qua kết nối được mã hóa (SSL) và tự động bị xóa trong vài giờ. Không ai xem tệp của bạn."
+            "text": "Tệp được xử lý tự động qua kết nối mã hóa (SSL) và không được lưu giữ sau đó. Không ai xem chúng."
           },
           {
             "title": "Nhanh và chính xác",
@@ -2327,8 +2329,8 @@
             "text": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
           },
           {
-            "title": "Tệp của bạn được xóa",
-            "text": "Các tệp đã tải lên được mã hóa khi truyền và tự động xóa khỏi máy chủ của chúng tôi trong vài giờ."
+            "title": "Tệp của bạn không bị lưu giữ",
+            "text": "Tệp đến khoảng 4 MB được xử lý trong bộ nhớ máy chủ của chúng tôi và không được lưu giữ sau đó. Tệp lớn hơn được xử lý ngay trong trình duyệt của bạn và không bao giờ được tải lên."
           }
         ]
       }
@@ -2364,7 +2366,7 @@
           },
           {
             "title": "Tải xuống",
-            "text": "PDF mới của bạn sẽ sẵn sàng tải xuống ngay lập tức. Sau khi tải xuống hoàn tất, mọi tệp còn lại bạn đã tải lên sẽ bị xóa khỏi máy chủ của chúng tôi."
+            "text": "PDF mới của bạn sẽ sẵn sàng tải xuống ngay lập tức. Chúng tôi không giữ bản sao tệp của bạn."
           }
         ]
       },
@@ -2385,7 +2387,7 @@
           },
           {
             "q": "Tệp của tôi có an toàn và riêng tư không?",
-            "a": "Tệp của bạn được gửi qua kết nối được mã hóa (SSL) và được xử lý tự động mà không có ai xem xét. Các tệp đã tải lên được tự động xóa khỏi máy chủ của chúng tôi trong vòng vài giờ."
+            "a": "Có. Tệp đến khoảng 4 MB được gửi qua kết nối mã hóa (SSL), được xử lý tự động và không được lưu giữ sau đó. Tệp lớn hơn được xử lý ngay trong trình duyệt của bạn và không bao giờ được tải lên. Không ai xem tệp của bạn."
           },
           {
             "q": "Nó có hoạt động trên Windows, Mac và di động không?",
@@ -2419,7 +2421,7 @@
         "items": [
           {
             "title": "Riêng tư và an toàn",
-            "text": "Mỗi lần tải lên đều đi qua kết nối được mã hóa (SSL) và tự động bị xóa trong vài giờ. Không ai xem tệp của bạn."
+            "text": "Tệp được xử lý tự động qua kết nối mã hóa (SSL) và không được lưu giữ sau đó. Không ai xem chúng."
           },
           {
             "title": "Nhanh và chính xác",
@@ -2476,8 +2478,8 @@
             "text": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
           },
           {
-            "title": "Tệp của bạn được xóa",
-            "text": "Các tệp đã tải lên được mã hóa khi truyền và tự động xóa khỏi máy chủ của chúng tôi trong vài giờ."
+            "title": "Tệp của bạn không bị lưu giữ",
+            "text": "Tệp đến khoảng 4 MB được xử lý trong bộ nhớ máy chủ của chúng tôi và không được lưu giữ sau đó. Tệp lớn hơn được xử lý ngay trong trình duyệt của bạn và không bao giờ được tải lên."
           }
         ]
       }
@@ -2512,7 +2514,7 @@
           },
           {
             "title": "Tải xuống",
-            "text": "PDF mới của bạn sẽ sẵn sàng tải xuống ngay lập tức. Sau khi tải xuống hoàn tất, mọi tệp còn lại bạn đã tải lên sẽ bị xóa khỏi máy chủ của chúng tôi."
+            "text": "PDF mới của bạn sẽ sẵn sàng tải xuống ngay lập tức. Chúng tôi không giữ bản sao tệp của bạn."
           }
         ]
       },
@@ -2533,7 +2535,7 @@
           },
           {
             "q": "Tệp của tôi có an toàn và riêng tư không?",
-            "a": "Tệp của bạn được gửi qua kết nối được mã hóa (SSL) và được xử lý tự động mà không có ai xem xét. Các tệp đã tải lên được tự động xóa khỏi máy chủ của chúng tôi trong vòng vài giờ."
+            "a": "Có. Tệp đến khoảng 4 MB được gửi qua kết nối mã hóa (SSL), được xử lý tự động và không được lưu giữ sau đó. Tệp lớn hơn được xử lý ngay trong trình duyệt của bạn và không bao giờ được tải lên. Không ai xem tệp của bạn."
           },
           {
             "q": "Nó có hoạt động trên Windows, Mac và di động không?",
@@ -2563,7 +2565,7 @@
         "items": [
           {
             "title": "Riêng tư và an toàn",
-            "text": "Mỗi lần tải lên đều đi qua kết nối được mã hóa (SSL) và tự động bị xóa trong vài giờ. Không ai xem tệp của bạn."
+            "text": "Tệp được xử lý tự động qua kết nối mã hóa (SSL) và không được lưu giữ sau đó. Không ai xem chúng."
           },
           {
             "title": "Nhanh và chính xác",
@@ -2620,8 +2622,8 @@
             "text": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
           },
           {
-            "title": "Tệp của bạn được xóa",
-            "text": "Các tệp đã tải lên được mã hóa khi truyền và tự động xóa khỏi máy chủ của chúng tôi trong vài giờ."
+            "title": "Tệp của bạn không bị lưu giữ",
+            "text": "Tệp đến khoảng 4 MB được xử lý trong bộ nhớ máy chủ của chúng tôi và không được lưu giữ sau đó. Tệp lớn hơn được xử lý ngay trong trình duyệt của bạn và không bao giờ được tải lên."
           }
         ]
       }
@@ -2657,7 +2659,7 @@
           },
           {
             "title": "Tải xuống",
-            "text": "PDF mới chỉ gồm những trang đó của bạn sẽ sẵn sàng tải xuống ngay lập tức. Sau khi tải xuống hoàn tất, mọi tệp còn lại bạn đã tải lên sẽ bị xóa khỏi máy chủ của chúng tôi."
+            "text": "PDF mới chỉ gồm những trang đó của bạn sẽ sẵn sàng tải xuống ngay lập tức. Chúng tôi không giữ bản sao tệp của bạn."
           }
         ]
       },
@@ -2678,7 +2680,7 @@
           },
           {
             "q": "Tệp của tôi có an toàn và riêng tư không?",
-            "a": "Tệp của bạn được gửi qua kết nối được mã hóa (SSL) và được xử lý tự động mà không có ai xem xét. Các tệp đã tải lên được tự động xóa khỏi máy chủ của chúng tôi trong vòng vài giờ."
+            "a": "Có. Tệp đến khoảng 4 MB được gửi qua kết nối mã hóa (SSL), được xử lý tự động và không được lưu giữ sau đó. Tệp lớn hơn được xử lý ngay trong trình duyệt của bạn và không bao giờ được tải lên. Không ai xem tệp của bạn."
           },
           {
             "q": "Nó có hoạt động trên Windows, Mac và di động không?",
@@ -2708,7 +2710,7 @@
         "items": [
           {
             "title": "Riêng tư và an toàn",
-            "text": "Mỗi lần tải lên đều đi qua kết nối được mã hóa (SSL) và tự động bị xóa trong vài giờ. Không ai xem tệp của bạn."
+            "text": "Tệp được xử lý tự động qua kết nối mã hóa (SSL) và không được lưu giữ sau đó. Không ai xem chúng."
           },
           {
             "title": "Nhanh và chính xác",
@@ -2765,8 +2767,8 @@
             "text": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
           },
           {
-            "title": "Tệp của bạn được xóa",
-            "text": "Các tệp đã tải lên được mã hóa khi truyền và tự động xóa khỏi máy chủ của chúng tôi trong vài giờ."
+            "title": "Tệp của bạn không bị lưu giữ",
+            "text": "Tệp đến khoảng 4 MB được xử lý trong bộ nhớ máy chủ của chúng tôi và không được lưu giữ sau đó. Tệp lớn hơn được xử lý ngay trong trình duyệt của bạn và không bao giờ được tải lên."
           }
         ]
       }
@@ -2802,7 +2804,7 @@
           },
           {
             "title": "Tải xuống",
-            "text": "PDF có hình mờ của bạn sẽ sẵn sàng tải xuống ngay lập tức. Sau khi tải xuống hoàn tất, mọi tệp còn lại bạn đã tải lên sẽ bị xóa khỏi máy chủ của chúng tôi."
+            "text": "PDF có hình mờ của bạn sẽ sẵn sàng tải xuống ngay lập tức. Chúng tôi không giữ bản sao tệp của bạn."
           }
         ]
       },
@@ -2823,7 +2825,7 @@
           },
           {
             "q": "Tệp của tôi có an toàn và riêng tư không?",
-            "a": "Tệp của bạn được gửi qua kết nối được mã hóa (SSL) và được xử lý tự động mà không có ai xem xét. Các tệp đã tải lên được tự động xóa khỏi máy chủ của chúng tôi trong vòng vài giờ."
+            "a": "Có. Tệp đến khoảng 4 MB được gửi qua kết nối mã hóa (SSL), được xử lý tự động và không được lưu giữ sau đó. Tệp lớn hơn được xử lý ngay trong trình duyệt của bạn và không bao giờ được tải lên. Không ai xem tệp của bạn."
           },
           {
             "q": "Nó có hoạt động trên Windows, Mac và di động không?",
@@ -2857,7 +2859,7 @@
         "items": [
           {
             "title": "Riêng tư và an toàn",
-            "text": "Mỗi lần tải lên đều đi qua kết nối được mã hóa (SSL) và tự động bị xóa trong vài giờ. Không ai xem tệp của bạn."
+            "text": "Tệp được xử lý tự động qua kết nối mã hóa (SSL) và không được lưu giữ sau đó. Không ai xem chúng."
           },
           {
             "title": "Nhanh và chính xác",
@@ -2914,8 +2916,8 @@
             "text": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
           },
           {
-            "title": "Tệp của bạn được xóa",
-            "text": "Các tệp đã tải lên được mã hóa khi truyền và tự động xóa khỏi máy chủ của chúng tôi trong vài giờ."
+            "title": "Tệp của bạn không bị lưu giữ",
+            "text": "Tệp đến khoảng 4 MB được xử lý trong bộ nhớ máy chủ của chúng tôi và không được lưu giữ sau đó. Tệp lớn hơn được xử lý ngay trong trình duyệt của bạn và không bao giờ được tải lên."
           }
         ]
       }
@@ -2950,7 +2952,7 @@
           },
           {
             "title": "Tải xuống",
-            "text": "PDF đã đánh số của bạn sẽ sẵn sàng tải xuống ngay lập tức. Sau khi tải xuống hoàn tất, mọi tệp còn lại bạn đã tải lên sẽ bị xóa khỏi máy chủ của chúng tôi."
+            "text": "PDF đã đánh số của bạn sẽ sẵn sàng tải xuống ngay lập tức. Chúng tôi không giữ bản sao tệp của bạn."
           }
         ]
       },
@@ -2971,7 +2973,7 @@
           },
           {
             "q": "Tệp của tôi có an toàn và riêng tư không?",
-            "a": "Tệp của bạn được gửi qua kết nối được mã hóa (SSL) và được xử lý tự động mà không có ai xem xét. Các tệp đã tải lên được tự động xóa khỏi máy chủ của chúng tôi trong vòng vài giờ."
+            "a": "Có. Tệp đến khoảng 4 MB được gửi qua kết nối mã hóa (SSL), được xử lý tự động và không được lưu giữ sau đó. Tệp lớn hơn được xử lý ngay trong trình duyệt của bạn và không bao giờ được tải lên. Không ai xem tệp của bạn."
           },
           {
             "q": "Nó có hoạt động trên Windows, Mac và di động không?",
@@ -3005,7 +3007,7 @@
         "items": [
           {
             "title": "Riêng tư và an toàn",
-            "text": "Mỗi lần tải lên đều đi qua kết nối được mã hóa (SSL) và tự động bị xóa trong vài giờ. Không ai xem tệp của bạn."
+            "text": "Tệp được xử lý tự động qua kết nối mã hóa (SSL) và không được lưu giữ sau đó. Không ai xem chúng."
           },
           {
             "title": "Nhanh và chính xác",
@@ -3062,8 +3064,8 @@
             "text": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
           },
           {
-            "title": "Tệp của bạn được xóa",
-            "text": "Các tệp đã tải lên được mã hóa khi truyền và tự động xóa khỏi máy chủ của chúng tôi trong vài giờ."
+            "title": "Tệp của bạn không bị lưu giữ",
+            "text": "Tệp đến khoảng 4 MB được xử lý trong bộ nhớ máy chủ của chúng tôi và không được lưu giữ sau đó. Tệp lớn hơn được xử lý ngay trong trình duyệt của bạn và không bao giờ được tải lên."
           }
         ]
       }
@@ -3145,7 +3147,7 @@
         "items": [
           {
             "title": "Riêng tư và an toàn",
-            "text": "Mỗi lần tải lên đều đi qua kết nối được mã hóa (SSL) và tự động bị xóa trong vài giờ. Không ai xem tệp của bạn."
+            "text": "Tệp được xử lý tự động qua kết nối mã hóa (SSL) và không được lưu giữ sau đó. Không ai xem chúng."
           },
           {
             "title": "Nhanh và chính xác",
@@ -3206,8 +3208,8 @@
             "text": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
           },
           {
-            "title": "Tệp của bạn được xóa",
-            "text": "Các tệp đã tải lên được mã hóa khi truyền và tự động xóa khỏi máy chủ của chúng tôi trong vài giờ."
+            "title": "Tệp của bạn không bị lưu giữ",
+            "text": "Tệp đến khoảng 4 MB được xử lý trong bộ nhớ máy chủ của chúng tôi và không được lưu giữ sau đó. Tệp lớn hơn được xử lý ngay trong trình duyệt của bạn và không bao giờ được tải lên."
           }
         ]
       }
@@ -3289,7 +3291,7 @@
         "items": [
           {
             "title": "Riêng tư và an toàn",
-            "text": "Mỗi lần tải lên đều đi qua kết nối được mã hóa (SSL) và tự động bị xóa trong vài giờ. Không ai xem tệp của bạn."
+            "text": "Tệp được xử lý tự động qua kết nối mã hóa (SSL) và không được lưu giữ sau đó. Không ai xem chúng."
           },
           {
             "title": "Nhanh và chính xác",
@@ -3350,8 +3352,8 @@
             "text": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
           },
           {
-            "title": "Tệp của bạn được xóa",
-            "text": "Các tệp đã tải lên được mã hóa khi truyền và tự động xóa khỏi máy chủ của chúng tôi trong vài giờ."
+            "title": "Tệp của bạn không bị lưu giữ",
+            "text": "Tệp đến khoảng 4 MB được xử lý trong bộ nhớ máy chủ của chúng tôi và không được lưu giữ sau đó. Tệp lớn hơn được xử lý ngay trong trình duyệt của bạn và không bao giờ được tải lên."
           }
         ]
       }
@@ -3433,7 +3435,7 @@
         "items": [
           {
             "title": "Riêng tư và an toàn",
-            "text": "Mỗi lần tải lên đều đi qua kết nối được mã hóa (SSL) và tự động bị xóa trong vài giờ. Không ai xem tệp của bạn."
+            "text": "Tệp được xử lý tự động qua kết nối mã hóa (SSL) và không được lưu giữ sau đó. Không ai xem chúng."
           },
           {
             "title": "Nhanh và chính xác",
@@ -3494,8 +3496,8 @@
             "text": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
           },
           {
-            "title": "Tệp của bạn được xóa",
-            "text": "Các tệp đã tải lên được mã hóa khi truyền và tự động xóa khỏi máy chủ của chúng tôi trong vài giờ."
+            "title": "Tệp của bạn không bị lưu giữ",
+            "text": "Tệp đến khoảng 4 MB được xử lý trong bộ nhớ máy chủ của chúng tôi và không được lưu giữ sau đó. Tệp lớn hơn được xử lý ngay trong trình duyệt của bạn và không bao giờ được tải lên."
           }
         ]
       }
@@ -3578,7 +3580,7 @@
         "items": [
           {
             "title": "Riêng tư và an toàn",
-            "text": "Mỗi lần tải lên đều đi qua kết nối được mã hóa (SSL) và tự động bị xóa trong vài giờ. Không ai xem tệp của bạn."
+            "text": "Tệp được xử lý tự động qua kết nối mã hóa (SSL) và không được lưu giữ sau đó. Không ai xem chúng."
           },
           {
             "title": "Nhanh và chính xác",
@@ -3639,8 +3641,8 @@
             "text": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
           },
           {
-            "title": "Tệp của bạn được xóa",
-            "text": "Các tệp đã tải lên được mã hóa khi truyền và tự động xóa khỏi máy chủ của chúng tôi trong vài giờ."
+            "title": "Tệp của bạn không bị lưu giữ",
+            "text": "Tệp đến khoảng 4 MB được xử lý trong bộ nhớ máy chủ của chúng tôi và không được lưu giữ sau đó. Tệp lớn hơn được xử lý ngay trong trình duyệt của bạn và không bao giờ được tải lên."
           }
         ]
       }
@@ -3723,7 +3725,7 @@
         "items": [
           {
             "title": "Riêng tư và an toàn",
-            "text": "Mỗi lần tải lên đều đi qua kết nối được mã hóa (SSL) và tự động bị xóa trong vài giờ. Không ai xem tệp của bạn."
+            "text": "Tệp được xử lý tự động qua kết nối mã hóa (SSL) và không được lưu giữ sau đó. Không ai xem chúng."
           },
           {
             "title": "Nhanh và chính xác",
@@ -3784,8 +3786,8 @@
             "text": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
           },
           {
-            "title": "Tệp của bạn được xóa",
-            "text": "Các tệp đã tải lên được mã hóa khi truyền và tự động xóa khỏi máy chủ của chúng tôi trong vài giờ."
+            "title": "Tệp của bạn không bị lưu giữ",
+            "text": "Tệp đến khoảng 4 MB được xử lý trong bộ nhớ máy chủ của chúng tôi và không được lưu giữ sau đó. Tệp lớn hơn được xử lý ngay trong trình duyệt của bạn và không bao giờ được tải lên."
           }
         ]
       }
@@ -3821,7 +3823,7 @@
           },
           {
             "title": "Tải xuống",
-            "text": "Tệp PDF nhỏ hơn của bạn sẽ sẵn sàng tải xuống ngay lập tức. Sau khi tải xuống hoàn tất, mọi tệp còn lại bạn đã tải lên sẽ bị xóa khỏi máy chủ của chúng tôi."
+            "text": "Tệp PDF nhỏ hơn của bạn sẽ sẵn sàng tải xuống ngay lập tức. Chúng tôi không giữ bản sao tệp của bạn."
           }
         ]
       },
@@ -3841,8 +3843,8 @@
             "text": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
           },
           {
-            "title": "Tệp của bạn được xóa",
-            "text": "Các tệp đã tải lên được mã hóa khi truyền và tự động xóa khỏi máy chủ của chúng tôi trong vài giờ."
+            "title": "Tệp của bạn không bị lưu giữ",
+            "text": "Tệp đến khoảng 4 MB được xử lý trong bộ nhớ máy chủ của chúng tôi và không được lưu giữ sau đó. Tệp lớn hơn được xử lý ngay trong trình duyệt của bạn và không bao giờ được tải lên."
           }
         ]
       },
@@ -3871,7 +3873,7 @@
           },
           {
             "q": "Tệp của tôi có an toàn và riêng tư không?",
-            "a": "Tệp của bạn được gửi qua kết nối được mã hóa (SSL) và được xử lý tự động mà không có ai xem xét. Các tệp đã tải lên được tự động xóa khỏi máy chủ của chúng tôi trong vòng vài giờ."
+            "a": "Có. Tệp đến khoảng 4 MB được gửi qua kết nối mã hóa (SSL), được xử lý tự động và không được lưu giữ sau đó. Tệp lớn hơn được xử lý ngay trong trình duyệt của bạn và không bao giờ được tải lên. Không ai xem tệp của bạn."
           },
           {
             "q": "Có giới hạn kích thước tệp không?",
@@ -3915,7 +3917,7 @@
           },
           {
             "title": "Tải xuống",
-            "text": "Tệp PDF nhỏ hơn của bạn sẽ sẵn sàng tải xuống ngay lập tức. Sau khi tải xuống hoàn tất, mọi tệp còn lại bạn đã tải lên sẽ bị xóa khỏi máy chủ của chúng tôi."
+            "text": "Tệp PDF nhỏ hơn của bạn sẽ sẵn sàng tải xuống ngay lập tức. Chúng tôi không giữ bản sao tệp của bạn."
           }
         ]
       },
@@ -3935,8 +3937,8 @@
             "text": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
           },
           {
-            "title": "Tệp của bạn được xóa",
-            "text": "Các tệp đã tải lên được mã hóa khi truyền và tự động xóa khỏi máy chủ của chúng tôi trong vài giờ."
+            "title": "Tệp của bạn không bị lưu giữ",
+            "text": "Tệp đến khoảng 4 MB được xử lý trong bộ nhớ máy chủ của chúng tôi và không được lưu giữ sau đó. Tệp lớn hơn được xử lý ngay trong trình duyệt của bạn và không bao giờ được tải lên."
           }
         ]
       },
@@ -3965,7 +3967,7 @@
           },
           {
             "q": "Tệp của tôi có an toàn và riêng tư không?",
-            "a": "Tệp của bạn được gửi qua kết nối được mã hóa (SSL) và được xử lý tự động mà không có ai xem xét. Các tệp đã tải lên được tự động xóa khỏi máy chủ của chúng tôi trong vòng vài giờ."
+            "a": "Có. Tệp đến khoảng 4 MB được gửi qua kết nối mã hóa (SSL), được xử lý tự động và không được lưu giữ sau đó. Tệp lớn hơn được xử lý ngay trong trình duyệt của bạn và không bao giờ được tải lên. Không ai xem tệp của bạn."
           },
           {
             "q": "Có giới hạn kích thước tệp không?",
@@ -4009,7 +4011,7 @@
           },
           {
             "title": "Tải xuống",
-            "text": "Tệp PDF nhỏ hơn của bạn sẽ sẵn sàng tải xuống ngay lập tức. Sau khi tải xuống hoàn tất, mọi tệp còn lại bạn đã tải lên sẽ bị xóa khỏi máy chủ của chúng tôi."
+            "text": "Tệp PDF nhỏ hơn của bạn sẽ sẵn sàng tải xuống ngay lập tức. Chúng tôi không giữ bản sao tệp của bạn."
           }
         ]
       },
@@ -4029,8 +4031,8 @@
             "text": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
           },
           {
-            "title": "Tệp của bạn được xóa",
-            "text": "Các tệp đã tải lên được mã hóa khi truyền và tự động xóa khỏi máy chủ của chúng tôi trong vài giờ."
+            "title": "Tệp của bạn không bị lưu giữ",
+            "text": "Tệp đến khoảng 4 MB được xử lý trong bộ nhớ máy chủ của chúng tôi và không được lưu giữ sau đó. Tệp lớn hơn được xử lý ngay trong trình duyệt của bạn và không bao giờ được tải lên."
           }
         ]
       },
@@ -4059,7 +4061,7 @@
           },
           {
             "q": "Tệp của tôi có an toàn và riêng tư không?",
-            "a": "Tệp của bạn được gửi qua kết nối được mã hóa (SSL) và được xử lý tự động mà không có ai xem xét. Các tệp đã tải lên được tự động xóa khỏi máy chủ của chúng tôi trong vòng vài giờ."
+            "a": "Có. Tệp đến khoảng 4 MB được gửi qua kết nối mã hóa (SSL), được xử lý tự động và không được lưu giữ sau đó. Tệp lớn hơn được xử lý ngay trong trình duyệt của bạn và không bao giờ được tải lên. Không ai xem tệp của bạn."
           },
           {
             "q": "Có giới hạn kích thước tệp không?",
@@ -4103,7 +4105,7 @@
           },
           {
             "title": "Tải xuống",
-            "text": "Tệp PDF nhỏ hơn của bạn sẽ sẵn sàng tải xuống ngay lập tức. Sau khi tải xuống hoàn tất, mọi tệp còn lại bạn đã tải lên sẽ bị xóa khỏi máy chủ của chúng tôi."
+            "text": "Tệp PDF nhỏ hơn của bạn sẽ sẵn sàng tải xuống ngay lập tức. Chúng tôi không giữ bản sao tệp của bạn."
           }
         ]
       },
@@ -4123,8 +4125,8 @@
             "text": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
           },
           {
-            "title": "Tệp của bạn được xóa",
-            "text": "Các tệp đã tải lên được mã hóa khi truyền và tự động xóa khỏi máy chủ của chúng tôi trong vài giờ."
+            "title": "Tệp của bạn không bị lưu giữ",
+            "text": "Tệp đến khoảng 4 MB được xử lý trong bộ nhớ máy chủ của chúng tôi và không được lưu giữ sau đó. Tệp lớn hơn được xử lý ngay trong trình duyệt của bạn và không bao giờ được tải lên."
           }
         ]
       },
@@ -4153,7 +4155,7 @@
           },
           {
             "q": "Tệp của tôi có an toàn và riêng tư không?",
-            "a": "Tệp của bạn được gửi qua kết nối được mã hóa (SSL) và được xử lý tự động mà không có ai xem xét. Các tệp đã tải lên được tự động xóa khỏi máy chủ của chúng tôi trong vòng vài giờ."
+            "a": "Có. Tệp đến khoảng 4 MB được gửi qua kết nối mã hóa (SSL), được xử lý tự động và không được lưu giữ sau đó. Tệp lớn hơn được xử lý ngay trong trình duyệt của bạn và không bao giờ được tải lên. Không ai xem tệp của bạn."
           },
           {
             "q": "Có giới hạn kích thước tệp không?",
@@ -4197,7 +4199,7 @@
           },
           {
             "title": "Tải xuống",
-            "text": "Tệp PDF nhỏ hơn của bạn sẽ sẵn sàng tải xuống ngay lập tức. Sau khi tải xuống hoàn tất, mọi tệp còn lại bạn đã tải lên sẽ bị xóa khỏi máy chủ của chúng tôi."
+            "text": "Tệp PDF nhỏ hơn của bạn sẽ sẵn sàng tải xuống ngay lập tức. Chúng tôi không giữ bản sao tệp của bạn."
           }
         ]
       },
@@ -4217,8 +4219,8 @@
             "text": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
           },
           {
-            "title": "Tệp của bạn được xóa",
-            "text": "Các tệp đã tải lên được mã hóa khi truyền và tự động xóa khỏi máy chủ của chúng tôi trong vài giờ."
+            "title": "Tệp của bạn không bị lưu giữ",
+            "text": "Tệp đến khoảng 4 MB được xử lý trong bộ nhớ máy chủ của chúng tôi và không được lưu giữ sau đó. Tệp lớn hơn được xử lý ngay trong trình duyệt của bạn và không bao giờ được tải lên."
           }
         ]
       },
@@ -4247,7 +4249,7 @@
           },
           {
             "q": "Tệp của tôi có an toàn và riêng tư không?",
-            "a": "Tệp của bạn được gửi qua kết nối được mã hóa (SSL) và được xử lý tự động mà không có ai xem xét. Các tệp đã tải lên được tự động xóa khỏi máy chủ của chúng tôi trong vòng vài giờ."
+            "a": "Có. Tệp đến khoảng 4 MB được gửi qua kết nối mã hóa (SSL), được xử lý tự động và không được lưu giữ sau đó. Tệp lớn hơn được xử lý ngay trong trình duyệt của bạn và không bao giờ được tải lên. Không ai xem tệp của bạn."
           },
           {
             "q": "Có giới hạn kích thước tệp không?",
@@ -4291,7 +4293,7 @@
           },
           {
             "title": "Tải xuống",
-            "text": "Tệp PDF nhỏ hơn của bạn sẽ sẵn sàng tải xuống ngay lập tức. Sau khi tải xuống hoàn tất, mọi tệp còn lại bạn đã tải lên sẽ bị xóa khỏi máy chủ của chúng tôi."
+            "text": "Tệp PDF nhỏ hơn của bạn sẽ sẵn sàng tải xuống ngay lập tức. Chúng tôi không giữ bản sao tệp của bạn."
           }
         ]
       },
@@ -4311,8 +4313,8 @@
             "text": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
           },
           {
-            "title": "Tệp của bạn được xóa",
-            "text": "Các tệp đã tải lên được mã hóa khi truyền và tự động xóa khỏi máy chủ của chúng tôi trong vài giờ."
+            "title": "Tệp của bạn không bị lưu giữ",
+            "text": "Tệp đến khoảng 4 MB được xử lý trong bộ nhớ máy chủ của chúng tôi và không được lưu giữ sau đó. Tệp lớn hơn được xử lý ngay trong trình duyệt của bạn và không bao giờ được tải lên."
           }
         ]
       },
@@ -4341,7 +4343,7 @@
           },
           {
             "q": "Tệp của tôi có an toàn và riêng tư không?",
-            "a": "Tệp của bạn được gửi qua kết nối được mã hóa (SSL) và được xử lý tự động mà không có ai xem xét. Các tệp đã tải lên được tự động xóa khỏi máy chủ của chúng tôi trong vòng vài giờ."
+            "a": "Có. Tệp đến khoảng 4 MB được gửi qua kết nối mã hóa (SSL), được xử lý tự động và không được lưu giữ sau đó. Tệp lớn hơn được xử lý ngay trong trình duyệt của bạn và không bao giờ được tải lên. Không ai xem tệp của bạn."
           },
           {
             "q": "Có giới hạn kích thước tệp không?",
@@ -4385,7 +4387,7 @@
           },
           {
             "title": "Tải xuống",
-            "text": "Tệp PDF nhỏ hơn của bạn sẽ sẵn sàng tải xuống ngay lập tức. Sau khi tải xuống hoàn tất, mọi tệp còn lại bạn đã tải lên sẽ bị xóa khỏi máy chủ của chúng tôi."
+            "text": "Tệp PDF nhỏ hơn của bạn sẽ sẵn sàng tải xuống ngay lập tức. Chúng tôi không giữ bản sao tệp của bạn."
           }
         ]
       },
@@ -4405,8 +4407,8 @@
             "text": "Mỗi tệp có thể lên tới 20 MB. Khi gộp nhiều PDF, tổng dung lượng gộp có thể lên tới 40 MB."
           },
           {
-            "title": "Tệp của bạn được xóa",
-            "text": "Các tệp đã tải lên được mã hóa khi truyền và tự động xóa khỏi máy chủ của chúng tôi trong vài giờ."
+            "title": "Tệp của bạn không bị lưu giữ",
+            "text": "Tệp đến khoảng 4 MB được xử lý trong bộ nhớ máy chủ của chúng tôi và không được lưu giữ sau đó. Tệp lớn hơn được xử lý ngay trong trình duyệt của bạn và không bao giờ được tải lên."
           }
         ]
       },
@@ -4435,7 +4437,7 @@
           },
           {
             "q": "Tệp của tôi có an toàn và riêng tư không?",
-            "a": "Tệp của bạn được gửi qua kết nối được mã hóa (SSL) và được xử lý tự động mà không có ai xem xét. Các tệp đã tải lên được tự động xóa khỏi máy chủ của chúng tôi trong vòng vài giờ."
+            "a": "Có. Tệp đến khoảng 4 MB được gửi qua kết nối mã hóa (SSL), được xử lý tự động và không được lưu giữ sau đó. Tệp lớn hơn được xử lý ngay trong trình duyệt của bạn và không bao giờ được tải lên. Không ai xem tệp của bạn."
           },
           {
             "q": "Có giới hạn kích thước tệp không?",
@@ -4447,6 +4449,214 @@
           }
         ]
       }
+    },
+    "privacy": {
+      "slug": "privacy",
+      "title": "Chính sách quyền riêng tư — PDFConvertMe",
+      "metaDescription": "Cách PDFConvertMe xử lý tệp, cookie, số liệu phân tích và quảng cáo, cùng các lựa chọn của bạn.",
+      "h1": "Chính sách quyền riêng tư",
+      "lastUpdatedLabel": "Cập nhật lần cuối",
+      "sections": [
+        {
+          "heading": "1. Giới thiệu",
+          "body": [
+            "Chính sách quyền riêng tư này giải thích cách chúng tôi thu thập, sử dụng và bảo vệ thông tin cá nhân của bạn khi bạn dùng trang web này và các dịch vụ chuyển đổi tệp của nó (\"Dịch vụ\"). Chúng tôi cam kết bảo vệ quyền riêng tư và xử lý dữ liệu của bạn một cách có trách nhiệm."
+          ]
+        },
+        {
+          "heading": "2. Chúng tôi là ai",
+          "body": [
+            "Dịch vụ do XYZ Lab Pte. Ltd. (xyzlab.com), bên kiểm soát dữ liệu, vận hành, có trụ sở đăng ký tại 160 Robinson Road, #14-04, Singapore Business Federation Center, Singapore 068914."
+          ]
+        },
+        {
+          "heading": "3. Thông tin chúng tôi thu thập",
+          "body": [
+            "<strong>Tệp bạn chuyển đổi.</strong> Các tệp bạn chọn, tên tệp và những gì bạn nhập trong công cụ, chẳng hạn mật khẩu, số trang hoặc nội dung hình mờ.",
+            "<strong>Thông tin kỹ thuật.</strong> Nhà cung cấp lưu trữ của chúng tôi tự động nhận thông tin yêu cầu thông thường như địa chỉ IP, loại trình duyệt, trang hoặc địa chỉ được yêu cầu và thời điểm yêu cầu. Nếu bạn nhập số trang hoặc nội dung hình mờ, chúng có thể nằm trong địa chỉ được yêu cầu. Mật khẩu thì không.",
+            "<strong>Thông tin sử dụng.</strong> Chúng tôi dùng Google Tag Manager và Google Analytics để hiểu cách Dịch vụ được sử dụng, ví dụ công cụ nào được mở, loại và dung lượng tệp, và kết quả có được tải về hay không. Chúng tôi không gửi nội dung hoặc tên tệp của bạn cho Google.",
+            "<strong>Thông tin quảng cáo.</strong> Google và các đối tác thu thập thông tin để hiển thị và đo lường quảng cáo. Xem mục 7.",
+            "Bạn không cần tài khoản, và chúng tôi không hỏi tên hay địa chỉ email để bạn dùng các công cụ."
+          ]
+        },
+        {
+          "heading": "4. Cách chúng tôi sử dụng thông tin",
+          "body": [
+            "Chúng tôi chỉ dùng tệp của bạn để thực hiện tác vụ bạn yêu cầu. Chúng tôi không dùng tệp cho quảng cáo, phân tích hay huấn luyện trí tuệ nhân tạo. Chúng tôi dùng thông tin kỹ thuật và thông tin sử dụng để vận hành, bảo vệ và cải thiện Dịch vụ, cũng như tuân thủ nghĩa vụ pháp lý. Quảng cáo chi trả cho Dịch vụ để Dịch vụ luôn miễn phí.",
+            "Nếu bạn ở Khu vực Kinh tế Châu Âu, Vương quốc Anh hoặc Thụy Sĩ, chúng tôi dựa trên các cơ sở pháp lý sau: cung cấp dịch vụ bạn yêu cầu, đối với tệp của bạn; lợi ích hợp pháp của chúng tôi trong việc duy trì trang web an toàn và hoạt động tốt, đối với thông tin kỹ thuật; và sự đồng ý của bạn, đối với cookie phân tích và quảng cáo."
+          ]
+        },
+        {
+          "heading": "5. Xử lý và lưu giữ tệp",
+          "body": [
+            "<strong>Tệp nhỏ</strong> (đến khoảng 4 MB) được gửi tới máy chủ của chúng tôi qua kết nối mã hóa. Tệp chỉ nằm trong bộ nhớ khi đang được xử lý và không được lưu vào kho lưu trữ của chúng tôi. Sau khi kết quả được gửi lại cho bạn, chúng tôi không giữ tệp lẫn kết quả.",
+            "<strong>Tệp lớn</strong> được xử lý ngay trong trình duyệt của bạn và không được tải lên máy chủ của chúng tôi.",
+            "<strong>Tệp chọn ở trang chủ</strong> được giữ tạm trong bộ nhớ của trình duyệt, trên thiết bị của bạn, để công cụ bạn chọn có thể mở. Bản sao bị xóa khi công cụ mở ra. Nếu bạn không mở công cụ nào, bản sao vẫn ở trên thiết bị cho đến khi bạn chọn tệp khác hoặc xóa dữ liệu trình duyệt.",
+            "Việc xử lý diễn ra tự động. Nhân viên của chúng tôi không xem tệp của bạn."
+          ]
+        },
+        {
+          "heading": "6. Cookie và công nghệ tương tự",
+          "body": [
+            "Các công cụ của chúng tôi không cần cookie để hoạt động. Trên trang web này, cookie và công nghệ tương tự được dùng cho:",
+            [
+              "<strong>Phân tích:</strong> cookie của Google Analytics giúp chúng tôi đếm lượt truy cập và biết công cụ nào được sử dụng.",
+              "<strong>Quảng cáo:</strong> Google và các đối tác dùng cookie để hiển thị quảng cáo, giới hạn số lần bạn nhìn thấy, đo lường và ngăn chặn gian lận."
+            ],
+            "Nếu bạn ở Khu vực Kinh tế Châu Âu, Vương quốc Anh hoặc Thụy Sĩ, các cookie này chỉ được dùng khi bạn đã đồng ý. Nếu đã đồng ý, bạn có thể thay đổi hoặc rút lại lựa chọn bất cứ lúc nào qua liên kết cài đặt quyền riêng tư và cookie trên trang web này.",
+            "Bạn cũng có thể chặn hoặc xóa cookie trong cài đặt trình duyệt. Các công cụ vẫn hoạt động bình thường."
+          ]
+        },
+        {
+          "heading": "7. Quảng cáo",
+          "body": [
+            "Chúng tôi hiển thị quảng cáo qua Google AdSense. Các nhà cung cấp bên thứ ba, bao gồm Google, dùng cookie để phân phối quảng cáo dựa trên những lần bạn truy cập trang web này hoặc các trang web khác trước đây. Cookie quảng cáo cho phép Google và các đối tác phân phối quảng cáo dựa trên việc bạn truy cập trang này và các trang khác trên Internet.",
+            "Bạn có thể tắt quảng cáo được cá nhân hóa của Google trong <a href=\"https://adssettings.google.com\" target=\"_blank\" rel=\"noopener\">Cài đặt quảng cáo của Google</a>. Bạn có thể từ chối quảng cáo được cá nhân hóa của một số nhà cung cấp khác tại <a href=\"https://www.aboutads.info/choices\" target=\"_blank\" rel=\"noopener\">aboutads.info</a> hoặc, ở châu Âu, tại <a href=\"https://www.youronlinechoices.eu\" target=\"_blank\" rel=\"noopener\">youronlinechoices.eu</a>. Bạn vẫn thấy quảng cáo, nhưng chúng sẽ ít phù hợp với bạn hơn.",
+            "Tìm hiểu thêm về <a href=\"https://policies.google.com/technologies/partner-sites\" target=\"_blank\" rel=\"noopener\">cách Google dùng thông tin từ các trang web sử dụng dịch vụ của mình</a>."
+          ]
+        },
+        {
+          "heading": "8. Bảo mật dữ liệu",
+          "body": [
+            "Chúng tôi áp dụng các biện pháp bảo mật theo tiêu chuẩn ngành, bao gồm mã hóa SSL/TLS, để bảo vệ dữ liệu của bạn khi truyền. Tuy nhiên, không phương thức truyền hay lưu trữ nào an toàn tuyệt đối và chúng tôi không thể đảm bảo an toàn hoàn toàn."
+          ]
+        },
+        {
+          "heading": "9. Chia sẻ thông tin của bạn",
+          "body": [
+            "Chúng tôi không bán hoặc cho thuê tệp hay nội dung tệp của bạn và không chia sẻ chúng với nhà quảng cáo. Chúng tôi chỉ chia sẻ thông tin với:",
+            [
+              "<strong>Vercel</strong>, đơn vị lưu trữ trang web và chạy các công cụ trên máy chủ;",
+              "<strong>Google</strong>, đơn vị cung cấp phân tích và quảng cáo, như mô tả ở các mục 3, 6 và 7;",
+              "cơ quan chức năng, khi pháp luật yêu cầu."
+            ],
+            "Theo một số luật, bao gồm luật của một số bang tại Hoa Kỳ, việc cho phép đối tác quảng cáo dùng cookie có thể bị coi là \"bán\" hoặc \"chia sẻ\" thông tin cá nhân. Bạn có thể từ chối bằng các lựa chọn ở mục 6 và 7."
+          ]
+        },
+        {
+          "heading": "10. Chuyển dữ liệu quốc tế",
+          "body": [
+            "Chúng tôi đặt trụ sở tại Singapore. Các nhà cung cấp lưu trữ, phân tích và quảng cáo của chúng tôi có thể xử lý thông tin tại Hoa Kỳ và các quốc gia khác. Khi chuyển dữ liệu ra quốc tế, chúng tôi thực hiện các biện pháp để dữ liệu được bảo vệ theo luật bảo vệ dữ liệu hiện hành."
+          ]
+        },
+        {
+          "heading": "11. Thời gian lưu giữ thông tin",
+          "body": [
+            [
+              "<strong>Tệp của bạn:</strong> không được giữ sau khi xử lý, như mô tả ở mục 5.",
+              "<strong>Nhật ký lưu trữ web:</strong> được giữ trong thời gian ngắn do nhà cung cấp lưu trữ quy định.",
+              "<strong>Thông tin phân tích:</strong> được giữ không quá 14 tháng.",
+              "<strong>Cookie quảng cáo:</strong> được giữ trong thời hạn do Google và các đối tác quy định."
+            ]
+          ]
+        },
+        {
+          "heading": "12. Quyền của bạn",
+          "body": [
+            "Tùy nơi bạn ở, bạn có thể có quyền truy cập, chỉnh sửa hoặc xóa thông tin cá nhân, phản đối hoặc hạn chế một số hoạt động xử lý, nhận bản sao thông tin và rút lại sự đồng ý bất cứ lúc nào. Bạn cũng có thể khiếu nại với cơ quan bảo vệ dữ liệu tại địa phương. Để thực hiện các quyền này, hãy liên hệ với chúng tôi theo thông tin bên dưới.",
+            "Vì không lưu giữ tệp của bạn, chúng tôi không thể khôi phục hoặc trả lại tệp sau khi xử lý."
+          ]
+        },
+        {
+          "heading": "13. Quyền riêng tư của trẻ em",
+          "body": [
+            "Dịch vụ không dành cho trẻ em dưới 13 tuổi và chúng tôi không cố ý thu thập thông tin cá nhân của trẻ em. Nếu bạn cho rằng một trẻ em đã cung cấp thông tin cá nhân cho chúng tôi, hãy liên hệ để chúng tôi xóa thông tin đó."
+          ]
+        },
+        {
+          "heading": "14. Thay đổi chính sách này",
+          "body": [
+            "Đôi khi chúng tôi có thể cập nhật Chính sách quyền riêng tư này. Mọi thay đổi sẽ được đăng trên trang này kèm ngày hiệu lực mới."
+          ]
+        },
+        {
+          "heading": "15. Liên hệ",
+          "body": [
+            "Nếu có câu hỏi về Chính sách quyền riêng tư này hoặc cách chúng tôi xử lý dữ liệu, hãy liên hệ XYZ Lab Pte. Ltd., 160 Robinson Road, #14-04, Singapore Business Federation Center, Singapore 068914, hoặc gửi email tới hello@xyzlab.com."
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "slug": "terms",
+      "title": "Điều khoản và điều kiện — PDFConvertMe",
+      "metaDescription": "Điều khoản sử dụng các công cụ PDF trực tuyến miễn phí của PDFConvertMe, do XYZ Lab Pte. Ltd. tại Singapore vận hành.",
+      "h1": "Điều khoản và điều kiện",
+      "lastUpdatedLabel": "Cập nhật lần cuối",
+      "sections": [
+        {
+          "heading": "1. Chấp nhận điều khoản",
+          "body": [
+            "Các Điều khoản và điều kiện này (\"Điều khoản\") điều chỉnh việc truy cập và sử dụng trang web này cùng các dịch vụ chuyển đổi tệp (\"Dịch vụ\"). Khi sử dụng Dịch vụ, bạn đồng ý với Điều khoản. Nếu không đồng ý với bất kỳ phần nào, vui lòng không sử dụng Dịch vụ."
+          ]
+        },
+        {
+          "heading": "2. Về chúng tôi",
+          "body": [
+            "Dịch vụ thuộc sở hữu và do XYZ Lab Pte. Ltd. (xyzlab.com) vận hành, địa chỉ: 160 Robinson Road, #14-04, Singapore Business Federation Center, Singapore 068914 (\"chúng tôi\")."
+          ]
+        },
+        {
+          "heading": "3. Sử dụng Dịch vụ",
+          "body": [
+            "Dịch vụ cho phép bạn chuyển đổi, chỉnh sửa, nén, bảo vệ và mở khóa tệp PDF cùng các tệp liên quan. Dịch vụ được cung cấp miễn phí. Bạn chịu trách nhiệm bảo đảm mình có quyền hợp pháp để xử lý các tệp đã gửi."
+          ]
+        },
+        {
+          "heading": "4. Sử dụng được chấp nhận",
+          "body": [
+            "Bạn đồng ý không dùng Dịch vụ cho mục đích trái pháp luật và không xử lý tệp xâm phạm quyền của người khác, chứa phần mềm độc hại hoặc vi phạm pháp luật hiện hành. Bạn không được tìm cách làm gián đoạn, gây quá tải hoặc truy cập trái phép vào Dịch vụ hay hệ thống của Dịch vụ."
+          ]
+        },
+        {
+          "heading": "5. Tệp và nội dung của bạn",
+          "body": [
+            "Bạn giữ mọi quyền đối với tệp của mình. Chúng tôi không đòi quyền sở hữu và chỉ xử lý tệp để thực hiện tác vụ bạn yêu cầu. Chúng tôi không lưu giữ tệp hay kết quả sau khi xử lý, như mô tả trong Chính sách quyền riêng tư."
+          ]
+        },
+        {
+          "heading": "6. Sở hữu trí tuệ",
+          "body": [
+            "Mọi phần mềm, thiết kế, văn bản, đồ họa và tài liệu khác thuộc Dịch vụ, trừ tệp của bạn, thuộc sở hữu của XYZ Lab Pte. Ltd. hoặc được cấp phép cho công ty này và được luật sở hữu trí tuệ bảo vệ. Bạn không được sao chép, sửa đổi hoặc phân phối nếu không có sự đồng ý trước bằng văn bản của chúng tôi."
+          ]
+        },
+        {
+          "heading": "7. Từ chối bảo đảm",
+          "body": [
+            "Dịch vụ được cung cấp \"nguyên trạng\" và \"theo khả năng sẵn có\", không kèm bất kỳ bảo đảm nào, dù rõ ràng hay ngụ ý. Chúng tôi không bảo đảm Dịch vụ không gián đoạn hoặc không có lỗi, hay kết quả chính xác hoặc phù hợp cho một mục đích cụ thể. Hãy giữ tệp gốc và kiểm tra kết quả."
+          ]
+        },
+        {
+          "heading": "8. Giới hạn trách nhiệm",
+          "body": [
+            "Trong phạm vi tối đa pháp luật cho phép, XYZ Lab Pte. Ltd. không chịu trách nhiệm về thiệt hại gián tiếp, ngẫu nhiên, đặc biệt hoặc hệ quả, cũng như mất dữ liệu, lợi nhuận hay hoạt động kinh doanh phát sinh từ việc bạn sử dụng Dịch vụ."
+          ]
+        },
+        {
+          "heading": "9. Quyền riêng tư",
+          "body": [
+            "Chính sách quyền riêng tư giải thích cách chúng tôi thu thập, sử dụng và bảo vệ thông tin của bạn."
+          ]
+        },
+        {
+          "heading": "10. Thay đổi Điều khoản",
+          "body": [
+            "Đôi khi chúng tôi có thể cập nhật Điều khoản. Thay đổi được đăng trên trang này kèm ngày mới. Nếu tiếp tục dùng Dịch vụ sau khi thay đổi có hiệu lực, bạn chấp nhận Điều khoản đã sửa đổi."
+          ]
+        },
+        {
+          "heading": "11. Luật áp dụng",
+          "body": [
+            "Điều khoản này chịu sự điều chỉnh của pháp luật Singapore và tòa án Singapore có thẩm quyền riêng biệt. Điều này không làm mất các quyền mà luật bảo vệ người tiêu dùng ở quốc gia của bạn dành cho bạn. Nếu bản dịch khác với bản tiếng Anh, bản tiếng Anh được áp dụng."
+          ]
+        },
+        {
+          "heading": "12. Liên hệ",
+          "body": [
+            "Nếu có câu hỏi về Điều khoản này, hãy liên hệ XYZ Lab Pte. Ltd., 160 Robinson Road, #14-04, Singapore Business Federation Center, Singapore 068914, hoặc gửi email tới hello@xyzlab.com."
+          ]
+        }
+      ]
     }
   }
 }

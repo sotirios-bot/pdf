@@ -49,12 +49,14 @@
     "privacy": "Política de Privacidade",
     "terms": "Termos e Condições",
     "sitemap": "Mapa do site",
-    "toolsHeading": "Ferramentas"
+    "toolsHeading": "Ferramentas",
+    "property": "Um projeto da {x}",
+    "madeIn": "Feito com ❤️ em Singapura"
   },
   "common": {
     "languageLabel": "Idioma",
     "relatedTools": "Ferramentas relacionadas",
-    "trustNote": "🔒 Os arquivos {type} são processados por SSL e excluídos em poucas horas — sem cadastro",
+    "trustNote": "🔒 Os arquivos {type} trafegam por conexão criptografada e não são guardados — sem cadastro",
     "convertAnother": "Converter outro",
     "errors": {
       "locked": "Este PDF está protegido por senha. Remova-a primeiro com Desbloquear PDF.",
@@ -308,7 +310,7 @@
           },
           {
             "title": "Baixe o resultado",
-            "text": "Seu novo arquivo fica pronto em segundos. Os arquivos enviados são criptografados em trânsito e removidos automaticamente dos nossos servidores em algumas horas."
+            "text": "Seu novo arquivo fica pronto em segundos, e não guardamos cópia de nada do que você converte."
           }
         ]
       },
@@ -317,7 +319,7 @@
         "items": [
           {
             "title": "Privado e seguro",
-            "text": "Cada envio trafega por uma conexão criptografada (SSL) e é removido automaticamente em algumas horas. Ninguém revisa seus arquivos."
+            "text": "Os arquivos são processados automaticamente por uma conexão criptografada (SSL) e não são guardados depois. Ninguém os vê."
           },
           {
             "title": "Rápido e preciso",
@@ -350,7 +352,7 @@
           },
           {
             "q": "Meus arquivos são seguros e privados?",
-            "a": "Seu arquivo é enviado por uma conexão criptografada (SSL) e processado automaticamente sem que ninguém o revise. Os arquivos enviados são excluídos dos nossos servidores automaticamente em poucas horas."
+            "a": "Sim. Arquivos de até cerca de 4 MB são enviados por uma conexão criptografada (SSL), processados automaticamente e não são guardados depois. Arquivos maiores são processados no seu próprio navegador e nunca são enviados. Ninguém vê seus arquivos."
           },
           {
             "q": "Preciso instalar algo ou me cadastrar?",
@@ -393,7 +395,7 @@
         "errorTooLarge": "Esse arquivo é muito grande. O tamanho máximo é 20 MB."
       },
       "howTo": {
-        "heading": "Como converter arquivos de e para PDF grátis",
+        "heading": "Como converter um PDF para Excel grátis",
         "steps": [
           {
             "title": "Envie o arquivo",
@@ -405,7 +407,7 @@
           },
           {
             "title": "Baixe",
-            "text": "Seu novo documento do Excel estará pronto para baixar imediatamente. Após a conclusão do download, os arquivos que você enviou serão removidos do nosso servidor."
+            "text": "Seu novo documento do Excel estará pronto para baixar imediatamente. Não guardamos cópia dos seus arquivos."
           }
         ]
       },
@@ -426,7 +428,7 @@
           },
           {
             "q": "Meus arquivos são seguros e privados?",
-            "a": "Seu arquivo é enviado por uma conexão criptografada (SSL) e processado automaticamente sem que ninguém o revise. Os arquivos enviados são excluídos dos nossos servidores automaticamente em poucas horas."
+            "a": "Sim. Arquivos de até cerca de 4 MB são enviados por uma conexão criptografada (SSL), processados automaticamente e não são guardados depois. Arquivos maiores são processados no seu próprio navegador e nunca são enviados. Ninguém vê seus arquivos."
           },
           {
             "q": "Posso converter um PDF digitalizado?",
@@ -468,7 +470,7 @@
         "items": [
           {
             "title": "Privado e seguro",
-            "text": "Cada envio trafega por uma conexão criptografada (SSL) e é removido automaticamente em algumas horas. Ninguém revisa seus arquivos."
+            "text": "Os arquivos são processados automaticamente por uma conexão criptografada (SSL) e não são guardados depois. Ninguém os vê."
           },
           {
             "title": "Rápido e preciso",
@@ -525,8 +527,8 @@
             "text": "Cada arquivo pode ter até 20 MB. Ao juntar vários PDFs, o total combinado pode chegar a 40 MB."
           },
           {
-            "title": "Seus arquivos são excluídos",
-            "text": "Os arquivos enviados são criptografados em trânsito e removidos automaticamente dos nossos servidores em algumas horas."
+            "title": "Seus arquivos não são guardados",
+            "text": "Arquivos de até cerca de 4 MB são processados na memória do nosso servidor e não são guardados depois. Arquivos maiores são processados no seu próprio navegador e nunca são enviados."
           }
         ]
       }
@@ -561,7 +563,7 @@
           },
           {
             "title": "Baixe",
-            "text": "Seu novo documento do Word estará pronto para baixar imediatamente. Após a conclusão do download, os arquivos que você enviou serão removidos do nosso servidor."
+            "text": "Seu novo documento do Word estará pronto para baixar imediatamente. Não guardamos cópia dos seus arquivos."
           }
         ]
       },
@@ -582,7 +584,7 @@
           },
           {
             "q": "Meus arquivos são seguros e privados?",
-            "a": "Seu arquivo é enviado por uma conexão criptografada (SSL) e processado automaticamente sem que ninguém o revise. Os arquivos enviados são excluídos dos nossos servidores automaticamente em poucas horas."
+            "a": "Sim. Arquivos de até cerca de 4 MB são enviados por uma conexão criptografada (SSL), processados automaticamente e não são guardados depois. Arquivos maiores são processados no seu próprio navegador e nunca são enviados. Ninguém vê seus arquivos."
           },
           {
             "q": "Posso converter um PDF digitalizado?",
@@ -620,7 +622,7 @@
         "items": [
           {
             "title": "Privado e seguro",
-            "text": "Cada envio trafega por uma conexão criptografada (SSL) e é removido automaticamente em algumas horas. Ninguém revisa seus arquivos."
+            "text": "Os arquivos são processados automaticamente por uma conexão criptografada (SSL) e não são guardados depois. Ninguém os vê."
           },
           {
             "title": "Rápido e preciso",
@@ -681,8 +683,8 @@
             "text": "Cada arquivo pode ter até 20 MB. Ao juntar vários PDFs, o total combinado pode chegar a 40 MB."
           },
           {
-            "title": "Seus arquivos são excluídos",
-            "text": "Os arquivos enviados são criptografados em trânsito e removidos automaticamente dos nossos servidores em algumas horas."
+            "title": "Seus arquivos não são guardados",
+            "text": "Arquivos de até cerca de 4 MB são processados na memória do nosso servidor e não são guardados depois. Arquivos maiores são processados no seu próprio navegador e nunca são enviados."
           }
         ]
       }
@@ -717,7 +719,7 @@
           },
           {
             "title": "Baixe",
-            "text": "Sua nova apresentação do PowerPoint estará pronta para baixar imediatamente. Após a conclusão do download, os arquivos que você enviou serão removidos do nosso servidor."
+            "text": "Sua nova apresentação do PowerPoint estará pronta para baixar imediatamente. Não guardamos cópia dos seus arquivos."
           }
         ]
       },
@@ -738,7 +740,7 @@
           },
           {
             "q": "Meus arquivos são seguros e privados?",
-            "a": "Seu arquivo é enviado por uma conexão criptografada (SSL) e processado automaticamente sem que ninguém o revise. Os arquivos enviados são excluídos dos nossos servidores automaticamente em poucas horas."
+            "a": "Sim. Arquivos de até cerca de 4 MB são enviados por uma conexão criptografada (SSL), processados automaticamente e não são guardados depois. Arquivos maiores são processados no seu próprio navegador e nunca são enviados. Ninguém vê seus arquivos."
           },
           {
             "q": "Posso converter um PDF digitalizado?",
@@ -776,7 +778,7 @@
         "items": [
           {
             "title": "Privado e seguro",
-            "text": "Cada envio trafega por uma conexão criptografada (SSL) e é removido automaticamente em algumas horas. Ninguém revisa seus arquivos."
+            "text": "Os arquivos são processados automaticamente por uma conexão criptografada (SSL) e não são guardados depois. Ninguém os vê."
           },
           {
             "title": "Rápido e preciso",
@@ -837,8 +839,8 @@
             "text": "Cada arquivo pode ter até 20 MB. Ao juntar vários PDFs, o total combinado pode chegar a 40 MB."
           },
           {
-            "title": "Seus arquivos são excluídos",
-            "text": "Os arquivos enviados são criptografados em trânsito e removidos automaticamente dos nossos servidores em algumas horas."
+            "title": "Seus arquivos não são guardados",
+            "text": "Arquivos de até cerca de 4 MB são processados na memória do nosso servidor e não são guardados depois. Arquivos maiores são processados no seu próprio navegador e nunca são enviados."
           }
         ]
       }
@@ -873,7 +875,7 @@
           },
           {
             "title": "Baixe",
-            "text": "Seu novo PDF estará pronto para baixar imediatamente. Após a conclusão do download, os arquivos que você enviou serão removidos do nosso servidor."
+            "text": "Seu novo PDF estará pronto para baixar imediatamente. Não guardamos cópia dos seus arquivos."
           }
         ]
       },
@@ -894,7 +896,7 @@
           },
           {
             "q": "Meus arquivos são seguros e privados?",
-            "a": "Seu arquivo é enviado por uma conexão criptografada (SSL) e processado automaticamente sem que ninguém o revise. Os arquivos enviados são excluídos dos nossos servidores automaticamente em poucas horas."
+            "a": "Sim. Arquivos de até cerca de 4 MB são enviados por uma conexão criptografada (SSL), processados automaticamente e não são guardados depois. Arquivos maiores são processados no seu próprio navegador e nunca são enviados. Ninguém vê seus arquivos."
           },
           {
             "q": "Funciona no Windows, Mac e celular?",
@@ -928,7 +930,7 @@
         "items": [
           {
             "title": "Privado e seguro",
-            "text": "Cada envio trafega por uma conexão criptografada (SSL) e é removido automaticamente em algumas horas. Ninguém revisa seus arquivos."
+            "text": "Os arquivos são processados automaticamente por uma conexão criptografada (SSL) e não são guardados depois. Ninguém os vê."
           },
           {
             "title": "Rápido e preciso",
@@ -985,8 +987,8 @@
             "text": "Cada arquivo pode ter até 20 MB. Ao juntar vários PDFs, o total combinado pode chegar a 40 MB."
           },
           {
-            "title": "Seus arquivos são excluídos",
-            "text": "Os arquivos enviados são criptografados em trânsito e removidos automaticamente dos nossos servidores em algumas horas."
+            "title": "Seus arquivos não são guardados",
+            "text": "Arquivos de até cerca de 4 MB são processados na memória do nosso servidor e não são guardados depois. Arquivos maiores são processados no seu próprio navegador e nunca são enviados."
           }
         ]
       }
@@ -1021,7 +1023,7 @@
           },
           {
             "title": "Baixe",
-            "text": "Seu novo PDF estará pronto para baixar imediatamente. Após a conclusão do download, os arquivos que você enviou serão removidos do nosso servidor."
+            "text": "Seu novo PDF estará pronto para baixar imediatamente. Não guardamos cópia dos seus arquivos."
           }
         ]
       },
@@ -1042,7 +1044,7 @@
           },
           {
             "q": "Meus arquivos são seguros e privados?",
-            "a": "Seu arquivo é enviado por uma conexão criptografada (SSL) e processado automaticamente sem que ninguém o revise. Os arquivos enviados são excluídos dos nossos servidores automaticamente em poucas horas."
+            "a": "Sim. Arquivos de até cerca de 4 MB são enviados por uma conexão criptografada (SSL), processados automaticamente e não são guardados depois. Arquivos maiores são processados no seu próprio navegador e nunca são enviados. Ninguém vê seus arquivos."
           },
           {
             "q": "Funciona no Windows, Mac e celular?",
@@ -1076,7 +1078,7 @@
         "items": [
           {
             "title": "Privado e seguro",
-            "text": "Cada envio trafega por uma conexão criptografada (SSL) e é removido automaticamente em algumas horas. Ninguém revisa seus arquivos."
+            "text": "Os arquivos são processados automaticamente por uma conexão criptografada (SSL) e não são guardados depois. Ninguém os vê."
           },
           {
             "title": "Rápido e preciso",
@@ -1133,8 +1135,8 @@
             "text": "Cada arquivo pode ter até 20 MB. Ao juntar vários PDFs, o total combinado pode chegar a 40 MB."
           },
           {
-            "title": "Seus arquivos são excluídos",
-            "text": "Os arquivos enviados são criptografados em trânsito e removidos automaticamente dos nossos servidores em algumas horas."
+            "title": "Seus arquivos não são guardados",
+            "text": "Arquivos de até cerca de 4 MB são processados na memória do nosso servidor e não são guardados depois. Arquivos maiores são processados no seu próprio navegador e nunca são enviados."
           }
         ]
       }
@@ -1170,7 +1172,7 @@
           },
           {
             "title": "Baixe",
-            "text": "Seu PDF unido estará pronto para baixar imediatamente. Após a conclusão do download, os arquivos que você enviou serão removidos do nosso servidor."
+            "text": "Seu PDF unido estará pronto para baixar imediatamente. Não guardamos cópia dos seus arquivos."
           }
         ]
       },
@@ -1191,7 +1193,7 @@
           },
           {
             "q": "Meus arquivos são seguros e privados?",
-            "a": "Seus arquivos são enviados por uma conexão criptografada (SSL) e processados automaticamente sem que ninguém os revise. Os arquivos enviados são excluídos dos nossos servidores automaticamente em poucas horas."
+            "a": "Sim. Arquivos de até cerca de 4 MB são enviados por uma conexão criptografada (SSL), processados automaticamente e não são guardados depois. Arquivos maiores são processados no seu próprio navegador e nunca são enviados. Ninguém vê seus arquivos."
           },
           {
             "q": "Funciona no Windows, Mac e celular?",
@@ -1225,7 +1227,7 @@
         "items": [
           {
             "title": "Privado e seguro",
-            "text": "Cada envio trafega por uma conexão criptografada (SSL) e é removido automaticamente em algumas horas. Ninguém revisa seus arquivos."
+            "text": "Os arquivos são processados automaticamente por uma conexão criptografada (SSL) e não são guardados depois. Ninguém os vê."
           },
           {
             "title": "Rápido e preciso",
@@ -1282,8 +1284,8 @@
             "text": "Cada arquivo pode ter até 20 MB. Ao juntar vários PDFs, o total combinado pode chegar a 40 MB."
           },
           {
-            "title": "Seus arquivos são excluídos",
-            "text": "Os arquivos enviados são criptografados em trânsito e removidos automaticamente dos nossos servidores em algumas horas."
+            "title": "Seus arquivos não são guardados",
+            "text": "Arquivos de até cerca de 4 MB são processados na memória do nosso servidor e não são guardados depois. Arquivos maiores são processados no seu próprio navegador e nunca são enviados."
           }
         ]
       }
@@ -1318,7 +1320,7 @@
           },
           {
             "title": "Baixe",
-            "text": "Seu ZIP de PDFs de uma página estará pronto para baixar imediatamente. Após a conclusão do download, os arquivos que você enviou serão removidos do nosso servidor."
+            "text": "Seu ZIP de PDFs de uma página estará pronto para baixar imediatamente. Não guardamos cópia dos seus arquivos."
           }
         ]
       },
@@ -1339,7 +1341,7 @@
           },
           {
             "q": "Meus arquivos são seguros e privados?",
-            "a": "Seu arquivo é enviado por uma conexão criptografada (SSL) e processado automaticamente sem que ninguém o revise. Os arquivos enviados são excluídos dos nossos servidores automaticamente em poucas horas."
+            "a": "Sim. Arquivos de até cerca de 4 MB são enviados por uma conexão criptografada (SSL), processados automaticamente e não são guardados depois. Arquivos maiores são processados no seu próprio navegador e nunca são enviados. Ninguém vê seus arquivos."
           },
           {
             "q": "Funciona no Windows, Mac e celular?",
@@ -1373,7 +1375,7 @@
         "items": [
           {
             "title": "Privado e seguro",
-            "text": "Cada envio trafega por uma conexão criptografada (SSL) e é removido automaticamente em algumas horas. Ninguém revisa seus arquivos."
+            "text": "Os arquivos são processados automaticamente por uma conexão criptografada (SSL) e não são guardados depois. Ninguém os vê."
           },
           {
             "title": "Rápido e preciso",
@@ -1430,8 +1432,8 @@
             "text": "Cada arquivo pode ter até 20 MB. Ao juntar vários PDFs, o total combinado pode chegar a 40 MB."
           },
           {
-            "title": "Seus arquivos são excluídos",
-            "text": "Os arquivos enviados são criptografados em trânsito e removidos automaticamente dos nossos servidores em algumas horas."
+            "title": "Seus arquivos não são guardados",
+            "text": "Arquivos de até cerca de 4 MB são processados na memória do nosso servidor e não são guardados depois. Arquivos maiores são processados no seu próprio navegador e nunca são enviados."
           }
         ]
       }
@@ -1467,7 +1469,7 @@
           },
           {
             "title": "Baixe",
-            "text": "Seu novo PDF sem essas páginas estará pronto para baixar imediatamente. Após a conclusão do download, os arquivos que você enviou serão removidos do nosso servidor."
+            "text": "Seu novo PDF sem essas páginas estará pronto para baixar imediatamente. Não guardamos cópia dos seus arquivos."
           }
         ]
       },
@@ -1488,7 +1490,7 @@
           },
           {
             "q": "Meus arquivos são seguros e privados?",
-            "a": "Seu arquivo é enviado por uma conexão criptografada (SSL) e processado automaticamente sem que ninguém o revise. Os arquivos enviados são excluídos dos nossos servidores automaticamente em poucas horas."
+            "a": "Sim. Arquivos de até cerca de 4 MB são enviados por uma conexão criptografada (SSL), processados automaticamente e não são guardados depois. Arquivos maiores são processados no seu próprio navegador e nunca são enviados. Ninguém vê seus arquivos."
           },
           {
             "q": "Funciona no Windows, Mac e celular?",
@@ -1522,7 +1524,7 @@
         "items": [
           {
             "title": "Privado e seguro",
-            "text": "Cada envio trafega por uma conexão criptografada (SSL) e é removido automaticamente em algumas horas. Ninguém revisa seus arquivos."
+            "text": "Os arquivos são processados automaticamente por uma conexão criptografada (SSL) e não são guardados depois. Ninguém os vê."
           },
           {
             "title": "Rápido e preciso",
@@ -1579,8 +1581,8 @@
             "text": "Cada arquivo pode ter até 20 MB. Ao juntar vários PDFs, o total combinado pode chegar a 40 MB."
           },
           {
-            "title": "Seus arquivos são excluídos",
-            "text": "Os arquivos enviados são criptografados em trânsito e removidos automaticamente dos nossos servidores em algumas horas."
+            "title": "Seus arquivos não são guardados",
+            "text": "Arquivos de até cerca de 4 MB são processados na memória do nosso servidor e não são guardados depois. Arquivos maiores são processados no seu próprio navegador e nunca são enviados."
           }
         ]
       }
@@ -1615,7 +1617,7 @@
           },
           {
             "title": "Baixe",
-            "text": "Seu PDF menor estará pronto para baixar imediatamente. Após a conclusão do download, os arquivos que você enviou serão removidos do nosso servidor."
+            "text": "Seu PDF menor estará pronto para baixar imediatamente. Não guardamos cópia dos seus arquivos."
           }
         ]
       },
@@ -1636,7 +1638,7 @@
           },
           {
             "q": "Meus arquivos são seguros e privados?",
-            "a": "Seu arquivo é enviado por uma conexão criptografada (SSL) e processado automaticamente sem que ninguém o revise. Os arquivos enviados são excluídos dos nossos servidores automaticamente em poucas horas."
+            "a": "Sim. Arquivos de até cerca de 4 MB são enviados por uma conexão criptografada (SSL), processados automaticamente e não são guardados depois. Arquivos maiores são processados no seu próprio navegador e nunca são enviados. Ninguém vê seus arquivos."
           },
           {
             "q": "Funciona no Windows, Mac e celular?",
@@ -1674,7 +1676,7 @@
         "items": [
           {
             "title": "Privado e seguro",
-            "text": "Cada envio trafega por uma conexão criptografada (SSL) e é removido automaticamente em algumas horas. Ninguém revisa seus arquivos."
+            "text": "Os arquivos são processados automaticamente por uma conexão criptografada (SSL) e não são guardados depois. Ninguém os vê."
           },
           {
             "title": "Rápido e preciso",
@@ -1731,8 +1733,8 @@
             "text": "Cada arquivo pode ter até 20 MB. Ao juntar vários PDFs, o total combinado pode chegar a 40 MB."
           },
           {
-            "title": "Seus arquivos são excluídos",
-            "text": "Os arquivos enviados são criptografados em trânsito e removidos automaticamente dos nossos servidores em algumas horas."
+            "title": "Seus arquivos não são guardados",
+            "text": "Arquivos de até cerca de 4 MB são processados na memória do nosso servidor e não são guardados depois. Arquivos maiores são processados no seu próprio navegador e nunca são enviados."
           }
         ]
       }
@@ -1767,7 +1769,7 @@
           },
           {
             "title": "Baixe",
-            "text": "Seu novo PDF estará pronto para baixar imediatamente. Após a conclusão do download, os arquivos que você enviou serão removidos do nosso servidor."
+            "text": "Seu novo PDF estará pronto para baixar imediatamente. Não guardamos cópia dos seus arquivos."
           }
         ]
       },
@@ -1788,7 +1790,7 @@
           },
           {
             "q": "Meus arquivos são seguros e privados?",
-            "a": "Seu arquivo é enviado por uma conexão criptografada (SSL) e processado automaticamente sem que ninguém o revise. Os arquivos enviados são excluídos dos nossos servidores automaticamente em poucas horas."
+            "a": "Sim. Arquivos de até cerca de 4 MB são enviados por uma conexão criptografada (SSL), processados automaticamente e não são guardados depois. Arquivos maiores são processados no seu próprio navegador e nunca são enviados. Ninguém vê seus arquivos."
           },
           {
             "q": "Funciona no Windows, Mac e celular?",
@@ -1822,7 +1824,7 @@
         "items": [
           {
             "title": "Privado e seguro",
-            "text": "Cada envio trafega por uma conexão criptografada (SSL) e é removido automaticamente em algumas horas. Ninguém revisa seus arquivos."
+            "text": "Os arquivos são processados automaticamente por uma conexão criptografada (SSL) e não são guardados depois. Ninguém os vê."
           },
           {
             "title": "Rápido e preciso",
@@ -1879,8 +1881,8 @@
             "text": "Cada arquivo pode ter até 20 MB. Ao juntar vários PDFs, o total combinado pode chegar a 40 MB."
           },
           {
-            "title": "Seus arquivos são excluídos",
-            "text": "Os arquivos enviados são criptografados em trânsito e removidos automaticamente dos nossos servidores em algumas horas."
+            "title": "Seus arquivos não são guardados",
+            "text": "Arquivos de até cerca de 4 MB são processados na memória do nosso servidor e não são guardados depois. Arquivos maiores são processados no seu próprio navegador e nunca são enviados."
           }
         ]
       }
@@ -1915,7 +1917,7 @@
           },
           {
             "title": "Baixe",
-            "text": "Seu novo PDF estará pronto para baixar imediatamente. Após a conclusão do download, os arquivos que você enviou serão removidos do nosso servidor."
+            "text": "Seu novo PDF estará pronto para baixar imediatamente. Não guardamos cópia dos seus arquivos."
           }
         ]
       },
@@ -1936,7 +1938,7 @@
           },
           {
             "q": "Meus arquivos são seguros e privados?",
-            "a": "Seu arquivo é enviado por uma conexão criptografada (SSL) e processado automaticamente sem que ninguém o revise. Os arquivos enviados são excluídos dos nossos servidores automaticamente em poucas horas."
+            "a": "Sim. Arquivos de até cerca de 4 MB são enviados por uma conexão criptografada (SSL), processados automaticamente e não são guardados depois. Arquivos maiores são processados no seu próprio navegador e nunca são enviados. Ninguém vê seus arquivos."
           },
           {
             "q": "Funciona no Windows, Mac e celular?",
@@ -1970,7 +1972,7 @@
         "items": [
           {
             "title": "Privado e seguro",
-            "text": "Cada envio trafega por uma conexão criptografada (SSL) e é removido automaticamente em algumas horas. Ninguém revisa seus arquivos."
+            "text": "Os arquivos são processados automaticamente por uma conexão criptografada (SSL) e não são guardados depois. Ninguém os vê."
           },
           {
             "title": "Rápido e preciso",
@@ -2027,8 +2029,8 @@
             "text": "Cada arquivo pode ter até 20 MB. Ao juntar vários PDFs, o total combinado pode chegar a 40 MB."
           },
           {
-            "title": "Seus arquivos são excluídos",
-            "text": "Os arquivos enviados são criptografados em trânsito e removidos automaticamente dos nossos servidores em algumas horas."
+            "title": "Seus arquivos não são guardados",
+            "text": "Arquivos de até cerca de 4 MB são processados na memória do nosso servidor e não são guardados depois. Arquivos maiores são processados no seu próprio navegador e nunca são enviados."
           }
         ]
       }
@@ -2063,7 +2065,7 @@
           },
           {
             "title": "Baixe",
-            "text": "Seu novo arquivo de texto estará pronto para baixar imediatamente. Após a conclusão do download, os arquivos que você enviou serão removidos do nosso servidor."
+            "text": "Seu novo arquivo de texto estará pronto para baixar imediatamente. Não guardamos cópia dos seus arquivos."
           }
         ]
       },
@@ -2084,7 +2086,7 @@
           },
           {
             "q": "Meus arquivos são seguros e privados?",
-            "a": "Seu arquivo é enviado por uma conexão criptografada (SSL) e processado automaticamente sem que ninguém o revise. Os arquivos enviados são excluídos dos nossos servidores automaticamente em poucas horas."
+            "a": "Sim. Arquivos de até cerca de 4 MB são enviados por uma conexão criptografada (SSL), processados automaticamente e não são guardados depois. Arquivos maiores são processados no seu próprio navegador e nunca são enviados. Ninguém vê seus arquivos."
           },
           {
             "q": "Funciona no Windows, Mac e celular?",
@@ -2118,7 +2120,7 @@
         "items": [
           {
             "title": "Privado e seguro",
-            "text": "Cada envio trafega por uma conexão criptografada (SSL) e é removido automaticamente em algumas horas. Ninguém revisa seus arquivos."
+            "text": "Os arquivos são processados automaticamente por uma conexão criptografada (SSL) e não são guardados depois. Ninguém os vê."
           },
           {
             "title": "Rápido e preciso",
@@ -2179,8 +2181,8 @@
             "text": "Cada arquivo pode ter até 20 MB. Ao juntar vários PDFs, o total combinado pode chegar a 40 MB."
           },
           {
-            "title": "Seus arquivos são excluídos",
-            "text": "Os arquivos enviados são criptografados em trânsito e removidos automaticamente dos nossos servidores em algumas horas."
+            "title": "Seus arquivos não são guardados",
+            "text": "Arquivos de até cerca de 4 MB são processados na memória do nosso servidor e não são guardados depois. Arquivos maiores são processados no seu próprio navegador e nunca são enviados."
           }
         ]
       }
@@ -2215,7 +2217,7 @@
           },
           {
             "title": "Baixe",
-            "text": "Seu novo desenho DXF estará pronto para baixar imediatamente — abra-o no AutoCAD ou em qualquer aplicativo CAD. Após a conclusão do download, os arquivos que você enviou serão removidos do nosso servidor."
+            "text": "Seu novo desenho DXF estará pronto para baixar imediatamente — abra-o no AutoCAD ou em qualquer aplicativo CAD. Não guardamos cópia dos seus arquivos."
           }
         ]
       },
@@ -2240,7 +2242,7 @@
           },
           {
             "q": "Meus arquivos são seguros e privados?",
-            "a": "Seu arquivo é enviado por uma conexão criptografada (SSL) e processado automaticamente sem que ninguém o revise. Os arquivos enviados são excluídos dos nossos servidores automaticamente em poucas horas."
+            "a": "Sim. Arquivos de até cerca de 4 MB são enviados por uma conexão criptografada (SSL), processados automaticamente e não são guardados depois. Arquivos maiores são processados no seu próprio navegador e nunca são enviados. Ninguém vê seus arquivos."
           },
           {
             "q": "Funciona no Windows, Mac e celular?",
@@ -2270,7 +2272,7 @@
         "items": [
           {
             "title": "Privado e seguro",
-            "text": "Cada envio trafega por uma conexão criptografada (SSL) e é removido automaticamente em algumas horas. Ninguém revisa seus arquivos."
+            "text": "Os arquivos são processados automaticamente por uma conexão criptografada (SSL) e não são guardados depois. Ninguém os vê."
           },
           {
             "title": "Rápido e preciso",
@@ -2327,8 +2329,8 @@
             "text": "Cada arquivo pode ter até 20 MB. Ao juntar vários PDFs, o total combinado pode chegar a 40 MB."
           },
           {
-            "title": "Seus arquivos são excluídos",
-            "text": "Os arquivos enviados são criptografados em trânsito e removidos automaticamente dos nossos servidores em algumas horas."
+            "title": "Seus arquivos não são guardados",
+            "text": "Arquivos de até cerca de 4 MB são processados na memória do nosso servidor e não são guardados depois. Arquivos maiores são processados no seu próprio navegador e nunca são enviados."
           }
         ]
       }
@@ -2364,7 +2366,7 @@
           },
           {
             "title": "Baixe",
-            "text": "Seu novo PDF estará pronto para baixar imediatamente. Após a conclusão do download, os arquivos que você enviou serão removidos do nosso servidor."
+            "text": "Seu novo PDF estará pronto para baixar imediatamente. Não guardamos cópia dos seus arquivos."
           }
         ]
       },
@@ -2385,7 +2387,7 @@
           },
           {
             "q": "Meus arquivos são seguros e privados?",
-            "a": "Seu arquivo é enviado por uma conexão criptografada (SSL) e processado automaticamente sem que ninguém o revise. Os arquivos enviados são excluídos dos nossos servidores automaticamente em poucas horas."
+            "a": "Sim. Arquivos de até cerca de 4 MB são enviados por uma conexão criptografada (SSL), processados automaticamente e não são guardados depois. Arquivos maiores são processados no seu próprio navegador e nunca são enviados. Ninguém vê seus arquivos."
           },
           {
             "q": "Funciona no Windows, Mac e celular?",
@@ -2419,7 +2421,7 @@
         "items": [
           {
             "title": "Privado e seguro",
-            "text": "Cada envio trafega por uma conexão criptografada (SSL) e é removido automaticamente em algumas horas. Ninguém revisa seus arquivos."
+            "text": "Os arquivos são processados automaticamente por uma conexão criptografada (SSL) e não são guardados depois. Ninguém os vê."
           },
           {
             "title": "Rápido e preciso",
@@ -2476,8 +2478,8 @@
             "text": "Cada arquivo pode ter até 20 MB. Ao juntar vários PDFs, o total combinado pode chegar a 40 MB."
           },
           {
-            "title": "Seus arquivos são excluídos",
-            "text": "Os arquivos enviados são criptografados em trânsito e removidos automaticamente dos nossos servidores em algumas horas."
+            "title": "Seus arquivos não são guardados",
+            "text": "Arquivos de até cerca de 4 MB são processados na memória do nosso servidor e não são guardados depois. Arquivos maiores são processados no seu próprio navegador e nunca são enviados."
           }
         ]
       }
@@ -2512,7 +2514,7 @@
           },
           {
             "title": "Baixe",
-            "text": "Seu novo PDF estará pronto para baixar imediatamente. Após a conclusão do download, os arquivos que você enviou serão removidos do nosso servidor."
+            "text": "Seu novo PDF estará pronto para baixar imediatamente. Não guardamos cópia dos seus arquivos."
           }
         ]
       },
@@ -2533,7 +2535,7 @@
           },
           {
             "q": "Meus arquivos são seguros e privados?",
-            "a": "Seu arquivo é enviado por uma conexão criptografada (SSL) e processado automaticamente sem que ninguém o revise. Os arquivos enviados são excluídos dos nossos servidores automaticamente em poucas horas."
+            "a": "Sim. Arquivos de até cerca de 4 MB são enviados por uma conexão criptografada (SSL), processados automaticamente e não são guardados depois. Arquivos maiores são processados no seu próprio navegador e nunca são enviados. Ninguém vê seus arquivos."
           },
           {
             "q": "Funciona no Windows, Mac e celular?",
@@ -2563,7 +2565,7 @@
         "items": [
           {
             "title": "Privado e seguro",
-            "text": "Cada envio trafega por uma conexão criptografada (SSL) e é removido automaticamente em algumas horas. Ninguém revisa seus arquivos."
+            "text": "Os arquivos são processados automaticamente por uma conexão criptografada (SSL) e não são guardados depois. Ninguém os vê."
           },
           {
             "title": "Rápido e preciso",
@@ -2620,8 +2622,8 @@
             "text": "Cada arquivo pode ter até 20 MB. Ao juntar vários PDFs, o total combinado pode chegar a 40 MB."
           },
           {
-            "title": "Seus arquivos são excluídos",
-            "text": "Os arquivos enviados são criptografados em trânsito e removidos automaticamente dos nossos servidores em algumas horas."
+            "title": "Seus arquivos não são guardados",
+            "text": "Arquivos de até cerca de 4 MB são processados na memória do nosso servidor e não são guardados depois. Arquivos maiores são processados no seu próprio navegador e nunca são enviados."
           }
         ]
       }
@@ -2657,7 +2659,7 @@
           },
           {
             "title": "Baixe",
-            "text": "Seu novo PDF apenas com essas páginas estará pronto para baixar imediatamente. Após a conclusão do download, os arquivos que você enviou serão removidos do nosso servidor."
+            "text": "Seu novo PDF apenas com essas páginas estará pronto para baixar imediatamente. Não guardamos cópia dos seus arquivos."
           }
         ]
       },
@@ -2678,7 +2680,7 @@
           },
           {
             "q": "Meus arquivos são seguros e privados?",
-            "a": "Seu arquivo é enviado por uma conexão criptografada (SSL) e processado automaticamente sem que ninguém o revise. Os arquivos enviados são excluídos dos nossos servidores automaticamente em poucas horas."
+            "a": "Sim. Arquivos de até cerca de 4 MB são enviados por uma conexão criptografada (SSL), processados automaticamente e não são guardados depois. Arquivos maiores são processados no seu próprio navegador e nunca são enviados. Ninguém vê seus arquivos."
           },
           {
             "q": "Funciona no Windows, Mac e celular?",
@@ -2708,7 +2710,7 @@
         "items": [
           {
             "title": "Privado e seguro",
-            "text": "Cada envio trafega por uma conexão criptografada (SSL) e é removido automaticamente em algumas horas. Ninguém revisa seus arquivos."
+            "text": "Os arquivos são processados automaticamente por uma conexão criptografada (SSL) e não são guardados depois. Ninguém os vê."
           },
           {
             "title": "Rápido e preciso",
@@ -2765,8 +2767,8 @@
             "text": "Cada arquivo pode ter até 20 MB. Ao juntar vários PDFs, o total combinado pode chegar a 40 MB."
           },
           {
-            "title": "Seus arquivos são excluídos",
-            "text": "Os arquivos enviados são criptografados em trânsito e removidos automaticamente dos nossos servidores em algumas horas."
+            "title": "Seus arquivos não são guardados",
+            "text": "Arquivos de até cerca de 4 MB são processados na memória do nosso servidor e não são guardados depois. Arquivos maiores são processados no seu próprio navegador e nunca são enviados."
           }
         ]
       }
@@ -2802,7 +2804,7 @@
           },
           {
             "title": "Baixe",
-            "text": "Seu PDF com marca d'água estará pronto para baixar imediatamente. Após a conclusão do download, os arquivos que você enviou serão removidos do nosso servidor."
+            "text": "Seu PDF com marca d'água estará pronto para baixar imediatamente. Não guardamos cópia dos seus arquivos."
           }
         ]
       },
@@ -2823,7 +2825,7 @@
           },
           {
             "q": "Meus arquivos são seguros e privados?",
-            "a": "Seu arquivo é enviado por uma conexão criptografada (SSL) e processado automaticamente sem que ninguém o revise. Os arquivos enviados são excluídos dos nossos servidores automaticamente em poucas horas."
+            "a": "Sim. Arquivos de até cerca de 4 MB são enviados por uma conexão criptografada (SSL), processados automaticamente e não são guardados depois. Arquivos maiores são processados no seu próprio navegador e nunca são enviados. Ninguém vê seus arquivos."
           },
           {
             "q": "Funciona no Windows, Mac e celular?",
@@ -2857,7 +2859,7 @@
         "items": [
           {
             "title": "Privado e seguro",
-            "text": "Cada envio trafega por uma conexão criptografada (SSL) e é removido automaticamente em algumas horas. Ninguém revisa seus arquivos."
+            "text": "Os arquivos são processados automaticamente por uma conexão criptografada (SSL) e não são guardados depois. Ninguém os vê."
           },
           {
             "title": "Rápido e preciso",
@@ -2914,8 +2916,8 @@
             "text": "Cada arquivo pode ter até 20 MB. Ao juntar vários PDFs, o total combinado pode chegar a 40 MB."
           },
           {
-            "title": "Seus arquivos são excluídos",
-            "text": "Os arquivos enviados são criptografados em trânsito e removidos automaticamente dos nossos servidores em algumas horas."
+            "title": "Seus arquivos não são guardados",
+            "text": "Arquivos de até cerca de 4 MB são processados na memória do nosso servidor e não são guardados depois. Arquivos maiores são processados no seu próprio navegador e nunca são enviados."
           }
         ]
       }
@@ -2950,7 +2952,7 @@
           },
           {
             "title": "Baixe",
-            "text": "Seu PDF numerado estará pronto para baixar imediatamente. Após a conclusão do download, os arquivos que você enviou serão removidos do nosso servidor."
+            "text": "Seu PDF numerado estará pronto para baixar imediatamente. Não guardamos cópia dos seus arquivos."
           }
         ]
       },
@@ -2971,7 +2973,7 @@
           },
           {
             "q": "Meus arquivos são seguros e privados?",
-            "a": "Seu arquivo é enviado por uma conexão criptografada (SSL) e processado automaticamente sem que ninguém o revise. Os arquivos enviados são excluídos dos nossos servidores automaticamente em poucas horas."
+            "a": "Sim. Arquivos de até cerca de 4 MB são enviados por uma conexão criptografada (SSL), processados automaticamente e não são guardados depois. Arquivos maiores são processados no seu próprio navegador e nunca são enviados. Ninguém vê seus arquivos."
           },
           {
             "q": "Funciona no Windows, Mac e celular?",
@@ -3005,7 +3007,7 @@
         "items": [
           {
             "title": "Privado e seguro",
-            "text": "Cada envio trafega por uma conexão criptografada (SSL) e é removido automaticamente em algumas horas. Ninguém revisa seus arquivos."
+            "text": "Os arquivos são processados automaticamente por uma conexão criptografada (SSL) e não são guardados depois. Ninguém os vê."
           },
           {
             "title": "Rápido e preciso",
@@ -3062,8 +3064,8 @@
             "text": "Cada arquivo pode ter até 20 MB. Ao juntar vários PDFs, o total combinado pode chegar a 40 MB."
           },
           {
-            "title": "Seus arquivos são excluídos",
-            "text": "Os arquivos enviados são criptografados em trânsito e removidos automaticamente dos nossos servidores em algumas horas."
+            "title": "Seus arquivos não são guardados",
+            "text": "Arquivos de até cerca de 4 MB são processados na memória do nosso servidor e não são guardados depois. Arquivos maiores são processados no seu próprio navegador e nunca são enviados."
           }
         ]
       }
@@ -3145,7 +3147,7 @@
         "items": [
           {
             "title": "Privado e seguro",
-            "text": "Cada envio trafega por uma conexão criptografada (SSL) e é removido automaticamente em algumas horas. Ninguém revisa seus arquivos."
+            "text": "Os arquivos são processados automaticamente por uma conexão criptografada (SSL) e não são guardados depois. Ninguém os vê."
           },
           {
             "title": "Rápido e preciso",
@@ -3206,8 +3208,8 @@
             "text": "Cada arquivo pode ter até 20 MB. Ao juntar vários PDFs, o total combinado pode chegar a 40 MB."
           },
           {
-            "title": "Seus arquivos são excluídos",
-            "text": "Os arquivos enviados são criptografados em trânsito e removidos automaticamente dos nossos servidores em algumas horas."
+            "title": "Seus arquivos não são guardados",
+            "text": "Arquivos de até cerca de 4 MB são processados na memória do nosso servidor e não são guardados depois. Arquivos maiores são processados no seu próprio navegador e nunca são enviados."
           }
         ]
       }
@@ -3289,7 +3291,7 @@
         "items": [
           {
             "title": "Privado e seguro",
-            "text": "Cada envio trafega por uma conexão criptografada (SSL) e é removido automaticamente em algumas horas. Ninguém revisa seus arquivos."
+            "text": "Os arquivos são processados automaticamente por uma conexão criptografada (SSL) e não são guardados depois. Ninguém os vê."
           },
           {
             "title": "Rápido e preciso",
@@ -3350,8 +3352,8 @@
             "text": "Cada arquivo pode ter até 20 MB. Ao juntar vários PDFs, o total combinado pode chegar a 40 MB."
           },
           {
-            "title": "Seus arquivos são excluídos",
-            "text": "Os arquivos enviados são criptografados em trânsito e removidos automaticamente dos nossos servidores em algumas horas."
+            "title": "Seus arquivos não são guardados",
+            "text": "Arquivos de até cerca de 4 MB são processados na memória do nosso servidor e não são guardados depois. Arquivos maiores são processados no seu próprio navegador e nunca são enviados."
           }
         ]
       }
@@ -3433,7 +3435,7 @@
         "items": [
           {
             "title": "Privado e seguro",
-            "text": "Cada envio trafega por uma conexão criptografada (SSL) e é removido automaticamente em algumas horas. Ninguém revisa seus arquivos."
+            "text": "Os arquivos são processados automaticamente por uma conexão criptografada (SSL) e não são guardados depois. Ninguém os vê."
           },
           {
             "title": "Rápido e preciso",
@@ -3494,8 +3496,8 @@
             "text": "Cada arquivo pode ter até 20 MB. Ao juntar vários PDFs, o total combinado pode chegar a 40 MB."
           },
           {
-            "title": "Seus arquivos são excluídos",
-            "text": "Os arquivos enviados são criptografados em trânsito e removidos automaticamente dos nossos servidores em algumas horas."
+            "title": "Seus arquivos não são guardados",
+            "text": "Arquivos de até cerca de 4 MB são processados na memória do nosso servidor e não são guardados depois. Arquivos maiores são processados no seu próprio navegador e nunca são enviados."
           }
         ]
       }
@@ -3578,7 +3580,7 @@
         "items": [
           {
             "title": "Privado e seguro",
-            "text": "Cada envio trafega por uma conexão criptografada (SSL) e é removido automaticamente em algumas horas. Ninguém revisa seus arquivos."
+            "text": "Os arquivos são processados automaticamente por uma conexão criptografada (SSL) e não são guardados depois. Ninguém os vê."
           },
           {
             "title": "Rápido e preciso",
@@ -3639,8 +3641,8 @@
             "text": "Cada arquivo pode ter até 20 MB. Ao juntar vários PDFs, o total combinado pode chegar a 40 MB."
           },
           {
-            "title": "Seus arquivos são excluídos",
-            "text": "Os arquivos enviados são criptografados em trânsito e removidos automaticamente dos nossos servidores em algumas horas."
+            "title": "Seus arquivos não são guardados",
+            "text": "Arquivos de até cerca de 4 MB são processados na memória do nosso servidor e não são guardados depois. Arquivos maiores são processados no seu próprio navegador e nunca são enviados."
           }
         ]
       }
@@ -3723,7 +3725,7 @@
         "items": [
           {
             "title": "Privado e seguro",
-            "text": "Cada envio trafega por uma conexão criptografada (SSL) e é removido automaticamente em algumas horas. Ninguém revisa seus arquivos."
+            "text": "Os arquivos são processados automaticamente por uma conexão criptografada (SSL) e não são guardados depois. Ninguém os vê."
           },
           {
             "title": "Rápido e preciso",
@@ -3784,8 +3786,8 @@
             "text": "Cada arquivo pode ter até 20 MB. Ao juntar vários PDFs, o total combinado pode chegar a 40 MB."
           },
           {
-            "title": "Seus arquivos são excluídos",
-            "text": "Os arquivos enviados são criptografados em trânsito e removidos automaticamente dos nossos servidores em algumas horas."
+            "title": "Seus arquivos não são guardados",
+            "text": "Arquivos de até cerca de 4 MB são processados na memória do nosso servidor e não são guardados depois. Arquivos maiores são processados no seu próprio navegador e nunca são enviados."
           }
         ]
       }
@@ -3821,7 +3823,7 @@
           },
           {
             "title": "Baixe",
-            "text": "Seu PDF menor estará pronto para baixar imediatamente. Após a conclusão do download, os arquivos que você enviou serão removidos do nosso servidor."
+            "text": "Seu PDF menor estará pronto para baixar imediatamente. Não guardamos cópia dos seus arquivos."
           }
         ]
       },
@@ -3841,8 +3843,8 @@
             "text": "Cada arquivo pode ter até 20 MB. Ao juntar vários PDFs, o total combinado pode chegar a 40 MB."
           },
           {
-            "title": "Seus arquivos são excluídos",
-            "text": "Os arquivos enviados são criptografados em trânsito e removidos automaticamente dos nossos servidores em algumas horas."
+            "title": "Seus arquivos não são guardados",
+            "text": "Arquivos de até cerca de 4 MB são processados na memória do nosso servidor e não são guardados depois. Arquivos maiores são processados no seu próprio navegador e nunca são enviados."
           }
         ]
       },
@@ -3871,7 +3873,7 @@
           },
           {
             "q": "Meus arquivos são seguros e privados?",
-            "a": "Seu arquivo é enviado por uma conexão criptografada (SSL) e processado automaticamente sem que ninguém o revise. Os arquivos enviados são excluídos dos nossos servidores automaticamente em poucas horas."
+            "a": "Sim. Arquivos de até cerca de 4 MB são enviados por uma conexão criptografada (SSL), processados automaticamente e não são guardados depois. Arquivos maiores são processados no seu próprio navegador e nunca são enviados. Ninguém vê seus arquivos."
           },
           {
             "q": "Há um limite de tamanho de arquivo?",
@@ -3915,7 +3917,7 @@
           },
           {
             "title": "Baixe",
-            "text": "Seu PDF menor estará pronto para baixar imediatamente. Após a conclusão do download, os arquivos que você enviou serão removidos do nosso servidor."
+            "text": "Seu PDF menor estará pronto para baixar imediatamente. Não guardamos cópia dos seus arquivos."
           }
         ]
       },
@@ -3935,8 +3937,8 @@
             "text": "Cada arquivo pode ter até 20 MB. Ao juntar vários PDFs, o total combinado pode chegar a 40 MB."
           },
           {
-            "title": "Seus arquivos são excluídos",
-            "text": "Os arquivos enviados são criptografados em trânsito e removidos automaticamente dos nossos servidores em algumas horas."
+            "title": "Seus arquivos não são guardados",
+            "text": "Arquivos de até cerca de 4 MB são processados na memória do nosso servidor e não são guardados depois. Arquivos maiores são processados no seu próprio navegador e nunca são enviados."
           }
         ]
       },
@@ -3965,7 +3967,7 @@
           },
           {
             "q": "Meus arquivos são seguros e privados?",
-            "a": "Seu arquivo é enviado por uma conexão criptografada (SSL) e processado automaticamente sem que ninguém o revise. Os arquivos enviados são excluídos dos nossos servidores automaticamente em poucas horas."
+            "a": "Sim. Arquivos de até cerca de 4 MB são enviados por uma conexão criptografada (SSL), processados automaticamente e não são guardados depois. Arquivos maiores são processados no seu próprio navegador e nunca são enviados. Ninguém vê seus arquivos."
           },
           {
             "q": "Há um limite de tamanho de arquivo?",
@@ -4009,7 +4011,7 @@
           },
           {
             "title": "Baixe",
-            "text": "Seu PDF menor estará pronto para baixar imediatamente. Após a conclusão do download, os arquivos que você enviou serão removidos do nosso servidor."
+            "text": "Seu PDF menor estará pronto para baixar imediatamente. Não guardamos cópia dos seus arquivos."
           }
         ]
       },
@@ -4029,8 +4031,8 @@
             "text": "Cada arquivo pode ter até 20 MB. Ao juntar vários PDFs, o total combinado pode chegar a 40 MB."
           },
           {
-            "title": "Seus arquivos são excluídos",
-            "text": "Os arquivos enviados são criptografados em trânsito e removidos automaticamente dos nossos servidores em algumas horas."
+            "title": "Seus arquivos não são guardados",
+            "text": "Arquivos de até cerca de 4 MB são processados na memória do nosso servidor e não são guardados depois. Arquivos maiores são processados no seu próprio navegador e nunca são enviados."
           }
         ]
       },
@@ -4059,7 +4061,7 @@
           },
           {
             "q": "Meus arquivos são seguros e privados?",
-            "a": "Seu arquivo é enviado por uma conexão criptografada (SSL) e processado automaticamente sem que ninguém o revise. Os arquivos enviados são excluídos dos nossos servidores automaticamente em poucas horas."
+            "a": "Sim. Arquivos de até cerca de 4 MB são enviados por uma conexão criptografada (SSL), processados automaticamente e não são guardados depois. Arquivos maiores são processados no seu próprio navegador e nunca são enviados. Ninguém vê seus arquivos."
           },
           {
             "q": "Há um limite de tamanho de arquivo?",
@@ -4103,7 +4105,7 @@
           },
           {
             "title": "Baixe",
-            "text": "Seu PDF menor estará pronto para baixar imediatamente. Após a conclusão do download, os arquivos que você enviou serão removidos do nosso servidor."
+            "text": "Seu PDF menor estará pronto para baixar imediatamente. Não guardamos cópia dos seus arquivos."
           }
         ]
       },
@@ -4123,8 +4125,8 @@
             "text": "Cada arquivo pode ter até 20 MB. Ao juntar vários PDFs, o total combinado pode chegar a 40 MB."
           },
           {
-            "title": "Seus arquivos são excluídos",
-            "text": "Os arquivos enviados são criptografados em trânsito e removidos automaticamente dos nossos servidores em algumas horas."
+            "title": "Seus arquivos não são guardados",
+            "text": "Arquivos de até cerca de 4 MB são processados na memória do nosso servidor e não são guardados depois. Arquivos maiores são processados no seu próprio navegador e nunca são enviados."
           }
         ]
       },
@@ -4153,7 +4155,7 @@
           },
           {
             "q": "Meus arquivos são seguros e privados?",
-            "a": "Seu arquivo é enviado por uma conexão criptografada (SSL) e processado automaticamente sem que ninguém o revise. Os arquivos enviados são excluídos dos nossos servidores automaticamente em poucas horas."
+            "a": "Sim. Arquivos de até cerca de 4 MB são enviados por uma conexão criptografada (SSL), processados automaticamente e não são guardados depois. Arquivos maiores são processados no seu próprio navegador e nunca são enviados. Ninguém vê seus arquivos."
           },
           {
             "q": "Há um limite de tamanho de arquivo?",
@@ -4197,7 +4199,7 @@
           },
           {
             "title": "Baixe",
-            "text": "Seu PDF menor estará pronto para baixar imediatamente. Após a conclusão do download, os arquivos que você enviou serão removidos do nosso servidor."
+            "text": "Seu PDF menor estará pronto para baixar imediatamente. Não guardamos cópia dos seus arquivos."
           }
         ]
       },
@@ -4217,8 +4219,8 @@
             "text": "Cada arquivo pode ter até 20 MB. Ao juntar vários PDFs, o total combinado pode chegar a 40 MB."
           },
           {
-            "title": "Seus arquivos são excluídos",
-            "text": "Os arquivos enviados são criptografados em trânsito e removidos automaticamente dos nossos servidores em algumas horas."
+            "title": "Seus arquivos não são guardados",
+            "text": "Arquivos de até cerca de 4 MB são processados na memória do nosso servidor e não são guardados depois. Arquivos maiores são processados no seu próprio navegador e nunca são enviados."
           }
         ]
       },
@@ -4247,7 +4249,7 @@
           },
           {
             "q": "Meus arquivos são seguros e privados?",
-            "a": "Seu arquivo é enviado por uma conexão criptografada (SSL) e processado automaticamente sem que ninguém o revise. Os arquivos enviados são excluídos dos nossos servidores automaticamente em poucas horas."
+            "a": "Sim. Arquivos de até cerca de 4 MB são enviados por uma conexão criptografada (SSL), processados automaticamente e não são guardados depois. Arquivos maiores são processados no seu próprio navegador e nunca são enviados. Ninguém vê seus arquivos."
           },
           {
             "q": "Há um limite de tamanho de arquivo?",
@@ -4291,7 +4293,7 @@
           },
           {
             "title": "Baixe",
-            "text": "Seu PDF menor estará pronto para baixar imediatamente. Após a conclusão do download, os arquivos que você enviou serão removidos do nosso servidor."
+            "text": "Seu PDF menor estará pronto para baixar imediatamente. Não guardamos cópia dos seus arquivos."
           }
         ]
       },
@@ -4311,8 +4313,8 @@
             "text": "Cada arquivo pode ter até 20 MB. Ao juntar vários PDFs, o total combinado pode chegar a 40 MB."
           },
           {
-            "title": "Seus arquivos são excluídos",
-            "text": "Os arquivos enviados são criptografados em trânsito e removidos automaticamente dos nossos servidores em algumas horas."
+            "title": "Seus arquivos não são guardados",
+            "text": "Arquivos de até cerca de 4 MB são processados na memória do nosso servidor e não são guardados depois. Arquivos maiores são processados no seu próprio navegador e nunca são enviados."
           }
         ]
       },
@@ -4341,7 +4343,7 @@
           },
           {
             "q": "Meus arquivos são seguros e privados?",
-            "a": "Seu arquivo é enviado por uma conexão criptografada (SSL) e processado automaticamente sem que ninguém o revise. Os arquivos enviados são excluídos dos nossos servidores automaticamente em poucas horas."
+            "a": "Sim. Arquivos de até cerca de 4 MB são enviados por uma conexão criptografada (SSL), processados automaticamente e não são guardados depois. Arquivos maiores são processados no seu próprio navegador e nunca são enviados. Ninguém vê seus arquivos."
           },
           {
             "q": "Há um limite de tamanho de arquivo?",
@@ -4385,7 +4387,7 @@
           },
           {
             "title": "Baixe",
-            "text": "Seu PDF menor estará pronto para baixar imediatamente. Após a conclusão do download, os arquivos que você enviou serão removidos do nosso servidor."
+            "text": "Seu PDF menor estará pronto para baixar imediatamente. Não guardamos cópia dos seus arquivos."
           }
         ]
       },
@@ -4405,8 +4407,8 @@
             "text": "Cada arquivo pode ter até 20 MB. Ao juntar vários PDFs, o total combinado pode chegar a 40 MB."
           },
           {
-            "title": "Seus arquivos são excluídos",
-            "text": "Os arquivos enviados são criptografados em trânsito e removidos automaticamente dos nossos servidores em algumas horas."
+            "title": "Seus arquivos não são guardados",
+            "text": "Arquivos de até cerca de 4 MB são processados na memória do nosso servidor e não são guardados depois. Arquivos maiores são processados no seu próprio navegador e nunca são enviados."
           }
         ]
       },
@@ -4435,7 +4437,7 @@
           },
           {
             "q": "Meus arquivos são seguros e privados?",
-            "a": "Seu arquivo é enviado por uma conexão criptografada (SSL) e processado automaticamente sem que ninguém o revise. Os arquivos enviados são excluídos dos nossos servidores automaticamente em poucas horas."
+            "a": "Sim. Arquivos de até cerca de 4 MB são enviados por uma conexão criptografada (SSL), processados automaticamente e não são guardados depois. Arquivos maiores são processados no seu próprio navegador e nunca são enviados. Ninguém vê seus arquivos."
           },
           {
             "q": "Há um limite de tamanho de arquivo?",
@@ -4447,6 +4449,214 @@
           }
         ]
       }
+    },
+    "privacy": {
+      "slug": "privacy",
+      "title": "Política de Privacidade — PDFConvertMe",
+      "metaDescription": "Como o PDFConvertMe trata seus arquivos, cookies, dados de uso e anúncios, e quais são as suas opções.",
+      "h1": "Política de Privacidade",
+      "lastUpdatedLabel": "Última atualização",
+      "sections": [
+        {
+          "heading": "1. Introdução",
+          "body": [
+            "Esta Política de Privacidade explica como coletamos, usamos e protegemos suas informações pessoais quando você usa este site e seus serviços de conversão de arquivos (o \"Serviço\"). Temos o compromisso de proteger sua privacidade e tratar seus dados com responsabilidade."
+          ]
+        },
+        {
+          "heading": "2. Quem somos",
+          "body": [
+            "O Serviço é operado pela XYZ Lab Pte. Ltd. (xyzlab.com), controladora dos dados, com sede em 160 Robinson Road, #14-04, Singapore Business Federation Center, Singapore 068914."
+          ]
+        },
+        {
+          "heading": "3. Informações que coletamos",
+          "body": [
+            "<strong>Arquivos que você converte.</strong> Os arquivos que você escolhe, seus nomes e o que você digita em uma ferramenta, como uma senha, números de página ou o texto de uma marca d'água.",
+            "<strong>Informações técnicas.</strong> Nosso provedor de hospedagem recebe automaticamente dados comuns de cada solicitação, como seu endereço IP, tipo de navegador, página ou endereço solicitado e horário. Se você digitar números de página ou o texto de uma marca d'água, eles podem fazer parte do endereço solicitado. Senhas, não.",
+            "<strong>Informações de uso.</strong> Usamos o Google Tag Manager e o Google Analytics para entender como o Serviço é usado, por exemplo quais ferramentas são abertas, o tipo e o tamanho de um arquivo e se o resultado é baixado. Não enviamos ao Google o conteúdo dos seus arquivos nem os nomes deles.",
+            "<strong>Informações de publicidade.</strong> O Google e seus parceiros coletam informações para exibir e medir anúncios. Veja a seção 7.",
+            "Você não precisa de uma conta, e não pedimos seu nome nem seu e-mail para usar as ferramentas."
+          ]
+        },
+        {
+          "heading": "4. Como usamos suas informações",
+          "body": [
+            "Usamos seus arquivos somente para realizar a tarefa que você solicita. Não os usamos para publicidade, análise ou treinamento de inteligência artificial. Usamos informações técnicas e de uso para operar, proteger e melhorar o Serviço e para cumprir nossas obrigações legais. A publicidade paga o Serviço para que ele continue gratuito.",
+            "Se você está no Espaço Econômico Europeu, no Reino Unido ou na Suíça, nos baseamos nestes fundamentos legais: a prestação do serviço que você solicita, para seus arquivos; nosso interesse legítimo em um site seguro e funcional, para informações técnicas; e seu consentimento, para cookies de análise e publicidade."
+          ]
+        },
+        {
+          "heading": "5. Tratamento e retenção de arquivos",
+          "body": [
+            "<strong>Arquivos menores</strong> (até cerca de 4 MB) são enviados ao nosso servidor por uma conexão criptografada. Ficam na memória apenas enquanto são processados e não são salvos em nosso armazenamento. Depois que o resultado é enviado a você, não guardamos nem o arquivo nem o resultado.",
+            "<strong>Arquivos maiores</strong> são processados no seu próprio navegador e não são enviados ao nosso servidor.",
+            "<strong>Arquivos escolhidos na página inicial</strong> ficam temporariamente no armazenamento do seu navegador, no seu dispositivo, para que a ferramenta escolhida possa abri-los. A cópia é apagada quando a ferramenta abre. Se você não abrir nenhuma ferramenta, ela permanece no dispositivo até você escolher outro arquivo ou limpar os dados do navegador.",
+            "O processamento é automático. Nossa equipe não analisa seus arquivos."
+          ]
+        },
+        {
+          "heading": "6. Cookies e tecnologias semelhantes",
+          "body": [
+            "Nossas ferramentas não precisam de cookies para funcionar. Cookies e tecnologias semelhantes são usados neste site para:",
+            [
+              "<strong>Análise:</strong> os cookies do Google Analytics nos ajudam a contar visitas e a ver quais ferramentas são usadas.",
+              "<strong>Publicidade:</strong> o Google e seus parceiros usam cookies para exibir anúncios, limitar a frequência com que você os vê, medi-los e prevenir fraudes."
+            ],
+            "Se você está no Espaço Econômico Europeu, no Reino Unido ou na Suíça, esses cookies só são usados se você os tiver aceitado. Se tiver aceitado, você pode mudar ou retirar sua escolha a qualquer momento pelo link de configurações de privacidade e cookies neste site.",
+            "Você também pode bloquear ou excluir cookies nas configurações do navegador. As ferramentas continuarão funcionando."
+          ]
+        },
+        {
+          "heading": "7. Publicidade",
+          "body": [
+            "Exibimos anúncios por meio do Google AdSense. Fornecedores terceiros, incluindo o Google, usam cookies para exibir anúncios com base em suas visitas anteriores a este site ou a outros sites. O uso de cookies de publicidade permite que o Google e seus parceiros exibam anúncios com base em suas visitas a este e a outros sites na Internet.",
+            "Você pode desativar a publicidade personalizada do Google nas <a href=\"https://adssettings.google.com\" target=\"_blank\" rel=\"noopener\">Configurações de anúncios do Google</a>. Pode recusar a publicidade personalizada de outros fornecedores em <a href=\"https://www.aboutads.info/choices\" target=\"_blank\" rel=\"noopener\">aboutads.info</a> ou, na Europa, em <a href=\"https://www.youronlinechoices.eu\" target=\"_blank\" rel=\"noopener\">youronlinechoices.eu</a>. Você continuará vendo anúncios, mas eles serão menos relevantes.",
+            "Saiba mais sobre <a href=\"https://policies.google.com/technologies/partner-sites\" target=\"_blank\" rel=\"noopener\">como o Google usa informações de sites que utilizam seus serviços</a>."
+          ]
+        },
+        {
+          "heading": "8. Segurança dos dados",
+          "body": [
+            "Usamos medidas de segurança padrão do setor, incluindo criptografia SSL/TLS, para proteger seus dados durante a transmissão. No entanto, nenhum método de transmissão ou armazenamento é totalmente seguro, e não podemos garantir segurança absoluta."
+          ]
+        },
+        {
+          "heading": "9. Compartilhamento das suas informações",
+          "body": [
+            "Não vendemos nem alugamos seus arquivos ou o conteúdo deles e não os compartilhamos com anunciantes. Compartilhamos informações somente com:",
+            [
+              "<strong>Vercel</strong>, que hospeda o site e executa as ferramentas do servidor;",
+              "<strong>Google</strong>, que fornece análise e publicidade, conforme descrito nas seções 3, 6 e 7;",
+              "autoridades, quando exigido por lei."
+            ],
+            "Segundo algumas leis, incluindo as de certos estados dos EUA, permitir que parceiros de publicidade usem cookies pode ser considerado \"venda\" ou \"compartilhamento\" de informações pessoais. Você pode recusar usando as opções das seções 6 e 7."
+          ]
+        },
+        {
+          "heading": "10. Transferências internacionais de dados",
+          "body": [
+            "Estamos sediados em Singapura. Nossos provedores de hospedagem, análise e publicidade podem tratar informações nos Estados Unidos e em outros países. Quando transferimos dados internacionalmente, tomamos medidas para protegê-los de acordo com as leis de proteção de dados aplicáveis."
+          ]
+        },
+        {
+          "heading": "11. Por quanto tempo guardamos as informações",
+          "body": [
+            [
+              "<strong>Seus arquivos:</strong> não são guardados após o processamento, conforme descrito na seção 5.",
+              "<strong>Registros de hospedagem:</strong> guardados por um curto período definido pelo nosso provedor.",
+              "<strong>Informações de análise:</strong> guardadas por no máximo 14 meses.",
+              "<strong>Cookies de publicidade:</strong> guardados pelos períodos definidos pelo Google e seus parceiros."
+            ]
+          ]
+        },
+        {
+          "heading": "12. Seus direitos",
+          "body": [
+            "Dependendo de onde você está, você pode ter o direito de acessar, corrigir ou excluir suas informações pessoais, de se opor a certos tratamentos ou limitá-los, de receber uma cópia das suas informações e de retirar seu consentimento a qualquer momento. Você também pode reclamar à autoridade local de proteção de dados. Para exercer esses direitos, entre em contato conosco pelos dados abaixo.",
+            "Como não guardamos seus arquivos, não podemos recuperá-los nem devolvê-los após o processamento."
+          ]
+        },
+        {
+          "heading": "13. Privacidade de crianças",
+          "body": [
+            "O Serviço não é destinado a menores de 13 anos, e não coletamos intencionalmente informações pessoais de crianças. Se você acredita que uma criança nos forneceu informações pessoais, entre em contato para que possamos excluí-las."
+          ]
+        },
+        {
+          "heading": "14. Alterações nesta política",
+          "body": [
+            "Podemos atualizar esta Política de Privacidade periodicamente. As alterações serão publicadas nesta página com a nova data de vigência."
+          ]
+        },
+        {
+          "heading": "15. Contato",
+          "body": [
+            "Se tiver dúvidas sobre esta Política de Privacidade ou sobre como tratamos seus dados, fale conosco: XYZ Lab Pte. Ltd., 160 Robinson Road, #14-04, Singapore Business Federation Center, Singapore 068914, ou pelo e-mail hello@xyzlab.com."
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "slug": "terms",
+      "title": "Termos e Condições — PDFConvertMe",
+      "metaDescription": "Os termos de uso das ferramentas de PDF gratuitas online do PDFConvertMe, operadas pela XYZ Lab Pte. Ltd. em Singapura.",
+      "h1": "Termos e Condições",
+      "lastUpdatedLabel": "Última atualização",
+      "sections": [
+        {
+          "heading": "1. Aceitação dos termos",
+          "body": [
+            "Estes Termos e Condições (\"Termos\") regem o acesso e o uso deste site e de seus serviços de conversão de arquivos (o \"Serviço\"). Ao usar o Serviço, você concorda com estes Termos. Se não concordar com alguma parte, não use o Serviço."
+          ]
+        },
+        {
+          "heading": "2. Quem somos",
+          "body": [
+            "O Serviço pertence à XYZ Lab Pte. Ltd. (xyzlab.com) e é operado por ela, com endereço em 160 Robinson Road, #14-04, Singapore Business Federation Center, Singapore 068914 (\"nós\" ou \"nosso\")."
+          ]
+        },
+        {
+          "heading": "3. Uso do Serviço",
+          "body": [
+            "O Serviço permite converter, editar, comprimir, proteger e desbloquear arquivos PDF e outros relacionados. É oferecido gratuitamente. Você é responsável por ter o direito legal de processar os arquivos que enviar."
+          ]
+        },
+        {
+          "heading": "4. Uso aceitável",
+          "body": [
+            "Você concorda em não usar o Serviço para fins ilegais nem processar arquivos que violem direitos de terceiros, contenham malware ou descumpram a lei aplicável. Não tente interromper ou sobrecarregar o Serviço nem obter acesso não autorizado a ele ou a seus sistemas."
+          ]
+        },
+        {
+          "heading": "5. Seus arquivos e conteúdo",
+          "body": [
+            "Você mantém todos os direitos sobre seus arquivos. Não reivindicamos a propriedade deles e os processamos apenas para realizar a tarefa solicitada. Não guardamos os arquivos nem os resultados após o processamento, conforme descrito em nossa Política de Privacidade."
+          ]
+        },
+        {
+          "heading": "6. Propriedade intelectual",
+          "body": [
+            "Todo o software, design, texto, gráficos e demais materiais do Serviço, exceto seus arquivos, pertencem à XYZ Lab Pte. Ltd. ou são licenciados a ela e são protegidos pelas leis de propriedade intelectual. Você não pode copiá-los, modificá-los ou distribuí-los sem nosso consentimento prévio por escrito."
+          ]
+        },
+        {
+          "heading": "7. Isenção de garantias",
+          "body": [
+            "O Serviço é fornecido \"no estado em que se encontra\" e \"conforme disponível\", sem garantias de qualquer tipo, expressas ou implícitas. Não garantimos que funcione sem interrupções ou erros, nem que os resultados sejam exatos ou adequados a um fim específico. Guarde seus arquivos originais e confira os resultados."
+          ]
+        },
+        {
+          "heading": "8. Limitação de responsabilidade",
+          "body": [
+            "Na máxima extensão permitida por lei, a XYZ Lab Pte. Ltd. não se responsabiliza por danos indiretos, incidentais, especiais ou consequenciais, nem por perda de dados, lucros ou negócios decorrente do uso do Serviço."
+          ]
+        },
+        {
+          "heading": "9. Privacidade",
+          "body": [
+            "Nossa Política de Privacidade explica como coletamos, usamos e protegemos suas informações."
+          ]
+        },
+        {
+          "heading": "10. Alterações nestes Termos",
+          "body": [
+            "Podemos atualizar estes Termos periodicamente. As alterações são publicadas nesta página com a nova data. Se continuar usando o Serviço depois que uma alteração entrar em vigor, você aceita os Termos revisados."
+          ]
+        },
+        {
+          "heading": "11. Lei aplicável",
+          "body": [
+            "Estes Termos são regidos pelas leis de Singapura, cujos tribunais têm jurisdição exclusiva. Isso não retira os direitos que a lei de defesa do consumidor do seu país lhe garante. Se uma tradução divergir da versão em inglês, prevalece a versão em inglês."
+          ]
+        },
+        {
+          "heading": "12. Contato",
+          "body": [
+            "Se tiver dúvidas sobre estes Termos, fale com a XYZ Lab Pte. Ltd., 160 Robinson Road, #14-04, Singapore Business Federation Center, Singapore 068914, ou envie um e-mail para hello@xyzlab.com."
+          ]
+        }
+      ]
     }
   }
 }

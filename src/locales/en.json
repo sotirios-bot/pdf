@@ -49,12 +49,14 @@
     "privacy": "Privacy Policy",
     "terms": "Terms and Conditions",
     "sitemap": "Sitemap",
-    "toolsHeading": "Tools"
+    "toolsHeading": "Tools",
+    "property": "A property of {x}",
+    "madeIn": "Made with ❤️ in Singapore"
   },
   "common": {
     "languageLabel": "Language",
     "relatedTools": "Related tools",
-    "trustNote": "🔒 {type} files are processed over SSL and deleted within a few hours — no sign-up",
+    "trustNote": "🔒 {type} files travel over an encrypted connection and are not kept — no sign-up",
     "convertAnother": "Convert another",
     "errors": {
       "locked": "This PDF is password-protected. Remove the password with Unlock PDF first.",
@@ -81,7 +83,7 @@
     }
   },
   "meta": {
-    "manifestDescription": "Convert PDF to Excel for free — fast, online, and secure.",
+    "manifestDescription": "Free online PDF tools: convert, compress, merge, split and protect PDFs. No sign-up.",
     "notFoundTitle": "404 — Page Not Found | PDFConvertMe",
     "notFoundDescription": "The page you’re looking for could not be found.",
     "notFoundText": "Sorry, the page you’re looking for doesn’t exist or has moved.",
@@ -308,7 +310,7 @@
           },
           {
             "title": "Download the result",
-            "text": "Your new file is ready in seconds. Uploaded files are encrypted in transit and automatically deleted from our servers within a few hours."
+            "text": "Your new file is ready in seconds, and we don't keep a copy of anything you convert."
           }
         ]
       },
@@ -317,7 +319,7 @@
         "items": [
           {
             "title": "Private and secure",
-            "text": "Every upload travels over an encrypted (SSL) connection and is deleted automatically within a few hours. No one reviews your files."
+            "text": "Files are processed automatically over an encrypted (SSL) connection and are not kept afterwards. No one looks at them."
           },
           {
             "title": "Fast and accurate",
@@ -350,7 +352,7 @@
           },
           {
             "q": "Are my files secure and private?",
-            "a": "Your file is sent over an encrypted (SSL) connection and processed automatically without anyone reviewing it. Uploaded files are deleted from our servers automatically within a few hours."
+            "a": "Yes. Files up to about 4 MB are sent over an encrypted (SSL) connection, processed automatically and not kept afterwards. Larger files are processed in your own browser and never uploaded. No one looks at your files."
           },
           {
             "q": "Do I need to install anything or sign up?",
@@ -393,7 +395,7 @@
         "errorTooLarge": "That file is too large. The maximum size is 20 MB."
       },
       "howTo": {
-        "heading": "How to Convert Files to and from PDF Free",
+        "heading": "How to Convert a PDF to Excel for Free",
         "steps": [
           {
             "title": "Upload",
@@ -405,7 +407,7 @@
           },
           {
             "title": "Download",
-            "text": "Your new Excel document will be ready to download immediately. After the download is complete, any remaining files you uploaded will be purged from our server."
+            "text": "Your new Excel document will be ready to download immediately. We don't keep a copy of your files."
           }
         ]
       },
@@ -426,7 +428,7 @@
           },
           {
             "q": "Are my files secure and private?",
-            "a": "Your file is sent over an encrypted (SSL) connection and processed automatically without anyone reviewing it. Uploaded files are deleted from our servers automatically within a few hours."
+            "a": "Yes. Files up to about 4 MB are sent over an encrypted (SSL) connection, processed automatically and not kept afterwards. Larger files are processed in your own browser and never uploaded. No one looks at your files."
           },
           {
             "q": "Can I convert a scanned PDF?",
@@ -468,7 +470,7 @@
         "items": [
           {
             "title": "Private and secure",
-            "text": "Every upload travels over an encrypted (SSL) connection and is deleted automatically within a few hours. No one reviews your files."
+            "text": "Files are processed automatically over an encrypted (SSL) connection and are not kept afterwards. No one looks at them."
           },
           {
             "title": "Fast and accurate",
@@ -525,8 +527,8 @@
             "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
-            "title": "Your files are deleted",
-            "text": "Uploaded files are encrypted in transit and automatically removed from our servers within a few hours."
+            "title": "Your files are not kept",
+            "text": "Files up to about 4 MB are processed in memory on our server and not kept afterwards. Larger files are processed in your own browser and never uploaded."
           }
         ]
       }
@@ -561,7 +563,7 @@
           },
           {
             "title": "Download",
-            "text": "Your new Word document will be ready to download immediately. After the download is complete, any remaining files you uploaded will be purged from our server."
+            "text": "Your new Word document will be ready to download immediately. We don't keep a copy of your files."
           }
         ]
       },
@@ -582,7 +584,7 @@
           },
           {
             "q": "Are my files secure and private?",
-            "a": "Your file is sent over an encrypted (SSL) connection and processed automatically without anyone reviewing it. Uploaded files are deleted from our servers automatically within a few hours."
+            "a": "Yes. Files up to about 4 MB are sent over an encrypted (SSL) connection, processed automatically and not kept afterwards. Larger files are processed in your own browser and never uploaded. No one looks at your files."
           },
           {
             "q": "Can I convert a scanned PDF?",
@@ -620,7 +622,7 @@
         "items": [
           {
             "title": "Private and secure",
-            "text": "Every upload travels over an encrypted (SSL) connection and is deleted automatically within a few hours. No one reviews your files."
+            "text": "Files are processed automatically over an encrypted (SSL) connection and are not kept afterwards. No one looks at them."
           },
           {
             "title": "Fast and accurate",
@@ -681,8 +683,8 @@
             "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
-            "title": "Your files are deleted",
-            "text": "Uploaded files are encrypted in transit and automatically removed from our servers within a few hours."
+            "title": "Your files are not kept",
+            "text": "Files up to about 4 MB are processed in memory on our server and not kept afterwards. Larger files are processed in your own browser and never uploaded."
           }
         ]
       }
@@ -717,7 +719,7 @@
           },
           {
             "title": "Download",
-            "text": "Your new PowerPoint presentation will be ready to download immediately. After the download is complete, any remaining files you uploaded will be purged from our server."
+            "text": "Your new PowerPoint presentation will be ready to download immediately. We don't keep a copy of your files."
           }
         ]
       },
@@ -738,7 +740,7 @@
           },
           {
             "q": "Are my files secure and private?",
-            "a": "Your file is sent over an encrypted (SSL) connection and processed automatically without anyone reviewing it. Uploaded files are deleted from our servers automatically within a few hours."
+            "a": "Yes. Files up to about 4 MB are sent over an encrypted (SSL) connection, processed automatically and not kept afterwards. Larger files are processed in your own browser and never uploaded. No one looks at your files."
           },
           {
             "q": "Can I convert a scanned PDF?",
@@ -776,7 +778,7 @@
         "items": [
           {
             "title": "Private and secure",
-            "text": "Every upload travels over an encrypted (SSL) connection and is deleted automatically within a few hours. No one reviews your files."
+            "text": "Files are processed automatically over an encrypted (SSL) connection and are not kept afterwards. No one looks at them."
           },
           {
             "title": "Fast and accurate",
@@ -837,8 +839,8 @@
             "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
-            "title": "Your files are deleted",
-            "text": "Uploaded files are encrypted in transit and automatically removed from our servers within a few hours."
+            "title": "Your files are not kept",
+            "text": "Files up to about 4 MB are processed in memory on our server and not kept afterwards. Larger files are processed in your own browser and never uploaded."
           }
         ]
       }
@@ -873,7 +875,7 @@
           },
           {
             "title": "Download",
-            "text": "Your new PDF will be ready to download immediately. After the download is complete, any remaining files you uploaded will be purged from our server."
+            "text": "Your new PDF will be ready to download immediately. We don't keep a copy of your files."
           }
         ]
       },
@@ -894,7 +896,7 @@
           },
           {
             "q": "Are my files secure and private?",
-            "a": "Your file is sent over an encrypted (SSL) connection and processed automatically without anyone reviewing it. Uploaded files are deleted from our servers automatically within a few hours."
+            "a": "Yes. Files up to about 4 MB are sent over an encrypted (SSL) connection, processed automatically and not kept afterwards. Larger files are processed in your own browser and never uploaded. No one looks at your files."
           },
           {
             "q": "Does it work on Windows, Mac, and mobile?",
@@ -928,7 +930,7 @@
         "items": [
           {
             "title": "Private and secure",
-            "text": "Every upload travels over an encrypted (SSL) connection and is deleted automatically within a few hours. No one reviews your files."
+            "text": "Files are processed automatically over an encrypted (SSL) connection and are not kept afterwards. No one looks at them."
           },
           {
             "title": "Fast and accurate",
@@ -989,8 +991,8 @@
             "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
-            "title": "Your files are deleted",
-            "text": "Uploaded files are encrypted in transit and automatically removed from our servers within a few hours."
+            "title": "Your files are not kept",
+            "text": "Files up to about 4 MB are processed in memory on our server and not kept afterwards. Larger files are processed in your own browser and never uploaded."
           }
         ]
       }
@@ -1025,7 +1027,7 @@
           },
           {
             "title": "Download",
-            "text": "Your new PDF will be ready to download immediately. After the download is complete, any remaining files you uploaded will be purged from our server."
+            "text": "Your new PDF will be ready to download immediately. We don't keep a copy of your files."
           }
         ]
       },
@@ -1046,7 +1048,7 @@
           },
           {
             "q": "Are my files secure and private?",
-            "a": "Your file is sent over an encrypted (SSL) connection and processed automatically without anyone reviewing it. Uploaded files are deleted from our servers automatically within a few hours."
+            "a": "Yes. Files up to about 4 MB are sent over an encrypted (SSL) connection, processed automatically and not kept afterwards. Larger files are processed in your own browser and never uploaded. No one looks at your files."
           },
           {
             "q": "Does it work on Windows, Mac, and mobile?",
@@ -1080,7 +1082,7 @@
         "items": [
           {
             "title": "Private and secure",
-            "text": "Every upload travels over an encrypted (SSL) connection and is deleted automatically within a few hours. No one reviews your files."
+            "text": "Files are processed automatically over an encrypted (SSL) connection and are not kept afterwards. No one looks at them."
           },
           {
             "title": "Fast and accurate",
@@ -1141,8 +1143,8 @@
             "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
-            "title": "Your files are deleted",
-            "text": "Uploaded files are encrypted in transit and automatically removed from our servers within a few hours."
+            "title": "Your files are not kept",
+            "text": "Files up to about 4 MB are processed in memory on our server and not kept afterwards. Larger files are processed in your own browser and never uploaded."
           }
         ]
       }
@@ -1178,7 +1180,7 @@
           },
           {
             "title": "Download",
-            "text": "Your merged PDF will be ready to download immediately. After the download is complete, any remaining files you uploaded will be purged from our server."
+            "text": "Your merged PDF will be ready to download immediately. We don't keep a copy of your files."
           }
         ]
       },
@@ -1199,7 +1201,7 @@
           },
           {
             "q": "Are my files secure and private?",
-            "a": "Your files are sent over an encrypted (SSL) connection and processed automatically without anyone reviewing them. Uploaded files are deleted from our servers automatically within a few hours."
+            "a": "Yes. Files up to about 4 MB are sent over an encrypted (SSL) connection, processed automatically and not kept afterwards. Larger files are processed in your own browser and never uploaded. No one looks at your files."
           },
           {
             "q": "Does it work on Windows, Mac, and mobile?",
@@ -1233,7 +1235,7 @@
         "items": [
           {
             "title": "Private and secure",
-            "text": "Every upload travels over an encrypted (SSL) connection and is deleted automatically within a few hours. No one reviews your files."
+            "text": "Files are processed automatically over an encrypted (SSL) connection and are not kept afterwards. No one looks at them."
           },
           {
             "title": "Fast and accurate",
@@ -1294,8 +1296,8 @@
             "text": "Each file can be up to 20 MB and the combined total can be up to 40 MB, which covers most everyday documents."
           },
           {
-            "title": "Your files are deleted",
-            "text": "Uploaded files are encrypted in transit and automatically removed from our servers within a few hours."
+            "title": "Your files are not kept",
+            "text": "Files up to about 4 MB are processed in memory on our server and not kept afterwards. Larger files are processed in your own browser and never uploaded."
           }
         ]
       }
@@ -1330,7 +1332,7 @@
           },
           {
             "title": "Download",
-            "text": "Your ZIP of single-page PDFs will be ready to download immediately. After the download is complete, any remaining files you uploaded will be purged from our server."
+            "text": "Your ZIP of single-page PDFs will be ready to download immediately. We don't keep a copy of your files."
           }
         ]
       },
@@ -1351,7 +1353,7 @@
           },
           {
             "q": "Are my files secure and private?",
-            "a": "Your file is sent over an encrypted (SSL) connection and processed automatically without anyone reviewing it. Uploaded files are deleted from our servers automatically within a few hours."
+            "a": "Yes. Files up to about 4 MB are sent over an encrypted (SSL) connection, processed automatically and not kept afterwards. Larger files are processed in your own browser and never uploaded. No one looks at your files."
           },
           {
             "q": "Does it work on Windows, Mac, and mobile?",
@@ -1385,7 +1387,7 @@
         "items": [
           {
             "title": "Private and secure",
-            "text": "Every upload travels over an encrypted (SSL) connection and is deleted automatically within a few hours. No one reviews your files."
+            "text": "Files are processed automatically over an encrypted (SSL) connection and are not kept afterwards. No one looks at them."
           },
           {
             "title": "Fast and accurate",
@@ -1446,8 +1448,8 @@
             "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
-            "title": "Your files are deleted",
-            "text": "Uploaded files are encrypted in transit and automatically removed from our servers within a few hours."
+            "title": "Your files are not kept",
+            "text": "Files up to about 4 MB are processed in memory on our server and not kept afterwards. Larger files are processed in your own browser and never uploaded."
           }
         ]
       }
@@ -1483,7 +1485,7 @@
           },
           {
             "title": "Download",
-            "text": "Your new PDF without those pages will be ready to download immediately. After the download is complete, any remaining files you uploaded will be purged from our server."
+            "text": "Your new PDF without those pages will be ready to download immediately. We don't keep a copy of your files."
           }
         ]
       },
@@ -1504,7 +1506,7 @@
           },
           {
             "q": "Are my files secure and private?",
-            "a": "Your file is sent over an encrypted (SSL) connection and processed automatically without anyone reviewing it. Uploaded files are deleted from our servers automatically within a few hours."
+            "a": "Yes. Files up to about 4 MB are sent over an encrypted (SSL) connection, processed automatically and not kept afterwards. Larger files are processed in your own browser and never uploaded. No one looks at your files."
           },
           {
             "q": "Does it work on Windows, Mac, and mobile?",
@@ -1538,7 +1540,7 @@
         "items": [
           {
             "title": "Private and secure",
-            "text": "Every upload travels over an encrypted (SSL) connection and is deleted automatically within a few hours. No one reviews your files."
+            "text": "Files are processed automatically over an encrypted (SSL) connection and are not kept afterwards. No one looks at them."
           },
           {
             "title": "Fast and accurate",
@@ -1599,8 +1601,8 @@
             "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
-            "title": "Your files are deleted",
-            "text": "Uploaded files are encrypted in transit and automatically removed from our servers within a few hours."
+            "title": "Your files are not kept",
+            "text": "Files up to about 4 MB are processed in memory on our server and not kept afterwards. Larger files are processed in your own browser and never uploaded."
           }
         ]
       }
@@ -1635,7 +1637,7 @@
           },
           {
             "title": "Download",
-            "text": "Your smaller PDF will be ready to download immediately. After the download is complete, any remaining files you uploaded will be purged from our server."
+            "text": "Your smaller PDF will be ready to download immediately. We don't keep a copy of your files."
           }
         ]
       },
@@ -1656,7 +1658,7 @@
           },
           {
             "q": "Are my files secure and private?",
-            "a": "Your file is sent over an encrypted (SSL) connection and processed automatically without anyone reviewing it. Uploaded files are deleted from our servers automatically within a few hours."
+            "a": "Yes. Files up to about 4 MB are sent over an encrypted (SSL) connection, processed automatically and not kept afterwards. Larger files are processed in your own browser and never uploaded. No one looks at your files."
           },
           {
             "q": "Does it work on Windows, Mac, and mobile?",
@@ -1694,7 +1696,7 @@
         "items": [
           {
             "title": "Private and secure",
-            "text": "Every upload travels over an encrypted (SSL) connection and is deleted automatically within a few hours. No one reviews your files."
+            "text": "Files are processed automatically over an encrypted (SSL) connection and are not kept afterwards. No one looks at them."
           },
           {
             "title": "Fast and accurate",
@@ -1755,8 +1757,8 @@
             "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
-            "title": "Your files are deleted",
-            "text": "Uploaded files are encrypted in transit and automatically removed from our servers within a few hours."
+            "title": "Your files are not kept",
+            "text": "Files up to about 4 MB are processed in memory on our server and not kept afterwards. Larger files are processed in your own browser and never uploaded."
           }
         ]
       }
@@ -1791,7 +1793,7 @@
           },
           {
             "title": "Download",
-            "text": "Your new PDF will be ready to download immediately. After the download is complete, any remaining files you uploaded will be purged from our server."
+            "text": "Your new PDF will be ready to download immediately. We don't keep a copy of your files."
           }
         ]
       },
@@ -1812,7 +1814,7 @@
           },
           {
             "q": "Are my files secure and private?",
-            "a": "Your file is sent over an encrypted (SSL) connection and processed automatically without anyone reviewing it. Uploaded files are deleted from our servers automatically within a few hours."
+            "a": "Yes. Files up to about 4 MB are sent over an encrypted (SSL) connection, processed automatically and not kept afterwards. Larger files are processed in your own browser and never uploaded. No one looks at your files."
           },
           {
             "q": "Does it work on Windows, Mac, and mobile?",
@@ -1846,7 +1848,7 @@
         "items": [
           {
             "title": "Private and secure",
-            "text": "Every upload travels over an encrypted (SSL) connection and is deleted automatically within a few hours. No one reviews your files."
+            "text": "Files are processed automatically over an encrypted (SSL) connection and are not kept afterwards. No one looks at them."
           },
           {
             "title": "Fast and accurate",
@@ -1907,8 +1909,8 @@
             "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
-            "title": "Your files are deleted",
-            "text": "Uploaded files are encrypted in transit and automatically removed from our servers within a few hours."
+            "title": "Your files are not kept",
+            "text": "Files up to about 4 MB are processed in memory on our server and not kept afterwards. Larger files are processed in your own browser and never uploaded."
           }
         ]
       }
@@ -1943,7 +1945,7 @@
           },
           {
             "title": "Download",
-            "text": "Your new PDF will be ready to download immediately. After the download is complete, any remaining files you uploaded will be purged from our server."
+            "text": "Your new PDF will be ready to download immediately. We don't keep a copy of your files."
           }
         ]
       },
@@ -1964,7 +1966,7 @@
           },
           {
             "q": "Are my files secure and private?",
-            "a": "Your file is sent over an encrypted (SSL) connection and processed automatically without anyone reviewing it. Uploaded files are deleted from our servers automatically within a few hours."
+            "a": "Yes. Files up to about 4 MB are sent over an encrypted (SSL) connection, processed automatically and not kept afterwards. Larger files are processed in your own browser and never uploaded. No one looks at your files."
           },
           {
             "q": "Does it work on Windows, Mac, and mobile?",
@@ -1998,7 +2000,7 @@
         "items": [
           {
             "title": "Private and secure",
-            "text": "Every upload travels over an encrypted (SSL) connection and is deleted automatically within a few hours. No one reviews your files."
+            "text": "Files are processed automatically over an encrypted (SSL) connection and are not kept afterwards. No one looks at them."
           },
           {
             "title": "Fast and accurate",
@@ -2059,8 +2061,8 @@
             "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
-            "title": "Your files are deleted",
-            "text": "Uploaded files are encrypted in transit and automatically removed from our servers within a few hours."
+            "title": "Your files are not kept",
+            "text": "Files up to about 4 MB are processed in memory on our server and not kept afterwards. Larger files are processed in your own browser and never uploaded."
           }
         ]
       }
@@ -2095,7 +2097,7 @@
           },
           {
             "title": "Download",
-            "text": "Your new text file will be ready to download immediately. After the download is complete, any remaining files you uploaded will be purged from our server."
+            "text": "Your new text file will be ready to download immediately. We don't keep a copy of your files."
           }
         ]
       },
@@ -2116,7 +2118,7 @@
           },
           {
             "q": "Are my files secure and private?",
-            "a": "Your file is sent over an encrypted (SSL) connection and processed automatically without anyone reviewing it. Uploaded files are deleted from our servers automatically within a few hours."
+            "a": "Yes. Files up to about 4 MB are sent over an encrypted (SSL) connection, processed automatically and not kept afterwards. Larger files are processed in your own browser and never uploaded. No one looks at your files."
           },
           {
             "q": "Does it work on Windows, Mac, and mobile?",
@@ -2150,7 +2152,7 @@
         "items": [
           {
             "title": "Private and secure",
-            "text": "Every upload travels over an encrypted (SSL) connection and is deleted automatically within a few hours. No one reviews your files."
+            "text": "Files are processed automatically over an encrypted (SSL) connection and are not kept afterwards. No one looks at them."
           },
           {
             "title": "Fast and accurate",
@@ -2211,8 +2213,8 @@
             "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
-            "title": "Your files are deleted",
-            "text": "Uploaded files are encrypted in transit and automatically removed from our servers within a few hours."
+            "title": "Your files are not kept",
+            "text": "Files up to about 4 MB are processed in memory on our server and not kept afterwards. Larger files are processed in your own browser and never uploaded."
           }
         ]
       }
@@ -2247,7 +2249,7 @@
           },
           {
             "title": "Download",
-            "text": "Your new DXF drawing will be ready to download immediately — open it in AutoCAD or any CAD app. After the download is complete, any remaining files you uploaded will be purged from our server."
+            "text": "Your new DXF drawing will be ready to download immediately — open it in AutoCAD or any CAD app. We don't keep a copy of your files."
           }
         ]
       },
@@ -2272,7 +2274,7 @@
           },
           {
             "q": "Are my files secure and private?",
-            "a": "Your file is sent over an encrypted (SSL) connection and processed automatically without anyone reviewing it. Uploaded files are deleted from our servers automatically within a few hours."
+            "a": "Yes. Files up to about 4 MB are sent over an encrypted (SSL) connection, processed automatically and not kept afterwards. Larger files are processed in your own browser and never uploaded. No one looks at your files."
           },
           {
             "q": "Does it work on Windows, Mac, and mobile?",
@@ -2302,7 +2304,7 @@
         "items": [
           {
             "title": "Private and secure",
-            "text": "Every upload travels over an encrypted (SSL) connection and is deleted automatically within a few hours. No one reviews your files."
+            "text": "Files are processed automatically over an encrypted (SSL) connection and are not kept afterwards. No one looks at them."
           },
           {
             "title": "Fast and accurate",
@@ -2363,8 +2365,8 @@
             "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
-            "title": "Your files are deleted",
-            "text": "Uploaded files are encrypted in transit and automatically removed from our servers within a few hours."
+            "title": "Your files are not kept",
+            "text": "Files up to about 4 MB are processed in memory on our server and not kept afterwards. Larger files are processed in your own browser and never uploaded."
           }
         ]
       }
@@ -2400,7 +2402,7 @@
           },
           {
             "title": "Download",
-            "text": "Your new PDF will be ready to download immediately. After the download is complete, any remaining files you uploaded will be purged from our server."
+            "text": "Your new PDF will be ready to download immediately. We don't keep a copy of your files."
           }
         ]
       },
@@ -2421,7 +2423,7 @@
           },
           {
             "q": "Are my files secure and private?",
-            "a": "Your file is sent over an encrypted (SSL) connection and processed automatically without anyone reviewing it. Uploaded files are deleted from our servers automatically within a few hours."
+            "a": "Yes. Files up to about 4 MB are sent over an encrypted (SSL) connection, processed automatically and not kept afterwards. Larger files are processed in your own browser and never uploaded. No one looks at your files."
           },
           {
             "q": "Does it work on Windows, Mac, and mobile?",
@@ -2455,7 +2457,7 @@
         "items": [
           {
             "title": "Private and secure",
-            "text": "Every upload travels over an encrypted (SSL) connection and is deleted automatically within a few hours. No one reviews your files."
+            "text": "Files are processed automatically over an encrypted (SSL) connection and are not kept afterwards. No one looks at them."
           },
           {
             "title": "Fast and accurate",
@@ -2516,8 +2518,8 @@
             "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
-            "title": "Your files are deleted",
-            "text": "Uploaded files are encrypted in transit and automatically removed from our servers within a few hours."
+            "title": "Your files are not kept",
+            "text": "Files up to about 4 MB are processed in memory on our server and not kept afterwards. Larger files are processed in your own browser and never uploaded."
           }
         ]
       }
@@ -2552,7 +2554,7 @@
           },
           {
             "title": "Download",
-            "text": "Your new PDF will be ready to download immediately. After the download is complete, any remaining files you uploaded will be purged from our server."
+            "text": "Your new PDF will be ready to download immediately. We don't keep a copy of your files."
           }
         ]
       },
@@ -2573,7 +2575,7 @@
           },
           {
             "q": "Are my files secure and private?",
-            "a": "Your file is sent over an encrypted (SSL) connection and processed automatically without anyone reviewing it. Uploaded files are deleted from our servers automatically within a few hours."
+            "a": "Yes. Files up to about 4 MB are sent over an encrypted (SSL) connection, processed automatically and not kept afterwards. Larger files are processed in your own browser and never uploaded. No one looks at your files."
           },
           {
             "q": "Does it work on Windows, Mac, and mobile?",
@@ -2603,7 +2605,7 @@
         "items": [
           {
             "title": "Private and secure",
-            "text": "Every upload travels over an encrypted (SSL) connection and is deleted automatically within a few hours. No one reviews your files."
+            "text": "Files are processed automatically over an encrypted (SSL) connection and are not kept afterwards. No one looks at them."
           },
           {
             "title": "Fast and accurate",
@@ -2664,8 +2666,8 @@
             "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
-            "title": "Your files are deleted",
-            "text": "Uploaded files are encrypted in transit and automatically removed from our servers within a few hours."
+            "title": "Your files are not kept",
+            "text": "Files up to about 4 MB are processed in memory on our server and not kept afterwards. Larger files are processed in your own browser and never uploaded."
           }
         ]
       }
@@ -2701,7 +2703,7 @@
           },
           {
             "title": "Download",
-            "text": "Your new PDF with only those pages will be ready to download immediately. After the download is complete, any remaining files you uploaded will be purged from our server."
+            "text": "Your new PDF with only those pages will be ready to download immediately. We don't keep a copy of your files."
           }
         ]
       },
@@ -2722,7 +2724,7 @@
           },
           {
             "q": "Are my files secure and private?",
-            "a": "Your file is sent over an encrypted (SSL) connection and processed automatically without anyone reviewing it. Uploaded files are deleted from our servers automatically within a few hours."
+            "a": "Yes. Files up to about 4 MB are sent over an encrypted (SSL) connection, processed automatically and not kept afterwards. Larger files are processed in your own browser and never uploaded. No one looks at your files."
           },
           {
             "q": "Does it work on Windows, Mac, and mobile?",
@@ -2752,7 +2754,7 @@
         "items": [
           {
             "title": "Private and secure",
-            "text": "Every upload travels over an encrypted (SSL) connection and is deleted automatically within a few hours. No one reviews your files."
+            "text": "Files are processed automatically over an encrypted (SSL) connection and are not kept afterwards. No one looks at them."
           },
           {
             "title": "Fast and accurate",
@@ -2813,8 +2815,8 @@
             "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
-            "title": "Your files are deleted",
-            "text": "Uploaded files are encrypted in transit and automatically removed from our servers within a few hours."
+            "title": "Your files are not kept",
+            "text": "Files up to about 4 MB are processed in memory on our server and not kept afterwards. Larger files are processed in your own browser and never uploaded."
           }
         ]
       }
@@ -2850,7 +2852,7 @@
           },
           {
             "title": "Download",
-            "text": "Your watermarked PDF will be ready to download immediately. After the download is complete, any remaining files you uploaded will be purged from our server."
+            "text": "Your watermarked PDF will be ready to download immediately. We don't keep a copy of your files."
           }
         ]
       },
@@ -2871,7 +2873,7 @@
           },
           {
             "q": "Are my files secure and private?",
-            "a": "Your file is sent over an encrypted (SSL) connection and processed automatically without anyone reviewing it. Uploaded files are deleted from our servers automatically within a few hours."
+            "a": "Yes. Files up to about 4 MB are sent over an encrypted (SSL) connection, processed automatically and not kept afterwards. Larger files are processed in your own browser and never uploaded. No one looks at your files."
           },
           {
             "q": "Does it work on Windows, Mac, and mobile?",
@@ -2905,7 +2907,7 @@
         "items": [
           {
             "title": "Private and secure",
-            "text": "Every upload travels over an encrypted (SSL) connection and is deleted automatically within a few hours. No one reviews your files."
+            "text": "Files are processed automatically over an encrypted (SSL) connection and are not kept afterwards. No one looks at them."
           },
           {
             "title": "Fast and accurate",
@@ -2966,8 +2968,8 @@
             "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
-            "title": "Your files are deleted",
-            "text": "Uploaded files are encrypted in transit and automatically removed from our servers within a few hours."
+            "title": "Your files are not kept",
+            "text": "Files up to about 4 MB are processed in memory on our server and not kept afterwards. Larger files are processed in your own browser and never uploaded."
           }
         ]
       }
@@ -3002,7 +3004,7 @@
           },
           {
             "title": "Download",
-            "text": "Your numbered PDF will be ready to download immediately. After the download is complete, any remaining files you uploaded will be purged from our server."
+            "text": "Your numbered PDF will be ready to download immediately. We don't keep a copy of your files."
           }
         ]
       },
@@ -3023,7 +3025,7 @@
           },
           {
             "q": "Are my files secure and private?",
-            "a": "Your file is sent over an encrypted (SSL) connection and processed automatically without anyone reviewing it. Uploaded files are deleted from our servers automatically within a few hours."
+            "a": "Yes. Files up to about 4 MB are sent over an encrypted (SSL) connection, processed automatically and not kept afterwards. Larger files are processed in your own browser and never uploaded. No one looks at your files."
           },
           {
             "q": "Does it work on Windows, Mac, and mobile?",
@@ -3057,7 +3059,7 @@
         "items": [
           {
             "title": "Private and secure",
-            "text": "Every upload travels over an encrypted (SSL) connection and is deleted automatically within a few hours. No one reviews your files."
+            "text": "Files are processed automatically over an encrypted (SSL) connection and are not kept afterwards. No one looks at them."
           },
           {
             "title": "Fast and accurate",
@@ -3118,101 +3120,99 @@
             "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
-            "title": "Your files are deleted",
-            "text": "Uploaded files are encrypted in transit and automatically removed from our servers within a few hours."
+            "title": "Your files are not kept",
+            "text": "Files up to about 4 MB are processed in memory on our server and not kept afterwards. Larger files are processed in your own browser and never uploaded."
           }
         ]
       }
     },
     "terms": {
       "slug": "terms",
-      "title": "Terms and Conditions — PDFConvertMe by Mytheon Technologies",
-      "metaDescription": "Read the Terms and Conditions for using the PDFConvertMe online file conversion service, operated by Mytheon Technologies",
+      "title": "Terms and Conditions — PDFConvertMe",
+      "metaDescription": "The terms for using PDFConvertMe's free online PDF tools, operated by XYZ Lab Pte. Ltd. in Singapore.",
       "h1": "Terms and Conditions",
       "lastUpdatedLabel": "Last updated",
-      "lastUpdated": "2 June 2026",
       "sections": [
         {
           "heading": "1. Acceptance of Terms",
           "body": [
-            "These Terms and Conditions (\"Terms\") govern your access to and use of this website and its file conversion services (the \"Service\"). By accessing or using the Service, you agree to be bound by these Terms. If you do not agree with any part of these Terms, please do not use the Service."
+            "These Terms and Conditions (\"Terms\") govern your access to and use of this website and its file conversion services (the \"Service\"). By using the Service, you agree to these Terms. If you do not agree with any part of them, please do not use the Service."
           ]
         },
         {
           "heading": "2. About Us",
           "body": [
-            "The Service is operated by Mytheon Technologies, a company with its registered office at 133/1 Gagarin Avenue, Almaty, Kazakhstan (\"Mytheon Technologies\", \"we\", \"us\", or \"our\")."
+            "The Service is owned and operated by XYZ Lab Pte. Ltd. (xyzlab.com), 160 Robinson Road, #14-04, Singapore Business Federation Center, Singapore 068914 (\"we\", \"us\", or \"our\")."
           ]
         },
         {
           "heading": "3. Use of the Service",
           "body": [
-            "The Service allows you to convert PDF files into Excel spreadsheets and to use related file conversion tools. The Service is provided free of charge. You are responsible for ensuring that you have the legal right to upload and convert any file you submit."
+            "The Service lets you convert, edit, compress, protect, and unlock PDF and related files. It is provided free of charge. You are responsible for having the legal right to process any file you submit."
           ]
         },
         {
           "heading": "4. Acceptable Use",
           "body": [
-            "You agree not to use the Service for any unlawful purpose or to upload any file that infringes the rights of others, contains malware, or violates any applicable law. You must not attempt to disrupt, overload, reverse engineer, or gain unauthorised access to the Service or its underlying systems."
+            "You agree not to use the Service for any unlawful purpose, or to process any file that infringes the rights of others, contains malware, or violates any applicable law. You must not attempt to disrupt, overload, or gain unauthorised access to the Service or its underlying systems."
           ]
         },
         {
           "heading": "5. Your Files and Content",
           "body": [
-            "You retain all ownership rights in the files you upload. We do not claim ownership of your content and process your files solely to provide the conversion you request. Uploaded files and their converted outputs are automatically deleted from our servers within a short period, as described in our Privacy Policy."
+            "You keep all rights in your files. We do not claim ownership of them and process them only to perform the task you request. We do not keep your files or the results after processing, as described in our Privacy Policy."
           ]
         },
         {
           "heading": "6. Intellectual Property",
           "body": [
-            "All software, design, text, graphics, and other materials that form part of the Service, excluding your uploaded files, are owned by or licensed to Mytheon Technologies and are protected by applicable intellectual property laws. You may not copy, modify, or distribute them without our prior written consent."
+            "All software, design, text, graphics, and other materials that form part of the Service, excluding your files, are owned by or licensed to XYZ Lab Pte. Ltd. and are protected by intellectual property laws. You may not copy, modify, or distribute them without our prior written consent."
           ]
         },
         {
           "heading": "7. Disclaimer of Warranties",
           "body": [
-            "The Service is provided \"as is\" and \"as available\" without warranties of any kind, whether express or implied. We do not warrant that the Service will be uninterrupted or error-free, or that conversion results will be accurate or fit for any particular purpose."
+            "The Service is provided \"as is\" and \"as available\", without warranties of any kind, whether express or implied. We do not warrant that the Service will be uninterrupted or error-free, or that results will be accurate or fit for any particular purpose. Please keep your original files and check the results."
           ]
         },
         {
           "heading": "8. Limitation of Liability",
           "body": [
-            "To the maximum extent permitted by law, Mytheon Technologies shall not be liable for any indirect, incidental, special, or consequential damages, or for any loss of data, profits, or business arising out of or in connection with your use of the Service."
+            "To the maximum extent permitted by law, XYZ Lab Pte. Ltd. is not liable for any indirect, incidental, special, or consequential damages, or for any loss of data, profits, or business arising from your use of the Service."
           ]
         },
         {
           "heading": "9. Privacy",
           "body": [
-            "Your use of the Service is also governed by our Privacy Policy, which explains how we collect, use, and protect your information."
+            "Our Privacy Policy explains how we collect, use, and protect your information."
           ]
         },
         {
           "heading": "10. Changes to These Terms",
           "body": [
-            "We may update these Terms from time to time. Any changes will be posted on this page with an updated effective date. Your continued use of the Service after changes take effect constitutes acceptance of the revised Terms."
+            "We may update these Terms from time to time. Changes are posted on this page with an updated date. If you continue to use the Service after a change takes effect, you accept the revised Terms."
           ]
         },
         {
           "heading": "11. Governing Law",
           "body": [
-            "These Terms are governed by and construed in accordance with the laws of Kazakhstan, and you submit to the exclusive jurisdiction of the courts of Kazakhstan."
+            "These Terms are governed by the laws of Singapore, and the courts of Singapore have exclusive jurisdiction. This does not take away any rights that consumer protection law in your country gives you. If a translation differs from the English version, the English version applies."
           ]
         },
         {
           "heading": "12. Contact Us",
           "body": [
-            "If you have any questions about these Terms, please contact us at Mytheon Technologies, 133/1 Gagarin Avenue, Almaty, Kazakhstan, or by email at hello@xyzlab.com."
+            "If you have any questions about these Terms, please contact XYZ Lab Pte. Ltd., 160 Robinson Road, #14-04, Singapore Business Federation Center, Singapore 068914, or email hello@xyzlab.com."
           ]
         }
       ]
     },
     "privacy": {
       "slug": "privacy",
-      "title": "Privacy Policy — PDFConvertMe by Mytheon Technologies",
-      "metaDescription": "Read the Privacy Policy for the PDFConvertMe online file conversion service, operated by Mytheon Technologies Learn how we collect, use, and protect your data.",
+      "title": "Privacy Policy — PDFConvertMe",
+      "metaDescription": "How PDFConvertMe handles your files, cookies, analytics and ads, and the choices you have.",
       "h1": "Privacy Policy",
       "lastUpdatedLabel": "Last updated",
-      "lastUpdated": "2 June 2026",
       "sections": [
         {
           "heading": "1. Introduction",
@@ -3223,73 +3223,113 @@
         {
           "heading": "2. Who We Are",
           "body": [
-            "The Service is operated by Mytheon Technologies, the data controller, with its registered office at 133/1 Gagarin Avenue, Almaty, Kazakhstan."
+            "The Service is operated by XYZ Lab Pte. Ltd. (xyzlab.com), the data controller, with its registered office at 160 Robinson Road, #14-04, Singapore Business Federation Center, Singapore 068914."
           ]
         },
         {
           "heading": "3. Information We Collect",
           "body": [
-            "We collect the files you upload for conversion. We may also automatically collect limited technical information such as your IP address, browser type, device information, and usage data through cookies and similar technologies, in order to operate and improve the Service."
+            "<strong>Files you convert.</strong> The files you choose, their names, and anything you type for a tool, such as a password, page numbers, or watermark text.",
+            "<strong>Technical information.</strong> Our hosting provider automatically receives standard request information, such as your IP address, browser type, the page or address requested, and the time of the request. If you type page numbers or watermark text, these can form part of the address requested. Passwords do not.",
+            "<strong>Usage information.</strong> We use Google Tag Manager and Google Analytics to understand how the Service is used, for example which tools are opened, the type and size of a file, and whether a result is downloaded. We do not send the contents of your files, or their names, to Google.",
+            "<strong>Advertising information.</strong> Google and its partners collect information to show and measure ads. See section 7.",
+            "You do not need an account, and we do not ask for your name or email address to use the tools."
           ]
         },
         {
           "heading": "4. How We Use Your Information",
           "body": [
-            "We use the files you upload solely to perform the conversion you request. We use technical and usage information to provide, maintain, secure, and improve the Service, and to comply with our legal obligations."
+            "We use your files only to perform the task you request. We do not use them for advertising, for analytics, or to train artificial intelligence. We use technical and usage information to run, secure, and improve the Service, and to comply with our legal obligations. Advertising pays for the Service so that it can stay free.",
+            "If you are in the European Economic Area, the United Kingdom, or Switzerland, we rely on these legal bases: providing the service you request, for your files; our legitimate interest in a secure and working website, for technical information; and your consent, for analytics and advertising cookies."
           ]
         },
         {
           "heading": "5. File Handling and Retention",
           "body": [
-            "Your uploaded files and their converted outputs are processed automatically and are not reviewed by our staff. Files are deleted from our servers automatically within three hours of upload, and you may delete them sooner once your download is complete."
+            "<strong>Smaller files</strong> (up to about 4 MB) are sent to our server over an encrypted connection. They are held in memory only while they are processed and are not saved to our storage. Once your result has been sent back, neither the file nor the result is kept.",
+            "<strong>Larger files</strong> are processed in your own browser and are not uploaded to our server.",
+            "<strong>Files chosen on the homepage</strong> are kept temporarily in your browser's own storage, on your device, so that the tool you pick can open them. The copy is deleted when the tool opens. If you do not open a tool, it stays on your device until you choose another file or clear your browser data.",
+            "Processing is automatic. Our staff do not review your files."
           ]
         },
         {
-          "heading": "6. Cookies",
+          "heading": "6. Cookies and Similar Technologies",
           "body": [
-            "We use cookies and similar technologies to enable core functionality, remember your preferences, and analyse how the Service is used. You can control or disable cookies through your browser settings, although some features may not function properly as a result."
+            "Our tools do not need cookies to work. Cookies and similar technologies are used on this website for:",
+            [
+              "<strong>Analytics:</strong> Google Analytics cookies help us count visits and see which tools are used.",
+              "<strong>Advertising:</strong> Google and its partners use cookies to show ads, limit how often you see them, measure them, and prevent fraud."
+            ],
+            "If you are in the European Economic Area, the United Kingdom, or Switzerland, these cookies are used only if you have agreed to them. If you have agreed, you can change or withdraw your choice at any time through the \"Privacy and cookie settings\" link on this website.",
+            "You can also block or delete cookies in your browser settings. The tools will continue to work."
           ]
         },
         {
-          "heading": "7. Data Security",
+          "heading": "7. Advertising",
           "body": [
-            "We use industry-standard security measures, including 256-bit SSL encryption, to protect your data during transmission. However, no method of transmission or storage is completely secure, and we cannot guarantee absolute security."
+            "We show ads through Google AdSense. Third-party vendors, including Google, use cookies to serve ads based on your previous visits to this website or other websites. Google's use of advertising cookies enables it and its partners to serve ads to you based on your visits to this website and other websites on the Internet.",
+            "You can turn off personalised advertising from Google in <a href=\"https://adssettings.google.com\" target=\"_blank\" rel=\"noopener\">Google Ads Settings</a>. You can opt out of personalised advertising from some other vendors at <a href=\"https://www.aboutads.info/choices\" target=\"_blank\" rel=\"noopener\">aboutads.info</a> or, in Europe, at <a href=\"https://www.youronlinechoices.eu\" target=\"_blank\" rel=\"noopener\">youronlinechoices.eu</a>. You will still see ads, but they will be less relevant to you.",
+            "Read more about <a href=\"https://policies.google.com/technologies/partner-sites\" target=\"_blank\" rel=\"noopener\">how Google uses information from websites that use its services</a>."
           ]
         },
         {
-          "heading": "8. Sharing of Your Information",
+          "heading": "8. Data Security",
           "body": [
-            "We do not sell or rent your personal information. We may share limited information with trusted service providers who help us operate the Service, or where we are required to do so by law. Any such providers are bound by appropriate confidentiality and data protection obligations."
+            "We use industry-standard security measures, including SSL/TLS encryption, to protect your data during transmission. However, no method of transmission or storage is completely secure, and we cannot guarantee absolute security."
           ]
         },
         {
-          "heading": "9. International Data Transfers",
+          "heading": "9. Sharing of Your Information",
           "body": [
-            "We are based in Kazakhstan, and your information may be processed in Kazakhstan or other countries. Where we transfer data internationally, we take steps to ensure it is protected in accordance with applicable data protection laws."
+            "We do not sell or rent your files or their contents, and we do not share them with advertisers. We share information only with:",
+            [
+              "<strong>Vercel</strong>, which hosts the website and runs the server-side tools;",
+              "<strong>Google</strong>, which provides analytics and advertising, as described in sections 3, 6, and 7;",
+              "authorities, where we are required to do so by law."
+            ],
+            "Under some laws, including those of certain US states, allowing advertising partners to use cookies may count as \"selling\" or \"sharing\" personal information. You can opt out using the choices in sections 6 and 7."
           ]
         },
         {
-          "heading": "10. Your Rights",
+          "heading": "10. International Data Transfers",
           "body": [
-            "Depending on your location, you may have the right to access, correct, or delete your personal information, or to object to or restrict certain processing. To exercise these rights, please contact us using the details below."
+            "We are based in Singapore. Our hosting, analytics, and advertising providers may process information in the United States and other countries. Where we transfer data internationally, we take steps to ensure it is protected in accordance with applicable data protection laws."
           ]
         },
         {
-          "heading": "11. Children's Privacy",
+          "heading": "11. How Long We Keep Information",
+          "body": [
+            [
+              "<strong>Your files:</strong> not kept after processing, as described in section 5.",
+              "<strong>Hosting logs:</strong> kept for a short period set by our hosting provider.",
+              "<strong>Analytics information:</strong> kept for no longer than 14 months.",
+              "<strong>Advertising cookies:</strong> kept for the periods set by Google and its partners."
+            ]
+          ]
+        },
+        {
+          "heading": "12. Your Rights",
+          "body": [
+            "Depending on your location, you may have the right to access, correct, or delete your personal information, to object to or restrict certain processing, to receive a copy of your information, and to withdraw your consent at any time. You may also complain to your local data protection authority. To exercise these rights, please contact us using the details below.",
+            "Because we do not keep your files, we cannot retrieve or return them after processing."
+          ]
+        },
+        {
+          "heading": "13. Children's Privacy",
           "body": [
             "The Service is not directed to children under the age of 13, and we do not knowingly collect personal information from children. If you believe a child has provided us with personal information, please contact us so that we can delete it."
           ]
         },
         {
-          "heading": "12. Changes to This Policy",
+          "heading": "14. Changes to This Policy",
           "body": [
             "We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated effective date."
           ]
         },
         {
-          "heading": "13. Contact Us",
+          "heading": "15. Contact Us",
           "body": [
-            "If you have any questions about this Privacy Policy or how we handle your data, please contact us at Mytheon Technologies, 133/1 Gagarin Avenue, Almaty, Kazakhstan, or by email at hello@xyzlab.com."
+            "If you have any questions about this Privacy Policy or how we handle your data, please contact us at XYZ Lab Pte. Ltd., 160 Robinson Road, #14-04, Singapore Business Federation Center, Singapore 068914, or by email at hello@xyzlab.com."
           ]
         }
       ]
@@ -3334,7 +3374,7 @@
         "items": [
           {
             "title": "Private and secure",
-            "text": "Every upload travels over an encrypted (SSL) connection and is deleted automatically within a few hours. No one reviews your files."
+            "text": "Files are processed automatically over an encrypted (SSL) connection and are not kept afterwards. No one looks at them."
           },
           {
             "title": "Fast and accurate",
@@ -3395,8 +3435,8 @@
             "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
-            "title": "Your files are deleted",
-            "text": "Uploaded files are encrypted in transit and automatically removed from our servers within a few hours."
+            "title": "Your files are not kept",
+            "text": "Files up to about 4 MB are processed in memory on our server and not kept afterwards. Larger files are processed in your own browser and never uploaded."
           }
         ]
       },
@@ -3478,7 +3518,7 @@
         "items": [
           {
             "title": "Private and secure",
-            "text": "Every upload travels over an encrypted (SSL) connection and is deleted automatically within a few hours. No one reviews your files."
+            "text": "Files are processed automatically over an encrypted (SSL) connection and are not kept afterwards. No one looks at them."
           },
           {
             "title": "Fast and accurate",
@@ -3539,8 +3579,8 @@
             "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
-            "title": "Your files are deleted",
-            "text": "Uploaded files are encrypted in transit and automatically removed from our servers within a few hours."
+            "title": "Your files are not kept",
+            "text": "Files up to about 4 MB are processed in memory on our server and not kept afterwards. Larger files are processed in your own browser and never uploaded."
           }
         ]
       },
@@ -3622,7 +3662,7 @@
         "items": [
           {
             "title": "Private and secure",
-            "text": "Every upload travels over an encrypted (SSL) connection and is deleted automatically within a few hours. No one reviews your files."
+            "text": "Files are processed automatically over an encrypted (SSL) connection and are not kept afterwards. No one looks at them."
           },
           {
             "title": "Fast and accurate",
@@ -3683,8 +3723,8 @@
             "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
-            "title": "Your files are deleted",
-            "text": "Uploaded files are encrypted in transit and automatically removed from our servers within a few hours."
+            "title": "Your files are not kept",
+            "text": "Files up to about 4 MB are processed in memory on our server and not kept afterwards. Larger files are processed in your own browser and never uploaded."
           }
         ]
       },
@@ -3767,7 +3807,7 @@
         "items": [
           {
             "title": "Private and secure",
-            "text": "Every upload travels over an encrypted (SSL) connection and is deleted automatically within a few hours. No one reviews your files."
+            "text": "Files are processed automatically over an encrypted (SSL) connection and are not kept afterwards. No one looks at them."
           },
           {
             "title": "Fast and accurate",
@@ -3828,8 +3868,8 @@
             "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
-            "title": "Your files are deleted",
-            "text": "Uploaded files are encrypted in transit and automatically removed from our servers within a few hours."
+            "title": "Your files are not kept",
+            "text": "Files up to about 4 MB are processed in memory on our server and not kept afterwards. Larger files are processed in your own browser and never uploaded."
           }
         ]
       },
@@ -3912,7 +3952,7 @@
         "items": [
           {
             "title": "Private and secure",
-            "text": "Every upload travels over an encrypted (SSL) connection and is deleted automatically within a few hours. No one reviews your files."
+            "text": "Files are processed automatically over an encrypted (SSL) connection and are not kept afterwards. No one looks at them."
           },
           {
             "title": "Fast and accurate",
@@ -3973,8 +4013,8 @@
             "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
-            "title": "Your files are deleted",
-            "text": "Uploaded files are encrypted in transit and automatically removed from our servers within a few hours."
+            "title": "Your files are not kept",
+            "text": "Files up to about 4 MB are processed in memory on our server and not kept afterwards. Larger files are processed in your own browser and never uploaded."
           }
         ]
       },
@@ -4047,7 +4087,7 @@
           },
           {
             "title": "Download",
-            "text": "Your smaller PDF will be ready to download immediately. After the download is complete, any remaining files you uploaded will be purged from our server."
+            "text": "Your smaller PDF will be ready to download immediately. We don't keep a copy of your files."
           }
         ]
       },
@@ -4067,8 +4107,8 @@
             "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
-            "title": "Your files are deleted",
-            "text": "Uploaded files are encrypted in transit and automatically removed from our servers within a few hours."
+            "title": "Your files are not kept",
+            "text": "Files up to about 4 MB are processed in memory on our server and not kept afterwards. Larger files are processed in your own browser and never uploaded."
           }
         ]
       },
@@ -4097,7 +4137,7 @@
           },
           {
             "q": "Are my files secure and private?",
-            "a": "Your file is sent over an encrypted (SSL) connection and processed automatically without anyone reviewing it. Uploaded files are deleted from our servers automatically within a few hours."
+            "a": "Yes. Files up to about 4 MB are sent over an encrypted (SSL) connection, processed automatically and not kept afterwards. Larger files are processed in your own browser and never uploaded. No one looks at your files."
           },
           {
             "q": "Is there a file size limit?",
@@ -4141,7 +4181,7 @@
           },
           {
             "title": "Download",
-            "text": "Your smaller PDF will be ready to download immediately. After the download is complete, any remaining files you uploaded will be purged from our server."
+            "text": "Your smaller PDF will be ready to download immediately. We don't keep a copy of your files."
           }
         ]
       },
@@ -4161,8 +4201,8 @@
             "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
-            "title": "Your files are deleted",
-            "text": "Uploaded files are encrypted in transit and automatically removed from our servers within a few hours."
+            "title": "Your files are not kept",
+            "text": "Files up to about 4 MB are processed in memory on our server and not kept afterwards. Larger files are processed in your own browser and never uploaded."
           }
         ]
       },
@@ -4191,7 +4231,7 @@
           },
           {
             "q": "Are my files secure and private?",
-            "a": "Your file is sent over an encrypted (SSL) connection and processed automatically without anyone reviewing it. Uploaded files are deleted from our servers automatically within a few hours."
+            "a": "Yes. Files up to about 4 MB are sent over an encrypted (SSL) connection, processed automatically and not kept afterwards. Larger files are processed in your own browser and never uploaded. No one looks at your files."
           },
           {
             "q": "Is there a file size limit?",
@@ -4235,7 +4275,7 @@
           },
           {
             "title": "Download",
-            "text": "Your smaller PDF will be ready to download immediately. After the download is complete, any remaining files you uploaded will be purged from our server."
+            "text": "Your smaller PDF will be ready to download immediately. We don't keep a copy of your files."
           }
         ]
       },
@@ -4255,8 +4295,8 @@
             "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
-            "title": "Your files are deleted",
-            "text": "Uploaded files are encrypted in transit and automatically removed from our servers within a few hours."
+            "title": "Your files are not kept",
+            "text": "Files up to about 4 MB are processed in memory on our server and not kept afterwards. Larger files are processed in your own browser and never uploaded."
           }
         ]
       },
@@ -4285,7 +4325,7 @@
           },
           {
             "q": "Are my files secure and private?",
-            "a": "Your file is sent over an encrypted (SSL) connection and processed automatically without anyone reviewing it. Uploaded files are deleted from our servers automatically within a few hours."
+            "a": "Yes. Files up to about 4 MB are sent over an encrypted (SSL) connection, processed automatically and not kept afterwards. Larger files are processed in your own browser and never uploaded. No one looks at your files."
           },
           {
             "q": "Is there a file size limit?",
@@ -4329,7 +4369,7 @@
           },
           {
             "title": "Download",
-            "text": "Your smaller PDF will be ready to download immediately. After the download is complete, any remaining files you uploaded will be purged from our server."
+            "text": "Your smaller PDF will be ready to download immediately. We don't keep a copy of your files."
           }
         ]
       },
@@ -4349,8 +4389,8 @@
             "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
-            "title": "Your files are deleted",
-            "text": "Uploaded files are encrypted in transit and automatically removed from our servers within a few hours."
+            "title": "Your files are not kept",
+            "text": "Files up to about 4 MB are processed in memory on our server and not kept afterwards. Larger files are processed in your own browser and never uploaded."
           }
         ]
       },
@@ -4379,7 +4419,7 @@
           },
           {
             "q": "Are my files secure and private?",
-            "a": "Your file is sent over an encrypted (SSL) connection and processed automatically without anyone reviewing it. Uploaded files are deleted from our servers automatically within a few hours."
+            "a": "Yes. Files up to about 4 MB are sent over an encrypted (SSL) connection, processed automatically and not kept afterwards. Larger files are processed in your own browser and never uploaded. No one looks at your files."
           },
           {
             "q": "Is there a file size limit?",
@@ -4423,7 +4463,7 @@
           },
           {
             "title": "Download",
-            "text": "Your smaller PDF will be ready to download immediately. After the download is complete, any remaining files you uploaded will be purged from our server."
+            "text": "Your smaller PDF will be ready to download immediately. We don't keep a copy of your files."
           }
         ]
       },
@@ -4443,8 +4483,8 @@
             "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
-            "title": "Your files are deleted",
-            "text": "Uploaded files are encrypted in transit and automatically removed from our servers within a few hours."
+            "title": "Your files are not kept",
+            "text": "Files up to about 4 MB are processed in memory on our server and not kept afterwards. Larger files are processed in your own browser and never uploaded."
           }
         ]
       },
@@ -4473,7 +4513,7 @@
           },
           {
             "q": "Are my files secure and private?",
-            "a": "Your file is sent over an encrypted (SSL) connection and processed automatically without anyone reviewing it. Uploaded files are deleted from our servers automatically within a few hours."
+            "a": "Yes. Files up to about 4 MB are sent over an encrypted (SSL) connection, processed automatically and not kept afterwards. Larger files are processed in your own browser and never uploaded. No one looks at your files."
           },
           {
             "q": "Is there a file size limit?",
@@ -4517,7 +4557,7 @@
           },
           {
             "title": "Download",
-            "text": "Your smaller PDF will be ready to download immediately. After the download is complete, any remaining files you uploaded will be purged from our server."
+            "text": "Your smaller PDF will be ready to download immediately. We don't keep a copy of your files."
           }
         ]
       },
@@ -4537,8 +4577,8 @@
             "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
-            "title": "Your files are deleted",
-            "text": "Uploaded files are encrypted in transit and automatically removed from our servers within a few hours."
+            "title": "Your files are not kept",
+            "text": "Files up to about 4 MB are processed in memory on our server and not kept afterwards. Larger files are processed in your own browser and never uploaded."
           }
         ]
       },
@@ -4567,7 +4607,7 @@
           },
           {
             "q": "Are my files secure and private?",
-            "a": "Your file is sent over an encrypted (SSL) connection and processed automatically without anyone reviewing it. Uploaded files are deleted from our servers automatically within a few hours."
+            "a": "Yes. Files up to about 4 MB are sent over an encrypted (SSL) connection, processed automatically and not kept afterwards. Larger files are processed in your own browser and never uploaded. No one looks at your files."
           },
           {
             "q": "Is there a file size limit?",
@@ -4611,7 +4651,7 @@
           },
           {
             "title": "Download",
-            "text": "Your smaller PDF will be ready to download immediately. After the download is complete, any remaining files you uploaded will be purged from our server."
+            "text": "Your smaller PDF will be ready to download immediately. We don't keep a copy of your files."
           }
         ]
       },
@@ -4631,8 +4671,8 @@
             "text": "Each file can be up to 20 MB. When merging several PDFs, the combined total can be up to 40 MB."
           },
           {
-            "title": "Your files are deleted",
-            "text": "Uploaded files are encrypted in transit and automatically removed from our servers within a few hours."
+            "title": "Your files are not kept",
+            "text": "Files up to about 4 MB are processed in memory on our server and not kept afterwards. Larger files are processed in your own browser and never uploaded."
           }
         ]
       },
@@ -4661,7 +4701,7 @@
           },
           {
             "q": "Are my files secure and private?",
-            "a": "Your file is sent over an encrypted (SSL) connection and processed automatically without anyone reviewing it. Uploaded files are deleted from our servers automatically within a few hours."
+            "a": "Yes. Files up to about 4 MB are sent over an encrypted (SSL) connection, processed automatically and not kept afterwards. Larger files are processed in your own browser and never uploaded. No one looks at your files."
           },
           {
             "q": "Is there a file size limit?",
