@@ -54,6 +54,12 @@ files and reads the results back.
 `npm run build` updates `src/lastmod.json`, which holds the date each page's
 text last changed. Commit it together with the change.
 
+### Telling search engines
+
+After each production deployment, `.github/workflows/indexnow.yml` sends the
+pages whose text changed to Bing and other IndexNow search engines. Preview it
+with `node scripts/indexnow.mjs <previous-commit> --dry-run`.
+
 ### Large files
 
 Vercel rejects uploads over 4.5 MB, so files above 4 MB are processed in the

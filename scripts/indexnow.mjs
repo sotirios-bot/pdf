@@ -28,16 +28,25 @@ console.log(`${changed.length} changed page(s) of ${Object.keys(now).length}`);
 changed.slice(0, 10).forEach((r) => console.log(`  ${base}${r}`));
 
 if (changed.length && !dryRun) {
-  const res = await fetch("https://api.indexnow.org/indexnow", {
-    method: "POST",
-    headers: { "Content-Type": "application/json; charset=utf-8" },
-    body: JSON.stringify({
-      host: new URL(base).host,
-      key,
-      keyLocation: `${base}/${key}.txt`,
-      urlList: changed.map((r) => base + r)
-    })
-  });
+  const send = () =>
+    fetch("https://api.indexnow.org/indexnow", {
+      method: "POST",
+      headers: { "Content-Type": "application/json; charset=utf-8" },
+      body: JSON.stringify({
+        host: new URL(base).host,
+        key,
+        keyLocation: `${base}/${key}.txt`,
+        urlList: changed.map((r) => base + r)
+      })
+    });
+  // The first time, the search engines need a few minutes to check the key file
+  // and answer 403 meanwhile. Being busy (429, 5xx) also passes.
+  let res = await send();
+  for (let tries = 1; !res.ok && (res.status === 403 || res.status === 429 || res.status >= 500) && tries < 10; tries++) {
+    console.log(`IndexNow answered ${res.status}, trying again in a minute`);
+    await new Promise((done) => setTimeout(done, 60_000));
+    res = await send();
+  }
   console.log(`IndexNow answered ${res.status} ${await res.text()}`);
   if (!res.ok) process.exit(1);
 }
